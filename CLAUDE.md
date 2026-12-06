@@ -1,5 +1,7 @@
 # YouTube video workspace
 
+- **Starting or continuing a video? Read `VIDEO-PLAYBOOK.md` first.** It records how the channel's videos are made (format, narrator voice and ElevenLabs settings, visual style, sound, archival photos, rendering/QA, description, titles and thumbnails, the owner's preferences and lessons learned), with the Vasa video as the template.
+
 - Write scripts, narration, captions and on-screen text in **American English** (math, center, meter, color, harbor).
 
 - Remotion project (v4) in this folder. Official Remotion skills live in `.agents/skills` (linked as `.claude/skills`); use them.
@@ -11,3 +13,4 @@
 - Remotion CLI commands that download (e.g. `npx remotion elements use ...`) need `NODE_USE_ENV_PROXY=1` in cloud sessions. Rendering uses the preinstalled headless Chrome (set in `remotion.config.ts`).
 - whisperX lives in `.venv-whisperx` (Python 3.12, standard PyPI PyTorch, run on CPU). NLTK punkt_tab is in `.venv-whisperx/share/nltk_data`.
 - ffmpeg is at /usr/bin/ffmpeg.
+- QA scripts: `python3 scripts/flicker-check.py out/<clip>.mp4 <first_frame>` (single-frame jumps; hits should be shot cuts only) and `scripts/finish-audio.sh out/<video>-full.mp4` (loudness check; limits peaks to about -1 dBFS without re-encoding video).

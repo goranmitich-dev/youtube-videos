@@ -1,0 +1,233 @@
+# Video playbook
+
+How this channel's videos are made, written after the first one, **"Sweden Spent Years Building a Warship. It Sank in 20 Minutes"** (Vasa, 8:22, December 2026). Read this before starting a new video. The Vasa files are the working template for every step: copy their structure, not their content.
+
+---
+
+## 1. The channel: what we make
+
+- **Format:** 8–10 minute history explainers about famous engineering and project failures, told as a **project post-mortem** by an engineer. Over 8:00 so mid-roll ads are possible.
+- **Narrator persona:** first person, a 38-year-old engineer with practical engineering, business and management experience. Calm, dry humor, never preachy. Talks to people who have sat in the meeting that caused the disaster.
+- **Structure that worked (Vasa):**
+  1. **Hook (~12 s):** date, place, the shock, in three or four short sentences.
+  2. **Who I am (~25 s):** "I'm an engineer… I didn't see a history lesson. I saw a project post-mortem."
+  3. **Six to eight chapters:** context and the client, the people, the physics, the warning sign that was ignored, the disaster, the inquiry and blame, the aftermath or comeback.
+  4. **"The [X] syndrome" chapter:** the lessons as a numbered diagnosis, then a callback to the key image.
+  5. **End card:** name and year, "Thanks for watching."
+- **Music-only pauses:** five or six pauses of 3–8 s at the big moments (title card, the failed test, the disaster, the aftermath). They add about 30 s and let the visuals breathe.
+- **Language:** **American English** everywhere: script, narration, captions, labels, description (math, center, meter, color, harbor).
+- **Captions:** on, burned in, bottom-center. Labels and data boxes stay in the top two-thirds of the frame.
+
+## 2. Working with the channel owner
+
+- **Workflow:**
+  1. Script.
+  2. Approval.
+  3. Voiceover.
+  4. Storyboard.
+  5. Build **one chapter at a time**: render each to `out/`, send it for review, fix, commit and push.
+  6. Full render.
+  7. Description.
+  8. Titles.
+  9. Thumbnails.
+- **Ask before spending ElevenLabs credits on sound effects.** Propose the list with where each one goes; generate only after a yes. Voiceover and thumbnail images were requested directly; still give the cost.
+- **Sources:** the owner likes real archival photos where they exist. Check licenses and credit every one.
+- **Git:**
+  - Commit and push to `main` after each approved step.
+  - Use `git -c user.name="Claude" -c user.email="noreply@anthropic.com"`.
+  - End messages with the session's attribution lines.
+  - The stop hook requires a clean, pushed tree.
+- **Out folder:** `out/` is gitignored. Rendered videos and thumbnails live only there (and in what was sent to the owner).
+
+## 3. Project layout (per video)
+
+| What | Vasa example | Notes |
+|---|---|---|
+| Script | `narration/vasa/script.md` | Sections with approximate times; fact-check notes in *[brackets]* |
+| Narration text | `narration/vasa/narration-full.txt` | Script stripped of headings and notes (awk command in §5) |
+| Voice choice | `narration/vasa/voice.md` | |
+| Style guide | `narration/vasa/style-guide.md` | Look, palette, type, motion, sound |
+| Extra narration and pauses | `narration/vasa/additions.md` | How the video got past 8:00 |
+| Shot list | `narration/vasa/shots.json` | Cues are sentence numbers (`S12` or `S12:word`) |
+| Storyboard | `narration/vasa/storyboard.md` | Generated |
+| Timeline | `public/vasa/timeline.json` | Generated, frame-accurate, drives Remotion |
+| Voiceover | `public/vasa/voiceover.mp3`, `voiceover.json`, `voiceover.captions.json` | |
+| Sound effects | `public/vasa/sfx/*.mp3` | |
+| Archival photos | `public/vasa/photos/` + `CREDITS.md` | |
+| Thumbnail backgrounds | `public/vasa/thumbs/` | |
+| Music | `public/music/echoes-of-time-v2.mp3` | Kevin MacLeod, CC BY 4.0 |
+| Remotion code | `src/vasa/` | `VasaVideo.tsx`, `data.ts`, `theme.ts`, `ui.tsx`, `map.tsx`, `Captions.tsx`, `three/`, `shots/`, `Thumbnails.tsx` |
+| Description | `narration/vasa/youtube-description.md` | |
+
+For a new video, create `narration/<video>/`, `public/<video>/` and `src/<video>/`. Copy `theme.ts`, `ui.tsx`, `three/World.tsx`, `three/toon.ts`, `Captions.tsx`, `data.ts` and the `VasaVideo.tsx` shell, then register the composition in `src/Root.tsx`.
+
+## 4. Script
+
+- Aim for **~1,200–1,350 words** at ~150 wpm for 8:00–9:00 of narration. With pauses that lands at 8:15–9:30.
+- Short sentences, one idea each. Numbers written as words in the narration ("sixty-four cannons"), digits on screen.
+- Keep to what the main sources agree on; word uncertain points carefully ("at least thirty", "nobody can prove"); leave a fact-check note.
+- Add an engineering aside or joke per chapter. For example: "the most expensive press release of the seventeenth century", "that might be the best engineering in this whole story".
+- Get the script approved **before** recording.
+
+## 5. Voiceover (ElevenLabs)
+
+- **Voice:** **Davith**, "Conversational, Engaging, Bold" (ElevenLabs library), **voice_id `A1hM8FCa7IxovjG1sySr`**. The owner chose it; reuse it unless told otherwise.
+- **Tool:** `mcp__Elevenlabs_MCP__creative_generate_speech` with `model_id: "eleven_v4"`, `voice_id: "A1hM8FCa7IxovjG1sySr"`, `generations_count: 1`. Pass one `flow_id` for all of a video's audio so it stays on one canvas.
+- **Recording in parts:**
+  - Record in a few long parts (Vasa: `hook.mp3`, `part1.mp3`, `part2.mp3`), split at paragraph boundaries.
+  - Audio tags such as `[deadpan]` work with v4; use them sparingly.
+  - Poll `creative_get_flow_run_status`, then download with curl from the content URL. Use the **whole signed URL, unchanged**; dropping any query parameter gives 403.
+- **Fixing a line:** re-record the paragraph (plus the sentence it joins onto), splice it in with ffmpeg at a pause, then re-run transcription, alignment and storyboard. Vasa did this twice: "maths"→"math", and the gunport line.
+- **Cost reference:** about 120 extra words cost 854 credits, including the sentences each splice joins onto.
+- **Word timings:**
+  - Transcribe: `./transcribe.sh public/<video>/voiceover.wav --model medium --initial_prompt "Vasa, Gustav Adolf, ..."` writes `voiceover.json` with `word_segments`.
+  - Script-accurate captions: `.venv-whisperx/bin/python scripts/align-script.py narration/<video>/narration-full.txt public/<video>/voiceover.json public/<video>/voiceover.captions.json`. This uses the approved wording with whisperX timings, and lists differences: check them; mismatches usually mean a misread line to re-record.
+  - Narration text from the script: `awk '/^## 1\. Hook/{f=1} /^## Notes for proofing/{f=0} f' narration/<video>/script.md | grep -v -E '^(##|\*\[|---)' | sed 's/\*//g' > narration/<video>/narration-full.txt`
+
+## 6. Storyboard and timeline
+
+- Write `narration/<video>/shots.json`:
+  - Chapters, then one entry per shot.
+  - `cue` is a sentence number or `S#:word`; `type` is 3D, 2D, Title card or End card; then `visual` and `text`.
+  - `beat: true` marks an event inside the previous shot.
+  - `pause_after` (seconds) adds a music-only gap.
+  - `end_tail_seconds` sets the tail after the last line.
+- Generate: `python3 scripts/storyboard.py narration/<video>/shots.json public/<video>/voiceover.captions.json narration/<video>/storyboard.md public/<video>/timeline.json`.
+- **Pacing target:** a new visual every 3–7 s (Vasa averaged 4.7 s over 101 shots and 21 beats).
+- The storyboard's chapter times are the YouTube chapter timestamps.
+- **Timeline helpers** in `src/vasa/data.ts`:
+  - `cueFrame("S94:reaches")` gives the absolute frame of a word;
+  - `shotByNumber(n)` gives `{from, durationInFrames, beats}`;
+  - `videoCaptions` and `sentences` are caption lists already shifted for the pauses.
+- **Timing inside a shot:** `const local = (n, cue) => cueFrame(cue) - shotByNumber(n).from;`. Animate every label to the word that names it.
+- **Checking cues:** write a temporary `src/<video>/_c.ts` that imports from `./data` and prints frames, run it with `npx tsx`, then delete it.
+
+## 7. Visual style
+
+The full guide is `narration/vasa/style-guide.md`. In short:
+
+- **Look:**
+  - Low-poly 3D with flat cel (toon) shading and dark outlines (`three/toon.ts`).
+  - 2D overlays on top: parchment callout labels with a red pin and a line that draws on, a black monospace data box, date boxes and stamps.
+  - A navy grid background for 2D cards.
+  - Subtle vignette.
+- **Palette** (`theme.ts`): navy `#0b1329`, parchment `#dcd3b8`, ink `#1a1a1a`, red `#8b0000` / bright `#c0392b`, orange `#d97706`, gold `#d4a23a`.
+- **Fonts:** EB Garamond (titles, labels), IBM Plex Mono (data, dates), Inter (captions, thumbnails).
+- **Motion:** eased camera moves (slow orbits, tracking shots, push-ins); everything eases; nothing snaps. Chapter cards are parchment title cards.
+- **Reusable building blocks:**
+  - `three/World.tsx`:
+    - `Scene3D({camera, sky, fog, studio})` (local clipping on);
+    - `Water`, `Harbor`;
+    - `toScreen(cam, p)`, which projects a 3D point into the 2D overlay to pin labels to objects.
+  - `ui.tsx`: `useEnter`, `useProgress`, `GridBackground`, `ParchmentCard`, `DateBox`, `DataBox`, `Label`.
+  - `shots/Chapter1_3D.tsx` `ChapterCard`; `shots/Chapter2.tsx` `Stamp` (rubber stamps such as ARRESTED); `shots/Chapter4.tsx` `HeelGauge`; `shots/Opening2D.tsx` `Crown`.
+  - `shots/Chapter7.tsx` `ArchivePhoto`: a real photo with a slow zoom and pan, a vignette, an optional parchment date tag and a credit line. Its tag follows the photo's own frame, so a photo can carry across a cut.
+  - `map.tsx`: `BalticMap` and `project` (d3-geo and world-atlas) for 2D maps.
+  - `three/Ship.tsx`: the Vasa model. A new subject needs its own model, but keep the same toon materials and outline approach.
+- **Shot code pattern:** one React component per shot (`Shot42`), registered in a `SHOTS` map. `VasaVideo.tsx` places each in a `<Sequence>` from the timeline, then adds the captions, the SFX cue list and the music.
+- **Underwater and depth looks:** fog colors and gradient skies (`UNDERWATER_SKY`, `Silt`). Clip tall geometry at the water surface with a clipping plane (`CutShip`).
+
+## 8. Sound
+
+- **Music:**
+  - Kevin MacLeod, "Echoes of Time v2" (incompetech.com), CC BY 4.0.
+  - Levels (`musicVolume` in `VasaVideo.tsx`): 0.22 under narration, up to 0.5 for the title card, then 0.12, with a 45-frame fade at the end.
+  - A second track was offered but never chosen. Scott Buckley (also CC BY 4.0) fits the style.
+- **Sound effects (ask first):**
+  - Tool: `mcp__Elevenlabs_MCP__creative_generate_in_flow` with `node_type: "sfx"`, `model_id: "eleven_text_to_sound_v3"`, `generations_count: 1`. About 17 credits each.
+  - Prompt style: "…, no music, no voices, about 5 seconds".
+  - Level each file with ffmpeg `loudnorm=I=-19..-25:TP=-2`, so beds sit about 10 dB under the narration.
+- **SFX cue list:**
+  - One array of `{name, file, from, dur, vol, fadeIn, fadeOut, loop?}` in `VasaVideo.tsx`, rendered as `<Sequence>` + `<Audio>` with a volume envelope.
+  - Place each sound by word cue (`cueFrame(...)`) or by shot (`sh(n).from`).
+  - Vasa used: harbor ambience, storm, wax-seal stamp, shipyard, frost, ballast stones, running crew, hull creak, drawer, water gushing, sinking, ink stamp (three times), underwater loop, winch, breaking the surface.
+- **Final loudness:** about -14 LUFS, true peak no higher than -1 dBFS. The full render overshot to +0.4 dBFS, so always finish with `scripts/finish-audio.sh out/<video>-full.mp4`.
+
+## 9. Archival photos (Wikimedia Commons)
+
+- **Where to look:** a Commons category for the subject (e.g. "Vasa (ship, 1627) - Salvaging of the wreck", "Exterior of the Vasa Museum").
+- **Network:** commons.wikimedia.org and upload.wikimedia.org are on this environment's allowlist.
+- **Rate limits:** this cloud session shares one outbound address, and anonymous API calls often get **429**. What works:
+  - **Licenses:** `https://commons.wikimedia.org/w/index.php?title=File:<name>&action=raw` (not the API) shows the `{{license}}` template, Author and Date.
+  - **Listing a category:** the plain HTML page `https://commons.wikimedia.org/wiki/Category:<name>` includes thumbnail URLs.
+  - **Thumbnails:** download only at **standard widths: 330, 1280 or 1920 px**. Other widths (400, 2400, 2560) return **400 Bad Request**. A 330 px contact sheet of 58 images downloads without retries.
+  - **Originals** are often 429. Use the 1920 px thumbnail (enough for 1080p), with retries spaced 20–30 s apart in a background job.
+  - Use a generic User-Agent with no personal details. The owner couldn't get a Wikimedia token, so plan on no token.
+- **Licenses:**
+  - **PD-Sweden-photo** (ordinary photos older than 50 years) is free to use in Sweden.
+  - **CC BY / CC BY-SA:** credit the author, name and link the license, link the source, and say if it was edited. BY-SA is share-alike; mention that to the owner.
+  - Record every file in `public/<video>/photos/CREDITS.md`, show a small credit line on screen, and list them in the description with timestamps.
+- **Placement that worked:** music-only beats (a three-photo montage at the raising), a dissolve from a historical photo to a modern one on "Today…", and a photo under the end card.
+
+## 10. Building, rendering and QA
+
+- **Studio:** `npm run dev` (port 3000).
+- **Typecheck:** `npx tsc --noEmit -p .`
+- **Stills:** `npx remotion still <Comp> <out.png> --frame=N --gl=angle --scale=0.5 --log=error`.
+  - Run stills **one at a time**.
+  - Look at them before rendering: put a few frames in a grid with PIL.
+  - Check label overlaps, text clipping, and objects hidden by props or the camera.
+- **Chapter render:** `npx remotion render <Comp> out/<video>-chapterN.mp4 --frames=A-B --gl=angle --log=error --concurrency=4`. A 2,600-frame chapter takes about 8–10 min.
+- **Full render:** `npx remotion render <Comp> out/<video>-full.mp4 --gl=angle --log=error --concurrency=4`.
+  - Expect about 5 fps: Vasa's 15,074 frames took about 52 min.
+  - Run it in the background with a long timeout.
+  - Estimate progress from the size of `/tmp/react-motion-render*/pre-encode.mp4` at about 12.7 KB per frame.
+- **Audio-only fixes:** render with `--codec=wav`, then remux with ffmpeg `-map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k`.
+- **Flicker check after every render:** `python3 scripts/flicker-check.py out/<clip>.mp4 <first_frame>`. Hits should be shot cuts only.
+- **Before sending the full video:**
+  - Check the frame count and duration with ffprobe.
+  - Decode it end to end (`ffmpeg -v error -i … -f null -`).
+  - Run `scripts/finish-audio.sh`.
+- **Remotion downloads:** CLI commands that download need `NODE_USE_ENV_PROXY=1`. Rendering uses the preinstalled headless Chrome (set in `remotion.config.ts`).
+
+## 11. Publishing
+
+- **Titles:** the owner wants it unmistakable that a ship (or the thing) failed, how long it took to build, how fast it failed, and that it was a blunder. Chosen formula: **"[Who] Spent Years Building [a Thing]. It [Failed] in [Time]."** Alternatives: "Years to Build, 20 Minutes to Sink: The [X] Disaster". Avoid profanity in titles and thumbnails: it limits ads.
+- **Description:**
+  - Template: `narration/vasa/youtube-description.md`.
+  - Contents: a hook paragraph, the chapters (from the storyboard), sources and further reading, photo credits with timestamps and license links, the music credit in Kevin MacLeod's exact format, "All other visuals are original 3D animation", and three hashtags.
+- **Thumbnails:**
+  - The owner chose **photorealistic AI backgrounds** over the video's 3D style.
+  - **Generate:** `mcp__Elevenlabs_MCP__creative_generate_image` with `model_id: "gpt-image-2.5-sunburst"`, `generations_count: 1`. About 190 credits (about 4 cents) per image, 1280×720.
+  - **Prompts:** "Photorealistic cinematic photo, wide 16:9 landscape…, no text, no lettering". Say where the subject should sit in the frame, so there's room for text.
+  - **Text:** add it in Remotion (`src/vasa/Thumbnails.tsx`: `RealWhatHappened`, `RealSankDayOne`, `RealFatalMistake`). Never let the AI draw text.
+  - **Render:** `npx remotion still <Comp> out/thumbnails/<Comp>.png --scale=0.6667` gives 1280×720.
+  - **Owner's thumbnail rules:**
+    - 2–3 words in big white Inter Bold with a thick black outline. **No red letters** (hard to read); use a **thick red underline** instead.
+    - **Text must not cover the subject.** Put it in empty sky or water, or in one full-width line along the bottom.
+    - The subject must read as a ship (or whatever it is) at **phone size**: check a 160 px-wide copy.
+    - Small parchment tags for dates ("10 AUG 1628", "20 MIN LATER" in red).
+    - A red ellipse around "the mistake".
+    - Brighter is better.
+  - **Final Vasa set:** WHAT HAPPENED? (before/after split), SANK ON DAY ONE (mid-capsize; the owner's favorite), FATAL MISTAKE? (gunports circled).
+- **AI voice label:** YouTube's "altered or synthetic content" label targets realistic depictions of real people or events. An AI voiceover over animation usually doesn't need it; the owner decides at upload. Realistic AI thumbnails are dramatized, so don't present them as historical images.
+
+## 12. Lessons learned (avoid repeating these)
+
+- **3D staging:**
+  - From a side view, a heel is invisible. Use a **bow-quarter chase camera** to show rolling.
+  - A model rolled toward the camera shows its deck and hides its hull; roll it away, or move the camera.
+  - Props (bollards, pontoons) end up in front of the subject; check stills from the final camera.
+  - Masts poke through the water surface in underwater shots; clip them (`CutShip`).
+- **Overlays:**
+  - Labels collide with data boxes and with each other; clamp x positions and check the stills.
+  - Silhouettes or figures meant to stand on land can end up floating on water; check `toScreen` positions.
+- **Transitions:**
+  - Never stack a darken, a new element and a fade to black on the same line of narration. Do the mood change in the pause before the line, bring the key image in on its word, hold it, and **crossfade straight into the next shot**. Render the previous shot inside the next with `<Sequence from={-prevDuration}>`.
+  - When a still image carries across a cut, drive its animation from its own frame counter so it doesn't restart.
+- **Flicker:** flags and the build time-lapse strobed (z-fighting, materials changing between frames); see the commits from 5a38e97 to 96ca9cf. Run the flicker check on every chapter.
+- **Shell:** `rm` with an unguarded variable glob is blocked by a safety check; use `"${D:?}"` or don't delete.
+- **Waiting:** foreground `sleep` is blocked. For long jobs use background commands with `until` loops, and give background jobs a long `timeout` (the default kills them at about 20–30 min).
+
+## 13. Checklist for the next video
+
+1. Pick the subject; research the main sources; write `narration/<video>/script.md` (§4) → **approval**.
+2. Write `voice.md` (Davith unless told otherwise) and `style-guide.md` (copy Vasa's, adapt the palette accents and subject models).
+3. Record the voiceover in parts (§5) → splice → transcribe → align → check the differences. Narration length plus pauses should be over 8:00.
+4. Write `shots.json` → `storyboard.py` → review `storyboard.md` (shot lengths 3–7 s, chapters).
+5. Scaffold `src/<video>/` from Vasa's shell; register the composition; build placeholders for every shot.
+6. Build chapter by chapter: stills → fixes → chapter render → flicker check → send → **approval** → commit and push.
+7. Propose sound effects per chapter → **approval** → generate, level, cue.
+8. Find archival photos (§9), check licenses, add them with credits.
+9. Full render → `finish-audio.sh` → verify → send.
+10. Description (§11) → title options → thumbnail concepts → generate and lay out thumbnails → check them at phone size.
