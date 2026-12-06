@@ -118,7 +118,7 @@ export const Shot23: React.FC = () => {
   const chars = Math.floor(interpolate(f, [6, 50], [0, formula.length], clamp));
   const mathAt = local(23, "S32:math");
   const fade = interpolate(f, [mathAt - 4, mathAt + 12], [1, 0.3], clamp);
-  const line = ramp(f, mathAt - 10, mathAt + 24);
+  const line = ramp(f, 50, 85);
   const x0 = 360;
   const x1 = 1560;
   return (
@@ -141,7 +141,7 @@ export const Shot23: React.FC = () => {
       </AbsoluteFill>
       {/* Timeline 1628 → 1746 */}
       <svg width={1920} height={1080} style={{ position: "absolute" }}>
-        <g opacity={ramp(f, mathAt - 14, mathAt)}>
+        <g opacity={ramp(f, 40, 52)}>
           <line x1={x0} y1={700} x2={x0 + (x1 - x0) * line} y2={700} stroke={colors.parchment} strokeWidth={6} />
           <circle cx={x0} cy={700} r={14} fill={colors.redBright} />
           <text x={x0} y={660} textAnchor="middle" fontFamily={fonts.mono} fontSize={40} fill={colors.white}>
@@ -150,7 +150,7 @@ export const Shot23: React.FC = () => {
           <text x={x0} y={760} textAnchor="middle" fontFamily={fonts.serif} fontSize={34} fill={colors.parchment}>
             Vasa sails
           </text>
-          <g opacity={line > 0.98 ? 1 : 0}>
+          <g opacity={ramp(f, 82, 94)}>
             <circle cx={x1} cy={700} r={14} fill={colors.gold} />
             <text x={x1} y={660} textAnchor="middle" fontFamily={fonts.mono} fontSize={40} fill={colors.white}>
               1746
