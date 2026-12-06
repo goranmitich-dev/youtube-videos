@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Composition } from "remotion";
+import { AbsoluteFill, Composition, Img, staticFile } from "remotion";
 import { Ship, GUN_ROWS, hullHalfWidth } from "./three/Ship";
 import { CameraSpec, Harbor, Scene3D, toScreen, Water } from "./three/World";
 import { colors, fonts } from "./theme";
@@ -240,10 +240,74 @@ export const ThumbFatalMistake: React.FC = () => {
   );
 };
 
+/* ---------- Realistic versions: generated photo backgrounds, same text treatment ---------- */
+
+const Photo: React.FC<{ src: string; style?: React.CSSProperties }> = ({ src, style }) => (
+  <Img src={staticFile(src)} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", ...style }} />
+);
+
+export const RealWhatHappened: React.FC = () => (
+  <AbsoluteFill style={{ background: "#000" }}>
+    <AbsoluteFill style={{ clipPath: TEAR }}>
+      <Photo src="vasa/thumbs/real-before.png" style={{ objectPosition: "30% 50%" }} />
+    </AbsoluteFill>
+    <AbsoluteFill style={{ clipPath: TEAR_R }}>
+      <Photo src="vasa/thumbs/real-after.png" style={{ objectPosition: "70% 50%" }} />
+    </AbsoluteFill>
+    <svg width={1920} height={1080} style={{ position: "absolute" }}>
+      <polyline points="998,0 941,151 1018,292 922,443 998,594 902,745 979,896 883,1080" fill="none" stroke="#f4efe2" strokeWidth={14} strokeLinejoin="round" />
+    </svg>
+    <Vignette strength={0.5} />
+    <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0.45) 0%, rgba(0,0,0,0) 40%)" }} />
+    <ParchmentTag text="1628" style={{ left: 60, bottom: 60, fontSize: 46 }} />
+    <ParchmentTag text="20 MIN LATER" style={{ right: 60, bottom: 60, fontSize: 46, background: "#ff3b2f", color: colors.white }} />
+    <BigText lines={["WHAT", "HAPPENED?"]} red={["HAPPENED?"]} size={200} align="center" style={{ left: 0, right: 0, top: 40 }} />
+  </AbsoluteFill>
+);
+
+export const RealSankDayOne: React.FC = () => (
+  <AbsoluteFill>
+    <Photo src="vasa/thumbs/real-capsize.png" />
+    <AbsoluteFill style={{ background: "linear-gradient(90deg, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0) 50%)" }} />
+    <Vignette strength={0.5} />
+    <BigText lines={["SANK", "ON DAY", "ONE"]} red={["ONE", "DAY"]} size={190} style={{ left: 60, top: 70 }} />
+    <ParchmentTag text="10 AUG 1628" style={{ left: 66, bottom: 70 }} />
+  </AbsoluteFill>
+);
+
+/** circle: center x, y, radius x, radius y, rotation (deg), all in 1920×1080 space; set after looking at the image. */
+export const RealFatalMistake: React.FC<{ circle?: [number, number, number, number, number] }> = ({ circle = [1045, 752, 400, 72, -3.3] }) => (
+  <AbsoluteFill>
+    <Photo src="vasa/thumbs/real-ports.png" />
+    <AbsoluteFill style={{ background: "linear-gradient(90deg, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0) 50%)" }} />
+    <Vignette strength={0.45} />
+    <svg width={1920} height={1080} style={{ position: "absolute" }}>
+      <ellipse
+        cx={circle[0]}
+        cy={circle[1]}
+        rx={circle[2]}
+        ry={circle[3]}
+        transform={`rotate(${circle[4]} ${circle[0]} ${circle[1]})`}
+        fill="none"
+        stroke="#ff3b2f"
+        strokeWidth={14}
+        style={{ filter: "drop-shadow(0 4px 8px rgba(0,0,0,0.7))" }}
+      />
+    </svg>
+    <div style={{ position: "absolute", left: 0, top: 0, transform: "scale(1.05)", transformOrigin: "290px 900px" }}>
+      <HeelGauge roll={-15 * DEG} from={-100} x={290} y={900} />
+    </div>
+    <BigText lines={["FATAL", "MISTAKE?"]} red={["MISTAKE?"]} size={190} style={{ left: 60, top: 50 }} />
+  </AbsoluteFill>
+);
+
 export const ThumbnailCompositions: React.FC = () => (
   <>
     <Composition id="ThumbWhatHappened" component={ThumbWhatHappened} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="ThumbSankDayOne" component={ThumbSankDayOne} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="ThumbFatalMistake" component={ThumbFatalMistake} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="RealWhatHappened" component={RealWhatHappened} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="RealSankDayOne" component={RealSankDayOne} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="RealFatalMistake" component={RealFatalMistake} durationInFrames={1} fps={30} width={1920} height={1080} />
   </>
 );
