@@ -1,6 +1,7 @@
 import { CaptionTest } from "./CaptionTest";
 import { MyComposition } from "./Composition";
 import { VasaCompositions } from "./vasa/VasaVideo";
+import { ThumbnailCompositions } from "./vasa/Thumbnails";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -8,6 +9,7 @@ export const RemotionRoot: React.FC = () => {
       <MyComposition />
       <CaptionTest />
       <VasaCompositions />
+      <ThumbnailCompositions />
     </>
   );
 };
