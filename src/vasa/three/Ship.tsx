@@ -44,6 +44,29 @@ export const hullHalfWidth = (x: number, y: number) => {
   return beamAt(x) * sectionWidth(v);
 };
 
+/** Widest the hull skin gets inside a box region: superstructure must sit outside it. */
+const maxHalfWidth = (xa: number, xb: number, ya: number, yb: number) => {
+  let m = 0;
+  for (let i = 0; i <= 24; i++) {
+    for (let j = 0; j <= 8; j++) {
+      const x = xa + ((xb - xa) * i) / 24;
+      const y = ya + ((yb - ya) * j) / 8;
+      if (y <= railAt(x)) m = Math.max(m, hullHalfWidth(x, y));
+    }
+  }
+  return m;
+};
+
+const CASTLE_X0 = STERN - 0.15;
+const CASTLE_X1 = -3.6;
+const CASTLE_Y0 = railAt(-4.5) - 0.2;
+/**
+ * Stern castle half-width: 4% wider than the hull anywhere it overlaps, so its sides
+ * never cross the curved hull skin. (A shallow crossing flickers as the camera moves.)
+ */
+export const CASTLE_HALF = maxHalfWidth(CASTLE_X0, CASTLE_X1, CASTLE_Y0, CASTLE_Y0 + 0.85) * 1.04;
+const FORE_HALF = maxHalfWidth(3.6, 5.2, railAt(4.4) - 0.05, railAt(4.4) + 0.45) * 1.04;
+
 const buildHull = () => {
   const nu = 64;
   const nv = 18;
@@ -373,14 +396,14 @@ const Carvings: React.FC<{ highlight: number }> = ({ highlight }) => {
     for (let z = -1.15; z <= 1.16; z += 0.23) statues.push([sternX, y, z]);
   }
   const medallions: [number, number, number][] = [];
-  const w = hullHalfWidth(-4.8, 1.6);
+  const w = CASTLE_HALF;
   for (let x = -5.9; x <= -3.8; x += 0.3) {
-    medallions.push([x, 2.35, w + 0.02], [x, 2.35, -w - 0.02], [x, 3.05, w * 0.85 + 0.02], [x, 3.05, -w * 0.85 - 0.02]);
+    medallions.push([x, 2.35, w + 0.03], [x, 2.35, -w - 0.03], [x, 3.05, w * 0.83 + 0.03], [x, 3.05, -w * 0.83 - 0.03]);
   }
-  for (let x = 4.0; x <= 5.4; x += 0.28) {
-    const y = railAt(x) + 0.02;
-    const z = hullHalfWidth(x, 1.7) + 0.02;
-    medallions.push([x, y, z], [x, y, -z]);
+  // Along the forecastle side (it sits just outside the hull).
+  for (let x = 3.8; x <= 5.0; x += 0.3) {
+    const y = railAt(4.4) + 0.2;
+    medallions.push([x, y, FORE_HALF + 0.03], [x, y, -FORE_HALF - 0.03]);
   }
   return (
     <group>
@@ -490,8 +513,7 @@ export const Ship: React.FC<ShipProps> = ({
         const x1 = castleX1 - tier * 0.6;
         const y0 = railAt(-4.5) - 0.2 + tier * 0.75;
         const h = tier === 0 ? 0.85 : castleTop - y0;
-        // Slightly wider than the hull skin so the two surfaces never coincide (z-fighting).
-        const w = hullHalfWidth(-4.8, 1.6) * (tier === 0 ? 1.04 : 0.86);
+        const w = tier === 0 ? CASTLE_HALF : CASTLE_HALF * 0.83;
         return (
           <group key={tier}>
             <mesh position={[(x0 + x1) / 2, y0 + h / 2, 0]}>
@@ -537,7 +559,7 @@ export const Ship: React.FC<ShipProps> = ({
 
       {/* Forecastle */}
       <mesh position={[4.4, railAt(4.4) + 0.2, 0]}>
-        <boxGeometry args={[1.6, 0.5, hullHalfWidth(4.4, 1.6) * 1.9]} />
+        <boxGeometry args={[1.6, 0.5, FORE_HALF * 2]} />
         <meshToonMaterial color={colors.hullRed} gradientMap={toon} />
         {outlineEl}
       </mesh>
