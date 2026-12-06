@@ -1,0 +1,10283 @@
+[
+ {
+  "text": "July,",
+  "startMs": 51,
+  "endMs": 476,
+  "timestampMs": 264,
+  "confidence": null
+ },
+ {
+  "text": " 1983.",
+  "startMs": 841,
+  "endMs": 1853,
+  "timestampMs": 1347,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " A",
+  "startMs": 2434,
+  "endMs": 2454,
+  "timestampMs": 2444,
+  "confidence": null
+ },
+ {
+  "text": " brand-new",
+  "startMs": 2554,
+  "endMs": 3155,
+  "timestampMs": 2854,
+  "confidence": null
+ },
+ {
+  "text": " Boeing",
+  "startMs": 3235,
+  "endMs": 3555,
+  "timestampMs": 3395,
+  "confidence": null
+ },
+ {
+  "text": " 767",
+  "startMs": 3676,
+  "endMs": 4597,
+  "timestampMs": 4136,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 4677,
+  "endMs": 4757,
+  "timestampMs": 4717,
+  "confidence": null
+ },
+ {
+  "text": " cruising",
+  "startMs": 4837,
+  "endMs": 5218,
+  "timestampMs": 5028,
+  "confidence": null
+ },
+ {
+  "text": " at",
+  "startMs": 5278,
+  "endMs": 5358,
+  "timestampMs": 5318,
+  "confidence": null
+ },
+ {
+  "text": " forty-one",
+  "startMs": 5478,
+  "endMs": 5999,
+  "timestampMs": 5738,
+  "confidence": null
+ },
+ {
+  "text": " thousand",
+  "startMs": 6099,
+  "endMs": 6479,
+  "timestampMs": 6289,
+  "confidence": null
+ },
+ {
+  "text": " feet",
+  "startMs": 6559,
+  "endMs": 6760,
+  "timestampMs": 6659,
+  "confidence": null
+ },
+ {
+  "text": " over",
+  "startMs": 6860,
+  "endMs": 7000,
+  "timestampMs": 6930,
+  "confidence": null
+ },
+ {
+  "text": " Canada,",
+  "startMs": 7060,
+  "endMs": 7481,
+  "timestampMs": 7270,
+  "confidence": null
+ },
+ {
+  "text": " with",
+  "startMs": 7721,
+  "endMs": 7841,
+  "timestampMs": 7781,
+  "confidence": null
+ },
+ {
+  "text": " sixty-nine",
+  "startMs": 7981,
+  "endMs": 8522,
+  "timestampMs": 8252,
+  "confidence": null
+ },
+ {
+  "text": " people",
+  "startMs": 8562,
+  "endMs": 8842,
+  "timestampMs": 8702,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 8923,
+  "endMs": 8983,
+  "timestampMs": 8953,
+  "confidence": null
+ },
+ {
+  "text": " board.",
+  "startMs": 9043,
+  "endMs": 9223,
+  "timestampMs": 9133,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " First",
+  "startMs": 9884,
+  "endMs": 10148,
+  "timestampMs": 10016,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 10391,
+  "endMs": 10493,
+  "timestampMs": 10442,
+  "confidence": null
+ },
+ {
+  "text": " left",
+  "startMs": 10533,
+  "endMs": 10756,
+  "timestampMs": 10644,
+  "confidence": null
+ },
+ {
+  "text": " engine",
+  "startMs": 10837,
+  "endMs": 11101,
+  "timestampMs": 10969,
+  "confidence": null
+ },
+ {
+  "text": " stops.",
+  "startMs": 11142,
+  "endMs": 11446,
+  "timestampMs": 11294,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Then",
+  "startMs": 12027,
+  "endMs": 12211,
+  "timestampMs": 12119,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 12497,
+  "endMs": 12579,
+  "timestampMs": 12538,
+  "confidence": null
+ },
+ {
+  "text": " right",
+  "startMs": 12620,
+  "endMs": 12783,
+  "timestampMs": 12702,
+  "confidence": null
+ },
+ {
+  "text": " one.",
+  "startMs": 12865,
+  "endMs": 12947,
+  "timestampMs": 12906,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " The",
+  "startMs": 13529,
+  "endMs": 13629,
+  "timestampMs": 13579,
+  "confidence": null
+ },
+ {
+  "text": " jet",
+  "startMs": 13709,
+  "endMs": 13949,
+  "timestampMs": 13829,
+  "confidence": null
+ },
+ {
+  "text": " has",
+  "startMs": 14050,
+  "endMs": 14190,
+  "timestampMs": 14120,
+  "confidence": null
+ },
+ {
+  "text": " run",
+  "startMs": 14310,
+  "endMs": 14470,
+  "timestampMs": 14390,
+  "confidence": null
+ },
+ {
+  "text": " out",
+  "startMs": 14530,
+  "endMs": 14610,
+  "timestampMs": 14570,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 14650,
+  "endMs": 14690,
+  "timestampMs": 14670,
+  "confidence": null
+ },
+ {
+  "text": " fuel.",
+  "startMs": 14810,
+  "endMs": 15131,
+  "timestampMs": 14971,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " And",
+  "startMs": 15451,
+  "endMs": 15551,
+  "timestampMs": 15501,
+  "confidence": null
+ },
+ {
+  "text": " nobody",
+  "startMs": 15711,
+  "endMs": 16032,
+  "timestampMs": 15872,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 16092,
+  "endMs": 16172,
+  "timestampMs": 16132,
+  "confidence": null
+ },
+ {
+  "text": " board",
+  "startMs": 16232,
+  "endMs": 16492,
+  "timestampMs": 16362,
+  "confidence": null
+ },
+ {
+  "text": " knows",
+  "startMs": 16592,
+  "endMs": 16853,
+  "timestampMs": 16722,
+  "confidence": null
+ },
+ {
+  "text": " how",
+  "startMs": 16913,
+  "endMs": 17013,
+  "timestampMs": 16963,
+  "confidence": null
+ },
+ {
+  "text": " that's",
+  "startMs": 17033,
+  "endMs": 17193,
+  "timestampMs": 17113,
+  "confidence": null
+ },
+ {
+  "text": " even",
+  "startMs": 17233,
+  "endMs": 17393,
+  "timestampMs": 17313,
+  "confidence": null
+ },
+ {
+  "text": " possible.",
+  "startMs": 17473,
+  "endMs": 17914,
+  "timestampMs": 17694,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " This",
+  "startMs": 18615,
+  "endMs": 18797,
+  "timestampMs": 18706,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 18999,
+  "endMs": 19059,
+  "timestampMs": 19029,
+  "confidence": null
+ },
+ {
+  "text": " Air",
+  "startMs": 19079,
+  "endMs": 19321,
+  "timestampMs": 19200,
+  "confidence": null
+ },
+ {
+  "text": " Canada",
+  "startMs": 19382,
+  "endMs": 19766,
+  "timestampMs": 19574,
+  "confidence": null
+ },
+ {
+  "text": " Flight",
+  "startMs": 19846,
+  "endMs": 20088,
+  "timestampMs": 19967,
+  "confidence": null
+ },
+ {
+  "text": " 143.",
+  "startMs": 20270,
+  "endMs": 20977,
+  "timestampMs": 20624,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " It's",
+  "startMs": 21597,
+  "endMs": 21718,
+  "timestampMs": 21658,
+  "confidence": null
+ },
+ {
+  "text": " usually",
+  "startMs": 21859,
+  "endMs": 22161,
+  "timestampMs": 22010,
+  "confidence": null
+ },
+ {
+  "text": " told",
+  "startMs": 22221,
+  "endMs": 22503,
+  "timestampMs": 22362,
+  "confidence": null
+ },
+ {
+  "text": " as",
+  "startMs": 22604,
+  "endMs": 22685,
+  "timestampMs": 22644,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 22725,
+  "endMs": 22745,
+  "timestampMs": 22735,
+  "confidence": null
+ },
+ {
+  "text": " miracle",
+  "startMs": 22826,
+  "endMs": 23249,
+  "timestampMs": 23038,
+  "confidence": null
+ },
+ {
+  "text": " story,",
+  "startMs": 23289,
+  "endMs": 23611,
+  "timestampMs": 23450,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 23994,
+  "endMs": 24115,
+  "timestampMs": 24054,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 24135,
+  "endMs": 24175,
+  "timestampMs": 24155,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 24397,
+  "endMs": 24498,
+  "timestampMs": 24447,
+  "confidence": null
+ },
+ {
+  "text": " one.",
+  "startMs": 24598,
+  "endMs": 24699,
+  "timestampMs": 24648,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " But",
+  "startMs": 25160,
+  "endMs": 25341,
+  "timestampMs": 25251,
+  "confidence": null
+ },
+ {
+  "text": " I'm",
+  "startMs": 25683,
+  "endMs": 25803,
+  "timestampMs": 25743,
+  "confidence": null
+ },
+ {
+  "text": " an",
+  "startMs": 25824,
+  "endMs": 25884,
+  "timestampMs": 25854,
+  "confidence": null
+ },
+ {
+  "text": " engineer,",
+  "startMs": 25924,
+  "endMs": 26326,
+  "timestampMs": 26125,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 26628,
+  "endMs": 26708,
+  "timestampMs": 26668,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 26749,
+  "endMs": 26849,
+  "timestampMs": 26799,
+  "confidence": null
+ },
+ {
+  "text": " me",
+  "startMs": 26909,
+  "endMs": 27131,
+  "timestampMs": 27020,
+  "confidence": null
+ },
+ {
+  "text": " it's",
+  "startMs": 27452,
+  "endMs": 27553,
+  "timestampMs": 27502,
+  "confidence": null
+ },
+ {
+  "text": " also",
+  "startMs": 27714,
+  "endMs": 28015,
+  "timestampMs": 27864,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 28035,
+  "endMs": 28056,
+  "timestampMs": 28046,
+  "confidence": null
+ },
+ {
+  "text": " project",
+  "startMs": 28297,
+  "endMs": 28739,
+  "timestampMs": 28518,
+  "confidence": null
+ },
+ {
+  "text": " post-mortem.",
+  "startMs": 28820,
+  "endMs": 29443,
+  "timestampMs": 29132,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " So",
+  "startMs": 29923,
+  "endMs": 30066,
+  "timestampMs": 29994,
+  "confidence": null
+ },
+ {
+  "text": " let's",
+  "startMs": 30312,
+  "endMs": 30476,
+  "timestampMs": 30394,
+  "confidence": null
+ },
+ {
+  "text": " do",
+  "startMs": 30517,
+  "endMs": 30640,
+  "timestampMs": 30578,
+  "confidence": null
+ },
+ {
+  "text": " one.",
+  "startMs": 30722,
+  "endMs": 30804,
+  "timestampMs": 30763,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " A",
+  "startMs": 31364,
+  "endMs": 31384,
+  "timestampMs": 31374,
+  "confidence": null
+ },
+ {
+  "text": " broken",
+  "startMs": 31444,
+  "endMs": 31746,
+  "timestampMs": 31595,
+  "confidence": null
+ },
+ {
+  "text": " gauge,",
+  "startMs": 31786,
+  "endMs": 32128,
+  "timestampMs": 31957,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 32490,
+  "endMs": 32530,
+  "timestampMs": 32510,
+  "confidence": null
+ },
+ {
+  "text": " calculator,",
+  "startMs": 32570,
+  "endMs": 33133,
+  "timestampMs": 32852,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 33434,
+  "endMs": 33535,
+  "timestampMs": 33484,
+  "confidence": null
+ },
+ {
+  "text": " one",
+  "startMs": 33716,
+  "endMs": 33836,
+  "timestampMs": 33776,
+  "confidence": null
+ },
+ {
+  "text": " number",
+  "startMs": 33917,
+  "endMs": 34198,
+  "timestampMs": 34058,
+  "confidence": null
+ },
+ {
+  "text": " that",
+  "startMs": 34319,
+  "endMs": 34439,
+  "timestampMs": 34379,
+  "confidence": null
+ },
+ {
+  "text": " should",
+  "startMs": 34479,
+  "endMs": 34680,
+  "timestampMs": 34579,
+  "confidence": null
+ },
+ {
+  "text": " never",
+  "startMs": 34861,
+  "endMs": 35143,
+  "timestampMs": 35002,
+  "confidence": null
+ },
+ {
+  "text": " have",
+  "startMs": 35223,
+  "endMs": 35344,
+  "timestampMs": 35284,
+  "confidence": null
+ },
+ {
+  "text": " been",
+  "startMs": 35384,
+  "endMs": 35524,
+  "timestampMs": 35454,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 35565,
+  "endMs": 35625,
+  "timestampMs": 35595,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 35665,
+  "endMs": 35746,
+  "timestampMs": 35706,
+  "confidence": null
+ },
+ {
+  "text": " page.",
+  "startMs": 35766,
+  "endMs": 36047,
+  "timestampMs": 35906,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " In",
+  "startMs": 36908,
+  "endMs": 36948,
+  "timestampMs": 36928,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 36989,
+  "endMs": 37049,
+  "timestampMs": 37019,
+  "confidence": null
+ },
+ {
+  "text": " nineteen-seventies,",
+  "startMs": 37089,
+  "endMs": 37975,
+  "timestampMs": 37532,
+  "confidence": null
+ },
+ {
+  "text": " Canada",
+  "startMs": 38217,
+  "endMs": 38620,
+  "timestampMs": 38418,
+  "confidence": null
+ },
+ {
+  "text": " started",
+  "startMs": 38640,
+  "endMs": 38902,
+  "timestampMs": 38771,
+  "confidence": null
+ },
+ {
+  "text": " switching",
+  "startMs": 38982,
+  "endMs": 39325,
+  "timestampMs": 39154,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 39365,
+  "endMs": 39445,
+  "timestampMs": 39405,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 39465,
+  "endMs": 39546,
+  "timestampMs": 39506,
+  "confidence": null
+ },
+ {
+  "text": " metric",
+  "startMs": 39606,
+  "endMs": 39949,
+  "timestampMs": 39778,
+  "confidence": null
+ },
+ {
+  "text": " system.",
+  "startMs": 39969,
+  "endMs": 40271,
+  "timestampMs": 40120,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Road",
+  "startMs": 40751,
+  "endMs": 40931,
+  "timestampMs": 40841,
+  "confidence": null
+ },
+ {
+  "text": " signs",
+  "startMs": 40971,
+  "endMs": 41251,
+  "timestampMs": 41111,
+  "confidence": null
+ },
+ {
+  "text": " went",
+  "startMs": 41291,
+  "endMs": 41411,
+  "timestampMs": 41351,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 41452,
+  "endMs": 41512,
+  "timestampMs": 41482,
+  "confidence": null
+ },
+ {
+  "text": " kilometers.",
+  "startMs": 41552,
+  "endMs": 42092,
+  "timestampMs": 41822,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Gas",
+  "startMs": 42432,
+  "endMs": 42652,
+  "timestampMs": 42542,
+  "confidence": null
+ },
+ {
+  "text": " stations",
+  "startMs": 42672,
+  "endMs": 43093,
+  "timestampMs": 42882,
+  "confidence": null
+ },
+ {
+  "text": " went",
+  "startMs": 43133,
+  "endMs": 43273,
+  "timestampMs": 43203,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 43313,
+  "endMs": 43393,
+  "timestampMs": 43353,
+  "confidence": null
+ },
+ {
+  "text": " liters.",
+  "startMs": 43453,
+  "endMs": 43773,
+  "timestampMs": 43613,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " And",
+  "startMs": 44234,
+  "endMs": 44334,
+  "timestampMs": 44284,
+  "confidence": null
+ },
+ {
+  "text": " slowly,",
+  "startMs": 44454,
+  "endMs": 44874,
+  "timestampMs": 44664,
+  "confidence": null
+ },
+ {
+  "text": " unevenly,",
+  "startMs": 45254,
+  "endMs": 45875,
+  "timestampMs": 45564,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 46155,
+  "endMs": 46235,
+  "timestampMs": 46195,
+  "confidence": null
+ },
+ {
+  "text": " airlines",
+  "startMs": 46355,
+  "endMs": 46775,
+  "timestampMs": 46565,
+  "confidence": null
+ },
+ {
+  "text": " started",
+  "startMs": 46815,
+  "endMs": 47116,
+  "timestampMs": 46966,
+  "confidence": null
+ },
+ {
+  "text": " following.",
+  "startMs": 47156,
+  "endMs": 47556,
+  "timestampMs": 47356,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Air",
+  "startMs": 48096,
+  "endMs": 48237,
+  "timestampMs": 48166,
+  "confidence": null
+ },
+ {
+  "text": " Canada's",
+  "startMs": 48277,
+  "endMs": 48719,
+  "timestampMs": 48498,
+  "confidence": null
+ },
+ {
+  "text": " brand-new",
+  "startMs": 48800,
+  "endMs": 49403,
+  "timestampMs": 49102,
+  "confidence": null
+ },
+ {
+  "text": " Boeing",
+  "startMs": 49483,
+  "endMs": 49805,
+  "timestampMs": 49644,
+  "confidence": null
+ },
+ {
+  "text": " 767s",
+  "startMs": 49885,
+  "endMs": 50870,
+  "timestampMs": 50378,
+  "confidence": null
+ },
+ {
+  "text": " were",
+  "startMs": 50910,
+  "endMs": 51051,
+  "timestampMs": 50980,
+  "confidence": null
+ },
+ {
+  "text": " its",
+  "startMs": 51091,
+  "endMs": 51192,
+  "timestampMs": 51142,
+  "confidence": null
+ },
+ {
+  "text": " first",
+  "startMs": 51373,
+  "endMs": 51654,
+  "timestampMs": 51514,
+  "confidence": null
+ },
+ {
+  "text": " metric",
+  "startMs": 51775,
+  "endMs": 52117,
+  "timestampMs": 51946,
+  "confidence": null
+ },
+ {
+  "text": " aircraft.",
+  "startMs": 52177,
+  "endMs": 52599,
+  "timestampMs": 52388,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Their",
+  "startMs": 53020,
+  "endMs": 53182,
+  "timestampMs": 53101,
+  "confidence": null
+ },
+ {
+  "text": " fuel",
+  "startMs": 53283,
+  "endMs": 53566,
+  "timestampMs": 53424,
+  "confidence": null
+ },
+ {
+  "text": " was",
+  "startMs": 53627,
+  "endMs": 53748,
+  "timestampMs": 53688,
+  "confidence": null
+ },
+ {
+  "text": " measured",
+  "startMs": 53829,
+  "endMs": 54112,
+  "timestampMs": 53970,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 54173,
+  "endMs": 54254,
+  "timestampMs": 54213,
+  "confidence": null
+ },
+ {
+  "text": " kilograms.",
+  "startMs": 54335,
+  "endMs": 54861,
+  "timestampMs": 54598,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " The",
+  "startMs": 55441,
+  "endMs": 55521,
+  "timestampMs": 55481,
+  "confidence": null
+ },
+ {
+  "text": " rest",
+  "startMs": 55562,
+  "endMs": 55763,
+  "timestampMs": 55662,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 55783,
+  "endMs": 55843,
+  "timestampMs": 55813,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 55883,
+  "endMs": 55964,
+  "timestampMs": 55924,
+  "confidence": null
+ },
+ {
+  "text": " fleet,",
+  "startMs": 56004,
+  "endMs": 56266,
+  "timestampMs": 56135,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 56587,
+  "endMs": 56708,
+  "timestampMs": 56648,
+  "confidence": null
+ },
+ {
+  "text": " most",
+  "startMs": 56808,
+  "endMs": 57010,
+  "timestampMs": 56909,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 57030,
+  "endMs": 57090,
+  "timestampMs": 57060,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 57130,
+  "endMs": 57191,
+  "timestampMs": 57160,
+  "confidence": null
+ },
+ {
+  "text": " people",
+  "startMs": 57231,
+  "endMs": 57432,
+  "timestampMs": 57332,
+  "confidence": null
+ },
+ {
+  "text": " who",
+  "startMs": 57472,
+  "endMs": 57593,
+  "timestampMs": 57532,
+  "confidence": null
+ },
+ {
+  "text": " fueled",
+  "startMs": 57673,
+  "endMs": 57995,
+  "timestampMs": 57834,
+  "confidence": null
+ },
+ {
+  "text": " it,",
+  "startMs": 58035,
+  "endMs": 58116,
+  "timestampMs": 58076,
+  "confidence": null
+ },
+ {
+  "text": " still",
+  "startMs": 58478,
+  "endMs": 58739,
+  "timestampMs": 58608,
+  "confidence": null
+ },
+ {
+  "text": " thought",
+  "startMs": 58799,
+  "endMs": 59061,
+  "timestampMs": 58930,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 59181,
+  "endMs": 59262,
+  "timestampMs": 59222,
+  "confidence": null
+ },
+ {
+  "text": " pounds.",
+  "startMs": 59362,
+  "endMs": 59825,
+  "timestampMs": 59594,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " The",
+  "startMs": 60385,
+  "endMs": 60466,
+  "timestampMs": 60426,
+  "confidence": null
+ },
+ {
+  "text": " 767",
+  "startMs": 60506,
+  "endMs": 61353,
+  "timestampMs": 60930,
+  "confidence": null
+ },
+ {
+  "text": " was",
+  "startMs": 61394,
+  "endMs": 61535,
+  "timestampMs": 61464,
+  "confidence": null
+ },
+ {
+  "text": " new",
+  "startMs": 61636,
+  "endMs": 61777,
+  "timestampMs": 61707,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 61797,
+  "endMs": 61938,
+  "timestampMs": 61868,
+  "confidence": null
+ },
+ {
+  "text": " another",
+  "startMs": 62019,
+  "endMs": 62342,
+  "timestampMs": 62180,
+  "confidence": null
+ },
+ {
+  "text": " way,",
+  "startMs": 62382,
+  "endMs": 62543,
+  "timestampMs": 62462,
+  "confidence": null
+ },
+ {
+  "text": " too.",
+  "startMs": 62624,
+  "endMs": 62846,
+  "timestampMs": 62735,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " It",
+  "startMs": 63367,
+  "endMs": 63428,
+  "timestampMs": 63397,
+  "confidence": null
+ },
+ {
+  "text": " was",
+  "startMs": 63448,
+  "endMs": 63549,
+  "timestampMs": 63498,
+  "confidence": null
+ },
+ {
+  "text": " built",
+  "startMs": 63670,
+  "endMs": 63933,
+  "timestampMs": 63802,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 63953,
+  "endMs": 64215,
+  "timestampMs": 64084,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 64236,
+  "endMs": 64256,
+  "timestampMs": 64246,
+  "confidence": null
+ },
+ {
+  "text": " two-person",
+  "startMs": 64377,
+  "endMs": 65023,
+  "timestampMs": 64700,
+  "confidence": null
+ },
+ {
+  "text": " cockpit.",
+  "startMs": 65064,
+  "endMs": 65448,
+  "timestampMs": 65256,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " On",
+  "startMs": 66028,
+  "endMs": 66108,
+  "timestampMs": 66068,
+  "confidence": null
+ },
+ {
+  "text": " older",
+  "startMs": 66229,
+  "endMs": 66450,
+  "timestampMs": 66340,
+  "confidence": null
+ },
+ {
+  "text": " jets,",
+  "startMs": 66490,
+  "endMs": 66792,
+  "timestampMs": 66641,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 67053,
+  "endMs": 67094,
+  "timestampMs": 67074,
+  "confidence": null
+ },
+ {
+  "text": " third",
+  "startMs": 67174,
+  "endMs": 67415,
+  "timestampMs": 67294,
+  "confidence": null
+ },
+ {
+  "text": " crew",
+  "startMs": 67476,
+  "endMs": 67636,
+  "timestampMs": 67556,
+  "confidence": null
+ },
+ {
+  "text": " member,",
+  "startMs": 67677,
+  "endMs": 67978,
+  "timestampMs": 67828,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 68139,
+  "endMs": 68240,
+  "timestampMs": 68190,
+  "confidence": null
+ },
+ {
+  "text": " flight",
+  "startMs": 68280,
+  "endMs": 68521,
+  "timestampMs": 68400,
+  "confidence": null
+ },
+ {
+  "text": " engineer,",
+  "startMs": 68581,
+  "endMs": 68983,
+  "timestampMs": 68782,
+  "confidence": null
+ },
+ {
+  "text": " owned",
+  "startMs": 69265,
+  "endMs": 69466,
+  "timestampMs": 69366,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 69526,
+  "endMs": 69607,
+  "timestampMs": 69566,
+  "confidence": null
+ },
+ {
+  "text": " fuel",
+  "startMs": 69647,
+  "endMs": 69888,
+  "timestampMs": 69768,
+  "confidence": null
+ },
+ {
+  "text": " figures.",
+  "startMs": 69928,
+  "endMs": 70250,
+  "timestampMs": 70089,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " On",
+  "startMs": 70730,
+  "endMs": 70770,
+  "timestampMs": 70750,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 70791,
+  "endMs": 70871,
+  "timestampMs": 70831,
+  "confidence": null
+ },
+ {
+  "text": " 767,",
+  "startMs": 70912,
+  "endMs": 71799,
+  "timestampMs": 71356,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 72041,
+  "endMs": 72122,
+  "timestampMs": 72082,
+  "confidence": null
+ },
+ {
+  "text": " computer",
+  "startMs": 72162,
+  "endMs": 72666,
+  "timestampMs": 72414,
+  "confidence": null
+ },
+ {
+  "text": " did",
+  "startMs": 72707,
+  "endMs": 72848,
+  "timestampMs": 72778,
+  "confidence": null
+ },
+ {
+  "text": " that",
+  "startMs": 72888,
+  "endMs": 73030,
+  "timestampMs": 72959,
+  "confidence": null
+ },
+ {
+  "text": " job.",
+  "startMs": 73070,
+  "endMs": 73312,
+  "timestampMs": 73191,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " And",
+  "startMs": 73752,
+  "endMs": 73812,
+  "timestampMs": 73782,
+  "confidence": null
+ },
+ {
+  "text": " when",
+  "startMs": 73832,
+  "endMs": 73933,
+  "timestampMs": 73882,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 73973,
+  "endMs": 74034,
+  "timestampMs": 74004,
+  "confidence": null
+ },
+ {
+  "text": " computer",
+  "startMs": 74054,
+  "endMs": 74436,
+  "timestampMs": 74245,
+  "confidence": null
+ },
+ {
+  "text": " couldn't,",
+  "startMs": 74496,
+  "endMs": 74858,
+  "timestampMs": 74677,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 75220,
+  "endMs": 75280,
+  "timestampMs": 75250,
+  "confidence": null
+ },
+ {
+  "text": " wasn't",
+  "startMs": 75381,
+  "endMs": 75662,
+  "timestampMs": 75522,
+  "confidence": null
+ },
+ {
+  "text": " entirely",
+  "startMs": 75703,
+  "endMs": 76185,
+  "timestampMs": 75944,
+  "confidence": null
+ },
+ {
+  "text": " clear",
+  "startMs": 76306,
+  "endMs": 76627,
+  "timestampMs": 76466,
+  "confidence": null
+ },
+ {
+  "text": " whose",
+  "startMs": 76808,
+  "endMs": 77110,
+  "timestampMs": 76959,
+  "confidence": null
+ },
+ {
+  "text": " job",
+  "startMs": 77170,
+  "endMs": 77392,
+  "timestampMs": 77281,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 77452,
+  "endMs": 77512,
+  "timestampMs": 77482,
+  "confidence": null
+ },
+ {
+  "text": " was.",
+  "startMs": 77573,
+  "endMs": 77834,
+  "timestampMs": 77703,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " So",
+  "startMs": 78554,
+  "endMs": 78735,
+  "timestampMs": 78644,
+  "confidence": null
+ },
+ {
+  "text": " we",
+  "startMs": 78935,
+  "endMs": 79036,
+  "timestampMs": 78986,
+  "confidence": null
+ },
+ {
+  "text": " have",
+  "startMs": 79076,
+  "endMs": 79176,
+  "timestampMs": 79126,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 79217,
+  "endMs": 79257,
+  "timestampMs": 79237,
+  "confidence": null
+ },
+ {
+  "text": " new",
+  "startMs": 79337,
+  "endMs": 79457,
+  "timestampMs": 79397,
+  "confidence": null
+ },
+ {
+  "text": " aircraft,",
+  "startMs": 79558,
+  "endMs": 80060,
+  "timestampMs": 79809,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 80321,
+  "endMs": 80361,
+  "timestampMs": 80341,
+  "confidence": null
+ },
+ {
+  "text": " new",
+  "startMs": 80461,
+  "endMs": 80602,
+  "timestampMs": 80532,
+  "confidence": null
+ },
+ {
+  "text": " unit,",
+  "startMs": 80742,
+  "endMs": 81003,
+  "timestampMs": 80872,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 81264,
+  "endMs": 81345,
+  "timestampMs": 81304,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 81385,
+  "endMs": 81405,
+  "timestampMs": 81395,
+  "confidence": null
+ },
+ {
+  "text": " responsibility",
+  "startMs": 81445,
+  "endMs": 82329,
+  "timestampMs": 81887,
+  "confidence": null
+ },
+ {
+  "text": " that",
+  "startMs": 82369,
+  "endMs": 82489,
+  "timestampMs": 82429,
+  "confidence": null
+ },
+ {
+  "text": " just",
+  "startMs": 82509,
+  "endMs": 82670,
+  "timestampMs": 82590,
+  "confidence": null
+ },
+ {
+  "text": " quietly",
+  "startMs": 82871,
+  "endMs": 83353,
+  "timestampMs": 83112,
+  "confidence": null
+ },
+ {
+  "text": " fell",
+  "startMs": 83473,
+  "endMs": 83734,
+  "timestampMs": 83604,
+  "confidence": null
+ },
+ {
+  "text": " between",
+  "startMs": 83794,
+  "endMs": 84136,
+  "timestampMs": 83965,
+  "confidence": null
+ },
+ {
+  "text": " two",
+  "startMs": 84196,
+  "endMs": 84377,
+  "timestampMs": 84286,
+  "confidence": null
+ },
+ {
+  "text": " chairs.",
+  "startMs": 84437,
+  "endMs": 84758,
+  "timestampMs": 84598,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " The",
+  "startMs": 85518,
+  "endMs": 85578,
+  "timestampMs": 85548,
+  "confidence": null
+ },
+ {
+  "text": " aircraft",
+  "startMs": 85659,
+  "endMs": 86082,
+  "timestampMs": 85870,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 86163,
+  "endMs": 86243,
+  "timestampMs": 86203,
+  "confidence": null
+ },
+ {
+  "text": " registered",
+  "startMs": 86324,
+  "endMs": 86747,
+  "timestampMs": 86536,
+  "confidence": null
+ },
+ {
+  "text": " C-GAUN.",
+  "startMs": 86767,
+  "endMs": 87230,
+  "timestampMs": 86998,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " It's",
+  "startMs": 88940,
+  "endMs": 89083,
+  "timestampMs": 89012,
+  "confidence": null
+ },
+ {
+  "text": " four",
+  "startMs": 89206,
+  "endMs": 89369,
+  "timestampMs": 89288,
+  "confidence": null
+ },
+ {
+  "text": " months",
+  "startMs": 89430,
+  "endMs": 89676,
+  "timestampMs": 89553,
+  "confidence": null
+ },
+ {
+  "text": " old.",
+  "startMs": 89716,
+  "endMs": 89839,
+  "timestampMs": 89778,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " It",
+  "startMs": 90441,
+  "endMs": 90481,
+  "timestampMs": 90461,
+  "confidence": null
+ },
+ {
+  "text": " has",
+  "startMs": 90522,
+  "endMs": 90662,
+  "timestampMs": 90592,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 90683,
+  "endMs": 90723,
+  "timestampMs": 90703,
+  "confidence": null
+ },
+ {
+  "text": " box",
+  "startMs": 90783,
+  "endMs": 91045,
+  "timestampMs": 90914,
+  "confidence": null
+ },
+ {
+  "text": " called",
+  "startMs": 91246,
+  "endMs": 91428,
+  "timestampMs": 91337,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 91448,
+  "endMs": 91548,
+  "timestampMs": 91498,
+  "confidence": null
+ },
+ {
+  "text": " fuel",
+  "startMs": 91689,
+  "endMs": 91931,
+  "timestampMs": 91810,
+  "confidence": null
+ },
+ {
+  "text": " quantity",
+  "startMs": 92052,
+  "endMs": 92515,
+  "timestampMs": 92284,
+  "confidence": null
+ },
+ {
+  "text": " information",
+  "startMs": 92595,
+  "endMs": 93199,
+  "timestampMs": 92897,
+  "confidence": null
+ },
+ {
+  "text": " system.",
+  "startMs": 93260,
+  "endMs": 93562,
+  "timestampMs": 93411,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " It",
+  "startMs": 94062,
+  "endMs": 94102,
+  "timestampMs": 94082,
+  "confidence": null
+ },
+ {
+  "text": " reads",
+  "startMs": 94183,
+  "endMs": 94425,
+  "timestampMs": 94304,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 94465,
+  "endMs": 94545,
+  "timestampMs": 94505,
+  "confidence": null
+ },
+ {
+  "text": " sensors",
+  "startMs": 94586,
+  "endMs": 94908,
+  "timestampMs": 94747,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 94948,
+  "endMs": 95029,
+  "timestampMs": 94988,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 95049,
+  "endMs": 95109,
+  "timestampMs": 95079,
+  "confidence": null
+ },
+ {
+  "text": " tanks",
+  "startMs": 95150,
+  "endMs": 95472,
+  "timestampMs": 95311,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 95653,
+  "endMs": 95734,
+  "timestampMs": 95694,
+  "confidence": null
+ },
+ {
+  "text": " shows",
+  "startMs": 95834,
+  "endMs": 96116,
+  "timestampMs": 95975,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 96157,
+  "endMs": 96257,
+  "timestampMs": 96207,
+  "confidence": null
+ },
+ {
+  "text": " fuel",
+  "startMs": 96318,
+  "endMs": 96580,
+  "timestampMs": 96449,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 96660,
+  "endMs": 96741,
+  "timestampMs": 96700,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 96761,
+  "endMs": 96821,
+  "timestampMs": 96791,
+  "confidence": null
+ },
+ {
+  "text": " gauges.",
+  "startMs": 96861,
+  "endMs": 97204,
+  "timestampMs": 97032,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " It",
+  "startMs": 97684,
+  "endMs": 97744,
+  "timestampMs": 97714,
+  "confidence": null
+ },
+ {
+  "text": " has",
+  "startMs": 97785,
+  "endMs": 97905,
+  "timestampMs": 97845,
+  "confidence": null
+ },
+ {
+  "text": " two",
+  "startMs": 98026,
+  "endMs": 98207,
+  "timestampMs": 98116,
+  "confidence": null
+ },
+ {
+  "text": " channels,",
+  "startMs": 98268,
+  "endMs": 98650,
+  "timestampMs": 98459,
+  "confidence": null
+ },
+ {
+  "text": " so",
+  "startMs": 98892,
+  "endMs": 99073,
+  "timestampMs": 98982,
+  "confidence": null
+ },
+ {
+  "text": " if",
+  "startMs": 99174,
+  "endMs": 99234,
+  "timestampMs": 99204,
+  "confidence": null
+ },
+ {
+  "text": " one",
+  "startMs": 99395,
+  "endMs": 99516,
+  "timestampMs": 99456,
+  "confidence": null
+ },
+ {
+  "text": " fails,",
+  "startMs": 99576,
+  "endMs": 99898,
+  "timestampMs": 99737,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 100120,
+  "endMs": 100220,
+  "timestampMs": 100170,
+  "confidence": null
+ },
+ {
+  "text": " other",
+  "startMs": 100321,
+  "endMs": 100522,
+  "timestampMs": 100422,
+  "confidence": null
+ },
+ {
+  "text": " carries",
+  "startMs": 100583,
+  "endMs": 100885,
+  "timestampMs": 100734,
+  "confidence": null
+ },
+ {
+  "text": " on.",
+  "startMs": 101025,
+  "endMs": 101106,
+  "timestampMs": 101066,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Except",
+  "startMs": 101678,
+  "endMs": 101998,
+  "timestampMs": 101838,
+  "confidence": null
+ },
+ {
+  "text": " one",
+  "startMs": 102279,
+  "endMs": 102359,
+  "timestampMs": 102319,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 102399,
+  "endMs": 102459,
+  "timestampMs": 102429,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 102499,
+  "endMs": 102579,
+  "timestampMs": 102539,
+  "confidence": null
+ },
+ {
+  "text": " channels",
+  "startMs": 102619,
+  "endMs": 102960,
+  "timestampMs": 102790,
+  "confidence": null
+ },
+ {
+  "text": " had",
+  "startMs": 103020,
+  "endMs": 103160,
+  "timestampMs": 103090,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 103200,
+  "endMs": 103220,
+  "timestampMs": 103210,
+  "confidence": null
+ },
+ {
+  "text": " bad",
+  "startMs": 103340,
+  "endMs": 103601,
+  "timestampMs": 103470,
+  "confidence": null
+ },
+ {
+  "text": " solder",
+  "startMs": 103701,
+  "endMs": 104041,
+  "timestampMs": 103871,
+  "confidence": null
+ },
+ {
+  "text": " joint.",
+  "startMs": 104061,
+  "endMs": 104342,
+  "timestampMs": 104202,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " And",
+  "startMs": 104642,
+  "endMs": 104722,
+  "timestampMs": 104682,
+  "confidence": null
+ },
+ {
+  "text": " instead",
+  "startMs": 104762,
+  "endMs": 105043,
+  "timestampMs": 104902,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 105063,
+  "endMs": 105123,
+  "timestampMs": 105093,
+  "confidence": null
+ },
+ {
+  "text": " failing",
+  "startMs": 105183,
+  "endMs": 105483,
+  "timestampMs": 105333,
+  "confidence": null
+ },
+ {
+  "text": " cleanly,",
+  "startMs": 105564,
+  "endMs": 106004,
+  "timestampMs": 105784,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 106265,
+  "endMs": 106345,
+  "timestampMs": 106305,
+  "confidence": null
+ },
+ {
+  "text": " confused",
+  "startMs": 106385,
+  "endMs": 107046,
+  "timestampMs": 106716,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 107086,
+  "endMs": 107186,
+  "timestampMs": 107136,
+  "confidence": null
+ },
+ {
+  "text": " whole",
+  "startMs": 107286,
+  "endMs": 107526,
+  "timestampMs": 107406,
+  "confidence": null
+ },
+ {
+  "text": " system.",
+  "startMs": 107627,
+  "endMs": 107947,
+  "timestampMs": 107787,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " The",
+  "startMs": 108468,
+  "endMs": 108549,
+  "timestampMs": 108508,
+  "confidence": null
+ },
+ {
+  "text": " fuel",
+  "startMs": 108630,
+  "endMs": 108894,
+  "timestampMs": 108762,
+  "confidence": null
+ },
+ {
+  "text": " gauges",
+  "startMs": 108915,
+  "endMs": 109280,
+  "timestampMs": 109098,
+  "confidence": null
+ },
+ {
+  "text": " went",
+  "startMs": 109382,
+  "endMs": 109544,
+  "timestampMs": 109463,
+  "confidence": null
+ },
+ {
+  "text": " blank.",
+  "startMs": 109645,
+  "endMs": 109869,
+  "timestampMs": 109757,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " The",
+  "startMs": 110551,
+  "endMs": 110633,
+  "timestampMs": 110592,
+  "confidence": null
+ },
+ {
+  "text": " rulebook",
+  "startMs": 110673,
+  "endMs": 111082,
+  "timestampMs": 110878,
+  "confidence": null
+ },
+ {
+  "text": " was",
+  "startMs": 111143,
+  "endMs": 111265,
+  "timestampMs": 111204,
+  "confidence": null
+ },
+ {
+  "text": " clear.",
+  "startMs": 111367,
+  "endMs": 111633,
+  "timestampMs": 111500,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " With",
+  "startMs": 112053,
+  "endMs": 112153,
+  "timestampMs": 112103,
+  "confidence": null
+ },
+ {
+  "text": " no",
+  "startMs": 112293,
+  "endMs": 112454,
+  "timestampMs": 112374,
+  "confidence": null
+ },
+ {
+  "text": " working",
+  "startMs": 112514,
+  "endMs": 112814,
+  "timestampMs": 112664,
+  "confidence": null
+ },
+ {
+  "text": " fuel",
+  "startMs": 112874,
+  "endMs": 113095,
+  "timestampMs": 112984,
+  "confidence": null
+ },
+ {
+  "text": " gauges,",
+  "startMs": 113115,
+  "endMs": 113475,
+  "timestampMs": 113295,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 113676,
+  "endMs": 113776,
+  "timestampMs": 113726,
+  "confidence": null
+ },
+ {
+  "text": " aircraft",
+  "startMs": 113856,
+  "endMs": 114297,
+  "timestampMs": 114076,
+  "confidence": null
+ },
+ {
+  "text": " could",
+  "startMs": 114357,
+  "endMs": 114537,
+  "timestampMs": 114447,
+  "confidence": null
+ },
+ {
+  "text": " not",
+  "startMs": 114637,
+  "endMs": 114838,
+  "timestampMs": 114738,
+  "confidence": null
+ },
+ {
+  "text": " be",
+  "startMs": 114898,
+  "endMs": 114978,
+  "timestampMs": 114938,
+  "confidence": null
+ },
+ {
+  "text": " dispatched.",
+  "startMs": 115038,
+  "endMs": 115559,
+  "timestampMs": 115298,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Then",
+  "startMs": 116160,
+  "endMs": 116343,
+  "timestampMs": 116252,
+  "confidence": null
+ },
+ {
+  "text": " came",
+  "startMs": 116546,
+  "endMs": 116749,
+  "timestampMs": 116648,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 116769,
+  "endMs": 116850,
+  "timestampMs": 116810,
+  "confidence": null
+ },
+ {
+  "text": " handover",
+  "startMs": 116891,
+  "endMs": 117337,
+  "timestampMs": 117114,
+  "confidence": null
+ },
+ {
+  "text": " chain.",
+  "startMs": 117378,
+  "endMs": 117642,
+  "timestampMs": 117510,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " In",
+  "startMs": 118142,
+  "endMs": 118223,
+  "timestampMs": 118182,
+  "confidence": null
+ },
+ {
+  "text": " Edmonton,",
+  "startMs": 118344,
+  "endMs": 118788,
+  "timestampMs": 118566,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 119050,
+  "endMs": 119070,
+  "timestampMs": 119060,
+  "confidence": null
+ },
+ {
+  "text": " technician",
+  "startMs": 119131,
+  "endMs": 119615,
+  "timestampMs": 119373,
+  "confidence": null
+ },
+ {
+  "text": " found",
+  "startMs": 119675,
+  "endMs": 119937,
+  "timestampMs": 119806,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 119998,
+  "endMs": 120058,
+  "timestampMs": 120028,
+  "confidence": null
+ },
+ {
+  "text": " workaround:",
+  "startMs": 120099,
+  "endMs": 120583,
+  "timestampMs": 120341,
+  "confidence": null
+ },
+ {
+  "text": " switch",
+  "startMs": 121063,
+  "endMs": 121305,
+  "timestampMs": 121184,
+  "confidence": null
+ },
+ {
+  "text": " off",
+  "startMs": 121365,
+  "endMs": 121506,
+  "timestampMs": 121435,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 121527,
+  "endMs": 121607,
+  "timestampMs": 121567,
+  "confidence": null
+ },
+ {
+  "text": " bad",
+  "startMs": 121647,
+  "endMs": 121869,
+  "timestampMs": 121758,
+  "confidence": null
+ },
+ {
+  "text": " channel",
+  "startMs": 121909,
+  "endMs": 122212,
+  "timestampMs": 122060,
+  "confidence": null
+ },
+ {
+  "text": " with",
+  "startMs": 122232,
+  "endMs": 122353,
+  "timestampMs": 122292,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 122373,
+  "endMs": 122413,
+  "timestampMs": 122393,
+  "confidence": null
+ },
+ {
+  "text": " circuit",
+  "startMs": 122474,
+  "endMs": 122756,
+  "timestampMs": 122615,
+  "confidence": null
+ },
+ {
+  "text": " breaker,",
+  "startMs": 122796,
+  "endMs": 123098,
+  "timestampMs": 122947,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 123320,
+  "endMs": 123421,
+  "timestampMs": 123370,
+  "confidence": null
+ },
+ {
+  "text": " tag",
+  "startMs": 123461,
+  "endMs": 123703,
+  "timestampMs": 123582,
+  "confidence": null
+ },
+ {
+  "text": " it.",
+  "startMs": 123743,
+  "endMs": 123804,
+  "timestampMs": 123774,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " The",
+  "startMs": 124325,
+  "endMs": 124385,
+  "timestampMs": 124355,
+  "confidence": null
+ },
+ {
+  "text": " gauges",
+  "startMs": 124426,
+  "endMs": 124728,
+  "timestampMs": 124577,
+  "confidence": null
+ },
+ {
+  "text": " came",
+  "startMs": 124768,
+  "endMs": 124949,
+  "timestampMs": 124858,
+  "confidence": null
+ },
+ {
+  "text": " back,",
+  "startMs": 124990,
+  "endMs": 125211,
+  "timestampMs": 125100,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 125453,
+  "endMs": 125554,
+  "timestampMs": 125504,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 125574,
+  "endMs": 125614,
+  "timestampMs": 125594,
+  "confidence": null
+ },
+ {
+  "text": " crew",
+  "startMs": 125695,
+  "endMs": 125956,
+  "timestampMs": 125826,
+  "confidence": null
+ },
+ {
+  "text": " flew",
+  "startMs": 126117,
+  "endMs": 126319,
+  "timestampMs": 126218,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 126359,
+  "endMs": 126440,
+  "timestampMs": 126399,
+  "confidence": null
+ },
+ {
+  "text": " jet",
+  "startMs": 126480,
+  "endMs": 126681,
+  "timestampMs": 126580,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 126722,
+  "endMs": 126802,
+  "timestampMs": 126762,
+  "confidence": null
+ },
+ {
+  "text": " Montreal.",
+  "startMs": 126843,
+  "endMs": 127326,
+  "timestampMs": 127084,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " In",
+  "startMs": 127946,
+  "endMs": 128006,
+  "timestampMs": 127976,
+  "confidence": null
+ },
+ {
+  "text": " Montreal,",
+  "startMs": 128047,
+  "endMs": 128629,
+  "timestampMs": 128338,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 128911,
+  "endMs": 128951,
+  "timestampMs": 128931,
+  "confidence": null
+ },
+ {
+  "text": " different",
+  "startMs": 129032,
+  "endMs": 129353,
+  "timestampMs": 129192,
+  "confidence": null
+ },
+ {
+  "text": " technician,",
+  "startMs": 129373,
+  "endMs": 129876,
+  "timestampMs": 129625,
+  "confidence": null
+ },
+ {
+  "text": " testing",
+  "startMs": 130017,
+  "endMs": 130338,
+  "timestampMs": 130178,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 130378,
+  "endMs": 130459,
+  "timestampMs": 130418,
+  "confidence": null
+ },
+ {
+  "text": " system,",
+  "startMs": 130499,
+  "endMs": 130861,
+  "timestampMs": 130680,
+  "confidence": null
+ },
+ {
+  "text": " reset",
+  "startMs": 131162,
+  "endMs": 131665,
+  "timestampMs": 131414,
+  "confidence": null
+ },
+ {
+  "text": " that",
+  "startMs": 131705,
+  "endMs": 131866,
+  "timestampMs": 131786,
+  "confidence": null
+ },
+ {
+  "text": " breaker.",
+  "startMs": 131926,
+  "endMs": 132248,
+  "timestampMs": 132087,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " The",
+  "startMs": 132788,
+  "endMs": 132869,
+  "timestampMs": 132829,
+  "confidence": null
+ },
+ {
+  "text": " gauges",
+  "startMs": 132930,
+  "endMs": 133274,
+  "timestampMs": 133102,
+  "confidence": null
+ },
+ {
+  "text": " went",
+  "startMs": 133315,
+  "endMs": 133497,
+  "timestampMs": 133406,
+  "confidence": null
+ },
+ {
+  "text": " blank",
+  "startMs": 133558,
+  "endMs": 133842,
+  "timestampMs": 133700,
+  "confidence": null
+ },
+ {
+  "text": " again.",
+  "startMs": 134004,
+  "endMs": 134328,
+  "timestampMs": 134166,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " He",
+  "startMs": 134889,
+  "endMs": 134950,
+  "timestampMs": 134920,
+  "confidence": null
+ },
+ {
+  "text": " was",
+  "startMs": 134970,
+  "endMs": 135071,
+  "timestampMs": 135020,
+  "confidence": null
+ },
+ {
+  "text": " called",
+  "startMs": 135131,
+  "endMs": 135394,
+  "timestampMs": 135262,
+  "confidence": null
+ },
+ {
+  "text": " away",
+  "startMs": 135434,
+  "endMs": 135676,
+  "timestampMs": 135555,
+  "confidence": null
+ },
+ {
+  "text": " before",
+  "startMs": 135757,
+  "endMs": 136080,
+  "timestampMs": 135918,
+  "confidence": null
+ },
+ {
+  "text": " he",
+  "startMs": 136141,
+  "endMs": 136222,
+  "timestampMs": 136182,
+  "confidence": null
+ },
+ {
+  "text": " switched",
+  "startMs": 136282,
+  "endMs": 136545,
+  "timestampMs": 136414,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 136585,
+  "endMs": 136625,
+  "timestampMs": 136605,
+  "confidence": null
+ },
+ {
+  "text": " back",
+  "startMs": 136666,
+  "endMs": 136868,
+  "timestampMs": 136767,
+  "confidence": null
+ },
+ {
+  "text": " off.",
+  "startMs": 136989,
+  "endMs": 137090,
+  "timestampMs": 137040,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Captain",
+  "startMs": 137710,
+  "endMs": 138052,
+  "timestampMs": 137881,
+  "confidence": null
+ },
+ {
+  "text": " Bob",
+  "startMs": 138113,
+  "endMs": 138354,
+  "timestampMs": 138234,
+  "confidence": null
+ },
+ {
+  "text": " Pearson",
+  "startMs": 138394,
+  "endMs": 138797,
+  "timestampMs": 138596,
+  "confidence": null
+ },
+ {
+  "text": " arrives",
+  "startMs": 138857,
+  "endMs": 139199,
+  "timestampMs": 139028,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 139240,
+  "endMs": 139340,
+  "timestampMs": 139290,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 139360,
+  "endMs": 139441,
+  "timestampMs": 139401,
+  "confidence": null
+ },
+ {
+  "text": " next",
+  "startMs": 139481,
+  "endMs": 139662,
+  "timestampMs": 139572,
+  "confidence": null
+ },
+ {
+  "text": " flight",
+  "startMs": 139723,
+  "endMs": 139964,
+  "timestampMs": 139844,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 140145,
+  "endMs": 140226,
+  "timestampMs": 140186,
+  "confidence": null
+ },
+ {
+  "text": " sees",
+  "startMs": 140347,
+  "endMs": 140628,
+  "timestampMs": 140488,
+  "confidence": null
+ },
+ {
+  "text": " blank",
+  "startMs": 140749,
+  "endMs": 141031,
+  "timestampMs": 140890,
+  "confidence": null
+ },
+ {
+  "text": " gauges.",
+  "startMs": 141132,
+  "endMs": 141514,
+  "timestampMs": 141323,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Earlier,",
+  "startMs": 142095,
+  "endMs": 142435,
+  "timestampMs": 142265,
+  "confidence": null
+ },
+ {
+  "text": " he'd",
+  "startMs": 142596,
+  "endMs": 142736,
+  "timestampMs": 142666,
+  "confidence": null
+ },
+ {
+  "text": " talked",
+  "startMs": 142796,
+  "endMs": 143036,
+  "timestampMs": 142916,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 143056,
+  "endMs": 143116,
+  "timestampMs": 143086,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 143156,
+  "endMs": 143236,
+  "timestampMs": 143196,
+  "confidence": null
+ },
+ {
+  "text": " previous",
+  "startMs": 143276,
+  "endMs": 143637,
+  "timestampMs": 143456,
+  "confidence": null
+ },
+ {
+  "text": " captain",
+  "startMs": 143677,
+  "endMs": 144017,
+  "timestampMs": 143847,
+  "confidence": null
+ },
+ {
+  "text": " about",
+  "startMs": 144057,
+  "endMs": 144197,
+  "timestampMs": 144127,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 144237,
+  "endMs": 144278,
+  "timestampMs": 144258,
+  "confidence": null
+ },
+ {
+  "text": " fuel",
+  "startMs": 144338,
+  "endMs": 144578,
+  "timestampMs": 144458,
+  "confidence": null
+ },
+ {
+  "text": " gauge",
+  "startMs": 144598,
+  "endMs": 144818,
+  "timestampMs": 144708,
+  "confidence": null
+ },
+ {
+  "text": " problem,",
+  "startMs": 144858,
+  "endMs": 145199,
+  "timestampMs": 145028,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 145439,
+  "endMs": 145519,
+  "timestampMs": 145479,
+  "confidence": null
+ },
+ {
+  "text": " he",
+  "startMs": 145559,
+  "endMs": 145679,
+  "timestampMs": 145619,
+  "confidence": null
+ },
+ {
+  "text": " walked",
+  "startMs": 145699,
+  "endMs": 145959,
+  "timestampMs": 145829,
+  "confidence": null
+ },
+ {
+  "text": " away",
+  "startMs": 146000,
+  "endMs": 146220,
+  "timestampMs": 146110,
+  "confidence": null
+ },
+ {
+  "text": " believing",
+  "startMs": 146300,
+  "endMs": 146680,
+  "timestampMs": 146490,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 146720,
+  "endMs": 146820,
+  "timestampMs": 146770,
+  "confidence": null
+ },
+ {
+  "text": " jet",
+  "startMs": 146860,
+  "endMs": 147081,
+  "timestampMs": 146971,
+  "confidence": null
+ },
+ {
+  "text": " had",
+  "startMs": 147121,
+  "endMs": 147241,
+  "timestampMs": 147181,
+  "confidence": null
+ },
+ {
+  "text": " flown",
+  "startMs": 147321,
+  "endMs": 147581,
+  "timestampMs": 147451,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 147661,
+  "endMs": 147742,
+  "timestampMs": 147702,
+  "confidence": null
+ },
+ {
+  "text": " like",
+  "startMs": 147802,
+  "endMs": 147962,
+  "timestampMs": 147882,
+  "confidence": null
+ },
+ {
+  "text": " that.",
+  "startMs": 148002,
+  "endMs": 148162,
+  "timestampMs": 148082,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " So,",
+  "startMs": 148642,
+  "endMs": 148825,
+  "timestampMs": 148734,
+  "confidence": null
+ },
+ {
+  "text": " he",
+  "startMs": 149007,
+  "endMs": 149108,
+  "timestampMs": 149058,
+  "confidence": null
+ },
+ {
+  "text": " reasoned,",
+  "startMs": 149169,
+  "endMs": 149494,
+  "timestampMs": 149332,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 149757,
+  "endMs": 149818,
+  "timestampMs": 149788,
+  "confidence": null
+ },
+ {
+  "text": " was",
+  "startMs": 149838,
+  "endMs": 149940,
+  "timestampMs": 149889,
+  "confidence": null
+ },
+ {
+  "text": " fine.",
+  "startMs": 150001,
+  "endMs": 150224,
+  "timestampMs": 150112,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Two",
+  "startMs": 150805,
+  "endMs": 150945,
+  "timestampMs": 150875,
+  "confidence": null
+ },
+ {
+  "text": " professionals",
+  "startMs": 151005,
+  "endMs": 151586,
+  "timestampMs": 151296,
+  "confidence": null
+ },
+ {
+  "text": " had",
+  "startMs": 151646,
+  "endMs": 151786,
+  "timestampMs": 151716,
+  "confidence": null
+ },
+ {
+  "text": " one",
+  "startMs": 151986,
+  "endMs": 152106,
+  "timestampMs": 152046,
+  "confidence": null
+ },
+ {
+  "text": " conversation",
+  "startMs": 152167,
+  "endMs": 152827,
+  "timestampMs": 152497,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 153068,
+  "endMs": 153168,
+  "timestampMs": 153118,
+  "confidence": null
+ },
+ {
+  "text": " left",
+  "startMs": 153228,
+  "endMs": 153448,
+  "timestampMs": 153338,
+  "confidence": null
+ },
+ {
+  "text": " with",
+  "startMs": 153508,
+  "endMs": 153628,
+  "timestampMs": 153568,
+  "confidence": null
+ },
+ {
+  "text": " two",
+  "startMs": 153808,
+  "endMs": 154029,
+  "timestampMs": 153918,
+  "confidence": null
+ },
+ {
+  "text": " different",
+  "startMs": 154169,
+  "endMs": 154489,
+  "timestampMs": 154329,
+  "confidence": null
+ },
+ {
+  "text": " understandings.",
+  "startMs": 154549,
+  "endMs": 155230,
+  "timestampMs": 154890,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Nobody",
+  "startMs": 155570,
+  "endMs": 155878,
+  "timestampMs": 155724,
+  "confidence": null
+ },
+ {
+  "text": " lied.",
+  "startMs": 155960,
+  "endMs": 156309,
+  "timestampMs": 156134,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Nobody",
+  "startMs": 156832,
+  "endMs": 157202,
+  "timestampMs": 157017,
+  "confidence": null
+ },
+ {
+  "text": " checked.",
+  "startMs": 157223,
+  "endMs": 157490,
+  "timestampMs": 157356,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Fine,",
+  "startMs": 158635,
+  "endMs": 158857,
+  "timestampMs": 158746,
+  "confidence": null
+ },
+ {
+  "text": " then.",
+  "startMs": 158897,
+  "endMs": 159079,
+  "timestampMs": 158988,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " No",
+  "startMs": 159503,
+  "endMs": 159644,
+  "timestampMs": 159574,
+  "confidence": null
+ },
+ {
+  "text": " gauges.",
+  "startMs": 159685,
+  "endMs": 160048,
+  "timestampMs": 159866,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " You",
+  "startMs": 160391,
+  "endMs": 160532,
+  "timestampMs": 160462,
+  "confidence": null
+ },
+ {
+  "text": " do",
+  "startMs": 160553,
+  "endMs": 160654,
+  "timestampMs": 160604,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 160694,
+  "endMs": 160755,
+  "timestampMs": 160724,
+  "confidence": null
+ },
+ {
+  "text": " by",
+  "startMs": 160795,
+  "endMs": 160916,
+  "timestampMs": 160856,
+  "confidence": null
+ },
+ {
+  "text": " hand.",
+  "startMs": 160977,
+  "endMs": 161239,
+  "timestampMs": 161108,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Ground",
+  "startMs": 161860,
+  "endMs": 162080,
+  "timestampMs": 161970,
+  "confidence": null
+ },
+ {
+  "text": " crew",
+  "startMs": 162120,
+  "endMs": 162301,
+  "timestampMs": 162210,
+  "confidence": null
+ },
+ {
+  "text": " climb",
+  "startMs": 162361,
+  "endMs": 162641,
+  "timestampMs": 162501,
+  "confidence": null
+ },
+ {
+  "text": " under",
+  "startMs": 162761,
+  "endMs": 162942,
+  "timestampMs": 162852,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 162982,
+  "endMs": 163082,
+  "timestampMs": 163032,
+  "confidence": null
+ },
+ {
+  "text": " wings",
+  "startMs": 163102,
+  "endMs": 163382,
+  "timestampMs": 163242,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 163503,
+  "endMs": 163603,
+  "timestampMs": 163553,
+  "confidence": null
+ },
+ {
+  "text": " measure",
+  "startMs": 163683,
+  "endMs": 163943,
+  "timestampMs": 163813,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 163963,
+  "endMs": 164063,
+  "timestampMs": 164013,
+  "confidence": null
+ },
+ {
+  "text": " fuel",
+  "startMs": 164103,
+  "endMs": 164324,
+  "timestampMs": 164214,
+  "confidence": null
+ },
+ {
+  "text": " with",
+  "startMs": 164364,
+  "endMs": 164504,
+  "timestampMs": 164434,
+  "confidence": null
+ },
+ {
+  "text": " drip",
+  "startMs": 164584,
+  "endMs": 164825,
+  "timestampMs": 164704,
+  "confidence": null
+ },
+ {
+  "text": " sticks,",
+  "startMs": 164845,
+  "endMs": 165125,
+  "timestampMs": 164985,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 165486,
+  "endMs": 165526,
+  "timestampMs": 165506,
+  "confidence": null
+ },
+ {
+  "text": " bit",
+  "startMs": 165546,
+  "endMs": 165686,
+  "timestampMs": 165616,
+  "confidence": null
+ },
+ {
+  "text": " like",
+  "startMs": 165706,
+  "endMs": 165866,
+  "timestampMs": 165786,
+  "confidence": null
+ },
+ {
+  "text": " checking",
+  "startMs": 165926,
+  "endMs": 166207,
+  "timestampMs": 166066,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 166227,
+  "endMs": 166327,
+  "timestampMs": 166277,
+  "confidence": null
+ },
+ {
+  "text": " oil",
+  "startMs": 166427,
+  "endMs": 166567,
+  "timestampMs": 166497,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 166607,
+  "endMs": 166667,
+  "timestampMs": 166637,
+  "confidence": null
+ },
+ {
+  "text": " your",
+  "startMs": 166687,
+  "endMs": 166808,
+  "timestampMs": 166748,
+  "confidence": null
+ },
+ {
+  "text": " car.",
+  "startMs": 166848,
+  "endMs": 167028,
+  "timestampMs": 166938,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " The",
+  "startMs": 167589,
+  "endMs": 167670,
+  "timestampMs": 167630,
+  "confidence": null
+ },
+ {
+  "text": " readings",
+  "startMs": 167751,
+  "endMs": 168096,
+  "timestampMs": 167924,
+  "confidence": null
+ },
+ {
+  "text": " are",
+  "startMs": 168197,
+  "endMs": 168278,
+  "timestampMs": 168238,
+  "confidence": null
+ },
+ {
+  "text": " converted",
+  "startMs": 168319,
+  "endMs": 168684,
+  "timestampMs": 168502,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 168744,
+  "endMs": 168825,
+  "timestampMs": 168784,
+  "confidence": null
+ },
+ {
+  "text": " liters.",
+  "startMs": 168886,
+  "endMs": 169129,
+  "timestampMs": 169008,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " The",
+  "startMs": 169872,
+  "endMs": 169935,
+  "timestampMs": 169904,
+  "confidence": null
+ },
+ {
+  "text": " answer:",
+  "startMs": 170020,
+  "endMs": 170273,
+  "timestampMs": 170146,
+  "confidence": null
+ },
+ {
+  "text": " seven",
+  "startMs": 170821,
+  "endMs": 171082,
+  "timestampMs": 170952,
+  "confidence": null
+ },
+ {
+  "text": " thousand",
+  "startMs": 171123,
+  "endMs": 171505,
+  "timestampMs": 171314,
+  "confidence": null
+ },
+ {
+  "text": " six",
+  "startMs": 171525,
+  "endMs": 171867,
+  "timestampMs": 171696,
+  "confidence": null
+ },
+ {
+  "text": " hundred",
+  "startMs": 171908,
+  "endMs": 172310,
+  "timestampMs": 172109,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 172431,
+  "endMs": 172663,
+  "timestampMs": 172547,
+  "confidence": null
+ },
+ {
+  "text": " eighty-two",
+  "startMs": 172663,
+  "endMs": 172894,
+  "timestampMs": 172778,
+  "confidence": null
+ },
+ {
+  "text": " liters",
+  "startMs": 172954,
+  "endMs": 173256,
+  "timestampMs": 173105,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 173296,
+  "endMs": 173357,
+  "timestampMs": 173326,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 173377,
+  "endMs": 173457,
+  "timestampMs": 173417,
+  "confidence": null
+ },
+ {
+  "text": " tanks.",
+  "startMs": 173477,
+  "endMs": 173779,
+  "timestampMs": 173628,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " The",
+  "startMs": 174359,
+  "endMs": 174439,
+  "timestampMs": 174399,
+  "confidence": null
+ },
+ {
+  "text": " flight",
+  "startMs": 174479,
+  "endMs": 174699,
+  "timestampMs": 174589,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 174719,
+  "endMs": 174800,
+  "timestampMs": 174760,
+  "confidence": null
+ },
+ {
+  "text": " Edmonton",
+  "startMs": 174900,
+  "endMs": 175320,
+  "timestampMs": 175110,
+  "confidence": null
+ },
+ {
+  "text": " needs",
+  "startMs": 175380,
+  "endMs": 175581,
+  "timestampMs": 175480,
+  "confidence": null
+ },
+ {
+  "text": " twenty-two",
+  "startMs": 175721,
+  "endMs": 176201,
+  "timestampMs": 175961,
+  "confidence": null
+ },
+ {
+  "text": " thousand",
+  "startMs": 176241,
+  "endMs": 176642,
+  "timestampMs": 176442,
+  "confidence": null
+ },
+ {
+  "text": " three",
+  "startMs": 176762,
+  "endMs": 177002,
+  "timestampMs": 176882,
+  "confidence": null
+ },
+ {
+  "text": " hundred",
+  "startMs": 177082,
+  "endMs": 177343,
+  "timestampMs": 177212,
+  "confidence": null
+ },
+ {
+  "text": " kilograms",
+  "startMs": 177383,
+  "endMs": 177863,
+  "timestampMs": 177623,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 177904,
+  "endMs": 177964,
+  "timestampMs": 177934,
+  "confidence": null
+ },
+ {
+  "text": " fuel.",
+  "startMs": 178044,
+  "endMs": 178264,
+  "timestampMs": 178154,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " So",
+  "startMs": 178825,
+  "endMs": 178926,
+  "timestampMs": 178876,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 178966,
+  "endMs": 179047,
+  "timestampMs": 179007,
+  "confidence": null
+ },
+ {
+  "text": " crew",
+  "startMs": 179107,
+  "endMs": 179409,
+  "timestampMs": 179258,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 179449,
+  "endMs": 179550,
+  "timestampMs": 179500,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 179570,
+  "endMs": 179631,
+  "timestampMs": 179600,
+  "confidence": null
+ },
+ {
+  "text": " fuelers",
+  "startMs": 179711,
+  "endMs": 180175,
+  "timestampMs": 179943,
+  "confidence": null
+ },
+ {
+  "text": " need",
+  "startMs": 180255,
+  "endMs": 180437,
+  "timestampMs": 180346,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 180457,
+  "endMs": 180517,
+  "timestampMs": 180487,
+  "confidence": null
+ },
+ {
+  "text": " turn",
+  "startMs": 180578,
+  "endMs": 180799,
+  "timestampMs": 180688,
+  "confidence": null
+ },
+ {
+  "text": " liters",
+  "startMs": 180900,
+  "endMs": 181242,
+  "timestampMs": 181071,
+  "confidence": null
+ },
+ {
+  "text": " into",
+  "startMs": 181404,
+  "endMs": 181565,
+  "timestampMs": 181484,
+  "confidence": null
+ },
+ {
+  "text": " kilograms.",
+  "startMs": 181645,
+  "endMs": 182149,
+  "timestampMs": 181897,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " To",
+  "startMs": 182710,
+  "endMs": 182771,
+  "timestampMs": 182740,
+  "confidence": null
+ },
+ {
+  "text": " do",
+  "startMs": 182831,
+  "endMs": 182973,
+  "timestampMs": 182902,
+  "confidence": null
+ },
+ {
+  "text": " that,",
+  "startMs": 183013,
+  "endMs": 183195,
+  "timestampMs": 183104,
+  "confidence": null
+ },
+ {
+  "text": " you",
+  "startMs": 183438,
+  "endMs": 183559,
+  "timestampMs": 183498,
+  "confidence": null
+ },
+ {
+  "text": " need",
+  "startMs": 183579,
+  "endMs": 183761,
+  "timestampMs": 183670,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 183782,
+  "endMs": 183863,
+  "timestampMs": 183822,
+  "confidence": null
+ },
+ {
+  "text": " fuel's",
+  "startMs": 183923,
+  "endMs": 184206,
+  "timestampMs": 184064,
+  "confidence": null
+ },
+ {
+  "text": " density.",
+  "startMs": 184307,
+  "endMs": 184712,
+  "timestampMs": 184510,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " A",
+  "startMs": 185313,
+  "endMs": 185353,
+  "timestampMs": 185333,
+  "confidence": null
+ },
+ {
+  "text": " liter",
+  "startMs": 185414,
+  "endMs": 185676,
+  "timestampMs": 185545,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 185696,
+  "endMs": 185797,
+  "timestampMs": 185746,
+  "confidence": null
+ },
+ {
+  "text": " jet",
+  "startMs": 185817,
+  "endMs": 186019,
+  "timestampMs": 185918,
+  "confidence": null
+ },
+ {
+  "text": " fuel",
+  "startMs": 186080,
+  "endMs": 186342,
+  "timestampMs": 186211,
+  "confidence": null
+ },
+ {
+  "text": " weighs",
+  "startMs": 186402,
+  "endMs": 186604,
+  "timestampMs": 186503,
+  "confidence": null
+ },
+ {
+  "text": " about",
+  "startMs": 186645,
+  "endMs": 186866,
+  "timestampMs": 186756,
+  "confidence": null
+ },
+ {
+  "text": " point",
+  "startMs": 186988,
+  "endMs": 187209,
+  "timestampMs": 187098,
+  "confidence": null
+ },
+ {
+  "text": " eight",
+  "startMs": 187331,
+  "endMs": 187472,
+  "timestampMs": 187402,
+  "confidence": null
+ },
+ {
+  "text": " kilograms.",
+  "startMs": 187552,
+  "endMs": 187996,
+  "timestampMs": 187774,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " That's",
+  "startMs": 188517,
+  "endMs": 188742,
+  "timestampMs": 188630,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 188803,
+  "endMs": 188885,
+  "timestampMs": 188844,
+  "confidence": null
+ },
+ {
+  "text": " number",
+  "startMs": 188925,
+  "endMs": 189109,
+  "timestampMs": 189017,
+  "confidence": null
+ },
+ {
+  "text": " they",
+  "startMs": 189130,
+  "endMs": 189252,
+  "timestampMs": 189191,
+  "confidence": null
+ },
+ {
+  "text": " needed.",
+  "startMs": 189293,
+  "endMs": 189477,
+  "timestampMs": 189385,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " The",
+  "startMs": 190059,
+  "endMs": 190140,
+  "timestampMs": 190099,
+  "confidence": null
+ },
+ {
+  "text": " number",
+  "startMs": 190160,
+  "endMs": 190362,
+  "timestampMs": 190261,
+  "confidence": null
+ },
+ {
+  "text": " they",
+  "startMs": 190382,
+  "endMs": 190524,
+  "timestampMs": 190453,
+  "confidence": null
+ },
+ {
+  "text": " used",
+  "startMs": 190706,
+  "endMs": 190928,
+  "timestampMs": 190817,
+  "confidence": null
+ },
+ {
+  "text": " was",
+  "startMs": 191029,
+  "endMs": 191171,
+  "timestampMs": 191100,
+  "confidence": null
+ },
+ {
+  "text": " one",
+  "startMs": 191353,
+  "endMs": 191474,
+  "timestampMs": 191414,
+  "confidence": null
+ },
+ {
+  "text": " point",
+  "startMs": 191555,
+  "endMs": 191737,
+  "timestampMs": 191646,
+  "confidence": null
+ },
+ {
+  "text": " seven",
+  "startMs": 191757,
+  "endMs": 191858,
+  "timestampMs": 191808,
+  "confidence": null
+ },
+ {
+  "text": " seven.",
+  "startMs": 191879,
+  "endMs": 192101,
+  "timestampMs": 191990,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " That's",
+  "startMs": 192841,
+  "endMs": 193007,
+  "timestampMs": 192924,
+  "confidence": null
+ },
+ {
+  "text": " correct.",
+  "startMs": 193070,
+  "endMs": 193319,
+  "timestampMs": 193194,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " In",
+  "startMs": 193842,
+  "endMs": 193944,
+  "timestampMs": 193893,
+  "confidence": null
+ },
+ {
+  "text": " pounds",
+  "startMs": 194005,
+  "endMs": 194372,
+  "timestampMs": 194188,
+  "confidence": null
+ },
+ {
+  "text": " per",
+  "startMs": 194494,
+  "endMs": 194617,
+  "timestampMs": 194556,
+  "confidence": null
+ },
+ {
+  "text": " liter.",
+  "startMs": 194678,
+  "endMs": 194902,
+  "timestampMs": 194790,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Here's",
+  "startMs": 195484,
+  "endMs": 195668,
+  "timestampMs": 195576,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 195689,
+  "endMs": 195812,
+  "timestampMs": 195750,
+  "confidence": null
+ },
+ {
+  "text": " math",
+  "startMs": 195833,
+  "endMs": 195976,
+  "timestampMs": 195904,
+  "confidence": null
+ },
+ {
+  "text": " they",
+  "startMs": 195996,
+  "endMs": 196120,
+  "timestampMs": 196058,
+  "confidence": null
+ },
+ {
+  "text": " did.",
+  "startMs": 196140,
+  "endMs": 196222,
+  "timestampMs": 196181,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Seven",
+  "startMs": 196940,
+  "endMs": 197181,
+  "timestampMs": 197060,
+  "confidence": null
+ },
+ {
+  "text": " thousand",
+  "startMs": 197221,
+  "endMs": 197622,
+  "timestampMs": 197422,
+  "confidence": null
+ },
+ {
+  "text": " six",
+  "startMs": 197723,
+  "endMs": 197943,
+  "timestampMs": 197833,
+  "confidence": null
+ },
+ {
+  "text": " hundred",
+  "startMs": 197984,
+  "endMs": 198244,
+  "timestampMs": 198114,
+  "confidence": null
+ },
+ {
+  "text": " eighty-two",
+  "startMs": 198325,
+  "endMs": 198746,
+  "timestampMs": 198536,
+  "confidence": null
+ },
+ {
+  "text": " liters,",
+  "startMs": 198806,
+  "endMs": 199127,
+  "timestampMs": 198966,
+  "confidence": null
+ },
+ {
+  "text": " times",
+  "startMs": 199388,
+  "endMs": 199669,
+  "timestampMs": 199528,
+  "confidence": null
+ },
+ {
+  "text": " one",
+  "startMs": 199829,
+  "endMs": 199970,
+  "timestampMs": 199900,
+  "confidence": null
+ },
+ {
+  "text": " point",
+  "startMs": 200030,
+  "endMs": 200251,
+  "timestampMs": 200140,
+  "confidence": null
+ },
+ {
+  "text": " seven",
+  "startMs": 200311,
+  "endMs": 200572,
+  "timestampMs": 200442,
+  "confidence": null
+ },
+ {
+  "text": " seven,",
+  "startMs": 200632,
+  "endMs": 200933,
+  "timestampMs": 200782,
+  "confidence": null
+ },
+ {
+  "text": " gives",
+  "startMs": 201254,
+  "endMs": 201454,
+  "timestampMs": 201354,
+  "confidence": null
+ },
+ {
+  "text": " about",
+  "startMs": 201494,
+  "endMs": 201735,
+  "timestampMs": 201615,
+  "confidence": null
+ },
+ {
+  "text": " thirteen",
+  "startMs": 201855,
+  "endMs": 202277,
+  "timestampMs": 202066,
+  "confidence": null
+ },
+ {
+  "text": " thousand",
+  "startMs": 202317,
+  "endMs": 202678,
+  "timestampMs": 202498,
+  "confidence": null
+ },
+ {
+  "text": " six",
+  "startMs": 202738,
+  "endMs": 202959,
+  "timestampMs": 202848,
+  "confidence": null
+ },
+ {
+  "text": " hundred.",
+  "startMs": 203019,
+  "endMs": 203320,
+  "timestampMs": 203170,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Kilograms,",
+  "startMs": 203700,
+  "endMs": 204185,
+  "timestampMs": 203942,
+  "confidence": null
+ },
+ {
+  "text": " they",
+  "startMs": 204265,
+  "endMs": 204366,
+  "timestampMs": 204316,
+  "confidence": null
+ },
+ {
+  "text": " assumed.",
+  "startMs": 204407,
+  "endMs": 204730,
+  "timestampMs": 204568,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Subtract",
+  "startMs": 205280,
+  "endMs": 205742,
+  "timestampMs": 205511,
+  "confidence": null
+ },
+ {
+  "text": " that",
+  "startMs": 205762,
+  "endMs": 205963,
+  "timestampMs": 205862,
+  "confidence": null
+ },
+ {
+  "text": " from",
+  "startMs": 206023,
+  "endMs": 206184,
+  "timestampMs": 206104,
+  "confidence": null
+ },
+ {
+  "text": " twenty-two",
+  "startMs": 206264,
+  "endMs": 206706,
+  "timestampMs": 206485,
+  "confidence": null
+ },
+ {
+  "text": " thousand",
+  "startMs": 206726,
+  "endMs": 207087,
+  "timestampMs": 206906,
+  "confidence": null
+ },
+ {
+  "text": " three",
+  "startMs": 207148,
+  "endMs": 207388,
+  "timestampMs": 207268,
+  "confidence": null
+ },
+ {
+  "text": " hundred,",
+  "startMs": 207449,
+  "endMs": 207790,
+  "timestampMs": 207620,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 208051,
+  "endMs": 208151,
+  "timestampMs": 208101,
+  "confidence": null
+ },
+ {
+  "text": " you",
+  "startMs": 208171,
+  "endMs": 208252,
+  "timestampMs": 208212,
+  "confidence": null
+ },
+ {
+  "text": " need",
+  "startMs": 208292,
+  "endMs": 208453,
+  "timestampMs": 208372,
+  "confidence": null
+ },
+ {
+  "text": " about",
+  "startMs": 208493,
+  "endMs": 208693,
+  "timestampMs": 208593,
+  "confidence": null
+ },
+ {
+  "text": " eight",
+  "startMs": 208814,
+  "endMs": 208995,
+  "timestampMs": 208904,
+  "confidence": null
+ },
+ {
+  "text": " thousand",
+  "startMs": 209035,
+  "endMs": 209416,
+  "timestampMs": 209226,
+  "confidence": null
+ },
+ {
+  "text": " seven",
+  "startMs": 209477,
+  "endMs": 209738,
+  "timestampMs": 209608,
+  "confidence": null
+ },
+ {
+  "text": " hundred",
+  "startMs": 209778,
+  "endMs": 210039,
+  "timestampMs": 209908,
+  "confidence": null
+ },
+ {
+  "text": " more.",
+  "startMs": 210119,
+  "endMs": 210340,
+  "timestampMs": 210230,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Convert",
+  "startMs": 210900,
+  "endMs": 211221,
+  "timestampMs": 211060,
+  "confidence": null
+ },
+ {
+  "text": " back",
+  "startMs": 211281,
+  "endMs": 211502,
+  "timestampMs": 211392,
+  "confidence": null
+ },
+ {
+  "text": " with",
+  "startMs": 211522,
+  "endMs": 211642,
+  "timestampMs": 211582,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 211662,
+  "endMs": 211742,
+  "timestampMs": 211702,
+  "confidence": null
+ },
+ {
+  "text": " same",
+  "startMs": 211802,
+  "endMs": 212023,
+  "timestampMs": 211912,
+  "confidence": null
+ },
+ {
+  "text": " factor,",
+  "startMs": 212103,
+  "endMs": 212464,
+  "timestampMs": 212284,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 212685,
+  "endMs": 212765,
+  "timestampMs": 212725,
+  "confidence": null
+ },
+ {
+  "text": " you",
+  "startMs": 212785,
+  "endMs": 212905,
+  "timestampMs": 212845,
+  "confidence": null
+ },
+ {
+  "text": " add",
+  "startMs": 213005,
+  "endMs": 213146,
+  "timestampMs": 213075,
+  "confidence": null
+ },
+ {
+  "text": " about",
+  "startMs": 213186,
+  "endMs": 213366,
+  "timestampMs": 213276,
+  "confidence": null
+ },
+ {
+  "text": " forty-nine",
+  "startMs": 213507,
+  "endMs": 214028,
+  "timestampMs": 213767,
+  "confidence": null
+ },
+ {
+  "text": " hundred",
+  "startMs": 214088,
+  "endMs": 214349,
+  "timestampMs": 214218,
+  "confidence": null
+ },
+ {
+  "text": " liters.",
+  "startMs": 214409,
+  "endMs": 214710,
+  "timestampMs": 214560,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " And",
+  "startMs": 215278,
+  "endMs": 215380,
+  "timestampMs": 215329,
+  "confidence": null
+ },
+ {
+  "text": " everyone",
+  "startMs": 215604,
+  "endMs": 215951,
+  "timestampMs": 215778,
+  "confidence": null
+ },
+ {
+  "text": " checked",
+  "startMs": 215991,
+  "endMs": 216256,
+  "timestampMs": 216124,
+  "confidence": null
+ },
+ {
+  "text": " it.",
+  "startMs": 216277,
+  "endMs": 216338,
+  "timestampMs": 216308,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Twice.",
+  "startMs": 216863,
+  "endMs": 217116,
+  "timestampMs": 216990,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " In",
+  "startMs": 217661,
+  "endMs": 217722,
+  "timestampMs": 217692,
+  "confidence": null
+ },
+ {
+  "text": " Montreal,",
+  "startMs": 217762,
+  "endMs": 218287,
+  "timestampMs": 218024,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 218569,
+  "endMs": 218650,
+  "timestampMs": 218610,
+  "confidence": null
+ },
+ {
+  "text": " again",
+  "startMs": 218710,
+  "endMs": 219033,
+  "timestampMs": 218872,
+  "confidence": null
+ },
+ {
+  "text": " during",
+  "startMs": 219094,
+  "endMs": 219316,
+  "timestampMs": 219205,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 219336,
+  "endMs": 219397,
+  "timestampMs": 219366,
+  "confidence": null
+ },
+ {
+  "text": " stop",
+  "startMs": 219437,
+  "endMs": 219679,
+  "timestampMs": 219558,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 219719,
+  "endMs": 219800,
+  "timestampMs": 219760,
+  "confidence": null
+ },
+ {
+  "text": " Ottawa,",
+  "startMs": 219921,
+  "endMs": 220224,
+  "timestampMs": 220072,
+  "confidence": null
+ },
+ {
+  "text": " with",
+  "startMs": 220404,
+  "endMs": 220526,
+  "timestampMs": 220465,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 220546,
+  "endMs": 220607,
+  "timestampMs": 220576,
+  "confidence": null
+ },
+ {
+  "text": " same",
+  "startMs": 220728,
+  "endMs": 220971,
+  "timestampMs": 220850,
+  "confidence": null
+ },
+ {
+  "text": " factor",
+  "startMs": 221072,
+  "endMs": 221437,
+  "timestampMs": 221254,
+  "confidence": null
+ },
+ {
+  "text": " both",
+  "startMs": 221538,
+  "endMs": 221761,
+  "timestampMs": 221650,
+  "confidence": null
+ },
+ {
+  "text": " times.",
+  "startMs": 221822,
+  "endMs": 222085,
+  "timestampMs": 221954,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " The",
+  "startMs": 222767,
+  "endMs": 222848,
+  "timestampMs": 222808,
+  "confidence": null
+ },
+ {
+  "text": " math",
+  "startMs": 222909,
+  "endMs": 223214,
+  "timestampMs": 223062,
+  "confidence": null
+ },
+ {
+  "text": " was",
+  "startMs": 223357,
+  "endMs": 223458,
+  "timestampMs": 223408,
+  "confidence": null
+ },
+ {
+  "text": " perfect.",
+  "startMs": 223641,
+  "endMs": 224048,
+  "timestampMs": 223844,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " The",
+  "startMs": 224609,
+  "endMs": 224690,
+  "timestampMs": 224650,
+  "confidence": null
+ },
+ {
+  "text": " units",
+  "startMs": 224894,
+  "endMs": 225178,
+  "timestampMs": 225036,
+  "confidence": null
+ },
+ {
+  "text": " were",
+  "startMs": 225361,
+  "endMs": 225504,
+  "timestampMs": 225432,
+  "confidence": null
+ },
+ {
+  "text": " wrong.",
+  "startMs": 225565,
+  "endMs": 225829,
+  "timestampMs": 225697,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Here's",
+  "startMs": 226472,
+  "endMs": 226675,
+  "timestampMs": 226574,
+  "confidence": null
+ },
+ {
+  "text": " what",
+  "startMs": 226695,
+  "endMs": 226817,
+  "timestampMs": 226756,
+  "confidence": null
+ },
+ {
+  "text": " was",
+  "startMs": 226837,
+  "endMs": 226959,
+  "timestampMs": 226898,
+  "confidence": null
+ },
+ {
+  "text": " really",
+  "startMs": 227101,
+  "endMs": 227386,
+  "timestampMs": 227243,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 227467,
+  "endMs": 227548,
+  "timestampMs": 227508,
+  "confidence": null
+ },
+ {
+  "text": " board:",
+  "startMs": 227589,
+  "endMs": 227812,
+  "timestampMs": 227700,
+  "confidence": null
+ },
+ {
+  "text": " about",
+  "startMs": 228273,
+  "endMs": 228476,
+  "timestampMs": 228374,
+  "confidence": null
+ },
+ {
+  "text": " ten",
+  "startMs": 228617,
+  "endMs": 228860,
+  "timestampMs": 228738,
+  "confidence": null
+ },
+ {
+  "text": " thousand",
+  "startMs": 228881,
+  "endMs": 229448,
+  "timestampMs": 229164,
+  "confidence": null
+ },
+ {
+  "text": " kilograms.",
+  "startMs": 229488,
+  "endMs": 229913,
+  "timestampMs": 229700,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Less",
+  "startMs": 230396,
+  "endMs": 230538,
+  "timestampMs": 230467,
+  "confidence": null
+ },
+ {
+  "text": " than",
+  "startMs": 230558,
+  "endMs": 230700,
+  "timestampMs": 230629,
+  "confidence": null
+ },
+ {
+  "text": " half",
+  "startMs": 230964,
+  "endMs": 231127,
+  "timestampMs": 231046,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 231147,
+  "endMs": 231228,
+  "timestampMs": 231188,
+  "confidence": null
+ },
+ {
+  "text": " what",
+  "startMs": 231269,
+  "endMs": 231370,
+  "timestampMs": 231320,
+  "confidence": null
+ },
+ {
+  "text": " they",
+  "startMs": 231391,
+  "endMs": 231512,
+  "timestampMs": 231452,
+  "confidence": null
+ },
+ {
+  "text": " needed.",
+  "startMs": 231553,
+  "endMs": 231817,
+  "timestampMs": 231685,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " The",
+  "startMs": 232338,
+  "endMs": 232478,
+  "timestampMs": 232408,
+  "confidence": null
+ },
+ {
+  "text": " jet",
+  "startMs": 232518,
+  "endMs": 232719,
+  "timestampMs": 232618,
+  "confidence": null
+ },
+ {
+  "text": " thought",
+  "startMs": 232799,
+  "endMs": 233059,
+  "timestampMs": 232929,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 233099,
+  "endMs": 233139,
+  "timestampMs": 233119,
+  "confidence": null
+ },
+ {
+  "text": " had",
+  "startMs": 233199,
+  "endMs": 233319,
+  "timestampMs": 233259,
+  "confidence": null
+ },
+ {
+  "text": " twenty-two",
+  "startMs": 233440,
+  "endMs": 233880,
+  "timestampMs": 233660,
+  "confidence": null
+ },
+ {
+  "text": " thousand",
+  "startMs": 233920,
+  "endMs": 234321,
+  "timestampMs": 234120,
+  "confidence": null
+ },
+ {
+  "text": " three",
+  "startMs": 234421,
+  "endMs": 234641,
+  "timestampMs": 234531,
+  "confidence": null
+ },
+ {
+  "text": " hundred",
+  "startMs": 234721,
+  "endMs": 234982,
+  "timestampMs": 234852,
+  "confidence": null
+ },
+ {
+  "text": " kilograms",
+  "startMs": 235042,
+  "endMs": 235502,
+  "timestampMs": 235272,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 235562,
+  "endMs": 235603,
+  "timestampMs": 235582,
+  "confidence": null
+ },
+ {
+  "text": " fuel.",
+  "startMs": 235703,
+  "endMs": 235903,
+  "timestampMs": 235803,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " It",
+  "startMs": 236484,
+  "endMs": 236524,
+  "timestampMs": 236504,
+  "confidence": null
+ },
+ {
+  "text": " actually",
+  "startMs": 236706,
+  "endMs": 237048,
+  "timestampMs": 236877,
+  "confidence": null
+ },
+ {
+  "text": " had",
+  "startMs": 237089,
+  "endMs": 237331,
+  "timestampMs": 237210,
+  "confidence": null
+ },
+ {
+  "text": " twenty-two",
+  "startMs": 237451,
+  "endMs": 237915,
+  "timestampMs": 237683,
+  "confidence": null
+ },
+ {
+  "text": " thousand",
+  "startMs": 237976,
+  "endMs": 238358,
+  "timestampMs": 238167,
+  "confidence": null
+ },
+ {
+  "text": " three",
+  "startMs": 238439,
+  "endMs": 238681,
+  "timestampMs": 238560,
+  "confidence": null
+ },
+ {
+  "text": " hundred",
+  "startMs": 238741,
+  "endMs": 239003,
+  "timestampMs": 238872,
+  "confidence": null
+ },
+ {
+  "text": " pounds.",
+  "startMs": 239145,
+  "endMs": 239588,
+  "timestampMs": 239366,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " This",
+  "startMs": 240169,
+  "endMs": 240309,
+  "timestampMs": 240239,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 240369,
+  "endMs": 240429,
+  "timestampMs": 240399,
+  "confidence": null
+ },
+ {
+  "text": " why",
+  "startMs": 240489,
+  "endMs": 240670,
+  "timestampMs": 240580,
+  "confidence": null
+ },
+ {
+  "text": " every",
+  "startMs": 240890,
+  "endMs": 241130,
+  "timestampMs": 241010,
+  "confidence": null
+ },
+ {
+  "text": " math",
+  "startMs": 241190,
+  "endMs": 241431,
+  "timestampMs": 241310,
+  "confidence": null
+ },
+ {
+  "text": " teacher",
+  "startMs": 241471,
+  "endMs": 241731,
+  "timestampMs": 241601,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 241771,
+  "endMs": 241831,
+  "timestampMs": 241801,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 241851,
+  "endMs": 241951,
+  "timestampMs": 241901,
+  "confidence": null
+ },
+ {
+  "text": " world",
+  "startMs": 242012,
+  "endMs": 242352,
+  "timestampMs": 242182,
+  "confidence": null
+ },
+ {
+  "text": " tells",
+  "startMs": 242412,
+  "endMs": 242652,
+  "timestampMs": 242532,
+  "confidence": null
+ },
+ {
+  "text": " you",
+  "startMs": 242692,
+  "endMs": 242793,
+  "timestampMs": 242742,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 242813,
+  "endMs": 242853,
+  "timestampMs": 242833,
+  "confidence": null
+ },
+ {
+  "text": " write",
+  "startMs": 242913,
+  "endMs": 243113,
+  "timestampMs": 243013,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 243153,
+  "endMs": 243233,
+  "timestampMs": 243193,
+  "confidence": null
+ },
+ {
+  "text": " units",
+  "startMs": 243353,
+  "endMs": 243574,
+  "timestampMs": 243464,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 243694,
+  "endMs": 243754,
+  "timestampMs": 243724,
+  "confidence": null
+ },
+ {
+  "text": " every",
+  "startMs": 243994,
+  "endMs": 244235,
+  "timestampMs": 244115,
+  "confidence": null
+ },
+ {
+  "text": " line.",
+  "startMs": 244295,
+  "endMs": 244555,
+  "timestampMs": 244425,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " It",
+  "startMs": 245016,
+  "endMs": 245077,
+  "timestampMs": 245046,
+  "confidence": null
+ },
+ {
+  "text": " isn't",
+  "startMs": 245098,
+  "endMs": 245262,
+  "timestampMs": 245180,
+  "confidence": null
+ },
+ {
+  "text": " fussiness.",
+  "startMs": 245405,
+  "endMs": 245836,
+  "timestampMs": 245620,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " It's",
+  "startMs": 246318,
+  "endMs": 246441,
+  "timestampMs": 246380,
+  "confidence": null
+ },
+ {
+  "text": " days",
+  "startMs": 246543,
+  "endMs": 246808,
+  "timestampMs": 246676,
+  "confidence": null
+ },
+ {
+  "text": " like",
+  "startMs": 246849,
+  "endMs": 246992,
+  "timestampMs": 246920,
+  "confidence": null
+ },
+ {
+  "text": " this.",
+  "startMs": 247094,
+  "endMs": 247339,
+  "timestampMs": 247216,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Flight",
+  "startMs": 248348,
+  "endMs": 248550,
+  "timestampMs": 248449,
+  "confidence": null
+ },
+ {
+  "text": " 143",
+  "startMs": 248650,
+  "endMs": 249355,
+  "timestampMs": 249002,
+  "confidence": null
+ },
+ {
+  "text": " leaves",
+  "startMs": 249456,
+  "endMs": 249697,
+  "timestampMs": 249576,
+  "confidence": null
+ },
+ {
+  "text": " Ottawa",
+  "startMs": 249818,
+  "endMs": 250100,
+  "timestampMs": 249959,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 250180,
+  "endMs": 250261,
+  "timestampMs": 250221,
+  "confidence": null
+ },
+ {
+  "text": " Edmonton.",
+  "startMs": 250361,
+  "endMs": 250744,
+  "timestampMs": 250552,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Sixty-one",
+  "startMs": 251469,
+  "endMs": 251652,
+  "timestampMs": 251560,
+  "confidence": null
+ },
+ {
+  "text": " passengers,",
+  "startMs": 251672,
+  "endMs": 252119,
+  "timestampMs": 251896,
+  "confidence": null
+ },
+ {
+  "text": " eight",
+  "startMs": 252444,
+  "endMs": 252586,
+  "timestampMs": 252515,
+  "confidence": null
+ },
+ {
+  "text": " crew.",
+  "startMs": 252667,
+  "endMs": 252870,
+  "timestampMs": 252769,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Pearson",
+  "startMs": 253390,
+  "endMs": 253732,
+  "timestampMs": 253561,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 253752,
+  "endMs": 253813,
+  "timestampMs": 253782,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 253833,
+  "endMs": 253914,
+  "timestampMs": 253873,
+  "confidence": null
+ },
+ {
+  "text": " left",
+  "startMs": 253954,
+  "endMs": 254115,
+  "timestampMs": 254034,
+  "confidence": null
+ },
+ {
+  "text": " seat,",
+  "startMs": 254155,
+  "endMs": 254377,
+  "timestampMs": 254266,
+  "confidence": null
+ },
+ {
+  "text": " First",
+  "startMs": 254659,
+  "endMs": 254880,
+  "timestampMs": 254770,
+  "confidence": null
+ },
+ {
+  "text": " Officer",
+  "startMs": 254940,
+  "endMs": 255283,
+  "timestampMs": 255111,
+  "confidence": null
+ },
+ {
+  "text": " Maurice",
+  "startMs": 255323,
+  "endMs": 255645,
+  "timestampMs": 255484,
+  "confidence": null
+ },
+ {
+  "text": " Quintal",
+  "startMs": 255706,
+  "endMs": 256169,
+  "timestampMs": 255938,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 256269,
+  "endMs": 256330,
+  "timestampMs": 256299,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 256370,
+  "endMs": 256451,
+  "timestampMs": 256410,
+  "confidence": null
+ },
+ {
+  "text": " right.",
+  "startMs": 256491,
+  "endMs": 256652,
+  "timestampMs": 256572,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Over",
+  "startMs": 257332,
+  "endMs": 257513,
+  "timestampMs": 257422,
+  "confidence": null
+ },
+ {
+  "text": " Red",
+  "startMs": 257573,
+  "endMs": 257714,
+  "timestampMs": 257644,
+  "confidence": null
+ },
+ {
+  "text": " Lake,",
+  "startMs": 257755,
+  "endMs": 257956,
+  "timestampMs": 257856,
+  "confidence": null
+ },
+ {
+  "text": " Ontario,",
+  "startMs": 257996,
+  "endMs": 258560,
+  "timestampMs": 258278,
+  "confidence": null
+ },
+ {
+  "text": " at",
+  "startMs": 258640,
+  "endMs": 258700,
+  "timestampMs": 258670,
+  "confidence": null
+ },
+ {
+  "text": " forty-one",
+  "startMs": 258801,
+  "endMs": 259203,
+  "timestampMs": 259002,
+  "confidence": null
+ },
+ {
+  "text": " thousand",
+  "startMs": 259244,
+  "endMs": 259586,
+  "timestampMs": 259415,
+  "confidence": null
+ },
+ {
+  "text": " feet,",
+  "startMs": 259626,
+  "endMs": 259868,
+  "timestampMs": 259747,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 260169,
+  "endMs": 260210,
+  "timestampMs": 260189,
+  "confidence": null
+ },
+ {
+  "text": " warning",
+  "startMs": 260270,
+  "endMs": 260592,
+  "timestampMs": 260431,
+  "confidence": null
+ },
+ {
+  "text": " sounds.",
+  "startMs": 260632,
+  "endMs": 260914,
+  "timestampMs": 260773,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Low",
+  "startMs": 261434,
+  "endMs": 261616,
+  "timestampMs": 261525,
+  "confidence": null
+ },
+ {
+  "text": " fuel",
+  "startMs": 261677,
+  "endMs": 261941,
+  "timestampMs": 261809,
+  "confidence": null
+ },
+ {
+  "text": " pressure,",
+  "startMs": 261981,
+  "endMs": 262306,
+  "timestampMs": 262144,
+  "confidence": null
+ },
+ {
+  "text": " left",
+  "startMs": 262529,
+  "endMs": 262711,
+  "timestampMs": 262620,
+  "confidence": null
+ },
+ {
+  "text": " side.",
+  "startMs": 262752,
+  "endMs": 262995,
+  "timestampMs": 262874,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Probably",
+  "startMs": 263495,
+  "endMs": 263840,
+  "timestampMs": 263668,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 263881,
+  "endMs": 263922,
+  "timestampMs": 263902,
+  "confidence": null
+ },
+ {
+  "text": " pump,",
+  "startMs": 264003,
+  "endMs": 264308,
+  "timestampMs": 264155,
+  "confidence": null
+ },
+ {
+  "text": " they",
+  "startMs": 264470,
+  "endMs": 264612,
+  "timestampMs": 264541,
+  "confidence": null
+ },
+ {
+  "text": " think.",
+  "startMs": 264632,
+  "endMs": 264795,
+  "timestampMs": 264714,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " The",
+  "startMs": 265356,
+  "endMs": 265437,
+  "timestampMs": 265396,
+  "confidence": null
+ },
+ {
+  "text": " computer",
+  "startMs": 265457,
+  "endMs": 265901,
+  "timestampMs": 265679,
+  "confidence": null
+ },
+ {
+  "text": " still",
+  "startMs": 265962,
+  "endMs": 266184,
+  "timestampMs": 266073,
+  "confidence": null
+ },
+ {
+  "text": " says",
+  "startMs": 266265,
+  "endMs": 266466,
+  "timestampMs": 266366,
+  "confidence": null
+ },
+ {
+  "text": " they",
+  "startMs": 266507,
+  "endMs": 266608,
+  "timestampMs": 266558,
+  "confidence": null
+ },
+ {
+  "text": " have",
+  "startMs": 266648,
+  "endMs": 266749,
+  "timestampMs": 266698,
+  "confidence": null
+ },
+ {
+  "text": " plenty",
+  "startMs": 266870,
+  "endMs": 267153,
+  "timestampMs": 267012,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 267173,
+  "endMs": 267214,
+  "timestampMs": 267194,
+  "confidence": null
+ },
+ {
+  "text": " fuel.",
+  "startMs": 267315,
+  "endMs": 267577,
+  "timestampMs": 267446,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " After",
+  "startMs": 267977,
+  "endMs": 268179,
+  "timestampMs": 268078,
+  "confidence": null
+ },
+ {
+  "text": " all,",
+  "startMs": 268280,
+  "endMs": 268421,
+  "timestampMs": 268350,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 268623,
+  "endMs": 268724,
+  "timestampMs": 268674,
+  "confidence": null
+ },
+ {
+  "text": " crew",
+  "startMs": 268805,
+  "endMs": 269047,
+  "timestampMs": 268926,
+  "confidence": null
+ },
+ {
+  "text": " gave",
+  "startMs": 269088,
+  "endMs": 269249,
+  "timestampMs": 269168,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 269270,
+  "endMs": 269350,
+  "timestampMs": 269310,
+  "confidence": null
+ },
+ {
+  "text": " computer",
+  "startMs": 269371,
+  "endMs": 269795,
+  "timestampMs": 269583,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 269815,
+  "endMs": 269896,
+  "timestampMs": 269856,
+  "confidence": null
+ },
+ {
+  "text": " number.",
+  "startMs": 269936,
+  "endMs": 270138,
+  "timestampMs": 270037,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Then",
+  "startMs": 270738,
+  "endMs": 270942,
+  "timestampMs": 270840,
+  "confidence": null
+ },
+ {
+  "text": " another",
+  "startMs": 271187,
+  "endMs": 271513,
+  "timestampMs": 271350,
+  "confidence": null
+ },
+ {
+  "text": " warning.",
+  "startMs": 271533,
+  "endMs": 271839,
+  "timestampMs": 271686,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Then",
+  "startMs": 272299,
+  "endMs": 272522,
+  "timestampMs": 272410,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 272542,
+  "endMs": 272825,
+  "timestampMs": 272684,
+  "confidence": null
+ },
+ {
+  "text": " left",
+  "startMs": 272906,
+  "endMs": 273109,
+  "timestampMs": 273008,
+  "confidence": null
+ },
+ {
+  "text": " engine",
+  "startMs": 273250,
+  "endMs": 273534,
+  "timestampMs": 273392,
+  "confidence": null
+ },
+ {
+  "text": " stops.",
+  "startMs": 273635,
+  "endMs": 273939,
+  "timestampMs": 273787,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " They",
+  "startMs": 274580,
+  "endMs": 274701,
+  "timestampMs": 274640,
+  "confidence": null
+ },
+ {
+  "text": " start",
+  "startMs": 274741,
+  "endMs": 274982,
+  "timestampMs": 274862,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 275002,
+  "endMs": 275023,
+  "timestampMs": 275013,
+  "confidence": null
+ },
+ {
+  "text": " descent",
+  "startMs": 275043,
+  "endMs": 275364,
+  "timestampMs": 275203,
+  "confidence": null
+ },
+ {
+  "text": " toward",
+  "startMs": 275405,
+  "endMs": 275686,
+  "timestampMs": 275545,
+  "confidence": null
+ },
+ {
+  "text": " Winnipeg,",
+  "startMs": 275727,
+  "endMs": 276169,
+  "timestampMs": 275948,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 276310,
+  "endMs": 276390,
+  "timestampMs": 276350,
+  "confidence": null
+ },
+ {
+  "text": " nearest",
+  "startMs": 276451,
+  "endMs": 276712,
+  "timestampMs": 276582,
+  "confidence": null
+ },
+ {
+  "text": " big",
+  "startMs": 276773,
+  "endMs": 276933,
+  "timestampMs": 276853,
+  "confidence": null
+ },
+ {
+  "text": " airport,",
+  "startMs": 276994,
+  "endMs": 277396,
+  "timestampMs": 277195,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 277597,
+  "endMs": 277678,
+  "timestampMs": 277638,
+  "confidence": null
+ },
+ {
+  "text": " one",
+  "startMs": 277899,
+  "endMs": 278020,
+  "timestampMs": 277960,
+  "confidence": null
+ },
+ {
+  "text": " engine.",
+  "startMs": 278161,
+  "endMs": 278422,
+  "timestampMs": 278292,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " And",
+  "startMs": 279003,
+  "endMs": 279084,
+  "timestampMs": 279044,
+  "confidence": null
+ },
+ {
+  "text": " then",
+  "startMs": 279164,
+  "endMs": 279426,
+  "timestampMs": 279295,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 279587,
+  "endMs": 279688,
+  "timestampMs": 279638,
+  "confidence": null
+ },
+ {
+  "text": " cockpit",
+  "startMs": 279728,
+  "endMs": 280131,
+  "timestampMs": 279929,
+  "confidence": null
+ },
+ {
+  "text": " makes",
+  "startMs": 280151,
+  "endMs": 280353,
+  "timestampMs": 280252,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 280393,
+  "endMs": 280413,
+  "timestampMs": 280403,
+  "confidence": null
+ },
+ {
+  "text": " sound",
+  "startMs": 280473,
+  "endMs": 280735,
+  "timestampMs": 280604,
+  "confidence": null
+ },
+ {
+  "text": " none",
+  "startMs": 280916,
+  "endMs": 281078,
+  "timestampMs": 280997,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 281118,
+  "endMs": 281158,
+  "timestampMs": 281138,
+  "confidence": null
+ },
+ {
+  "text": " them",
+  "startMs": 281198,
+  "endMs": 281339,
+  "timestampMs": 281268,
+  "confidence": null
+ },
+ {
+  "text": " have",
+  "startMs": 281400,
+  "endMs": 281501,
+  "timestampMs": 281450,
+  "confidence": null
+ },
+ {
+  "text": " ever",
+  "startMs": 281702,
+  "endMs": 281863,
+  "timestampMs": 281782,
+  "confidence": null
+ },
+ {
+  "text": " heard.",
+  "startMs": 281924,
+  "endMs": 282125,
+  "timestampMs": 282024,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " It's",
+  "startMs": 282705,
+  "endMs": 282826,
+  "timestampMs": 282766,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 282846,
+  "endMs": 282947,
+  "timestampMs": 282896,
+  "confidence": null
+ },
+ {
+  "text": " alarm",
+  "startMs": 282988,
+  "endMs": 283352,
+  "timestampMs": 283170,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 283412,
+  "endMs": 283534,
+  "timestampMs": 283473,
+  "confidence": null
+ },
+ {
+  "text": " \"all",
+  "startMs": 283816,
+  "endMs": 283958,
+  "timestampMs": 283887,
+  "confidence": null
+ },
+ {
+  "text": " engines",
+  "startMs": 284140,
+  "endMs": 284443,
+  "timestampMs": 284292,
+  "confidence": null
+ },
+ {
+  "text": " out\".",
+  "startMs": 284625,
+  "endMs": 284706,
+  "timestampMs": 284666,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Nobody",
+  "startMs": 285346,
+  "endMs": 285670,
+  "timestampMs": 285508,
+  "confidence": null
+ },
+ {
+  "text": " had",
+  "startMs": 285710,
+  "endMs": 285812,
+  "timestampMs": 285761,
+  "confidence": null
+ },
+ {
+  "text": " ever",
+  "startMs": 286034,
+  "endMs": 286196,
+  "timestampMs": 286115,
+  "confidence": null
+ },
+ {
+  "text": " expected",
+  "startMs": 286277,
+  "endMs": 286682,
+  "timestampMs": 286480,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 286722,
+  "endMs": 286803,
+  "timestampMs": 286762,
+  "confidence": null
+ },
+ {
+  "text": " need",
+  "startMs": 286844,
+  "endMs": 287026,
+  "timestampMs": 286935,
+  "confidence": null
+ },
+ {
+  "text": " it.",
+  "startMs": 287046,
+  "endMs": 287107,
+  "timestampMs": 287076,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " The",
+  "startMs": 287548,
+  "endMs": 287629,
+  "timestampMs": 287588,
+  "confidence": null
+ },
+ {
+  "text": " right",
+  "startMs": 287751,
+  "endMs": 287954,
+  "timestampMs": 287852,
+  "confidence": null
+ },
+ {
+  "text": " engine",
+  "startMs": 288076,
+  "endMs": 288319,
+  "timestampMs": 288198,
+  "confidence": null
+ },
+ {
+  "text": " has",
+  "startMs": 288360,
+  "endMs": 288502,
+  "timestampMs": 288431,
+  "confidence": null
+ },
+ {
+  "text": " stopped.",
+  "startMs": 288583,
+  "endMs": 288948,
+  "timestampMs": 288766,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " The",
+  "startMs": 289469,
+  "endMs": 289571,
+  "timestampMs": 289520,
+  "confidence": null
+ },
+ {
+  "text": " screens",
+  "startMs": 289612,
+  "endMs": 289998,
+  "timestampMs": 289805,
+  "confidence": null
+ },
+ {
+  "text": " go",
+  "startMs": 290059,
+  "endMs": 290202,
+  "timestampMs": 290130,
+  "confidence": null
+ },
+ {
+  "text": " dark.",
+  "startMs": 290304,
+  "endMs": 290507,
+  "timestampMs": 290405,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Most",
+  "startMs": 291010,
+  "endMs": 291193,
+  "timestampMs": 291102,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 291213,
+  "endMs": 291254,
+  "timestampMs": 291234,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 291294,
+  "endMs": 291396,
+  "timestampMs": 291345,
+  "confidence": null
+ },
+ {
+  "text": " instruments",
+  "startMs": 291416,
+  "endMs": 291822,
+  "timestampMs": 291619,
+  "confidence": null
+ },
+ {
+  "text": " go",
+  "startMs": 291843,
+  "endMs": 291985,
+  "timestampMs": 291914,
+  "confidence": null
+ },
+ {
+  "text": " with",
+  "startMs": 292025,
+  "endMs": 292188,
+  "timestampMs": 292106,
+  "confidence": null
+ },
+ {
+  "text": " them.",
+  "startMs": 292208,
+  "endMs": 292330,
+  "timestampMs": 292269,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " A",
+  "startMs": 292871,
+  "endMs": 292891,
+  "timestampMs": 292881,
+  "confidence": null
+ },
+ {
+  "text": " small",
+  "startMs": 292971,
+  "endMs": 293252,
+  "timestampMs": 293112,
+  "confidence": null
+ },
+ {
+  "text": " propeller",
+  "startMs": 293292,
+  "endMs": 293694,
+  "timestampMs": 293493,
+  "confidence": null
+ },
+ {
+  "text": " drops",
+  "startMs": 293754,
+  "endMs": 294055,
+  "timestampMs": 293904,
+  "confidence": null
+ },
+ {
+  "text": " out",
+  "startMs": 294115,
+  "endMs": 294196,
+  "timestampMs": 294156,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 294236,
+  "endMs": 294296,
+  "timestampMs": 294266,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 294316,
+  "endMs": 294376,
+  "timestampMs": 294346,
+  "confidence": null
+ },
+ {
+  "text": " belly,",
+  "startMs": 294416,
+  "endMs": 294677,
+  "timestampMs": 294547,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 294918,
+  "endMs": 295018,
+  "timestampMs": 294968,
+  "confidence": null
+ },
+ {
+  "text": " ram",
+  "startMs": 295099,
+  "endMs": 295339,
+  "timestampMs": 295219,
+  "confidence": null
+ },
+ {
+  "text": " air",
+  "startMs": 295420,
+  "endMs": 295540,
+  "timestampMs": 295480,
+  "confidence": null
+ },
+ {
+  "text": " turbine,",
+  "startMs": 295600,
+  "endMs": 296022,
+  "timestampMs": 295811,
+  "confidence": null
+ },
+ {
+  "text": " spinning",
+  "startMs": 296323,
+  "endMs": 296664,
+  "timestampMs": 296494,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 296684,
+  "endMs": 296764,
+  "timestampMs": 296724,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 296784,
+  "endMs": 296865,
+  "timestampMs": 296824,
+  "confidence": null
+ },
+ {
+  "text": " wind",
+  "startMs": 296905,
+  "endMs": 297106,
+  "timestampMs": 297006,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 297166,
+  "endMs": 297226,
+  "timestampMs": 297196,
+  "confidence": null
+ },
+ {
+  "text": " give",
+  "startMs": 297266,
+  "endMs": 297427,
+  "timestampMs": 297346,
+  "confidence": null
+ },
+ {
+  "text": " just",
+  "startMs": 297587,
+  "endMs": 297848,
+  "timestampMs": 297718,
+  "confidence": null
+ },
+ {
+  "text": " enough",
+  "startMs": 297908,
+  "endMs": 298109,
+  "timestampMs": 298008,
+  "confidence": null
+ },
+ {
+  "text": " hydraulic",
+  "startMs": 298149,
+  "endMs": 298591,
+  "timestampMs": 298370,
+  "confidence": null
+ },
+ {
+  "text": " pressure",
+  "startMs": 298651,
+  "endMs": 298952,
+  "timestampMs": 298802,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 298992,
+  "endMs": 299072,
+  "timestampMs": 299032,
+  "confidence": null
+ },
+ {
+  "text": " move",
+  "startMs": 299112,
+  "endMs": 299293,
+  "timestampMs": 299202,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 299313,
+  "endMs": 299393,
+  "timestampMs": 299353,
+  "confidence": null
+ },
+ {
+  "text": " controls.",
+  "startMs": 299413,
+  "endMs": 299855,
+  "timestampMs": 299634,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " What's",
+  "startMs": 300435,
+  "endMs": 300615,
+  "timestampMs": 300525,
+  "confidence": null
+ },
+ {
+  "text": " left",
+  "startMs": 300675,
+  "endMs": 300875,
+  "timestampMs": 300775,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 300915,
+  "endMs": 300995,
+  "timestampMs": 300955,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 301015,
+  "endMs": 301095,
+  "timestampMs": 301055,
+  "confidence": null
+ },
+ {
+  "text": " panel",
+  "startMs": 301115,
+  "endMs": 301416,
+  "timestampMs": 301266,
+  "confidence": null
+ },
+ {
+  "text": " are",
+  "startMs": 301496,
+  "endMs": 301596,
+  "timestampMs": 301546,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 301636,
+  "endMs": 301656,
+  "timestampMs": 301646,
+  "confidence": null
+ },
+ {
+  "text": " few",
+  "startMs": 301756,
+  "endMs": 301936,
+  "timestampMs": 301846,
+  "confidence": null
+ },
+ {
+  "text": " backup",
+  "startMs": 301996,
+  "endMs": 302316,
+  "timestampMs": 302156,
+  "confidence": null
+ },
+ {
+  "text": " instruments.",
+  "startMs": 302376,
+  "endMs": 302777,
+  "timestampMs": 302576,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Speed.",
+  "startMs": 303277,
+  "endMs": 303617,
+  "timestampMs": 303447,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Height.",
+  "startMs": 304018,
+  "endMs": 304278,
+  "timestampMs": 304148,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " An",
+  "startMs": 304698,
+  "endMs": 304758,
+  "timestampMs": 304728,
+  "confidence": null
+ },
+ {
+  "text": " artificial",
+  "startMs": 304858,
+  "endMs": 305299,
+  "timestampMs": 305078,
+  "confidence": null
+ },
+ {
+  "text": " horizon.",
+  "startMs": 305339,
+  "endMs": 305779,
+  "timestampMs": 305559,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " A",
+  "startMs": 306219,
+  "endMs": 306259,
+  "timestampMs": 306239,
+  "confidence": null
+ },
+ {
+  "text": " magnetic",
+  "startMs": 306319,
+  "endMs": 306800,
+  "timestampMs": 306560,
+  "confidence": null
+ },
+ {
+  "text": " compass.",
+  "startMs": 306880,
+  "endMs": 307260,
+  "timestampMs": 307070,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " They",
+  "startMs": 307940,
+  "endMs": 308040,
+  "timestampMs": 307990,
+  "confidence": null
+ },
+ {
+  "text": " are",
+  "startMs": 308080,
+  "endMs": 308160,
+  "timestampMs": 308120,
+  "confidence": null
+ },
+ {
+  "text": " now",
+  "startMs": 308200,
+  "endMs": 308340,
+  "timestampMs": 308270,
+  "confidence": null
+ },
+ {
+  "text": " flying",
+  "startMs": 308440,
+  "endMs": 308721,
+  "timestampMs": 308580,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 308761,
+  "endMs": 308801,
+  "timestampMs": 308781,
+  "confidence": null
+ },
+ {
+  "text": " glider",
+  "startMs": 308881,
+  "endMs": 309281,
+  "timestampMs": 309081,
+  "confidence": null
+ },
+ {
+  "text": " with",
+  "startMs": 309341,
+  "endMs": 309461,
+  "timestampMs": 309401,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 309521,
+  "endMs": 309561,
+  "timestampMs": 309541,
+  "confidence": null
+ },
+ {
+  "text": " wingspan",
+  "startMs": 309621,
+  "endMs": 310162,
+  "timestampMs": 309891,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 310242,
+  "endMs": 310322,
+  "timestampMs": 310282,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 310362,
+  "endMs": 310402,
+  "timestampMs": 310382,
+  "confidence": null
+ },
+ {
+  "text": " hundred",
+  "startMs": 310542,
+  "endMs": 310842,
+  "timestampMs": 310692,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 310882,
+  "endMs": 310962,
+  "timestampMs": 310922,
+  "confidence": null
+ },
+ {
+  "text": " fifty-six",
+  "startMs": 311102,
+  "endMs": 311743,
+  "timestampMs": 311422,
+  "confidence": null
+ },
+ {
+  "text": " feet.",
+  "startMs": 311823,
+  "endMs": 312083,
+  "timestampMs": 311953,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " And",
+  "startMs": 312624,
+  "endMs": 312704,
+  "timestampMs": 312664,
+  "confidence": null
+ },
+ {
+  "text": " there",
+  "startMs": 312744,
+  "endMs": 312904,
+  "timestampMs": 312824,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 312964,
+  "endMs": 313024,
+  "timestampMs": 312994,
+  "confidence": null
+ },
+ {
+  "text": " no",
+  "startMs": 313204,
+  "endMs": 313404,
+  "timestampMs": 313304,
+  "confidence": null
+ },
+ {
+  "text": " checklist",
+  "startMs": 313464,
+  "endMs": 313885,
+  "timestampMs": 313674,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 313905,
+  "endMs": 314005,
+  "timestampMs": 313955,
+  "confidence": null
+ },
+ {
+  "text": " that.",
+  "startMs": 314045,
+  "endMs": 314245,
+  "timestampMs": 314145,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Here's",
+  "startMs": 315326,
+  "endMs": 315590,
+  "timestampMs": 315458,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 315631,
+  "endMs": 315712,
+  "timestampMs": 315672,
+  "confidence": null
+ },
+ {
+  "text": " first",
+  "startMs": 315813,
+  "endMs": 316077,
+  "timestampMs": 315945,
+  "confidence": null
+ },
+ {
+  "text": " piece",
+  "startMs": 316158,
+  "endMs": 316341,
+  "timestampMs": 316250,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 316382,
+  "endMs": 316443,
+  "timestampMs": 316412,
+  "confidence": null
+ },
+ {
+  "text": " luck.",
+  "startMs": 316483,
+  "endMs": 316666,
+  "timestampMs": 316574,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Bob",
+  "startMs": 317387,
+  "endMs": 317650,
+  "timestampMs": 317518,
+  "confidence": null
+ },
+ {
+  "text": " Pearson",
+  "startMs": 317670,
+  "endMs": 318155,
+  "timestampMs": 317912,
+  "confidence": null
+ },
+ {
+  "text": " flies",
+  "startMs": 318216,
+  "endMs": 318499,
+  "timestampMs": 318358,
+  "confidence": null
+ },
+ {
+  "text": " gliders",
+  "startMs": 318559,
+  "endMs": 318964,
+  "timestampMs": 318762,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 319044,
+  "endMs": 319125,
+  "timestampMs": 319084,
+  "confidence": null
+ },
+ {
+  "text": " fun.",
+  "startMs": 319206,
+  "endMs": 319388,
+  "timestampMs": 319297,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " He",
+  "startMs": 319969,
+  "endMs": 320029,
+  "timestampMs": 319999,
+  "confidence": null
+ },
+ {
+  "text": " finds",
+  "startMs": 320090,
+  "endMs": 320331,
+  "timestampMs": 320210,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 320351,
+  "endMs": 320452,
+  "timestampMs": 320402,
+  "confidence": null
+ },
+ {
+  "text": " speed",
+  "startMs": 320513,
+  "endMs": 320794,
+  "timestampMs": 320654,
+  "confidence": null
+ },
+ {
+  "text": " at",
+  "startMs": 320835,
+  "endMs": 320875,
+  "timestampMs": 320855,
+  "confidence": null
+ },
+ {
+  "text": " which",
+  "startMs": 320935,
+  "endMs": 321096,
+  "timestampMs": 321016,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 321137,
+  "endMs": 321237,
+  "timestampMs": 321187,
+  "confidence": null
+ },
+ {
+  "text": " jet",
+  "startMs": 321277,
+  "endMs": 321459,
+  "timestampMs": 321368,
+  "confidence": null
+ },
+ {
+  "text": " glides",
+  "startMs": 321499,
+  "endMs": 321781,
+  "timestampMs": 321640,
+  "confidence": null
+ },
+ {
+  "text": " farthest,",
+  "startMs": 321922,
+  "endMs": 322364,
+  "timestampMs": 322143,
+  "confidence": null
+ },
+ {
+  "text": " mostly",
+  "startMs": 322666,
+  "endMs": 323009,
+  "timestampMs": 322838,
+  "confidence": null
+ },
+ {
+  "text": " by",
+  "startMs": 323049,
+  "endMs": 323170,
+  "timestampMs": 323110,
+  "confidence": null
+ },
+ {
+  "text": " feel.",
+  "startMs": 323311,
+  "endMs": 323532,
+  "timestampMs": 323422,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Meanwhile,",
+  "startMs": 324272,
+  "endMs": 324676,
+  "timestampMs": 324474,
+  "confidence": null
+ },
+ {
+  "text": " Quintal",
+  "startMs": 324939,
+  "endMs": 325322,
+  "timestampMs": 325130,
+  "confidence": null
+ },
+ {
+  "text": " does",
+  "startMs": 325383,
+  "endMs": 325524,
+  "timestampMs": 325453,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 325565,
+  "endMs": 325605,
+  "timestampMs": 325585,
+  "confidence": null
+ },
+ {
+  "text": " different",
+  "startMs": 325686,
+  "endMs": 326009,
+  "timestampMs": 325847,
+  "confidence": null
+ },
+ {
+  "text": " kind",
+  "startMs": 326029,
+  "endMs": 326231,
+  "timestampMs": 326130,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 326251,
+  "endMs": 326292,
+  "timestampMs": 326271,
+  "confidence": null
+ },
+ {
+  "text": " math.",
+  "startMs": 326373,
+  "endMs": 326595,
+  "timestampMs": 326484,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Using",
+  "startMs": 327216,
+  "endMs": 327416,
+  "timestampMs": 327316,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 327436,
+  "endMs": 327516,
+  "timestampMs": 327476,
+  "confidence": null
+ },
+ {
+  "text": " controllers'",
+  "startMs": 327556,
+  "endMs": 328057,
+  "timestampMs": 327806,
+  "confidence": null
+ },
+ {
+  "text": " radar",
+  "startMs": 328137,
+  "endMs": 328438,
+  "timestampMs": 328288,
+  "confidence": null
+ },
+ {
+  "text": " distances",
+  "startMs": 328478,
+  "endMs": 328978,
+  "timestampMs": 328728,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 329078,
+  "endMs": 329159,
+  "timestampMs": 329118,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 329199,
+  "endMs": 329279,
+  "timestampMs": 329239,
+  "confidence": null
+ },
+ {
+  "text": " altimeter,",
+  "startMs": 329339,
+  "endMs": 329819,
+  "timestampMs": 329579,
+  "confidence": null
+ },
+ {
+  "text": " he",
+  "startMs": 330140,
+  "endMs": 330240,
+  "timestampMs": 330190,
+  "confidence": null
+ },
+ {
+  "text": " works",
+  "startMs": 330300,
+  "endMs": 330540,
+  "timestampMs": 330420,
+  "confidence": null
+ },
+ {
+  "text": " out",
+  "startMs": 330601,
+  "endMs": 330701,
+  "timestampMs": 330651,
+  "confidence": null
+ },
+ {
+  "text": " that",
+  "startMs": 330741,
+  "endMs": 330841,
+  "timestampMs": 330791,
+  "confidence": null
+ },
+ {
+  "text": " they're",
+  "startMs": 330861,
+  "endMs": 331061,
+  "timestampMs": 330961,
+  "confidence": null
+ },
+ {
+  "text": " losing",
+  "startMs": 331081,
+  "endMs": 331362,
+  "timestampMs": 331222,
+  "confidence": null
+ },
+ {
+  "text": " about",
+  "startMs": 331402,
+  "endMs": 331602,
+  "timestampMs": 331502,
+  "confidence": null
+ },
+ {
+  "text": " five",
+  "startMs": 331742,
+  "endMs": 332022,
+  "timestampMs": 331882,
+  "confidence": null
+ },
+ {
+  "text": " thousand",
+  "startMs": 332082,
+  "endMs": 332423,
+  "timestampMs": 332252,
+  "confidence": null
+ },
+ {
+  "text": " feet",
+  "startMs": 332503,
+  "endMs": 332743,
+  "timestampMs": 332623,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 332803,
+  "endMs": 332924,
+  "timestampMs": 332864,
+  "confidence": null
+ },
+ {
+  "text": " every",
+  "startMs": 333084,
+  "endMs": 333304,
+  "timestampMs": 333194,
+  "confidence": null
+ },
+ {
+  "text": " ten",
+  "startMs": 333404,
+  "endMs": 333665,
+  "timestampMs": 333534,
+  "confidence": null
+ },
+ {
+  "text": " nautical",
+  "startMs": 333725,
+  "endMs": 334065,
+  "timestampMs": 333895,
+  "confidence": null
+ },
+ {
+  "text": " miles.",
+  "startMs": 334125,
+  "endMs": 334446,
+  "timestampMs": 334286,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " A",
+  "startMs": 334966,
+  "endMs": 334986,
+  "timestampMs": 334976,
+  "confidence": null
+ },
+ {
+  "text": " glide",
+  "startMs": 335026,
+  "endMs": 335267,
+  "timestampMs": 335146,
+  "confidence": null
+ },
+ {
+  "text": " ratio",
+  "startMs": 335327,
+  "endMs": 335727,
+  "timestampMs": 335527,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 335787,
+  "endMs": 335847,
+  "timestampMs": 335817,
+  "confidence": null
+ },
+ {
+  "text": " about",
+  "startMs": 335908,
+  "endMs": 336108,
+  "timestampMs": 336008,
+  "confidence": null
+ },
+ {
+  "text": " twelve",
+  "startMs": 336248,
+  "endMs": 336548,
+  "timestampMs": 336398,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 336608,
+  "endMs": 336729,
+  "timestampMs": 336668,
+  "confidence": null
+ },
+ {
+  "text": " one.",
+  "startMs": 336889,
+  "endMs": 336969,
+  "timestampMs": 336929,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " And",
+  "startMs": 337589,
+  "endMs": 337691,
+  "timestampMs": 337640,
+  "confidence": null
+ },
+ {
+  "text": " Winnipeg",
+  "startMs": 337711,
+  "endMs": 338158,
+  "timestampMs": 337934,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 338178,
+  "endMs": 338381,
+  "timestampMs": 338280,
+  "confidence": null
+ },
+ {
+  "text": " too",
+  "startMs": 338503,
+  "endMs": 338706,
+  "timestampMs": 338605,
+  "confidence": null
+ },
+ {
+  "text": " far.",
+  "startMs": 338767,
+  "endMs": 338970,
+  "timestampMs": 338869,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " They",
+  "startMs": 339492,
+  "endMs": 339594,
+  "timestampMs": 339543,
+  "confidence": null
+ },
+ {
+  "text": " aren't",
+  "startMs": 339716,
+  "endMs": 339879,
+  "timestampMs": 339798,
+  "confidence": null
+ },
+ {
+  "text": " going",
+  "startMs": 339920,
+  "endMs": 340104,
+  "timestampMs": 340012,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 340124,
+  "endMs": 340247,
+  "timestampMs": 340186,
+  "confidence": null
+ },
+ {
+  "text": " make",
+  "startMs": 340308,
+  "endMs": 340430,
+  "timestampMs": 340369,
+  "confidence": null
+ },
+ {
+  "text": " it.",
+  "startMs": 340450,
+  "endMs": 340512,
+  "timestampMs": 340481,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Here's",
+  "startMs": 341415,
+  "endMs": 341638,
+  "timestampMs": 341526,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 341679,
+  "endMs": 341760,
+  "timestampMs": 341720,
+  "confidence": null
+ },
+ {
+  "text": " second",
+  "startMs": 341862,
+  "endMs": 342166,
+  "timestampMs": 342014,
+  "confidence": null
+ },
+ {
+  "text": " piece",
+  "startMs": 342207,
+  "endMs": 342410,
+  "timestampMs": 342308,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 342430,
+  "endMs": 342491,
+  "timestampMs": 342460,
+  "confidence": null
+ },
+ {
+  "text": " luck.",
+  "startMs": 342552,
+  "endMs": 342714,
+  "timestampMs": 342633,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Quintal",
+  "startMs": 343316,
+  "endMs": 343698,
+  "timestampMs": 343507,
+  "confidence": null
+ },
+ {
+  "text": " used",
+  "startMs": 343819,
+  "endMs": 343959,
+  "timestampMs": 343889,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 344000,
+  "endMs": 344060,
+  "timestampMs": 344030,
+  "confidence": null
+ },
+ {
+  "text": " be",
+  "startMs": 344100,
+  "endMs": 344180,
+  "timestampMs": 344140,
+  "confidence": null
+ },
+ {
+  "text": " stationed",
+  "startMs": 344221,
+  "endMs": 344623,
+  "timestampMs": 344422,
+  "confidence": null
+ },
+ {
+  "text": " at",
+  "startMs": 344703,
+  "endMs": 344764,
+  "timestampMs": 344734,
+  "confidence": null
+ },
+ {
+  "text": " an",
+  "startMs": 344804,
+  "endMs": 344864,
+  "timestampMs": 344834,
+  "confidence": null
+ },
+ {
+  "text": " old",
+  "startMs": 345025,
+  "endMs": 345166,
+  "timestampMs": 345096,
+  "confidence": null
+ },
+ {
+  "text": " air",
+  "startMs": 345286,
+  "endMs": 345367,
+  "timestampMs": 345326,
+  "confidence": null
+ },
+ {
+  "text": " force",
+  "startMs": 345447,
+  "endMs": 345648,
+  "timestampMs": 345548,
+  "confidence": null
+ },
+ {
+  "text": " base",
+  "startMs": 345729,
+  "endMs": 345930,
+  "timestampMs": 345830,
+  "confidence": null
+ },
+ {
+  "text": " nearby.",
+  "startMs": 345990,
+  "endMs": 346452,
+  "timestampMs": 346221,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Gimli,",
+  "startMs": 346915,
+  "endMs": 347297,
+  "timestampMs": 347106,
+  "confidence": null
+ },
+ {
+  "text": " Manitoba.",
+  "startMs": 347357,
+  "endMs": 347940,
+  "timestampMs": 347648,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " He",
+  "startMs": 348481,
+  "endMs": 348562,
+  "timestampMs": 348522,
+  "confidence": null
+ },
+ {
+  "text": " knows",
+  "startMs": 348582,
+  "endMs": 348947,
+  "timestampMs": 348764,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 349028,
+  "endMs": 349089,
+  "timestampMs": 349058,
+  "confidence": null
+ },
+ {
+  "text": " has",
+  "startMs": 349149,
+  "endMs": 349291,
+  "timestampMs": 349220,
+  "confidence": null
+ },
+ {
+  "text": " long",
+  "startMs": 349413,
+  "endMs": 349696,
+  "timestampMs": 349554,
+  "confidence": null
+ },
+ {
+  "text": " runways.",
+  "startMs": 349757,
+  "endMs": 350142,
+  "timestampMs": 349950,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " What",
+  "startMs": 350722,
+  "endMs": 350823,
+  "timestampMs": 350772,
+  "confidence": null
+ },
+ {
+  "text": " he",
+  "startMs": 350863,
+  "endMs": 350944,
+  "timestampMs": 350904,
+  "confidence": null
+ },
+ {
+  "text": " doesn't",
+  "startMs": 351045,
+  "endMs": 351328,
+  "timestampMs": 351186,
+  "confidence": null
+ },
+ {
+  "text": " know",
+  "startMs": 351389,
+  "endMs": 351570,
+  "timestampMs": 351480,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 351752,
+  "endMs": 351813,
+  "timestampMs": 351782,
+  "confidence": null
+ },
+ {
+  "text": " that",
+  "startMs": 351833,
+  "endMs": 351934,
+  "timestampMs": 351884,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 351974,
+  "endMs": 352055,
+  "timestampMs": 352014,
+  "confidence": null
+ },
+ {
+  "text": " base",
+  "startMs": 352095,
+  "endMs": 352318,
+  "timestampMs": 352206,
+  "confidence": null
+ },
+ {
+  "text": " had",
+  "startMs": 352338,
+  "endMs": 352419,
+  "timestampMs": 352379,
+  "confidence": null
+ },
+ {
+  "text": " closed.",
+  "startMs": 352540,
+  "endMs": 352964,
+  "timestampMs": 352752,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " One",
+  "startMs": 353464,
+  "endMs": 353545,
+  "timestampMs": 353504,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 353565,
+  "endMs": 353626,
+  "timestampMs": 353596,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 353646,
+  "endMs": 353727,
+  "timestampMs": 353686,
+  "confidence": null
+ },
+ {
+  "text": " runways",
+  "startMs": 353767,
+  "endMs": 354151,
+  "timestampMs": 353959,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 354252,
+  "endMs": 354313,
+  "timestampMs": 354282,
+  "confidence": null
+ },
+ {
+  "text": " now",
+  "startMs": 354394,
+  "endMs": 354596,
+  "timestampMs": 354495,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 354718,
+  "endMs": 354758,
+  "timestampMs": 354738,
+  "confidence": null
+ },
+ {
+  "text": " drag",
+  "startMs": 354839,
+  "endMs": 355223,
+  "timestampMs": 355031,
+  "confidence": null
+ },
+ {
+  "text": " strip.",
+  "startMs": 355243,
+  "endMs": 355486,
+  "timestampMs": 355364,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " And",
+  "startMs": 356026,
+  "endMs": 356087,
+  "timestampMs": 356056,
+  "confidence": null
+ },
+ {
+  "text": " today,",
+  "startMs": 356127,
+  "endMs": 356430,
+  "timestampMs": 356278,
+  "confidence": null
+ },
+ {
+  "text": " it's",
+  "startMs": 356753,
+  "endMs": 356875,
+  "timestampMs": 356814,
+  "confidence": null
+ },
+ {
+  "text": " family",
+  "startMs": 356996,
+  "endMs": 357339,
+  "timestampMs": 357168,
+  "confidence": null
+ },
+ {
+  "text": " day",
+  "startMs": 357359,
+  "endMs": 357501,
+  "timestampMs": 357430,
+  "confidence": null
+ },
+ {
+  "text": " at",
+  "startMs": 357541,
+  "endMs": 357602,
+  "timestampMs": 357572,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 357622,
+  "endMs": 357703,
+  "timestampMs": 357662,
+  "confidence": null
+ },
+ {
+  "text": " race",
+  "startMs": 357743,
+  "endMs": 357976,
+  "timestampMs": 357859,
+  "confidence": null
+ },
+ {
+  "text": " track.",
+  "startMs": 357976,
+  "endMs": 358208,
+  "timestampMs": 358092,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Cars,",
+  "startMs": 358669,
+  "endMs": 359092,
+  "timestampMs": 358880,
+  "confidence": null
+ },
+ {
+  "text": " campers,",
+  "startMs": 359293,
+  "endMs": 359817,
+  "timestampMs": 359555,
+  "confidence": null
+ },
+ {
+  "text": " kids",
+  "startMs": 360018,
+  "endMs": 360220,
+  "timestampMs": 360119,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 360300,
+  "endMs": 360381,
+  "timestampMs": 360340,
+  "confidence": null
+ },
+ {
+  "text": " bikes,",
+  "startMs": 360441,
+  "endMs": 360743,
+  "timestampMs": 360592,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 361005,
+  "endMs": 361045,
+  "timestampMs": 361025,
+  "confidence": null
+ },
+ {
+  "text": " barbecue",
+  "startMs": 361106,
+  "endMs": 361529,
+  "timestampMs": 361318,
+  "confidence": null
+ },
+ {
+  "text": " going.",
+  "startMs": 361549,
+  "endMs": 361851,
+  "timestampMs": 361700,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " The",
+  "startMs": 362352,
+  "endMs": 362433,
+  "timestampMs": 362392,
+  "confidence": null
+ },
+ {
+  "text": " people",
+  "startMs": 362453,
+  "endMs": 362695,
+  "timestampMs": 362574,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 362755,
+  "endMs": 362816,
+  "timestampMs": 362785,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 362836,
+  "endMs": 362917,
+  "timestampMs": 362876,
+  "confidence": null
+ },
+ {
+  "text": " ground",
+  "startMs": 362957,
+  "endMs": 363239,
+  "timestampMs": 363098,
+  "confidence": null
+ },
+ {
+  "text": " can't",
+  "startMs": 363380,
+  "endMs": 363683,
+  "timestampMs": 363532,
+  "confidence": null
+ },
+ {
+  "text": " hear",
+  "startMs": 363783,
+  "endMs": 364005,
+  "timestampMs": 363894,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 364066,
+  "endMs": 364086,
+  "timestampMs": 364076,
+  "confidence": null
+ },
+ {
+  "text": " jet",
+  "startMs": 364146,
+  "endMs": 364368,
+  "timestampMs": 364257,
+  "confidence": null
+ },
+ {
+  "text": " with",
+  "startMs": 364409,
+  "endMs": 364550,
+  "timestampMs": 364480,
+  "confidence": null
+ },
+ {
+  "text": " no",
+  "startMs": 364610,
+  "endMs": 364711,
+  "timestampMs": 364660,
+  "confidence": null
+ },
+ {
+  "text": " engines.",
+  "startMs": 364812,
+  "endMs": 365074,
+  "timestampMs": 364943,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " They",
+  "startMs": 365555,
+  "endMs": 365656,
+  "timestampMs": 365606,
+  "confidence": null
+ },
+ {
+  "text": " won't",
+  "startMs": 365696,
+  "endMs": 365878,
+  "timestampMs": 365787,
+  "confidence": null
+ },
+ {
+  "text": " know",
+  "startMs": 365918,
+  "endMs": 366039,
+  "timestampMs": 365978,
+  "confidence": null
+ },
+ {
+  "text": " it's",
+  "startMs": 366080,
+  "endMs": 366181,
+  "timestampMs": 366130,
+  "confidence": null
+ },
+ {
+  "text": " coming",
+  "startMs": 366241,
+  "endMs": 366564,
+  "timestampMs": 366403,
+  "confidence": null
+ },
+ {
+  "text": " until",
+  "startMs": 366685,
+  "endMs": 366907,
+  "timestampMs": 366796,
+  "confidence": null
+ },
+ {
+  "text": " it's",
+  "startMs": 366948,
+  "endMs": 367049,
+  "timestampMs": 366998,
+  "confidence": null
+ },
+ {
+  "text": " almost",
+  "startMs": 367250,
+  "endMs": 367573,
+  "timestampMs": 367412,
+  "confidence": null
+ },
+ {
+  "text": " there.",
+  "startMs": 367634,
+  "endMs": 367876,
+  "timestampMs": 367755,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " With",
+  "startMs": 368577,
+  "endMs": 368698,
+  "timestampMs": 368638,
+  "confidence": null
+ },
+ {
+  "text": " no",
+  "startMs": 368778,
+  "endMs": 368940,
+  "timestampMs": 368859,
+  "confidence": null
+ },
+ {
+  "text": " hydraulic",
+  "startMs": 368980,
+  "endMs": 369403,
+  "timestampMs": 369192,
+  "confidence": null
+ },
+ {
+  "text": " power,",
+  "startMs": 369443,
+  "endMs": 369786,
+  "timestampMs": 369614,
+  "confidence": null
+ },
+ {
+  "text": " they",
+  "startMs": 369987,
+  "endMs": 370108,
+  "timestampMs": 370048,
+  "confidence": null
+ },
+ {
+  "text": " drop",
+  "startMs": 370168,
+  "endMs": 370450,
+  "timestampMs": 370309,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 370471,
+  "endMs": 370551,
+  "timestampMs": 370511,
+  "confidence": null
+ },
+ {
+  "text": " landing",
+  "startMs": 370591,
+  "endMs": 370873,
+  "timestampMs": 370732,
+  "confidence": null
+ },
+ {
+  "text": " gear",
+  "startMs": 370894,
+  "endMs": 371115,
+  "timestampMs": 371004,
+  "confidence": null
+ },
+ {
+  "text": " by",
+  "startMs": 371156,
+  "endMs": 371276,
+  "timestampMs": 371216,
+  "confidence": null
+ },
+ {
+  "text": " gravity.",
+  "startMs": 371357,
+  "endMs": 371780,
+  "timestampMs": 371568,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " The",
+  "startMs": 372261,
+  "endMs": 372342,
+  "timestampMs": 372302,
+  "confidence": null
+ },
+ {
+  "text": " main",
+  "startMs": 372382,
+  "endMs": 372563,
+  "timestampMs": 372472,
+  "confidence": null
+ },
+ {
+  "text": " wheels",
+  "startMs": 372603,
+  "endMs": 372865,
+  "timestampMs": 372734,
+  "confidence": null
+ },
+ {
+  "text": " lock.",
+  "startMs": 372925,
+  "endMs": 373207,
+  "timestampMs": 373066,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " The",
+  "startMs": 373549,
+  "endMs": 373650,
+  "timestampMs": 373600,
+  "confidence": null
+ },
+ {
+  "text": " nose",
+  "startMs": 373710,
+  "endMs": 373932,
+  "timestampMs": 373821,
+  "confidence": null
+ },
+ {
+  "text": " wheel",
+  "startMs": 373972,
+  "endMs": 374214,
+  "timestampMs": 374093,
+  "confidence": null
+ },
+ {
+  "text": " doesn't.",
+  "startMs": 374455,
+  "endMs": 374797,
+  "timestampMs": 374626,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " And",
+  "startMs": 375200,
+  "endMs": 375260,
+  "timestampMs": 375230,
+  "confidence": null
+ },
+ {
+  "text": " they're",
+  "startMs": 375280,
+  "endMs": 375482,
+  "timestampMs": 375381,
+  "confidence": null
+ },
+ {
+  "text": " too",
+  "startMs": 375502,
+  "endMs": 375703,
+  "timestampMs": 375602,
+  "confidence": null
+ },
+ {
+  "text": " high.",
+  "startMs": 375743,
+  "endMs": 375965,
+  "timestampMs": 375854,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Coming",
+  "startMs": 376505,
+  "endMs": 376747,
+  "timestampMs": 376626,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 376808,
+  "endMs": 376909,
+  "timestampMs": 376858,
+  "confidence": null
+ },
+ {
+  "text": " this",
+  "startMs": 376969,
+  "endMs": 377151,
+  "timestampMs": 377060,
+  "confidence": null
+ },
+ {
+  "text": " steep,",
+  "startMs": 377212,
+  "endMs": 377515,
+  "timestampMs": 377364,
+  "confidence": null
+ },
+ {
+  "text": " they'll",
+  "startMs": 377636,
+  "endMs": 377979,
+  "timestampMs": 377808,
+  "confidence": null
+ },
+ {
+  "text": " overshoot",
+  "startMs": 377999,
+  "endMs": 378463,
+  "timestampMs": 378231,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 378504,
+  "endMs": 378585,
+  "timestampMs": 378544,
+  "confidence": null
+ },
+ {
+  "text": " runway.",
+  "startMs": 378625,
+  "endMs": 378948,
+  "timestampMs": 378786,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " So",
+  "startMs": 379508,
+  "endMs": 379589,
+  "timestampMs": 379548,
+  "confidence": null
+ },
+ {
+  "text": " Pearson",
+  "startMs": 379669,
+  "endMs": 380032,
+  "timestampMs": 379850,
+  "confidence": null
+ },
+ {
+  "text": " does",
+  "startMs": 380052,
+  "endMs": 380213,
+  "timestampMs": 380133,
+  "confidence": null
+ },
+ {
+  "text": " something",
+  "startMs": 380274,
+  "endMs": 380596,
+  "timestampMs": 380435,
+  "confidence": null
+ },
+ {
+  "text": " no",
+  "startMs": 380616,
+  "endMs": 380979,
+  "timestampMs": 380798,
+  "confidence": null
+ },
+ {
+  "text": " one",
+  "startMs": 381060,
+  "endMs": 381160,
+  "timestampMs": 381110,
+  "confidence": null
+ },
+ {
+  "text": " does",
+  "startMs": 381201,
+  "endMs": 381422,
+  "timestampMs": 381312,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 381443,
+  "endMs": 381564,
+  "timestampMs": 381504,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 381624,
+  "endMs": 381644,
+  "timestampMs": 381634,
+  "confidence": null
+ },
+ {
+  "text": " seven-sixty-seven.",
+  "startMs": 381705,
+  "endMs": 382551,
+  "timestampMs": 382128,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " A",
+  "startMs": 383112,
+  "endMs": 383132,
+  "timestampMs": 383122,
+  "confidence": null
+ },
+ {
+  "text": " forward",
+  "startMs": 383294,
+  "endMs": 383697,
+  "timestampMs": 383496,
+  "confidence": null
+ },
+ {
+  "text": " slip,",
+  "startMs": 383798,
+  "endMs": 384101,
+  "timestampMs": 383950,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 384464,
+  "endMs": 384504,
+  "timestampMs": 384484,
+  "confidence": null
+ },
+ {
+  "text": " glider",
+  "startMs": 384585,
+  "endMs": 384908,
+  "timestampMs": 384746,
+  "confidence": null
+ },
+ {
+  "text": " pilot's",
+  "startMs": 384948,
+  "endMs": 385291,
+  "timestampMs": 385120,
+  "confidence": null
+ },
+ {
+  "text": " trick.",
+  "startMs": 385352,
+  "endMs": 385554,
+  "timestampMs": 385453,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " He",
+  "startMs": 386115,
+  "endMs": 386175,
+  "timestampMs": 386145,
+  "confidence": null
+ },
+ {
+  "text": " crosses",
+  "startMs": 386255,
+  "endMs": 386636,
+  "timestampMs": 386446,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 386676,
+  "endMs": 386736,
+  "timestampMs": 386706,
+  "confidence": null
+ },
+ {
+  "text": " controls",
+  "startMs": 386776,
+  "endMs": 387236,
+  "timestampMs": 387006,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 387316,
+  "endMs": 387396,
+  "timestampMs": 387356,
+  "confidence": null
+ },
+ {
+  "text": " turns",
+  "startMs": 387476,
+  "endMs": 387777,
+  "timestampMs": 387626,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 387817,
+  "endMs": 387897,
+  "timestampMs": 387857,
+  "confidence": null
+ },
+ {
+  "text": " jet",
+  "startMs": 387937,
+  "endMs": 388137,
+  "timestampMs": 388037,
+  "confidence": null
+ },
+ {
+  "text": " partly",
+  "startMs": 388257,
+  "endMs": 388598,
+  "timestampMs": 388428,
+  "confidence": null
+ },
+ {
+  "text": " sideways",
+  "startMs": 388718,
+  "endMs": 389158,
+  "timestampMs": 388938,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 389198,
+  "endMs": 389318,
+  "timestampMs": 389258,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 389338,
+  "endMs": 389418,
+  "timestampMs": 389378,
+  "confidence": null
+ },
+ {
+  "text": " air,",
+  "startMs": 389519,
+  "endMs": 389659,
+  "timestampMs": 389589,
+  "confidence": null
+ },
+ {
+  "text": " using",
+  "startMs": 389959,
+  "endMs": 390139,
+  "timestampMs": 390049,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 390179,
+  "endMs": 390259,
+  "timestampMs": 390219,
+  "confidence": null
+ },
+ {
+  "text": " whole",
+  "startMs": 390399,
+  "endMs": 390640,
+  "timestampMs": 390520,
+  "confidence": null
+ },
+ {
+  "text": " fuselage",
+  "startMs": 390720,
+  "endMs": 391260,
+  "timestampMs": 390990,
+  "confidence": null
+ },
+ {
+  "text": " as",
+  "startMs": 391320,
+  "endMs": 391401,
+  "timestampMs": 391360,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 391441,
+  "endMs": 391481,
+  "timestampMs": 391461,
+  "confidence": null
+ },
+ {
+  "text": " brake.",
+  "startMs": 391561,
+  "endMs": 391841,
+  "timestampMs": 391701,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " The",
+  "startMs": 392421,
+  "endMs": 392501,
+  "timestampMs": 392461,
+  "confidence": null
+ },
+ {
+  "text": " airliner",
+  "startMs": 392582,
+  "endMs": 392984,
+  "timestampMs": 392783,
+  "confidence": null
+ },
+ {
+  "text": " drops",
+  "startMs": 393105,
+  "endMs": 393467,
+  "timestampMs": 393286,
+  "confidence": null
+ },
+ {
+  "text": " like",
+  "startMs": 393508,
+  "endMs": 393628,
+  "timestampMs": 393568,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 393669,
+  "endMs": 393709,
+  "timestampMs": 393689,
+  "confidence": null
+ },
+ {
+  "text": " stone,",
+  "startMs": 393769,
+  "endMs": 394111,
+  "timestampMs": 393940,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 394353,
+  "endMs": 394433,
+  "timestampMs": 394393,
+  "confidence": null
+ },
+ {
+  "text": " at",
+  "startMs": 394474,
+  "endMs": 394514,
+  "timestampMs": 394494,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 394554,
+  "endMs": 394635,
+  "timestampMs": 394594,
+  "confidence": null
+ },
+ {
+  "text": " last",
+  "startMs": 394735,
+  "endMs": 395037,
+  "timestampMs": 394886,
+  "confidence": null
+ },
+ {
+  "text": " moment,",
+  "startMs": 395097,
+  "endMs": 395379,
+  "timestampMs": 395238,
+  "confidence": null
+ },
+ {
+  "text": " he",
+  "startMs": 395520,
+  "endMs": 395601,
+  "timestampMs": 395560,
+  "confidence": null
+ },
+ {
+  "text": " straightens",
+  "startMs": 395701,
+  "endMs": 396084,
+  "timestampMs": 395893,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 396124,
+  "endMs": 396164,
+  "timestampMs": 396144,
+  "confidence": null
+ },
+ {
+  "text": " out.",
+  "startMs": 396245,
+  "endMs": 396325,
+  "timestampMs": 396285,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " The",
+  "startMs": 396825,
+  "endMs": 396926,
+  "timestampMs": 396876,
+  "confidence": null
+ },
+ {
+  "text": " main",
+  "startMs": 397008,
+  "endMs": 397150,
+  "timestampMs": 397079,
+  "confidence": null
+ },
+ {
+  "text": " wheels",
+  "startMs": 397251,
+  "endMs": 397515,
+  "timestampMs": 397383,
+  "confidence": null
+ },
+ {
+  "text": " hit",
+  "startMs": 397637,
+  "endMs": 397799,
+  "timestampMs": 397718,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 397820,
+  "endMs": 397941,
+  "timestampMs": 397880,
+  "confidence": null
+ },
+ {
+  "text": " runway.",
+  "startMs": 397982,
+  "endMs": 398185,
+  "timestampMs": 398084,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Tires",
+  "startMs": 398667,
+  "endMs": 399007,
+  "timestampMs": 398837,
+  "confidence": null
+ },
+ {
+  "text": " burst.",
+  "startMs": 399127,
+  "endMs": 399468,
+  "timestampMs": 399298,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " The",
+  "startMs": 399728,
+  "endMs": 399828,
+  "timestampMs": 399778,
+  "confidence": null
+ },
+ {
+  "text": " nose",
+  "startMs": 399888,
+  "endMs": 400088,
+  "timestampMs": 399988,
+  "confidence": null
+ },
+ {
+  "text": " gear",
+  "startMs": 400108,
+  "endMs": 400308,
+  "timestampMs": 400208,
+  "confidence": null
+ },
+ {
+  "text": " collapses,",
+  "startMs": 400349,
+  "endMs": 400929,
+  "timestampMs": 400639,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 401089,
+  "endMs": 401169,
+  "timestampMs": 401129,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 401209,
+  "endMs": 401289,
+  "timestampMs": 401249,
+  "confidence": null
+ },
+ {
+  "text": " nose",
+  "startMs": 401349,
+  "endMs": 401590,
+  "timestampMs": 401470,
+  "confidence": null
+ },
+ {
+  "text": " scrapes",
+  "startMs": 401730,
+  "endMs": 402110,
+  "timestampMs": 401920,
+  "confidence": null
+ },
+ {
+  "text": " along",
+  "startMs": 402170,
+  "endMs": 402370,
+  "timestampMs": 402270,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 402410,
+  "endMs": 402490,
+  "timestampMs": 402450,
+  "confidence": null
+ },
+ {
+  "text": " concrete",
+  "startMs": 402530,
+  "endMs": 402951,
+  "timestampMs": 402740,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 402991,
+  "endMs": 403071,
+  "timestampMs": 403031,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 403091,
+  "endMs": 403131,
+  "timestampMs": 403111,
+  "confidence": null
+ },
+ {
+  "text": " shower",
+  "startMs": 403311,
+  "endMs": 403692,
+  "timestampMs": 403501,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 403712,
+  "endMs": 403772,
+  "timestampMs": 403742,
+  "confidence": null
+ },
+ {
+  "text": " sparks.",
+  "startMs": 403852,
+  "endMs": 404192,
+  "timestampMs": 404022,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Pearson",
+  "startMs": 404813,
+  "endMs": 405219,
+  "timestampMs": 405016,
+  "confidence": null
+ },
+ {
+  "text": " stands",
+  "startMs": 405341,
+  "endMs": 405686,
+  "timestampMs": 405514,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 405727,
+  "endMs": 405808,
+  "timestampMs": 405768,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 405828,
+  "endMs": 405909,
+  "timestampMs": 405868,
+  "confidence": null
+ },
+ {
+  "text": " brakes.",
+  "startMs": 405930,
+  "endMs": 406214,
+  "timestampMs": 406072,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " The",
+  "startMs": 406754,
+  "endMs": 406835,
+  "timestampMs": 406794,
+  "confidence": null
+ },
+ {
+  "text": " jet",
+  "startMs": 406895,
+  "endMs": 407076,
+  "timestampMs": 406986,
+  "confidence": null
+ },
+ {
+  "text": " stops",
+  "startMs": 407197,
+  "endMs": 407520,
+  "timestampMs": 407358,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 407580,
+  "endMs": 407620,
+  "timestampMs": 407600,
+  "confidence": null
+ },
+ {
+  "text": " few",
+  "startMs": 407802,
+  "endMs": 407963,
+  "timestampMs": 407883,
+  "confidence": null
+ },
+ {
+  "text": " hundred",
+  "startMs": 408044,
+  "endMs": 408285,
+  "timestampMs": 408164,
+  "confidence": null
+ },
+ {
+  "text": " feet",
+  "startMs": 408366,
+  "endMs": 408568,
+  "timestampMs": 408467,
+  "confidence": null
+ },
+ {
+  "text": " from",
+  "startMs": 408608,
+  "endMs": 408749,
+  "timestampMs": 408678,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 408769,
+  "endMs": 408830,
+  "timestampMs": 408799,
+  "confidence": null
+ },
+ {
+  "text": " people",
+  "startMs": 408890,
+  "endMs": 409172,
+  "timestampMs": 409031,
+  "confidence": null
+ },
+ {
+  "text": " at",
+  "startMs": 409212,
+  "endMs": 409273,
+  "timestampMs": 409242,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 409313,
+  "endMs": 409394,
+  "timestampMs": 409354,
+  "confidence": null
+ },
+ {
+  "text": " end",
+  "startMs": 409414,
+  "endMs": 409515,
+  "timestampMs": 409464,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 409535,
+  "endMs": 409595,
+  "timestampMs": 409565,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 409615,
+  "endMs": 409696,
+  "timestampMs": 409656,
+  "confidence": null
+ },
+ {
+  "text": " strip.",
+  "startMs": 409736,
+  "endMs": 409938,
+  "timestampMs": 409837,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " There's",
+  "startMs": 410538,
+  "endMs": 410721,
+  "timestampMs": 410630,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 410741,
+  "endMs": 410781,
+  "timestampMs": 410761,
+  "confidence": null
+ },
+ {
+  "text": " small",
+  "startMs": 410862,
+  "endMs": 411146,
+  "timestampMs": 411004,
+  "confidence": null
+ },
+ {
+  "text": " fire",
+  "startMs": 411268,
+  "endMs": 411552,
+  "timestampMs": 411410,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 411593,
+  "endMs": 411653,
+  "timestampMs": 411623,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 411674,
+  "endMs": 411755,
+  "timestampMs": 411714,
+  "confidence": null
+ },
+ {
+  "text": " nose.",
+  "startMs": 411816,
+  "endMs": 412059,
+  "timestampMs": 411938,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " People",
+  "startMs": 412539,
+  "endMs": 412741,
+  "timestampMs": 412640,
+  "confidence": null
+ },
+ {
+  "text": " from",
+  "startMs": 412781,
+  "endMs": 412882,
+  "timestampMs": 412832,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 412902,
+  "endMs": 413002,
+  "timestampMs": 412952,
+  "confidence": null
+ },
+ {
+  "text": " race",
+  "startMs": 413043,
+  "endMs": 413254,
+  "timestampMs": 413149,
+  "confidence": null
+ },
+ {
+  "text": " track",
+  "startMs": 413254,
+  "endMs": 413466,
+  "timestampMs": 413360,
+  "confidence": null
+ },
+ {
+  "text": " run",
+  "startMs": 413627,
+  "endMs": 413788,
+  "timestampMs": 413708,
+  "confidence": null
+ },
+ {
+  "text": " over",
+  "startMs": 413869,
+  "endMs": 414030,
+  "timestampMs": 413950,
+  "confidence": null
+ },
+ {
+  "text": " with",
+  "startMs": 414070,
+  "endMs": 414191,
+  "timestampMs": 414130,
+  "confidence": null
+ },
+ {
+  "text": " fire",
+  "startMs": 414272,
+  "endMs": 414533,
+  "timestampMs": 414403,
+  "confidence": null
+ },
+ {
+  "text": " extinguishers",
+  "startMs": 414554,
+  "endMs": 415118,
+  "timestampMs": 414836,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 415178,
+  "endMs": 415259,
+  "timestampMs": 415218,
+  "confidence": null
+ },
+ {
+  "text": " put",
+  "startMs": 415319,
+  "endMs": 415480,
+  "timestampMs": 415400,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 415500,
+  "endMs": 415561,
+  "timestampMs": 415530,
+  "confidence": null
+ },
+ {
+  "text": " out.",
+  "startMs": 415641,
+  "endMs": 415722,
+  "timestampMs": 415682,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " The",
+  "startMs": 416262,
+  "endMs": 416363,
+  "timestampMs": 416312,
+  "confidence": null
+ },
+ {
+  "text": " passengers",
+  "startMs": 416383,
+  "endMs": 416889,
+  "timestampMs": 416636,
+  "confidence": null
+ },
+ {
+  "text": " evacuate",
+  "startMs": 416990,
+  "endMs": 417535,
+  "timestampMs": 417263,
+  "confidence": null
+ },
+ {
+  "text": " down",
+  "startMs": 417576,
+  "endMs": 417737,
+  "timestampMs": 417657,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 417778,
+  "endMs": 417859,
+  "timestampMs": 417818,
+  "confidence": null
+ },
+ {
+  "text": " slides.",
+  "startMs": 417899,
+  "endMs": 418243,
+  "timestampMs": 418071,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " With",
+  "startMs": 418744,
+  "endMs": 418845,
+  "timestampMs": 418794,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 418865,
+  "endMs": 418945,
+  "timestampMs": 418905,
+  "confidence": null
+ },
+ {
+  "text": " nose",
+  "startMs": 419006,
+  "endMs": 419187,
+  "timestampMs": 419096,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 419248,
+  "endMs": 419308,
+  "timestampMs": 419278,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 419328,
+  "endMs": 419409,
+  "timestampMs": 419368,
+  "confidence": null
+ },
+ {
+  "text": " ground,",
+  "startMs": 419449,
+  "endMs": 419751,
+  "timestampMs": 419600,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 419953,
+  "endMs": 420053,
+  "timestampMs": 420003,
+  "confidence": null
+ },
+ {
+  "text": " rear",
+  "startMs": 420134,
+  "endMs": 420355,
+  "timestampMs": 420244,
+  "confidence": null
+ },
+ {
+  "text": " slides",
+  "startMs": 420376,
+  "endMs": 420698,
+  "timestampMs": 420537,
+  "confidence": null
+ },
+ {
+  "text": " are",
+  "startMs": 420758,
+  "endMs": 420859,
+  "timestampMs": 420808,
+  "confidence": null
+ },
+ {
+  "text": " almost",
+  "startMs": 421020,
+  "endMs": 421342,
+  "timestampMs": 421181,
+  "confidence": null
+ },
+ {
+  "text": " vertical.",
+  "startMs": 421463,
+  "endMs": 421846,
+  "timestampMs": 421654,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " A",
+  "startMs": 422466,
+  "endMs": 422486,
+  "timestampMs": 422476,
+  "confidence": null
+ },
+ {
+  "text": " few",
+  "startMs": 422588,
+  "endMs": 422750,
+  "timestampMs": 422669,
+  "confidence": null
+ },
+ {
+  "text": " people",
+  "startMs": 422770,
+  "endMs": 422993,
+  "timestampMs": 422881,
+  "confidence": null
+ },
+ {
+  "text": " are",
+  "startMs": 423054,
+  "endMs": 423175,
+  "timestampMs": 423114,
+  "confidence": null
+ },
+ {
+  "text": " hurt",
+  "startMs": 423195,
+  "endMs": 423398,
+  "timestampMs": 423297,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 423439,
+  "endMs": 423499,
+  "timestampMs": 423469,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 423540,
+  "endMs": 423641,
+  "timestampMs": 423590,
+  "confidence": null
+ },
+ {
+  "text": " way",
+  "startMs": 423662,
+  "endMs": 423763,
+  "timestampMs": 423712,
+  "confidence": null
+ },
+ {
+  "text": " down.",
+  "startMs": 423803,
+  "endMs": 424006,
+  "timestampMs": 423904,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Nobody",
+  "startMs": 424587,
+  "endMs": 424932,
+  "timestampMs": 424760,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 425034,
+  "endMs": 425095,
+  "timestampMs": 425064,
+  "confidence": null
+ },
+ {
+  "text": " seriously",
+  "startMs": 425115,
+  "endMs": 425704,
+  "timestampMs": 425410,
+  "confidence": null
+ },
+ {
+  "text": " hurt.",
+  "startMs": 425745,
+  "endMs": 425887,
+  "timestampMs": 425816,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Seventeen",
+  "startMs": 426629,
+  "endMs": 427152,
+  "timestampMs": 426890,
+  "confidence": null
+ },
+ {
+  "text": " minutes",
+  "startMs": 427212,
+  "endMs": 427474,
+  "timestampMs": 427343,
+  "confidence": null
+ },
+ {
+  "text": " after",
+  "startMs": 427554,
+  "endMs": 427735,
+  "timestampMs": 427644,
+  "confidence": null
+ },
+ {
+  "text": " running",
+  "startMs": 427796,
+  "endMs": 427997,
+  "timestampMs": 427896,
+  "confidence": null
+ },
+ {
+  "text": " out",
+  "startMs": 428037,
+  "endMs": 428117,
+  "timestampMs": 428077,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 428158,
+  "endMs": 428218,
+  "timestampMs": 428188,
+  "confidence": null
+ },
+ {
+  "text": " fuel,",
+  "startMs": 428278,
+  "endMs": 428580,
+  "timestampMs": 428429,
+  "confidence": null
+ },
+ {
+  "text": " sixty-nine",
+  "startMs": 428982,
+  "endMs": 429586,
+  "timestampMs": 429284,
+  "confidence": null
+ },
+ {
+  "text": " people",
+  "startMs": 429646,
+  "endMs": 429988,
+  "timestampMs": 429817,
+  "confidence": null
+ },
+ {
+  "text": " walk",
+  "startMs": 430169,
+  "endMs": 430390,
+  "timestampMs": 430280,
+  "confidence": null
+ },
+ {
+  "text": " away.",
+  "startMs": 430451,
+  "endMs": 430672,
+  "timestampMs": 430562,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " So",
+  "startMs": 431412,
+  "endMs": 431575,
+  "timestampMs": 431494,
+  "confidence": null
+ },
+ {
+  "text": " who",
+  "startMs": 431860,
+  "endMs": 431962,
+  "timestampMs": 431911,
+  "confidence": null
+ },
+ {
+  "text": " was",
+  "startMs": 431982,
+  "endMs": 432105,
+  "timestampMs": 432044,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 432145,
+  "endMs": 432206,
+  "timestampMs": 432176,
+  "confidence": null
+ },
+ {
+  "text": " blame?",
+  "startMs": 432268,
+  "endMs": 432492,
+  "timestampMs": 432380,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Air",
+  "startMs": 433193,
+  "endMs": 433254,
+  "timestampMs": 433224,
+  "confidence": null
+ },
+ {
+  "text": " Canada's",
+  "startMs": 433336,
+  "endMs": 433725,
+  "timestampMs": 433530,
+  "confidence": null
+ },
+ {
+  "text": " answer:",
+  "startMs": 433787,
+  "endMs": 434012,
+  "timestampMs": 433900,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 434453,
+  "endMs": 434555,
+  "timestampMs": 434504,
+  "confidence": null
+ },
+ {
+  "text": " crew",
+  "startMs": 434615,
+  "endMs": 434920,
+  "timestampMs": 434768,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 435042,
+  "endMs": 435143,
+  "timestampMs": 435092,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 435164,
+  "endMs": 435225,
+  "timestampMs": 435194,
+  "confidence": null
+ },
+ {
+  "text": " mechanics.",
+  "startMs": 435286,
+  "endMs": 435712,
+  "timestampMs": 435499,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Pearson",
+  "startMs": 436373,
+  "endMs": 436778,
+  "timestampMs": 436576,
+  "confidence": null
+ },
+ {
+  "text": " was",
+  "startMs": 436798,
+  "endMs": 436919,
+  "timestampMs": 436858,
+  "confidence": null
+ },
+ {
+  "text": " demoted",
+  "startMs": 436980,
+  "endMs": 437384,
+  "timestampMs": 437182,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 437465,
+  "endMs": 437566,
+  "timestampMs": 437516,
+  "confidence": null
+ },
+ {
+  "text": " six",
+  "startMs": 437708,
+  "endMs": 437951,
+  "timestampMs": 437830,
+  "confidence": null
+ },
+ {
+  "text": " months.",
+  "startMs": 438011,
+  "endMs": 438214,
+  "timestampMs": 438112,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Quintal",
+  "startMs": 438654,
+  "endMs": 439018,
+  "timestampMs": 438836,
+  "confidence": null
+ },
+ {
+  "text": " was",
+  "startMs": 439059,
+  "endMs": 439180,
+  "timestampMs": 439120,
+  "confidence": null
+ },
+ {
+  "text": " suspended",
+  "startMs": 439200,
+  "endMs": 439706,
+  "timestampMs": 439453,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 439746,
+  "endMs": 439868,
+  "timestampMs": 439807,
+  "confidence": null
+ },
+ {
+  "text": " two",
+  "startMs": 439949,
+  "endMs": 440131,
+  "timestampMs": 440040,
+  "confidence": null
+ },
+ {
+  "text": " weeks.",
+  "startMs": 440171,
+  "endMs": 440414,
+  "timestampMs": 440292,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Three",
+  "startMs": 441014,
+  "endMs": 441196,
+  "timestampMs": 441105,
+  "confidence": null
+ },
+ {
+  "text": " ground",
+  "startMs": 441237,
+  "endMs": 441480,
+  "timestampMs": 441359,
+  "confidence": null
+ },
+ {
+  "text": " workers",
+  "startMs": 441520,
+  "endMs": 441824,
+  "timestampMs": 441672,
+  "confidence": null
+ },
+ {
+  "text": " were",
+  "startMs": 441865,
+  "endMs": 441966,
+  "timestampMs": 441916,
+  "confidence": null
+ },
+ {
+  "text": " suspended",
+  "startMs": 442007,
+  "endMs": 442432,
+  "timestampMs": 442220,
+  "confidence": null
+ },
+ {
+  "text": " too.",
+  "startMs": 442513,
+  "endMs": 442655,
+  "timestampMs": 442584,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Then",
+  "startMs": 443375,
+  "endMs": 443576,
+  "timestampMs": 443476,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 443757,
+  "endMs": 443838,
+  "timestampMs": 443798,
+  "confidence": null
+ },
+ {
+  "text": " official",
+  "startMs": 443898,
+  "endMs": 444261,
+  "timestampMs": 444080,
+  "confidence": null
+ },
+ {
+  "text": " board",
+  "startMs": 444301,
+  "endMs": 444502,
+  "timestampMs": 444402,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 444522,
+  "endMs": 444583,
+  "timestampMs": 444552,
+  "confidence": null
+ },
+ {
+  "text": " inquiry",
+  "startMs": 444643,
+  "endMs": 445046,
+  "timestampMs": 444844,
+  "confidence": null
+ },
+ {
+  "text": " reported",
+  "startMs": 445106,
+  "endMs": 445569,
+  "timestampMs": 445338,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 445630,
+  "endMs": 445690,
+  "timestampMs": 445660,
+  "confidence": null
+ },
+ {
+  "text": " 1985.",
+  "startMs": 445750,
+  "endMs": 446616,
+  "timestampMs": 446183,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " It",
+  "startMs": 447116,
+  "endMs": 447177,
+  "timestampMs": 447146,
+  "confidence": null
+ },
+ {
+  "text": " spread",
+  "startMs": 447258,
+  "endMs": 447521,
+  "timestampMs": 447390,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 447582,
+  "endMs": 447683,
+  "timestampMs": 447632,
+  "confidence": null
+ },
+ {
+  "text": " blame",
+  "startMs": 447703,
+  "endMs": 447966,
+  "timestampMs": 447834,
+  "confidence": null
+ },
+ {
+  "text": " much",
+  "startMs": 448189,
+  "endMs": 448371,
+  "timestampMs": 448280,
+  "confidence": null
+ },
+ {
+  "text": " wider.",
+  "startMs": 448493,
+  "endMs": 448776,
+  "timestampMs": 448634,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Weak",
+  "startMs": 449396,
+  "endMs": 449601,
+  "timestampMs": 449499,
+  "confidence": null
+ },
+ {
+  "text": " procedures.",
+  "startMs": 449703,
+  "endMs": 450236,
+  "timestampMs": 449970,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Not",
+  "startMs": 450656,
+  "endMs": 450757,
+  "timestampMs": 450706,
+  "confidence": null
+ },
+ {
+  "text": " enough",
+  "startMs": 450797,
+  "endMs": 450979,
+  "timestampMs": 450888,
+  "confidence": null
+ },
+ {
+  "text": " training",
+  "startMs": 451101,
+  "endMs": 451464,
+  "timestampMs": 451282,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 451505,
+  "endMs": 451565,
+  "timestampMs": 451535,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 451586,
+  "endMs": 451666,
+  "timestampMs": 451626,
+  "confidence": null
+ },
+ {
+  "text": " new",
+  "startMs": 451727,
+  "endMs": 451848,
+  "timestampMs": 451788,
+  "confidence": null
+ },
+ {
+  "text": " metric",
+  "startMs": 451909,
+  "endMs": 452192,
+  "timestampMs": 452050,
+  "confidence": null
+ },
+ {
+  "text": " aircraft.",
+  "startMs": 452252,
+  "endMs": 452677,
+  "timestampMs": 452465,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " No",
+  "startMs": 453157,
+  "endMs": 453318,
+  "timestampMs": 453237,
+  "confidence": null
+ },
+ {
+  "text": " clear",
+  "startMs": 453419,
+  "endMs": 453680,
+  "timestampMs": 453549,
+  "confidence": null
+ },
+ {
+  "text": " owner",
+  "startMs": 453821,
+  "endMs": 454022,
+  "timestampMs": 453922,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 454083,
+  "endMs": 454163,
+  "timestampMs": 454123,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 454183,
+  "endMs": 454264,
+  "timestampMs": 454224,
+  "confidence": null
+ },
+ {
+  "text": " fuel",
+  "startMs": 454364,
+  "endMs": 454565,
+  "timestampMs": 454464,
+  "confidence": null
+ },
+ {
+  "text": " calculation",
+  "startMs": 454626,
+  "endMs": 455209,
+  "timestampMs": 454918,
+  "confidence": null
+ },
+ {
+  "text": " once",
+  "startMs": 455310,
+  "endMs": 455431,
+  "timestampMs": 455370,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 455471,
+  "endMs": 455551,
+  "timestampMs": 455511,
+  "confidence": null
+ },
+ {
+  "text": " flight",
+  "startMs": 455612,
+  "endMs": 455833,
+  "timestampMs": 455722,
+  "confidence": null
+ },
+ {
+  "text": " engineer",
+  "startMs": 455873,
+  "endMs": 456175,
+  "timestampMs": 456024,
+  "confidence": null
+ },
+ {
+  "text": " was",
+  "startMs": 456215,
+  "endMs": 456336,
+  "timestampMs": 456275,
+  "confidence": null
+ },
+ {
+  "text": " gone.",
+  "startMs": 456376,
+  "endMs": 456638,
+  "timestampMs": 456507,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " In",
+  "startMs": 457238,
+  "endMs": 457298,
+  "timestampMs": 457268,
+  "confidence": null
+ },
+ {
+  "text": " other",
+  "startMs": 457338,
+  "endMs": 457499,
+  "timestampMs": 457418,
+  "confidence": null
+ },
+ {
+  "text": " words:",
+  "startMs": 457539,
+  "endMs": 457780,
+  "timestampMs": 457660,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 458101,
+  "endMs": 458221,
+  "timestampMs": 458161,
+  "confidence": null
+ },
+ {
+  "text": " system",
+  "startMs": 458302,
+  "endMs": 458703,
+  "timestampMs": 458502,
+  "confidence": null
+ },
+ {
+  "text": " set",
+  "startMs": 458803,
+  "endMs": 459004,
+  "timestampMs": 458904,
+  "confidence": null
+ },
+ {
+  "text": " these",
+  "startMs": 459044,
+  "endMs": 459205,
+  "timestampMs": 459124,
+  "confidence": null
+ },
+ {
+  "text": " people",
+  "startMs": 459245,
+  "endMs": 459526,
+  "timestampMs": 459386,
+  "confidence": null
+ },
+ {
+  "text": " up",
+  "startMs": 459646,
+  "endMs": 459726,
+  "timestampMs": 459686,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 459787,
+  "endMs": 459907,
+  "timestampMs": 459847,
+  "confidence": null
+ },
+ {
+  "text": " fail,",
+  "startMs": 460027,
+  "endMs": 460328,
+  "timestampMs": 460178,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 460730,
+  "endMs": 460830,
+  "timestampMs": 460780,
+  "confidence": null
+ },
+ {
+  "text": " then",
+  "startMs": 460910,
+  "endMs": 461131,
+  "timestampMs": 461020,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 461151,
+  "endMs": 461171,
+  "timestampMs": 461161,
+  "confidence": null
+ },
+ {
+  "text": " couple",
+  "startMs": 461573,
+  "endMs": 461854,
+  "timestampMs": 461713,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 461894,
+  "endMs": 461954,
+  "timestampMs": 461924,
+  "confidence": null
+ },
+ {
+  "text": " them",
+  "startMs": 461994,
+  "endMs": 462155,
+  "timestampMs": 462074,
+  "confidence": null
+ },
+ {
+  "text": " saved",
+  "startMs": 462456,
+  "endMs": 462817,
+  "timestampMs": 462636,
+  "confidence": null
+ },
+ {
+  "text": " everyone.",
+  "startMs": 463038,
+  "endMs": 463439,
+  "timestampMs": 463239,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Pearson",
+  "startMs": 464040,
+  "endMs": 464401,
+  "timestampMs": 464220,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 464421,
+  "endMs": 464502,
+  "timestampMs": 464462,
+  "confidence": null
+ },
+ {
+  "text": " Quintal",
+  "startMs": 464542,
+  "endMs": 464903,
+  "timestampMs": 464722,
+  "confidence": null
+ },
+ {
+  "text": " later",
+  "startMs": 465043,
+  "endMs": 465304,
+  "timestampMs": 465174,
+  "confidence": null
+ },
+ {
+  "text": " received",
+  "startMs": 465345,
+  "endMs": 465686,
+  "timestampMs": 465516,
+  "confidence": null
+ },
+ {
+  "text": " an",
+  "startMs": 465706,
+  "endMs": 465766,
+  "timestampMs": 465736,
+  "confidence": null
+ },
+ {
+  "text": " award",
+  "startMs": 465826,
+  "endMs": 466208,
+  "timestampMs": 466017,
+  "confidence": null
+ },
+ {
+  "text": " from",
+  "startMs": 466228,
+  "endMs": 466348,
+  "timestampMs": 466288,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 466368,
+  "endMs": 466468,
+  "timestampMs": 466418,
+  "confidence": null
+ },
+ {
+  "text": " international",
+  "startMs": 466569,
+  "endMs": 467191,
+  "timestampMs": 466880,
+  "confidence": null
+ },
+ {
+  "text": " aviation",
+  "startMs": 467311,
+  "endMs": 467833,
+  "timestampMs": 467572,
+  "confidence": null
+ },
+ {
+  "text": " federation",
+  "startMs": 467853,
+  "endMs": 468395,
+  "timestampMs": 468124,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 468516,
+  "endMs": 468636,
+  "timestampMs": 468576,
+  "confidence": null
+ },
+ {
+  "text": " outstanding",
+  "startMs": 468797,
+  "endMs": 469539,
+  "timestampMs": 469168,
+  "confidence": null
+ },
+ {
+  "text": " airmanship.",
+  "startMs": 469639,
+  "endMs": 470081,
+  "timestampMs": 469860,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " So",
+  "startMs": 470881,
+  "endMs": 471023,
+  "timestampMs": 470952,
+  "confidence": null
+ },
+ {
+  "text": " here's",
+  "startMs": 471267,
+  "endMs": 471470,
+  "timestampMs": 471369,
+  "confidence": null
+ },
+ {
+  "text": " my",
+  "startMs": 471490,
+  "endMs": 471592,
+  "timestampMs": 471541,
+  "confidence": null
+ },
+ {
+  "text": " diagnosis.",
+  "startMs": 471632,
+  "endMs": 472221,
+  "timestampMs": 471927,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Three",
+  "startMs": 472842,
+  "endMs": 473063,
+  "timestampMs": 472952,
+  "confidence": null
+ },
+ {
+  "text": " failures,",
+  "startMs": 473104,
+  "endMs": 473546,
+  "timestampMs": 473325,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 473788,
+  "endMs": 473888,
+  "timestampMs": 473838,
+  "confidence": null
+ },
+ {
+  "text": " none",
+  "startMs": 474090,
+  "endMs": 474291,
+  "timestampMs": 474190,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 474311,
+  "endMs": 474371,
+  "timestampMs": 474341,
+  "confidence": null
+ },
+ {
+  "text": " them",
+  "startMs": 474412,
+  "endMs": 474552,
+  "timestampMs": 474482,
+  "confidence": null
+ },
+ {
+  "text": " was",
+  "startMs": 474673,
+  "endMs": 474814,
+  "timestampMs": 474744,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 474874,
+  "endMs": 474915,
+  "timestampMs": 474894,
+  "confidence": null
+ },
+ {
+  "text": " person",
+  "startMs": 474955,
+  "endMs": 475277,
+  "timestampMs": 475116,
+  "confidence": null
+ },
+ {
+  "text": " being",
+  "startMs": 475337,
+  "endMs": 475539,
+  "timestampMs": 475438,
+  "confidence": null
+ },
+ {
+  "text": " stupid.",
+  "startMs": 475679,
+  "endMs": 476102,
+  "timestampMs": 475890,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " One.",
+  "startMs": 476943,
+  "endMs": 477043,
+  "timestampMs": 476993,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " A",
+  "startMs": 477563,
+  "endMs": 477583,
+  "timestampMs": 477573,
+  "confidence": null
+ },
+ {
+  "text": " change",
+  "startMs": 477644,
+  "endMs": 478070,
+  "timestampMs": 477857,
+  "confidence": null
+ },
+ {
+  "text": " with",
+  "startMs": 478172,
+  "endMs": 478314,
+  "timestampMs": 478243,
+  "confidence": null
+ },
+ {
+  "text": " no",
+  "startMs": 478456,
+  "endMs": 478659,
+  "timestampMs": 478558,
+  "confidence": null
+ },
+ {
+  "text": " owner.",
+  "startMs": 478760,
+  "endMs": 478963,
+  "timestampMs": 478862,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " The",
+  "startMs": 479423,
+  "endMs": 479504,
+  "timestampMs": 479464,
+  "confidence": null
+ },
+ {
+  "text": " flight",
+  "startMs": 479564,
+  "endMs": 479786,
+  "timestampMs": 479675,
+  "confidence": null
+ },
+ {
+  "text": " engineer",
+  "startMs": 479826,
+  "endMs": 480168,
+  "timestampMs": 479997,
+  "confidence": null
+ },
+ {
+  "text": " disappeared,",
+  "startMs": 480188,
+  "endMs": 480752,
+  "timestampMs": 480470,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 481014,
+  "endMs": 481115,
+  "timestampMs": 481064,
+  "confidence": null
+ },
+ {
+  "text": " so",
+  "startMs": 481216,
+  "endMs": 481357,
+  "timestampMs": 481287,
+  "confidence": null
+ },
+ {
+  "text": " did",
+  "startMs": 481397,
+  "endMs": 481518,
+  "timestampMs": 481458,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 481538,
+  "endMs": 481618,
+  "timestampMs": 481578,
+  "confidence": null
+ },
+ {
+  "text": " job",
+  "startMs": 481659,
+  "endMs": 481880,
+  "timestampMs": 481770,
+  "confidence": null
+ },
+ {
+  "text": " he",
+  "startMs": 481920,
+  "endMs": 482001,
+  "timestampMs": 481960,
+  "confidence": null
+ },
+ {
+  "text": " used",
+  "startMs": 482061,
+  "endMs": 482182,
+  "timestampMs": 482121,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 482223,
+  "endMs": 482283,
+  "timestampMs": 482253,
+  "confidence": null
+ },
+ {
+  "text": " do.",
+  "startMs": 482323,
+  "endMs": 482424,
+  "timestampMs": 482374,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Two.",
+  "startMs": 483188,
+  "endMs": 483364,
+  "timestampMs": 483276,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " A",
+  "startMs": 483884,
+  "endMs": 483904,
+  "timestampMs": 483894,
+  "confidence": null
+ },
+ {
+  "text": " handover",
+  "startMs": 483985,
+  "endMs": 484471,
+  "timestampMs": 484228,
+  "confidence": null
+ },
+ {
+  "text": " with",
+  "startMs": 484633,
+  "endMs": 484774,
+  "timestampMs": 484703,
+  "confidence": null
+ },
+ {
+  "text": " no",
+  "startMs": 484956,
+  "endMs": 485138,
+  "timestampMs": 485047,
+  "confidence": null
+ },
+ {
+  "text": " paper",
+  "startMs": 485199,
+  "endMs": 485462,
+  "timestampMs": 485330,
+  "confidence": null
+ },
+ {
+  "text": " trail.",
+  "startMs": 485502,
+  "endMs": 485685,
+  "timestampMs": 485594,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " One",
+  "startMs": 486265,
+  "endMs": 486365,
+  "timestampMs": 486315,
+  "confidence": null
+ },
+ {
+  "text": " conversation,",
+  "startMs": 486406,
+  "endMs": 487088,
+  "timestampMs": 486747,
+  "confidence": null
+ },
+ {
+  "text": " two",
+  "startMs": 487389,
+  "endMs": 487570,
+  "timestampMs": 487480,
+  "confidence": null
+ },
+ {
+  "text": " understandings,",
+  "startMs": 487630,
+  "endMs": 488272,
+  "timestampMs": 487951,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 488513,
+  "endMs": 488593,
+  "timestampMs": 488553,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 488634,
+  "endMs": 488674,
+  "timestampMs": 488654,
+  "confidence": null
+ },
+ {
+  "text": " broken",
+  "startMs": 488774,
+  "endMs": 489115,
+  "timestampMs": 488944,
+  "confidence": null
+ },
+ {
+  "text": " gauge",
+  "startMs": 489176,
+  "endMs": 489517,
+  "timestampMs": 489346,
+  "confidence": null
+ },
+ {
+  "text": " that",
+  "startMs": 489557,
+  "endMs": 489677,
+  "timestampMs": 489617,
+  "confidence": null
+ },
+ {
+  "text": " everybody",
+  "startMs": 489878,
+  "endMs": 490239,
+  "timestampMs": 490058,
+  "confidence": null
+ },
+ {
+  "text": " thought",
+  "startMs": 490300,
+  "endMs": 490540,
+  "timestampMs": 490420,
+  "confidence": null
+ },
+ {
+  "text": " somebody",
+  "startMs": 490701,
+  "endMs": 491062,
+  "timestampMs": 490882,
+  "confidence": null
+ },
+ {
+  "text": " else",
+  "startMs": 491263,
+  "endMs": 491444,
+  "timestampMs": 491354,
+  "confidence": null
+ },
+ {
+  "text": " had",
+  "startMs": 491484,
+  "endMs": 491604,
+  "timestampMs": 491544,
+  "confidence": null
+ },
+ {
+  "text": " approved.",
+  "startMs": 491644,
+  "endMs": 492066,
+  "timestampMs": 491855,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Three.",
+  "startMs": 492748,
+  "endMs": 492964,
+  "timestampMs": 492856,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Numbers",
+  "startMs": 493506,
+  "endMs": 493892,
+  "timestampMs": 493699,
+  "confidence": null
+ },
+ {
+  "text": " without",
+  "startMs": 494034,
+  "endMs": 494501,
+  "timestampMs": 494268,
+  "confidence": null
+ },
+ {
+  "text": " units.",
+  "startMs": 494663,
+  "endMs": 494887,
+  "timestampMs": 494775,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " A",
+  "startMs": 495507,
+  "endMs": 495527,
+  "timestampMs": 495517,
+  "confidence": null
+ },
+ {
+  "text": " calculation",
+  "startMs": 495567,
+  "endMs": 496151,
+  "timestampMs": 495859,
+  "confidence": null
+ },
+ {
+  "text": " can",
+  "startMs": 496171,
+  "endMs": 496312,
+  "timestampMs": 496242,
+  "confidence": null
+ },
+ {
+  "text": " be",
+  "startMs": 496332,
+  "endMs": 496432,
+  "timestampMs": 496382,
+  "confidence": null
+ },
+ {
+  "text": " perfectly",
+  "startMs": 496553,
+  "endMs": 496995,
+  "timestampMs": 496774,
+  "confidence": null
+ },
+ {
+  "text": " checked",
+  "startMs": 497056,
+  "endMs": 497378,
+  "timestampMs": 497217,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 497539,
+  "endMs": 497639,
+  "timestampMs": 497589,
+  "confidence": null
+ },
+ {
+  "text": " still",
+  "startMs": 497740,
+  "endMs": 498021,
+  "timestampMs": 497880,
+  "confidence": null
+ },
+ {
+  "text": " be",
+  "startMs": 498061,
+  "endMs": 498182,
+  "timestampMs": 498121,
+  "confidence": null
+ },
+ {
+  "text": " completely",
+  "startMs": 498222,
+  "endMs": 498886,
+  "timestampMs": 498554,
+  "confidence": null
+ },
+ {
+  "text": " wrong.",
+  "startMs": 498947,
+  "endMs": 499208,
+  "timestampMs": 499078,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " And",
+  "startMs": 499788,
+  "endMs": 499891,
+  "timestampMs": 499840,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 499912,
+  "endMs": 499974,
+  "timestampMs": 499943,
+  "confidence": null
+ },
+ {
+  "text": " aircraft?",
+  "startMs": 500015,
+  "endMs": 500406,
+  "timestampMs": 500210,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " It",
+  "startMs": 500908,
+  "endMs": 500968,
+  "timestampMs": 500938,
+  "confidence": null
+ },
+ {
+  "text": " was",
+  "startMs": 500988,
+  "endMs": 501089,
+  "timestampMs": 501038,
+  "confidence": null
+ },
+ {
+  "text": " repaired",
+  "startMs": 501149,
+  "endMs": 501531,
+  "timestampMs": 501340,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 501552,
+  "endMs": 501733,
+  "timestampMs": 501643,
+  "confidence": null
+ },
+ {
+  "text": " flew",
+  "startMs": 501813,
+  "endMs": 502014,
+  "timestampMs": 501914,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 502054,
+  "endMs": 502155,
+  "timestampMs": 502104,
+  "confidence": null
+ },
+ {
+  "text": " Air",
+  "startMs": 502215,
+  "endMs": 502336,
+  "timestampMs": 502275,
+  "confidence": null
+ },
+ {
+  "text": " Canada",
+  "startMs": 502376,
+  "endMs": 502738,
+  "timestampMs": 502557,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 502778,
+  "endMs": 502899,
+  "timestampMs": 502838,
+  "confidence": null
+ },
+ {
+  "text": " almost",
+  "startMs": 502979,
+  "endMs": 503241,
+  "timestampMs": 503110,
+  "confidence": null
+ },
+ {
+  "text": " twenty-five",
+  "startMs": 503361,
+  "endMs": 504126,
+  "timestampMs": 503744,
+  "confidence": null
+ },
+ {
+  "text": " more",
+  "startMs": 504206,
+  "endMs": 504407,
+  "timestampMs": 504306,
+  "confidence": null
+ },
+ {
+  "text": " years.",
+  "startMs": 504488,
+  "endMs": 504729,
+  "timestampMs": 504608,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Its",
+  "startMs": 505349,
+  "endMs": 505471,
+  "timestampMs": 505410,
+  "confidence": null
+ },
+ {
+  "text": " nickname",
+  "startMs": 505531,
+  "endMs": 505896,
+  "timestampMs": 505714,
+  "confidence": null
+ },
+ {
+  "text": " followed",
+  "startMs": 505997,
+  "endMs": 506301,
+  "timestampMs": 506149,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 506321,
+  "endMs": 506382,
+  "timestampMs": 506352,
+  "confidence": null
+ },
+ {
+  "text": " everywhere:",
+  "startMs": 506605,
+  "endMs": 506990,
+  "timestampMs": 506798,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 507470,
+  "endMs": 507572,
+  "timestampMs": 507521,
+  "confidence": null
+ },
+ {
+  "text": " Gimli",
+  "startMs": 507675,
+  "endMs": 508022,
+  "timestampMs": 507848,
+  "confidence": null
+ },
+ {
+  "text": " Glider.",
+  "startMs": 508063,
+  "endMs": 508370,
+  "timestampMs": 508216,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " So,",
+  "startMs": 509070,
+  "endMs": 509271,
+  "timestampMs": 509170,
+  "confidence": null
+ },
+ {
+  "text": " write",
+  "startMs": 509712,
+  "endMs": 509913,
+  "timestampMs": 509812,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 509953,
+  "endMs": 510053,
+  "timestampMs": 510003,
+  "confidence": null
+ },
+ {
+  "text": " units",
+  "startMs": 510154,
+  "endMs": 510394,
+  "timestampMs": 510274,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 510555,
+  "endMs": 510635,
+  "timestampMs": 510595,
+  "confidence": null
+ },
+ {
+  "text": " every",
+  "startMs": 510896,
+  "endMs": 511137,
+  "timestampMs": 511016,
+  "confidence": null
+ },
+ {
+  "text": " line.",
+  "startMs": 511177,
+  "endMs": 511438,
+  "timestampMs": 511308,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Even",
+  "startMs": 511980,
+  "endMs": 512120,
+  "timestampMs": 512050,
+  "confidence": null
+ },
+ {
+  "text": " when",
+  "startMs": 512160,
+  "endMs": 512261,
+  "timestampMs": 512210,
+  "confidence": null
+ },
+ {
+  "text": " you're",
+  "startMs": 512301,
+  "endMs": 512482,
+  "timestampMs": 512391,
+  "confidence": null
+ },
+ {
+  "text": " sure.",
+  "startMs": 512522,
+  "endMs": 512762,
+  "timestampMs": 512642,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Especially",
+  "startMs": 513264,
+  "endMs": 514007,
+  "timestampMs": 513636,
+  "confidence": null
+ },
+ {
+  "text": " when",
+  "startMs": 514147,
+  "endMs": 514268,
+  "timestampMs": 514208,
+  "confidence": null
+ },
+ {
+  "text": " you're",
+  "startMs": 514288,
+  "endMs": 514468,
+  "timestampMs": 514378,
+  "confidence": null
+ },
+ {
+  "text": " sure.",
+  "startMs": 514488,
+  "endMs": 514669,
+  "timestampMs": 514579,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Air",
+  "startMs": 515600,
+  "endMs": 515762,
+  "timestampMs": 515681,
+  "confidence": null
+ },
+ {
+  "text": " Canada",
+  "startMs": 515802,
+  "endMs": 516207,
+  "timestampMs": 516004,
+  "confidence": null
+ },
+ {
+  "text": " Flight",
+  "startMs": 516308,
+  "endMs": 516510,
+  "timestampMs": 516409,
+  "confidence": null
+ },
+ {
+  "text": " 143.",
+  "startMs": 516672,
+  "endMs": 517380,
+  "timestampMs": 517026,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " July",
+  "startMs": 517820,
+  "endMs": 518083,
+  "timestampMs": 517952,
+  "confidence": null
+ },
+ {
+  "text": " 23,",
+  "startMs": 518143,
+  "endMs": 519012,
+  "timestampMs": 518577,
+  "confidence": null
+ },
+ {
+  "text": " 1983.",
+  "startMs": 519012,
+  "endMs": 519880,
+  "timestampMs": 519446,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Thanks",
+  "startMs": 520501,
+  "endMs": 520683,
+  "timestampMs": 520592,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 520704,
+  "endMs": 520825,
+  "timestampMs": 520764,
+  "confidence": null
+ },
+ {
+  "text": " watching.",
+  "startMs": 520865,
+  "endMs": 521149,
+  "timestampMs": 521007,
+  "confidence": null,
+  "pageBreakAfter": true
+ }
+]

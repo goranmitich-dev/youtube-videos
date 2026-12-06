@@ -1,0 +1,1611 @@
+{
+ "fps": 30,
+ "durationInFrames": 16324,
+ "pauses": [
+  {
+   "voiceoverAt": 18.164,
+   "seconds": 3,
+   "videoFrame": 545
+  },
+  {
+   "voiceoverAt": 239.838,
+   "seconds": 3,
+   "videoFrame": 7285
+  },
+  {
+   "voiceoverAt": 292.58,
+   "seconds": 5,
+   "videoFrame": 8957
+  },
+  {
+   "voiceoverAt": 410.188,
+   "seconds": 5,
+   "videoFrame": 12636
+  },
+  {
+   "voiceoverAt": 430.922,
+   "seconds": 4,
+   "videoFrame": 13408
+  }
+ ],
+ "shots": [
+  {
+   "n": 1,
+   "kind": "shot",
+   "chapter": "41,000 feet, no fuel",
+   "type": "3D",
+   "visual": "Fade up: evening sky above the clouds. A white 767 with a red tail cruises toward camera, slow push-in.",
+   "text": "Date box: 23 JULY 1983 · OVER ONTARIO",
+   "from": 0,
+   "durationInFrames": 73,
+   "beats": []
+  },
+  {
+   "n": 2,
+   "kind": "shot",
+   "chapter": "41,000 feet, no fuel",
+   "type": "3D",
+   "visual": "Tracking shot alongside the jet; the data box fills in.",
+   "text": "Data box: ALT 41,000 ft · ON BOARD 69",
+   "from": 73,
+   "durationInFrames": 224,
+   "beats": []
+  },
+  {
+   "n": 3,
+   "kind": "shot",
+   "chapter": "41,000 feet, no fuel",
+   "type": "3D",
+   "visual": "Close on the left engine: the fan spools down to a stop, contrail ends.",
+   "text": "Data box: ENGINES 2 → 1",
+   "from": 296,
+   "durationInFrames": 167,
+   "beats": [
+    {
+     "at": 64,
+     "visual": "Cut to the right engine: it stops too. Silence.",
+     "text": "Data box: ENGINES 0"
+    },
+    {
+     "at": 110,
+     "visual": "Fuel gauge face, needle falls to empty (stylized).",
+     "text": "FUEL: 0"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "shot",
+   "chapter": "41,000 feet, no fuel",
+   "type": "3D",
+   "visual": "Wide: the jet gliding silently, tiny against a huge sunset sky.",
+   "text": "QUESTION: HOW?",
+   "from": 464,
+   "durationInFrames": 81,
+   "beats": []
+  },
+  {
+   "n": 5,
+   "kind": "pause",
+   "chapter": "41,000 feet, no fuel",
+   "type": "Title card",
+   "visual": "The glider silhouette crosses the frame; title fades in. Music sting.",
+   "text": "THE GIMLI GLIDER / A unit mix-up left a passenger jet with no fuel at 41,000 feet.",
+   "from": 545,
+   "durationInFrames": 104,
+   "beats": []
+  },
+  {
+   "n": 6,
+   "kind": "shot",
+   "chapter": "41,000 feet, no fuel",
+   "type": "2D",
+   "visual": "Flight strip card slides in on the navy grid.",
+   "text": "AIR CANADA FLIGHT 143 · BOEING 767-200 · MONTREAL → OTTAWA → EDMONTON",
+   "from": 648,
+   "durationInFrames": 90,
+   "beats": []
+  },
+  {
+   "n": 7,
+   "kind": "shot",
+   "chapter": "41,000 feet, no fuel",
+   "type": "2D kinetic",
+   "visual": "A parchment card: MIRACLE, with a soft glow.",
+   "text": "A MIRACLE STORY",
+   "from": 738,
+   "durationInFrames": 107,
+   "beats": []
+  },
+  {
+   "n": 8,
+   "kind": "shot",
+   "chapter": "41,000 feet, no fuel",
+   "type": "2D",
+   "visual": "Case file slides in and opens.",
+   "text": "PROJECT POST-MORTEM · FLIGHT 143 · STATUS: OUT OF FUEL",
+   "from": 845,
+   "durationInFrames": 186,
+   "beats": []
+  },
+  {
+   "n": 9,
+   "kind": "shot",
+   "chapter": "41,000 feet, no fuel",
+   "type": "2D kinetic",
+   "visual": "Three tabs appear on their words: a gauge icon, a calculator, a page with one number circled in red.",
+   "text": "A BROKEN GAUGE · A CALCULATOR · ONE NUMBER",
+   "from": 1031,
+   "durationInFrames": 166,
+   "beats": []
+  },
+  {
+   "n": 10,
+   "kind": "shot",
+   "chapter": "A new jet, a new unit",
+   "type": "2D",
+   "visual": "Map of Canada on the navy grid; a maple-leaf ruler flips from inches to centimeters.",
+   "text": "1970s · CANADA GOES METRIC",
+   "from": 1197,
+   "durationInFrames": 115,
+   "beats": []
+  },
+  {
+   "n": 11,
+   "kind": "shot",
+   "chapter": "A new jet, a new unit",
+   "type": "2D",
+   "visual": "Road sign flips from 60 mph to 100 km/h.",
+   "text": "MILES → KILOMETERS",
+   "from": 1312,
+   "durationInFrames": 104,
+   "beats": [
+    {
+     "at": 50,
+     "visual": "Gas pump display flips from gallons to liters.",
+     "text": "GALLONS → LITERS"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "kind": "shot",
+   "chapter": "A new jet, a new unit",
+   "type": "2D",
+   "visual": "Airline fleet silhouettes; only some turn teal (metric), the rest stay orange (imperial).",
+   "text": "SLOWLY. UNEVENLY.",
+   "from": 1417,
+   "durationInFrames": 116,
+   "beats": []
+  },
+  {
+   "n": 13,
+   "kind": "shot",
+   "chapter": "A new jet, a new unit",
+   "type": "3D",
+   "visual": "Hangar: the new 767 under work lights, red tail, push-in.",
+   "text": "Label: BOEING 767-200 · METRIC",
+   "from": 1533,
+   "durationInFrames": 148,
+   "beats": []
+  },
+  {
+   "n": 14,
+   "kind": "shot",
+   "chapter": "A new jet, a new unit",
+   "type": "2D",
+   "visual": "Fuel unit card: KILOGRAMS in teal.",
+   "text": "FUEL IN KILOGRAMS",
+   "from": 1681,
+   "durationInFrames": 73,
+   "beats": []
+  },
+  {
+   "n": 15,
+   "kind": "shot",
+   "chapter": "A new jet, a new unit",
+   "type": "2D",
+   "visual": "Split: older jets with POUNDS in orange; refueler trucks and ground crew in orange too.",
+   "text": "EVERYONE ELSE: POUNDS",
+   "from": 1753,
+   "durationInFrames": 148,
+   "beats": []
+  },
+  {
+   "n": 16,
+   "kind": "shot",
+   "chapter": "A new jet, a new unit",
+   "type": "3D",
+   "visual": "Cockpit of the 767, wide, glowing screens.",
+   "text": "",
+   "from": 1901,
+   "durationInFrames": 90,
+   "beats": []
+  },
+  {
+   "n": 17,
+   "kind": "shot",
+   "chapter": "A new jet, a new unit",
+   "type": "3D",
+   "visual": "Two seats lit; the third (engineer) station is missing.",
+   "text": "TWO-PERSON COCKPIT",
+   "from": 1991,
+   "durationInFrames": 80,
+   "beats": []
+  },
+  {
+   "n": 18,
+   "kind": "shot",
+   "chapter": "A new jet, a new unit",
+   "type": "3D",
+   "visual": "Older three-person cockpit: the flight engineer's panel with fuel gauges highlighted.",
+   "text": "Label: FLIGHT ENGINEER · OWNED THE FUEL FIGURES",
+   "from": 2071,
+   "durationInFrames": 141,
+   "beats": []
+  },
+  {
+   "n": 19,
+   "kind": "shot",
+   "chapter": "A new jet, a new unit",
+   "type": "3D",
+   "visual": "Back in the 767: the fuel page on a screen, computer chip icon.",
+   "text": "Label: THE COMPUTER",
+   "from": 2212,
+   "durationInFrames": 91,
+   "beats": []
+  },
+  {
+   "n": 20,
+   "kind": "shot",
+   "chapter": "A new jet, a new unit",
+   "type": "2D",
+   "visual": "Org-chart card: FUEL CALCULATION box with no line to anyone; question mark.",
+   "text": "WHOSE JOB?",
+   "from": 2302,
+   "durationInFrames": 144,
+   "beats": []
+  },
+  {
+   "n": 21,
+   "kind": "shot",
+   "chapter": "A new jet, a new unit",
+   "type": "2D kinetic",
+   "visual": "Three cards: NEW AIRCRAFT · NEW UNIT · NO OWNER; the third drops between two chairs.",
+   "text": "NEW AIRCRAFT · NEW UNIT · NO OWNER",
+   "from": 2446,
+   "durationInFrames": 209,
+   "beats": []
+  },
+  {
+   "n": 22,
+   "kind": "shot",
+   "chapter": "The gauges go blank",
+   "type": "3D",
+   "visual": "The jet at a gate at dusk, slow orbit; registration label.",
+   "text": "Label: C-GAUN · FLEET 604",
+   "from": 2656,
+   "durationInFrames": 148,
+   "beats": [
+    {
+     "at": 103,
+     "visual": "Calendar card: MARCH → JULY 1983.",
+     "text": "4 MONTHS OLD"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "kind": "shot",
+   "chapter": "The gauges go blank",
+   "type": "3D",
+   "visual": "Cutaway: wing tanks with sensors, wires running to a gray box.",
+   "text": "Label: FUEL QUANTITY INFORMATION SYSTEM",
+   "from": 2803,
+   "durationInFrames": 109,
+   "beats": []
+  },
+  {
+   "n": 24,
+   "kind": "shot",
+   "chapter": "The gauges go blank",
+   "type": "3D",
+   "visual": "Signals travel from tank sensors to the box to three fuel gauges on the overhead panel.",
+   "text": "",
+   "from": 2912,
+   "durationInFrames": 109,
+   "beats": []
+  },
+  {
+   "n": 25,
+   "kind": "shot",
+   "chapter": "The gauges go blank",
+   "type": "2D",
+   "visual": "Diagram: two channels side by side, A and B; B lights when A is crossed out.",
+   "text": "CHANNEL A · CHANNEL B",
+   "from": 3020,
+   "durationInFrames": 120,
+   "beats": []
+  },
+  {
+   "n": 26,
+   "kind": "shot",
+   "chapter": "The gauges go blank",
+   "type": "2D",
+   "visual": "Macro on the circuit board: one solder joint, dull and cracked; red pin.",
+   "text": "Label: BAD SOLDER JOINT",
+   "from": 3140,
+   "durationInFrames": 204,
+   "beats": [
+    {
+     "at": 89,
+     "visual": "Both channels flicker and go gray.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "kind": "shot",
+   "chapter": "The gauges go blank",
+   "type": "3D",
+   "visual": "Cockpit overhead: the three fuel gauges go blank.",
+   "text": "FUEL GAUGES: BLANK",
+   "from": 3344,
+   "durationInFrames": 62,
+   "beats": []
+  },
+  {
+   "n": 28,
+   "kind": "shot",
+   "chapter": "The gauges go blank",
+   "type": "2D",
+   "visual": "Rulebook (Minimum Equipment List) opens; a line highlights.",
+   "text": "MINIMUM EQUIPMENT LIST",
+   "from": 3406,
+   "durationInFrames": 228,
+   "beats": [
+    {
+     "at": 45,
+     "visual": "Stamp: NO GO.",
+     "text": "NO WORKING FUEL GAUGES = NO DISPATCH"
+    },
+    {
+     "at": 168,
+     "visual": "Map: Edmonton → Montreal route line draws.",
+     "text": "THE HANDOVER CHAIN"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "kind": "shot",
+   "chapter": "The gauges go blank",
+   "type": "3D",
+   "visual": "Edmonton: a technician pulls a circuit breaker and hangs a tag on it.",
+   "text": "Label: BREAKER PULLED · TAGGED",
+   "from": 3634,
+   "durationInFrames": 186,
+   "beats": []
+  },
+  {
+   "n": 30,
+   "kind": "shot",
+   "chapter": "The gauges go blank",
+   "type": "2D",
+   "visual": "Gauges come back on; plane icon flies Edmonton → Montreal.",
+   "text": "EDMONTON → MONTREAL",
+   "from": 3820,
+   "durationInFrames": 109,
+   "beats": []
+  },
+  {
+   "n": 31,
+   "kind": "shot",
+   "chapter": "The gauges go blank",
+   "type": "3D",
+   "visual": "Montreal: a different technician runs a test, pushes the breaker back in.",
+   "text": "Label: BREAKER RESET",
+   "from": 3928,
+   "durationInFrames": 208,
+   "beats": [
+    {
+     "at": 145,
+     "visual": "Gauges go blank again.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "kind": "shot",
+   "chapter": "The gauges go blank",
+   "type": "2D",
+   "visual": "A phone rings; the technician walks out of frame; the tag hangs, breaker still in.",
+   "text": "CALLED AWAY",
+   "from": 4137,
+   "durationInFrames": 85,
+   "beats": []
+  },
+  {
+   "n": 33,
+   "kind": "shot",
+   "chapter": "The gauges go blank",
+   "type": "3D",
+   "visual": "Cockpit at night: the captain looks up at the blank gauges.",
+   "text": "Label: CAPT. BOB PEARSON",
+   "from": 4221,
+   "durationInFrames": 131,
+   "beats": []
+  },
+  {
+   "n": 34,
+   "kind": "shot",
+   "chapter": "The gauges go blank",
+   "type": "2D",
+   "visual": "Two speech bubbles from one conversation: 'fuel gauge problem' → two different thought bubbles.",
+   "text": "WHAT WAS SAID ≠ WHAT WAS HEARD",
+   "from": 4353,
+   "durationInFrames": 262,
+   "beats": [
+    {
+     "at": 196,
+     "visual": "Thought bubble: 'IT FLEW IN LIKE THAT → IT'S FINE'.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "kind": "shot",
+   "chapter": "The gauges go blank",
+   "type": "2D",
+   "visual": "Two silhouettes, one bubble, two different pictures.",
+   "text": "1 CONVERSATION · 2 UNDERSTANDINGS",
+   "from": 4614,
+   "durationInFrames": 143,
+   "beats": []
+  },
+  {
+   "n": 36,
+   "kind": "shot",
+   "chapter": "The gauges go blank",
+   "type": "2D kinetic",
+   "visual": "Cards: NOBODY LIED. / NOBODY CHECKED.",
+   "text": "NOBODY LIED",
+   "from": 4757,
+   "durationInFrames": 92,
+   "beats": [
+    {
+     "at": 38,
+     "visual": "Second card lands with a thud.",
+     "text": "NOBODY CHECKED"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "kind": "shot",
+   "chapter": "The math",
+   "type": "3D",
+   "visual": "Night apron in Montreal, floodlights, the jet and a fuel truck.",
+   "text": "Date box: 22–23 JULY 1983 · MONTREAL",
+   "from": 4849,
+   "durationInFrames": 97,
+   "beats": [
+    {
+     "at": 53,
+     "visual": "Ground crew walk under the wing with flashlights.",
+     "text": "DO IT BY HAND"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "kind": "shot",
+   "chapter": "The math",
+   "type": "3D",
+   "visual": "Close: a drip stick drawn down from under the wing; inset of a car dipstick.",
+   "text": "Label: DRIP STICK",
+   "from": 4946,
+   "durationInFrames": 172,
+   "beats": []
+  },
+  {
+   "n": 39,
+   "kind": "shot",
+   "chapter": "The math",
+   "type": "2D",
+   "visual": "Lookup chart: centimeters → liters.",
+   "text": "READING → LITERS",
+   "from": 5118,
+   "durationInFrames": 68,
+   "beats": []
+  },
+  {
+   "n": 40,
+   "kind": "shot",
+   "chapter": "The math",
+   "type": "2D",
+   "visual": "FuelSum card starts: the first line appears.",
+   "text": "7,682 L IN THE TANKS",
+   "from": 5186,
+   "durationInFrames": 135,
+   "beats": []
+  },
+  {
+   "n": 41,
+   "kind": "shot",
+   "chapter": "The math",
+   "type": "2D",
+   "visual": "Target line: needed fuel, teal.",
+   "text": "NEEDED: 22,300 kg",
+   "from": 5321,
+   "durationInFrames": 134,
+   "beats": []
+  },
+  {
+   "n": 42,
+   "kind": "shot",
+   "chapter": "The math",
+   "type": "2D",
+   "visual": "Arrow from liters to kilograms with a blank box between.",
+   "text": "LITERS → KILOGRAMS",
+   "from": 5455,
+   "durationInFrames": 117,
+   "beats": []
+  },
+  {
+   "n": 43,
+   "kind": "shot",
+   "chapter": "The math",
+   "type": "2D",
+   "visual": "The blank box labeled DENSITY.",
+   "text": "DENSITY = ?",
+   "from": 5571,
+   "durationInFrames": 78,
+   "beats": []
+  },
+  {
+   "n": 44,
+   "kind": "shot",
+   "chapter": "The math",
+   "type": "2D",
+   "visual": "A one-liter cube on a scale: 0.8 kg (teal).",
+   "text": "1 L JET FUEL ≈ 0.8 kg",
+   "from": 5649,
+   "durationInFrames": 142,
+   "beats": [
+    {
+     "at": 96,
+     "visual": "Green check next to 0.8.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 45,
+   "kind": "shot",
+   "chapter": "The math",
+   "type": "2D",
+   "visual": "Refueler slip slides in; 1.77 circled.",
+   "text": "1.77",
+   "from": 5792,
+   "durationInFrames": 163,
+   "beats": [
+    {
+     "at": 83,
+     "visual": "Green check… then the unit appears in orange.",
+     "text": ""
+    },
+    {
+     "at": 113,
+     "visual": "Unit: lb/L in orange, red ellipse.",
+     "text": "1.77 lb/L (POUNDS)"
+    }
+   ]
+  },
+  {
+   "n": 46,
+   "kind": "shot",
+   "chapter": "The math",
+   "type": "2D",
+   "visual": "FuelSum card, full screen worked sum.",
+   "text": "THE MATH THEY DID",
+   "from": 5954,
+   "durationInFrames": 294,
+   "beats": [
+    {
+     "at": 44,
+     "visual": "Line 1 writes on: 7,682 L × 1.77 = 13,600 ('kg' in teal, wrong).",
+     "text": "7,682 × 1.77 = 13,600"
+    },
+    {
+     "at": 247,
+     "visual": "'kg?' label in teal wobbles.",
+     "text": "THEY ASSUMED: kg"
+    }
+   ]
+  },
+  {
+   "n": 47,
+   "kind": "shot",
+   "chapter": "The math",
+   "type": "2D",
+   "visual": "Line 2: 22,300 − 13,600 = 8,700.",
+   "text": "22,300 − 13,600 = 8,700",
+   "from": 6248,
+   "durationInFrames": 169,
+   "beats": []
+  },
+  {
+   "n": 48,
+   "kind": "shot",
+   "chapter": "The math",
+   "type": "2D",
+   "visual": "Line 3: 8,700 ÷ 1.77 = 4,900 L added. Fuel truck hose animates.",
+   "text": "ADD 4,900 L",
+   "from": 6417,
+   "durationInFrames": 131,
+   "beats": []
+  },
+  {
+   "n": 49,
+   "kind": "shot",
+   "chapter": "The math",
+   "type": "2D",
+   "visual": "Two check marks appear on the sum.",
+   "text": "CHECKED",
+   "from": 6548,
+   "durationInFrames": 71,
+   "beats": []
+  },
+  {
+   "n": 50,
+   "kind": "shot",
+   "chapter": "The math",
+   "type": "2D",
+   "visual": "Map: Montreal and Ottawa pins; a second identical sum stamps CHECKED.",
+   "text": "CHECKED AGAIN · OTTAWA",
+   "from": 6620,
+   "durationInFrames": 264,
+   "beats": [
+    {
+     "at": 153,
+     "visual": "Every line gets a green check.",
+     "text": "THE MATH: ✓"
+    },
+    {
+     "at": 208,
+     "visual": "Every unit flips to red; the 1.77 ellipse pulses.",
+     "text": "THE UNITS: ✗"
+    }
+   ]
+  },
+  {
+   "n": 51,
+   "kind": "shot",
+   "chapter": "The math",
+   "type": "2D",
+   "visual": "FuelBar: needed 22,300 kg vs on board 10,100 kg.",
+   "text": "ON BOARD: ~10,100 kg",
+   "from": 6884,
+   "durationInFrames": 176,
+   "beats": [
+    {
+     "at": 118,
+     "visual": "The on-board bar stops short of halfway; red gap.",
+     "text": "LESS THAN HALF"
+    }
+   ]
+  },
+  {
+   "n": 52,
+   "kind": "shot",
+   "chapter": "The math",
+   "type": "2D",
+   "visual": "The jet's display: 22,300 kg (teal).",
+   "text": "THE JET THOUGHT: 22,300 kg",
+   "from": 7060,
+   "durationInFrames": 124,
+   "beats": []
+  },
+  {
+   "n": 53,
+   "kind": "shot",
+   "chapter": "The math",
+   "type": "2D",
+   "visual": "The 'kg' flips to 'lb' in orange.",
+   "text": "REALITY: 22,300 lb",
+   "from": 7184,
+   "durationInFrames": 101,
+   "beats": []
+  },
+  {
+   "n": 54,
+   "kind": "pause",
+   "chapter": "The math",
+   "type": "2D",
+   "visual": "Hold on the flipped unit; the bar sits at 45%. Music only.",
+   "text": "",
+   "from": 7285,
+   "durationInFrames": 100,
+   "beats": []
+  },
+  {
+   "n": 55,
+   "kind": "shot",
+   "chapter": "The math",
+   "type": "2D",
+   "visual": "A school notebook: a sum with units written on every line, teacher's red pen.",
+   "text": "WRITE THE UNITS",
+   "from": 7385,
+   "durationInFrames": 184,
+   "beats": []
+  },
+  {
+   "n": 56,
+   "kind": "shot",
+   "chapter": "The math",
+   "type": "2D",
+   "visual": "The notebook closes; the jet's silhouette over it.",
+   "text": "",
+   "from": 7570,
+   "durationInFrames": 61,
+   "beats": []
+  },
+  {
+   "n": 57,
+   "kind": "shot",
+   "chapter": "41,000 feet",
+   "type": "2D",
+   "visual": "Map: Ottawa → Edmonton route draws west across Canada.",
+   "text": "OTTAWA → EDMONTON",
+   "from": 7630,
+   "durationInFrames": 151,
+   "beats": [
+    {
+     "at": 94,
+     "visual": "Cabin interior, passengers settling in, evening light.",
+     "text": "Data box: 61 PASSENGERS · 8 CREW"
+    }
+   ]
+  },
+  {
+   "n": 58,
+   "kind": "shot",
+   "chapter": "41,000 feet",
+   "type": "3D",
+   "visual": "Cockpit from behind the seats: two pilots.",
+   "text": "Labels: CAPT. BOB PEARSON · F/O MAURICE QUINTAL",
+   "from": 7782,
+   "durationInFrames": 118,
+   "beats": []
+  },
+  {
+   "n": 59,
+   "kind": "shot",
+   "chapter": "41,000 feet",
+   "type": "3D",
+   "visual": "Exterior at cruise over the lakes of northwestern Ontario; amber light on the screen.",
+   "text": "Data box: OVER RED LAKE, ONTARIO · 41,000 ft",
+   "from": 7900,
+   "durationInFrames": 123,
+   "beats": []
+  },
+  {
+   "n": 60,
+   "kind": "shot",
+   "chapter": "41,000 feet",
+   "type": "3D",
+   "visual": "Screen close-up: FUEL PRESS L, amber.",
+   "text": "LOW FUEL PRESSURE · LEFT",
+   "from": 8023,
+   "durationInFrames": 118,
+   "beats": [
+    {
+     "at": 62,
+     "visual": "Pump icon with a question mark.",
+     "text": "A PUMP?"
+    }
+   ]
+  },
+  {
+   "n": 61,
+   "kind": "shot",
+   "chapter": "41,000 feet",
+   "type": "3D",
+   "visual": "Fuel page on the screen: a big healthy number.",
+   "text": "COMPUTER: PLENTY OF FUEL",
+   "from": 8141,
+   "durationInFrames": 208,
+   "beats": [
+    {
+     "at": 79,
+     "visual": "The number traces back to the hand-written sum.",
+     "text": "(THE CREW'S NUMBER)"
+    },
+    {
+     "at": 161,
+     "visual": "A second amber message stacks below the first.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 62,
+   "kind": "shot",
+   "chapter": "41,000 feet",
+   "type": "3D",
+   "visual": "Left engine spools down; data box updates.",
+   "text": "Data box: ENGINES 1",
+   "from": 8349,
+   "durationInFrames": 68,
+   "beats": []
+  },
+  {
+   "n": 63,
+   "kind": "shot",
+   "chapter": "41,000 feet",
+   "type": "2D",
+   "visual": "Map: route bends toward Winnipeg; Winnipeg pin pulses.",
+   "text": "DIVERT: WINNIPEG",
+   "from": 8417,
+   "durationInFrames": 133,
+   "beats": []
+  },
+  {
+   "n": 64,
+   "kind": "shot",
+   "chapter": "41,000 feet",
+   "type": "3D",
+   "visual": "Slow push-in on the pilots' faces in cockpit light.",
+   "text": "",
+   "from": 8550,
+   "durationInFrames": 111,
+   "beats": []
+  },
+  {
+   "n": 65,
+   "kind": "shot",
+   "chapter": "41,000 feet",
+   "type": "2D",
+   "visual": "A waveform of a long tone; text card.",
+   "text": "\"ALL ENGINES OUT\"",
+   "from": 8661,
+   "durationInFrames": 146,
+   "beats": [
+    {
+     "at": 80,
+     "visual": "Checklist binder with no tab for it.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 66,
+   "kind": "shot",
+   "chapter": "41,000 feet",
+   "type": "3D",
+   "visual": "Right engine stops; the jet goes silent.",
+   "text": "Data box: ENGINES 0",
+   "from": 8806,
+   "durationInFrames": 151,
+   "beats": [
+    {
+     "at": 58,
+     "visual": "The cockpit screens go dark one by one.",
+     "text": ""
+    },
+    {
+     "at": 104,
+     "visual": "Darkness; only small standby instruments glow.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 67,
+   "kind": "pause",
+   "chapter": "41,000 feet",
+   "type": "3D",
+   "visual": "Exterior: the jet gliding in total silence over clouds at sunset. Music only.",
+   "text": "",
+   "from": 8957,
+   "durationInFrames": 159,
+   "beats": []
+  },
+  {
+   "n": 68,
+   "kind": "shot",
+   "chapter": "41,000 feet",
+   "type": "3D",
+   "visual": "Under the belly: a small propeller swings down and spins.",
+   "text": "Label: RAM AIR TURBINE",
+   "from": 9116,
+   "durationInFrames": 227,
+   "beats": []
+  },
+  {
+   "n": 69,
+   "kind": "shot",
+   "chapter": "41,000 feet",
+   "type": "3D",
+   "visual": "Panel close-up: four standby instruments light up in turn.",
+   "text": "",
+   "from": 9343,
+   "durationInFrames": 225,
+   "beats": [
+    {
+     "at": 85,
+     "visual": "Airspeed indicator.",
+     "text": "SPEED"
+    },
+    {
+     "at": 107,
+     "visual": "Altimeter.",
+     "text": "HEIGHT"
+    },
+    {
+     "at": 128,
+     "visual": "Artificial horizon.",
+     "text": "HORIZON"
+    },
+    {
+     "at": 173,
+     "visual": "Magnetic compass.",
+     "text": "COMPASS"
+    }
+   ]
+  },
+  {
+   "n": 70,
+   "kind": "shot",
+   "chapter": "41,000 feet",
+   "type": "3D",
+   "visual": "Wide top-down: the 767 gliding; wingspan dimension line.",
+   "text": "WINGSPAN 156 ft (47.6 m)",
+   "from": 9568,
+   "durationInFrames": 140,
+   "beats": []
+  },
+  {
+   "n": 71,
+   "kind": "shot",
+   "chapter": "41,000 feet",
+   "type": "2D",
+   "visual": "Checklist binder flips through; no page.",
+   "text": "NO CHECKLIST",
+   "from": 9709,
+   "durationInFrames": 81,
+   "beats": []
+  },
+  {
+   "n": 72,
+   "kind": "shot",
+   "chapter": "Glider math",
+   "type": "2D kinetic",
+   "visual": "Card: LUCK #1.",
+   "text": "LUCK #1",
+   "from": 9790,
+   "durationInFrames": 62,
+   "beats": []
+  },
+  {
+   "n": 73,
+   "kind": "shot",
+   "chapter": "Glider math",
+   "type": "3D",
+   "visual": "A small white sailplane soaring; cross-dissolve to the 767 in the same pose.",
+   "text": "Label: PEARSON · GLIDER PILOT",
+   "from": 9852,
+   "durationInFrames": 77,
+   "beats": []
+  },
+  {
+   "n": 74,
+   "kind": "shot",
+   "chapter": "Glider math",
+   "type": "2D",
+   "visual": "Glide curve: speed vs distance; a dot finds the peak.",
+   "text": "BEST GLIDE SPEED",
+   "from": 9929,
+   "durationInFrames": 129,
+   "beats": []
+  },
+  {
+   "n": 75,
+   "kind": "shot",
+   "chapter": "Glider math",
+   "type": "3D",
+   "visual": "Cockpit: Quintal with a pencil and the radar distances.",
+   "text": "",
+   "from": 10058,
+   "durationInFrames": 88,
+   "beats": []
+  },
+  {
+   "n": 76,
+   "kind": "shot",
+   "chapter": "Glider math",
+   "type": "2D",
+   "visual": "Glide triangle: −5,000 ft over 10 nm; numbers on their words.",
+   "text": "−5,000 ft PER 10 nm",
+   "from": 10147,
+   "durationInFrames": 232,
+   "beats": []
+  },
+  {
+   "n": 77,
+   "kind": "shot",
+   "chapter": "Glider math",
+   "type": "2D",
+   "visual": "Ratio card.",
+   "text": "GLIDE RATIO ≈ 12 : 1",
+   "from": 10379,
+   "durationInFrames": 79,
+   "beats": []
+  },
+  {
+   "n": 78,
+   "kind": "shot",
+   "chapter": "Glider math",
+   "type": "2D",
+   "visual": "Map: glide-range circle shrinks; Winnipeg falls outside it.",
+   "text": "WINNIPEG: OUT OF REACH",
+   "from": 10458,
+   "durationInFrames": 115,
+   "beats": [
+    {
+     "at": 57,
+     "visual": "Winnipeg pin turns red.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 79,
+   "kind": "shot",
+   "chapter": "Glider math",
+   "type": "2D kinetic",
+   "visual": "Card: LUCK #2.",
+   "text": "LUCK #2",
+   "from": 10573,
+   "durationInFrames": 212,
+   "beats": [
+    {
+     "at": 57,
+     "visual": "Old RCAF station photo-style card; Quintal's label.",
+     "text": "QUINTAL · EX-RCAF GIMLI"
+    },
+    {
+     "at": 165,
+     "visual": "Map: Gimli pin inside the glide circle, on Lake Winnipeg.",
+     "text": "GIMLI, MANITOBA"
+    }
+   ]
+  },
+  {
+   "n": 80,
+   "kind": "shot",
+   "chapter": "Glider math",
+   "type": "3D",
+   "visual": "Aerial: two long runways on the prairie.",
+   "text": "Label: 6,800 ft RUNWAYS",
+   "from": 10784,
+   "durationInFrames": 67,
+   "beats": []
+  },
+  {
+   "n": 81,
+   "kind": "shot",
+   "chapter": "Glider math",
+   "type": "2D",
+   "visual": "Stamp on the base card: CLOSED.",
+   "text": "CLOSED",
+   "from": 10852,
+   "durationInFrames": 82,
+   "beats": []
+  },
+  {
+   "n": 82,
+   "kind": "shot",
+   "chapter": "Glider math",
+   "type": "3D",
+   "visual": "Push-in: one runway has a drag strip, guardrail down the middle.",
+   "text": "Label: NOW A DRAG STRIP",
+   "from": 10934,
+   "durationInFrames": 77,
+   "beats": []
+  },
+  {
+   "n": 83,
+   "kind": "shot",
+   "chapter": "Glider math",
+   "type": "3D",
+   "visual": "Ground level: race day, cars lined up, family day banner.",
+   "text": "FAMILY DAY",
+   "from": 11011,
+   "durationInFrames": 79,
+   "beats": []
+  },
+  {
+   "n": 84,
+   "kind": "shot",
+   "chapter": "Glider math",
+   "type": "3D",
+   "visual": "Campers, kids on bikes, barbecue smoke.",
+   "text": "",
+   "from": 11090,
+   "durationInFrames": 110,
+   "beats": []
+  },
+  {
+   "n": 85,
+   "kind": "shot",
+   "chapter": "Glider math",
+   "type": "3D",
+   "visual": "Low angle from the strip: the jet a silent speck in the evening sky.",
+   "text": "",
+   "from": 11200,
+   "durationInFrames": 96,
+   "beats": []
+  },
+  {
+   "n": 86,
+   "kind": "shot",
+   "chapter": "Glider math",
+   "type": "3D",
+   "visual": "The speck grows; nobody has looked up yet.",
+   "text": "",
+   "from": 11297,
+   "durationInFrames": 91,
+   "beats": []
+  },
+  {
+   "n": 87,
+   "kind": "shot",
+   "chapter": "The landing",
+   "type": "3D",
+   "visual": "Under the wings: the main gear drops on its own weight.",
+   "text": "GEAR DOWN BY GRAVITY",
+   "from": 11387,
+   "durationInFrames": 110,
+   "beats": []
+  },
+  {
+   "n": 88,
+   "kind": "shot",
+   "chapter": "The landing",
+   "type": "2D",
+   "visual": "Gear indicator: two green.",
+   "text": "MAIN GEAR: LOCKED",
+   "from": 11498,
+   "durationInFrames": 88,
+   "beats": [
+    {
+     "at": 39,
+     "visual": "Nose gear light stays red.",
+     "text": "NOSE GEAR: NOT LOCKED"
+    }
+   ]
+  },
+  {
+   "n": 89,
+   "kind": "shot",
+   "chapter": "The landing",
+   "type": "2D",
+   "visual": "Approach profile: the jet's path is above the glide slope.",
+   "text": "TOO HIGH",
+   "from": 11586,
+   "durationInFrames": 129,
+   "beats": [
+    {
+     "at": 39,
+     "visual": "Projected path overshoots the runway end.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 90,
+   "kind": "shot",
+   "chapter": "The landing",
+   "type": "3D",
+   "visual": "Chase camera behind the jet, runway ahead.",
+   "text": "",
+   "from": 11715,
+   "durationInFrames": 108,
+   "beats": []
+  },
+  {
+   "n": 91,
+   "kind": "shot",
+   "chapter": "The landing",
+   "type": "2D kinetic",
+   "visual": "Card: FORWARD SLIP.",
+   "text": "FORWARD SLIP",
+   "from": 11823,
+   "durationInFrames": 90,
+   "beats": []
+  },
+  {
+   "n": 92,
+   "kind": "shot",
+   "chapter": "The landing",
+   "type": "3D",
+   "visual": "Head-on: the jet banks and yaws sideways, crossed controls; diagram inset of rudder and ailerons.",
+   "text": "Label: CROSSED CONTROLS · FUSELAGE AS A BRAKE",
+   "from": 11914,
+   "durationInFrames": 189,
+   "beats": []
+  },
+  {
+   "n": 93,
+   "kind": "shot",
+   "chapter": "The landing",
+   "type": "3D",
+   "visual": "Side view: steep drop, then the jet straightens just before the threshold.",
+   "text": "",
+   "from": 12103,
+   "durationInFrames": 132,
+   "beats": []
+  },
+  {
+   "n": 94,
+   "kind": "shot",
+   "chapter": "The landing",
+   "type": "3D",
+   "visual": "Main wheels touch down; tire smoke.",
+   "text": "",
+   "from": 12235,
+   "durationInFrames": 87,
+   "beats": [
+    {
+     "at": 56,
+     "visual": "Tires burst.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 95,
+   "kind": "shot",
+   "chapter": "The landing",
+   "type": "3D",
+   "visual": "The nose gear folds; the nose scrapes, sparks fly.",
+   "text": "",
+   "from": 12322,
+   "durationInFrames": 211,
+   "beats": [
+    {
+     "at": 152,
+     "visual": "Brake glow on the main wheels; guardrail between the gear.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 96,
+   "kind": "shot",
+   "chapter": "The landing",
+   "type": "3D",
+   "visual": "Wide from the crowd end: the jet stops; distance line to the people.",
+   "text": "Label: A FEW HUNDRED FEET",
+   "from": 12532,
+   "durationInFrames": 103,
+   "beats": []
+  },
+  {
+   "n": 97,
+   "kind": "pause",
+   "chapter": "The landing",
+   "type": "3D",
+   "visual": "Dust settles; the jet nose-down on the strip in evening light. Music only.",
+   "text": "",
+   "from": 12636,
+   "durationInFrames": 160,
+   "beats": []
+  },
+  {
+   "n": 98,
+   "kind": "shot",
+   "chapter": "The landing",
+   "type": "3D",
+   "visual": "Smoke from the nose.",
+   "text": "SMALL FIRE · NOSE",
+   "from": 12796,
+   "durationInFrames": 60,
+   "beats": []
+  },
+  {
+   "n": 99,
+   "kind": "shot",
+   "chapter": "The landing",
+   "type": "3D",
+   "visual": "Racers run in with extinguishers; white spray.",
+   "text": "",
+   "from": 12856,
+   "durationInFrames": 112,
+   "beats": []
+  },
+  {
+   "n": 100,
+   "kind": "shot",
+   "chapter": "The landing",
+   "type": "3D",
+   "visual": "Slides deploy.",
+   "text": "EVACUATION",
+   "from": 12968,
+   "durationInFrames": 186,
+   "beats": [
+    {
+     "at": 74,
+     "visual": "Rear slide almost vertical because the nose is down.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 101,
+   "kind": "shot",
+   "chapter": "The landing",
+   "type": "2D",
+   "visual": "Data box: injuries.",
+   "text": "MINOR INJURIES",
+   "from": 13154,
+   "durationInFrames": 125,
+   "beats": [
+    {
+     "at": 64,
+     "visual": "",
+     "text": "NO SERIOUS INJURIES"
+    }
+   ]
+  },
+  {
+   "n": 102,
+   "kind": "shot",
+   "chapter": "The landing",
+   "type": "ArchivePhoto",
+   "visual": "Real photo: the aircraft at Gimli after the landing (FAA, public domain).",
+   "text": "Tag: 23 JULY 1983 · GIMLI · Data box: 17 MIN · 69 PEOPLE · 0 DEAD",
+   "from": 13279,
+   "durationInFrames": 129,
+   "beats": []
+  },
+  {
+   "n": 103,
+   "kind": "pause",
+   "chapter": "The landing",
+   "type": "ArchivePhoto",
+   "visual": "Second real photo (front view at Gimli), slow push-in. Music only.",
+   "text": "",
+   "from": 13408,
+   "durationInFrames": 135,
+   "beats": []
+  },
+  {
+   "n": 104,
+   "kind": "shot",
+   "chapter": "The blame",
+   "type": "2D",
+   "visual": "Case file reopens: BLAME tab.",
+   "text": "WHO WAS TO BLAME?",
+   "from": 13542,
+   "durationInFrames": 149,
+   "beats": [
+    {
+     "at": 53,
+     "visual": "Air Canada memo card.",
+     "text": "AIRLINE: THE CREW AND THE MECHANICS"
+    }
+   ]
+  },
+  {
+   "n": 105,
+   "kind": "shot",
+   "chapter": "The blame",
+   "type": "2D",
+   "visual": "Stamp on Pearson's card.",
+   "text": "PEARSON: DEMOTED 6 MONTHS",
+   "from": 13691,
+   "durationInFrames": 68,
+   "beats": []
+  },
+  {
+   "n": 106,
+   "kind": "shot",
+   "chapter": "The blame",
+   "type": "2D",
+   "visual": "Stamp on Quintal's card.",
+   "text": "QUINTAL: SUSPENDED 2 WEEKS",
+   "from": 13760,
+   "durationInFrames": 71,
+   "beats": []
+  },
+  {
+   "n": 107,
+   "kind": "shot",
+   "chapter": "The blame",
+   "type": "2D",
+   "visual": "Three ground-crew cards stamped.",
+   "text": "3 GROUND WORKERS: SUSPENDED",
+   "from": 13830,
+   "durationInFrames": 71,
+   "beats": []
+  },
+  {
+   "n": 108,
+   "kind": "shot",
+   "chapter": "The blame",
+   "type": "2D",
+   "visual": "Report cover slides in.",
+   "text": "BOARD OF INQUIRY · FINAL REPORT · 1985",
+   "from": 13901,
+   "durationInFrames": 112,
+   "beats": []
+  },
+  {
+   "n": 109,
+   "kind": "shot",
+   "chapter": "The blame",
+   "type": "2D",
+   "visual": "The blame arrows fan out from the pilots to the whole org chart.",
+   "text": "",
+   "from": 14014,
+   "durationInFrames": 68,
+   "beats": []
+  },
+  {
+   "n": 110,
+   "kind": "shot",
+   "chapter": "The blame",
+   "type": "2D",
+   "visual": "Findings list, items tick in.",
+   "text": "WEAK PROCEDURES",
+   "from": 14082,
+   "durationInFrames": 235,
+   "beats": [
+    {
+     "at": 38,
+     "visual": "",
+     "text": "NOT ENOUGH TRAINING"
+    },
+    {
+     "at": 113,
+     "visual": "",
+     "text": "NO OWNER FOR THE FUEL CALCULATION"
+    }
+   ]
+  },
+  {
+   "n": 111,
+   "kind": "shot",
+   "chapter": "The blame",
+   "type": "2D",
+   "visual": "The system diagram with two small figures at the end, glowing.",
+   "text": "THE SYSTEM SET THEM UP",
+   "from": 14317,
+   "durationInFrames": 204,
+   "beats": []
+  },
+  {
+   "n": 112,
+   "kind": "shot",
+   "chapter": "The blame",
+   "type": "2D",
+   "visual": "Diploma card.",
+   "text": "FAI DIPLOMA FOR OUTSTANDING AIRMANSHIP · PEARSON · QUINTAL",
+   "from": 14521,
+   "durationInFrames": 205,
+   "beats": []
+  },
+  {
+   "n": 113,
+   "kind": "shot",
+   "chapter": "The unit syndrome",
+   "type": "2D",
+   "visual": "Clipboard: DIAGNOSIS.",
+   "text": "DIAGNOSIS",
+   "from": 14726,
+   "durationInFrames": 182,
+   "beats": [
+    {
+     "at": 59,
+     "visual": "Three empty numbered slots.",
+     "text": "3 FAILURES · 0 STUPID PEOPLE"
+    }
+   ]
+  },
+  {
+   "n": 114,
+   "kind": "shot",
+   "chapter": "The unit syndrome",
+   "type": "2D",
+   "visual": "Slot 1 fills: an empty chair where the flight engineer sat.",
+   "text": "1 · A CHANGE WITH NO OWNER",
+   "from": 14908,
+   "durationInFrames": 188,
+   "beats": []
+  },
+  {
+   "n": 115,
+   "kind": "shot",
+   "chapter": "The unit syndrome",
+   "type": "2D",
+   "visual": "Slot 2 fills: two speech bubbles, no paper.",
+   "text": "2 · A HANDOVER WITH NO PAPER TRAIL",
+   "from": 15096,
+   "durationInFrames": 287,
+   "beats": []
+  },
+  {
+   "n": 116,
+   "kind": "shot",
+   "chapter": "The unit syndrome",
+   "type": "2D",
+   "visual": "Slot 3 fills: 1.77 with no unit, red ellipse.",
+   "text": "3 · NUMBERS WITHOUT UNITS",
+   "from": 15382,
+   "durationInFrames": 211,
+   "beats": []
+  },
+  {
+   "n": 117,
+   "kind": "shot",
+   "chapter": "The unit syndrome",
+   "type": "ArchivePhoto",
+   "visual": "Real photo: C-GAUN in service, Toronto 1984.",
+   "text": "Tag: TORONTO · 1984",
+   "from": 15594,
+   "durationInFrames": 167,
+   "beats": [
+    {
+     "at": 34,
+     "visual": "Real photo: C-GAUN retired at Mojave, 2008.",
+     "text": "Tag: MOJAVE · 2008"
+    }
+   ]
+  },
+  {
+   "n": 118,
+   "kind": "shot",
+   "chapter": "The unit syndrome",
+   "type": "3D",
+   "visual": "The 767 glides into a sunset; title type appears.",
+   "text": "THE GIMLI GLIDER",
+   "from": 15760,
+   "durationInFrames": 112,
+   "beats": []
+  },
+  {
+   "n": 119,
+   "kind": "shot",
+   "chapter": "The unit syndrome",
+   "type": "2D",
+   "visual": "The sum again, every line with its unit in teal.",
+   "text": "WRITE THE UNITS ON EVERY LINE",
+   "from": 15872,
+   "durationInFrames": 196,
+   "beats": [
+    {
+     "at": 126,
+     "visual": "",
+     "text": "ESPECIALLY WHEN YOU'RE SURE"
+    }
+   ]
+  },
+  {
+   "n": 120,
+   "kind": "shot",
+   "chapter": "The unit syndrome",
+   "type": "End card",
+   "visual": "End card over the gliding jet.",
+   "text": "AIR CANADA FLIGHT 143 · 23 JULY 1983 · THANKS FOR WATCHING",
+   "from": 16068,
+   "durationInFrames": 256,
+   "beats": []
+  }
+ ]
+}

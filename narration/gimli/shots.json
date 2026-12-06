@@ -1,0 +1,1074 @@
+{
+ "title": "A Unit Mix-Up Left a Passenger Jet With No Fuel at 41,000 Feet",
+ "notes": "cue = sentence number (S#) from the voiceover, optionally with a word (S58:used). pause = music-only gap after the cue sentence. American English. Labels stay in the top two-thirds; captions bottom-center. Units color code: kilograms teal, pounds orange.",
+ "end_tail_seconds": 3,
+ "shots": [
+  {
+   "chapter": "41,000 feet, no fuel"
+  },
+  {
+   "cue": "S1",
+   "type": "3D",
+   "visual": "Fade up: evening sky above the clouds. A white 767 with a red tail cruises toward camera, slow push-in.",
+   "text": "Date box: 23 JULY 1983 · OVER ONTARIO"
+  },
+  {
+   "cue": "S2",
+   "type": "3D",
+   "visual": "Tracking shot alongside the jet; the data box fills in.",
+   "text": "Data box: ALT 41,000 ft · ON BOARD 69"
+  },
+  {
+   "cue": "S3",
+   "type": "3D",
+   "visual": "Close on the left engine: the fan spools down to a stop, contrail ends.",
+   "text": "Data box: ENGINES 2 → 1"
+  },
+  {
+   "cue": "S4",
+   "type": "3D",
+   "visual": "Cut to the right engine: it stops too. Silence.",
+   "text": "Data box: ENGINES 0",
+   "beat": true
+  },
+  {
+   "cue": "S5",
+   "type": "2D",
+   "visual": "Fuel gauge face, needle falls to empty (stylized).",
+   "text": "FUEL: 0",
+   "beat": true
+  },
+  {
+   "cue": "S6",
+   "type": "3D",
+   "visual": "Wide: the jet gliding silently, tiny against a huge sunset sky.",
+   "text": "QUESTION: HOW?"
+  },
+  {
+   "pause_after": "S6",
+   "seconds": 3,
+   "type": "Title card",
+   "visual": "The glider silhouette crosses the frame; title fades in. Music sting.",
+   "text": "THE GIMLI GLIDER / A unit mix-up left a passenger jet with no fuel at 41,000 feet."
+  },
+  {
+   "cue": "S7",
+   "type": "2D",
+   "visual": "Flight strip card slides in on the navy grid.",
+   "text": "AIR CANADA FLIGHT 143 · BOEING 767-200 · MONTREAL → OTTAWA → EDMONTON"
+  },
+  {
+   "cue": "S8",
+   "type": "2D kinetic",
+   "visual": "A parchment card: MIRACLE, with a soft glow.",
+   "text": "A MIRACLE STORY"
+  },
+  {
+   "cue": "S9",
+   "type": "2D",
+   "visual": "Case file slides in and opens.",
+   "text": "PROJECT POST-MORTEM · FLIGHT 143 · STATUS: OUT OF FUEL"
+  },
+  {
+   "cue": "S11",
+   "type": "2D kinetic",
+   "visual": "Three tabs appear on their words: a gauge icon, a calculator, a page with one number circled in red.",
+   "text": "A BROKEN GAUGE · A CALCULATOR · ONE NUMBER"
+  },
+  {
+   "chapter": "A new jet, a new unit"
+  },
+  {
+   "cue": "S12",
+   "type": "2D",
+   "visual": "Map of Canada on the navy grid; a maple-leaf ruler flips from inches to centimeters.",
+   "text": "1970s · CANADA GOES METRIC"
+  },
+  {
+   "cue": "S13",
+   "type": "2D",
+   "visual": "Road sign flips from 60 mph to 100 km/h.",
+   "text": "MILES → KILOMETERS"
+  },
+  {
+   "cue": "S14",
+   "type": "2D",
+   "visual": "Gas pump display flips from gallons to liters.",
+   "text": "GALLONS → LITERS",
+   "beat": true
+  },
+  {
+   "cue": "S15",
+   "type": "2D",
+   "visual": "Airline fleet silhouettes; only some turn teal (metric), the rest stay orange (imperial).",
+   "text": "SLOWLY. UNEVENLY."
+  },
+  {
+   "cue": "S16",
+   "type": "3D",
+   "visual": "Hangar: the new 767 under work lights, red tail, push-in.",
+   "text": "Label: BOEING 767-200 · METRIC"
+  },
+  {
+   "cue": "S17",
+   "type": "2D",
+   "visual": "Fuel unit card: KILOGRAMS in teal.",
+   "text": "FUEL IN KILOGRAMS"
+  },
+  {
+   "cue": "S18",
+   "type": "2D",
+   "visual": "Split: older jets with POUNDS in orange; refueler trucks and ground crew in orange too.",
+   "text": "EVERYONE ELSE: POUNDS"
+  },
+  {
+   "cue": "S19",
+   "type": "3D",
+   "visual": "Cockpit of the 767, wide, glowing screens.",
+   "text": ""
+  },
+  {
+   "cue": "S20",
+   "type": "3D",
+   "visual": "Two seats lit; the third (engineer) station is missing.",
+   "text": "TWO-PERSON COCKPIT"
+  },
+  {
+   "cue": "S21",
+   "type": "3D",
+   "visual": "Older three-person cockpit: the flight engineer's panel with fuel gauges highlighted.",
+   "text": "Label: FLIGHT ENGINEER · OWNED THE FUEL FIGURES"
+  },
+  {
+   "cue": "S22",
+   "type": "3D",
+   "visual": "Back in the 767: the fuel page on a screen, computer chip icon.",
+   "text": "Label: THE COMPUTER"
+  },
+  {
+   "cue": "S23",
+   "type": "2D",
+   "visual": "Org-chart card: FUEL CALCULATION box with no line to anyone; question mark.",
+   "text": "WHOSE JOB?"
+  },
+  {
+   "cue": "S24",
+   "type": "2D kinetic",
+   "visual": "Three cards: NEW AIRCRAFT · NEW UNIT · NO OWNER; the third drops between two chairs.",
+   "text": "NEW AIRCRAFT · NEW UNIT · NO OWNER"
+  },
+  {
+   "chapter": "The gauges go blank"
+  },
+  {
+   "cue": "S25",
+   "type": "3D",
+   "visual": "The jet at a gate at dusk, slow orbit; registration label.",
+   "text": "Label: C-GAUN · FLEET 604"
+  },
+  {
+   "cue": "S26",
+   "type": "2D",
+   "visual": "Calendar card: MARCH → JULY 1983.",
+   "text": "4 MONTHS OLD",
+   "beat": true
+  },
+  {
+   "cue": "S27",
+   "type": "3D",
+   "visual": "Cutaway: wing tanks with sensors, wires running to a gray box.",
+   "text": "Label: FUEL QUANTITY INFORMATION SYSTEM"
+  },
+  {
+   "cue": "S28",
+   "type": "3D",
+   "visual": "Signals travel from tank sensors to the box to three fuel gauges on the overhead panel.",
+   "text": ""
+  },
+  {
+   "cue": "S29",
+   "type": "2D",
+   "visual": "Diagram: two channels side by side, A and B; B lights when A is crossed out.",
+   "text": "CHANNEL A · CHANNEL B"
+  },
+  {
+   "cue": "S30",
+   "type": "2D",
+   "visual": "Macro on the circuit board: one solder joint, dull and cracked; red pin.",
+   "text": "Label: BAD SOLDER JOINT"
+  },
+  {
+   "cue": "S31",
+   "type": "2D",
+   "visual": "Both channels flicker and go gray.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S32",
+   "type": "3D",
+   "visual": "Cockpit overhead: the three fuel gauges go blank.",
+   "text": "FUEL GAUGES: BLANK"
+  },
+  {
+   "cue": "S33",
+   "type": "2D",
+   "visual": "Rulebook (Minimum Equipment List) opens; a line highlights.",
+   "text": "MINIMUM EQUIPMENT LIST"
+  },
+  {
+   "cue": "S34",
+   "type": "2D",
+   "visual": "Stamp: NO GO.",
+   "text": "NO WORKING FUEL GAUGES = NO DISPATCH",
+   "beat": true
+  },
+  {
+   "cue": "S35",
+   "type": "2D",
+   "visual": "Map: Edmonton → Montreal route line draws.",
+   "text": "THE HANDOVER CHAIN",
+   "beat": true
+  },
+  {
+   "cue": "S36",
+   "type": "3D",
+   "visual": "Edmonton: a technician pulls a circuit breaker and hangs a tag on it.",
+   "text": "Label: BREAKER PULLED · TAGGED"
+  },
+  {
+   "cue": "S37",
+   "type": "2D",
+   "visual": "Gauges come back on; plane icon flies Edmonton → Montreal.",
+   "text": "EDMONTON → MONTREAL"
+  },
+  {
+   "cue": "S38",
+   "type": "3D",
+   "visual": "Montreal: a different technician runs a test, pushes the breaker back in.",
+   "text": "Label: BREAKER RESET"
+  },
+  {
+   "cue": "S39",
+   "type": "3D",
+   "visual": "Gauges go blank again.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S40",
+   "type": "2D",
+   "visual": "A phone rings; the technician walks out of frame; the tag hangs, breaker still in.",
+   "text": "CALLED AWAY"
+  },
+  {
+   "cue": "S41",
+   "type": "3D",
+   "visual": "Cockpit at night: the captain looks up at the blank gauges.",
+   "text": "Label: CAPT. BOB PEARSON"
+  },
+  {
+   "cue": "S42",
+   "type": "2D",
+   "visual": "Two speech bubbles from one conversation: 'fuel gauge problem' → two different thought bubbles.",
+   "text": "WHAT WAS SAID ≠ WHAT WAS HEARD"
+  },
+  {
+   "cue": "S43",
+   "type": "2D kinetic",
+   "visual": "Thought bubble: 'IT FLEW IN LIKE THAT → IT'S FINE'.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S44",
+   "type": "2D",
+   "visual": "Two silhouettes, one bubble, two different pictures.",
+   "text": "1 CONVERSATION · 2 UNDERSTANDINGS"
+  },
+  {
+   "cue": "S45",
+   "type": "2D kinetic",
+   "visual": "Cards: NOBODY LIED. / NOBODY CHECKED.",
+   "text": "NOBODY LIED"
+  },
+  {
+   "cue": "S46",
+   "type": "2D kinetic",
+   "visual": "Second card lands with a thud.",
+   "text": "NOBODY CHECKED",
+   "beat": true
+  },
+  {
+   "chapter": "The math"
+  },
+  {
+   "cue": "S47",
+   "type": "3D",
+   "visual": "Night apron in Montreal, floodlights, the jet and a fuel truck.",
+   "text": "Date box: 22–23 JULY 1983 · MONTREAL"
+  },
+  {
+   "cue": "S49",
+   "type": "3D",
+   "visual": "Ground crew walk under the wing with flashlights.",
+   "text": "DO IT BY HAND",
+   "beat": true
+  },
+  {
+   "cue": "S50",
+   "type": "3D",
+   "visual": "Close: a drip stick drawn down from under the wing; inset of a car dipstick.",
+   "text": "Label: DRIP STICK"
+  },
+  {
+   "cue": "S51",
+   "type": "2D",
+   "visual": "Lookup chart: centimeters → liters.",
+   "text": "READING → LITERS"
+  },
+  {
+   "cue": "S52",
+   "type": "2D",
+   "visual": "FuelSum card starts: the first line appears.",
+   "text": "7,682 L IN THE TANKS"
+  },
+  {
+   "cue": "S53",
+   "type": "2D",
+   "visual": "Target line: needed fuel, teal.",
+   "text": "NEEDED: 22,300 kg"
+  },
+  {
+   "cue": "S54",
+   "type": "2D",
+   "visual": "Arrow from liters to kilograms with a blank box between.",
+   "text": "LITERS → KILOGRAMS"
+  },
+  {
+   "cue": "S55",
+   "type": "2D",
+   "visual": "The blank box labeled DENSITY.",
+   "text": "DENSITY = ?"
+  },
+  {
+   "cue": "S56",
+   "type": "2D",
+   "visual": "A one-liter cube on a scale: 0.8 kg (teal).",
+   "text": "1 L JET FUEL ≈ 0.8 kg"
+  },
+  {
+   "cue": "S57",
+   "type": "2D",
+   "visual": "Green check next to 0.8.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S58",
+   "type": "2D",
+   "visual": "Refueler slip slides in; 1.77 circled.",
+   "text": "1.77"
+  },
+  {
+   "cue": "S59",
+   "type": "2D",
+   "visual": "Green check… then the unit appears in orange.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S60",
+   "type": "2D",
+   "visual": "Unit: lb/L in orange, red ellipse.",
+   "text": "1.77 lb/L (POUNDS)",
+   "beat": true
+  },
+  {
+   "cue": "S61",
+   "type": "2D",
+   "visual": "FuelSum card, full screen worked sum.",
+   "text": "THE MATH THEY DID"
+  },
+  {
+   "cue": "S62",
+   "type": "2D",
+   "visual": "Line 1 writes on: 7,682 L × 1.77 = 13,600 ('kg' in teal, wrong).",
+   "text": "7,682 × 1.77 = 13,600",
+   "beat": true
+  },
+  {
+   "cue": "S63",
+   "type": "2D",
+   "visual": "'kg?' label in teal wobbles.",
+   "text": "THEY ASSUMED: kg",
+   "beat": true
+  },
+  {
+   "cue": "S64",
+   "type": "2D",
+   "visual": "Line 2: 22,300 − 13,600 = 8,700.",
+   "text": "22,300 − 13,600 = 8,700"
+  },
+  {
+   "cue": "S65",
+   "type": "2D",
+   "visual": "Line 3: 8,700 ÷ 1.77 = 4,900 L added. Fuel truck hose animates.",
+   "text": "ADD 4,900 L"
+  },
+  {
+   "cue": "S66",
+   "type": "2D",
+   "visual": "Two check marks appear on the sum.",
+   "text": "CHECKED"
+  },
+  {
+   "cue": "S68",
+   "type": "2D",
+   "visual": "Map: Montreal and Ottawa pins; a second identical sum stamps CHECKED.",
+   "text": "CHECKED AGAIN · OTTAWA"
+  },
+  {
+   "cue": "S69",
+   "type": "2D",
+   "visual": "Every line gets a green check.",
+   "text": "THE MATH: ✓",
+   "beat": true
+  },
+  {
+   "cue": "S70",
+   "type": "2D",
+   "visual": "Every unit flips to red; the 1.77 ellipse pulses.",
+   "text": "THE UNITS: ✗",
+   "beat": true
+  },
+  {
+   "cue": "S71",
+   "type": "2D",
+   "visual": "FuelBar: needed 22,300 kg vs on board 10,100 kg.",
+   "text": "ON BOARD: ~10,100 kg"
+  },
+  {
+   "cue": "S72",
+   "type": "2D",
+   "visual": "The on-board bar stops short of halfway; red gap.",
+   "text": "LESS THAN HALF",
+   "beat": true
+  },
+  {
+   "cue": "S73",
+   "type": "2D",
+   "visual": "The jet's display: 22,300 kg (teal).",
+   "text": "THE JET THOUGHT: 22,300 kg"
+  },
+  {
+   "cue": "S74",
+   "type": "2D",
+   "visual": "The 'kg' flips to 'lb' in orange.",
+   "text": "REALITY: 22,300 lb"
+  },
+  {
+   "pause_after": "S74",
+   "seconds": 3,
+   "type": "2D",
+   "visual": "Hold on the flipped unit; the bar sits at 45%. Music only.",
+   "text": ""
+  },
+  {
+   "cue": "S75",
+   "type": "2D",
+   "visual": "A school notebook: a sum with units written on every line, teacher's red pen.",
+   "text": "WRITE THE UNITS"
+  },
+  {
+   "cue": "S77",
+   "type": "2D",
+   "visual": "The notebook closes; the jet's silhouette over it.",
+   "text": ""
+  },
+  {
+   "chapter": "41,000 feet"
+  },
+  {
+   "cue": "S78",
+   "type": "2D",
+   "visual": "Map: Ottawa → Edmonton route draws west across Canada.",
+   "text": "OTTAWA → EDMONTON"
+  },
+  {
+   "cue": "S79",
+   "type": "3D",
+   "visual": "Cabin interior, passengers settling in, evening light.",
+   "text": "Data box: 61 PASSENGERS · 8 CREW",
+   "beat": true
+  },
+  {
+   "cue": "S80",
+   "type": "3D",
+   "visual": "Cockpit from behind the seats: two pilots.",
+   "text": "Labels: CAPT. BOB PEARSON · F/O MAURICE QUINTAL"
+  },
+  {
+   "cue": "S81",
+   "type": "3D",
+   "visual": "Exterior at cruise over the lakes of northwestern Ontario; amber light on the screen.",
+   "text": "Data box: OVER RED LAKE, ONTARIO · 41,000 ft"
+  },
+  {
+   "cue": "S82",
+   "type": "3D",
+   "visual": "Screen close-up: FUEL PRESS L, amber.",
+   "text": "LOW FUEL PRESSURE · LEFT"
+  },
+  {
+   "cue": "S83",
+   "type": "2D",
+   "visual": "Pump icon with a question mark.",
+   "text": "A PUMP?",
+   "beat": true
+  },
+  {
+   "cue": "S84",
+   "type": "3D",
+   "visual": "Fuel page on the screen: a big healthy number.",
+   "text": "COMPUTER: PLENTY OF FUEL"
+  },
+  {
+   "cue": "S85",
+   "type": "2D",
+   "visual": "The number traces back to the hand-written sum.",
+   "text": "(THE CREW'S NUMBER)",
+   "beat": true
+  },
+  {
+   "cue": "S86",
+   "type": "3D",
+   "visual": "A second amber message stacks below the first.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S87",
+   "type": "3D",
+   "visual": "Left engine spools down; data box updates.",
+   "text": "Data box: ENGINES 1"
+  },
+  {
+   "cue": "S88",
+   "type": "2D",
+   "visual": "Map: route bends toward Winnipeg; Winnipeg pin pulses.",
+   "text": "DIVERT: WINNIPEG"
+  },
+  {
+   "cue": "S89",
+   "type": "3D",
+   "visual": "Slow push-in on the pilots' faces in cockpit light.",
+   "text": ""
+  },
+  {
+   "cue": "S90",
+   "type": "2D",
+   "visual": "A waveform of a long tone; text card.",
+   "text": "\"ALL ENGINES OUT\""
+  },
+  {
+   "cue": "S91",
+   "type": "2D",
+   "visual": "Checklist binder with no tab for it.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S92",
+   "type": "3D",
+   "visual": "Right engine stops; the jet goes silent.",
+   "text": "Data box: ENGINES 0"
+  },
+  {
+   "cue": "S93",
+   "type": "3D",
+   "visual": "The cockpit screens go dark one by one.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S94",
+   "type": "3D",
+   "visual": "Darkness; only small standby instruments glow.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "pause_after": "S94",
+   "seconds": 5,
+   "type": "3D",
+   "visual": "Exterior: the jet gliding in total silence over clouds at sunset. Music only.",
+   "text": ""
+  },
+  {
+   "cue": "S95",
+   "type": "3D",
+   "visual": "Under the belly: a small propeller swings down and spins.",
+   "text": "Label: RAM AIR TURBINE"
+  },
+  {
+   "cue": "S96",
+   "type": "3D",
+   "visual": "Panel close-up: four standby instruments light up in turn.",
+   "text": ""
+  },
+  {
+   "cue": "S97",
+   "type": "3D",
+   "visual": "Airspeed indicator.",
+   "text": "SPEED",
+   "beat": true
+  },
+  {
+   "cue": "S98",
+   "type": "3D",
+   "visual": "Altimeter.",
+   "text": "HEIGHT",
+   "beat": true
+  },
+  {
+   "cue": "S99",
+   "type": "3D",
+   "visual": "Artificial horizon.",
+   "text": "HORIZON",
+   "beat": true
+  },
+  {
+   "cue": "S100",
+   "type": "3D",
+   "visual": "Magnetic compass.",
+   "text": "COMPASS",
+   "beat": true
+  },
+  {
+   "cue": "S101",
+   "type": "3D",
+   "visual": "Wide top-down: the 767 gliding; wingspan dimension line.",
+   "text": "WINGSPAN 156 ft (47.6 m)"
+  },
+  {
+   "cue": "S102",
+   "type": "2D",
+   "visual": "Checklist binder flips through; no page.",
+   "text": "NO CHECKLIST"
+  },
+  {
+   "chapter": "Glider math"
+  },
+  {
+   "cue": "S103",
+   "type": "2D kinetic",
+   "visual": "Card: LUCK #1.",
+   "text": "LUCK #1"
+  },
+  {
+   "cue": "S104",
+   "type": "3D",
+   "visual": "A small white sailplane soaring; cross-dissolve to the 767 in the same pose.",
+   "text": "Label: PEARSON · GLIDER PILOT"
+  },
+  {
+   "cue": "S105",
+   "type": "2D",
+   "visual": "Glide curve: speed vs distance; a dot finds the peak.",
+   "text": "BEST GLIDE SPEED"
+  },
+  {
+   "cue": "S106",
+   "type": "3D",
+   "visual": "Cockpit: Quintal with a pencil and the radar distances.",
+   "text": ""
+  },
+  {
+   "cue": "S107",
+   "type": "2D",
+   "visual": "Glide triangle: −5,000 ft over 10 nm; numbers on their words.",
+   "text": "−5,000 ft PER 10 nm"
+  },
+  {
+   "cue": "S108",
+   "type": "2D",
+   "visual": "Ratio card.",
+   "text": "GLIDE RATIO ≈ 12 : 1"
+  },
+  {
+   "cue": "S109",
+   "type": "2D",
+   "visual": "Map: glide-range circle shrinks; Winnipeg falls outside it.",
+   "text": "WINNIPEG: OUT OF REACH"
+  },
+  {
+   "cue": "S110",
+   "type": "2D",
+   "visual": "Winnipeg pin turns red.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S111",
+   "type": "2D kinetic",
+   "visual": "Card: LUCK #2.",
+   "text": "LUCK #2"
+  },
+  {
+   "cue": "S112",
+   "type": "2D",
+   "visual": "Old RCAF station photo-style card; Quintal's label.",
+   "text": "QUINTAL · EX-RCAF GIMLI",
+   "beat": true
+  },
+  {
+   "cue": "S113",
+   "type": "2D",
+   "visual": "Map: Gimli pin inside the glide circle, on Lake Winnipeg.",
+   "text": "GIMLI, MANITOBA",
+   "beat": true
+  },
+  {
+   "cue": "S114",
+   "type": "3D",
+   "visual": "Aerial: two long runways on the prairie.",
+   "text": "Label: 6,800 ft RUNWAYS"
+  },
+  {
+   "cue": "S115",
+   "type": "2D",
+   "visual": "Stamp on the base card: CLOSED.",
+   "text": "CLOSED"
+  },
+  {
+   "cue": "S116",
+   "type": "3D",
+   "visual": "Push-in: one runway has a drag strip, guardrail down the middle.",
+   "text": "Label: NOW A DRAG STRIP"
+  },
+  {
+   "cue": "S117",
+   "type": "3D",
+   "visual": "Ground level: race day, cars lined up, family day banner.",
+   "text": "FAMILY DAY"
+  },
+  {
+   "cue": "S118",
+   "type": "3D",
+   "visual": "Campers, kids on bikes, barbecue smoke.",
+   "text": ""
+  },
+  {
+   "cue": "S119",
+   "type": "3D",
+   "visual": "Low angle from the strip: the jet a silent speck in the evening sky.",
+   "text": ""
+  },
+  {
+   "cue": "S120",
+   "type": "3D",
+   "visual": "The speck grows; nobody has looked up yet.",
+   "text": ""
+  },
+  {
+   "chapter": "The landing"
+  },
+  {
+   "cue": "S121",
+   "type": "3D",
+   "visual": "Under the wings: the main gear drops on its own weight.",
+   "text": "GEAR DOWN BY GRAVITY"
+  },
+  {
+   "cue": "S122",
+   "type": "2D",
+   "visual": "Gear indicator: two green.",
+   "text": "MAIN GEAR: LOCKED"
+  },
+  {
+   "cue": "S123",
+   "type": "2D",
+   "visual": "Nose gear light stays red.",
+   "text": "NOSE GEAR: NOT LOCKED",
+   "beat": true
+  },
+  {
+   "cue": "S124",
+   "type": "2D",
+   "visual": "Approach profile: the jet's path is above the glide slope.",
+   "text": "TOO HIGH"
+  },
+  {
+   "cue": "S125",
+   "type": "2D",
+   "visual": "Projected path overshoots the runway end.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S126",
+   "type": "3D",
+   "visual": "Chase camera behind the jet, runway ahead.",
+   "text": ""
+  },
+  {
+   "cue": "S127",
+   "type": "2D kinetic",
+   "visual": "Card: FORWARD SLIP.",
+   "text": "FORWARD SLIP"
+  },
+  {
+   "cue": "S128",
+   "type": "3D",
+   "visual": "Head-on: the jet banks and yaws sideways, crossed controls; diagram inset of rudder and ailerons.",
+   "text": "Label: CROSSED CONTROLS · FUSELAGE AS A BRAKE"
+  },
+  {
+   "cue": "S129",
+   "type": "3D",
+   "visual": "Side view: steep drop, then the jet straightens just before the threshold.",
+   "text": ""
+  },
+  {
+   "cue": "S130",
+   "type": "3D",
+   "visual": "Main wheels touch down; tire smoke.",
+   "text": ""
+  },
+  {
+   "cue": "S131",
+   "type": "3D",
+   "visual": "Tires burst.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S132",
+   "type": "3D",
+   "visual": "The nose gear folds; the nose scrapes, sparks fly.",
+   "text": ""
+  },
+  {
+   "cue": "S133",
+   "type": "3D",
+   "visual": "Brake glow on the main wheels; guardrail between the gear.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S134",
+   "type": "3D",
+   "visual": "Wide from the crowd end: the jet stops; distance line to the people.",
+   "text": "Label: A FEW HUNDRED FEET"
+  },
+  {
+   "pause_after": "S134",
+   "seconds": 5,
+   "type": "3D",
+   "visual": "Dust settles; the jet nose-down on the strip in evening light. Music only.",
+   "text": ""
+  },
+  {
+   "cue": "S135",
+   "type": "3D",
+   "visual": "Smoke from the nose.",
+   "text": "SMALL FIRE · NOSE"
+  },
+  {
+   "cue": "S136",
+   "type": "3D",
+   "visual": "Racers run in with extinguishers; white spray.",
+   "text": ""
+  },
+  {
+   "cue": "S137",
+   "type": "3D",
+   "visual": "Slides deploy.",
+   "text": "EVACUATION"
+  },
+  {
+   "cue": "S138",
+   "type": "3D",
+   "visual": "Rear slide almost vertical because the nose is down.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S139",
+   "type": "2D",
+   "visual": "Data box: injuries.",
+   "text": "MINOR INJURIES"
+  },
+  {
+   "cue": "S140",
+   "type": "2D",
+   "visual": "",
+   "text": "NO SERIOUS INJURIES",
+   "beat": true
+  },
+  {
+   "cue": "S141",
+   "type": "ArchivePhoto",
+   "visual": "Real photo: the aircraft at Gimli after the landing (FAA, public domain).",
+   "text": "Tag: 23 JULY 1983 · GIMLI · Data box: 17 MIN · 69 PEOPLE · 0 DEAD"
+  },
+  {
+   "pause_after": "S141",
+   "seconds": 4,
+   "type": "ArchivePhoto",
+   "visual": "Second real photo (front view at Gimli), slow push-in. Music only.",
+   "text": ""
+  },
+  {
+   "chapter": "The blame"
+  },
+  {
+   "cue": "S142",
+   "type": "2D",
+   "visual": "Case file reopens: BLAME tab.",
+   "text": "WHO WAS TO BLAME?"
+  },
+  {
+   "cue": "S143",
+   "type": "2D",
+   "visual": "Air Canada memo card.",
+   "text": "AIRLINE: THE CREW AND THE MECHANICS",
+   "beat": true
+  },
+  {
+   "cue": "S144",
+   "type": "2D",
+   "visual": "Stamp on Pearson's card.",
+   "text": "PEARSON: DEMOTED 6 MONTHS"
+  },
+  {
+   "cue": "S145",
+   "type": "2D",
+   "visual": "Stamp on Quintal's card.",
+   "text": "QUINTAL: SUSPENDED 2 WEEKS"
+  },
+  {
+   "cue": "S146",
+   "type": "2D",
+   "visual": "Three ground-crew cards stamped.",
+   "text": "3 GROUND WORKERS: SUSPENDED"
+  },
+  {
+   "cue": "S147",
+   "type": "2D",
+   "visual": "Report cover slides in.",
+   "text": "BOARD OF INQUIRY · FINAL REPORT · 1985"
+  },
+  {
+   "cue": "S148",
+   "type": "2D",
+   "visual": "The blame arrows fan out from the pilots to the whole org chart.",
+   "text": ""
+  },
+  {
+   "cue": "S149",
+   "type": "2D",
+   "visual": "Findings list, items tick in.",
+   "text": "WEAK PROCEDURES"
+  },
+  {
+   "cue": "S150",
+   "type": "2D",
+   "visual": "",
+   "text": "NOT ENOUGH TRAINING",
+   "beat": true
+  },
+  {
+   "cue": "S151",
+   "type": "2D",
+   "visual": "",
+   "text": "NO OWNER FOR THE FUEL CALCULATION",
+   "beat": true
+  },
+  {
+   "cue": "S152",
+   "type": "2D",
+   "visual": "The system diagram with two small figures at the end, glowing.",
+   "text": "THE SYSTEM SET THEM UP"
+  },
+  {
+   "cue": "S153",
+   "type": "2D",
+   "visual": "Diploma card.",
+   "text": "FAI DIPLOMA FOR OUTSTANDING AIRMANSHIP · PEARSON · QUINTAL"
+  },
+  {
+   "chapter": "The unit syndrome"
+  },
+  {
+   "cue": "S154",
+   "type": "2D",
+   "visual": "Clipboard: DIAGNOSIS.",
+   "text": "DIAGNOSIS"
+  },
+  {
+   "cue": "S155",
+   "type": "2D",
+   "visual": "Three empty numbered slots.",
+   "text": "3 FAILURES · 0 STUPID PEOPLE",
+   "beat": true
+  },
+  {
+   "cue": "S156",
+   "type": "2D",
+   "visual": "Slot 1 fills: an empty chair where the flight engineer sat.",
+   "text": "1 · A CHANGE WITH NO OWNER"
+  },
+  {
+   "cue": "S159",
+   "type": "2D",
+   "visual": "Slot 2 fills: two speech bubbles, no paper.",
+   "text": "2 · A HANDOVER WITH NO PAPER TRAIL"
+  },
+  {
+   "cue": "S162",
+   "type": "2D",
+   "visual": "Slot 3 fills: 1.77 with no unit, red ellipse.",
+   "text": "3 · NUMBERS WITHOUT UNITS"
+  },
+  {
+   "cue": "S165",
+   "type": "ArchivePhoto",
+   "visual": "Real photo: C-GAUN in service, Toronto 1984.",
+   "text": "Tag: TORONTO · 1984"
+  },
+  {
+   "cue": "S166",
+   "type": "ArchivePhoto",
+   "visual": "Real photo: C-GAUN retired at Mojave, 2008.",
+   "text": "Tag: MOJAVE · 2008",
+   "beat": true
+  },
+  {
+   "cue": "S167",
+   "type": "3D",
+   "visual": "The 767 glides into a sunset; title type appears.",
+   "text": "THE GIMLI GLIDER"
+  },
+  {
+   "cue": "S168",
+   "type": "2D",
+   "visual": "The sum again, every line with its unit in teal.",
+   "text": "WRITE THE UNITS ON EVERY LINE"
+  },
+  {
+   "cue": "S170",
+   "type": "2D",
+   "visual": "",
+   "text": "ESPECIALLY WHEN YOU'RE SURE",
+   "beat": true
+  },
+  {
+   "cue": "S171",
+   "type": "End card",
+   "visual": "End card over the gliding jet.",
+   "text": "AIR CANADA FLIGHT 143 · 23 JULY 1983 · THANKS FOR WATCHING"
+  }
+ ]
+}

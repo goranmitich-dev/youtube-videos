@@ -84,6 +84,8 @@ For a new video, create `narration/<video>/`, `public/<video>/` and `src/<video>
 - **Word timings:**
   - Transcribe: `./transcribe.sh public/<video>/voiceover.wav --model medium --initial_prompt "Vasa, Gustav Adolf, ..."` writes `voiceover.json` with `word_segments`.
   - Script-accurate captions: `.venv-whisperx/bin/python scripts/align-script.py narration/<video>/narration-full.txt public/<video>/voiceover.json public/<video>/voiceover.captions.json`. This uses the approved wording with whisperX timings, and lists differences: check them; mismatches usually mean a misread line to re-record.
+  - **Numbers break the timings.** whisperX writes spoken numbers as digits ("7,682", "1.77"), and its aligner can't place digits, so the words around them get squeezed into a fraction of a second. Whisper's segment windows can also end too early in number-heavy passages. Fix (Gimli video): spell the numbers back as words with `scripts/realign-words.py <wav> public/<video>/voiceover.json narration/<video>/numbers.json`, and where a sentence's timing is still too short, set its window from the real pauses (`ffmpeg -af silencedetect=n=-40dB:d=0.25`) in `narration/<video>/segment-fixes.json`. Then check words per second per sentence: anything over ~5 w/s or a gap over 2 s is suspect.
+  - **Speech text:** write numbers in the ElevenLabs prompt the way they should be said ("seven-sixty-seven", "Flight one forty-three", "nineteen eighty-three", "C, G, A, U, N"); captions keep the script's wording.
   - Narration text from the script: `awk '/^## 1\. Hook/{f=1} /^## Notes for proofing/{f=0} f' narration/<video>/script.md | grep -v -E '^(##|\*\[|---)' | sed 's/\*//g' > narration/<video>/narration-full.txt`
 
 ## 6. Storyboard and timeline

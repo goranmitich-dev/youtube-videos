@@ -1,0 +1,11 @@
+[
+ {"match": "seven thousand six hundred eighty two liters in the tanks", "start": 170.7, "end": 173.9},
+ {"match": "times one point seven seven gives about", "start": 196.84, "end": 203.32},
+ {"match": "Kilograms, they assumed", "start": 203.68, "end": 204.75},
+ {"match": "Subtract that from", "start": 205.2, "end": 210.38},
+ {"match": "Convert back with the same factor", "start": 210.88, "end": 214.81},
+ {"match": "Air Canada Flight one forty three, July", "split": [
+   {"text": "Air Canada Flight one forty three,", "start": 515.6, "end": 517.4},
+   {"text": "July twenty third, nineteen eighty three.", "start": 517.8, "end": 519.9}]},
+ {"match": "Thanks for watching", "start": 520.4, "end": 521.25}
+]
