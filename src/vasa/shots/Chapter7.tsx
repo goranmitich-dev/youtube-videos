@@ -1,6 +1,6 @@
 import React from "react";
 import * as THREE from "three";
-import { AbsoluteFill, Easing, interpolate, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Easing, Img, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { cueFrame, shotByNumber } from "../data";
 import { BalticMap, PLACES, project } from "../map";
 import { GUN_ROWS, hullHalfWidth, railAt, Ship } from "../three/Ship";
@@ -708,15 +708,88 @@ export const Shot98: React.FC = () => {
   );
 };
 
-/** Shot 99 (music only): she breaks the surface, water streaming off her sides. */
+/** An archival photo, full frame, with a slow Ken Burns move, a vignette and a credit line. */
+const ArchivePhoto: React.FC<{
+  src: string;
+  f: number;
+  dur: number;
+  zoom: [number, number];
+  pan: [[number, number], [number, number]];
+  credit: string;
+  tag?: string;
+}> = ({ src, f, dur, zoom, pan, credit, tag }) => {
+  const k = interpolate(f, [0, dur], [0, 1], clamp);
+  const z = zoom[0] + (zoom[1] - zoom[0]) * k;
+  const x = pan[0][0] + (pan[1][0] - pan[0][0]) * k;
+  const y = pan[0][1] + (pan[1][1] - pan[0][1]) * k;
+  const tagIn = useEnter(8, 200, 16);
+  return (
+    <AbsoluteFill style={{ background: "#0b0d12", overflow: "hidden" }}>
+      <Img
+        src={staticFile(src)}
+        style={{
+          width: "100%",
+          height: "100%",
+          objectFit: "cover",
+          scale: String(z),
+          translate: `${x}% ${y}%`,
+          filter: "saturate(0.8) contrast(1.06) sepia(0.12)",
+        }}
+      />
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse at center, rgba(0,0,0,0) 55%, rgba(0,0,0,0.6) 100%)" }} />
+      {tag ? (
+        <div
+          style={{
+            position: "absolute",
+            top: 80,
+            left: 80,
+            opacity: tagIn,
+            translate: `0px ${interpolate(tagIn, [0, 1], [-16, 0])}px`,
+            background: colors.parchment,
+            color: colors.ink,
+            fontFamily: fonts.mono,
+            fontWeight: 600,
+            fontSize: 40,
+            letterSpacing: 3,
+            padding: "12px 26px",
+            boxShadow: "0 8px 24px rgba(0,0,0,0.45)",
+          }}
+        >
+          {tag}
+        </div>
+      ) : null}
+      <div
+        style={{
+          position: "absolute",
+          right: 40,
+          bottom: 34,
+          fontFamily: fonts.mono,
+          fontSize: 22,
+          letterSpacing: 2,
+          color: "rgba(255,255,255,0.82)",
+          textShadow: "0 1px 4px rgba(0,0,0,0.9)",
+        }}
+      >
+        {credit}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+/** Photo sequence at the end of shot 99: the real thing, 24 April 1961. */
+const PHOTO_A = 50; // start of the crossfade to the 9:03 photo
+const PHOTO_B = 96; // start of the crossfade to the pontoon photo
+const XF = 12;
+
+/** Shot 99 (music only): she breaks the surface, water streaming off her sides; then the real 1961 photos. */
 export const Shot99: React.FC = () => {
   const f = useCurrentFrame();
   const shot = shotByNumber(99);
   const t = (f + shot.from) / 30;
-  const rise = ramp(f, 0, 110, Easing.out(Easing.cubic));
+  const rise = ramp(f, 0, 56, Easing.out(Easing.cubic));
   const shipY = interpolate(rise, [0, 1], [-2.9, -0.7]);
   const cam: CameraSpec = { position: [9 - f * 0.015, 1.0, 13], target: [-0.5, 0.9, 0], fov: 42 };
-  const stream = 1 - ramp(f, 40, shot.durationInFrames);
+  const stream = 1 - ramp(f, 30, 70);
   return (
     <AbsoluteFill>
       <Scene3D camera={cam} sky="linear-gradient(180deg, #7d93a8 0%, #b9c3c6 45%, #d9cdb3 70%, #e4d6b8 100%)" fog="#cfc8b4">
@@ -749,6 +822,31 @@ export const Shot99: React.FC = () => {
           );
         })}
       </svg>
+      {f >= PHOTO_A ? (
+        <AbsoluteFill style={{ opacity: ramp(f, PHOTO_A, PHOTO_A + XF, Easing.inOut(Easing.sin)) }}>
+          <ArchivePhoto
+            src="vasa/photos/vasa-1961-0903.jpg"
+            f={f - PHOTO_A}
+            dur={PHOTO_B + XF - PHOTO_A}
+            zoom={[1.04, 1.14]}
+            pan={[[1.5, 0.5], [3, -1]]}
+            tag="24 APRIL 1961 · 9:03 AM"
+            credit="PHOTO: VASAMUSEET, 1961 · PUBLIC DOMAIN"
+          />
+        </AbsoluteFill>
+      ) : null}
+      {f >= PHOTO_B ? (
+        <AbsoluteFill style={{ opacity: ramp(f, PHOTO_B, PHOTO_B + XF, Easing.inOut(Easing.sin)) }}>
+          <ArchivePhoto
+            src="vasa/photos/vasa-1961-pontoons.jpg"
+            f={f - PHOTO_B}
+            dur={shot.durationInFrames - PHOTO_B}
+            zoom={[1.02, 1.1]}
+            pan={[[0, 3], [0, -1.5]]}
+            credit="PHOTO: VASAMUSEET, 24 APRIL 1961 · PUBLIC DOMAIN"
+          />
+        </AbsoluteFill>
+      ) : null}
     </AbsoluteFill>
   );
 };
