@@ -1,0 +1,37 @@
+I'm an engineer. I've spent most of my career building things, managing the people who build things, and explaining to the people paying for things why the thing is late.
+
+So when I read about the warship Vasa, I didn't see a history lesson. I saw a project post-mortem. Let's do one. Physics, people, and a king who really, really wanted more cannons.
+
+The king is Gustav the Second Adolf. Young, ambitious, and at war with Poland across the Baltic Sea. For Sweden, the navy isn't a luxury. It's the bridge that carries the army to the fight.
+
+Then, in 1625, a storm off Riga sinks ten Swedish ships in one go. Ten. That's not a setback. That's a hole in the national strategy.
+
+So the king orders new warships, fast. The contract goes to a Dutch master shipwright working in Stockholm, Henrik Hybertsson, and a businessman, Arend de Groot. The biggest of the new ships is named after the royal family: Vasa.
+
+And she isn't just meant to fight. She's meant to be seen. A floating statement that says: Sweden has arrived.
+
+Here's the first thing that'll make any modern engineer twitch. There were no blueprints.
+
+Seventeenth-century shipwrights didn't do stability calculations. They didn't have the maths yet. They built from experience, rules of thumb, and the last ship they'd built that didn't sink.
+
+That works fine, as long as the new ship looks like the old one. Vasa didn't.
+
+Ships like her normally carried one full deck of heavy guns. Vasa was built with two. That's a huge amount of bronze sitting high above the water.
+
+Then, partway through, the master shipwright, Hybertsson, falls ill and dies. His assistant, Hein Jacobsson, takes over a ship he didn't design, can't check, and has a king waiting on.
+
+I have been that guy. You inherit the project, there's no documentation, and the deadline hasn't moved an inch.
+
+There's one more detail I love. Archaeologists found four measuring rulers on the wreck. Two are marked in Swedish feet, two in Amsterdam feet, and those aren't the same length. Vasa is also noticeably thicker on one side than the other. Nobody can prove the rulers caused it. But a mixed team using two different units? Every engineer watching just felt a chill.
+
+Why does a ship stay upright? Two points matter.
+
+The centre of gravity: where all the weight acts. And the centre of buoyancy: where the water pushes up. When a ship leans, the push of the water shifts to the low side and rolls her back. As long as the weight sits low enough, she's stable.
+
+Pile weight up high, and that self-righting push gets weaker. Pile on enough, and when she leans, there's nothing to bring her back.
+
+Vasa had heavy guns on two decks, a towering stern covered in carved oak, and a hull that was too narrow for all of it. Down in the bottom, she carried about 120 tonnes of stone ballast. Not enough.
+
+The obvious fix is more ballast. But more ballast pushes the ship deeper, and her lowest gunports were only about a metre above the waterline already. Add enough stone and you're sailing with the windows open.
+
+In engineering, we call that a design with no margin. In plain English: she was a wardrobe on a skateboard.
