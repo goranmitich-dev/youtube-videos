@@ -2,7 +2,7 @@ import { Audio } from "@remotion/media";
 import React from "react";
 import { AbsoluteFill, Composition, interpolate, Sequence, staticFile } from "remotion";
 import { VasaCaptions } from "./Captions";
-import { FPS, shotByNumber, timeline, voToVideo } from "./data";
+import { cueFrame, FPS, shotByNumber, timeline, voToVideo } from "./data";
 import { Shot5, Shot6, Shot7, Shot8 } from "./shots/Opening2D";
 import { Shot1, Shot2, Shot3, Shot4 } from "./shots/Opening3D";
 import { Shot10, Shot11, Shot12, Shot13, Shot14 } from "./shots/Chapter1Map";
@@ -163,6 +163,25 @@ export const VasaVideo: React.FC<{ endFrame: number }> = ({ endFrame }) => {
           src={staticFile("vasa/sfx/creak-slow.mp3")}
           volume={(f) =>
             interpolate(f, [0, 10, shotByNumber(54).durationInFrames - 14, shotByNumber(54).durationInFrames + 6], [0, 0.9, 0.9, 0], {
+              extrapolateLeft: "clamp",
+              extrapolateRight: "clamp",
+            })
+          }
+        />
+      </Sequence>
+      {/* Chapter 5: the sea pours in through the lower gunports (shot 69 into 70) */}
+      <Sequence name="SFX: water gushing in" from={cueFrame("S94:reaches") - 6} durationInFrames={150} layout="none">
+        <Audio
+          src={staticFile("vasa/sfx/gush.mp3")}
+          volume={(f) => interpolate(f, [0, 12, 120, 150], [0, 0.85, 0.85, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })}
+        />
+      </Sequence>
+      {/* Chapter 5: timbers groaning and water churning as she goes over (shot 70, music only) */}
+      <Sequence name="SFX: sinking" from={shotByNumber(70).from + 6} durationInFrames={shotByNumber(70).durationInFrames + 14} layout="none">
+        <Audio
+          src={staticFile("vasa/sfx/sink.mp3")}
+          volume={(f) =>
+            interpolate(f, [0, 20, shotByNumber(70).durationInFrames - 20, shotByNumber(70).durationInFrames + 14], [0, 1, 1, 0], {
               extrapolateLeft: "clamp",
               extrapolateRight: "clamp",
             })
