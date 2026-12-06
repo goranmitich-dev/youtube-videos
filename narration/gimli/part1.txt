@@ -1,0 +1,27 @@
+July, 1983. A brand-new Boeing 767 is cruising at forty-one thousand feet over Canada, with sixty-nine people on board.
+
+First the left engine stops. Then the right one. The jet has run out of fuel. And nobody on board knows how that's even possible.
+
+This is Air Canada Flight 143. It's usually told as a miracle story, and it is one. But I'm an engineer, and to me it's also a project post-mortem. So let's do one. A broken gauge, a calculator, and one number that should never have been on the page.
+
+In the nineteen-seventies, Canada started switching to the metric system. Road signs went to kilometers. Gas stations went to liters. And slowly, unevenly, the airlines started following.
+
+Air Canada's brand-new Boeing 767s were its first metric aircraft. Their fuel was measured in kilograms. The rest of the fleet, and most of the people who fueled it, still thought in pounds.
+
+The 767 was new in another way, too. It was built for a two-person cockpit. On older jets, a third crew member, the flight engineer, owned the fuel figures. On the 767, the computer did that job. And when the computer couldn't, it wasn't entirely clear whose job it was.
+
+So we have a new aircraft, a new unit, and a responsibility that just quietly fell between two chairs.
+
+The aircraft is registered C-GAUN. It's four months old.
+
+It has a box called the fuel quantity information system. It reads the sensors in the tanks and shows the fuel on the gauges. It has two channels, so if one fails, the other carries on.
+
+Except one of the channels had a bad solder joint. And instead of failing cleanly, it confused the whole system. The fuel gauges went blank.
+
+The rulebook was clear. With no working fuel gauges, the aircraft could not be dispatched.
+
+Then came the handover chain. In Edmonton, a technician found a workaround: switch off the bad channel with a circuit breaker, and tag it. The gauges came back, and a crew flew the jet to Montreal. In Montreal, a different technician, testing the system, reset that breaker. The gauges went blank again. He was called away before he switched it back off.
+
+Captain Bob Pearson arrives for the next flight and sees blank gauges. Earlier, he'd talked to the previous captain about a fuel gauge problem, and he walked away believing the jet had flown in like that. So, he reasoned, it was fine.
+
+Two professionals had one conversation and left with two different understandings. Nobody lied. Nobody checked.

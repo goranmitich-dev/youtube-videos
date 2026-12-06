@@ -1,0 +1,33 @@
+Fine, then. No gauges. You do it by hand. Ground crew climb under the wings and measure the fuel with drip sticks, a bit like checking the oil in your car. The readings are converted to liters.
+
+The answer: seven thousand six hundred and eighty-two liters in the tanks.
+
+The flight to Edmonton needs twenty-two thousand three hundred kilograms of fuel. So the crew and the fuelers need to turn liters into kilograms. To do that, you need the fuel's density.
+
+A liter of jet fuel weighs about point eight kilograms. That's the number they needed.
+
+The number they used was one point seven seven. That's correct. In pounds per liter.
+
+Here's the math they did. Seven thousand six hundred eighty-two liters, times one point seven seven, gives about thirteen thousand six hundred. Kilograms, they assumed. Subtract that from twenty-two thousand three hundred, and you need about eight thousand seven hundred more. Convert back with the same factor, and you add about forty-nine hundred liters.
+
+And everyone checked it. Twice. In Montreal, and again during the stop in Ottawa, with the same factor both times. The math was perfect. The units were wrong.
+
+Here's what was really on board: about ten thousand kilograms. Less than half of what they needed.
+
+The jet thought it had twenty-two thousand three hundred kilograms of fuel. It actually had twenty-two thousand three hundred pounds.
+
+This is why every math teacher in the world tells you to write the units on every line. It isn't fussiness. It's days like this.
+
+Flight one forty-three leaves Ottawa for Edmonton. Sixty-one passengers, eight crew. Pearson in the left seat, First Officer Maurice Quintal on the right.
+
+Over Red Lake, Ontario, at forty-one thousand feet, a warning sounds. Low fuel pressure, left side. Probably a pump, they think. The computer still says they have plenty of fuel. After all, the crew gave the computer the number.
+
+Then another warning. Then the left engine stops.
+
+They start a descent toward Winnipeg, the nearest big airport, on one engine. And then the cockpit makes a sound none of them have ever heard. It's the alarm for "all engines out". Nobody had ever expected to need it.
+
+The right engine has stopped. The screens go dark. Most of the instruments go with them.
+
+A small propeller drops out of the belly, the ram air turbine, spinning in the wind to give just enough hydraulic pressure to move the controls. What's left on the panel are a few backup instruments. Speed. Height. An artificial horizon. A magnetic compass.
+
+They are now flying a glider with a wingspan of a hundred and fifty-six feet. And there is no checklist for that.

@@ -1,0 +1,47 @@
+Here's the first piece of luck. Bob Pearson flies gliders for fun.
+
+He finds the speed at which the jet glides farthest, mostly by feel. Meanwhile, Quintal does a different kind of math. Using the controllers' radar distances and the altimeter, he works out that they're losing about five thousand feet for every ten nautical miles. A glide ratio of about twelve to one.
+
+And Winnipeg is too far. They aren't going to make it.
+
+Here's the second piece of luck. Quintal used to be stationed at an old air force base nearby. Gimli, Manitoba. He knows it has long runways.
+
+What he doesn't know is that the base had closed. One of the runways is now a drag strip. And today, it's family day at the race track. Cars, campers, kids on bikes, a barbecue going.
+
+The people on the ground can't hear a jet with no engines. They won't know it's coming until it's almost there.
+
+With no hydraulic power, they drop the landing gear by gravity. The main wheels lock. The nose wheel doesn't.
+
+And they're too high. Coming in this steep, they'll overshoot the runway.
+
+So Pearson does something no one does in a seven-sixty-seven. A forward slip, a glider pilot's trick. He crosses the controls and turns the jet partly sideways to the air, using the whole fuselage as a brake. The airliner drops like a stone, and at the last moment, he straightens it out.
+
+The main wheels hit the runway. Tires burst. The nose gear collapses, and the nose scrapes along the concrete in a shower of sparks. Pearson stands on the brakes.
+
+The jet stops a few hundred feet from the people at the end of the strip.
+
+There's a small fire in the nose. People from the race track run over with fire extinguishers and put it out. The passengers evacuate down the slides. With the nose on the ground, the rear slides are almost vertical. A few people are hurt on the way down. Nobody is seriously hurt.
+
+Seventeen minutes after running out of fuel, sixty-nine people walk away.
+
+So who was to blame? Air Canada's answer: the crew and the mechanics. Pearson was demoted for six months. Quintal was suspended for two weeks. Three ground workers were suspended too.
+
+Then the official board of inquiry reported in 1985. It spread the blame much wider. Weak procedures. Not enough training on the new metric aircraft. No clear owner for the fuel calculation once the flight engineer was gone.
+
+In other words: the system set these people up to fail, and then a couple of them saved everyone.
+
+Pearson and Quintal later received an award from the international aviation federation for outstanding airmanship.
+
+So here's my diagnosis. Three failures, and none of them was a person being stupid.
+
+One. A change with no owner. The flight engineer disappeared, and so did the job he used to do.
+
+Two. A handover with no paper trail. One conversation, two understandings, and a broken gauge that everybody thought somebody else had approved.
+
+Three. Numbers without units. A calculation can be perfectly checked and still be completely wrong.
+
+And the aircraft? It was repaired and flew for Air Canada for almost twenty-five more years. Its nickname followed it everywhere: the Gimli Glider.
+
+So, write the units on every line. Even when you're sure. Especially when you're sure.
+
+Air Canada Flight 143. July 23, 1983. Thanks for watching.
