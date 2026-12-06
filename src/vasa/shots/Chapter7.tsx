@@ -753,42 +753,46 @@ export const Shot99: React.FC = () => {
   );
 };
 
+/** The museum hall: the ship on her cradle in a dark hall, warm light. */
+export const Museum: React.FC<{ cam: CameraSpec; t: number; dim?: number }> = ({ cam, t, dim = 1 }) => {
+  const toon = toonGradient();
+  return (
+    <Scene3D camera={cam} sky="linear-gradient(180deg, #120d0a 0%, #1d1510 60%, #2a1d14 100%)" fog="#1a120d" studio>
+      <spotLight position={[6, 14, 8]} angle={0.55} penumbra={0.8} intensity={140 * dim} color="#ffcf8a" />
+      <spotLight position={[-8, 12, -6]} angle={0.6} penumbra={0.8} intensity={70 * dim} color="#ffb86b" />
+      <mesh position={[0, -1.6, 0]} rotation={[-Math.PI / 2, 0, 0]}>
+        <planeGeometry args={[80, 80]} />
+        <meshToonMaterial color="#2b2018" gradientMap={toon} />
+      </mesh>
+      {[-4, -1.5, 1, 3.5].map((x) => (
+        <mesh key={x} position={[x, -1.2, 0]}>
+          <boxGeometry args={[0.3, 0.8, 3.2]} />
+          <meshToonMaterial color="#3a3a3a" gradientMap={toon} />
+        </mesh>
+      ))}
+      {[3, 5.5].map((y) => (
+        <mesh key={y} position={[0, y, -5]}>
+          <boxGeometry args={[30, 0.08, 0.08]} />
+          <meshBasicMaterial color="#6b4c2f" />
+        </mesh>
+      ))}
+      <group position={[0, -0.2, 0]}>
+        <Ship sailsSet={0} wave={t} outline={false} />
+      </group>
+    </Scene3D>
+  );
+};
+
 /** Shot 100: the museum: the ship in a dark hall, warm light. */
 export const Shot100: React.FC = () => {
   const f = useCurrentFrame();
   const shot = shotByNumber(100);
   const t = (f + shot.from) / 30;
-  const toon = toonGradient();
   const k = ramp(f, 0, shot.durationInFrames, Easing.inOut(Easing.sin));
   const cam: CameraSpec = { position: mix3(k, [15, 4.5, 15], [10, 3.4, 11]), target: [-0.5, 3.4, 0], fov: 42 };
   return (
     <AbsoluteFill>
-      <Scene3D camera={cam} sky="linear-gradient(180deg, #120d0a 0%, #1d1510 60%, #2a1d14 100%)" fog="#1a120d" studio>
-        <spotLight position={[6, 14, 8]} angle={0.55} penumbra={0.8} intensity={140} color="#ffcf8a" />
-        <spotLight position={[-8, 12, -6]} angle={0.6} penumbra={0.8} intensity={70} color="#ffb86b" />
-        {/* Floor */}
-        <mesh position={[0, -1.6, 0]} rotation={[-Math.PI / 2, 0, 0]}>
-          <planeGeometry args={[80, 80]} />
-          <meshToonMaterial color="#2b2018" gradientMap={toon} />
-        </mesh>
-        {/* Cradle supports */}
-        {[-4, -1.5, 1, 3.5].map((x) => (
-          <mesh key={x} position={[x, -1.2, 0]}>
-            <boxGeometry args={[0.3, 0.8, 3.2]} />
-            <meshToonMaterial color="#3a3a3a" gradientMap={toon} />
-          </mesh>
-        ))}
-        {/* Gallery rails */}
-        {[3, 5.5].map((y) => (
-          <mesh key={y} position={[0, y, -5]}>
-            <boxGeometry args={[30, 0.08, 0.08]} />
-            <meshBasicMaterial color="#6b4c2f" />
-          </mesh>
-        ))}
-        <group position={[0, -0.2, 0]}>
-          <Ship sailsSet={0} wave={t} outline={false} />
-        </group>
-      </Scene3D>
+      <Museum cam={cam} t={t} />
       <DateBox text="VASA MUSEUM · STOCKHOLM" from={local(100, "S135:museum") - 6} />
       <DataBox
         from={local(100, "S135:complete") - 4}

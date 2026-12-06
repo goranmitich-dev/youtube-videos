@@ -29,7 +29,7 @@ const deckY = (x: number) => railAt(x) - 0.3;
 
 /** The three runs, in absolute video frames: each crossing takes RUN_FRAMES. */
 const RUN_FRAMES = 26;
-const runStarts = () => [cueFrame("S70:ran"), cueFrame("S71:back") - 6, cueFrame("S72:runs") - 8];
+export const runStarts = () => [cueFrame("S70:ran"), cueFrame("S71:back") - 6, cueFrame("S72:runs") - 8];
 /** Where the slow motion starts (the music-only pause after "before she went over"). */
 const slowFrom = () => shotByNumber(54).from;
 const SLOW = 0.3;
@@ -60,7 +60,7 @@ const simTime = (absFrame: number) => {
  */
 const rollCache = new Map<number, number>();
 const PEAK = 11 * DEG;
-const rollAt = (absFrame: number) => {
+export const rollAt = (absFrame: number) => {
   const t1 = simTime(absFrame);
   const key = Math.round(t1 * 10);
   const hit = rollCache.get(key);
@@ -143,7 +143,7 @@ const Crew: React.FC<{ t: number }> = ({ t }) => (
 );
 
 /** Vasa at the quay, rolled by the test. Everything aboard rolls with her. */
-const TestScene: React.FC<{ cam: CameraSpec; absFrame: number; crew?: boolean; officer?: boolean; sky?: string }> = ({
+export const TestScene: React.FC<{ cam: CameraSpec; absFrame: number; crew?: boolean; officer?: boolean; sky?: string }> = ({
   cam,
   absFrame,
   crew = true,
@@ -265,7 +265,7 @@ export const Shot51: React.FC = () => {
 };
 
 const TOP_CAM: CameraSpec = { position: [5.5, 9.5, 9.5], target: [0, 1.5, 0], fov: 38 };
-const BOW_CAM = (k: number): CameraSpec => ({
+export const BOW_CAM = (k: number): CameraSpec => ({
   position: [12.5 - 1.5 * k, 5.2, 6.2 - 0.6 * k],
   target: [0, 1.8, 0],
   fov: 38,

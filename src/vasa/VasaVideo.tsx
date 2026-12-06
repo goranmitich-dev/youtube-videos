@@ -13,6 +13,7 @@ import { Shot50, Shot51, Shot52, Shot53, Shot54, Shot55, Shot56, Shot57, Shot58,
 import { Shot60, Shot61, Shot62, Shot63, Shot64, Shot65, Shot66, Shot67, Shot68, Shot69, Shot70, Shot71, Shot72, Shot73, Shot74, Shot75 } from "./shots/Chapter5";
 import { Shot76, Shot77, Shot78, Shot79, Shot80, Shot81, Shot82, Shot83 } from "./shots/Chapter6";
 import { Shot84, Shot85, Shot86, Shot87, Shot88, Shot89, Shot90, Shot91, Shot92, Shot93, Shot94, Shot95, Shot96, Shot97, Shot98, Shot99, Shot100, Shot101, Shot102 } from "./shots/Chapter7";
+import { Shot103, Shot104, Shot105, Shot106, Shot107 } from "./shots/Chapter8";
 import { colors, fonts } from "./theme";
 import { Finish, GridBackground } from "./ui";
 
@@ -120,6 +121,11 @@ const SHOTS: Record<number, React.FC> = {
   100: Shot100,
   101: Shot101,
   102: Shot102,
+  103: Shot103,
+  104: Shot104,
+  105: Shot105,
+  106: Shot106,
+  107: Shot107,
 };
 
 const Placeholder: React.FC<{ n: number }> = ({ n }) => {
@@ -150,7 +156,7 @@ const voiceoverSegments = (() => {
 })();
 
 /** Sound effects (ElevenLabs), placed by shot or narration cue. */
-type SfxCue = { name: string; file: string; from: number; dur: number; vol: number; fadeIn: number; fadeOut: number };
+type SfxCue = { name: string; file: string; from: number; dur: number; vol: number; fadeIn: number; fadeOut: number; loop?: boolean };
 const sfxCues: SfxCue[] = (() => {
   const sh = shotByNumber;
   const span = (a: number, b: number) => sh(b).from + sh(b).durationInFrames - sh(a).from;
@@ -177,6 +183,18 @@ const sfxCues: SfxCue[] = (() => {
     { name: "water gushing in", file: "gush.mp3", from: cueFrame("S94:reaches") - 6, dur: 150, vol: 0.85, fadeIn: 12, fadeOut: 30 },
     // Chapter 5: timbers groaning and water churning as she goes over (shot 70, music only)
     { name: "sinking", file: "sink.mp3", from: sh(70).from + 6, dur: sh(70).durationInFrames + 14, vol: 1, fadeIn: 20, fadeOut: 34 },
+    // Chapter 6: the big stamps (hit at 0.46 s into the file; the stamp lands ~7 frames after it starts)
+    { name: "stamp: arrested", file: "ink-stamp.mp3", from: cueFrame("S101:arrested") + 7 - 14, dur: 45, vol: 1, fadeIn: 1, fadeOut: 8 },
+    { name: "stamp: nobody punished", file: "ink-stamp.mp3", from: cueFrame("S113:nobody") + 7 - 14, dur: 45, vol: 1, fadeIn: 1, fadeOut: 8 },
+    // Chapter 7: underwater ambience at the wreck and the diving bell
+    { name: "underwater (salvage)", file: "underwater.mp3", from: sh(84).from + 20, dur: sh(89).from - sh(84).from - 20, vol: 1, fadeIn: 30, fadeOut: 20, loop: true },
+    { name: "underwater (rediscovery)", file: "underwater.mp3", from: sh(92).from, dur: sh(94).from - sh(92).from, vol: 1, fadeIn: 20, fadeOut: 20, loop: true },
+    { name: "underwater (raising)", file: "underwater.mp3", from: sh(96).from, dur: sh(99).from - sh(96).from + 10, vol: 0.9, fadeIn: 20, fadeOut: 20, loop: true },
+    // Chapter 7: winch and cables lifting her (shots 97–98)
+    { name: "winch", file: "winch.mp3", from: sh(97).from, dur: sh(99).from - sh(97).from + 10, vol: 0.9, fadeIn: 10, fadeOut: 25 },
+    // Chapter 7: she breaks the surface (shot 99, music only)
+    { name: "breaking the surface", file: "surface.mp3", from: sh(99).from, dur: sh(99).durationInFrames, vol: 1, fadeIn: 3, fadeOut: 30 },
+    { name: "stamp: better than most", file: "ink-stamp.mp3", from: cueFrame("S138:projects") - 2 + 7 - 14, dur: 45, vol: 0.9, fadeIn: 1, fadeOut: 8 },
   ];
 })();
 
@@ -221,6 +239,7 @@ export const VasaVideo: React.FC<{ endFrame: number }> = ({ endFrame }) => {
         <Sequence key={c.name} name={`SFX: ${c.name}`} from={c.from} durationInFrames={c.dur} layout="none">
           <Audio
             src={staticFile(`vasa/sfx/${c.file}`)}
+            loop={c.loop}
             volume={(f) =>
               interpolate(f, [0, c.fadeIn, Math.max(c.fadeIn + 1, c.dur - c.fadeOut), c.dur], [0, c.vol, c.vol, 0], {
                 extrapolateLeft: "clamp",
