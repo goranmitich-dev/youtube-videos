@@ -12,7 +12,7 @@ Section timings are approximate. Text in *[brackets]* is a note for you or for t
 
 July, 1983. A brand-new Boeing 767 is cruising at forty-one thousand feet over Canada, with sixty-nine people on board.
 
-Then the left engine stops. Then the right one. The jet has run out of fuel. And nobody on board knows how that's even possible.
+First the left engine stops. Then the right one. The jet has run out of fuel. And nobody on board knows how that's even possible.
 
 ## 2. What we're doing (0:14 – 0:30)
 
@@ -80,7 +80,7 @@ The right engine has stopped. The screens go dark. Most of the instruments go wi
 
 A small propeller drops out of the belly, the ram air turbine, spinning in the wind to give just enough hydraulic pressure to move the controls. What's left on the panel are a few backup instruments. Speed. Height. An artificial horizon. A magnetic compass.
 
-They are now flying a hundred-and-thirty-ton glider. And there is no checklist for that.
+They are now flying a glider with a wingspan of a hundred and fifty-six feet. And there is no checklist for that.
 
 ## 7. Glider math (5:35 – 6:30)
 
@@ -132,7 +132,7 @@ Two. A handover with no paper trail. One conversation, two understandings, and a
 
 Three. Numbers without units. A calculation can be perfectly checked and still be completely wrong.
 
-And the aircraft? It was repaired and flew for Air Canada for another twenty-five years. Its nickname followed it everywhere: the Gimli Glider.
+And the aircraft? It was repaired and flew for Air Canada for almost twenty-five more years. Its nickname followed it everywhere: the Gimli Glider.
 
 So, write the units on every line. Even when you're sure. Especially when you're sure.
 
@@ -151,6 +151,7 @@ Air Canada Flight 143. July 23, 1983. Thanks for watching.
 - *[The "all engines out" sound: widely reported; wording kept general.]*
 - *[Discipline: CBC, "demoted for six months… suspended for two weeks… three ground workers suspended". One source calls Quintal's two weeks "leave with pay".]*
 - *[FAI Diploma for Outstanding Airmanship: confirmed; year not confirmed, so the script gives none.]*
-- *[Retirement: sources say 2008 (Mojave). 1983 → 2008 = 25 years. Sources disagree (2005, 2008, scrapped 2013), so the script says "another twenty-five years" based on 2008.]*
+- *[Retirement: sources say 2008 (Mojave). July 1983 → early 2008 is about 24.5 years, so "almost twenty-five more years". Sources disagree (2005, 2008, scrapped 2013).]*
+- *[Math check (rewrite 2): 7,682 × 1.77 = 13,597 ("about 13,600"); 22,300 − 13,597 = 8,703 ("about 8,700"); 8,703 ÷ 1.77 = 4,917 L ("about 4,900"); total 12,599 L × 0.80–0.803 = 10,080–10,120 kg ("about 10,000", 45% of 22,300). 22,300 lb = 10,115 kg, so "22,300 pounds" is right. 1.77 lb/L = 0.803 kg/L × 2.2046. Glide: 10 nm = 60,760 ft ÷ 5,000 ft = 12.2 ("about 12 to 1"). 61 + 8 = 69. Wingspan of the 767-200: 156 ft 1 in (47.6 m). The old "130-ton glider" figure was dropped: with almost no fuel left the jet weighed roughly 90 metric tons, and the popular "132 tons" figure doesn't hold up.]*
 - *[Left out as unconfirmed: simulator re-creations, the repair van that also ran out of fuel (only one source).]*
 - *[Gimli: decommissioned RCAF station; one runway a drag strip of the Winnipeg Sports Car Club; "Family Day" on 23 July 1983.]*
