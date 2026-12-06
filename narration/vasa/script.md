@@ -7,15 +7,13 @@ Section timings are approximate. Text in *[brackets]* is a note for you or for t
 
 ---
 
-## 1. Hook (0:00 – 0:15)
+## 1. Hook (0:00 – 0:12)
 
 August, 1628. Sweden unveils the most powerful warship in the Baltic. Sixty-four cannons.
 
 She sails less than a mile, rolls over, and sinks in front of the whole city.
 
-And I'm fairly sure I've sat in the meeting that caused it.
-
-## 2. Who I am, and what we're doing (0:15 – 0:40)
+## 2. Who I am, and what we're doing (0:12 – 0:40)
 
 I'm an engineer. I've spent most of my career building things, managing the people who build things, and explaining to the people paying for things why the thing is late.
 
@@ -129,5 +127,5 @@ Thanks for watching.
 
 - **Narrator's name:** your brief left the name blank, so the script never says it. If you want a name, the natural place is section 2 ("I'm ___, and I'm an engineer…").
 - **Word count:** about 1,200 words of narration, which is roughly 8 minutes at a relaxed pace. If the chosen voice reads faster, I'll add a few lines rather than slow it down.
-- **Hook:** 41 words, about 15–16 seconds at a slightly brisker read than the rest.
+- **Hook:** 29 words, about 12 seconds in Davith's test read.
 - **Facts worth a second look:** I've kept to what the Vasa Museum and the main histories agree on. The less certain points are worded carefully in the script: the two-ruler theory ("nobody can prove"), the ~20 minutes (see note in section 7), and the death toll ("at least thirty").
