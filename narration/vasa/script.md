@@ -49,13 +49,13 @@ There's one more detail I love. Archaeologists found four measuring rulers on th
 
 Why does a ship stay upright? Two points matter.
 
-The centre of gravity: where all the weight acts. And the centre of buoyancy: where the water pushes up. When a ship leans, the push of the water shifts to the low side and rolls her back. As long as the weight sits low enough, she's stable.
+The center of gravity: where all the weight acts. And the center of buoyancy: where the water pushes up. When a ship leans, the push of the water shifts to the low side and rolls her back. As long as the weight sits low enough, she's stable.
 
 Pile weight up high, and that self-righting push gets weaker. Pile on enough, and when she leans, there's nothing to bring her back.
 
-Vasa had heavy guns on two decks, a towering stern covered in carved oak, and a hull that was too narrow for all of it. Down in the bottom, she carried about 120 tonnes of stone ballast. Not enough.
+Vasa had heavy guns on two decks, a towering stern covered in carved oak, and a hull that was too narrow for all of it. Down in the bottom, she carried about 120 tons of stone ballast. Not enough.
 
-The obvious fix is more ballast. But more ballast pushes the ship deeper, and her lowest gunports were only about a metre above the waterline already. Add enough stone and you're sailing with the windows open.
+The obvious fix is more ballast. But more ballast pushes the ship deeper, and her lowest gunports were only about a meter above the waterline already. Add enough stone and you're sailing with the windows open.
 
 In engineering, we call that a design with no margin. In plain English: she was a wardrobe on a skateboard.
 
@@ -77,15 +77,15 @@ It's a calm summer afternoon in Stockholm. Crowds line the shore. Foreign diplom
 
 The gunports are open, so the guns can fire a salute. Four sails go up. Vasa starts to move.
 
-And she's gorgeous. Painted in bright colours, gilded, covered in lions and emperors and sea monsters.
+And she's gorgeous. Painted in bright colors, gilded, covered in lions and emperors and sea monsters.
 
 A light gust hits. She heels over, then slowly comes back up. The crowd breathes again.
 
 Then a second gust. She heels further. This time, water reaches the lower gunports, and the sea just walks in.
 
-There is no fixing it at that point. She fills, she rolls, and she goes down right there in the harbour, barely 1,300 metres into her first voyage. Around twenty minutes after setting sail.
+There is no fixing it at that point. She fills, she rolls, and she goes down right there in the harbor, barely 1,300 meters into her first voyage. Around twenty minutes after setting sail.
 
-She settles upright on the bottom, in about 32 metres of water, with the tops of her masts still showing above the surface. At least thirty people die.
+She settles upright on the bottom, in about 32 meters of water, with the tops of her masts still showing above the surface. At least thirty people die.
 
 *[Fact-check note: the ~20-minute figure is the commonly quoted total for the voyage; sources agree on ~1,300 m and around 30 deaths, but exact times and numbers vary.]*
 

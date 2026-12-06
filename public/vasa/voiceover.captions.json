@@ -2980,7 +2980,7 @@
   "confidence": null
  },
  {
-  "text": " centre",
+  "text": " center",
   "startMs": 156020,
   "endMs": 156320,
   "timestampMs": 156170,
@@ -3051,7 +3051,7 @@
   "confidence": null
  },
  {
-  "text": " centre",
+  "text": " center",
   "startMs": 158703,
   "endMs": 159003,
   "timestampMs": 158853,
@@ -3701,7 +3701,7 @@
   "confidence": null
  },
  {
-  "text": " tonnes",
+  "text": " tons",
   "startMs": 187411,
   "endMs": 187751,
   "timestampMs": 187581,
@@ -3893,7 +3893,7 @@
   "confidence": null
  },
  {
-  "text": " metre",
+  "text": " meter",
   "startMs": 196815,
   "endMs": 197095,
   "timestampMs": 196955,
@@ -5466,7 +5466,7 @@
   "confidence": null
  },
  {
-  "text": " colours,",
+  "text": " colors,",
   "startMs": 270949,
   "endMs": 271369,
   "timestampMs": 271159,
@@ -5936,7 +5936,7 @@
   "confidence": null
  },
  {
-  "text": " harbour,",
+  "text": " harbor,",
   "startMs": 295123,
   "endMs": 295443,
   "timestampMs": 295283,
@@ -5957,7 +5957,7 @@
   "confidence": null
  },
  {
-  "text": " metres",
+  "text": " meters",
   "startMs": 297445,
   "endMs": 297765,
   "timestampMs": 297605,
@@ -6099,7 +6099,7 @@
   "confidence": null
  },
  {
-  "text": " metres",
+  "text": " meters",
   "startMs": 304331,
   "endMs": 304571,
   "timestampMs": 304451,
