@@ -1,8 +1,9 @@
 #!/bin/bash
 # YouTube video workspace: Remotion + its skills, whisperX (Python 3.12), ffmpeg.
-# Idempotent. Installs into the folder it starts in (the session's working folder).
+# Idempotent. Installs into the youtube-videos checkout if present, else the starting folder.
 set -u
 W="$PWD"
+[ -d "$W/youtube-videos" ] && W="$W/youtube-videos"
 export PATH="$PATH:/root/.local/bin"
 command -v ffmpeg >/dev/null || apt-get install -y -q ffmpeg || echo "ffmpeg install failed"
 if [ ! -f "$W/package.json" ]; then
