@@ -94,6 +94,79 @@ export type HullSectionProps = {
   moreBallast?: number;
   /** 0..1: Vasa's tall carved stern rising behind the section. */
   stern?: number;
+  /** World height of flood water inside the hull (undefined: dry). */
+  flood?: number;
+  /** 0..1: sea pouring in through the low-side lower gunport. */
+  jet?: number;
+  /** Frame-based time, to animate the jet. */
+  t?: number;
+};
+
+/**
+ * Flood water inside the hull: the inner hull profile, heeled and sunk into world space,
+ * clipped to below the water level (Sutherland–Hodgman against y ≤ level).
+ */
+const floodShape = (heel: number, sink: number, level: number) => {
+  const n = 24;
+  const inset = 0.15;
+  const right: [number, number][] = [];
+  const left: [number, number][] = [];
+  for (let i = 0; i <= n; i++) {
+    const y = KEEL + inset + ((RAIL - 0.2 - KEEL - inset) * i) / n;
+    const w = Math.max(0.02, hullHalfWidth(MID, y) - inset);
+    right.push([w, y]);
+    left.push([-w, y]);
+  }
+  const local = [...right, ...left.reverse()];
+  const c = Math.cos(heel);
+  const sn = Math.sin(heel);
+  const world = local.map(([x, y]) => [x * c - y * sn, x * sn + y * c - sink] as [number, number]);
+  const out: [number, number][] = [];
+  for (let i = 0; i < world.length; i++) {
+    const a = world[i];
+    const b = world[(i + 1) % world.length];
+    const ain = a[1] <= level;
+    const bin = b[1] <= level;
+    if (ain) out.push(a);
+    if (ain !== bin) {
+      const k = (level - a[1]) / (b[1] - a[1]);
+      out.push([a[0] + (b[0] - a[0]) * k, level]);
+    }
+  }
+  return out;
+};
+
+const FloodWater: React.FC<{ heel: number; sink: number; level: number }> = ({ heel, sink, level }) => {
+  const geom = useMemo(() => {
+    const pts = floodShape(heel, sink, level);
+    if (pts.length < 3) return null;
+    const shape = new THREE.Shape(pts.map(([x, y]) => new THREE.Vector2(x, y)));
+    const g = new THREE.ExtrudeGeometry(shape, { depth: DEPTH - 0.12, bevelEnabled: false });
+    g.translate(0, 0, -(DEPTH - 0.12) / 2);
+    return g;
+  }, [heel, sink, level]);
+  if (!geom) return null;
+  return (
+    <mesh geometry={geom} renderOrder={2}>
+      <meshStandardMaterial color="#2f7d96" transparent opacity={0.72} depthWrite={false} roughness={0.4} />
+    </mesh>
+  );
+};
+
+/** A sheet of sea water pouring in through the low-side (−x) lower gunport, in hull coordinates. */
+const Jet: React.FC<{ amount: number; t: number }> = ({ amount, t }) => {
+  if (amount <= 0.01) return null;
+  const y = DECKS.lower + 0.24;
+  const x = -SECTION.half(y);
+  const wob = 1 + 0.08 * Math.sin(t * 9);
+  return (
+    <group position={[x + 0.05, y, 0]} rotation={[0, 0, -0.9]}>
+      <mesh position={[0.45 * amount, 0, 0]} rotation={[0, 0, Math.PI / 2]} scale={[wob, amount, wob]}>
+        <cylinderGeometry args={[0.16, 0.1, 0.9, 10, 1, true]} />
+        <meshStandardMaterial color="#cfe8ef" transparent opacity={0.75} side={THREE.DoubleSide} depthWrite={false} />
+      </mesh>
+    </group>
+  );
 };
 
 /** One element of a drop-in sequence: 0 = still above, 1 = landed. */
@@ -170,6 +243,9 @@ export const HullSection: React.FC<HullSectionProps> = ({
   ballastFill = 1,
   moreBallast = 0,
   stern = 0,
+  flood,
+  jet = 0,
+  t = 0,
 }) => {
   const toon = toonGradient();
   const thickPort = 0.12 + 0.12 * asym;
@@ -231,7 +307,9 @@ export const HullSection: React.FC<HullSectionProps> = ({
           </mesh>
         );
       })}
+      <Jet amount={jet} t={t} />
       </group>
+      {flood !== undefined ? <FloodWater heel={heel} sink={sink} level={flood} /> : null}
       {water ? (
         <group>
           <mesh position={[0, -1.6, 0]}>

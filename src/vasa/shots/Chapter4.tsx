@@ -173,7 +173,7 @@ const TestScene: React.FC<{ cam: CameraSpec; absFrame: number; crew?: boolean; o
 };
 
 /** Heel gauge: a half dial with green / amber / red zones, and a needle. */
-const HeelGauge: React.FC<{ roll: number; from: number; x?: number; y?: number }> = ({ roll, from, x = 1640, y = 300 }) => {
+export const HeelGauge: React.FC<{ roll: number; from: number; x?: number; y?: number }> = ({ roll, from, x = 1640, y = 300 }) => {
   const p = useEnter(from, 200, 14);
   const r = 150;
   const arc = (a0: number, a1: number) => {

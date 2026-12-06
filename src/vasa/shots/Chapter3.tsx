@@ -21,12 +21,12 @@ const GREEN = "#3fa34d";
 
 /* ---------- The physics diagram (shots 36–42) ---------- */
 
-const PHYS_CAM: CameraSpec = { position: [0, 0.7, 11.6], target: [0, 0.55, 0], fov: 38 };
-const FRONT = 0.78; // just in front of the section's face
+export const PHYS_CAM: CameraSpec = { position: [0, 0.7, 11.6], target: [0, 0.55, 0], fov: 38 };
+export const FRONT = 0.78; // just in front of the section's face
 /** G stays low in a normal ship; Vasa-style top weight lifts it. */
-const G_LOW = 0.1;
+export const G_LOW = 0.1;
 
-type Phys = { heel: number; sink?: number; gY: number };
+export type Phys = { heel: number; sink?: number; gY: number };
 
 const gWorld = ({ heel, sink = 0, gY }: Phys): V3 => [-gY * Math.sin(heel), gY * Math.cos(heel) - sink, FRONT];
 /** The center of buoyancy slides toward the low (−x) side as she heels. */
@@ -57,7 +57,7 @@ const Dot: React.FC<{ x: number; y: number; color: string; letter: string; p: nu
   );
 
 /** G and B with their force arrows, and optionally the arm between their lines of action. */
-const PhysicsOverlay: React.FC<{
+export const PhysicsOverlay: React.FC<{
   phys: Phys;
   g?: number;
   b?: number;
@@ -88,7 +88,7 @@ const PhysicsOverlay: React.FC<{
   );
 };
 
-const ArmLabel: React.FC<{ phys: Phys; from: number; text: string; color: string }> = ({ phys, from, text, color }) => {
+export const ArmLabel: React.FC<{ phys: Phys; from: number; text: string; color: string }> = ({ phys, from, text, color }) => {
   const p = useEnter(from, 200, 14);
   const gs = toScreen(PHYS_CAM, gWorld(phys));
   const bs = toScreen(PHYS_CAM, bWorld(phys));

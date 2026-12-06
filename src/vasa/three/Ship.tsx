@@ -255,7 +255,7 @@ const Flag: React.FC<{ position: [number, number, number]; scale?: number; wave:
   );
 };
 
-const GUN_ROWS = [
+export const GUN_ROWS = [
   { y: 0.5, xs: Array.from({ length: 12 }, (_, i) => -4.1 + i * 0.68) },
   { y: 1.18, xs: Array.from({ length: 12 }, (_, i) => -4.3 + i * 0.7) },
 ];
