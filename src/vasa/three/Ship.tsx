@@ -183,33 +183,54 @@ const MASTS: MastSpec[] = [
   { x: -3.7, height: 7.2, yard: 2.6, lateen: true },
 ];
 
+let flagTexture: THREE.CanvasTexture | null = null;
+/** Swedish flag (proportions 5:2:9 by 4:2:4) painted once into a texture. */
+const swedishFlagTexture = () => {
+  if (!flagTexture) {
+    const c = document.createElement("canvas");
+    c.width = 320;
+    c.height = 200;
+    const g = c.getContext("2d")!;
+    g.fillStyle = colors.swedenBlue;
+    g.fillRect(0, 0, 320, 200);
+    g.fillStyle = colors.swedenYellow;
+    g.fillRect(100, 0, 40, 200);
+    g.fillRect(0, 80, 320, 40);
+    flagTexture = new THREE.CanvasTexture(c);
+    flagTexture.colorSpace = THREE.SRGBColorSpace;
+    flagTexture.anisotropy = 4;
+  }
+  return flagTexture;
+};
+
+/**
+ * One textured cloth surface that ripples with `wave`. (It used to be a blue plane
+ * with yellow strips a few millimeters in front, and the layers fought for depth
+ * while waving, which flickered.)
+ */
 const Flag: React.FC<{ position: [number, number, number]; scale?: number; wave: number; visible?: boolean }> = ({
   position,
   scale = 1,
   wave,
   visible = true,
-}) => (
-  <group visible={visible} position={position} scale={scale} rotation={[0, 0, Math.sin(wave) * 0.05]}>
-    <group rotation={[0, Math.sin(wave * 1.3) * 0.25, 0]}>
-      <mesh position={[0.6, -0.38, 0]}>
-        <planeGeometry args={[1.2, 0.75]} />
-        <meshBasicMaterial color={colors.swedenBlue} side={THREE.DoubleSide} />
+}) => {
+  const geom = useMemo(() => new THREE.PlaneGeometry(1.2, 0.75, 16, 2), []);
+  const base = useMemo(() => Float32Array.from(geom.attributes.position.array as Float32Array), [geom]);
+  const p = geom.attributes.position as THREE.BufferAttribute;
+  for (let i = 0; i < p.count; i++) {
+    const x = base[i * 3] + 0.6; // 0 at the pole, 1.2 at the fly
+    p.setZ(i, Math.sin(x * 4.5 - wave * 2.2) * 0.07 * (x / 1.2));
+  }
+  p.needsUpdate = true;
+  geom.computeVertexNormals();
+  return (
+    <group visible={visible} position={position} scale={scale} rotation={[0, 0, Math.sin(wave) * 0.04]}>
+      <mesh geometry={geom} position={[0.6, -0.38, 0]}>
+        <meshBasicMaterial map={swedishFlagTexture()} side={THREE.DoubleSide} />
       </mesh>
-      {[0.004, -0.004].map((z) => (
-        <group key={z}>
-          <mesh position={[0.48, -0.38, z]}>
-            <planeGeometry args={[0.14, 0.75]} />
-            <meshBasicMaterial color={colors.swedenYellow} side={THREE.DoubleSide} />
-          </mesh>
-          <mesh position={[0.6, -0.38, z]}>
-            <planeGeometry args={[1.2, 0.14]} />
-            <meshBasicMaterial color={colors.swedenYellow} side={THREE.DoubleSide} />
-          </mesh>
-        </group>
-      ))}
     </group>
-  </group>
-);
+  );
+};
 
 const GUN_ROWS = [
   { y: 0.5, xs: Array.from({ length: 12 }, (_, i) => -4.1 + i * 0.68) },
@@ -535,7 +556,7 @@ export const Ship: React.FC<ShipProps> = ({
       {/* Stern ensign */}
       <group visible={rig > 0.99}>
         <Rod from={[STERN - 0.5, 3.3, 0]} to={[STERN - 1.3, 5.6, 0]} r={0.05} color="#4a3220" toon />
-        <group position={[STERN - 1.3, 5.6, 0]} rotation={[0, Math.PI, 0]} scale={[ensign, 1, 1]}>
+        <group position={[STERN - 1.3, 5.6, 0]} rotation={[0, Math.PI, 0]} scale={[Math.max(0.001, ensign), 1, 1]} visible={ensign > 0.01}>
           <Flag position={[0, 0, 0]} scale={1.3} wave={wave * 0.8} />
         </group>
       </group>
