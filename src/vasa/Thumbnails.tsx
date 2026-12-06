@@ -23,7 +23,9 @@ const BigText: React.FC<{
   size: number;
   style?: React.CSSProperties;
   align?: "left" | "center" | "right";
-}> = ({ lines, red = [], underline = [], size, style, align = "left" }) => (
+  /** Horizontal stretch of the lettering (1 = natural), to make a line span a given width. */
+  stretch?: number;
+}> = ({ lines, red = [], underline = [], size, style, align = "left", stretch = 1 }) => (
   <div
     style={{
       position: "absolute",
@@ -37,6 +39,8 @@ const BigText: React.FC<{
       WebkitTextStroke: `${Math.round(size * 0.09)}px #0b0b0b`,
       paintOrder: "stroke fill",
       textShadow: `0 ${size * 0.06}px ${size * 0.12}px rgba(0,0,0,0.65)`,
+      transform: stretch !== 1 ? `scaleX(${stretch})` : undefined,
+      transformOrigin: "center",
       ...style,
     }}
   >
@@ -266,6 +270,9 @@ const Photo: React.FC<{ src: string; style?: React.CSSProperties }> = ({ src, st
   <Img src={staticFile(src)} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", ...style }} />
 );
 
+const STRETCH_1 = 1.16;
+const STRETCH_3 = 1.08;
+
 export const RealWhatHappened: React.FC = () => (
   <AbsoluteFill style={{ background: "#000" }}>
     <AbsoluteFill style={{ clipPath: TEAR }}>
@@ -281,7 +288,7 @@ export const RealWhatHappened: React.FC = () => (
     <AbsoluteFill style={{ background: "linear-gradient(0deg, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0) 30%)" }} />
     <ParchmentTag text="1628" style={{ left: 50, top: 50, fontSize: 46 }} />
     <ParchmentTag text="20 MIN LATER" style={{ right: 50, top: 50, fontSize: 46, background: "#ff3b2f", color: colors.white }} />
-    <BigText lines={["WHAT HAPPENED?"]} underline={[0]} size={140} align="center" style={{ left: 0, right: 0, bottom: 48 }} />
+    <BigText lines={["WHAT HAPPENED?"]} underline={[0]} size={170} stretch={STRETCH_1} align="center" style={{ left: 0, right: 0, bottom: 44 }} />
   </AbsoluteFill>
 );
 
@@ -296,10 +303,11 @@ export const RealSankDayOne: React.FC = () => (
 );
 
 /** circle: center x, y, radius x, radius y, rotation (deg), all in 1920×1080 space; set after looking at the image. */
-export const RealFatalMistake: React.FC<{ circle?: [number, number, number, number, number] }> = ({ circle = [985, 650, 590, 150, -7] }) => (
+export const RealFatalMistake: React.FC<{ circle?: [number, number, number, number, number] }> = ({ circle = [892, 661, 650, 165, -7] }) => (
   <AbsoluteFill>
-    <Photo src="vasa/thumbs/real-ports.png" />
-    <AbsoluteFill style={{ background: "linear-gradient(90deg, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0) 50%)" }} />
+    {/* Zoomed 1.1× toward the ship (origin right edge, vertical center); circle is in the zoomed space */}
+    <Photo src="vasa/thumbs/real-ports.png" style={{ transform: "scale(1.1)", transformOrigin: "100% 50%" }} />
+    <AbsoluteFill style={{ background: "linear-gradient(0deg, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0) 28%)" }} />
     <Vignette strength={0.45} />
     <svg width={1920} height={1080} style={{ position: "absolute" }}>
       <ellipse
@@ -314,7 +322,7 @@ export const RealFatalMistake: React.FC<{ circle?: [number, number, number, numb
         style={{ filter: "drop-shadow(0 4px 8px rgba(0,0,0,0.7))" }}
       />
     </svg>
-    <BigText lines={["FATAL", "MISTAKE?"]} underline={[1]} size={190} style={{ left: 60, top: 50 }} />
+    <BigText lines={["FATAL MISTAKE?"]} underline={[0]} size={175} stretch={STRETCH_3} align="center" style={{ left: 0, right: 0, bottom: 44 }} />
   </AbsoluteFill>
 );
 
