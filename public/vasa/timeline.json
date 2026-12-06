@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "durationInFrames": 14966,
+ "durationInFrames": 15074,
  "pauses": [
   {
    "voiceoverAt": 12.042,
@@ -8,29 +8,29 @@
    "videoFrame": 361
   },
   {
-   "voiceoverAt": 240.104,
+   "voiceoverAt": 243.716,
    "seconds": 4,
-   "videoFrame": 7293
+   "videoFrame": 7401
   },
   {
-   "voiceoverAt": 294.249,
+   "voiceoverAt": 297.841,
    "seconds": 4,
-   "videoFrame": 9037
+   "videoFrame": 9145
   },
   {
-   "voiceoverAt": 301.832,
+   "voiceoverAt": 305.446,
    "seconds": 8,
-   "videoFrame": 9385
+   "videoFrame": 9493
   },
   {
-   "voiceoverAt": 322.864,
+   "voiceoverAt": 326.463,
    "seconds": 5,
-   "videoFrame": 10256
+   "videoFrame": 10364
   },
   {
-   "voiceoverAt": 422.599,
+   "voiceoverAt": 426.204,
    "seconds": 5,
-   "videoFrame": 13398
+   "videoFrame": 13506
   }
  ],
  "shots": [
@@ -331,7 +331,7 @@
    "visual": "Shipwright's proportions sketched by hand; a ghost outline of an older ship.",
    "text": "EXPERIENCE · RULES OF THUMB · THE LAST SHIP",
    "from": 3194,
-   "durationInFrames": 157,
+   "durationInFrames": 158,
    "beats": []
   },
   {
@@ -359,7 +359,7 @@
    "visual": "Cross-section of a typical ship: one gun deck highlighted.",
    "text": "1 GUN DECK",
    "from": 3508,
-   "durationInFrames": 170,
+   "durationInFrames": 169,
    "beats": [
     {
      "at": 110,
@@ -387,7 +387,7 @@
    "visual": "Shipyard at dusk; Hybertsson's label greys out.",
    "text": "Date box: 1627",
    "from": 3779,
-   "durationInFrames": 160,
+   "durationInFrames": 159,
    "beats": []
   },
   {
@@ -397,8 +397,8 @@
    "type": "2D",
    "visual": "Checklist builds on its words.",
    "text": "HEIN JACOBSSON TAKES OVER / DESIGNED IT ✗ · CAN CHECK IT ✗ · KING WAITING ✓",
-   "from": 3939,
-   "durationInFrames": 203,
+   "from": 3938,
+   "durationInFrames": 204,
    "beats": []
   },
   {
@@ -597,7 +597,7 @@
    "visual": "Dimension line from the lower gunport sill to the waterline shrinks.",
    "text": "GUNPORT TO WATERLINE ≈ 3 ft (1 m)",
    "from": 6322,
-   "durationInFrames": 112,
+   "durationInFrames": 113,
    "beats": []
   },
   {
@@ -606,9 +606,9 @@
    "chapter": "The physics",
    "type": "3D",
    "visual": "Close-up: an open gunport lid, water lapping at the sill.",
-   "text": "WINDOWS OPEN",
-   "from": 6434,
-   "durationInFrames": 89,
+   "text": "ONE WAVE AWAY",
+   "from": 6435,
+   "durationInFrames": 196,
    "beats": []
   },
   {
@@ -618,8 +618,8 @@
    "type": "2D",
    "visual": "Spec sheet; one line highlighted.",
    "text": "SAFETY MARGIN: 0",
-   "from": 6523,
-   "durationInFrames": 104,
+   "from": 6631,
+   "durationInFrames": 103,
    "beats": []
   },
   {
@@ -629,7 +629,7 @@
    "type": "3D",
    "visual": "Gag shot: a tall wardrobe wobbling on a skateboard.",
    "text": "",
-   "from": 6626,
+   "from": 6734,
    "durationInFrames": 122,
    "beats": []
   },
@@ -640,7 +640,7 @@
    "type": "Chapter card + 3D",
    "visual": "Chapter card, then Vasa at the quay.",
    "text": "4 · THE TEST",
-   "from": 6748,
+   "from": 6856,
    "durationInFrames": 151,
    "beats": [
     {
@@ -657,7 +657,7 @@
    "type": "3D",
    "visual": "Deck from above; an officer figure at the rail.",
    "text": "ADMIRAL KLAS FLEMING / Date box: 1628",
-   "from": 6899,
+   "from": 7007,
    "durationInFrames": 113,
    "beats": []
   },
@@ -668,7 +668,7 @@
    "type": "3D",
    "visual": "Top-down deck: 30 small figures run from one side to the other.",
    "text": "Data box: CREW RUNNING: 30",
-   "from": 7012,
+   "from": 7120,
    "durationInFrames": 139,
    "beats": [
     {
@@ -685,8 +685,8 @@
    "type": "3D",
    "visual": "Run counter 1, 2, 3; heel gauge climbs into red; STOP.",
    "text": "RUN 1 · 2 · 3 / STOP",
-   "from": 7151,
-   "durationInFrames": 142,
+   "from": 7259,
+   "durationInFrames": 143,
    "beats": []
   },
   {
@@ -696,7 +696,7 @@
    "type": "3D (music only)",
    "visual": "Slow motion: the deck still rolling, figures frozen mid-stride, heel gauge swinging. Creaking timber.",
    "text": "",
-   "from": 7293,
+   "from": 7402,
    "durationInFrames": 128,
    "beats": []
   },
@@ -707,7 +707,7 @@
    "type": "2D",
    "visual": "Test report card.",
    "text": "RESULT: UNSTABLE / TEST WORKED ✓",
-   "from": 7421,
+   "from": 7529,
    "durationInFrames": 146,
    "beats": []
   },
@@ -718,11 +718,11 @@
    "type": "2D map",
    "visual": "Baltic map: the king far away at the war; dotted line back to Stockholm.",
    "text": "THE KING: AT WAR",
-   "from": 7567,
+   "from": 7675,
    "durationInFrames": 119,
    "beats": [
     {
-     "at": 73,
+     "at": 72,
      "visual": "A sealed letter travels along the dotted line from the king to the shipyard.",
      "text": "THE KING WANTS HIS SHIP"
     }
@@ -735,7 +735,7 @@
    "type": "2D",
    "visual": "A row of figures (admiral, builders), each with an empty speech bubble.",
    "text": "NOBODY SAYS IT",
-   "from": 7685,
+   "from": 7794,
    "durationInFrames": 174,
    "beats": []
   },
@@ -746,7 +746,7 @@
    "type": "2D",
    "visual": "The test report slides into a drawer that closes.",
    "text": "",
-   "from": 7860,
+   "from": 7967,
    "durationInFrames": 85,
    "beats": []
   },
@@ -757,8 +757,8 @@
    "type": "2D",
    "visual": "A red flag icon shrinks into a footnote at the bottom of a page.",
    "text": "¹",
-   "from": 7945,
-   "durationInFrames": 133,
+   "from": 8053,
+   "durationInFrames": 134,
    "beats": []
   },
   {
@@ -768,7 +768,7 @@
    "type": "Chapter card + 3D",
    "visual": "Chapter card, then a wide calm harbor, sun, still water.",
    "text": "5 · 10 AUGUST 1628 / Date box: 10 AUGUST 1628 · STOCKHOLM",
-   "from": 8078,
+   "from": 8186,
    "durationInFrames": 73,
    "beats": []
   },
@@ -779,11 +779,11 @@
    "type": "3D",
    "visual": "The shore lined with low-poly crowds and small flags; the camera drifts along them.",
    "text": "",
-   "from": 8150,
+   "from": 8259,
    "durationInFrames": 103,
    "beats": [
     {
-     "at": 46,
+     "at": 45,
      "visual": "Camera settles on a group in finer clothes at the front.",
      "text": "FOREIGN DIPLOMATS"
     }
@@ -796,7 +796,7 @@
    "type": "3D",
    "visual": "On deck: crew, families.",
    "text": "Data box: ON BOARD ≈ 150",
-   "from": 8253,
+   "from": 8361,
    "durationInFrames": 190,
    "beats": []
   },
@@ -807,7 +807,7 @@
    "type": "3D",
    "visual": "The lower gunports swing open; a cannon salute puffs smoke.",
    "text": "LOWER GUNPORTS: OPEN",
-   "from": 8444,
+   "from": 8552,
    "durationInFrames": 96,
    "beats": []
   },
@@ -818,8 +818,8 @@
    "type": "3D",
    "visual": "Four sails unfurl.",
    "text": "4 SAILS SET",
-   "from": 8540,
-   "durationInFrames": 96,
+   "from": 8648,
+   "durationInFrames": 95,
    "beats": [
     {
      "at": 43,
@@ -835,8 +835,8 @@
    "type": "3D",
    "visual": "Hero orbit in full color and gold.",
    "text": "LIONS · EMPERORS · SEA MONSTERS",
-   "from": 8636,
-   "durationInFrames": 225,
+   "from": 8743,
+   "durationInFrames": 226,
    "beats": []
   },
   {
@@ -846,11 +846,11 @@
    "type": "3D",
    "visual": "Wind lines sweep across the water toward the hero shot.",
    "text": "Data box: GUST 1",
-   "from": 8861,
-   "durationInFrames": 177,
+   "from": 8969,
+   "durationInFrames": 176,
    "beats": [
     {
-     "at": 44,
+     "at": 43,
      "visual": "She heels, then slowly rights; heel gauge in the data box.",
      "text": "HEEL 0° → 10° → 0°"
     },
@@ -868,7 +868,7 @@
    "type": "3D (music only)",
    "visual": "Calm sailing; the route line on the inset keeps drawing. Music holds the tension.",
    "text": "Data box: DISTANCE climbing",
-   "from": 9038,
+   "from": 9145,
    "durationInFrames": 130,
    "beats": []
   },
@@ -879,11 +879,11 @@
    "type": "3D",
    "visual": "A stronger wind sweep.",
    "text": "Data box: GUST 2",
-   "from": 9167,
+   "from": 9276,
    "durationInFrames": 89,
    "beats": [
     {
-     "at": 48,
+     "at": 47,
      "visual": "She heels further; heel gauge into the red.",
      "text": ""
     }
@@ -896,7 +896,7 @@
    "type": "3D",
    "visual": "Close-up on a lower gunport: water pours in.",
    "text": "",
-   "from": 9257,
+   "from": 9365,
    "durationInFrames": 128,
    "beats": []
   },
@@ -907,7 +907,7 @@
    "type": "3D (music only)",
    "visual": "The sinking: cutaway of the gun deck flooding, the roll, the masts going under. Water and timber sounds.",
    "text": "",
-   "from": 9385,
+   "from": 9494,
    "durationInFrames": 248,
    "beats": []
   },
@@ -918,7 +918,7 @@
    "type": "3D cutaway",
    "visual": "The cross-section diagram returns, flooding; the G/B arrows no longer bring her back.",
    "text": "NO RIGHTING ARM",
-   "from": 9633,
+   "from": 9741,
    "durationInFrames": 66,
    "beats": []
   },
@@ -929,7 +929,7 @@
    "type": "3D + map inset",
    "visual": "Wide: she goes down in the harbor; the inset route ends in a red X.",
    "text": "Data box: DISTANCE 1,300 m (0.8 mi)",
-   "from": 9699,
+   "from": 9807,
    "durationInFrames": 233,
    "beats": []
   },
@@ -940,8 +940,8 @@
    "type": "2D",
    "visual": "A clock face sweeps to twenty minutes.",
    "text": "≈ 20 MIN",
-   "from": 9932,
-   "durationInFrames": 73,
+   "from": 10040,
+   "durationInFrames": 74,
    "beats": []
   },
   {
@@ -951,7 +951,7 @@
    "type": "3D",
    "visual": "Underwater: she settles upright on the seabed; cut to the surface with the mast tops showing.",
    "text": "Data box: DEPTH 105 ft (32 m)",
-   "from": 10005,
+   "from": 10114,
    "durationInFrames": 250,
    "beats": [
     {
@@ -968,8 +968,8 @@
    "type": "3D (music only)",
    "visual": "The wreck in dark water, slow drift, silt settling.",
    "text": "",
-   "from": 10256,
-   "durationInFrames": 159,
+   "from": 10364,
+   "durationInFrames": 158,
    "beats": []
   },
   {
@@ -979,11 +979,11 @@
    "type": "Chapter card",
    "visual": "Chapter card.",
    "text": "6 · THE INQUIRY",
-   "from": 10414,
-   "durationInFrames": 159,
+   "from": 10522,
+   "durationInFrames": 160,
    "beats": [
     {
-     "at": 53,
+     "at": 54,
      "visual": "Parchment record card.",
      "text": "CAPTAIN SÖFRING HANSSON · ARRESTED"
     }
@@ -996,7 +996,7 @@
    "type": "2D kinetic",
    "visual": "Q&A checklist builds line by line on the words.",
    "text": "CREW DRUNK? NO / GUNS TIED DOWN? YES / BALLAST LOADED? YES",
-   "from": 10574,
+   "from": 10682,
    "durationInFrames": 235,
    "beats": []
   },
@@ -1007,7 +1007,7 @@
    "type": "2D",
    "visual": "Org chart; an arrow climbs it.",
    "text": "CAPTAIN → BUILDERS → ADMIRAL → KING",
-   "from": 10808,
+   "from": 10917,
    "durationInFrames": 150,
    "beats": []
   },
@@ -1018,7 +1018,7 @@
    "type": "2D",
    "visual": "Builders' box highlights.",
    "text": "BUILT TO APPROVED DIMENSIONS ✓",
-   "from": 10958,
+   "from": 11066,
    "durationInFrames": 86,
    "beats": []
   },
@@ -1029,8 +1029,8 @@
    "type": "2D",
    "visual": "Admiral's box highlights.",
    "text": "TEST IGNORED",
-   "from": 11044,
-   "durationInFrames": 65,
+   "from": 11153,
+   "durationInFrames": 64,
    "beats": []
   },
   {
@@ -1040,7 +1040,7 @@
    "type": "2D",
    "visual": "The king's box: a crown icon.",
    "text": "PUT THE KING ON TRIAL? ✗",
-   "from": 11109,
+   "from": 11217,
    "durationInFrames": 75,
    "beats": []
   },
@@ -1051,7 +1051,7 @@
    "type": "2D",
    "visual": "Red stamp across the whole chart.",
    "text": "NOBODY PUNISHED",
-   "from": 11184,
+   "from": 11292,
    "durationInFrames": 159,
    "beats": []
   },
@@ -1062,8 +1062,8 @@
    "type": "2D",
    "visual": "Modern post-mortem template, filled in.",
    "text": "ROOT CAUSE: EVERYONE · BLAMED: NOBODY",
-   "from": 11343,
-   "durationInFrames": 149,
+   "from": 11451,
+   "durationInFrames": 148,
    "beats": []
   },
   {
@@ -1073,7 +1073,7 @@
    "type": "Chapter card + 3D",
    "visual": "Chapter card, then the wreck on the seabed.",
    "text": "7 · THE SHIP THAT CAME BACK",
-   "from": 11492,
+   "from": 11600,
    "durationInFrames": 98,
    "beats": []
   },
@@ -1084,7 +1084,7 @@
    "type": "3D",
    "visual": "Bronze cannons on the wreck glint.",
    "text": "Date box: 1660s / BRONZE = A FORTUNE",
-   "from": 11589,
+   "from": 11698,
    "durationInFrames": 185,
    "beats": []
   },
@@ -1095,7 +1095,7 @@
    "type": "3D cutaway",
    "visual": "A diving bell lowers on a rope into dark water.",
    "text": "",
-   "from": 11774,
+   "from": 11882,
    "durationInFrames": 77,
    "beats": []
   },
@@ -1106,7 +1106,7 @@
    "type": "3D cutaway",
    "visual": "Cutaway: a diver standing inside the bell, air pocket above his head.",
    "text": "TRAPPED AIR / Data box: DEPTH 105 ft (32 m)",
-   "from": 11851,
+   "from": 11960,
    "durationInFrames": 201,
    "beats": []
   },
@@ -1117,7 +1117,7 @@
    "type": "3D",
    "visual": "Dark, cold water; hooks and tongs work a gun loose; it rises on a line.",
    "text": "WATER ≈ 39 °F (4 °C)",
-   "from": 12052,
+   "from": 12160,
    "durationInFrames": 206,
    "beats": []
   },
@@ -1128,7 +1128,7 @@
    "type": "2D kinetic",
    "visual": "Counter ticks up.",
    "text": "GUNS RECOVERED: 50+",
-   "from": 12258,
+   "from": 12366,
    "durationInFrames": 70,
    "beats": []
   },
@@ -1139,7 +1139,7 @@
    "type": "2D kinetic",
    "visual": "Three items crossed out on their words.",
    "text": "LIGHTS ✗ · AIR SUPPLY ✗ · DRY SUIT ✗",
-   "from": 12328,
+   "from": 12437,
    "durationInFrames": 100,
    "beats": []
   },
@@ -1150,8 +1150,8 @@
    "type": "3D",
    "visual": "Hero shot of the diving bell.",
    "text": "BEST ENGINEERING IN THE STORY",
-   "from": 12429,
-   "durationInFrames": 116,
+   "from": 12537,
+   "durationInFrames": 115,
    "beats": []
   },
   {
@@ -1161,8 +1161,8 @@
    "type": "3D",
    "visual": "Time-lapse: silt builds on the wreck; year counter runs.",
    "text": "Data box: 1665 → 1956",
-   "from": 12544,
-   "durationInFrames": 113,
+   "from": 12652,
+   "durationInFrames": 107,
    "beats": []
   },
   {
@@ -1172,8 +1172,8 @@
    "type": "3D",
    "visual": "From a boat, a core sampler drops on a line and strikes black oak.",
    "text": "ANDERS FRANZÉN / Date box: 1956",
-   "from": 12657,
-   "durationInFrames": 137,
+   "from": 12760,
+   "durationInFrames": 157,
    "beats": []
   },
   {
@@ -1183,8 +1183,8 @@
    "type": "2D map",
    "visual": "Baltic map shaded by salt level; low in the Baltic.",
    "text": "LOW SALT",
-   "from": 12795,
-   "durationInFrames": 156,
+   "from": 12917,
+   "durationInFrames": 141,
    "beats": []
   },
   {
@@ -1194,8 +1194,8 @@
    "type": "2D",
    "visual": "A shipworm icon, crossed out.",
    "text": "SHIPWORM: CAN'T SURVIVE HERE",
-   "from": 12950,
-   "durationInFrames": 131,
+   "from": 13058,
+   "durationInFrames": 132,
    "beats": []
   },
   {
@@ -1205,7 +1205,7 @@
    "type": "3D",
    "visual": "The wreck, nearly whole, lit softly.",
    "text": "ALMOST INTACT",
-   "from": 13082,
+   "from": 13190,
    "durationInFrames": 82,
    "beats": []
   },
@@ -1216,7 +1216,7 @@
    "type": "3D",
    "visual": "Cables and pontoons lift her from the seabed.",
    "text": "Date box: 24 APRIL 1961",
-   "from": 13164,
+   "from": 13272,
    "durationInFrames": 76,
    "beats": []
   },
@@ -1227,7 +1227,7 @@
    "type": "3D",
    "visual": "She rises through green water toward the light.",
    "text": "332 YEARS UNDERWATER",
-   "from": 13240,
+   "from": 13348,
    "durationInFrames": 158,
    "beats": []
   },
@@ -1238,7 +1238,7 @@
    "type": "3D (music only)",
    "visual": "Vasa breaks the surface, water streaming off her sides. Music swells.",
    "text": "",
-   "from": 13398,
+   "from": 13506,
    "durationInFrames": 160,
    "beats": []
   },
@@ -1249,8 +1249,8 @@
    "type": "3D",
    "visual": "Museum hall silhouette with the ship inside, warm light.",
    "text": "VASA MUSEUM · STOCKHOLM / MOSTLY ORIGINAL WOOD",
-   "from": 13558,
-   "durationInFrames": 269,
+   "from": 13666,
+   "durationInFrames": 270,
    "beats": []
   },
   {
@@ -1260,8 +1260,8 @@
    "type": "2D",
    "visual": "Two cards linked by an arrow.",
    "text": "BIGGEST FAILURE → MOST-VISITED MUSEUM",
-   "from": 13828,
-   "durationInFrames": 156,
+   "from": 13936,
+   "durationInFrames": 155,
    "beats": []
   },
   {
@@ -1271,7 +1271,7 @@
    "type": "2D",
    "visual": "A checkmark lands.",
    "text": "RECOVERY PLAN ✓",
-   "from": 13983,
+   "from": 14091,
    "durationInFrames": 105,
    "beats": []
   },
@@ -1282,7 +1282,7 @@
    "type": "Chapter card",
    "visual": "Chapter card.",
    "text": "8 · THE VASA SYNDROME",
-   "from": 14088,
+   "from": 14196,
    "durationInFrames": 69,
    "beats": []
   },
@@ -1293,7 +1293,7 @@
    "type": "2D kinetic",
    "visual": "Checklist builds on its words.",
    "text": "CHANGING GOALS · KEY PERSON LOST · NO MARGIN · FAILED TEST IGNORED",
-   "from": 14157,
+   "from": 14265,
    "durationInFrames": 257,
    "beats": []
   },
@@ -1304,8 +1304,8 @@
    "type": "3D",
    "visual": "Calm, wide shot of Vasa in the museum.",
    "text": "",
-   "from": 14414,
-   "durationInFrames": 176,
+   "from": 14522,
+   "durationInFrames": 177,
    "beats": []
   },
   {
@@ -1315,8 +1315,8 @@
    "type": "3D",
    "visual": "Callback: the 30 figures running across the deck; the heel gauge swings.",
    "text": "",
-   "from": 14591,
-   "durationInFrames": 280,
+   "from": 14699,
+   "durationInFrames": 279,
    "beats": [
     {
      "at": 229,
@@ -1332,7 +1332,7 @@
    "type": "End card",
    "visual": "End card over the ship.",
    "text": "VASA · 1628",
-   "from": 14871,
+   "from": 14978,
    "durationInFrames": 96,
    "beats": []
   }

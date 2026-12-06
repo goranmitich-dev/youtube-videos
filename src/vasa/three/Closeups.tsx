@@ -131,7 +131,7 @@ export const WardrobeOnSkateboard: React.FC<{ tilt: number; roll: number; boardT
 };
 
 /** Fine choppy water in front of the gunport wall (the wall face is at z = 0.15). */
-export const ChoppyWater: React.FC<{ t: number; level?: number }> = ({ t, level = 0.04 }) => {
+export const ChoppyWater: React.FC<{ t: number; level?: number; surge?: number }> = ({ t, level = 0.04, surge = 0 }) => {
   const geom = useMemo(() => {
     const g = new THREE.PlaneGeometry(24, 14, 120, 70);
     g.rotateX(-Math.PI / 2);
@@ -147,7 +147,9 @@ export const ChoppyWater: React.FC<{ t: number; level?: number }> = ({ t, level 
     const y =
       0.09 * Math.sin(z * 2.2 + t * 3.1 + x * 0.3) +
       0.05 * Math.sin(x * 1.7 - t * 2.3) +
-      0.03 * Math.sin((x - z) * 3.1 + t * 4.2);
+      0.03 * Math.sin((x - z) * 3.1 + t * 4.2) +
+      // A swell that piles up against the hull, centered on the gunport
+      0.24 * surge * Math.exp(-(z - 0.15) * 0.9) * Math.exp(-(x * x) / 6);
     p.setY(i, level + y);
   }
   p.needsUpdate = true;

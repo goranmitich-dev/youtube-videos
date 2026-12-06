@@ -465,27 +465,31 @@ export const Shot46: React.FC = () => {
 
 /* ---------- Shots 47–49 ---------- */
 
-/** Shot 47: close-up of an open lower gunport with water lapping at the sill. */
+/** Shot 47: close-up of an open lower gunport; one wave surges right up to the sill. */
 export const Shot47: React.FC = () => {
   const f = useCurrentFrame();
-  const t = (f + shotByNumber(47).from) / 30;
-  const p = ramp(f, 0, 89);
-  const cam: CameraSpec = { position: [2.6 - 0.5 * p, 0.75, 3.2 - 0.4 * p], target: [0, SILL + 0.05, 0], fov: 42 };
-  const windowsAt = local(47, "S63:windows");
+  const shot = shotByNumber(47);
+  const t = (f + shot.from) / 30;
+  const p = ramp(f, 0, shot.durationInFrames);
+  const cam: CameraSpec = { position: [2.6 - 0.6 * p, 0.75 - 0.1 * p, 3.2 - 0.6 * p], target: [0, SILL + 0.05, 0], fov: 42 };
+  const waveAt = local(47, "S63:wave");
+  const drainAt = local(47, "S63:drain");
+  // The surge builds on "drain" and slides back on "running the wrong way"
+  const surge = ramp(f, drainAt - 14, drainAt + 8, Easing.out(Easing.quad)) * (1 - ramp(f, drainAt + 26, drainAt + 60));
   return (
     <AbsoluteFill>
       <Scene3D camera={cam}>
         <group position={[0, -0.02 * Math.sin(t * 1.3), 0]}>
           <GunportWall lidOpen={1} />
         </group>
-        <ChoppyWater t={t} />
+        <ChoppyWater t={t} surge={surge} />
         <group position={[0, -0.25, 0]}>
           <Water t={t} color="#4f8090" />
         </group>
       </Scene3D>
       <AbsoluteFill style={{ alignItems: "center", top: 90 }}>
         <div style={{ height: "fit-content" }}>
-          <Stamp text="WINDOWS OPEN" from={windowsAt} size={64} rotate={-4} />
+          <Stamp text="ONE WAVE AWAY" from={waveAt} size={64} rotate={-4} />
         </div>
       </AbsoluteFill>
     </AbsoluteFill>

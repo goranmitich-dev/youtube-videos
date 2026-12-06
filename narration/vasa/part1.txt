@@ -34,6 +34,6 @@ Pile weight up high, and that self-righting push gets weaker. Pile on enough, an
 
 Vasa had heavy guns on two decks, a towering stern covered in carved oak, and a hull that was too narrow for all of it. Down in the bottom, she carried about 120 tons of stone ballast. Not enough.
 
-The obvious fix is more ballast. But more ballast pushes the ship deeper, and her lowest gunports were only about a meter above the waterline already. Add enough stone and you're sailing with the windows open.
+The obvious fix is more ballast. But more ballast pushes the ship deeper, and her lowest gunports were only about a meter above the waterline already. Add enough stone, and every open gunport is one wave away from becoming a drain, running the wrong way.
 
 In engineering, we call that a design with no margin. In plain English: she was a wardrobe on a skateboard.
