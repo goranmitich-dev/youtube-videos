@@ -143,7 +143,7 @@ export const Shot16: React.FC = () => {
 };
 
 /** The finished ship at the quay (shots 17–21 share this). */
-const AtQuay: React.FC<{ cam: CameraSpec; t: number; ensign?: number; highlight?: number; children?: React.ReactNode }> = ({
+export const AtQuay: React.FC<{ cam: CameraSpec; t: number; ensign?: number; highlight?: number; children?: React.ReactNode }> = ({
   cam,
   t,
   ensign = 1,

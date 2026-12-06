@@ -210,7 +210,7 @@ export const Shot7: React.FC = () => {
   );
 };
 
-const Crown: React.FC<{ size: number }> = ({ size }) => (
+export const Crown: React.FC<{ size: number }> = ({ size }) => (
   <svg width={size} height={size * 0.75} viewBox="0 0 120 90">
     <path d="M10 80 L 4 22 L 34 48 L 60 8 L 86 48 L 116 22 L 110 80 Z" fill={colors.gold} stroke={colors.ink} strokeWidth={4} strokeLinejoin="round" />
     <rect x={10} y={72} width={100} height={12} fill={colors.goldDark} stroke={colors.ink} strokeWidth={4} />
