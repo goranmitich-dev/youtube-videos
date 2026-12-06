@@ -120,6 +120,37 @@ const voiceoverSegments = (() => {
   });
 })();
 
+/** Sound effects (ElevenLabs), placed by shot or narration cue. */
+type SfxCue = { name: string; file: string; from: number; dur: number; vol: number; fadeIn: number; fadeOut: number };
+const sfxCues: SfxCue[] = (() => {
+  const sh = shotByNumber;
+  const span = (a: number, b: number) => sh(b).from + sh(b).durationInFrames - sh(a).from;
+  return [
+    // Opening: harbor ambience under the first three shots, out before the title card
+    { name: "harbor ambience", file: "harbor.mp3", from: 0, dur: sh(4).from + 10, vol: 0.9, fadeIn: 30, fadeOut: 30 },
+    // Chapter 1: storm off Riga under the sinking ship icons
+    { name: "storm", file: "storm.mp3", from: sh(12).from, dur: sh(12).durationInFrames + 10, vol: 0.9, fadeIn: 15, fadeOut: 25 },
+    // Chapter 1: wax seal stamps down (hit at 0.67 s into the file)
+    { name: "seal stamp", file: "stamp.mp3", from: cueFrame("S19:fast") + 4 - 20, dur: 60, vol: 1, fadeIn: 1, fadeOut: 8 },
+    // Chapter 1: shipyard work under the build time-lapse
+    { name: "shipyard", file: "shipyard.mp3", from: sh(15).from, dur: span(15, 16), vol: 0.9, fadeIn: 20, fadeOut: 30 },
+    // Chapter 2: frost creeping over the rulers
+    { name: "frost", file: "frost.mp3", from: sh(35).from, dur: sh(35).durationInFrames, vol: 0.9, fadeIn: 4, fadeOut: 15 },
+    // Chapter 3: stone ballast dropping into the hold
+    { name: "ballast stones", file: "stones.mp3", from: sh(44).from + 20, dur: 240, vol: 0.9, fadeIn: 8, fadeOut: 30 },
+    // Chapter 4: 30 men running across the deck
+    { name: "running crew", file: "footsteps.mp3", from: sh(52).from + 10, dur: 180, vol: 0.9, fadeIn: 10, fadeOut: 30 },
+    // Chapter 4: timber creaking under the slow-motion roll
+    { name: "hull creaking", file: "creak-slow.mp3", from: sh(54).from - 6, dur: sh(54).durationInFrames + 6, vol: 0.9, fadeIn: 10, fadeOut: 20 },
+    // Chapter 4: the report's drawer slams shut (slam at 1.18 s into the file; drawer closes at local 66)
+    { name: "drawer", file: "drawer.mp3", from: sh(58).from + 66 - 35, dur: 61, vol: 1, fadeIn: 1, fadeOut: 8 },
+    // Chapter 5: the sea pours in through the lower gunports (shot 69 into 70)
+    { name: "water gushing in", file: "gush.mp3", from: cueFrame("S94:reaches") - 6, dur: 150, vol: 0.85, fadeIn: 12, fadeOut: 30 },
+    // Chapter 5: timbers groaning and water churning as she goes over (shot 70, music only)
+    { name: "sinking", file: "sink.mp3", from: sh(70).from + 6, dur: sh(70).durationInFrames + 14, vol: 1, fadeIn: 20, fadeOut: 34 },
+  ];
+})();
+
 /** Music level: lower under narration, up in the hook's pause/title card. */
 const musicVolume = (f: number, end: number) => {
   const title = timeline.shots[3];
@@ -157,37 +188,19 @@ export const VasaVideo: React.FC<{ endFrame: number }> = ({ endFrame }) => {
             <Audio src={staticFile("vasa/voiceover.mp3")} trimBefore={s.trimBefore} trimAfter={s.trimAfter} />
           </Sequence>
         ))}
-      {/* Sound effects (ElevenLabs): timber creaking under the slow-motion roll (shot 54) */}
-      <Sequence name="SFX: hull creaking" from={shotByNumber(54).from - 6} durationInFrames={shotByNumber(54).durationInFrames + 6} layout="none">
-        <Audio
-          src={staticFile("vasa/sfx/creak-slow.mp3")}
-          volume={(f) =>
-            interpolate(f, [0, 10, shotByNumber(54).durationInFrames - 14, shotByNumber(54).durationInFrames + 6], [0, 0.9, 0.9, 0], {
-              extrapolateLeft: "clamp",
-              extrapolateRight: "clamp",
-            })
-          }
-        />
-      </Sequence>
-      {/* Chapter 5: the sea pours in through the lower gunports (shot 69 into 70) */}
-      <Sequence name="SFX: water gushing in" from={cueFrame("S94:reaches") - 6} durationInFrames={150} layout="none">
-        <Audio
-          src={staticFile("vasa/sfx/gush.mp3")}
-          volume={(f) => interpolate(f, [0, 12, 120, 150], [0, 0.85, 0.85, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })}
-        />
-      </Sequence>
-      {/* Chapter 5: timbers groaning and water churning as she goes over (shot 70, music only) */}
-      <Sequence name="SFX: sinking" from={shotByNumber(70).from + 6} durationInFrames={shotByNumber(70).durationInFrames + 14} layout="none">
-        <Audio
-          src={staticFile("vasa/sfx/sink.mp3")}
-          volume={(f) =>
-            interpolate(f, [0, 20, shotByNumber(70).durationInFrames - 20, shotByNumber(70).durationInFrames + 14], [0, 1, 1, 0], {
-              extrapolateLeft: "clamp",
-              extrapolateRight: "clamp",
-            })
-          }
-        />
-      </Sequence>
+      {sfxCues.map((c) => (
+        <Sequence key={c.name} name={`SFX: ${c.name}`} from={c.from} durationInFrames={c.dur} layout="none">
+          <Audio
+            src={staticFile(`vasa/sfx/${c.file}`)}
+            volume={(f) =>
+              interpolate(f, [0, c.fadeIn, Math.max(c.fadeIn + 1, c.dur - c.fadeOut), c.dur], [0, c.vol, c.vol, 0], {
+                extrapolateLeft: "clamp",
+                extrapolateRight: "clamp",
+              })
+            }
+          />
+        </Sequence>
+      ))}
       <Audio
         name="Music: Echoes of Time v2 (Kevin MacLeod)"
         src={staticFile("music/echoes-of-time-v2.mp3")}
