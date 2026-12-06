@@ -124,7 +124,16 @@ export const Shot16: React.FC = () => {
         <Harbor />
         <Shipyard scaffold={1 - ramp(f, shot.durationInFrames - 30, shot.durationInFrames - 10)} />
         <group position={[0, YARD_SHIP_Y, 0]}>
-          <Ship build={build} sailsSet={0} wave={t * 3} />
+          <Ship
+            build={build}
+            sailsSet={0}
+            wave={t * 3}
+            // The stern flag unfurls as the build completes, and stays up in every later shot.
+            ensign={interpolate(f, [shot.durationInFrames - 20, shot.durationInFrames - 2], [0.02, 1], {
+              ...clamp,
+              easing: Easing.out(Easing.back(1.2)),
+            })}
+          />
         </group>
       </Scene3D>
       <DataBox from={0} rows={[{ label: "YEAR", value: String(year) }, { label: "BUILT", value: `${Math.round(build * 100)}%` }]} />
@@ -160,20 +169,19 @@ export const Shot17: React.FC = () => {
   const f = useCurrentFrame();
   const t = (f + shotByNumber(17).from) / 30;
   const cam: CameraSpec = { position: orbit([0, 2.5, 0], 21, 3.5, 0.55 + f * 0.0035), target: [0, 3.2, 0], fov: 40 };
-  return <AtQuay cam={cam} t={t} ensign={0} />;
+  return <AtQuay cam={cam} t={t} />;
 };
 
-/** Shot 18: the Swedish flag unfurls on the stern. */
+/** Shot 18: the Swedish flag flying on the stern (it was raised at the end of the build, shot 16). */
 export const Shot18: React.FC = () => {
   const f = useCurrentFrame();
   const t = (f + shotByNumber(18).from) / 30;
-  const unfurl = interpolate(f, [10, 50], [0.02, 1], { ...clamp, easing: Easing.out(Easing.back(1.2)) });
   const cam: CameraSpec = {
     position: mix3(ramp(f, 0, 119), [-15, 3.2, 9], [-13, 2.6, 7.5]),
     target: [-6.5, 4.6, 0],
     fov: 40,
   };
-  return <AtQuay cam={cam} t={t} ensign={unfurl} />;
+  return <AtQuay cam={cam} t={t} />;
 };
 
 /** Shot 19: close orbit of the stern carvings, red and gold. */
