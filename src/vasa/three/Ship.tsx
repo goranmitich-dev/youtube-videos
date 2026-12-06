@@ -23,7 +23,7 @@ const beamAt = (x: number) => {
   if (t < 0.4) return BEAM * (0.72 + 0.28 * Math.sin((t / 0.4) * (Math.PI / 2)));
   return BEAM * Math.pow(Math.cos(((t - 0.4) / 0.6) * (Math.PI / 2)), 0.7);
 };
-const keelAt = (x: number) => {
+export const keelAt = (x: number) => {
   const t = u(x);
   return -1.2 + (t > 0.82 ? ((t - 0.82) / 0.18) * 1.1 : 0) + (t < 0.05 ? (0.05 - t) * 3 : 0);
 };
