@@ -709,7 +709,7 @@ export const Shot98: React.FC = () => {
 };
 
 /** An archival photo, full frame, with a slow Ken Burns move, a vignette and a credit line. */
-const ArchivePhoto: React.FC<{
+export const ArchivePhoto: React.FC<{
   src: string;
   f: number;
   dur: number;

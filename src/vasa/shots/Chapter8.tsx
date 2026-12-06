@@ -6,7 +6,7 @@ import { colors, fonts } from "../theme";
 import { GridBackground, ParchmentCard, useEnter } from "../ui";
 import { ChapterCard } from "./Chapter1_3D";
 import { BOW_CAM, HeelGauge, rollAt, runStarts, TestScene } from "./Chapter4";
-import { Museum } from "./Chapter7";
+import { ArchivePhoto, Museum } from "./Chapter7";
 import { Crown } from "./Opening2D";
 
 const local = (n: number, cue: string) => cueFrame(cue) - shotByNumber(n).from;
@@ -125,20 +125,26 @@ export const Shot106: React.FC = () => {
   );
 };
 
-/** Shot 107: end card over the ship. */
+/** Shot 107: end card over the museum at golden hour. */
 export const Shot107: React.FC = () => {
   const f = useCurrentFrame();
   const shot = shotByNumber(107);
-  const t = (f + shot.from) / 30;
-  const cam: CameraSpec = { position: [12 - f * 0.01, 3.2, 13], target: [-0.5, 3.0, 0], fov: 40 };
   const fadeIn = ramp(f, 0, 18);
   const card = useEnter(10, 200, 20);
   const fadeOut = ramp(f, shot.durationInFrames - 24, shot.durationInFrames);
   return (
     <AbsoluteFill style={{ background: "#000" }}>
       <AbsoluteFill style={{ opacity: fadeIn * (1 - fadeOut) }}>
-        <Museum cam={cam} t={t} dim={0.8} />
-        <AbsoluteFill style={{ background: "rgba(0,0,0,0.35)" }} />
+        {/* The museum at golden hour (Vasa Museum on the left, Nordic Museum behind) */}
+        <ArchivePhoto
+          src="vasa/photos/vasa-museum-golden-hour.jpg"
+          f={f}
+          dur={shot.durationInFrames}
+          zoom={[1.04, 1.12]}
+          pan={[[0, 0], [3, 1.5]]}
+          credit="PHOTO: HOLGER ELLGAARD, 2005 · CC BY-SA 3.0"
+        />
+        <AbsoluteFill style={{ background: "rgba(0,0,0,0.22)" }} />
         <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingBottom: 100 }}>
           <div style={{ opacity: card, scale: String(interpolate(card, [0, 1], [0.94, 1])) }}>
             <ParchmentCard style={{ textAlign: "center", padding: "26px 90px" }}>
