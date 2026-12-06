@@ -18,7 +18,7 @@ const mix3 = (p: number, a: V3, b: V3): V3 => [a[0] + (b[0] - a[0]) * p, a[1] + 
 const STUDIO_SKY = "radial-gradient(ellipse at 50% 40%, #1c2a4f 0%, #0b1329 70%)";
 
 /** Red rubber stamp that slams down. */
-const Stamp: React.FC<{ text: string; from: number; size?: number; rotate?: number; style?: React.CSSProperties }> = ({
+export const Stamp: React.FC<{ text: string; from: number; size?: number; rotate?: number; style?: React.CSSProperties }> = ({
   text,
   from,
   size = 64,

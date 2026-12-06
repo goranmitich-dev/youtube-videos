@@ -82,6 +82,77 @@ export type HullSectionProps = {
   /** 0..1: exaggerated asymmetry (port side thicker and fuller). */
   asym?: number;
   water?: boolean;
+  /** Heel angle in radians (positive: port side, −x, goes down). The water stays level. */
+  heel?: number;
+  /** How far the hull has sunk below its normal waterline. */
+  sink?: number;
+  /** 0..1: weight blocks stacked on the weather deck (six blocks). */
+  topWeight?: number;
+  /** 0..1: how much of the normal ballast has dropped into the hold. */
+  ballastFill?: number;
+  /** 0..1: extra ballast stones dropping in on top. */
+  moreBallast?: number;
+  /** 0..1: Vasa's tall carved stern rising behind the section. */
+  stern?: number;
+};
+
+/** One element of a drop-in sequence: 0 = still above, 1 = landed. */
+const dropIn = (fill: number, i: number, n: number) => Math.min(1, Math.max(0, fill * n - i));
+
+const STONES = Array.from({ length: 26 }, (_, i) => ({
+  x: (rand(i) - 0.5) * 1.6,
+  y: DECKS.hold - 0.32 + rand(i + 40) * 0.2,
+  z: (rand(i + 80) - 0.5) * 1.1,
+  r: 0.11 + rand(i + 120) * 0.08,
+}));
+const EXTRA_STONES = Array.from({ length: 18 }, (_, i) => ({
+  x: (rand(i + 300) - 0.5) * 1.5,
+  y: DECKS.hold - 0.05 + rand(i + 340) * 0.16,
+  z: (rand(i + 380) - 0.5) * 1.0,
+  r: 0.1 + rand(i + 420) * 0.07,
+}));
+/** Weight blocks on the weather deck: [x, level]. */
+const BLOCKS: [number, number][] = [
+  [-0.56, 0],
+  [0, 0],
+  [0.56, 0],
+  [-0.28, 1],
+  [0.28, 1],
+  [0, 2],
+];
+export const BLOCK_H = 0.34;
+
+/** Vasa's tall stern castle, seen over the section's rail. */
+const Stern: React.FC<{ rise: number }> = ({ rise }) => {
+  const toon = toonGradient();
+  const w = SECTION.half(RAIL) * 1.5;
+  const h = 2.6;
+  const zc = -2.3;
+  return (
+    <group position={[0, RAIL - 0.5 - (1 - rise) * (h + 0.6), zc]} visible={rise > 0.01}>
+      <mesh position={[0, h / 2, 0]}>
+        <boxGeometry args={[w, h, 2.4]} />
+        <meshToonMaterial color={colors.oak} gradientMap={toon} />
+      </mesh>
+      {/* Gold carved bands and stern windows on the face toward the camera */}
+      {[0.55, 1.35, 2.15].map((y) => (
+        <mesh key={y} position={[0, y, 1.23]}>
+          <boxGeometry args={[w * 0.96, 0.12, 0.06]} />
+          <meshToonMaterial color={colors.gold} emissive={colors.gold} emissiveIntensity={0.15} gradientMap={toon} />
+        </mesh>
+      ))}
+      {[-0.5, 0, 0.5].map((x) => (
+        <mesh key={x} position={[x * w * 0.6, 1.75, 1.23]}>
+          <boxGeometry args={[0.32, 0.4, 0.05]} />
+          <meshToonMaterial color="#1c1410" gradientMap={toon} />
+        </mesh>
+      ))}
+      <mesh position={[0, h + 0.15, 0]}>
+        <boxGeometry args={[w * 1.06, 0.3, 2.5]} />
+        <meshToonMaterial color={colors.hullRed} gradientMap={toon} />
+      </mesh>
+    </group>
+  );
 };
 
 export const HullSection: React.FC<HullSectionProps> = ({
@@ -93,6 +164,12 @@ export const HullSection: React.FC<HullSectionProps> = ({
   ballast = true,
   asym = 0,
   water = true,
+  heel = 0,
+  sink = 0,
+  topWeight = 0,
+  ballastFill = 1,
+  moreBallast = 0,
+  stern = 0,
 }) => {
   const toon = toonGradient();
   const thickPort = 0.12 + 0.12 * asym;
@@ -104,18 +181,10 @@ export const HullSection: React.FC<HullSectionProps> = ({
     g.translate(0, 0, -DEPTH / 2);
     return g;
   }, [thickPort, asym]);
-  const stones = useMemo(
-    () =>
-      Array.from({ length: 26 }, (_, i) => ({
-        x: (rand(i) - 0.5) * 1.6,
-        y: DECKS.hold - 0.32 + rand(i + 40) * 0.2,
-        z: (rand(i + 80) - 0.5) * 1.1,
-        r: 0.11 + rand(i + 120) * 0.08,
-      })),
-    [],
-  );
   return (
     <group>
+      <Stern rise={stern} />
+      <group position={[0, -sink, 0]} rotation={[0, 0, heel]}>
       {/* Hull planking, cut open */}
       <mesh geometry={geom}>
         <meshToonMaterial color={colors.oak} gradientMap={toon} side={THREE.DoubleSide} />
@@ -126,17 +195,43 @@ export const HullSection: React.FC<HullSectionProps> = ({
             <boxGeometry args={[SECTION.half(DECKS.hold) * 2 - 0.2, 0.06, DEPTH - 0.04]} />
             <meshToonMaterial color="#8a6a45" gradientMap={toon} />
           </mesh>
-          {stones.map((s, i) => (
-            <mesh key={i} position={[s.x, s.y + 0.4, s.z]}>
-              <dodecahedronGeometry args={[s.r, 0]} />
-              <meshToonMaterial color={i % 3 ? "#7d7a72" : "#9a968c"} gradientMap={toon} />
-            </mesh>
-          ))}
+          {STONES.map((s, i) => {
+            const d = dropIn(ballastFill, i, STONES.length);
+            return (
+              <mesh key={i} position={[s.x, s.y + 0.4 + (1 - d) * 2.2, s.z]} visible={d > 0}>
+                <dodecahedronGeometry args={[s.r, 0]} />
+                <meshToonMaterial color={i % 3 ? "#7d7a72" : "#9a968c"} gradientMap={toon} />
+              </mesh>
+            );
+          })}
+          {EXTRA_STONES.map((s, i) => {
+            const d = dropIn(moreBallast, i, EXTRA_STONES.length);
+            return (
+              <mesh key={`x${i}`} position={[s.x, s.y + 0.4 + (1 - d) * 2.2, s.z]} visible={d > 0}>
+                <dodecahedronGeometry args={[s.r, 0]} />
+                <meshToonMaterial color={i % 2 ? "#8c887e" : "#a9a497"} gradientMap={toon} />
+              </mesh>
+            );
+          })}
         </group>
       ) : null}
       <Deck y={DECKS.lower} glow={lowerGlow} gunsGlow={gunsGlow} />
       {gunDecks === 2 ? <Deck y={DECKS.upper} glow={upperGlow} drop={upperDrop} gunsGlow={gunsGlow} /> : null}
       <Deck y={DECKS.weather} guns={false} />
+      {BLOCKS.map(([x, level], i) => {
+        const d = dropIn(topWeight, i, BLOCKS.length);
+        return (
+          <mesh
+            key={`b${i}`}
+            position={[x, DECKS.weather + 0.045 + BLOCK_H / 2 + level * (BLOCK_H + 0.02) + (1 - d) * 2.5, 0]}
+            visible={d > 0}
+          >
+            <boxGeometry args={[0.52, BLOCK_H, 0.9]} />
+            <meshToonMaterial color="#4b525c" gradientMap={toon} />
+          </mesh>
+        );
+      })}
+      </group>
       {water ? (
         <group>
           <mesh position={[0, -1.6, 0]}>
