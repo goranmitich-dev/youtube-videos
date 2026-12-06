@@ -18,10 +18,12 @@ const BRIGHT_SKY = "linear-gradient(180deg, #4f86c6 0%, #8fb7d9 40%, #f0d9a6 70%
 const BigText: React.FC<{
   lines: string[];
   red?: string[];
+  /** Line indices to underline with a red bar (white text stays white: easier to read than red text). */
+  underline?: number[];
   size: number;
   style?: React.CSSProperties;
   align?: "left" | "center" | "right";
-}> = ({ lines, red = [], size, style, align = "left" }) => (
+}> = ({ lines, red = [], underline = [], size, style, align = "left" }) => (
   <div
     style={{
       position: "absolute",
@@ -40,12 +42,30 @@ const BigText: React.FC<{
   >
     {lines.map((l, i) => (
       <div key={i}>
-        {l.split(" ").map((w, j) => (
-          <span key={j} style={{ color: red.includes(w) ? "#ff3b2f" : colors.white }}>
-            {j > 0 ? " " : ""}
-            {w}
+        <span style={{ position: "relative", display: "inline-block" }}>
+          {underline.includes(i) ? (
+            <span
+              style={{
+                position: "absolute",
+                left: -size * 0.02,
+                right: -size * 0.02,
+                bottom: -size * 0.14,
+                height: size * 0.2,
+                background: "#ff3b2f",
+                border: `${Math.round(size * 0.03)}px solid #0b0b0b`,
+                boxShadow: `0 ${size * 0.04}px ${size * 0.1}px rgba(0,0,0,0.6)`,
+              }}
+            />
+          ) : null}
+          <span style={{ position: "relative" }}>
+            {l.split(" ").map((w, j) => (
+              <span key={j} style={{ color: red.includes(w) ? "#ff3b2f" : colors.white }}>
+                {j > 0 ? " " : ""}
+                {w}
+              </span>
+            ))}
           </span>
-        ))}
+        </span>
       </div>
     ))}
   </div>
@@ -258,25 +278,25 @@ export const RealWhatHappened: React.FC = () => (
       <polyline points="998,0 941,151 1018,292 922,443 998,594 902,745 979,896 883,1080" fill="none" stroke="#f4efe2" strokeWidth={14} strokeLinejoin="round" />
     </svg>
     <Vignette strength={0.5} />
-    <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0.45) 0%, rgba(0,0,0,0) 40%)" }} />
-    <ParchmentTag text="1628" style={{ left: 60, bottom: 60, fontSize: 46 }} />
-    <ParchmentTag text="20 MIN LATER" style={{ right: 60, bottom: 60, fontSize: 46, background: "#ff3b2f", color: colors.white }} />
-    <BigText lines={["WHAT", "HAPPENED?"]} red={["HAPPENED?"]} size={200} align="center" style={{ left: 0, right: 0, top: 40 }} />
+    <AbsoluteFill style={{ background: "linear-gradient(0deg, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0) 30%)" }} />
+    <ParchmentTag text="1628" style={{ left: 50, top: 50, fontSize: 46 }} />
+    <ParchmentTag text="20 MIN LATER" style={{ right: 50, top: 50, fontSize: 46, background: "#ff3b2f", color: colors.white }} />
+    <BigText lines={["WHAT HAPPENED?"]} underline={[0]} size={140} align="center" style={{ left: 0, right: 0, bottom: 48 }} />
   </AbsoluteFill>
 );
 
 export const RealSankDayOne: React.FC = () => (
   <AbsoluteFill>
-    <Photo src="vasa/thumbs/real-capsize.png" />
-    <AbsoluteFill style={{ background: "linear-gradient(90deg, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0) 50%)" }} />
-    <Vignette strength={0.5} />
-    <BigText lines={["SANK", "ON DAY", "ONE"]} red={["ONE", "DAY"]} size={190} style={{ left: 60, top: 70 }} />
+    <Photo src="vasa/thumbs/real-capsize.png" style={{ filter: "brightness(1.28) contrast(1.08) saturate(1.1)" }} />
+    <AbsoluteFill style={{ background: "linear-gradient(90deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0) 45%)" }} />
+    <Vignette strength={0.3} />
+    <BigText lines={["SANK ON", "DAY ONE"]} underline={[1]} size={190} style={{ left: 60, top: 90 }} />
     <ParchmentTag text="10 AUG 1628" style={{ left: 66, bottom: 70 }} />
   </AbsoluteFill>
 );
 
 /** circle: center x, y, radius x, radius y, rotation (deg), all in 1920×1080 space; set after looking at the image. */
-export const RealFatalMistake: React.FC<{ circle?: [number, number, number, number, number] }> = ({ circle = [1045, 752, 400, 72, -3.3] }) => (
+export const RealFatalMistake: React.FC<{ circle?: [number, number, number, number, number] }> = ({ circle = [985, 650, 590, 150, -7] }) => (
   <AbsoluteFill>
     <Photo src="vasa/thumbs/real-ports.png" />
     <AbsoluteFill style={{ background: "linear-gradient(90deg, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0) 50%)" }} />
@@ -294,10 +314,7 @@ export const RealFatalMistake: React.FC<{ circle?: [number, number, number, numb
         style={{ filter: "drop-shadow(0 4px 8px rgba(0,0,0,0.7))" }}
       />
     </svg>
-    <div style={{ position: "absolute", left: 0, top: 0, transform: "scale(1.05)", transformOrigin: "290px 900px" }}>
-      <HeelGauge roll={-15 * DEG} from={-100} x={290} y={900} />
-    </div>
-    <BigText lines={["FATAL", "MISTAKE?"]} red={["MISTAKE?"]} size={190} style={{ left: 60, top: 50 }} />
+    <BigText lines={["FATAL", "MISTAKE?"]} underline={[1]} size={190} style={{ left: 60, top: 50 }} />
   </AbsoluteFill>
 );
 
