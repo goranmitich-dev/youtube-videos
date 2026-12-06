@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Easing, interpolate, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Easing, interpolate, Sequence, useCurrentFrame } from "remotion";
 import { cueFrame, shotByNumber } from "../data";
 import { CameraSpec } from "../three/World";
 import { colors, fonts } from "../theme";
@@ -91,12 +91,12 @@ export const Shot106: React.FC = () => {
   // Replay the stability test from just before the first run, at normal speed
   const abs = runStarts()[0] - 14 + f;
   const cam = BOW_CAM(0.55 + 0.3 * ramp(f, 0, beat));
-  const king = useEnter(beat - 4, 200, 24);
-  const dark = ramp(f, beat - 10, beat + 14);
-  const fade = ramp(f, shot.durationInFrames - 22, shot.durationInFrames);
+  // The mood turns in the pause after "say something", so the king is already there on "Before…"
+  const dark = ramp(f, beat - 26, beat + 2, Easing.inOut(Easing.sin));
+  const king = ramp(f, beat - 4, beat + 16, Easing.out(Easing.cubic));
   return (
     <AbsoluteFill style={{ background: "#000" }}>
-      <AbsoluteFill style={{ opacity: 1 - fade }}>
+      <AbsoluteFill>
         <TestScene cam={cam} absFrame={abs} officer={false} />
         {/* A faded, "memory" look for the callback */}
         <AbsoluteFill style={{ background: "rgba(30,20,10,0.22)", mixBlendMode: "multiply" }} />
@@ -125,15 +125,27 @@ export const Shot106: React.FC = () => {
   );
 };
 
+/** How long shot 107 crossfades from the king (shot 106, carried on) to the end card. */
+const END_XF = 20;
+
 /** Shot 107: end card over the museum at golden hour. */
 export const Shot107: React.FC = () => {
   const f = useCurrentFrame();
   const shot = shotByNumber(107);
-  const fadeIn = ramp(f, 0, 18);
+  const fadeIn = ramp(f, 0, END_XF, Easing.inOut(Easing.sin));
+  const prev = shotByNumber(106).durationInFrames;
   const card = useEnter(10, 200, 20);
   const fadeOut = ramp(f, shot.durationInFrames - 24, shot.durationInFrames);
   return (
     <AbsoluteFill style={{ background: "#000" }}>
+      {/* Crossfade straight from the king at the quay into the end card */}
+      {f < END_XF ? (
+        <AbsoluteFill style={{ opacity: 1 - fadeOut }}>
+          <Sequence from={-prev} layout="none">
+            <Shot106 />
+          </Sequence>
+        </AbsoluteFill>
+      ) : null}
       <AbsoluteFill style={{ opacity: fadeIn * (1 - fadeOut) }}>
         {/* The museum at golden hour (Vasa Museum on the left, Nordic Museum behind) */}
         <ArchivePhoto
