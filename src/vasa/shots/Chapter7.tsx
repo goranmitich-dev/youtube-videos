@@ -722,7 +722,8 @@ const ArchivePhoto: React.FC<{
   const z = zoom[0] + (zoom[1] - zoom[0]) * k;
   const x = pan[0][0] + (pan[1][0] - pan[0][0]) * k;
   const y = pan[0][1] + (pan[1][1] - pan[0][1]) * k;
-  const tagIn = useEnter(8, 200, 16);
+  // Driven by the photo's own frame (not the shot's), so a photo carried over a cut doesn't re-animate its tag
+  const tagIn = ramp(f, 8, 22, Easing.out(Easing.cubic));
   return (
     <AbsoluteFill style={{ background: "#0b0d12", overflow: "hidden" }}>
       <Img
@@ -777,19 +778,35 @@ const ArchivePhoto: React.FC<{
 };
 
 /** Photo sequence at the end of shot 99: the real thing, 24 April 1961. */
-const PHOTO_A = 50; // start of the crossfade to the 9:03 photo
-const PHOTO_B = 96; // start of the crossfade to the pontoon photo
+const PHOTO_A = 40; // start of the crossfade to the 9:03 photo
+const PHOTO_B = 88; // start of the crossfade to the pontoon photo
+const PHOTO_C = 136; // start of the crossfade to the 14 May photo (runs on into shot 100)
 const XF = 12;
+const AFLOAT_LEN = 64; // frames of the 14 May photo's move, shared across the cut
+/** Shot 100 dissolves from the photo to the museum over these local frames. */
+const AFLOAT_OUT: [number, number] = [20, 34];
+
+const AfloatPhoto: React.FC<{ f: number }> = ({ f }) => (
+  <ArchivePhoto
+    src="vasa/photos/vasa-1961-afloat.jpg"
+    f={f}
+    dur={AFLOAT_LEN}
+    zoom={[1.05, 1.13]}
+    pan={[[2, -2], [0, -4.5]]}
+    tag="14 MAY 1961"
+    credit="PHOTO: PRESSENS BILD, 14 MAY 1961 · PUBLIC DOMAIN"
+  />
+);
 
 /** Shot 99 (music only): she breaks the surface, water streaming off her sides; then the real 1961 photos. */
 export const Shot99: React.FC = () => {
   const f = useCurrentFrame();
   const shot = shotByNumber(99);
   const t = (f + shot.from) / 30;
-  const rise = ramp(f, 0, 56, Easing.out(Easing.cubic));
+  const rise = ramp(f, 0, 44, Easing.out(Easing.cubic));
   const shipY = interpolate(rise, [0, 1], [-2.9, -0.7]);
   const cam: CameraSpec = { position: [9 - f * 0.015, 1.0, 13], target: [-0.5, 0.9, 0], fov: 42 };
-  const stream = 1 - ramp(f, 30, 70);
+  const stream = 1 - ramp(f, 24, 50);
   return (
     <AbsoluteFill>
       <Scene3D camera={cam} sky="linear-gradient(180deg, #7d93a8 0%, #b9c3c6 45%, #d9cdb3 70%, #e4d6b8 100%)" fog="#cfc8b4">
@@ -840,11 +857,16 @@ export const Shot99: React.FC = () => {
           <ArchivePhoto
             src="vasa/photos/vasa-1961-pontoons.jpg"
             f={f - PHOTO_B}
-            dur={shot.durationInFrames - PHOTO_B}
+            dur={PHOTO_C + XF - PHOTO_B}
             zoom={[1.02, 1.1]}
             pan={[[0, 3], [0, -1.5]]}
             credit="PHOTO: VASAMUSEET, 24 APRIL 1961 · PUBLIC DOMAIN"
           />
+        </AbsoluteFill>
+      ) : null}
+      {f >= PHOTO_C ? (
+        <AbsoluteFill style={{ opacity: ramp(f, PHOTO_C, PHOTO_C + XF, Easing.inOut(Easing.sin)) }}>
+          <AfloatPhoto f={f - PHOTO_C} />
         </AbsoluteFill>
       ) : null}
     </AbsoluteFill>
@@ -891,6 +913,12 @@ export const Shot100: React.FC = () => {
   return (
     <AbsoluteFill>
       <Museum cam={cam} t={t} />
+      {/* 1961 → today: the 14 May photo carries over the cut and dissolves into the museum on "Today she sits…" */}
+      {f < AFLOAT_OUT[1] ? (
+        <AbsoluteFill style={{ opacity: 1 - ramp(f, AFLOAT_OUT[0], AFLOAT_OUT[1], Easing.inOut(Easing.sin)) }}>
+          <AfloatPhoto f={f + shotByNumber(99).durationInFrames - PHOTO_C} />
+        </AbsoluteFill>
+      ) : null}
       <DateBox text="VASA MUSEUM · STOCKHOLM" from={local(100, "S135:museum") - 6} />
       <DataBox
         from={local(100, "S135:complete") - 4}
