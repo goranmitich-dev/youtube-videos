@@ -783,7 +783,9 @@ const PHOTO_B = 88; // start of the crossfade to the pontoon photo
 const PHOTO_C = 136; // start of the crossfade to the 14 May photo (runs on into shot 100)
 const XF = 12;
 const AFLOAT_LEN = 64; // frames of the 14 May photo's move, shared across the cut
-/** Shot 100 dissolves from the photo to the museum over these local frames. */
+/** Shot 100: the modern exterior photo dissolves into the 3D interior over these local frames. */
+const MUSEUM_EXT: [number, number] = [local(100, "S135:complete") - 16, local(100, "S135:complete") - 2];
+/** Shot 100 dissolves from the 1961 photo to the museum exterior over these local frames. */
 const AFLOAT_OUT: [number, number] = [20, 34];
 
 const AfloatPhoto: React.FC<{ f: number }> = ({ f }) => (
@@ -913,6 +915,19 @@ export const Shot100: React.FC = () => {
   return (
     <AbsoluteFill>
       <Museum cam={cam} t={t} />
+      {/* Today, from outside: the museum seen from the water, dissolving inside on "the most complete…" */}
+      {f < MUSEUM_EXT[1] ? (
+        <AbsoluteFill style={{ opacity: 1 - ramp(f, MUSEUM_EXT[0], MUSEUM_EXT[1], Easing.inOut(Easing.sin)) }}>
+          <ArchivePhoto
+            src="vasa/photos/vasa-museum-exterior.jpg"
+            f={f - AFLOAT_OUT[0]}
+            dur={MUSEUM_EXT[1] - AFLOAT_OUT[0]}
+            zoom={[1.02, 1.1]}
+            pan={[[0, -1], [0, 2.5]]}
+            credit="PHOTO: HANAY, 2017 · CC BY-SA 3.0"
+          />
+        </AbsoluteFill>
+      ) : null}
       {/* 1961 → today: the 14 May photo carries over the cut and dissolves into the museum on "Today she sits…" */}
       {f < AFLOAT_OUT[1] ? (
         <AbsoluteFill style={{ opacity: 1 - ramp(f, AFLOAT_OUT[0], AFLOAT_OUT[1], Easing.inOut(Easing.sin)) }}>
