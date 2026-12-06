@@ -151,7 +151,7 @@ const Pole: React.FC<{ position: [number, number, number]; h: number; r?: number
 /** Stockholm naval yard: ground, slipway, scaffolding, timber piles. */
 export const Shipyard: React.FC<{ scaffold?: number }> = ({ scaffold = 1 }) => {
   const toon = toonGradient();
-  const xs = Array.from({ length: 9 }, (_, i) => -6 + i * 1.5);
+  const xs = Array.from({ length: 5 }, (_, i) => -6 + i * 3);
   return (
     <group>
       <mesh position={[0, YARD_GROUND - 0.5, 8]}>
@@ -171,14 +171,14 @@ export const Shipyard: React.FC<{ scaffold?: number }> = ({ scaffold = 1 }) => {
           xs.map((x) => <Pole key={`${z}${x}`} position={[x, YARD_GROUND + 2.6, z]} h={5.2} />),
         )}
         {[2.9, -2.9].map((z) =>
-          [1.6, 3.2, 4.8].map((y) => (
+          [2.2, 4.4].map((y) => (
             <Pole key={`${z}${y}`} position={[0, YARD_GROUND + y, z]} h={0} horizontal len={12.4} r={0.045} />
           )),
         )}
       </group>
       {/* Timber piles */}
       {[
-        [9, 6],
+        [14, 6],
         [-11, 7],
         [12, -1],
       ].map(([x, z], k) => (

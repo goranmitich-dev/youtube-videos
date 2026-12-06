@@ -109,8 +109,10 @@ export const Shot16: React.FC = () => {
   const build = interpolate(f, [0, shot.durationInFrames - 20], [0.2, 1], { ...clamp, easing: Easing.inOut(Easing.quad) });
   const p = ramp(f, 0, shot.durationInFrames);
   const cam: CameraSpec = {
-    position: mix3(p, [12, 4, 14], [-14, 9, 11]),
-    target: mix3(p, [1, 2, 0], [-3, 4.5, 0]),
+    // Near-static camera with a gentle rise: a fast move past the thin frames and
+    // scaffolding judders at 30 fps (reads as strobing). The build itself is the motion.
+    position: mix3(p, [13, 4.5, 15.5], [11.5, 6, 14]),
+    target: mix3(p, [0.5, 2.2, 0], [-0.5, 3.6, 0]),
     fov: 42,
   };
   const year = Math.round(interpolate(build, [0.2, 1], [1626, 1628]));

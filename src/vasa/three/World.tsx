@@ -1,7 +1,8 @@
 import { PerspectiveCamera } from "@react-three/drei";
+import { useThree } from "@react-three/fiber";
 import { ThreeCanvas } from "@remotion/three";
 import React, { useMemo } from "react";
-import { AbsoluteFill, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, useCurrentFrame, useDelayRender, useVideoConfig } from "remotion";
 import * as THREE from "three";
 import { colors } from "../theme";
 import { rand, toonGradient } from "./toon";
@@ -160,10 +161,25 @@ const CameraRig: React.FC<CameraSpec> = ({ position, target, fov = 40 }) => {
   React.useLayoutEffect(() => {
     ref.current?.lookAt(...target);
   });
-  return <PerspectiveCamera ref={ref} makeDefault position={position} fov={fov} near={0.1} far={600} />;
+  return <PerspectiveCamera ref={ref} makeDefault position={position} fov={fov} near={0.5} far={500} />;
 };
 
 /** Golden-afternoon sky behind a transparent 3D canvas, with fog and a warm low sun. */
+/**
+ * Renders the 3D frame only after React Three Fiber has committed this frame's
+ * props. Without it, a frame could be captured with the previous frame's camera
+ * and ship state, which made the picture jump back and forth (strobing).
+ * Must be the last child of the canvas so its layout effect runs last.
+ */
+const CommitSync: React.FC<{ frame: number; onDone: (frame: number) => void }> = ({ frame, onDone }) => {
+  const advance = useThree((s) => s.advance);
+  React.useLayoutEffect(() => {
+    advance(performance.now());
+    onDone(frame);
+  }, [frame, advance, onDone]);
+  return null;
+};
+
 export const Scene3D: React.FC<{
   camera: CameraSpec;
   children: React.ReactNode;
@@ -179,12 +195,37 @@ export const Scene3D: React.FC<{
   studio = false,
 }) => {
   const { width, height } = useVideoConfig();
+  const frame = useCurrentFrame();
+  const { delayRender, continueRender } = useDelayRender();
+  const committed = React.useRef(-1);
+  const handle = React.useRef<number | null>(null);
+  React.useLayoutEffect(() => {
+    if (committed.current === frame) return;
+    const h = delayRender(`Waiting for the 3D scene to commit frame ${frame}`);
+    handle.current = h;
+    return () => {
+      if (handle.current === h) {
+        continueRender(h);
+        handle.current = null;
+      }
+    };
+  }, [frame, delayRender, continueRender]);
+  const onDone = React.useCallback(
+    (f: number) => {
+      committed.current = f;
+      if (handle.current !== null) {
+        continueRender(handle.current);
+        handle.current = null;
+      }
+    },
+    [continueRender],
+  );
   return (
     <AbsoluteFill style={{ background: sky }}>
       <ThreeCanvas
         width={width}
         height={height}
-        gl={{ alpha: true, antialias: true }}
+        gl={{ alpha: true, antialias: true, preserveDrawingBuffer: true }}
         onCreated={(state) => {
           state.gl.localClippingEnabled = true;
         }}
@@ -195,6 +236,7 @@ export const Scene3D: React.FC<{
         <ambientLight intensity={0.35} />
         <directionalLight position={[-30, 22, 25]} intensity={2.4} color="#ffd59a" />
         {children}
+        <CommitSync frame={frame} onDone={onDone} />
       </ThreeCanvas>
     </AbsoluteFill>
   );
@@ -204,7 +246,7 @@ export const useT = () => useCurrentFrame() / 30;
 
 /** Where a world point lands on the 1920×1080 frame for a given camera (for 2D labels). */
 export const toScreen = (cam: CameraSpec, p: [number, number, number]): [number, number] => {
-  const c = new THREE.PerspectiveCamera(cam.fov ?? 40, 1920 / 1080, 0.1, 600);
+  const c = new THREE.PerspectiveCamera(cam.fov ?? 40, 1920 / 1080, 0.5, 500);
   c.position.set(...cam.position);
   c.lookAt(...cam.target);
   c.updateMatrixWorld();

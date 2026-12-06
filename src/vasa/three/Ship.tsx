@@ -228,17 +228,17 @@ const Gunports: React.FC<{ open: number; gunsOut: number }> = ({ open, gunsOut }
             return (
               <group key={`${side}-${ri}-${i}`} position={[x, row.y, z]}>
                 {/* Dark port opening */}
-                <mesh position={[0, 0, side * 0.012]}>
+                <mesh position={[0, 0, side * 0.006]}>
                   <boxGeometry args={[size, size, 0.02]} />
                   <meshBasicMaterial color="#0a0604" />
                 </mesh>
                 {/* Lid, hinged at its top edge, painted red inside */}
-                <group position={[0, size / 2, side * 0.02]} rotation={[-side * open * 1.25, 0, 0]}>
+                <group position={[0, size / 2, side * 0.045]} rotation={[-side * open * 1.25, 0, 0]}>
                   <mesh position={[0, -size / 2, 0]}>
                     <boxGeometry args={[size * 1.05, size * 1.05, 0.03]} />
                     <meshToonMaterial color={colors.hullRed} gradientMap={toon} />
                   </mesh>
-                  <mesh position={[0, -size / 2, side * 0.018]}>
+                  <mesh position={[0, -size / 2, side * 0.04]}>
                     <circleGeometry args={[size * 0.22, 8]} />
                     <meshBasicMaterial color={colors.gold} side={THREE.DoubleSide} />
                   </mesh>
@@ -267,7 +267,7 @@ const Ribs: React.FC<{ grow: number }> = ({ grow }) => {
   const toon = toonGradient();
   const tubes = useMemo(() => {
     const out: THREE.TubeGeometry[] = [];
-    for (let x = STERN + 0.4; x < BOW - 0.5; x += 0.55) {
+    for (let x = STERN + 0.4; x < BOW - 0.5; x += 1.1) {
       const k = keelAt(x);
       const r = railAt(x);
       const pts: THREE.Vector3[] = [];
@@ -346,7 +346,7 @@ const Carvings: React.FC<{ highlight: number }> = ({ highlight }) => {
   const mat = (
     <meshToonMaterial color={colors.gold} gradientMap={toon} emissive={colors.gold} emissiveIntensity={highlight * 0.9} />
   );
-  const sternX = STERN - 0.2;
+  const sternX = STERN - 0.25;
   const statues: [number, number, number][] = [];
   for (const y of [1.95, 2.42, 3.2]) {
     for (let z = -1.15; z <= 1.16; z += 0.23) statues.push([sternX, y, z]);
@@ -418,6 +418,13 @@ export const Ship: React.FC<ShipProps> = ({
   clip.constant = plankTop;
   const hullGroup = React.useRef<THREE.Group>(null);
   React.useLayoutEffect(() => {
+    // Clipping planes live in world space: shift by the ship's world height so the
+    // build line is measured on the ship (it sits raised on the slipway). Without
+    // this the stern castle stayed sliced open until the last frame and shimmered.
+    if (hullGroup.current) {
+      hullGroup.current.updateWorldMatrix(true, false);
+      clip.constant = plankTop + hullGroup.current.getWorldPosition(new THREE.Vector3()).y;
+    }
     const planes = building ? [clip] : [];
     hullGroup.current?.traverse((o) => {
       const m = (o as THREE.Mesh).material as THREE.Material | undefined;
@@ -450,7 +457,7 @@ export const Ship: React.FC<ShipProps> = ({
       <group ref={hullGroup}>
       {/* Hull */}
       <mesh geometry={hull}>
-        <meshToonMaterial vertexColors gradientMap={toon} side={THREE.DoubleSide} />
+        <meshToonMaterial vertexColors gradientMap={toon} side={THREE.DoubleSide} polygonOffset polygonOffsetFactor={2} polygonOffsetUnits={2} />
       </mesh>
       <mesh geometry={deck}>
         <meshToonMaterial color="#8a6a45" gradientMap={toon} side={THREE.DoubleSide} />
@@ -462,7 +469,8 @@ export const Ship: React.FC<ShipProps> = ({
         const x1 = castleX1 - tier * 0.6;
         const y0 = railAt(-4.5) - 0.2 + tier * 0.75;
         const h = tier === 0 ? 0.85 : castleTop - y0;
-        const w = hullHalfWidth(-4.8, 1.6) * (tier === 0 ? 1.0 : 0.85);
+        // Slightly wider than the hull skin so the two surfaces never coincide (z-fighting).
+        const w = hullHalfWidth(-4.8, 1.6) * (tier === 0 ? 1.04 : 0.86);
         return (
           <group key={tier}>
             <mesh position={[(x0 + x1) / 2, y0 + h / 2, 0]}>
@@ -470,30 +478,30 @@ export const Ship: React.FC<ShipProps> = ({
               <meshToonMaterial color={colors.hullRed} gradientMap={toon} />
               {outlineEl}
             </mesh>
-            <mesh position={[(x0 + x1) / 2, y0 + h - 0.06, 0]}>
-              <boxGeometry args={[x1 - x0 + 0.06, 0.12, w * 2 + 0.06]} />
+            <mesh position={[(x0 + x1) / 2, y0 + h - 0.045, 0]}>
+              <boxGeometry args={[x1 - x0 + 0.03, 0.12, w * 2 + 0.05]} />
               <meshToonMaterial color={colors.gold} gradientMap={toon} />
             </mesh>
           </group>
         );
       })}
       {/* Gilded stern face with windows */}
-      <group position={[castleX0 - 0.03, 0, 0]}>
+      <group position={[castleX0 - 0.07, 0, 0]}>
         <mesh position={[0, 2.75, 0]} rotation={[0, -Math.PI / 2, 0]}>
           <planeGeometry args={[2.6, 2.2]} />
           <meshToonMaterial color={colors.goldDark} gradientMap={toon} side={THREE.DoubleSide} />
         </mesh>
         {[-0.7, 0, 0.7].map((z) => (
-          <mesh key={z} position={[-0.01, 2.9, z]} rotation={[0, -Math.PI / 2, 0]}>
+          <mesh key={z} position={[-0.03, 2.9, z]} rotation={[0, -Math.PI / 2, 0]}>
             <planeGeometry args={[0.35, 0.45]} />
             <meshBasicMaterial color="#1a0f08" side={THREE.DoubleSide} />
           </mesh>
         ))}
-        <mesh position={[-0.02, 3.55, 0]} rotation={[0, -Math.PI / 2, 0]}>
+        <mesh position={[-0.05, 3.55, 0]} rotation={[0, -Math.PI / 2, 0]}>
           <circleGeometry args={[0.38, 12]} />
           <meshToonMaterial color={colors.gold} gradientMap={toon} side={THREE.DoubleSide} />
         </mesh>
-        <mesh position={[-0.02, 3.55, 0]}>
+        <mesh position={[-0.08, 3.55, 0]}>
           <boxGeometry args={[0.02, 0.12, 0.9]} />
           <meshBasicMaterial color={colors.swedenBlue} />
         </mesh>
