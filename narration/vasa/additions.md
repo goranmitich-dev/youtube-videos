@@ -1,6 +1,6 @@
 # Vasa: extra narration and music-only pauses (to bring the video past 8:00)
 
-Current voiceover: 7:03. Target: about 8:10, giving a safe margin over the 8:00 mid-roll threshold.
+**Status: recorded and spliced in.** Voiceover is now 7:48; with the pauses below the video runs about 8:17, safely over the 8:00 mid-roll threshold.
 - Extra narration below: ~120 words, about 40–45 seconds in Davith's voice (~650 ElevenLabs credits).
 - Music-only pauses: about 25–30 seconds in total, added in the edit (no credits).
 

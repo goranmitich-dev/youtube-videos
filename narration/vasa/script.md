@@ -29,6 +29,8 @@ So the king orders new warships, fast. The contract goes to a Dutch master shipw
 
 And she isn't just meant to fight. She's meant to be seen. A floating statement that says: Sweden has arrived.
 
+Hundreds of carved sculptures covered her stern and bow. A leaping lion for a figurehead. Kings, warriors, mermaids. Basically, the most expensive press release of the seventeenth century.
+
 ## 4. Building a ship without a drawing (1:40 – 2:55)
 
 Here's the first thing that'll make any modern engineer twitch. There were no blueprints.
@@ -103,11 +105,11 @@ In the end, nobody was punished. Everybody did their job, and the ship still san
 
 Here's the twist. Vasa didn't stay lost.
 
-In the 1660s, salvage divers using a simple diving bell brought up most of her bronze cannons. Then she was forgotten for nearly three hundred years.
+In the 1660s, a salvage team went after her bronze cannons, which were worth a fortune. Their equipment? A diving bell. A diver stood inside a lead bell, lowered thirty-two meters down, breathing the air trapped above his head. In the dark, in water a few degrees above freezing, he worked the guns loose with hooks and tongs and sent them up. They recovered more than fifty of them. No lights. No air supply. No dry suit. Honestly, that might be the best engineering in this whole story. Then she was forgotten for nearly three hundred years.
 
 In 1956, an amateur researcher named Anders Franzén found her again. And the cold, low-salt water of the Baltic had done something remarkable. The shipworm that eats wooden wrecks in saltier seas can't survive there. Vasa was almost intact.
 
-In 1961, she was raised. Today she sits in her own museum in Stockholm, the most complete seventeenth-century ship in the world. Most of what you see is the original wood.
+In 1961, she was raised. When she broke the surface, she'd been on the bottom for more than three hundred and thirty years. Today she sits in her own museum in Stockholm, the most complete seventeenth-century ship in the world. Most of what you see is the original wood.
 
 The biggest failure in Swedish naval history became one of its most visited museums. Honestly, that's a better recovery plan than most projects get.
 
