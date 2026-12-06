@@ -11,6 +11,7 @@ import { Shot22, Shot23, Shot24, Shot25, Shot26, Shot27, Shot28, Shot29, Shot30,
 import { Shot36, Shot37, Shot38, Shot39, Shot40, Shot41, Shot42, Shot43, Shot44, Shot45, Shot46, Shot47, Shot48, Shot49 } from "./shots/Chapter3";
 import { Shot50, Shot51, Shot52, Shot53, Shot54, Shot55, Shot56, Shot57, Shot58, Shot59 } from "./shots/Chapter4";
 import { Shot60, Shot61, Shot62, Shot63, Shot64, Shot65, Shot66, Shot67, Shot68, Shot69, Shot70, Shot71, Shot72, Shot73, Shot74, Shot75 } from "./shots/Chapter5";
+import { Shot76, Shot77, Shot78, Shot79, Shot80, Shot81, Shot82, Shot83 } from "./shots/Chapter6";
 import { colors, fonts } from "./theme";
 import { Finish, GridBackground } from "./ui";
 
@@ -91,6 +92,14 @@ const SHOTS: Record<number, React.FC> = {
   73: Shot73,
   74: Shot74,
   75: Shot75,
+  76: Shot76,
+  77: Shot77,
+  78: Shot78,
+  79: Shot79,
+  80: Shot80,
+  81: Shot81,
+  82: Shot82,
+  83: Shot83,
 };
 
 const Placeholder: React.FC<{ n: number }> = ({ n }) => {
