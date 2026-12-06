@@ -8,6 +8,8 @@ export PATH="$PATH:/root/.local/bin"
 command -v ffmpeg >/dev/null || apt-get install -y -q ffmpeg || echo "ffmpeg install failed"
 if [ ! -f "$W/package.json" ]; then
   npx --yes create-video@latest --yes --blank --skills "$W" || echo "Remotion scaffold failed"
+elif [ ! -d "$W/node_modules" ]; then
+  (cd "$W" && npm ci --no-audit --no-fund) || echo "npm install failed"
 fi
 if [ ! -x "$W/.venv-whisperx/bin/whisperx" ]; then
   uv venv --python /usr/bin/python3.12 "$W/.venv-whisperx" \
