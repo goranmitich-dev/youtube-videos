@@ -5,6 +5,8 @@ import { VasaCaptions } from "./Captions";
 import { FPS, timeline, voToVideo } from "./data";
 import { Shot5, Shot6, Shot7, Shot8 } from "./shots/Opening2D";
 import { Shot1, Shot2, Shot3, Shot4 } from "./shots/Opening3D";
+import { Shot10, Shot11, Shot12, Shot13, Shot14 } from "./shots/Chapter1Map";
+import { Shot15, Shot16, Shot17, Shot18, Shot19, Shot20, Shot21, Shot9 } from "./shots/Chapter1_3D";
 import { colors, fonts } from "./theme";
 import { Finish, GridBackground } from "./ui";
 
@@ -18,6 +20,19 @@ const SHOTS: Record<number, React.FC> = {
   6: Shot6,
   7: Shot7,
   8: Shot8,
+  9: Shot9,
+  10: Shot10,
+  11: Shot11,
+  12: Shot12,
+  13: Shot13,
+  14: Shot14,
+  15: Shot15,
+  16: Shot16,
+  17: Shot17,
+  18: Shot18,
+  19: Shot19,
+  20: Shot20,
+  21: Shot21,
 };
 
 const Placeholder: React.FC<{ n: number }> = ({ n }) => {

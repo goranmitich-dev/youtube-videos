@@ -183,25 +183,30 @@ const MASTS: MastSpec[] = [
   { x: -3.7, height: 7.2, yard: 2.6, lateen: true },
 ];
 
-const Flag: React.FC<{ position: [number, number, number]; scale?: number; wave: number }> = ({
+const Flag: React.FC<{ position: [number, number, number]; scale?: number; wave: number; visible?: boolean }> = ({
   position,
   scale = 1,
   wave,
+  visible = true,
 }) => (
-  <group position={position} scale={scale} rotation={[0, 0, Math.sin(wave) * 0.05]}>
+  <group visible={visible} position={position} scale={scale} rotation={[0, 0, Math.sin(wave) * 0.05]}>
     <group rotation={[0, Math.sin(wave * 1.3) * 0.25, 0]}>
       <mesh position={[0.6, -0.38, 0]}>
         <planeGeometry args={[1.2, 0.75]} />
         <meshBasicMaterial color={colors.swedenBlue} side={THREE.DoubleSide} />
       </mesh>
-      <mesh position={[0.48, -0.38, 0.001]}>
-        <planeGeometry args={[0.14, 0.75]} />
-        <meshBasicMaterial color={colors.swedenYellow} side={THREE.DoubleSide} />
-      </mesh>
-      <mesh position={[0.6, -0.38, 0.002]}>
-        <planeGeometry args={[1.2, 0.14]} />
-        <meshBasicMaterial color={colors.swedenYellow} side={THREE.DoubleSide} />
-      </mesh>
+      {[0.004, -0.004].map((z) => (
+        <group key={z}>
+          <mesh position={[0.48, -0.38, z]}>
+            <planeGeometry args={[0.14, 0.75]} />
+            <meshBasicMaterial color={colors.swedenYellow} side={THREE.DoubleSide} />
+          </mesh>
+          <mesh position={[0.6, -0.38, z]}>
+            <planeGeometry args={[1.2, 0.14]} />
+            <meshBasicMaterial color={colors.swedenYellow} side={THREE.DoubleSide} />
+          </mesh>
+        </group>
+      ))}
     </group>
   </group>
 );
@@ -256,6 +261,124 @@ const Gunports: React.FC<{ open: number; gunsOut: number }> = ({ open, gunsOut }
   );
 };
 
+
+/** Frames (ribs) and keel, shown while the ship is being built. */
+const Ribs: React.FC<{ grow: number }> = ({ grow }) => {
+  const toon = toonGradient();
+  const tubes = useMemo(() => {
+    const out: THREE.TubeGeometry[] = [];
+    for (let x = STERN + 0.4; x < BOW - 0.5; x += 0.55) {
+      const k = keelAt(x);
+      const r = railAt(x);
+      const pts: THREE.Vector3[] = [];
+      for (let j = 12; j >= 0; j--) {
+        const v = j / 12;
+        pts.push(new THREE.Vector3(x, k + (r - k) * v, beamAt(x) * sectionWidth(v) * 0.97));
+      }
+      for (let j = 1; j <= 12; j++) {
+        const v = j / 12;
+        pts.push(new THREE.Vector3(x, k + (r - k) * v, -beamAt(x) * sectionWidth(v) * 0.97));
+      }
+      out.push(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 32, 0.05, 5));
+    }
+    return out;
+  }, []);
+  return (
+    <group>
+      <mesh position={[0, -1.22, 0]}>
+        <boxGeometry args={[LEN - 0.3, 0.2, 0.22]} />
+        <meshToonMaterial color="#9a7a52" gradientMap={toon} />
+      </mesh>
+      <group position={[0, -1.3, 0]} scale={[1, Math.max(0.001, grow), 1]}>
+        <group position={[0, 1.3, 0]}>
+          {tubes.map((g, i) => (
+            <mesh key={i} geometry={g}>
+              <meshToonMaterial color="#a8865a" gradientMap={toon} />
+            </mesh>
+          ))}
+        </group>
+      </group>
+    </group>
+  );
+};
+
+/** Leaping lion figurehead (gilded), at the tip of the beakhead. */
+const Lion: React.FC = () => {
+  const toon = toonGradient();
+  const gold = <meshToonMaterial color={colors.gold} gradientMap={toon} />;
+  return (
+    <group position={[6.85, 1.7, 0]} rotation={[0, 0, 0.45]}>
+      <mesh rotation={[0, 0, Math.PI / 2]}>
+        <capsuleGeometry args={[0.17, 0.55, 3, 8]} />
+        {gold}
+      </mesh>
+      <mesh position={[0.42, 0.08, 0]}>
+        <icosahedronGeometry args={[0.27, 0]} />
+        <meshToonMaterial color={colors.goldDark} gradientMap={toon} />
+      </mesh>
+      <mesh position={[0.58, 0.1, 0]}>
+        <dodecahedronGeometry args={[0.17, 0]} />
+        {gold}
+      </mesh>
+      {[0.12, -0.12].map((z) => (
+        <group key={z}>
+          <mesh position={[0.5, -0.22, z]} rotation={[0, 0, 0.9]}>
+            <capsuleGeometry args={[0.06, 0.35, 2, 6]} />
+            {gold}
+          </mesh>
+          <mesh position={[-0.42, -0.2, z]} rotation={[0, 0, -0.5]}>
+            <capsuleGeometry args={[0.07, 0.35, 2, 6]} />
+            {gold}
+          </mesh>
+        </group>
+      ))}
+      <mesh position={[-0.55, 0.2, 0]} rotation={[0, 0, -0.9]}>
+        <capsuleGeometry args={[0.035, 0.45, 2, 5]} />
+        {gold}
+      </mesh>
+    </group>
+  );
+};
+
+/** Hundreds of gilded sculptures, suggested by rows of small figures on the stern and castle. */
+const Carvings: React.FC<{ highlight: number }> = ({ highlight }) => {
+  const toon = toonGradient();
+  const mat = (
+    <meshToonMaterial color={colors.gold} gradientMap={toon} emissive={colors.gold} emissiveIntensity={highlight * 0.9} />
+  );
+  const sternX = STERN - 0.2;
+  const statues: [number, number, number][] = [];
+  for (const y of [1.95, 2.42, 3.2]) {
+    for (let z = -1.15; z <= 1.16; z += 0.23) statues.push([sternX, y, z]);
+  }
+  const medallions: [number, number, number][] = [];
+  const w = hullHalfWidth(-4.8, 1.6);
+  for (let x = -5.9; x <= -3.8; x += 0.3) {
+    medallions.push([x, 2.35, w + 0.02], [x, 2.35, -w - 0.02], [x, 3.05, w * 0.85 + 0.02], [x, 3.05, -w * 0.85 - 0.02]);
+  }
+  for (let x = 4.0; x <= 5.4; x += 0.28) {
+    const y = railAt(x) + 0.02;
+    const z = hullHalfWidth(x, 1.7) + 0.02;
+    medallions.push([x, y, z], [x, y, -z]);
+  }
+  return (
+    <group>
+      {statues.map((p, i) => (
+        <mesh key={`s${i}`} position={p}>
+          <capsuleGeometry args={[0.055, 0.2, 2, 5]} />
+          {mat}
+        </mesh>
+      ))}
+      {medallions.map((p, i) => (
+        <mesh key={`m${i}`} position={p}>
+          <octahedronGeometry args={[0.07, 0]} />
+          {mat}
+        </mesh>
+      ))}
+    </group>
+  );
+};
+
 export type ShipProps = {
   /** 0 = sails furled, 1 = set */
   sailsSet?: number;
@@ -266,7 +389,15 @@ export type ShipProps = {
   /** Frame-driven phase for flags and small motion. */
   wave?: number;
   outline?: boolean;
+  /** Construction progress for the shipyard time-lapse: 0 = keel only, 1 = finished. */
+  build?: number;
+  /** 0..1: the stern ensign unfurls. */
+  ensign?: number;
+  /** 0..1: carvings glow gold. */
+  highlight?: number;
 };
+
+const ramp01 = (v: number, a: number, b: number) => THREE.MathUtils.clamp((v - a) / (b - a), 0, 1);
 
 export const Ship: React.FC<ShipProps> = ({
   sailsSet = 1,
@@ -274,7 +405,28 @@ export const Ship: React.FC<ShipProps> = ({
   gunsOut = 0,
   wave = 0,
   outline = true,
+  build = 1,
+  ensign = 1,
+  highlight = 0,
 }) => {
+  // Build stages: frames rise, planking closes upward (a clipping plane), then the rig.
+  const ribsGrow = ramp01(build, 0, 0.3);
+  const plankTop = -1.35 + ramp01(build, 0.25, 0.8) * 5.8;
+  const rig = ramp01(build, 0.82, 1);
+  const building = build < 1;
+  const clip = useMemo(() => new THREE.Plane(new THREE.Vector3(0, -1, 0), 0), []);
+  clip.constant = plankTop;
+  const hullGroup = React.useRef<THREE.Group>(null);
+  React.useLayoutEffect(() => {
+    const planes = building ? [clip] : [];
+    hullGroup.current?.traverse((o) => {
+      const m = (o as THREE.Mesh).material as THREE.Material | undefined;
+      if (m && m.clippingPlanes?.length !== planes.length) {
+        m.clippingPlanes = planes;
+        m.needsUpdate = true;
+      }
+    });
+  });
   const hull = useMemo(buildHull, []);
   const deck = useMemo(buildDeck, []);
   const toon = toonGradient();
@@ -287,13 +439,15 @@ export const Ship: React.FC<ShipProps> = ({
       })),
     [],
   );
-  const outlineEl = outline ? <Outlines thickness={0.035} color="#120c08" /> : null;
+  const outlineEl = outline && !building ? <Outlines thickness={0.035} color="#120c08" /> : null;
   const castleX0 = STERN - 0.15;
   const castleX1 = -3.6;
   const castleTop = 3.75;
 
   return (
     <group>
+      {building ? <Ribs grow={ribsGrow} /> : null}
+      <group ref={hullGroup}>
       {/* Hull */}
       <mesh geometry={hull}>
         <meshToonMaterial vertexColors gradientMap={toon} side={THREE.DoubleSide} />
@@ -365,17 +519,20 @@ export const Ship: React.FC<ShipProps> = ({
         <meshToonMaterial color={colors.oak} gradientMap={toon} />
         {outlineEl}
       </mesh>
-      <group position={[6.95, 1.75, 0]} rotation={[0, 0, -0.5]}>
-        <mesh>
-          <dodecahedronGeometry args={[0.32, 0]} />
-          <meshToonMaterial color={colors.gold} gradientMap={toon} />
-          {outlineEl}
-        </mesh>
-        <mesh position={[-0.4, -0.1, 0]} rotation={[0, 0, Math.PI / 2]}>
-          <capsuleGeometry args={[0.18, 0.5, 2, 6]} />
-          <meshToonMaterial color={colors.gold} gradientMap={toon} />
-        </mesh>
+      <Lion />
+      <Carvings highlight={highlight} />
+      <Gunports open={gunportsOpen} gunsOut={gunsOut} />
       </group>
+
+      {/* Stern ensign */}
+      <group visible={rig > 0.99}>
+        <Rod from={[STERN - 0.5, 3.3, 0]} to={[STERN - 1.3, 5.6, 0]} r={0.05} color="#4a3220" toon />
+        <group position={[STERN - 1.3, 5.6, 0]} rotation={[0, Math.PI, 0]} scale={[ensign, 1, 1]}>
+          <Flag position={[0, 0, 0]} scale={1.3} wave={wave * 0.8} />
+        </group>
+      </group>
+
+      <group scale={[1, Math.max(0.001, rig), 1]} visible={rig > 0}>
       {/* Bowsprit */}
       <Rod from={[4.8, railAt(4.8) + 0.1, 0]} to={[9.2, 3.6, 0]} r={0.09} color={colors.oak} toon />
 
@@ -407,7 +564,7 @@ export const Ship: React.FC<ShipProps> = ({
                   geometry={sails[mi].lateen}
                   position={[m.x - 0.1, deckY + m.height * 0.47, 0]}
                   rotation={[0, Math.PI / 2, 0]}
-                  scale={[1, s, 1]}
+                  scale={[1, s, 1]} visible={!building}
                 >
                   <meshToonMaterial color={colors.sail} gradientMap={toon} side={THREE.DoubleSide} />
                 </mesh>
@@ -423,12 +580,12 @@ export const Ship: React.FC<ShipProps> = ({
                   toon
                 />
                 {/* Course (lower sail), hangs from its yard */}
-                <group position={[m.x + 0.08, courseYard, 0]} scale={[1, s, 1]}>
+                <group position={[m.x + 0.08, courseYard, 0]} scale={[1, s, 1]} visible={!building}>
                   <mesh geometry={sails[mi].course} position={[0, -m.height * 0.15, 0]}>
                     <meshToonMaterial color={colors.sail} gradientMap={toon} side={THREE.DoubleSide} />
                   </mesh>
                 </group>
-                <group position={[m.x + 0.08, topYard, 0]} scale={[1, s, 1]}>
+                <group position={[m.x + 0.08, topYard, 0]} scale={[1, s, 1]} visible={!building}>
                   <mesh geometry={sails[mi].top} position={[0, -m.height * 0.125, 0]}>
                     <meshToonMaterial color={colors.sail} gradientMap={toon} side={THREE.DoubleSide} />
                   </mesh>
@@ -446,7 +603,7 @@ export const Ship: React.FC<ShipProps> = ({
                 />
               )),
             )}
-            <Flag position={[m.x, top + 0.05, 0]} scale={mi === 1 ? 1.4 : 1} wave={wave + mi} />
+            <Flag visible={!building} position={[m.x, top + 0.05, 0]} scale={mi === 1 ? 1.4 : 1} wave={wave + mi} />
           </group>
         );
       })}
@@ -462,8 +619,7 @@ export const Ship: React.FC<ShipProps> = ({
         to={[MASTS[1].x, railAt(MASTS[1].x) + 0.8, 0]}
         r={0.015}
       />
-
-      <Gunports open={gunportsOpen} gunsOut={gunsOut} />
+      </group>
     </group>
   );
 };

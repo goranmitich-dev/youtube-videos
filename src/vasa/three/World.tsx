@@ -169,18 +169,28 @@ export const Scene3D: React.FC<{
   children: React.ReactNode;
   sky?: string;
   fog?: string;
+  /** Lighting preset: golden afternoon or a dark studio for objects. */
+  studio?: boolean;
 }> = ({
   camera,
   children,
   sky = "linear-gradient(180deg, #5f7fa3 0%, #9fb2bd 38%, #e9c48a 62%, #f1cf92 100%)",
   fog = "#e2c799",
+  studio = false,
 }) => {
   const { width, height } = useVideoConfig();
   return (
     <AbsoluteFill style={{ background: sky }}>
-      <ThreeCanvas width={width} height={height} gl={{ alpha: true, antialias: true }}>
+      <ThreeCanvas
+        width={width}
+        height={height}
+        gl={{ alpha: true, antialias: true }}
+        onCreated={(state) => {
+          state.gl.localClippingEnabled = true;
+        }}
+      >
         <CameraRig {...camera} />
-        <fog attach="fog" args={[fog, 40, 190]} />
+        <fog attach="fog" args={[fog, studio ? 30 : 40, studio ? 80 : 190]} />
         <hemisphereLight args={["#ffe6b8", "#2b3a40", 0.9]} />
         <ambientLight intensity={0.35} />
         <directionalLight position={[-30, 22, 25]} intensity={2.4} color="#ffd59a" />
@@ -191,3 +201,13 @@ export const Scene3D: React.FC<{
 };
 
 export const useT = () => useCurrentFrame() / 30;
+
+/** Where a world point lands on the 1920×1080 frame for a given camera (for 2D labels). */
+export const toScreen = (cam: CameraSpec, p: [number, number, number]): [number, number] => {
+  const c = new THREE.PerspectiveCamera(cam.fov ?? 40, 1920 / 1080, 0.1, 600);
+  c.position.set(...cam.position);
+  c.lookAt(...cam.target);
+  c.updateMatrixWorld();
+  const v = new THREE.Vector3(...p).project(c);
+  return [(v.x + 1) * 960, (1 - v.y) * 540];
+};
