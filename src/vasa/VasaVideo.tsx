@@ -2,7 +2,7 @@ import { Audio } from "@remotion/media";
 import React from "react";
 import { AbsoluteFill, Composition, interpolate, Sequence, staticFile } from "remotion";
 import { VasaCaptions } from "./Captions";
-import { FPS, timeline, voToVideo } from "./data";
+import { FPS, shotByNumber, timeline, voToVideo } from "./data";
 import { Shot5, Shot6, Shot7, Shot8 } from "./shots/Opening2D";
 import { Shot1, Shot2, Shot3, Shot4 } from "./shots/Opening3D";
 import { Shot10, Shot11, Shot12, Shot13, Shot14 } from "./shots/Chapter1Map";
@@ -140,6 +140,18 @@ export const VasaVideo: React.FC<{ endFrame: number }> = ({ endFrame }) => {
             <Audio src={staticFile("vasa/voiceover.mp3")} trimBefore={s.trimBefore} trimAfter={s.trimAfter} />
           </Sequence>
         ))}
+      {/* Sound effects (ElevenLabs): timber creaking under the slow-motion roll (shot 54) */}
+      <Sequence name="SFX: hull creaking" from={shotByNumber(54).from - 6} durationInFrames={shotByNumber(54).durationInFrames + 6} layout="none">
+        <Audio
+          src={staticFile("vasa/sfx/creak-slow.mp3")}
+          volume={(f) =>
+            interpolate(f, [0, 10, shotByNumber(54).durationInFrames - 14, shotByNumber(54).durationInFrames + 6], [0, 0.9, 0.9, 0], {
+              extrapolateLeft: "clamp",
+              extrapolateRight: "clamp",
+            })
+          }
+        />
+      </Sequence>
       <Audio
         name="Music: Echoes of Time v2 (Kevin MacLeod)"
         src={staticFile("music/echoes-of-time-v2.mp3")}
