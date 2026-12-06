@@ -1,0 +1,829 @@
+{
+ "title": "Sweden Spent Years Building a Warship. It Sank in 20 Minutes",
+ "notes": "cue = sentence number (S#) from the voiceover, optionally with a word in that sentence (S58:towering). pause = music-only gap inserted after the cue sentence ends. All on-screen text in American English; captions sit bottom-center, so labels stay in the top two-thirds. beat = an event inside the current shot (text, overlay or quick cut-in), not a new shot.",
+ "end_tail_seconds": 2.5,
+ "shots": [
+  {
+   "chapter": "The ship that sank in front of a city"
+  },
+  {
+   "cue": "S1",
+   "type": "3D",
+   "visual": "Fade up from black: Stockholm harbor, golden afternoon light. Vasa under sail, slow push-in from the water line.",
+   "text": "Date box: 10 AUGUST 1628 · STOCKHOLM"
+  },
+  {
+   "cue": "S2",
+   "type": "3D",
+   "visual": "Low tracking shot along the hull: two rows of gunports, gilded stern.",
+   "text": "Label: VASA"
+  },
+  {
+   "cue": "S3",
+   "type": "3D",
+   "visual": "Push in on the gun decks as the muzzles run out.",
+   "text": "Data box: GUNS 64",
+   "beat": true
+  },
+  {
+   "cue": "S4",
+   "type": "3D",
+   "visual": "Vasa sails out across the harbor; a distance counter climbs in the data box.",
+   "text": "Data box: DISTANCE 0 → 1,300 m (0.8 mi)"
+  },
+  {
+   "cue": "S4:rolls",
+   "type": "3D",
+   "visual": "She heels hard, water floods the open gunports, and she goes under.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "pause_after": "S4",
+   "seconds": 3,
+   "type": "Title card",
+   "visual": "Mast tips above a calm surface; title fades in over it. Music sting.",
+   "text": "VASA / Sweden spent years building a warship. It sank in 20 minutes."
+  },
+  {
+   "cue": "S5",
+   "type": "2D",
+   "visual": "Drafting table on the navy grid: a compass and ruler draw a hull line.",
+   "text": ""
+  },
+  {
+   "cue": "S6",
+   "type": "2D kinetic",
+   "visual": "Three parchment cards drop in on their words.",
+   "text": "BUILD · MANAGE · EXPLAIN WHY IT'S LATE",
+   "beat": true
+  },
+  {
+   "cue": "S7",
+   "type": "2D kinetic",
+   "visual": "A parchment card gets a red strike-through.",
+   "text": "HISTORY LESSON"
+  },
+  {
+   "cue": "S8",
+   "type": "2D",
+   "visual": "Case file slides in and opens.",
+   "text": "PROJECT POST-MORTEM · PROJECT: VASA · STATUS: SANK"
+  },
+  {
+   "cue": "S10",
+   "type": "2D kinetic",
+   "visual": "Three tabs appear on their words; a crown icon on the third.",
+   "text": "PHYSICS · PEOPLE · THE KING (MORE CANNONS)"
+  },
+  {
+   "chapter": "A king in a hurry"
+  },
+  {
+   "cue": "S11",
+   "type": "Chapter card + 3D",
+   "visual": "Chapter card, then a low-poly crown on a stand, slow orbit (no face shown).",
+   "text": "1 · A KING IN A HURRY / Label: GUSTAV II ADOLF · KING OF SWEDEN 1611–1632"
+  },
+  {
+   "cue": "S12",
+   "type": "2D map",
+   "visual": "Baltic map: Sweden and Poland-Lithuania light up; arrows across the sea.",
+   "text": "SWEDEN · POLAND–LITHUANIA · BALTIC SEA"
+  },
+  {
+   "cue": "S13",
+   "type": "2D map",
+   "visual": "Ship icons form a chain from Stockholm to the southern coast, like a bridge.",
+   "text": "THE NAVY = THE ARMY'S BRIDGE"
+  },
+  {
+   "cue": "S15",
+   "type": "2D map",
+   "visual": "Zoom to the Gulf of Riga; a storm swirl; ship icons sink one by one.",
+   "text": "Date box: 1625 · OFF RIGA"
+  },
+  {
+   "cue": "S16",
+   "type": "2D kinetic",
+   "visual": "Big monospace counter hits 10.",
+   "text": "SHIPS LOST: 10",
+   "beat": true
+  },
+  {
+   "cue": "S17",
+   "type": "2D map",
+   "visual": "Back to the ship bridge; a gap tears open in the middle.",
+   "text": "HOLE IN THE STRATEGY (red)"
+  },
+  {
+   "cue": "S19",
+   "type": "2D",
+   "visual": "Parchment order with a wax seal stamps down.",
+   "text": "ROYAL ORDER: NEW WARSHIPS · FAST"
+  },
+  {
+   "cue": "S20",
+   "type": "3D",
+   "visual": "Stockholm shipyard: keel on the slipway, scaffolding, timber piles. Labels on their names.",
+   "text": "HENRIK HYBERTSSON · MASTER SHIPWRIGHT / AREND DE GROOT · BUSINESSMAN"
+  },
+  {
+   "cue": "S21",
+   "type": "3D",
+   "visual": "Time-lapse: frames rise, planking closes; camera rises to the stern.",
+   "text": "Label: VASA · NAMED AFTER THE ROYAL HOUSE"
+  },
+  {
+   "cue": "S22",
+   "type": "3D",
+   "visual": "Finished Vasa at the quay; slow orbit, sun glinting on gold.",
+   "text": ""
+  },
+  {
+   "cue": "S24",
+   "type": "3D",
+   "visual": "Swedish flag unfurls on the stern.",
+   "text": ""
+  },
+  {
+   "cue": "S25",
+   "type": "3D",
+   "visual": "Close orbit of the stern carvings in red and gold.",
+   "text": "HUNDREDS OF CARVED SCULPTURES"
+  },
+  {
+   "cue": "S26",
+   "type": "3D",
+   "visual": "Bow: the lion figurehead, low angle.",
+   "text": "FIGUREHEAD: LEAPING LION"
+  },
+  {
+   "cue": "S27",
+   "type": "3D",
+   "visual": "Three quick close-ups on their words: a king, a warrior, a mermaid (stylized).",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S28",
+   "type": "3D",
+   "visual": "Wide: whole ship, carvings highlighted gold.",
+   "text": "1600s PRESS RELEASE"
+  },
+  {
+   "chapter": "No blueprints"
+  },
+  {
+   "cue": "S29",
+   "type": "Chapter card",
+   "visual": "Chapter card.",
+   "text": "2 · NO BLUEPRINTS"
+  },
+  {
+   "cue": "S30",
+   "type": "2D",
+   "visual": "An empty blueprint sheet; red stamp.",
+   "text": "BLUEPRINT: NOT FOUND",
+   "beat": true
+  },
+  {
+   "cue": "S31",
+   "type": "2D",
+   "visual": "Stability formulas write on, then fade.",
+   "text": "GM = KB + BM − KG / STABILITY THEORY: 1746"
+  },
+  {
+   "cue": "S33",
+   "type": "2D",
+   "visual": "Shipwright's proportions sketched by hand; a ghost outline of an older ship.",
+   "text": "EXPERIENCE · RULES OF THUMB · THE LAST SHIP"
+  },
+  {
+   "cue": "S34",
+   "type": "2D",
+   "visual": "Older, smaller ship silhouette; Vasa's taller silhouette slides over it.",
+   "text": ""
+  },
+  {
+   "cue": "S35",
+   "type": "2D",
+   "visual": "Silhouettes clearly mismatched.",
+   "text": "NEW SHIP ≠ OLD SHIP",
+   "beat": true
+  },
+  {
+   "cue": "S36",
+   "type": "3D cutaway",
+   "visual": "Cross-section of a typical ship: one gun deck highlighted.",
+   "text": "1 GUN DECK"
+  },
+  {
+   "cue": "S37",
+   "type": "3D cutaway",
+   "visual": "Vasa's cross-section: a second gun deck stacks on top, highlighted.",
+   "text": "2 GUN DECKS",
+   "beat": true
+  },
+  {
+   "cue": "S38",
+   "type": "3D cutaway",
+   "visual": "Bronze cannons glow orange high in the hull; weight arrows point down.",
+   "text": "BRONZE · HIGH UP"
+  },
+  {
+   "cue": "S39",
+   "type": "3D",
+   "visual": "Shipyard at dusk; Hybertsson's label greys out.",
+   "text": "Date box: 1627"
+  },
+  {
+   "cue": "S40",
+   "type": "2D",
+   "visual": "Checklist builds on its words.",
+   "text": "HEIN JACOBSSON TAKES OVER / DESIGNED IT ✗ · CAN CHECK IT ✗ · KING WAITING ✓"
+  },
+  {
+   "cue": "S41",
+   "type": "2D",
+   "visual": "Folder labeled HANDOVER DOCS opens: empty. A deadline calendar stays pinned.",
+   "text": "HANDOVER DOCS: (EMPTY) / DEADLINE: UNCHANGED"
+  },
+  {
+   "cue": "S43",
+   "type": "2D",
+   "visual": "Parchment table: four rulers slide in.",
+   "text": ""
+  },
+  {
+   "cue": "S45",
+   "type": "2D",
+   "visual": "Two Swedish and two Amsterdam rulers line up; the difference is highlighted in red.",
+   "text": "SWEDISH FOOT ≈ 11.7 in / AMSTERDAM FOOT ≈ 11.1 in"
+  },
+  {
+   "cue": "S46",
+   "type": "3D cutaway",
+   "visual": "Front-on hull section: one side visibly thicker (exaggerated).",
+   "text": "ASYMMETRIC HULL"
+  },
+  {
+   "cue": "S47",
+   "type": "2D",
+   "visual": "Rulers with a question mark.",
+   "text": "THEORY · NOT PROVEN"
+  },
+  {
+   "cue": "S49",
+   "type": "2D",
+   "visual": "Frost creeps over the ruler card; vignette tightens.",
+   "text": ""
+  },
+  {
+   "chapter": "The physics"
+  },
+  {
+   "cue": "S50",
+   "type": "Chapter card + 3D cutaway",
+   "visual": "Chapter card, then a simple hull cross-section floating upright.",
+   "text": "3 · THE PHYSICS"
+  },
+  {
+   "cue": "S52",
+   "type": "3D cutaway",
+   "visual": "Red dot G with a down arrow.",
+   "text": "CENTER OF GRAVITY (G)"
+  },
+  {
+   "cue": "S53",
+   "type": "3D cutaway",
+   "visual": "Blue dot B with an up arrow.",
+   "text": "CENTER OF BUOYANCY (B)"
+  },
+  {
+   "cue": "S54",
+   "type": "3D cutaway",
+   "visual": "Hull heels 15°; B slides to the low side; arrows form a couple; she rolls back.",
+   "text": "RIGHTING ARM"
+  },
+  {
+   "cue": "S55",
+   "type": "3D cutaway",
+   "visual": "Back upright.",
+   "text": "Data box: STABLE ✓"
+  },
+  {
+   "cue": "S56",
+   "type": "3D cutaway",
+   "visual": "Weight blocks stack high; G climbs; the righting arm shrinks.",
+   "text": ""
+  },
+  {
+   "cue": "S57",
+   "type": "3D cutaway",
+   "visual": "Heel again: the arrows now push her over; she keeps rolling.",
+   "text": "Data box: UNSTABLE (red)"
+  },
+  {
+   "cue": "S58",
+   "type": "3D cutaway",
+   "visual": "Vasa's real section: two gun decks with cannons, tall stern.",
+   "text": ""
+  },
+  {
+   "cue": "S58:narrow",
+   "type": "3D cutaway",
+   "visual": "Width dimension line across the hull.",
+   "text": "BEAM 38 ft (11.7 m)",
+   "beat": true
+  },
+  {
+   "cue": "S59",
+   "type": "3D cutaway",
+   "visual": "Hold fills with stone ballast.",
+   "text": "BALLAST ≈ 120 TONS"
+  },
+  {
+   "cue": "S60",
+   "type": "2D",
+   "visual": "Red stamp over the ballast.",
+   "text": "NOT ENOUGH",
+   "beat": true
+  },
+  {
+   "cue": "S61",
+   "type": "3D cutaway",
+   "visual": "More stones drop in; the hull sinks deeper; the waterline creeps up.",
+   "text": ""
+  },
+  {
+   "cue": "S62:lowest",
+   "type": "3D cutaway",
+   "visual": "Dimension line from the lower gunport sill to the waterline shrinks.",
+   "text": "GUNPORT TO WATERLINE ≈ 3 ft (1 m)"
+  },
+  {
+   "cue": "S63",
+   "type": "3D",
+   "visual": "Close-up: an open gunport lid, water lapping at the sill.",
+   "text": "WINDOWS OPEN"
+  },
+  {
+   "cue": "S64",
+   "type": "2D",
+   "visual": "Spec sheet; one line highlighted.",
+   "text": "SAFETY MARGIN: 0"
+  },
+  {
+   "cue": "S65",
+   "type": "3D",
+   "visual": "Gag shot: a tall wardrobe wobbling on a skateboard.",
+   "text": ""
+  },
+  {
+   "chapter": "The test"
+  },
+  {
+   "cue": "S66",
+   "type": "Chapter card + 3D",
+   "visual": "Chapter card, then Vasa at the quay.",
+   "text": "4 · THE TEST"
+  },
+  {
+   "cue": "S67",
+   "type": "3D",
+   "visual": "Vasa at the quay; checklist overlay.",
+   "text": "STABILITY TEST … FAILED (red, on 'failed')",
+   "beat": true
+  },
+  {
+   "cue": "S69",
+   "type": "3D",
+   "visual": "Deck from above; an officer figure at the rail.",
+   "text": "ADMIRAL KLAS FLEMING / Date box: 1628"
+  },
+  {
+   "cue": "S70",
+   "type": "3D",
+   "visual": "Top-down deck: 30 small figures run from one side to the other.",
+   "text": "Data box: CREW RUNNING: 30"
+  },
+  {
+   "cue": "S71",
+   "type": "3D",
+   "visual": "From the bow: they run back; the hull rocks.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S72",
+   "type": "3D",
+   "visual": "Run counter 1, 2, 3; heel gauge climbs into red; STOP.",
+   "text": "RUN 1 · 2 · 3 / STOP"
+  },
+  {
+   "pause_after": "S72",
+   "seconds": 4,
+   "type": "3D (music only)",
+   "visual": "Slow motion: the deck still rolling, figures frozen mid-stride, heel gauge swinging. Creaking timber.",
+   "text": ""
+  },
+  {
+   "cue": "S73",
+   "type": "2D",
+   "visual": "Test report card.",
+   "text": "RESULT: UNSTABLE / TEST WORKED ✓"
+  },
+  {
+   "cue": "S75",
+   "type": "2D map",
+   "visual": "Baltic map: the king far away at the war; dotted line back to Stockholm.",
+   "text": "THE KING: AT WAR"
+  },
+  {
+   "cue": "S76",
+   "type": "2D",
+   "visual": "A sealed letter travels along the dotted line from the king to the shipyard.",
+   "text": "THE KING WANTS HIS SHIP",
+   "beat": true
+  },
+  {
+   "cue": "S77",
+   "type": "2D",
+   "visual": "A row of figures (admiral, builders), each with an empty speech bubble.",
+   "text": "NOBODY SAYS IT"
+  },
+  {
+   "cue": "S78",
+   "type": "2D",
+   "visual": "The test report slides into a drawer that closes.",
+   "text": ""
+  },
+  {
+   "cue": "S79",
+   "type": "2D",
+   "visual": "A red flag icon shrinks into a footnote at the bottom of a page.",
+   "text": "¹"
+  },
+  {
+   "chapter": "10 August 1628"
+  },
+  {
+   "cue": "S80",
+   "type": "Chapter card + 3D",
+   "visual": "Chapter card, then a wide calm harbor, sun, still water.",
+   "text": "5 · 10 AUGUST 1628 / Date box: 10 AUGUST 1628 · STOCKHOLM"
+  },
+  {
+   "cue": "S81",
+   "type": "3D",
+   "visual": "The shore lined with low-poly crowds and small flags; the camera drifts along them.",
+   "text": ""
+  },
+  {
+   "cue": "S82",
+   "type": "3D",
+   "visual": "Camera settles on a group in finer clothes at the front.",
+   "text": "FOREIGN DIPLOMATS",
+   "beat": true
+  },
+  {
+   "cue": "S83",
+   "type": "3D",
+   "visual": "On deck: crew, families.",
+   "text": "Data box: ON BOARD ≈ 150"
+  },
+  {
+   "cue": "S84",
+   "type": "3D",
+   "visual": "The lower gunports swing open; a cannon salute puffs smoke.",
+   "text": "LOWER GUNPORTS: OPEN"
+  },
+  {
+   "cue": "S85",
+   "type": "3D",
+   "visual": "Four sails unfurl.",
+   "text": "4 SAILS SET"
+  },
+  {
+   "cue": "S86",
+   "type": "3D + map inset",
+   "visual": "She gets under way; map inset starts drawing the route.",
+   "text": "Data box: DISTANCE 0 m",
+   "beat": true
+  },
+  {
+   "cue": "S87",
+   "type": "3D",
+   "visual": "Hero orbit in full color and gold.",
+   "text": "LIONS · EMPERORS · SEA MONSTERS"
+  },
+  {
+   "cue": "S89",
+   "type": "3D",
+   "visual": "Wind lines sweep across the water toward the hero shot.",
+   "text": "Data box: GUST 1"
+  },
+  {
+   "cue": "S90",
+   "type": "3D",
+   "visual": "She heels, then slowly rights; heel gauge in the data box.",
+   "text": "HEEL 0° → 10° → 0°",
+   "beat": true
+  },
+  {
+   "cue": "S91",
+   "type": "3D",
+   "visual": "Quick cut-in: the crowd on shore, relieved.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "pause_after": "S91",
+   "seconds": 4,
+   "type": "3D (music only)",
+   "visual": "Calm sailing; the route line on the inset keeps drawing. Music holds the tension.",
+   "text": "Data box: DISTANCE climbing"
+  },
+  {
+   "cue": "S92",
+   "type": "3D",
+   "visual": "A stronger wind sweep.",
+   "text": "Data box: GUST 2"
+  },
+  {
+   "cue": "S93",
+   "type": "3D",
+   "visual": "She heels further; heel gauge into the red.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S94",
+   "type": "3D",
+   "visual": "Close-up on a lower gunport: water pours in.",
+   "text": ""
+  },
+  {
+   "pause_after": "S94",
+   "seconds": 8,
+   "type": "3D (music only)",
+   "visual": "The sinking: cutaway of the gun deck flooding, the roll, the masts going under. Water and timber sounds.",
+   "text": ""
+  },
+  {
+   "cue": "S95",
+   "type": "3D cutaway",
+   "visual": "The cross-section diagram returns, flooding; the G/B arrows no longer bring her back.",
+   "text": "NO RIGHTING ARM"
+  },
+  {
+   "cue": "S96",
+   "type": "3D + map inset",
+   "visual": "Wide: she goes down in the harbor; the inset route ends in a red X.",
+   "text": "Data box: DISTANCE 1,300 m (0.8 mi)"
+  },
+  {
+   "cue": "S97",
+   "type": "2D",
+   "visual": "A clock face sweeps to twenty minutes.",
+   "text": "≈ 20 MIN"
+  },
+  {
+   "cue": "S98",
+   "type": "3D",
+   "visual": "Underwater: she settles upright on the seabed; cut to the surface with the mast tops showing.",
+   "text": "Data box: DEPTH 105 ft (32 m)"
+  },
+  {
+   "cue": "S99",
+   "type": "2D",
+   "visual": "The picture darkens; simple text, no figures.",
+   "text": "AT LEAST 30 DIED",
+   "beat": true
+  },
+  {
+   "pause_after": "S99",
+   "seconds": 5,
+   "type": "3D (music only)",
+   "visual": "The wreck in dark water, slow drift, silt settling.",
+   "text": ""
+  },
+  {
+   "chapter": "The inquiry"
+  },
+  {
+   "cue": "S100",
+   "type": "Chapter card",
+   "visual": "Chapter card.",
+   "text": "6 · THE INQUIRY"
+  },
+  {
+   "cue": "S101",
+   "type": "2D",
+   "visual": "Parchment record card.",
+   "text": "CAPTAIN SÖFRING HANSSON · ARRESTED",
+   "beat": true
+  },
+  {
+   "cue": "S102",
+   "type": "2D kinetic",
+   "visual": "Q&A checklist builds line by line on the words.",
+   "text": "CREW DRUNK? NO / GUNS TIED DOWN? YES / BALLAST LOADED? YES"
+  },
+  {
+   "cue": "S108",
+   "type": "2D",
+   "visual": "Org chart; an arrow climbs it.",
+   "text": "CAPTAIN → BUILDERS → ADMIRAL → KING"
+  },
+  {
+   "cue": "S110",
+   "type": "2D",
+   "visual": "Builders' box highlights.",
+   "text": "BUILT TO APPROVED DIMENSIONS ✓"
+  },
+  {
+   "cue": "S111",
+   "type": "2D",
+   "visual": "Admiral's box highlights.",
+   "text": "TEST IGNORED"
+  },
+  {
+   "cue": "S112",
+   "type": "2D",
+   "visual": "The king's box: a crown icon.",
+   "text": "PUT THE KING ON TRIAL? ✗"
+  },
+  {
+   "cue": "S113",
+   "type": "2D",
+   "visual": "Red stamp across the whole chart.",
+   "text": "NOBODY PUNISHED"
+  },
+  {
+   "cue": "S115",
+   "type": "2D",
+   "visual": "Modern post-mortem template, filled in.",
+   "text": "ROOT CAUSE: EVERYONE · BLAMED: NOBODY"
+  },
+  {
+   "chapter": "The ship that came back"
+  },
+  {
+   "cue": "S116",
+   "type": "Chapter card + 3D",
+   "visual": "Chapter card, then the wreck on the seabed.",
+   "text": "7 · THE SHIP THAT CAME BACK"
+  },
+  {
+   "cue": "S118",
+   "type": "3D",
+   "visual": "Bronze cannons on the wreck glint.",
+   "text": "Date box: 1660s / BRONZE = A FORTUNE"
+  },
+  {
+   "cue": "S119",
+   "type": "3D cutaway",
+   "visual": "A diving bell lowers on a rope into dark water.",
+   "text": ""
+  },
+  {
+   "cue": "S121",
+   "type": "3D cutaway",
+   "visual": "Cutaway: a diver standing inside the bell, air pocket above his head.",
+   "text": "TRAPPED AIR / Data box: DEPTH 105 ft (32 m)"
+  },
+  {
+   "cue": "S122",
+   "type": "3D",
+   "visual": "Dark, cold water; hooks and tongs work a gun loose; it rises on a line.",
+   "text": "WATER ≈ 39 °F (4 °C)"
+  },
+  {
+   "cue": "S123",
+   "type": "2D kinetic",
+   "visual": "Counter ticks up.",
+   "text": "GUNS RECOVERED: 50+"
+  },
+  {
+   "cue": "S124",
+   "type": "2D kinetic",
+   "visual": "Three items crossed out on their words.",
+   "text": "LIGHTS ✗ · AIR SUPPLY ✗ · DRY SUIT ✗"
+  },
+  {
+   "cue": "S127",
+   "type": "3D",
+   "visual": "Hero shot of the diving bell.",
+   "text": "BEST ENGINEERING IN THE STORY"
+  },
+  {
+   "cue": "S128",
+   "type": "3D",
+   "visual": "Time-lapse: silt builds on the wreck; year counter runs.",
+   "text": "Data box: 1665 → 1956"
+  },
+  {
+   "cue": "S129",
+   "type": "3D",
+   "visual": "From a boat, a core sampler drops on a line and strikes black oak.",
+   "text": "ANDERS FRANZÉN / Date box: 1956"
+  },
+  {
+   "cue": "S130",
+   "type": "2D map",
+   "visual": "Baltic map shaded by salt level; low in the Baltic.",
+   "text": "LOW SALT"
+  },
+  {
+   "cue": "S131",
+   "type": "2D",
+   "visual": "A shipworm icon, crossed out.",
+   "text": "SHIPWORM: CAN'T SURVIVE HERE"
+  },
+  {
+   "cue": "S132",
+   "type": "3D",
+   "visual": "The wreck, nearly whole, lit softly.",
+   "text": "ALMOST INTACT"
+  },
+  {
+   "cue": "S133",
+   "type": "3D",
+   "visual": "Cables and pontoons lift her from the seabed.",
+   "text": "Date box: 24 APRIL 1961"
+  },
+  {
+   "cue": "S134",
+   "type": "3D",
+   "visual": "She rises through green water toward the light.",
+   "text": "332 YEARS UNDERWATER"
+  },
+  {
+   "pause_after": "S134",
+   "seconds": 5,
+   "type": "3D (music only)",
+   "visual": "Vasa breaks the surface, water streaming off her sides. Music swells.",
+   "text": ""
+  },
+  {
+   "cue": "S135",
+   "type": "3D",
+   "visual": "Museum hall silhouette with the ship inside, warm light.",
+   "text": "VASA MUSEUM · STOCKHOLM / MOSTLY ORIGINAL WOOD"
+  },
+  {
+   "cue": "S137",
+   "type": "2D",
+   "visual": "Two cards linked by an arrow.",
+   "text": "BIGGEST FAILURE → MOST-VISITED MUSEUM"
+  },
+  {
+   "cue": "S138",
+   "type": "2D",
+   "visual": "A checkmark lands.",
+   "text": "RECOVERY PLAN ✓"
+  },
+  {
+   "chapter": "The Vasa syndrome"
+  },
+  {
+   "cue": "S139",
+   "type": "Chapter card",
+   "visual": "Chapter card.",
+   "text": "8 · THE VASA SYNDROME"
+  },
+  {
+   "cue": "S140",
+   "type": "2D kinetic",
+   "visual": "Checklist builds on its words.",
+   "text": "CHANGING GOALS · KEY PERSON LOST · NO MARGIN · FAILED TEST IGNORED"
+  },
+  {
+   "cue": "S141",
+   "type": "3D",
+   "visual": "Calm, wide shot of Vasa in the museum.",
+   "text": ""
+  },
+  {
+   "cue": "S143",
+   "type": "3D",
+   "visual": "Callback: the 30 figures running across the deck; the heel gauge swings.",
+   "text": ""
+  },
+  {
+   "cue": "S144",
+   "type": "3D",
+   "visual": "A crown silhouette at the quay, watching. Fade.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S145",
+   "type": "End card",
+   "visual": "End card over the ship.",
+   "text": "VASA · 1628"
+  }
+ ]
+}
