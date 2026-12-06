@@ -14,11 +14,9 @@ July, 1983. A brand-new Boeing 767 is cruising at forty-one thousand feet over C
 
 Then the left engine stops. Then the right one. The jet has run out of fuel. And nobody on board knows how that's even possible.
 
-## 2. Who I am, and what we're doing (0:14 – 0:40)
+## 2. What we're doing (0:14 – 0:30)
 
-I'm an engineer. Last time on this channel, it was a Swedish warship built with two different rulers. This time, it's a jet airliner fueled with two different units.
-
-When I read about Air Canada Flight 143, I didn't see a miracle story. Well, I did. But first, I saw a project post-mortem. Let's do one. A broken gauge, a calculator, and one number that should never have been on the page.
+This is Air Canada Flight 143. It's usually told as a miracle story, and it is one. But I'm an engineer, and to me it's also a project post-mortem. So let's do one. A broken gauge, a calculator, and one number that should never have been on the page.
 
 ## 3. A new jet in a country changing its units (0:40 – 1:45)
 
@@ -28,7 +26,7 @@ Air Canada's brand-new Boeing 767s were its first metric aircraft. Their fuel wa
 
 The 767 was new in another way, too. It was built for a two-person cockpit. On older jets, a third crew member, the flight engineer, owned the fuel figures. On the 767, the computer did that job. And when the computer couldn't, it wasn't entirely clear whose job it was.
 
-So we have a new aircraft, a new unit, and a responsibility that just quietly fell between two chairs. If you've ever done a reorganization, you know exactly where this is going.
+So we have a new aircraft, a new unit, and a responsibility that just quietly fell between two chairs.
 
 ## 4. The gauges go blank (1:45 – 3:00)
 
@@ -44,7 +42,7 @@ Then came the handover chain. In Edmonton, a technician found a workaround: swit
 
 Captain Bob Pearson arrives for the next flight and sees blank gauges. Earlier, he'd talked to the previous captain about a fuel gauge problem, and he walked away believing the jet had flown in like that. So, he reasoned, it was fine.
 
-Two professionals had one conversation and left with two different understandings. Nobody lied. Nobody checked. That's how most of my worst projects started.
+Two professionals had one conversation and left with two different understandings. Nobody lied. Nobody checked.
 
 ## 5. The math (3:00 – 4:35)
 
@@ -66,7 +64,7 @@ Here's what was really on board: about ten thousand kilograms. Less than half of
 
 The jet thought it had twenty-two thousand three hundred kilograms of fuel. It actually had twenty-two thousand three hundred pounds.
 
-There's a reason engineers are told to write the units on every line. It isn't because we're fussy. It's because of days like this.
+This is why every math teacher in the world tells you to write the units on every line. It isn't fussiness. It's days like this.
 
 ## 6. Forty-one thousand feet (4:35 – 5:35)
 

@@ -10,11 +10,13 @@ How this channel's videos are made, written after the first one, **"Sweden Spent
 - **Narrator persona:** first person, a 38-year-old engineer with practical engineering, business and management experience. Calm, dry humor, never preachy. Talks to people who have sat in the meeting that caused the disaster.
 - **Structure that worked (Vasa):**
   1. **Hook (~12 s):** date, place, the shock, in three or four short sentences.
-  2. **Who I am (~25 s):** "I'm an engineer… I didn't see a history lesson. I saw a project post-mortem."
+  2. **Framing (~15 s):** one line, e.g. "I'm an engineer, and to me it's a project post-mortem. So let's do one." Keep it short (owner's note, video 2).
   3. **Six to eight chapters:** context and the client, the people, the physics, the warning sign that was ignored, the disaster, the inquiry and blame, the aftermath or comeback.
   4. **"The [X] syndrome" chapter:** the lessons as a numbered diagnosis, then a callback to the key image.
   5. **End card:** name and year, "Thanks for watching."
 - **Music-only pauses:** five or six pauses of 3–8 s at the big moments (title card, the failed test, the disaster, the aftermath). They add about 30 s and let the visuals breathe.
+- **Every video stands alone (owner's note, video 2):** never refer to earlier videos or draw connections to them; assume the viewer has never seen the channel before.
+- **Narrator's own experience: sparingly.** One mention in the framing, and at most one or two short personal asides in the whole script. Prefer general lines ("every math teacher tells you…") over "I have been that guy".
 - **Language:** **American English** everywhere: script, narration, captions, labels, description (math, center, meter, color, harbor).
 - **Captions:** on, burned in, bottom-center. Labels and data boxes stay in the top two-thirds of the frame.
 
