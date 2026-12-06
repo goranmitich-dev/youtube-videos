@@ -600,9 +600,9 @@ export const Shot73: React.FC = () => {
 
 /* ---------- Underwater (shots 74–75) ---------- */
 
-const SEABED = -7.2;
-const WRECK_Y = SEABED + 1.2;
-const UNDERWATER_SKY = "linear-gradient(180deg, #1e5566 0%, #0f3240 45%, #07161d 100%)";
+export const SEABED = -7.2;
+export const WRECK_Y = SEABED + 1.2;
+export const UNDERWATER_SKY = "linear-gradient(180deg, #1e5566 0%, #0f3240 45%, #07161d 100%)";
 
 const Underwater: React.FC<{ cam: CameraSpec; shipY: number; tilt: number; t: number; dark?: number }> = ({ cam, shipY, tilt, t, dark = 0 }) => {
   const toon = toonGradient();
@@ -631,7 +631,7 @@ const Underwater: React.FC<{ cam: CameraSpec; shipY: number; tilt: number; t: nu
 };
 
 /** Drifting silt specks (2D overlay, deterministic). */
-const Silt: React.FC<{ f: number; amount?: number }> = ({ f, amount = 1 }) => (
+export const Silt: React.FC<{ f: number; amount?: number }> = ({ f, amount = 1 }) => (
   <svg width={1920} height={1080} style={{ position: "absolute" }}>
     {Array.from({ length: 90 }, (_, i) => {
       const x = (rand(i) * 1920 + f * (0.3 + rand(i + 1) * 0.5)) % 1920;
