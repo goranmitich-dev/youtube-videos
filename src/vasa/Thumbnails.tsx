@@ -15,7 +15,7 @@ const STORM_SKY = "linear-gradient(180deg, #1b2433 0%, #3a4656 45%, #6c6f6a 75%,
 const BRIGHT_SKY = "linear-gradient(180deg, #4f86c6 0%, #8fb7d9 40%, #f0d9a6 70%, #f3cf8e 100%)";
 
 /** Big thumbnail text: heavy serif caps, white with a thick dark outline; words in `red` are red. */
-const BigText: React.FC<{
+export const BigText: React.FC<{
   lines: string[];
   red?: string[];
   /** Line indices to underline with a red bar (white text stays white: easier to read than red text). */
@@ -125,7 +125,7 @@ const Spray: React.FC<{ cam: CameraSpec; heel: number; sink: number; strength?: 
   );
 };
 
-const ParchmentTag: React.FC<{ text: string; style?: React.CSSProperties }> = ({ text, style }) => (
+export const ParchmentTag: React.FC<{ text: string; style?: React.CSSProperties }> = ({ text, style }) => (
   <div
     style={{
       position: "absolute",
@@ -145,7 +145,7 @@ const ParchmentTag: React.FC<{ text: string; style?: React.CSSProperties }> = ({
   </div>
 );
 
-const Vignette: React.FC<{ strength?: number }> = ({ strength = 0.55 }) => (
+export const Vignette: React.FC<{ strength?: number }> = ({ strength = 0.55 }) => (
   <AbsoluteFill style={{ background: `radial-gradient(ellipse at center, rgba(0,0,0,0) 50%, rgba(0,0,0,${strength}) 100%)` }} />
 );
 
@@ -266,7 +266,7 @@ export const ThumbFatalMistake: React.FC = () => {
 
 /* ---------- Realistic versions: generated photo backgrounds, same text treatment ---------- */
 
-const Photo: React.FC<{ src: string; style?: React.CSSProperties }> = ({ src, style }) => (
+export const Photo: React.FC<{ src: string; style?: React.CSSProperties }> = ({ src, style }) => (
   <Img src={staticFile(src)} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", ...style }} />
 );
 
