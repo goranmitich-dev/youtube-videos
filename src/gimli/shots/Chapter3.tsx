@@ -79,7 +79,7 @@ const PlaceTag: React.FC<{ text: string }> = ({ text }) => <DateBox text={text} 
 
 /* ------------------------------------------------------------------ shot 22: at the gate */
 
-const Apron: React.FC = () => {
+export const Apron: React.FC = () => {
   const toon = toonGradient();
   return (
     <group>
