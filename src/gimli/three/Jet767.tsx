@@ -134,12 +134,61 @@ const FIN: [number, number][] = [
   [-24.4, 0],
 ];
 
+/** Point on the fuselage skin at station x and angle phi (0 = top, +90° = right side), with its normal. */
+const skinPoint = (x: number, phi: number) => {
+  const r = radiusAt(x);
+  const dr = (radiusAt(x + 0.05) - radiusAt(x - 0.05)) / 0.1;
+  const p = new THREE.Vector3(x, centerYAt(x) + Math.cos(phi) * r * 1.04, Math.sin(phi) * r);
+  const n = new THREE.Vector3(-dr, Math.cos(phi), Math.sin(phi)).normalize();
+  return { p, n };
+};
+
+/** Windshield: two front panes and two side panes each side, set on the nose skin. */
+const CockpitWindows: React.FC = () => {
+  const glass = useToon("#22344d");
+  const frame = useToon("#111820");
+  const panes = useMemo(() => {
+    const deg = Math.PI / 180;
+    const list: { x: number; phi: number; w: number; h: number }[] = [];
+    for (const side of [-1, 1]) {
+      list.push({ x: 22.75, phi: side * 22 * deg, w: 0.78, h: 0.62 });
+      list.push({ x: 22.3, phi: side * 52 * deg, w: 0.9, h: 0.6 });
+      list.push({ x: 21.55, phi: side * 70 * deg, w: 0.7, h: 0.5 });
+    }
+    return list.map((q) => {
+      const { p, n } = skinPoint(q.x, q.phi);
+      // Pane width runs around the nose; height runs fore-aft along the skin.
+      const around = new THREE.Vector3(0, -Math.sin(q.phi), Math.cos(q.phi));
+      const up = new THREE.Vector3().crossVectors(n, around).normalize();
+      const across = new THREE.Vector3().crossVectors(up, n).normalize();
+      const m = new THREE.Matrix4().makeBasis(across, up, n);
+      const quat = new THREE.Quaternion().setFromRotationMatrix(m);
+      return { pos: p.add(n.clone().multiplyScalar(0.02)), quat, w: q.w, h: q.h };
+    });
+  }, []);
+  return (
+    <group>
+      {panes.map((q, i) => (
+        <group key={i} position={q.pos} quaternion={q.quat}>
+          <mesh material={frame}>
+            <boxGeometry args={[q.w + 0.12, q.h + 0.12, 0.05]} />
+          </mesh>
+          <mesh position={[0, 0, 0.03]} material={glass}>
+            <boxGeometry args={[q.w, q.h, 0.05]} />
+          </mesh>
+        </group>
+      ))}
+    </group>
+  );
+};
+
 /** Turbofan engine on a pylon; the fan turns at `fanAngle`. */
 const Engine: React.FC<{ z: number; fanAngle: number; outline: boolean }> = ({ z, fanAngle, outline }) => {
   const body = useToon(colors.engine);
   const dark = useToon("#2a2f36");
   const metal = useToon(colors.metal);
   const blades = useMemo(() => Array.from({ length: 12 }, (_, i) => (i / 12) * Math.PI * 2), []);
+  const markMat = useMemo(() => new THREE.MeshBasicMaterial({ color: "#ffffff" }), []);
   const x0 = 1.2; // nacelle center
   return (
     <group position={[x0, -2.9, z]}>
@@ -167,7 +216,11 @@ const Engine: React.FC<{ z: number; fanAngle: number; outline: boolean }> = ({ z
           <circleGeometry args={[1.25, 24]} />
         </mesh>
         <mesh position={[0.25, 0, 0]} rotation={[0, 0, -Math.PI / 2]} material={metal}>
-          <coneGeometry args={[0.35, 0.7, 16]} />
+          <coneGeometry args={[0.42, 0.7, 16]} />
+        </mesh>
+        {/* White spinner mark: makes the rotation (and the stop) easy to see */}
+        <mesh position={[0.33, 0.2, 0]} rotation={[0, 0, -0.55]} material={markMat}>
+          <boxGeometry args={[0.05, 0.42, 0.1]} />
         </mesh>
         {blades.map((a) => (
           <mesh key={a} position={[0.05, Math.cos(a) * 0.72, Math.sin(a) * 0.72]} rotation={[a, 0, 0]} material={metal}>
@@ -266,7 +319,6 @@ export const Jet767: React.FC<JetProps> = ({
     () => new THREE.MeshBasicMaterial({ color: new THREE.Color(colors.window).lerp(new THREE.Color("#ffd58a"), lit) }),
     [lit],
   );
-  const cockpit = useToon("#151b24");
   const windows = useMemo(() => {
     const out: [number, number][] = [];
     for (let x = -15.5; x <= 14.5; x += 0.95) {
@@ -285,15 +337,7 @@ export const Jet767: React.FC<JetProps> = ({
           <boxGeometry args={[0.32, 0.42, 0.06]} />
         </mesh>
       ))}
-      {/* Cockpit windows: a dark band around the nose */}
-      {[-1, 1].map((side) => (
-        <mesh key={side} position={[21.15, 0.95, side * 1.38]} rotation={[0, side * 0.55, 0]} material={cockpit}>
-          <boxGeometry args={[1.5, 0.55, 0.08]} />
-        </mesh>
-      ))}
-      <mesh position={[21.6, 0.98, 0]} rotation={[0, 0, -0.5]} material={cockpit}>
-        <boxGeometry args={[0.08, 0.62, 1.7]} />
-      </mesh>
+      <CockpitWindows />
       {/* Wings (low, with dihedral) */}
       <Surface pts={WING} t={0.5} color={white} outline={outline} plane="xz" position={[0, -1.6, 0]} rotation={[-0.1, 0, 0]} />
       <Surface pts={WING} t={0.5} color={white} outline={outline} plane="xz" position={[0, -1.6, 0]} rotation={[Math.PI + 0.1, 0, 0]} />
@@ -320,7 +364,7 @@ export const Jet767: React.FC<JetProps> = ({
 };
 
 /** Fan angle for an engine that runs at full speed and spools down from `stopFrame` over `spool` frames. */
-export const fanAngleAt = (frame: number, stopFrame = Infinity, spool = 60, rpm = 0.9) => {
+export const fanAngleAt = (frame: number, stopFrame = Infinity, spool = 30, rpm = 0.22) => {
   if (frame <= stopFrame) return frame * rpm;
   const s = Math.min(frame - stopFrame, spool);
   // Speed decays linearly to zero: angle = integral of speed.

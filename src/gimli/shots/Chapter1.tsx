@@ -24,8 +24,8 @@ export const local = (n: number, cue: string) => cueFrame(cue) - shotByNumber(n)
 const useAbs = (n: number) => useCurrentFrame() + shotByNumber(n).from;
 
 /** Absolute frames at which each engine stops (shot 3). */
-const LEFT_STOP = () => cueFrame("S3:stops") + 4;
-const RIGHT_STOP = () => cueFrame("S4:right") + 10;
+const LEFT_STOP = () => cueFrame("S3:left");
+const RIGHT_STOP = () => cueFrame("S4") + 4;
 
 /** Engine exhaust points for contrails (world, jet at origin). */
 const EXHAUST_L: V3 = [-2.4, -2.9, -7.9];
@@ -64,7 +64,7 @@ const CruiseScene: React.FC<{
   >
     {clouds ? <CloudLayer frame={abs} /> : null}
     <group position={jetPos} rotation={jetRot}>
-      <Jet767 fanLeft={fanAngleAt(abs, leftStop, 75)} fanRight={fanAngleAt(abs, rightStop, 75)} />
+      <Jet767 fanLeft={fanAngleAt(abs, leftStop)} fanRight={fanAngleAt(abs, rightStop)} />
       {contrails ? (
         <>
           <Contrail from={EXHAUST_L} frame={abs} stopFrame={leftStop} />
@@ -458,11 +458,16 @@ export const Shot8: React.FC = () => {
 /** Icons for shot 9. */
 const GaugeIcon: React.FC = () => (
   <svg width={240} height={240} viewBox="-60 -60 120 120">
-    <circle r={52} fill="#111418" stroke={colors.ink} strokeWidth={5} />
-    <circle r={40} fill="#0b0d10" />
-    <text y={10} textAnchor="middle" fill="#555c66" fontFamily={fonts.mono} fontSize={26} fontWeight={600}>
+    <circle r={52} fill="#9aa1a8" stroke={colors.ink} strokeWidth={5} />
+    <circle r={42} fill={colors.white} stroke={colors.ink} strokeWidth={2} />
+    {Array.from({ length: 7 }, (_, i) => {
+      const r = ((-120 + i * 40) * Math.PI) / 180;
+      return <line key={i} x1={Math.sin(r) * 30} y1={-Math.cos(r) * 30} x2={Math.sin(r) * 38} y2={-Math.cos(r) * 38} stroke={colors.ink} strokeWidth={3} />;
+    })}
+    <text y={14} textAnchor="middle" fill={colors.ink} fontFamily={fonts.mono} fontSize={22} fontWeight={600}>
       - - -
     </text>
+    <path d="M -30 -26 L -8 -6 L -16 4 L 10 22 L 30 30" fill="none" stroke={colors.redBright} strokeWidth={4} strokeLinejoin="round" />
   </svg>
 );
 const CalculatorIcon: React.FC = () => (
