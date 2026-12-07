@@ -7,3 +7,4 @@ dist
 out
 .venv-whisperx/
 studio-screenshot.png
+public/*/voiceover.wav
