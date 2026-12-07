@@ -18,9 +18,11 @@ Twelve minutes later, half of America is in the dark.
 
 ## 2. The scenario (0:18 – 0:35)
 
-This night hasn't happened. But every piece of it has, somewhere, at some point. I'm an engineer, and we have a name for this kind of thinking: a pre-mortem. You imagine the disaster has already happened, and you work backward to find out how.
+This night hasn't happened. Not yet. But every single thing that goes wrong in it already has. A frozen sensor here. A tripped power line there. A blackout nobody saw coming.
 
-So let's take the coldest night of the year and break the grid. Carefully.
+So what if they all happened on the same night? What would actually fail first? How long would the lights stay off? And what would it be like to live through it?
+
+Let's find out. Hour by hour.
 
 ## 3. Six p.m.: the balancing act (0:35 – 1:40)
 
@@ -106,7 +108,7 @@ In the summer, this takes a day or two. In a deep freeze, with frozen plants, sh
 
 ## 9. The cold syndrome (7:25 – 8:35)
 
-So, the post-mortem on a night that hasn't happened. Three causes.
+So why would a night like this ever happen? It comes down to three things.
 
 One. Planning for the average day. Insulating a sensing line costs almost nothing. Insulating every line at every plant, for a storm that comes once a decade, looks like a cost you can cut. Until the night it isn't.
 
