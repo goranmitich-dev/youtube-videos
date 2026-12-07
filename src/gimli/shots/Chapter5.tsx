@@ -560,46 +560,53 @@ export const Shot64: React.FC = () => {
 
 const TABS = ["ENG FIRE", "ENG FAIL", "FUEL", "HYD", "ELEC", "PRESS"];
 
-/** Checklist binder: colored tabs down the side; `missing` shows the gap where no tab is. */
-const Binder: React.FC<{ missing: number; flip?: number; page?: string }> = ({ missing, flip = 0, page }) => (
+/** One checklist page with a title and ruled lines. */
+const Sheet: React.FC<{ title: string; style?: React.CSSProperties }> = ({ title, style }) => (
+  <div
+    style={{
+      position: "absolute",
+      left: 40,
+      top: 30,
+      width: 640,
+      height: 560,
+      background: "#f4efe2",
+      border: `3px solid ${colors.ink}`,
+      fontFamily: fonts.mono,
+      color: colors.ink,
+      padding: "34px 40px",
+      boxSizing: "border-box",
+      overflow: "hidden",
+      ...style,
+    }}
+  >
+    <div style={{ fontFamily: fonts.serif, fontWeight: 700, fontSize: 50, letterSpacing: 4, whiteSpace: "nowrap" }}>{title}</div>
+    {Array.from({ length: 7 }, (_, i) => (
+      <div key={i} style={{ height: 14, width: `${88 - (i % 3) * 14}%`, background: "rgba(26,26,26,0.16)", marginTop: 26 }} />
+    ))}
+  </div>
+);
+
+/**
+ * Checklist binder: colored tabs down the side; `missing` shows the gap where no tab is.
+ * While `flip` runs 0..1, the page `turning` folds flat toward the spine, revealing `page`.
+ */
+const Binder: React.FC<{ missing: number; flip?: number; page?: string; turning?: string }> = ({ missing, flip = 0, page, turning }) => (
   <div style={{ position: "relative", width: 760, height: 620, filter: "drop-shadow(14px 16px 0 rgba(0,0,0,0.45))" }}>
     <div style={{ position: "absolute", inset: 0, background: "#7a1f24", border: `4px solid ${colors.ink}`, borderRadius: 10 }} />
-    <div
-      style={{
-        position: "absolute",
-        left: 40,
-        top: 30,
-        width: 640,
-        height: 560,
-        background: "#f4efe2",
-        border: `3px solid ${colors.ink}`,
-        fontFamily: fonts.mono,
-        color: colors.ink,
-        padding: "34px 40px",
-        boxSizing: "border-box",
-      }}
-    >
-      <div style={{ fontFamily: fonts.serif, fontWeight: 700, fontSize: 50, letterSpacing: 4 }}>{page ?? "EMERGENCY CHECKLISTS"}</div>
-      {Array.from({ length: 7 }, (_, i) => (
-        <div key={i} style={{ height: 14, width: `${88 - (i % 3) * 14}%`, background: "rgba(26,26,26,0.16)", marginTop: 26 }} />
-      ))}
-    </div>
-    {/* turning page */}
-    {flip > 0 ? (
-      <div
-        style={{
-          position: "absolute",
-          left: 40,
-          top: 30,
-          width: 640,
-          height: 560,
-          background: "#ece5d2",
-          border: `3px solid ${colors.ink}`,
-          transformOrigin: "left center",
-          transform: `perspective(1600px) rotateY(${-flip * 180}deg)`,
-          backfaceVisibility: "hidden",
-        }}
-      />
+    <Sheet title={page ?? "EMERGENCY CHECKLISTS"} />
+    {turning && flip > 0 ? (
+      <>
+        {/* shadow cast by the turning page */}
+        <div style={{ position: "absolute", left: 40, top: 30, width: 640 * (1 - flip) + 30, height: 560, background: `linear-gradient(90deg, rgba(0,0,0,${0.25 * (1 - flip)}) 0%, rgba(0,0,0,0) 100%)` }} />
+        <Sheet
+          title={turning}
+          style={{
+            transformOrigin: "left center",
+            transform: `scaleX(${1 - flip})`,
+            filter: `brightness(${1 - 0.25 * flip})`,
+          }}
+        />
+      </>
     ) : null}
     {TABS.map((t, i) => (
       <div
@@ -982,19 +989,20 @@ export const Shot70: React.FC = () => {
 export const Shot71: React.FC = () => {
   const f = useCurrentFrame();
   const { durationInFrames: d } = shotByNumber(71);
-  const flips = 4;
-  const per = 8;
+  // Pages turn one after another; the last one reveals the empty page.
+  const pages = ["ENGINE FIRE", "ENGINE FAILURE", "FUEL", "ELECTRICAL", "ALL ENGINES OUT?"];
+  const flips = pages.length - 1;
+  const per = 7;
   const k = Math.min(flips, Math.floor(f / per));
-  const flip = f < flips * per ? (f % per) / per : 0;
-  const pages = ["ENGINE FIRE", "ENGINE FAILURE", "FUEL", "ELECTRICAL", "ALL ENGINES OUT"];
-  const blank = f >= flips * per;
+  const flip = k < flips ? Easing.inOut(Easing.quad)((f % per) / per) : 0;
+  const blank = k >= flips;
   const stamp = interpolate(f, [flips * per + 2, flips * per + 10], [0, 1], { ...clamp, easing: Easing.out(Easing.back(2)) });
   const z = lerp(f, 0, d, 1, 1.05, Easing.linear);
   return (
     <GridBackground>
       <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingRight: 150, paddingBottom: 60 }}>
         <div style={{ position: "relative", scale: String(z) }}>
-          <Binder missing={0} flip={flip} page={blank ? "ALL ENGINES OUT?" : pages[k]} />
+          <Binder missing={0} flip={flip} turning={blank ? undefined : pages[k]} page={pages[Math.min(flips, k + 1)]} />
           {blank ? (
             <div
               style={{
