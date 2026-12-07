@@ -1,0 +1,1581 @@
+{
+ "title": "What If America's Power Grid Failed During the Coldest Night of the Year?",
+ "notes": "cue = sentence number (S#) from the voiceover, optionally with a word. Scenario video: a SCENARIO tag sits top-right throughout; THIS HAPPENED tags mark real events. Clock and temperature box top-left during the night. Labels stay in the top two-thirds; captions bottom-center. American English.",
+ "end_tail_seconds": 0,
+ "shots": [
+  {
+   "chapter": "The coldest night"
+  },
+  {
+   "cue": "S1",
+   "type": "3D",
+   "visual": "Fade up from black: a snowy suburban street at night, every window dark except a few; snow drifting; slow push-in.",
+   "text": "Clock box: 3:00 AM · −25°F · SCENARIO tag top-right"
+  },
+  {
+   "cue": "S2",
+   "type": "2D",
+   "visual": "US map, cold blue air pouring south; Chicago pin flashes.",
+   "text": "CHICAGO −25°F"
+  },
+  {
+   "cue": "S3",
+   "type": "2D",
+   "visual": "Second pin: Atlanta.",
+   "text": "ATLANTA 4°F",
+   "beat": true
+  },
+  {
+   "cue": "S4",
+   "type": "3D",
+   "visual": "Control room: a wall display with a big green 60.00 Hz readout; slow push-in as the digits start to tick down and turn amber.",
+   "text": "60.00 → 59.97 Hz"
+  },
+  {
+   "cue": "S5",
+   "type": "2D",
+   "visual": "Night satellite-style map of the US: the eastern half goes dark in a wave, west and Texas stay lit.",
+   "text": "12 MINUTES LATER"
+  },
+  {
+   "cue": "S6",
+   "type": "2D kinetic",
+   "visual": "Black screen, typewriter text.",
+   "text": "THIS NIGHT HASN'T HAPPENED."
+  },
+  {
+   "cue": "S7",
+   "type": "2D kinetic",
+   "visual": "Second line types in.",
+   "text": "NOT YET.",
+   "beat": true
+  },
+  {
+   "cue": "S8",
+   "type": "2D",
+   "visual": "Grid of real-event tags flips in, one per word: TEXAS 2021, CAROLINAS 2022, TENNESSEE 2022, NORTHEAST 2003.",
+   "text": "EVERY PIECE HAS HAPPENED"
+  },
+  {
+   "cue": "S9",
+   "type": "2D",
+   "visual": "Icon card: frozen sensor with ice crystals.",
+   "text": "FROZEN SENSOR · TEXAS, 2021"
+  },
+  {
+   "cue": "S10",
+   "type": "2D",
+   "visual": "Icon card: a power line touching a tree, spark.",
+   "text": "TRIPPED LINE · OHIO, 2003",
+   "beat": true
+  },
+  {
+   "cue": "S11",
+   "type": "2D",
+   "visual": "Icon card: a city skyline switching off.",
+   "text": "ROLLING BLACKOUTS · TENNESSEE, 2022",
+   "beat": true
+  },
+  {
+   "cue": "S12",
+   "type": "2D",
+   "visual": "The three cards slide together and stack onto a single calendar night.",
+   "text": "SAME NIGHT?"
+  },
+  {
+   "cue": "S13",
+   "type": "2D kinetic",
+   "visual": "Question cards appear on their words over a dark street.",
+   "text": "WHAT FAILS FIRST?"
+  },
+  {
+   "cue": "S14",
+   "type": "2D kinetic",
+   "visual": "Second card.",
+   "text": "HOW LONG IN THE DARK?",
+   "beat": true
+  },
+  {
+   "cue": "S15",
+   "type": "2D kinetic",
+   "visual": "Third card.",
+   "text": "WHAT IS IT LIKE?",
+   "beat": true
+  },
+  {
+   "cue": "S16",
+   "type": "3D",
+   "visual": "Clock face on a kitchen wall spins forward from 3 a.m. back to 6 p.m.; lights come on.",
+   "text": ""
+  },
+  {
+   "pause_after": "S17",
+   "seconds": 4,
+   "type": "Title card",
+   "visual": "Title over the snowy street at dusk, warm windows, snow falling. Music sting.",
+   "text": "WHAT IF AMERICA'S POWER GRID FAILED / ON THE COLDEST NIGHT OF THE YEAR?"
+  },
+  {
+   "chapter": "6 p.m.: The balancing act"
+  },
+  {
+   "cue": "S18",
+   "type": "3D",
+   "visual": "Dusk street, cars pulling into driveways, porch lights on.",
+   "text": "Clock box: 6:00 PM · 8°F"
+  },
+  {
+   "cue": "S19",
+   "type": "2D",
+   "visual": "Weather map: arctic air mass (blue) sliding south over three days, day labels ticking.",
+   "text": "DAY 1 · DAY 2 · DAY 3",
+   "beat": true
+  },
+  {
+   "cue": "S20",
+   "type": "3D",
+   "visual": "Inside a kitchen: a hand turns up the thermostat; a pot on the stove.",
+   "text": ""
+  },
+  {
+   "cue": "S21",
+   "type": "2D",
+   "visual": "Navy grid card: a power plant on the left, a house on the right, a line between them.",
+   "text": ""
+  },
+  {
+   "cue": "S22",
+   "type": "2D",
+   "visual": "A tiny battery icon next to the grid, with a big red X.",
+   "text": "ALMOST NO STORAGE"
+  },
+  {
+   "cue": "S23",
+   "type": "2D",
+   "visual": "Balance scale: SUPPLY (power plants) vs DEMAND (homes); weights added on both sides to stay level.",
+   "text": "SUPPLY = DEMAND"
+  },
+  {
+   "cue": "S24",
+   "type": "2D kinetic",
+   "visual": "Word NOT ROUGHLY crossed out.",
+   "text": "NOT ROUGHLY",
+   "beat": true
+  },
+  {
+   "cue": "S25",
+   "type": "2D kinetic",
+   "visual": "EXACTLY stamps down.",
+   "text": "EXACTLY",
+   "beat": true
+  },
+  {
+   "cue": "S26",
+   "type": "3D",
+   "visual": "Control room: operator looks up at the frequency display.",
+   "text": ""
+  },
+  {
+   "cue": "S27",
+   "type": "2D",
+   "visual": "Sine wave oscillating; counter shows 60 cycles in one second.",
+   "text": "60 Hz = 60 CYCLES PER SECOND"
+  },
+  {
+   "cue": "S28",
+   "type": "2D",
+   "visual": "Scale tips toward supply; the readout creeps to 60.02 in green.",
+   "text": "MORE SUPPLY → ABOVE 60"
+  },
+  {
+   "cue": "S29",
+   "type": "2D",
+   "visual": "Scale tips toward demand; the readout sags to 59.97, amber.",
+   "text": "MORE DEMAND → BELOW 60",
+   "beat": true
+  },
+  {
+   "cue": "S30",
+   "type": "2D",
+   "visual": "US map outline, blank.",
+   "text": ""
+  },
+  {
+   "cue": "S31",
+   "type": "2D",
+   "visual": "The three interconnections fill in on their words: WEST, TEXAS, EASTERN.",
+   "text": "WESTERN · TEXAS · EASTERN"
+  },
+  {
+   "cue": "S32",
+   "type": "2D",
+   "visual": "Eastern grid glows; people icons fill two-thirds of a bar.",
+   "text": "≈ 2/3 OF AMERICANS"
+  },
+  {
+   "cue": "S33",
+   "type": "2D",
+   "visual": "Eastern grid pulses red at the edges.",
+   "text": "TONIGHT'S TROUBLE"
+  },
+  {
+   "chapter": "8 p.m.: An ordinary night"
+  },
+  {
+   "cue": "S34",
+   "type": "3D",
+   "visual": "Wide establishing shot: snowy street, every window warm amber, chimneys steaming.",
+   "text": "Clock box: 8:00 PM · 2°F"
+  },
+  {
+   "cue": "S35",
+   "type": "3D",
+   "visual": "Slow crane up over rooftops toward a sea of lit houses.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S36",
+   "type": "3D",
+   "visual": "Kitchen in Ohio: a dishwasher door closes, then a bathtub filling, a rubber duck.",
+   "text": "OHIO"
+  },
+  {
+   "cue": "S37",
+   "type": "3D",
+   "visual": "Living room in Georgia: a football game on a big TV, a remote turns up the volume.",
+   "text": "GEORGIA"
+  },
+  {
+   "cue": "S38",
+   "type": "3D",
+   "visual": "Teenager's room in Pennsylvania: a glowing gaming setup, a wall clock spinning hours.",
+   "text": "PENNSYLVANIA"
+  },
+  {
+   "cue": "S39",
+   "type": "3D",
+   "visual": "Kitchen table: laptop glow, a mug, a lamp.",
+   "text": ""
+  },
+  {
+   "cue": "S40",
+   "type": "3D",
+   "visual": "Laundry room: a dryer drum spinning.",
+   "text": ""
+  },
+  {
+   "cue": "S41",
+   "type": "3D",
+   "visual": "Close-up: a thermostat clicking from 70 to 71; quick cuts to three more thermostats clicking.",
+   "text": "70° → 71°"
+  },
+  {
+   "cue": "S42",
+   "type": "3D",
+   "visual": "Back to the street: a family silhouette in a window, laughing.",
+   "text": ""
+  },
+  {
+   "cue": "S44",
+   "type": "3D",
+   "visual": "A light switch flipped on; the room glows.",
+   "text": ""
+  },
+  {
+   "cue": "S45",
+   "type": "3D",
+   "visual": "Outside thermometer on a porch dropping; frost spreading on a window.",
+   "text": "−5°F"
+  },
+  {
+   "cue": "S46",
+   "type": "2D",
+   "visual": "Cutaway of a heat pump: compressor icon, then a red 'BACKUP HEAT' element glowing.",
+   "text": "BACKUP HEAT: ON"
+  },
+  {
+   "cue": "S47",
+   "type": "2D",
+   "visual": "The backup heater morphs into a giant toaster, glowing coils.",
+   "text": ""
+  },
+  {
+   "cue": "S48",
+   "type": "2D",
+   "visual": "Toaster icons multiply across the eastern US map.",
+   "text": "× MILLIONS"
+  },
+  {
+   "cue": "S49",
+   "type": "2D",
+   "visual": "Demand chart: a line climbs past previous winter records toward a dotted ALL-TIME RECORD line.",
+   "text": "DEMAND → RECORD"
+  },
+  {
+   "cue": "S50",
+   "type": "3D",
+   "visual": "Street at night from above, quiet, snow falling, everything normal.",
+   "text": ""
+  },
+  {
+   "cue": "S52",
+   "type": "3D",
+   "visual": "Very slow push-in on the dark sky over the town; no sound but wind.",
+   "text": ""
+  },
+  {
+   "cue": "S53",
+   "type": "2D",
+   "visual": "Temperature counter falling one degree at a time over the quiet street.",
+   "text": "−8°F … −9°F … −10°F"
+  },
+  {
+   "cue": "S54",
+   "type": "3D",
+   "visual": "Control room: the frequency wall display, green, 60.00.",
+   "text": "60.00 Hz"
+  },
+  {
+   "cue": "S55",
+   "type": "3D",
+   "visual": "Two operators at desks exchange a look; one leans toward the screen.",
+   "text": ""
+  },
+  {
+   "chapter": "11 p.m.: Things start to freeze"
+  },
+  {
+   "cue": "S56",
+   "type": "3D",
+   "visual": "Clock box changes; frost creeping over the edges of the frame.",
+   "text": "Clock box: 11:00 PM · −12°F"
+  },
+  {
+   "cue": "S57",
+   "type": "2D",
+   "visual": "The balance scale again: the supply side starts losing weights.",
+   "text": "SUPPLY STARTS TO FALL",
+   "beat": true
+  },
+  {
+   "cue": "S58",
+   "type": "3D",
+   "visual": "Gas wellhead in a snowy field, ice forming on the pipes; a valve frosts over.",
+   "text": "GAS WELLS FREEZE"
+  },
+  {
+   "cue": "S59",
+   "type": "2D",
+   "visual": "Pipeline map: gas flow arrows thin out as homes and power plants pull harder.",
+   "text": "PRESSURE DROPS"
+  },
+  {
+   "cue": "S60",
+   "type": "3D",
+   "visual": "Power plant at night, steam plumes, floodlights.",
+   "text": ""
+  },
+  {
+   "cue": "S61",
+   "type": "2D",
+   "visual": "Cutaway: thin tube running from a pipe to a sensor box.",
+   "text": "SENSING LINE"
+  },
+  {
+   "cue": "S62",
+   "type": "2D",
+   "visual": "Ice crystals grow inside the tube.",
+   "text": "FROZEN",
+   "beat": true
+  },
+  {
+   "cue": "S63",
+   "type": "2D",
+   "visual": "Sensor display goes haywire; a big red TRIP light.",
+   "text": "SAFETY TRIP"
+  },
+  {
+   "cue": "S64",
+   "type": "3D",
+   "visual": "Nuclear plant cooling tower; inset of a frozen tube next to a pencil for scale.",
+   "text": "THIS HAPPENED: TEXAS, 2021"
+  },
+  {
+   "cue": "S65",
+   "type": "3D",
+   "visual": "Coal pile frozen solid; a bulldozer blade scraping uselessly.",
+   "text": ""
+  },
+  {
+   "cue": "S66",
+   "type": "3D",
+   "visual": "Wind turbine blades crusted in ice, slowing to a stop.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S67",
+   "type": "2D",
+   "visual": "Power plant icons on the map; three of them show WON'T START.",
+   "text": "FAILED TO START"
+  },
+  {
+   "cue": "S68",
+   "type": "3D",
+   "visual": "Control room: reserve gauge falls to zero; amber alarm light.",
+   "text": "Clock box: 1:00 AM · RESERVES 0%"
+  },
+  {
+   "cue": "S69",
+   "type": "3D",
+   "visual": "Operator picks up a phone.",
+   "text": ""
+  },
+  {
+   "cue": "S70",
+   "type": "2D",
+   "visual": "Map of a city split into blocks; blocks blink off and on.",
+   "text": "ROLLING BLACKOUTS"
+  },
+  {
+   "cue": "S71",
+   "type": "3D",
+   "visual": "Street: one block of houses goes dark, then lights back on as the next block goes dark.",
+   "text": "15 MIN OFF · 15 MIN ON"
+  },
+  {
+   "cue": "S72",
+   "type": "3D",
+   "visual": "Snowy compressor station in one of the dark blocks; its lights go out.",
+   "text": "GAS COMPRESSOR STATION"
+  },
+  {
+   "cue": "S73",
+   "type": "2D",
+   "visual": "Pipe from the compressor branching to three power plant icons; flow stops.",
+   "text": "→ 3 POWER PLANTS"
+  },
+  {
+   "cue": "S74",
+   "type": "2D",
+   "visual": "Loop diagram: GAS → POWER arrow, then POWER → GAS arrow; the loop starts spinning.",
+   "text": "LESS POWER → LESS GAS"
+  },
+  {
+   "cue": "S75",
+   "type": "2D",
+   "visual": "Loop spins faster, turns red.",
+   "text": "LESS GAS → LESS POWER",
+   "beat": true
+  },
+  {
+   "chapter": "3:04 a.m.: The cascade"
+  },
+  {
+   "cue": "S76",
+   "type": "3D",
+   "visual": "Clock box flips to 3:04; ice storm across transmission towers.",
+   "text": "Clock box: 3:04 AM · −24°F"
+  },
+  {
+   "cue": "S77",
+   "type": "3D",
+   "visual": "Close-up: ice thickening on a high-voltage line, sagging.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S78",
+   "type": "3D",
+   "visual": "The line sags into a tree; flash and arc; it goes dead.",
+   "text": "LINE TRIPS"
+  },
+  {
+   "cue": "S79",
+   "type": "2D",
+   "visual": "Network diagram: flow arrows reroute onto neighboring lines, which glow hot.",
+   "text": ""
+  },
+  {
+   "cue": "S80",
+   "type": "2D",
+   "visual": "Neighboring lines turn red.",
+   "text": "OVERLOAD",
+   "beat": true
+  },
+  {
+   "cue": "S81",
+   "type": "2D",
+   "visual": "They snap off one by one.",
+   "text": "+2 MIN",
+   "beat": true
+  },
+  {
+   "cue": "S82",
+   "type": "3D",
+   "visual": "Control room: the readout drops to 59.50, amber.",
+   "text": "59.50 Hz"
+  },
+  {
+   "cue": "S83",
+   "type": "3D",
+   "visual": "59.30, red; alarm strobe.",
+   "text": "59.30 Hz",
+   "beat": true
+  },
+  {
+   "cue": "S84",
+   "type": "2D",
+   "visual": "Map: automatic load shedding: city blocks go dark in rings.",
+   "text": "AUTOMATIC LOAD SHEDDING"
+  },
+  {
+   "cue": "S85",
+   "type": "3D",
+   "visual": "Readout hesitates at 59.28.",
+   "text": ""
+  },
+  {
+   "cue": "S86",
+   "type": "3D",
+   "visual": "…then ticks down again.",
+   "text": "59.27",
+   "beat": true
+  },
+  {
+   "cue": "S87",
+   "type": "2D",
+   "visual": "Relay box on a power plant with a countdown timer.",
+   "text": ""
+  },
+  {
+   "cue": "S88",
+   "type": "2D",
+   "visual": "Generator turbine spinning slow, stress cracks glowing; breaker opens.",
+   "text": "DISCONNECT"
+  },
+  {
+   "cue": "S89",
+   "type": "2D",
+   "visual": "Power plant icons drop off the map one after another, frequency line falling with each.",
+   "text": ""
+  },
+  {
+   "cue": "S90",
+   "type": "2D kinetic",
+   "visual": "Navy card.",
+   "text": "ENGINEERS CALL IT…"
+  },
+  {
+   "cue": "S91",
+   "type": "2D kinetic",
+   "visual": "Word slams in.",
+   "text": "A CASCADE",
+   "beat": true
+  },
+  {
+   "cue": "S92",
+   "type": "3D",
+   "visual": "Dominoes standing in the dark, each labeled: TRANSMISSION LINE, GAS COMPRESSOR, POWER PLANT, POWER PLANT, SUBSTATION, CITY.",
+   "text": "LIKE DOMINOES"
+  },
+  {
+   "cue": "S93",
+   "type": "3D",
+   "visual": "A finger reaches toward the first domino.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S94",
+   "type": "3D",
+   "visual": "Tap. It tips.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S95",
+   "type": "3D",
+   "visual": "Icon flash: a tree branch.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S96",
+   "type": "3D",
+   "visual": "Icon flash: a frozen sensor.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S97",
+   "type": "3D",
+   "visual": "Dominoes falling, each a little faster.",
+   "text": ""
+  },
+  {
+   "cue": "S98",
+   "type": "3D",
+   "visual": "Camera pulls back: the line keeps going.",
+   "text": ""
+  },
+  {
+   "cue": "S99",
+   "type": "3D",
+   "visual": "The line splits into branches.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S100",
+   "type": "3D",
+   "visual": "One domino knocks three.",
+   "text": "1 → 3"
+  },
+  {
+   "cue": "S101",
+   "type": "3D",
+   "visual": "Three knock ten.",
+   "text": "3 → 10",
+   "beat": true
+  },
+  {
+   "cue": "S102",
+   "type": "3D",
+   "visual": "Overhead: branching lines of falling dominoes spreading out of frame.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S103",
+   "type": "3D",
+   "visual": "A hand reaches in to catch one domino; the ones behind push it out of the way.",
+   "text": "EASY TO START · HARD TO STOP"
+  },
+  {
+   "cue": "S104",
+   "type": "3D",
+   "visual": "Dominoes falling too fast to see, motion blur.",
+   "text": ""
+  },
+  {
+   "cue": "S105",
+   "type": "2D kinetic",
+   "visual": "Split card.",
+   "text": "OPERATORS: SECONDS"
+  },
+  {
+   "cue": "S106",
+   "type": "2D kinetic",
+   "visual": "Second half.",
+   "text": "MACHINES: MILLISECONDS",
+   "beat": true
+  },
+  {
+   "cue": "S107",
+   "type": "3D",
+   "visual": "Control room: operators on their feet, screens flashing red.",
+   "text": ""
+  },
+  {
+   "cue": "S109",
+   "type": "2D",
+   "visual": "Dominoes become the eastern US map, breaking into islands.",
+   "text": "Clock box: 3:16 AM"
+  },
+  {
+   "cue": "S110",
+   "type": "2D",
+   "visual": "Islands go dark one by one.",
+   "text": "DARK"
+  },
+  {
+   "pause_after": "S110",
+   "seconds": 3,
+   "type": "3D",
+   "visual": "The snowy street, every window black, only wind (3 s, music only). Then the like-and-subscribe reminder card: LIKE, SUBSCRIBE and the bell clicked on the spoken words (separate clip remind.mp3).",
+   "text": "ENJOYING THE STORY?",
+   "hold_after": "S110",
+   "hold_seconds": 5.7
+  },
+  {
+   "chapter": "Hour one: the quiet"
+  },
+  {
+   "cue": "S111",
+   "type": "3D",
+   "visual": "Dark living room, moonlight through the window, breath visible.",
+   "text": "Clock box: 3:20 AM · −25°F"
+  },
+  {
+   "cue": "S112",
+   "type": "3D",
+   "visual": "Slow push on a silent fridge; its little light off.",
+   "text": ""
+  },
+  {
+   "cue": "S113",
+   "type": "3D",
+   "visual": "Furnace vent with no air moving; a ribbon tied to it hangs still.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S114",
+   "type": "3D",
+   "visual": "Fridge close-up, silent.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S115",
+   "type": "2D",
+   "visual": "Furnace cutaway: igniter, controls, blower fan, each with a plug icon.",
+   "text": "GAS FURNACES NEED POWER TOO"
+  },
+  {
+   "cue": "S117",
+   "type": "2D",
+   "visual": "House icons with different heat sources; all show the same plug symbol, crossed out.",
+   "text": "IF IT NEEDS A PLUG, IT'S OFF"
+  },
+  {
+   "cue": "S119",
+   "type": "3D",
+   "visual": "Phone screen lighting a dark room, one bar.",
+   "text": ""
+  },
+  {
+   "cue": "S120",
+   "type": "3D",
+   "visual": "Cell tower in snow; battery icon in a cabinet at the base.",
+   "text": "BACKUP: A FEW HOURS",
+   "beat": true
+  },
+  {
+   "cue": "S122",
+   "type": "3D",
+   "visual": "A generator at the tower base, fuel gauge falling.",
+   "text": ""
+  },
+  {
+   "cue": "S123",
+   "type": "3D",
+   "visual": "Sunrise over the frozen street; no smoke from chimneys.",
+   "text": "Clock box: 7:10 AM"
+  },
+  {
+   "cue": "S124",
+   "type": "2D",
+   "visual": "Two thermometers: OUTSIDE −20°F, INSIDE falling 62… 58… 54.",
+   "text": "INSIDE: −3°F PER HOUR"
+  },
+  {
+   "cue": "S125",
+   "type": "3D",
+   "visual": "A cold bedroom: a figure under a pile of blankets in an armchair, a framed family photo, frost on the window. Gentle, not distressing.",
+   "text": ""
+  },
+  {
+   "cue": "S125:dangerous",
+   "type": "3D",
+   "visual": "Slow move toward a cold bedroom door, frost on the window.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S126",
+   "type": "3D",
+   "visual": "Slow pull back: the house alone on the street.",
+   "text": ""
+  },
+  {
+   "cue": "S127",
+   "type": "3D",
+   "visual": "Empty driveway, no footprints in the snow.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S128",
+   "type": "3D",
+   "visual": "A neighbor's door, closed.",
+   "text": ""
+  },
+  {
+   "cue": "S129",
+   "type": "3D",
+   "visual": "The dark house, getting smaller as the camera pulls away.",
+   "text": ""
+  },
+  {
+   "chapter": "Day two: everything depends on everything"
+  },
+  {
+   "cue": "S130",
+   "type": "2D",
+   "visual": "Calendar flips.",
+   "text": "DAY 2"
+  },
+  {
+   "cue": "S131",
+   "type": "2D",
+   "visual": "Web of dependencies drawn on the navy grid: power in the middle.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S132",
+   "type": "3D",
+   "visual": "Water treatment plant, pumps silent.",
+   "text": ""
+  },
+  {
+   "cue": "S133",
+   "type": "3D",
+   "visual": "Backup generator running.",
+   "text": ""
+  },
+  {
+   "cue": "S134",
+   "type": "3D",
+   "visual": "Generator sputters.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S135",
+   "type": "3D",
+   "visual": "Kitchen faucet: a trickle, then nothing; boil-water notice on a phone.",
+   "text": "BOIL-WATER NOTICE"
+  },
+  {
+   "cue": "S136",
+   "type": "2D",
+   "visual": "Pipe cross-section: ice forming.",
+   "text": ""
+  },
+  {
+   "cue": "S137",
+   "type": "2D",
+   "visual": "Ice expands; pipe bursts; water sprays.",
+   "text": ""
+  },
+  {
+   "cue": "S138",
+   "type": "2D kinetic",
+   "visual": "Plumber's calendar fully booked.",
+   "text": "BOOKED FOR MONTHS"
+  },
+  {
+   "cue": "S139",
+   "type": "3D",
+   "visual": "Gas station canopy in snow, pumps dark.",
+   "text": "FUEL UNDERGROUND · NO POWER TO PUMP"
+  },
+  {
+   "cue": "S140",
+   "type": "3D",
+   "visual": "Fuel truck on an icy highway, crawling.",
+   "text": ""
+  },
+  {
+   "cue": "S141",
+   "type": "3D",
+   "visual": "Hospital at night, lit windows, generator exhaust.",
+   "text": ""
+  },
+  {
+   "cue": "S143",
+   "type": "2D",
+   "visual": "Diesel tank gauge dropping day by day; a truck icon with a question mark.",
+   "text": "HOW MUCH FUEL? NEXT TRUCK?"
+  },
+  {
+   "cue": "S144",
+   "type": "2D",
+   "visual": "Dependency web: every node with a backup icon.",
+   "text": ""
+  },
+  {
+   "cue": "S145",
+   "type": "2D",
+   "visual": "Backup links light up and all point back to the dead power node; they go dark together.",
+   "text": ""
+  },
+  {
+   "cue": "S146",
+   "type": "2D kinetic",
+   "visual": "Card.",
+   "text": "THE REAL LESSON"
+  },
+  {
+   "cue": "S147",
+   "type": "2D",
+   "visual": "Web shatters at every link at once.",
+   "text": "NOT ONE FAILURE · EVERY CONNECTION"
+  },
+  {
+   "chapter": "Day three: the black start"
+  },
+  {
+   "cue": "S149",
+   "type": "3D",
+   "visual": "Control room at dawn, coffee cups, tired operators, a big black map.",
+   "text": "DAY 3"
+  },
+  {
+   "cue": "S150",
+   "type": "3D",
+   "visual": "Map is completely black.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S151",
+   "type": "2D",
+   "visual": "A giant light switch; a hand flips it; nothing happens.",
+   "text": ""
+  },
+  {
+   "cue": "S152",
+   "type": "2D",
+   "visual": "Power plant cutaway: pumps, fans, controls, each needing a plug.",
+   "text": ""
+  },
+  {
+   "cue": "S153",
+   "type": "2D",
+   "visual": "Plant icon with a 'NEEDS POWER TO START' tag.",
+   "text": ""
+  },
+  {
+   "cue": "S154",
+   "type": "2D",
+   "visual": "On the black map, a few special icons glow.",
+   "text": "BLACK-START UNITS"
+  },
+  {
+   "cue": "S155",
+   "type": "3D",
+   "visual": "Hydro dam in winter, water rushing through spillways.",
+   "text": ""
+  },
+  {
+   "cue": "S156",
+   "type": "3D",
+   "visual": "Small gas turbine with a battery bank.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S157",
+   "type": "2D kinetic",
+   "visual": "Card.",
+   "text": "A BLACK START"
+  },
+  {
+   "cue": "S158",
+   "type": "2D",
+   "visual": "A small island lights up: plant → line → substation → neighborhood.",
+   "text": ""
+  },
+  {
+   "cue": "S159",
+   "type": "2D",
+   "visual": "Load added in blocks; frequency wobbles; one island collapses and resets.",
+   "text": ""
+  },
+  {
+   "cue": "S160",
+   "type": "2D",
+   "visual": "Two islands' frequency dials line up; a switch closes; they merge.",
+   "text": "SYNC TO A FRACTION OF A HERTZ"
+  },
+  {
+   "cue": "S161",
+   "type": "2D",
+   "visual": "Timeline bar: summer restoration = 1–2 days.",
+   "text": "SUMMER: 1–2 DAYS"
+  },
+  {
+   "cue": "S162",
+   "type": "2D",
+   "visual": "Winter bar stretches longer; frozen plant and gas icons.",
+   "text": "WINTER: LONGER"
+  },
+  {
+   "cue": "S163",
+   "type": "2D",
+   "visual": "Map: city islands light up on day 3.",
+   "text": "DAY 3"
+  },
+  {
+   "cue": "S164",
+   "type": "2D",
+   "visual": "Patches remain dark.",
+   "text": "SOME: MORE THAN A WEEK",
+   "beat": true
+  },
+  {
+   "pause_after": "S164",
+   "seconds": 3,
+   "type": "3D",
+   "visual": "A single street light flickers on over the snowy street. Music only.",
+   "text": ""
+  },
+  {
+   "chapter": "Why it would happen"
+  },
+  {
+   "cue": "S165",
+   "type": "2D",
+   "visual": "Case-file card on the navy grid.",
+   "text": "WHY?"
+  },
+  {
+   "cue": "S166",
+   "type": "2D",
+   "visual": "Three slots appear.",
+   "text": ""
+  },
+  {
+   "cue": "S167",
+   "type": "2D",
+   "visual": "Slot 1 fills.",
+   "text": "1 · PLANNING FOR THE AVERAGE DAY"
+  },
+  {
+   "cue": "S169",
+   "type": "2D",
+   "visual": "Close-up: a few dollars of insulation wrapped on a sensing line.",
+   "text": "$"
+  },
+  {
+   "cue": "S170",
+   "type": "2D",
+   "visual": "A plant-wide checklist with cost bars; a red pen strikes 'winterization'.",
+   "text": ""
+  },
+  {
+   "cue": "S171",
+   "type": "3D",
+   "visual": "Frozen sensing line, ice crystals.",
+   "text": ""
+  },
+  {
+   "cue": "S172",
+   "type": "2D",
+   "visual": "Slot 2 fills.",
+   "text": "2 · SYSTEMS THAT DEPEND ON EACH OTHER"
+  },
+  {
+   "cue": "S174",
+   "type": "2D",
+   "visual": "Arrows appear on their words: GAS → POWER, POWER → GAS, POWER → WATER, FUEL → HOSPITALS.",
+   "text": ""
+  },
+  {
+   "cue": "S178",
+   "type": "2D",
+   "visual": "A backup generator plugged into the dead grid, red X.",
+   "text": ""
+  },
+  {
+   "cue": "S179",
+   "type": "2D",
+   "visual": "Slot 3 fills.",
+   "text": "3 · WARNINGS WITH NO OWNER"
+  },
+  {
+   "cue": "S181",
+   "type": "2D",
+   "visual": "A stack of report covers: 2011, 2014, 2018, 2021, 2022, each landing on the pile.",
+   "text": "THIS HAPPENED: REPORT AFTER REPORT"
+  },
+  {
+   "cue": "S182",
+   "type": "2D",
+   "visual": "A report lying on a frozen pipe.",
+   "text": ""
+  },
+  {
+   "cue": "S183",
+   "type": "2D",
+   "visual": "A budget line with no name next to it; a name gets written in.",
+   "text": ""
+  },
+  {
+   "chapter": "Making sure it never happens"
+  },
+  {
+   "cue": "S184",
+   "type": "3D",
+   "visual": "Snowy street at dawn, warm light starting to come back.",
+   "text": ""
+  },
+  {
+   "cue": "S185",
+   "type": "2D",
+   "visual": "Card on the navy grid: a wrench and a checklist, no question marks.",
+   "text": "NONE OF THE FIXES ARE MYSTERIOUS"
+  },
+  {
+   "cue": "S187",
+   "type": "2D",
+   "visual": "A path draws from a power plant to a living room; fix icons pop up along it.",
+   "text": "PLANT → FUEL → REGIONS → CONTROL ROOM → HOME"
+  },
+  {
+   "cue": "S188",
+   "type": "3D",
+   "visual": "Power plant in snow, crews wrapping pipes.",
+   "text": "AT THE PLANTS"
+  },
+  {
+   "cue": "S190",
+   "type": "2D",
+   "visual": "Pipe gets wrapped.",
+   "text": ""
+  },
+  {
+   "cue": "S191",
+   "type": "2D",
+   "visual": "Heat-tracing cable glows on a sensing line.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S192",
+   "type": "2D",
+   "visual": "Wind walls rise around equipment.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S193",
+   "type": "2D",
+   "visual": "Inspector with a clipboard; a fine stamp.",
+   "text": "RULES · INSPECTIONS · FINES"
+  },
+  {
+   "cue": "S194",
+   "type": "2D",
+   "visual": "Texas outline stamps 'DONE'; US map with a 'STANDARDS TIGHTENING' tag.",
+   "text": "THIS HAPPENED: TEXAS"
+  },
+  {
+   "cue": "S195",
+   "type": "3D",
+   "visual": "Gas compressor station with its lights on, a green 'CRITICAL' tag.",
+   "text": "THE FUEL"
+  },
+  {
+   "cue": "S197",
+   "type": "2D",
+   "visual": "Power plant with an on-site fuel tank and a dual-fuel switch.",
+   "text": "SECOND FUEL"
+  },
+  {
+   "cue": "S198",
+   "type": "2D",
+   "visual": "US map: cold region blue, warm region orange.",
+   "text": "BETWEEN REGIONS"
+  },
+  {
+   "cue": "S200",
+   "type": "2D",
+   "visual": "New high-voltage lines draw between regions; power flows from warm to cold.",
+   "text": ""
+  },
+  {
+   "cue": "S201",
+   "type": "2D",
+   "visual": "Big battery containers at a substation; bar chart of battery capacity growing over ten years.",
+   "text": "GRID BATTERIES"
+  },
+  {
+   "cue": "S202",
+   "type": "3D",
+   "visual": "Control room drill: operators with a 'RESTORATION DRILL' sign.",
+   "text": "PRACTICE"
+  },
+  {
+   "cue": "S203",
+   "type": "2D",
+   "visual": "Control room drill: operators rehearse with a black map, practice islands lighting up.",
+   "text": "RESTORATION DRILL"
+  },
+  {
+   "cue": "S203:so",
+   "type": "2D",
+   "visual": "Islands light up in quick succession on the map.",
+   "text": "DAYS, NOT WEEKS"
+  },
+  {
+   "cue": "S204",
+   "type": "3D",
+   "visual": "Camera flies from the transmission line down to a single house.",
+   "text": "OUR HOMES"
+  },
+  {
+   "cue": "S207",
+   "type": "2D",
+   "visual": "Smart thermostat graph: preheat in the afternoon, ease off at 8 p.m.",
+   "text": "PREHEAT · EASE OFF"
+  },
+  {
+   "cue": "S209",
+   "type": "2D",
+   "visual": "Millions of thermostats on the map shave the 8 p.m. demand peak.",
+   "text": "× MILLIONS"
+  },
+  {
+   "cue": "S210",
+   "type": "3D",
+   "visual": "House cutaway: solar panels on the roof, a battery in the garage.",
+   "text": ""
+  },
+  {
+   "cue": "S211",
+   "type": "2D kinetic",
+   "visual": "Label.",
+   "text": "A MICROGRID",
+   "beat": true
+  },
+  {
+   "cue": "S212",
+   "type": "3D",
+   "visual": "Street goes dark; this house stays lit; furnace fan, fridge and phone icons glow.",
+   "text": ""
+  },
+  {
+   "cue": "S213",
+   "type": "3D",
+   "visual": "Electric car in the driveway with a cable to the house.",
+   "text": "VEHICLE-TO-HOME"
+  },
+  {
+   "cue": "S214",
+   "type": "2D",
+   "visual": "Map: thousands of home battery dots pulse together like one power plant.",
+   "text": "VIRTUAL POWER PLANT"
+  },
+  {
+   "cue": "S214:push",
+   "type": "2D",
+   "visual": "Arrows from every battery dot flow into the grid at the evening peak.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S215",
+   "type": "3D",
+   "visual": "More and more houses on the street stay lit.",
+   "text": ""
+  },
+  {
+   "cue": "S216",
+   "type": "3D",
+   "visual": "A small wall-mounted battery, not a giant one.",
+   "text": ""
+  },
+  {
+   "cue": "S217",
+   "type": "2D",
+   "visual": "Battery gauge with four essentials lighting up: furnace fan, fridge, lights, phones.",
+   "text": "1–2 DAYS OF ESSENTIALS"
+  },
+  {
+   "cue": "S218",
+   "type": "3D",
+   "visual": "A family in a lit living room on a dark street, the battery's small status light glowing.",
+   "text": "THE STRETCH THAT MATTERS"
+  },
+  {
+   "cue": "S219",
+   "type": "2D",
+   "visual": "Price tag falling.",
+   "text": ""
+  },
+  {
+   "cue": "S220",
+   "type": "2D",
+   "visual": "Three logos-free icons join hands: POWER COMPANY + BATTERY MAKER + GOVERNMENT PROGRAM; price tag drops to a few hundred dollars.",
+   "text": "A FEW HUNDRED DOLLARS"
+  },
+  {
+   "cue": "S221",
+   "type": "2D",
+   "visual": "Two-sided deal card.",
+   "text": ""
+  },
+  {
+   "cue": "S222",
+   "type": "2D",
+   "visual": "Left: house powered in an outage. Right: arrow from battery to grid on a cold night.",
+   "text": "YOUR BACKUP · THEIR HELP",
+   "beat": true
+  },
+  {
+   "cue": "S223",
+   "type": "2D kinetic",
+   "visual": "Stamp.",
+   "text": "EVERYBODY WINS",
+   "beat": true
+  },
+  {
+   "cue": "S224",
+   "type": "2D",
+   "visual": "A small program icon grows larger.",
+   "text": ""
+  },
+  {
+   "cue": "S225",
+   "type": "2D",
+   "visual": "Subsidy coins flow to three houses: an older couple, a rural farmhouse, an apartment.",
+   "text": ""
+  },
+  {
+   "cue": "S226",
+   "type": "3D",
+   "visual": "The street at night: more windows stay lit.",
+   "text": ""
+  },
+  {
+   "cue": "S227",
+   "type": "2D",
+   "visual": "Energy mix comparison begins.",
+   "text": ""
+  },
+  {
+   "cue": "S228",
+   "type": "2D",
+   "visual": "Left: one fuel through one pipe; pipe freezes, all lights go out.",
+   "text": "ONE FUEL"
+  },
+  {
+   "cue": "S229",
+   "type": "2D",
+   "visual": "Right: wind (cold-weather kit), solar, batteries, dual-fuel plant; some fail, lights stay on.",
+   "text": "MANY SOURCES"
+  },
+  {
+   "cue": "S230",
+   "type": "2D kinetic",
+   "visual": "Card.",
+   "text": "VARIETY IS RESILIENCE"
+  },
+  {
+   "cue": "S231",
+   "type": "2D",
+   "visual": "Clean sky over the town.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S232",
+   "type": "3D",
+   "visual": "Inside a home: a small kit: blankets, water, a power bank.",
+   "text": "FOR THE REST OF US"
+  },
+  {
+   "cue": "S234",
+   "type": "3D",
+   "visual": "Someone knocking on an older neighbor's door, snow falling.",
+   "text": "CHECK ON NEIGHBORS"
+  },
+  {
+   "cue": "S236",
+   "type": "3D",
+   "visual": "Control room, calm, the 60.00 readout in green.",
+   "text": ""
+  },
+  {
+   "cue": "S237",
+   "type": "3D",
+   "visual": "Slow push-in on the 60.00 Hz readout.",
+   "text": "60.00 Hz"
+  },
+  {
+   "cue": "S238",
+   "type": "3D",
+   "visual": "Readout ticks; still 60.00.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S240",
+   "type": "3D",
+   "visual": "Snowy night outside the control room window.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "chapter": "The same night, done right"
+  },
+  {
+   "cue": "S241",
+   "type": "2D",
+   "visual": "The clock spins back to 6 p.m.; replay icon.",
+   "text": "REPLAY"
+  },
+  {
+   "cue": "S242",
+   "type": "2D",
+   "visual": "Same weather map, same arctic air.",
+   "text": ""
+  },
+  {
+   "cue": "S244",
+   "type": "3D",
+   "visual": "Ohio bath, warm light (callback).",
+   "text": "8:00 PM · OHIO"
+  },
+  {
+   "cue": "S245",
+   "type": "3D",
+   "visual": "Georgia living room (callback).",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S246",
+   "type": "3D",
+   "visual": "Pennsylvania gamer (callback).",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S247",
+   "type": "2D",
+   "visual": "Smart thermostat curve: preheated, easing off at 8 p.m.",
+   "text": "SMARTER THERMOSTATS"
+  },
+  {
+   "cue": "S248",
+   "type": "3D",
+   "visual": "Afternoon sun in a living room as the thermostat preheats; cut to 8 p.m. as it eases off a degree.",
+   "text": "PREHEATED · EASING OFF"
+  },
+  {
+   "cue": "S249",
+   "type": "3D",
+   "visual": "Power plant in snow, sensing lines with glowing heat tracing.",
+   "text": "11:00 PM"
+  },
+  {
+   "cue": "S250",
+   "type": "3D",
+   "visual": "Compressor station lights on, CRITICAL tag; plant steam keeps flowing.",
+   "text": ""
+  },
+  {
+   "cue": "S251",
+   "type": "3D",
+   "visual": "Wide: the power plant's steam plumes keep rising into the freezing night.",
+   "text": "THE PLANTS KEEP RUNNING",
+   "beat": true
+  },
+  {
+   "cue": "S252",
+   "type": "3D",
+   "visual": "3 a.m.: the line sags into the tree again; arc.",
+   "text": "3:04 AM"
+  },
+  {
+   "cue": "S253",
+   "type": "3D",
+   "visual": "Ice on the line, close.",
+   "text": ""
+  },
+  {
+   "cue": "S254",
+   "type": "2D",
+   "visual": "Map: thousands of home battery dots push power into the grid.",
+   "text": ""
+  },
+  {
+   "cue": "S255",
+   "type": "2D",
+   "visual": "Power flows in from a warmer region along new lines.",
+   "text": ""
+  },
+  {
+   "cue": "S256",
+   "type": "3D",
+   "visual": "Control room: readout dips to 59.90.",
+   "text": ""
+  },
+  {
+   "cue": "S257",
+   "type": "3D",
+   "visual": "Holds at 59.90.",
+   "text": "59.90 Hz",
+   "beat": true
+  },
+  {
+   "cue": "S258",
+   "type": "3D",
+   "visual": "Climbs back to 60.00; operators exhale.",
+   "text": "60.00 Hz",
+   "beat": true
+  },
+  {
+   "cue": "S259",
+   "type": "3D",
+   "visual": "A neighbor knocks; the door opens; warm light spills out.",
+   "text": ""
+  },
+  {
+   "cue": "S261",
+   "type": "3D",
+   "visual": "Sunrise over the street, every chimney steaming, every window warm.",
+   "text": "Clock box: 7:10 AM"
+  },
+  {
+   "cue": "S262",
+   "type": "2D kinetic",
+   "visual": "A newspaper with an empty front page.",
+   "text": ""
+  },
+  {
+   "cue": "S263",
+   "type": "2D kinetic",
+   "visual": "A video player with nothing to play.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S264",
+   "type": "3D",
+   "visual": "Slow pull back over the whole town in morning light.",
+   "text": ""
+  },
+  {
+   "cue": "S265",
+   "type": "2D kinetic",
+   "visual": "Card.",
+   "text": "BORING IS THE GOAL"
+  },
+  {
+   "chapter": "End"
+  },
+  {
+   "cue": "S266",
+   "type": "End card",
+   "visual": "The video's title over a quiet night street with every window lit.",
+   "text": "STAY WARM OUT THERE"
+  },
+  {
+   "cue": "S267",
+   "type": "End card",
+   "visual": "Like-and-subscribe demo clicks LIKE, SUBSCRIBE and the bell on the spoken words; then 20 s of plain end-screen space with music fading.",
+   "text": "LIKE · SUBSCRIBE",
+   "hold_after": "S269",
+   "hold_seconds": 23,
+   "beat": true
+  }
+ ]
+}

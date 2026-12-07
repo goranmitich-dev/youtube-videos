@@ -1,0 +1,2450 @@
+{
+ "fps": 30,
+ "durationInFrames": 25809,
+ "pauses": [
+  {
+   "voiceoverAt": 42.572,
+   "seconds": 4,
+   "videoFrame": 1277
+  },
+  {
+   "voiceoverAt": 302.215,
+   "seconds": 3,
+   "videoFrame": 9357
+  },
+  {
+   "voiceoverAt": 302.215,
+   "seconds": 5.7,
+   "videoFrame": 9276
+  },
+  {
+   "voiceoverAt": 462.718,
+   "seconds": 3,
+   "videoFrame": 14263
+  },
+  {
+   "voiceoverAt": 821.851,
+   "seconds": 23,
+   "videoFrame": 25127
+  }
+ ],
+ "shots": [
+  {
+   "n": 1,
+   "kind": "shot",
+   "chapter": "The coldest night",
+   "type": "3D",
+   "visual": "Fade up from black: a snowy suburban street at night, every window dark except a few; snow drifting; slow push-in.",
+   "text": "Clock box: 3:00 AM · −25°F · SCENARIO tag top-right",
+   "from": 0,
+   "durationInFrames": 124,
+   "beats": []
+  },
+  {
+   "n": 2,
+   "kind": "shot",
+   "chapter": "The coldest night",
+   "type": "2D",
+   "visual": "US map, cold blue air pouring south; Chicago pin flashes.",
+   "text": "CHICAGO −25°F",
+   "from": 124,
+   "durationInFrames": 142,
+   "beats": [
+    {
+     "at": 75,
+     "visual": "Second pin: Atlanta.",
+     "text": "ATLANTA 4°F"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "shot",
+   "chapter": "The coldest night",
+   "type": "3D",
+   "visual": "Control room: a wall display with a big green 60.00 Hz readout; slow push-in as the digits start to tick down and turn amber.",
+   "text": "60.00 → 59.97 Hz",
+   "from": 266,
+   "durationInFrames": 202,
+   "beats": []
+  },
+  {
+   "n": 4,
+   "kind": "shot",
+   "chapter": "The coldest night",
+   "type": "2D",
+   "visual": "Night satellite-style map of the US: the eastern half goes dark in a wave, west and Texas stay lit.",
+   "text": "12 MINUTES LATER",
+   "from": 468,
+   "durationInFrames": 113,
+   "beats": []
+  },
+  {
+   "n": 5,
+   "kind": "shot",
+   "chapter": "The coldest night",
+   "type": "2D kinetic",
+   "visual": "Black screen, typewriter text.",
+   "text": "THIS NIGHT HASN'T HAPPENED.",
+   "from": 582,
+   "durationInFrames": 79,
+   "beats": [
+    {
+     "at": 52,
+     "visual": "Second line types in.",
+     "text": "NOT YET."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "shot",
+   "chapter": "The coldest night",
+   "type": "2D",
+   "visual": "Grid of real-event tags flips in, one per word: TEXAS 2021, CAROLINAS 2022, TENNESSEE 2022, NORTHEAST 2003.",
+   "text": "EVERY PIECE HAS HAPPENED",
+   "from": 661,
+   "durationInFrames": 107,
+   "beats": []
+  },
+  {
+   "n": 7,
+   "kind": "shot",
+   "chapter": "The coldest night",
+   "type": "2D",
+   "visual": "Icon card: frozen sensor with ice crystals.",
+   "text": "FROZEN SENSOR · TEXAS, 2021",
+   "from": 768,
+   "durationInFrames": 172,
+   "beats": [
+    {
+     "at": 45,
+     "visual": "Icon card: a power line touching a tree, spark.",
+     "text": "TRIPPED LINE · OHIO, 2003"
+    },
+    {
+     "at": 96,
+     "visual": "Icon card: a city skyline switching off.",
+     "text": "ROLLING BLACKOUTS · TENNESSEE, 2022"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "kind": "shot",
+   "chapter": "The coldest night",
+   "type": "2D",
+   "visual": "The three cards slide together and stack onto a single calendar night.",
+   "text": "SAME NIGHT?",
+   "from": 941,
+   "durationInFrames": 80,
+   "beats": []
+  },
+  {
+   "n": 9,
+   "kind": "shot",
+   "chapter": "The coldest night",
+   "type": "2D kinetic",
+   "visual": "Question cards appear on their words over a dark street.",
+   "text": "WHAT FAILS FIRST?",
+   "from": 1021,
+   "durationInFrames": 188,
+   "beats": [
+    {
+     "at": 62,
+     "visual": "Second card.",
+     "text": "HOW LONG IN THE DARK?"
+    },
+    {
+     "at": 119,
+     "visual": "Third card.",
+     "text": "WHAT IS IT LIKE?"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "kind": "shot",
+   "chapter": "The coldest night",
+   "type": "3D",
+   "visual": "Clock face on a kitchen wall spins forward from 3 a.m. back to 6 p.m.; lights come on.",
+   "text": "",
+   "from": 1209,
+   "durationInFrames": 68,
+   "beats": []
+  },
+  {
+   "n": 11,
+   "kind": "pause",
+   "chapter": "The coldest night",
+   "type": "Title card",
+   "visual": "Title over the snowy street at dusk, warm windows, snow falling. Music sting.",
+   "text": "WHAT IF AMERICA'S POWER GRID FAILED / ON THE COLDEST NIGHT OF THE YEAR?",
+   "from": 1277,
+   "durationInFrames": 142,
+   "beats": []
+  },
+  {
+   "n": 12,
+   "kind": "shot",
+   "chapter": "6 p.m.: The balancing act",
+   "type": "3D",
+   "visual": "Dusk street, cars pulling into driveways, porch lights on.",
+   "text": "Clock box: 6:00 PM · 8°F",
+   "from": 1420,
+   "durationInFrames": 145,
+   "beats": [
+    {
+     "at": 40,
+     "visual": "Weather map: arctic air mass (blue) sliding south over three days, day labels ticking.",
+     "text": "DAY 1 · DAY 2 · DAY 3"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "kind": "shot",
+   "chapter": "6 p.m.: The balancing act",
+   "type": "3D",
+   "visual": "Inside a kitchen: a hand turns up the thermostat; a pot on the stove.",
+   "text": "",
+   "from": 1564,
+   "durationInFrames": 100,
+   "beats": []
+  },
+  {
+   "n": 14,
+   "kind": "shot",
+   "chapter": "6 p.m.: The balancing act",
+   "type": "2D",
+   "visual": "Navy grid card: a power plant on the left, a house on the right, a line between them.",
+   "text": "",
+   "from": 1664,
+   "durationInFrames": 73,
+   "beats": []
+  },
+  {
+   "n": 15,
+   "kind": "shot",
+   "chapter": "6 p.m.: The balancing act",
+   "type": "2D",
+   "visual": "A tiny battery icon next to the grid, with a big red X.",
+   "text": "ALMOST NO STORAGE",
+   "from": 1737,
+   "durationInFrames": 89,
+   "beats": []
+  },
+  {
+   "n": 16,
+   "kind": "shot",
+   "chapter": "6 p.m.: The balancing act",
+   "type": "2D",
+   "visual": "Balance scale: SUPPLY (power plants) vs DEMAND (homes); weights added on both sides to stay level.",
+   "text": "SUPPLY = DEMAND",
+   "from": 1826,
+   "durationInFrames": 224,
+   "beats": [
+    {
+     "at": 157,
+     "visual": "Word NOT ROUGHLY crossed out.",
+     "text": "NOT ROUGHLY"
+    },
+    {
+     "at": 187,
+     "visual": "EXACTLY stamps down.",
+     "text": "EXACTLY"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "kind": "shot",
+   "chapter": "6 p.m.: The balancing act",
+   "type": "3D",
+   "visual": "Control room: operator looks up at the frequency display.",
+   "text": "",
+   "from": 2050,
+   "durationInFrames": 90,
+   "beats": []
+  },
+  {
+   "n": 18,
+   "kind": "shot",
+   "chapter": "6 p.m.: The balancing act",
+   "type": "2D",
+   "visual": "Sine wave oscillating; counter shows 60 cycles in one second.",
+   "text": "60 Hz = 60 CYCLES PER SECOND",
+   "from": 2140,
+   "durationInFrames": 125,
+   "beats": []
+  },
+  {
+   "n": 19,
+   "kind": "shot",
+   "chapter": "6 p.m.: The balancing act",
+   "type": "2D",
+   "visual": "Scale tips toward supply; the readout creeps to 60.02 in green.",
+   "text": "MORE SUPPLY → ABOVE 60",
+   "from": 2265,
+   "durationInFrames": 199,
+   "beats": [
+    {
+     "at": 116,
+     "visual": "Scale tips toward demand; the readout sags to 59.97, amber.",
+     "text": "MORE DEMAND → BELOW 60"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "kind": "shot",
+   "chapter": "6 p.m.: The balancing act",
+   "type": "2D",
+   "visual": "US map outline, blank.",
+   "text": "",
+   "from": 2464,
+   "durationInFrames": 62,
+   "beats": []
+  },
+  {
+   "n": 21,
+   "kind": "shot",
+   "chapter": "6 p.m.: The balancing act",
+   "type": "2D",
+   "visual": "The three interconnections fill in on their words: WEST, TEXAS, EASTERN.",
+   "text": "WESTERN · TEXAS · EASTERN",
+   "from": 2526,
+   "durationInFrames": 201,
+   "beats": []
+  },
+  {
+   "n": 22,
+   "kind": "shot",
+   "chapter": "6 p.m.: The balancing act",
+   "type": "2D",
+   "visual": "Eastern grid glows; people icons fill two-thirds of a bar.",
+   "text": "≈ 2/3 OF AMERICANS",
+   "from": 2727,
+   "durationInFrames": 64,
+   "beats": []
+  },
+  {
+   "n": 23,
+   "kind": "shot",
+   "chapter": "6 p.m.: The balancing act",
+   "type": "2D",
+   "visual": "Eastern grid pulses red at the edges.",
+   "text": "TONIGHT'S TROUBLE",
+   "from": 2791,
+   "durationInFrames": 79,
+   "beats": []
+  },
+  {
+   "n": 24,
+   "kind": "shot",
+   "chapter": "8 p.m.: An ordinary night",
+   "type": "3D",
+   "visual": "Wide establishing shot: snowy street, every window warm amber, chimneys steaming.",
+   "text": "Clock box: 8:00 PM · 2°F",
+   "from": 2870,
+   "durationInFrames": 125,
+   "beats": [
+    {
+     "at": 32,
+     "visual": "Slow crane up over rooftops toward a sea of lit houses.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "kind": "shot",
+   "chapter": "8 p.m.: An ordinary night",
+   "type": "3D",
+   "visual": "Kitchen in Ohio: a dishwasher door closes, then a bathtub filling, a rubber duck.",
+   "text": "OHIO",
+   "from": 2994,
+   "durationInFrames": 116,
+   "beats": []
+  },
+  {
+   "n": 26,
+   "kind": "shot",
+   "chapter": "8 p.m.: An ordinary night",
+   "type": "3D",
+   "visual": "Living room in Georgia: a football game on a big TV, a remote turns up the volume.",
+   "text": "GEORGIA",
+   "from": 3110,
+   "durationInFrames": 87,
+   "beats": []
+  },
+  {
+   "n": 27,
+   "kind": "shot",
+   "chapter": "8 p.m.: An ordinary night",
+   "type": "3D",
+   "visual": "Teenager's room in Pennsylvania: a glowing gaming setup, a wall clock spinning hours.",
+   "text": "PENNSYLVANIA",
+   "from": 3197,
+   "durationInFrames": 162,
+   "beats": []
+  },
+  {
+   "n": 28,
+   "kind": "shot",
+   "chapter": "8 p.m.: An ordinary night",
+   "type": "3D",
+   "visual": "Kitchen table: laptop glow, a mug, a lamp.",
+   "text": "",
+   "from": 3360,
+   "durationInFrames": 109,
+   "beats": []
+  },
+  {
+   "n": 29,
+   "kind": "shot",
+   "chapter": "8 p.m.: An ordinary night",
+   "type": "3D",
+   "visual": "Laundry room: a dryer drum spinning.",
+   "text": "",
+   "from": 3468,
+   "durationInFrames": 65,
+   "beats": []
+  },
+  {
+   "n": 30,
+   "kind": "shot",
+   "chapter": "8 p.m.: An ordinary night",
+   "type": "3D",
+   "visual": "Close-up: a thermostat clicking from 70 to 71; quick cuts to three more thermostats clicking.",
+   "text": "70° → 71°",
+   "from": 3534,
+   "durationInFrames": 136,
+   "beats": []
+  },
+  {
+   "n": 31,
+   "kind": "shot",
+   "chapter": "8 p.m.: An ordinary night",
+   "type": "3D",
+   "visual": "Back to the street: a family silhouette in a window, laughing.",
+   "text": "",
+   "from": 3669,
+   "durationInFrames": 71,
+   "beats": []
+  },
+  {
+   "n": 32,
+   "kind": "shot",
+   "chapter": "8 p.m.: An ordinary night",
+   "type": "3D",
+   "visual": "A light switch flipped on; the room glows.",
+   "text": "",
+   "from": 3741,
+   "durationInFrames": 58,
+   "beats": []
+  },
+  {
+   "n": 33,
+   "kind": "shot",
+   "chapter": "8 p.m.: An ordinary night",
+   "type": "3D",
+   "visual": "Outside thermometer on a porch dropping; frost spreading on a window.",
+   "text": "−5°F",
+   "from": 3798,
+   "durationInFrames": 90,
+   "beats": []
+  },
+  {
+   "n": 34,
+   "kind": "shot",
+   "chapter": "8 p.m.: An ordinary night",
+   "type": "2D",
+   "visual": "Cutaway of a heat pump: compressor icon, then a red 'BACKUP HEAT' element glowing.",
+   "text": "BACKUP HEAT: ON",
+   "from": 3888,
+   "durationInFrames": 136,
+   "beats": []
+  },
+  {
+   "n": 35,
+   "kind": "shot",
+   "chapter": "8 p.m.: An ordinary night",
+   "type": "2D",
+   "visual": "The backup heater morphs into a giant toaster, glowing coils.",
+   "text": "",
+   "from": 4024,
+   "durationInFrames": 63,
+   "beats": []
+  },
+  {
+   "n": 36,
+   "kind": "shot",
+   "chapter": "8 p.m.: An ordinary night",
+   "type": "2D",
+   "visual": "Toaster icons multiply across the eastern US map.",
+   "text": "× MILLIONS",
+   "from": 4087,
+   "durationInFrames": 62,
+   "beats": []
+  },
+  {
+   "n": 37,
+   "kind": "shot",
+   "chapter": "8 p.m.: An ordinary night",
+   "type": "2D",
+   "visual": "Demand chart: a line climbs past previous winter records toward a dotted ALL-TIME RECORD line.",
+   "text": "DEMAND → RECORD",
+   "from": 4149,
+   "durationInFrames": 95,
+   "beats": []
+  },
+  {
+   "n": 38,
+   "kind": "shot",
+   "chapter": "8 p.m.: An ordinary night",
+   "type": "3D",
+   "visual": "Street at night from above, quiet, snow falling, everything normal.",
+   "text": "",
+   "from": 4244,
+   "durationInFrames": 71,
+   "beats": []
+  },
+  {
+   "n": 39,
+   "kind": "shot",
+   "chapter": "8 p.m.: An ordinary night",
+   "type": "3D",
+   "visual": "Very slow push-in on the dark sky over the town; no sound but wind.",
+   "text": "",
+   "from": 4316,
+   "durationInFrames": 61,
+   "beats": []
+  },
+  {
+   "n": 40,
+   "kind": "shot",
+   "chapter": "8 p.m.: An ordinary night",
+   "type": "2D",
+   "visual": "Temperature counter falling one degree at a time over the quiet street.",
+   "text": "−8°F … −9°F … −10°F",
+   "from": 4376,
+   "durationInFrames": 177,
+   "beats": []
+  },
+  {
+   "n": 41,
+   "kind": "shot",
+   "chapter": "8 p.m.: An ordinary night",
+   "type": "3D",
+   "visual": "Control room: the frequency wall display, green, 60.00.",
+   "text": "60.00 Hz",
+   "from": 4553,
+   "durationInFrames": 61,
+   "beats": []
+  },
+  {
+   "n": 42,
+   "kind": "shot",
+   "chapter": "8 p.m.: An ordinary night",
+   "type": "3D",
+   "visual": "Two operators at desks exchange a look; one leans toward the screen.",
+   "text": "",
+   "from": 4614,
+   "durationInFrames": 132,
+   "beats": []
+  },
+  {
+   "n": 43,
+   "kind": "shot",
+   "chapter": "11 p.m.: Things start to freeze",
+   "type": "3D",
+   "visual": "Clock box changes; frost creeping over the edges of the frame.",
+   "text": "Clock box: 11:00 PM · −12°F",
+   "from": 4746,
+   "durationInFrames": 132,
+   "beats": [
+    {
+     "at": 38,
+     "visual": "The balance scale again: the supply side starts losing weights.",
+     "text": "SUPPLY STARTS TO FALL"
+    }
+   ]
+  },
+  {
+   "n": 44,
+   "kind": "shot",
+   "chapter": "11 p.m.: Things start to freeze",
+   "type": "3D",
+   "visual": "Gas wellhead in a snowy field, ice forming on the pipes; a valve frosts over.",
+   "text": "GAS WELLS FREEZE",
+   "from": 4878,
+   "durationInFrames": 121,
+   "beats": []
+  },
+  {
+   "n": 45,
+   "kind": "shot",
+   "chapter": "11 p.m.: Things start to freeze",
+   "type": "2D",
+   "visual": "Pipeline map: gas flow arrows thin out as homes and power plants pull harder.",
+   "text": "PRESSURE DROPS",
+   "from": 4998,
+   "durationInFrames": 187,
+   "beats": []
+  },
+  {
+   "n": 46,
+   "kind": "shot",
+   "chapter": "11 p.m.: Things start to freeze",
+   "type": "3D",
+   "visual": "Power plant at night, steam plumes, floodlights.",
+   "text": "",
+   "from": 5185,
+   "durationInFrames": 110,
+   "beats": []
+  },
+  {
+   "n": 47,
+   "kind": "shot",
+   "chapter": "11 p.m.: Things start to freeze",
+   "type": "2D",
+   "visual": "Cutaway: thin tube running from a pipe to a sensor box.",
+   "text": "SENSING LINE",
+   "from": 5295,
+   "durationInFrames": 119,
+   "beats": [
+    {
+     "at": 88,
+     "visual": "Ice crystals grow inside the tube.",
+     "text": "FROZEN"
+    }
+   ]
+  },
+  {
+   "n": 48,
+   "kind": "shot",
+   "chapter": "11 p.m.: Things start to freeze",
+   "type": "2D",
+   "visual": "Sensor display goes haywire; a big red TRIP light.",
+   "text": "SAFETY TRIP",
+   "from": 5414,
+   "durationInFrames": 141,
+   "beats": []
+  },
+  {
+   "n": 49,
+   "kind": "shot",
+   "chapter": "11 p.m.: Things start to freeze",
+   "type": "3D",
+   "visual": "Nuclear plant cooling tower; inset of a frozen tube next to a pencil for scale.",
+   "text": "THIS HAPPENED: TEXAS, 2021",
+   "from": 5555,
+   "durationInFrames": 126,
+   "beats": []
+  },
+  {
+   "n": 50,
+   "kind": "shot",
+   "chapter": "11 p.m.: Things start to freeze",
+   "type": "3D",
+   "visual": "Coal pile frozen solid; a bulldozer blade scraping uselessly.",
+   "text": "",
+   "from": 5681,
+   "durationInFrames": 143,
+   "beats": [
+    {
+     "at": 90,
+     "visual": "Wind turbine blades crusted in ice, slowing to a stop.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 51,
+   "kind": "shot",
+   "chapter": "11 p.m.: Things start to freeze",
+   "type": "2D",
+   "visual": "Power plant icons on the map; three of them show WON'T START.",
+   "text": "FAILED TO START",
+   "from": 5824,
+   "durationInFrames": 130,
+   "beats": []
+  },
+  {
+   "n": 52,
+   "kind": "shot",
+   "chapter": "11 p.m.: Things start to freeze",
+   "type": "3D",
+   "visual": "Control room: reserve gauge falls to zero; amber alarm light.",
+   "text": "Clock box: 1:00 AM · RESERVES 0%",
+   "from": 5954,
+   "durationInFrames": 113,
+   "beats": []
+  },
+  {
+   "n": 53,
+   "kind": "shot",
+   "chapter": "11 p.m.: Things start to freeze",
+   "type": "3D",
+   "visual": "Operator picks up a phone.",
+   "text": "",
+   "from": 6067,
+   "durationInFrames": 50,
+   "beats": []
+  },
+  {
+   "n": 54,
+   "kind": "shot",
+   "chapter": "11 p.m.: Things start to freeze",
+   "type": "2D",
+   "visual": "Map of a city split into blocks; blocks blink off and on.",
+   "text": "ROLLING BLACKOUTS",
+   "from": 6117,
+   "durationInFrames": 61,
+   "beats": []
+  },
+  {
+   "n": 55,
+   "kind": "shot",
+   "chapter": "11 p.m.: Things start to freeze",
+   "type": "3D",
+   "visual": "Street: one block of houses goes dark, then lights back on as the next block goes dark.",
+   "text": "15 MIN OFF · 15 MIN ON",
+   "from": 6178,
+   "durationInFrames": 178,
+   "beats": []
+  },
+  {
+   "n": 56,
+   "kind": "shot",
+   "chapter": "11 p.m.: Things start to freeze",
+   "type": "3D",
+   "visual": "Snowy compressor station in one of the dark blocks; its lights go out.",
+   "text": "GAS COMPRESSOR STATION",
+   "from": 6356,
+   "durationInFrames": 100,
+   "beats": []
+  },
+  {
+   "n": 57,
+   "kind": "shot",
+   "chapter": "11 p.m.: Things start to freeze",
+   "type": "2D",
+   "visual": "Pipe from the compressor branching to three power plant icons; flow stops.",
+   "text": "→ 3 POWER PLANTS",
+   "from": 6455,
+   "durationInFrames": 100,
+   "beats": []
+  },
+  {
+   "n": 58,
+   "kind": "shot",
+   "chapter": "11 p.m.: Things start to freeze",
+   "type": "2D",
+   "visual": "Loop diagram: GAS → POWER arrow, then POWER → GAS arrow; the loop starts spinning.",
+   "text": "LESS POWER → LESS GAS",
+   "from": 6555,
+   "durationInFrames": 148,
+   "beats": [
+    {
+     "at": 64,
+     "visual": "Loop spins faster, turns red.",
+     "text": "LESS GAS → LESS POWER"
+    }
+   ]
+  },
+  {
+   "n": 59,
+   "kind": "shot",
+   "chapter": "3:04 a.m.: The cascade",
+   "type": "3D",
+   "visual": "Clock box flips to 3:04; ice storm across transmission towers.",
+   "text": "Clock box: 3:04 AM · −24°F",
+   "from": 6704,
+   "durationInFrames": 143,
+   "beats": [
+    {
+     "at": 32,
+     "visual": "Close-up: ice thickening on a high-voltage line, sagging.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 60,
+   "kind": "shot",
+   "chapter": "3:04 a.m.: The cascade",
+   "type": "3D",
+   "visual": "The line sags into a tree; flash and arc; it goes dead.",
+   "text": "LINE TRIPS",
+   "from": 6847,
+   "durationInFrames": 72,
+   "beats": []
+  },
+  {
+   "n": 61,
+   "kind": "shot",
+   "chapter": "3:04 a.m.: The cascade",
+   "type": "2D",
+   "visual": "Network diagram: flow arrows reroute onto neighboring lines, which glow hot.",
+   "text": "",
+   "from": 6919,
+   "durationInFrames": 196,
+   "beats": [
+    {
+     "at": 94,
+     "visual": "Neighboring lines turn red.",
+     "text": "OVERLOAD"
+    },
+    {
+     "at": 130,
+     "visual": "They snap off one by one.",
+     "text": "+2 MIN"
+    }
+   ]
+  },
+  {
+   "n": 62,
+   "kind": "shot",
+   "chapter": "3:04 a.m.: The cascade",
+   "type": "3D",
+   "visual": "Control room: the readout drops to 59.50, amber.",
+   "text": "59.50 Hz",
+   "from": 7115,
+   "durationInFrames": 134,
+   "beats": [
+    {
+     "at": 87,
+     "visual": "59.30, red; alarm strobe.",
+     "text": "59.30 Hz"
+    }
+   ]
+  },
+  {
+   "n": 63,
+   "kind": "shot",
+   "chapter": "3:04 a.m.: The cascade",
+   "type": "2D",
+   "visual": "Map: automatic load shedding: city blocks go dark in rings.",
+   "text": "AUTOMATIC LOAD SHEDDING",
+   "from": 7249,
+   "durationInFrames": 98,
+   "beats": []
+  },
+  {
+   "n": 64,
+   "kind": "shot",
+   "chapter": "3:04 a.m.: The cascade",
+   "type": "3D",
+   "visual": "Readout hesitates at 59.28.",
+   "text": "",
+   "from": 7347,
+   "durationInFrames": 66,
+   "beats": [
+    {
+     "at": 37,
+     "visual": "…then ticks down again.",
+     "text": "59.27"
+    }
+   ]
+  },
+  {
+   "n": 65,
+   "kind": "shot",
+   "chapter": "3:04 a.m.: The cascade",
+   "type": "2D",
+   "visual": "Relay box on a power plant with a countdown timer.",
+   "text": "",
+   "from": 7413,
+   "durationInFrames": 133,
+   "beats": []
+  },
+  {
+   "n": 66,
+   "kind": "shot",
+   "chapter": "3:04 a.m.: The cascade",
+   "type": "2D",
+   "visual": "Generator turbine spinning slow, stress cracks glowing; breaker opens.",
+   "text": "DISCONNECT",
+   "from": 7546,
+   "durationInFrames": 122,
+   "beats": []
+  },
+  {
+   "n": 67,
+   "kind": "shot",
+   "chapter": "3:04 a.m.: The cascade",
+   "type": "2D",
+   "visual": "Power plant icons drop off the map one after another, frequency line falling with each.",
+   "text": "",
+   "from": 7668,
+   "durationInFrames": 181,
+   "beats": []
+  },
+  {
+   "n": 68,
+   "kind": "shot",
+   "chapter": "3:04 a.m.: The cascade",
+   "type": "2D kinetic",
+   "visual": "Navy card.",
+   "text": "ENGINEERS CALL IT…",
+   "from": 7849,
+   "durationInFrames": 101,
+   "beats": [
+    {
+     "at": 64,
+     "visual": "Word slams in.",
+     "text": "A CASCADE"
+    }
+   ]
+  },
+  {
+   "n": 69,
+   "kind": "shot",
+   "chapter": "3:04 a.m.: The cascade",
+   "type": "3D",
+   "visual": "Dominoes standing in the dark, each labeled: TRANSMISSION LINE, GAS COMPRESSOR, POWER PLANT, POWER PLANT, SUBSTATION, CITY.",
+   "text": "LIKE DOMINOES",
+   "from": 7950,
+   "durationInFrames": 212,
+   "beats": [
+    {
+     "at": 44,
+     "visual": "A finger reaches toward the first domino.",
+     "text": ""
+    },
+    {
+     "at": 125,
+     "visual": "Tap. It tips.",
+     "text": ""
+    },
+    {
+     "at": 147,
+     "visual": "Icon flash: a tree branch.",
+     "text": ""
+    },
+    {
+     "at": 174,
+     "visual": "Icon flash: a frozen sensor.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 70,
+   "kind": "shot",
+   "chapter": "3:04 a.m.: The cascade",
+   "type": "3D",
+   "visual": "Dominoes falling, each a little faster.",
+   "text": "",
+   "from": 8162,
+   "durationInFrames": 127,
+   "beats": []
+  },
+  {
+   "n": 71,
+   "kind": "shot",
+   "chapter": "3:04 a.m.: The cascade",
+   "type": "3D",
+   "visual": "Camera pulls back: the line keeps going.",
+   "text": "",
+   "from": 8289,
+   "durationInFrames": 98,
+   "beats": [
+    {
+     "at": 57,
+     "visual": "The line splits into branches.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 72,
+   "kind": "shot",
+   "chapter": "3:04 a.m.: The cascade",
+   "type": "3D",
+   "visual": "One domino knocks three.",
+   "text": "1 → 3",
+   "from": 8387,
+   "durationInFrames": 169,
+   "beats": [
+    {
+     "at": 72,
+     "visual": "Three knock ten.",
+     "text": "3 → 10"
+    },
+    {
+     "at": 126,
+     "visual": "Overhead: branching lines of falling dominoes spreading out of frame.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 73,
+   "kind": "shot",
+   "chapter": "3:04 a.m.: The cascade",
+   "type": "3D",
+   "visual": "A hand reaches in to catch one domino; the ones behind push it out of the way.",
+   "text": "EASY TO START · HARD TO STOP",
+   "from": 8556,
+   "durationInFrames": 119,
+   "beats": []
+  },
+  {
+   "n": 74,
+   "kind": "shot",
+   "chapter": "3:04 a.m.: The cascade",
+   "type": "3D",
+   "visual": "Dominoes falling too fast to see, motion blur.",
+   "text": "",
+   "from": 8675,
+   "durationInFrames": 148,
+   "beats": []
+  },
+  {
+   "n": 75,
+   "kind": "shot",
+   "chapter": "3:04 a.m.: The cascade",
+   "type": "2D kinetic",
+   "visual": "Split card.",
+   "text": "OPERATORS: SECONDS",
+   "from": 8823,
+   "durationInFrames": 113,
+   "beats": [
+    {
+     "at": 47,
+     "visual": "Second half.",
+     "text": "MACHINES: MILLISECONDS"
+    }
+   ]
+  },
+  {
+   "n": 76,
+   "kind": "shot",
+   "chapter": "3:04 a.m.: The cascade",
+   "type": "3D",
+   "visual": "Control room: operators on their feet, screens flashing red.",
+   "text": "",
+   "from": 8936,
+   "durationInFrames": 104,
+   "beats": []
+  },
+  {
+   "n": 77,
+   "kind": "shot",
+   "chapter": "3:04 a.m.: The cascade",
+   "type": "2D",
+   "visual": "Dominoes become the eastern US map, breaking into islands.",
+   "text": "Clock box: 3:16 AM",
+   "from": 9040,
+   "durationInFrames": 110,
+   "beats": []
+  },
+  {
+   "n": 78,
+   "kind": "shot",
+   "chapter": "3:04 a.m.: The cascade",
+   "type": "2D",
+   "visual": "Islands go dark one by one.",
+   "text": "DARK",
+   "from": 9150,
+   "durationInFrames": 207,
+   "beats": []
+  },
+  {
+   "n": 79,
+   "kind": "pause",
+   "chapter": "3:04 a.m.: The cascade",
+   "type": "3D",
+   "visual": "The snowy street, every window black, only wind (3 s, music only). Then the like-and-subscribe reminder card: LIKE, SUBSCRIBE and the bell clicked on the spoken words (separate clip remind.mp3).",
+   "text": "ENJOYING THE STORY?",
+   "from": 9357,
+   "durationInFrames": 99,
+   "beats": []
+  },
+  {
+   "n": 80,
+   "kind": "shot",
+   "chapter": "Hour one: the quiet",
+   "type": "3D",
+   "visual": "Dark living room, moonlight through the window, breath visible.",
+   "text": "Clock box: 3:20 AM · −25°F",
+   "from": 9457,
+   "durationInFrames": 54,
+   "beats": []
+  },
+  {
+   "n": 81,
+   "kind": "shot",
+   "chapter": "Hour one: the quiet",
+   "type": "3D",
+   "visual": "Slow push on a silent fridge; its little light off.",
+   "text": "",
+   "from": 9510,
+   "durationInFrames": 103,
+   "beats": [
+    {
+     "at": 32,
+     "visual": "Furnace vent with no air moving; a ribbon tied to it hangs still.",
+     "text": ""
+    },
+    {
+     "at": 68,
+     "visual": "Fridge close-up, silent.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 82,
+   "kind": "shot",
+   "chapter": "Hour one: the quiet",
+   "type": "2D",
+   "visual": "Furnace cutaway: igniter, controls, blower fan, each with a plug icon.",
+   "text": "GAS FURNACES NEED POWER TOO",
+   "from": 9614,
+   "durationInFrames": 175,
+   "beats": []
+  },
+  {
+   "n": 83,
+   "kind": "shot",
+   "chapter": "Hour one: the quiet",
+   "type": "2D",
+   "visual": "House icons with different heat sources; all show the same plug symbol, crossed out.",
+   "text": "IF IT NEEDS A PLUG, IT'S OFF",
+   "from": 9788,
+   "durationInFrames": 137,
+   "beats": []
+  },
+  {
+   "n": 84,
+   "kind": "shot",
+   "chapter": "Hour one: the quiet",
+   "type": "3D",
+   "visual": "Phone screen lighting a dark room, one bar.",
+   "text": "",
+   "from": 9926,
+   "durationInFrames": 136,
+   "beats": [
+    {
+     "at": 36,
+     "visual": "Cell tower in snow; battery icon in a cabinet at the base.",
+     "text": "BACKUP: A FEW HOURS"
+    }
+   ]
+  },
+  {
+   "n": 85,
+   "kind": "shot",
+   "chapter": "Hour one: the quiet",
+   "type": "3D",
+   "visual": "A generator at the tower base, fuel gauge falling.",
+   "text": "",
+   "from": 10061,
+   "durationInFrames": 94,
+   "beats": []
+  },
+  {
+   "n": 86,
+   "kind": "shot",
+   "chapter": "Hour one: the quiet",
+   "type": "3D",
+   "visual": "Sunrise over the frozen street; no smoke from chimneys.",
+   "text": "Clock box: 7:10 AM",
+   "from": 10155,
+   "durationInFrames": 115,
+   "beats": []
+  },
+  {
+   "n": 87,
+   "kind": "shot",
+   "chapter": "Hour one: the quiet",
+   "type": "2D",
+   "visual": "Two thermometers: OUTSIDE −20°F, INSIDE falling 62… 58… 54.",
+   "text": "INSIDE: −3°F PER HOUR",
+   "from": 10269,
+   "durationInFrames": 63,
+   "beats": []
+  },
+  {
+   "n": 88,
+   "kind": "shot",
+   "chapter": "Hour one: the quiet",
+   "type": "3D",
+   "visual": "A cold bedroom: a figure under a pile of blankets in an armchair, a framed family photo, frost on the window. Gentle, not distressing.",
+   "text": "",
+   "from": 10333,
+   "durationInFrames": 275,
+   "beats": [
+    {
+     "at": 102,
+     "visual": "Slow move toward a cold bedroom door, frost on the window.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 89,
+   "kind": "shot",
+   "chapter": "Hour one: the quiet",
+   "type": "3D",
+   "visual": "Slow pull back: the house alone on the street.",
+   "text": "",
+   "from": 10607,
+   "durationInFrames": 130,
+   "beats": [
+    {
+     "at": 88,
+     "visual": "Empty driveway, no footprints in the snow.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 90,
+   "kind": "shot",
+   "chapter": "Hour one: the quiet",
+   "type": "3D",
+   "visual": "A neighbor's door, closed.",
+   "text": "",
+   "from": 10737,
+   "durationInFrames": 51,
+   "beats": []
+  },
+  {
+   "n": 91,
+   "kind": "shot",
+   "chapter": "Hour one: the quiet",
+   "type": "3D",
+   "visual": "The dark house, getting smaller as the camera pulls away.",
+   "text": "",
+   "from": 10788,
+   "durationInFrames": 82,
+   "beats": []
+  },
+  {
+   "n": 92,
+   "kind": "shot",
+   "chapter": "Day two: everything depends on everything",
+   "type": "2D",
+   "visual": "Calendar flips.",
+   "text": "DAY 2",
+   "from": 10870,
+   "durationInFrames": 106,
+   "beats": [
+    {
+     "at": 37,
+     "visual": "Web of dependencies drawn on the navy grid: power in the middle.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 93,
+   "kind": "shot",
+   "chapter": "Day two: everything depends on everything",
+   "type": "3D",
+   "visual": "Water treatment plant, pumps silent.",
+   "text": "",
+   "from": 10976,
+   "durationInFrames": 105,
+   "beats": []
+  },
+  {
+   "n": 94,
+   "kind": "shot",
+   "chapter": "Day two: everything depends on everything",
+   "type": "3D",
+   "visual": "Backup generator running.",
+   "text": "",
+   "from": 11081,
+   "durationInFrames": 104,
+   "beats": [
+    {
+     "at": 50,
+     "visual": "Generator sputters.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 95,
+   "kind": "shot",
+   "chapter": "Day two: everything depends on everything",
+   "type": "3D",
+   "visual": "Kitchen faucet: a trickle, then nothing; boil-water notice on a phone.",
+   "text": "BOIL-WATER NOTICE",
+   "from": 11186,
+   "durationInFrames": 138,
+   "beats": []
+  },
+  {
+   "n": 96,
+   "kind": "shot",
+   "chapter": "Day two: everything depends on everything",
+   "type": "2D",
+   "visual": "Pipe cross-section: ice forming.",
+   "text": "",
+   "from": 11324,
+   "durationInFrames": 65,
+   "beats": []
+  },
+  {
+   "n": 97,
+   "kind": "shot",
+   "chapter": "Day two: everything depends on everything",
+   "type": "2D",
+   "visual": "Ice expands; pipe bursts; water sprays.",
+   "text": "",
+   "from": 11389,
+   "durationInFrames": 88,
+   "beats": []
+  },
+  {
+   "n": 98,
+   "kind": "shot",
+   "chapter": "Day two: everything depends on everything",
+   "type": "2D kinetic",
+   "visual": "Plumber's calendar fully booked.",
+   "text": "BOOKED FOR MONTHS",
+   "from": 11477,
+   "durationInFrames": 68,
+   "beats": []
+  },
+  {
+   "n": 99,
+   "kind": "shot",
+   "chapter": "Day two: everything depends on everything",
+   "type": "3D",
+   "visual": "Gas station canopy in snow, pumps dark.",
+   "text": "FUEL UNDERGROUND · NO POWER TO PUMP",
+   "from": 11546,
+   "durationInFrames": 117,
+   "beats": []
+  },
+  {
+   "n": 100,
+   "kind": "shot",
+   "chapter": "Day two: everything depends on everything",
+   "type": "3D",
+   "visual": "Fuel truck on an icy highway, crawling.",
+   "text": "",
+   "from": 11662,
+   "durationInFrames": 152,
+   "beats": []
+  },
+  {
+   "n": 101,
+   "kind": "shot",
+   "chapter": "Day two: everything depends on everything",
+   "type": "3D",
+   "visual": "Hospital at night, lit windows, generator exhaust.",
+   "text": "",
+   "from": 11815,
+   "durationInFrames": 107,
+   "beats": []
+  },
+  {
+   "n": 102,
+   "kind": "shot",
+   "chapter": "Day two: everything depends on everything",
+   "type": "2D",
+   "visual": "Diesel tank gauge dropping day by day; a truck icon with a question mark.",
+   "text": "HOW MUCH FUEL? NEXT TRUCK?",
+   "from": 11921,
+   "durationInFrames": 185,
+   "beats": []
+  },
+  {
+   "n": 103,
+   "kind": "shot",
+   "chapter": "Day two: everything depends on everything",
+   "type": "2D",
+   "visual": "Dependency web: every node with a backup icon.",
+   "text": "",
+   "from": 12106,
+   "durationInFrames": 55,
+   "beats": []
+  },
+  {
+   "n": 104,
+   "kind": "shot",
+   "chapter": "Day two: everything depends on everything",
+   "type": "2D",
+   "visual": "Backup links light up and all point back to the dead power node; they go dark together.",
+   "text": "",
+   "from": 12161,
+   "durationInFrames": 128,
+   "beats": []
+  },
+  {
+   "n": 105,
+   "kind": "shot",
+   "chapter": "Day two: everything depends on everything",
+   "type": "2D kinetic",
+   "visual": "Card.",
+   "text": "THE REAL LESSON",
+   "from": 12290,
+   "durationInFrames": 72,
+   "beats": []
+  },
+  {
+   "n": 106,
+   "kind": "shot",
+   "chapter": "Day two: everything depends on everything",
+   "type": "2D",
+   "visual": "Web shatters at every link at once.",
+   "text": "NOT ONE FAILURE · EVERY CONNECTION",
+   "from": 12361,
+   "durationInFrames": 153,
+   "beats": []
+  },
+  {
+   "n": 107,
+   "kind": "shot",
+   "chapter": "Day three: the black start",
+   "type": "3D",
+   "visual": "Control room at dawn, coffee cups, tired operators, a big black map.",
+   "text": "DAY 3",
+   "from": 12514,
+   "durationInFrames": 208,
+   "beats": [
+    {
+     "at": 171,
+     "visual": "Map is completely black.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 108,
+   "kind": "shot",
+   "chapter": "Day three: the black start",
+   "type": "2D",
+   "visual": "A giant light switch; a hand flips it; nothing happens.",
+   "text": "",
+   "from": 12722,
+   "durationInFrames": 67,
+   "beats": []
+  },
+  {
+   "n": 109,
+   "kind": "shot",
+   "chapter": "Day three: the black start",
+   "type": "2D",
+   "visual": "Power plant cutaway: pumps, fans, controls, each needing a plug.",
+   "text": "",
+   "from": 12789,
+   "durationInFrames": 149,
+   "beats": []
+  },
+  {
+   "n": 110,
+   "kind": "shot",
+   "chapter": "Day three: the black start",
+   "type": "2D",
+   "visual": "Plant icon with a 'NEEDS POWER TO START' tag.",
+   "text": "",
+   "from": 12938,
+   "durationInFrames": 100,
+   "beats": []
+  },
+  {
+   "n": 111,
+   "kind": "shot",
+   "chapter": "Day three: the black start",
+   "type": "2D",
+   "visual": "On the black map, a few special icons glow.",
+   "text": "BLACK-START UNITS",
+   "from": 13039,
+   "durationInFrames": 127,
+   "beats": []
+  },
+  {
+   "n": 112,
+   "kind": "shot",
+   "chapter": "Day three: the black start",
+   "type": "3D",
+   "visual": "Hydro dam in winter, water rushing through spillways.",
+   "text": "",
+   "from": 13165,
+   "durationInFrames": 120,
+   "beats": [
+    {
+     "at": 38,
+     "visual": "Small gas turbine with a battery bank.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 113,
+   "kind": "shot",
+   "chapter": "Day three: the black start",
+   "type": "2D kinetic",
+   "visual": "Card.",
+   "text": "A BLACK START",
+   "from": 13285,
+   "durationInFrames": 53,
+   "beats": []
+  },
+  {
+   "n": 114,
+   "kind": "shot",
+   "chapter": "Day three: the black start",
+   "type": "2D",
+   "visual": "A small island lights up: plant → line → substation → neighborhood.",
+   "text": "",
+   "from": 13338,
+   "durationInFrames": 182,
+   "beats": []
+  },
+  {
+   "n": 115,
+   "kind": "shot",
+   "chapter": "Day three: the black start",
+   "type": "2D",
+   "visual": "Load added in blocks; frequency wobbles; one island collapses and resets.",
+   "text": "",
+   "from": 13520,
+   "durationInFrames": 213,
+   "beats": []
+  },
+  {
+   "n": 116,
+   "kind": "shot",
+   "chapter": "Day three: the black start",
+   "type": "2D",
+   "visual": "Two islands' frequency dials line up; a switch closes; they merge.",
+   "text": "SYNC TO A FRACTION OF A HERTZ",
+   "from": 13733,
+   "durationInFrames": 187,
+   "beats": []
+  },
+  {
+   "n": 117,
+   "kind": "shot",
+   "chapter": "Day three: the black start",
+   "type": "2D",
+   "visual": "Timeline bar: summer restoration = 1–2 days.",
+   "text": "SUMMER: 1–2 DAYS",
+   "from": 13921,
+   "durationInFrames": 68,
+   "beats": []
+  },
+  {
+   "n": 118,
+   "kind": "shot",
+   "chapter": "Day three: the black start",
+   "type": "2D",
+   "visual": "Winter bar stretches longer; frozen plant and gas icons.",
+   "text": "WINTER: LONGER",
+   "from": 13988,
+   "durationInFrames": 136,
+   "beats": []
+  },
+  {
+   "n": 119,
+   "kind": "shot",
+   "chapter": "Day three: the black start",
+   "type": "2D",
+   "visual": "Map: city islands light up on day 3.",
+   "text": "DAY 3",
+   "from": 14124,
+   "durationInFrames": 138,
+   "beats": [
+    {
+     "at": 76,
+     "visual": "Patches remain dark.",
+     "text": "SOME: MORE THAN A WEEK"
+    }
+   ]
+  },
+  {
+   "n": 120,
+   "kind": "pause",
+   "chapter": "Day three: the black start",
+   "type": "3D",
+   "visual": "A single street light flickers on over the snowy street. Music only.",
+   "text": "",
+   "from": 14263,
+   "durationInFrames": 106,
+   "beats": []
+  },
+  {
+   "n": 121,
+   "kind": "shot",
+   "chapter": "Why it would happen",
+   "type": "2D",
+   "visual": "Case-file card on the navy grid.",
+   "text": "WHY?",
+   "from": 14369,
+   "durationInFrames": 82,
+   "beats": []
+  },
+  {
+   "n": 122,
+   "kind": "shot",
+   "chapter": "Why it would happen",
+   "type": "2D",
+   "visual": "Three slots appear.",
+   "text": "",
+   "from": 14451,
+   "durationInFrames": 66,
+   "beats": []
+  },
+  {
+   "n": 123,
+   "kind": "shot",
+   "chapter": "Why it would happen",
+   "type": "2D",
+   "visual": "Slot 1 fills.",
+   "text": "1 · PLANNING FOR THE AVERAGE DAY",
+   "from": 14517,
+   "durationInFrames": 78,
+   "beats": []
+  },
+  {
+   "n": 124,
+   "kind": "shot",
+   "chapter": "Why it would happen",
+   "type": "2D",
+   "visual": "Close-up: a few dollars of insulation wrapped on a sensing line.",
+   "text": "$",
+   "from": 14595,
+   "durationInFrames": 89,
+   "beats": []
+  },
+  {
+   "n": 125,
+   "kind": "shot",
+   "chapter": "Why it would happen",
+   "type": "2D",
+   "visual": "A plant-wide checklist with cost bars; a red pen strikes 'winterization'.",
+   "text": "",
+   "from": 14684,
+   "durationInFrames": 193,
+   "beats": []
+  },
+  {
+   "n": 126,
+   "kind": "shot",
+   "chapter": "Why it would happen",
+   "type": "3D",
+   "visual": "Frozen sensing line, ice crystals.",
+   "text": "",
+   "from": 14877,
+   "durationInFrames": 56,
+   "beats": []
+  },
+  {
+   "n": 127,
+   "kind": "shot",
+   "chapter": "Why it would happen",
+   "type": "2D",
+   "visual": "Slot 2 fills.",
+   "text": "2 · SYSTEMS THAT DEPEND ON EACH OTHER",
+   "from": 14933,
+   "durationInFrames": 116,
+   "beats": []
+  },
+  {
+   "n": 128,
+   "kind": "shot",
+   "chapter": "Why it would happen",
+   "type": "2D",
+   "visual": "Arrows appear on their words: GAS → POWER, POWER → GAS, POWER → WATER, FUEL → HOSPITALS.",
+   "text": "",
+   "from": 15050,
+   "durationInFrames": 186,
+   "beats": []
+  },
+  {
+   "n": 129,
+   "kind": "shot",
+   "chapter": "Why it would happen",
+   "type": "2D",
+   "visual": "A backup generator plugged into the dead grid, red X.",
+   "text": "",
+   "from": 15236,
+   "durationInFrames": 121,
+   "beats": []
+  },
+  {
+   "n": 130,
+   "kind": "shot",
+   "chapter": "Why it would happen",
+   "type": "2D",
+   "visual": "Slot 3 fills.",
+   "text": "3 · WARNINGS WITH NO OWNER",
+   "from": 15356,
+   "durationInFrames": 83,
+   "beats": []
+  },
+  {
+   "n": 131,
+   "kind": "shot",
+   "chapter": "Why it would happen",
+   "type": "2D",
+   "visual": "A stack of report covers: 2011, 2014, 2018, 2021, 2022, each landing on the pile.",
+   "text": "THIS HAPPENED: REPORT AFTER REPORT",
+   "from": 15440,
+   "durationInFrames": 170,
+   "beats": []
+  },
+  {
+   "n": 132,
+   "kind": "shot",
+   "chapter": "Why it would happen",
+   "type": "2D",
+   "visual": "A report lying on a frozen pipe.",
+   "text": "",
+   "from": 15610,
+   "durationInFrames": 73,
+   "beats": []
+  },
+  {
+   "n": 133,
+   "kind": "shot",
+   "chapter": "Why it would happen",
+   "type": "2D",
+   "visual": "A budget line with no name next to it; a name gets written in.",
+   "text": "",
+   "from": 15683,
+   "durationInFrames": 61,
+   "beats": []
+  },
+  {
+   "n": 134,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "3D",
+   "visual": "Snowy street at dawn, warm light starting to come back.",
+   "text": "",
+   "from": 15744,
+   "durationInFrames": 92,
+   "beats": []
+  },
+  {
+   "n": 135,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "2D",
+   "visual": "Card on the navy grid: a wrench and a checklist, no question marks.",
+   "text": "NONE OF THE FIXES ARE MYSTERIOUS",
+   "from": 15837,
+   "durationInFrames": 143,
+   "beats": []
+  },
+  {
+   "n": 136,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "2D",
+   "visual": "A path draws from a power plant to a living room; fix icons pop up along it.",
+   "text": "PLANT → FUEL → REGIONS → CONTROL ROOM → HOME",
+   "from": 15980,
+   "durationInFrames": 102,
+   "beats": []
+  },
+  {
+   "n": 137,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "3D",
+   "visual": "Power plant in snow, crews wrapping pipes.",
+   "text": "AT THE PLANTS",
+   "from": 16082,
+   "durationInFrames": 145,
+   "beats": []
+  },
+  {
+   "n": 138,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "2D",
+   "visual": "Pipe gets wrapped.",
+   "text": "",
+   "from": 16226,
+   "durationInFrames": 164,
+   "beats": [
+    {
+     "at": 35,
+     "visual": "Heat-tracing cable glows on a sensing line.",
+     "text": ""
+    },
+    {
+     "at": 77,
+     "visual": "Wind walls rise around equipment.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 139,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "2D",
+   "visual": "Inspector with a clipboard; a fine stamp.",
+   "text": "RULES · INSPECTIONS · FINES",
+   "from": 16391,
+   "durationInFrames": 169,
+   "beats": []
+  },
+  {
+   "n": 140,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "2D",
+   "visual": "Texas outline stamps 'DONE'; US map with a 'STANDARDS TIGHTENING' tag.",
+   "text": "THIS HAPPENED: TEXAS",
+   "from": 16559,
+   "durationInFrames": 176,
+   "beats": []
+  },
+  {
+   "n": 141,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "3D",
+   "visual": "Gas compressor station with its lights on, a green 'CRITICAL' tag.",
+   "text": "THE FUEL",
+   "from": 16736,
+   "durationInFrames": 240,
+   "beats": []
+  },
+  {
+   "n": 142,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "2D",
+   "visual": "Power plant with an on-site fuel tank and a dual-fuel switch.",
+   "text": "SECOND FUEL",
+   "from": 16976,
+   "durationInFrames": 207,
+   "beats": []
+  },
+  {
+   "n": 143,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "2D",
+   "visual": "US map: cold region blue, warm region orange.",
+   "text": "BETWEEN REGIONS",
+   "from": 17183,
+   "durationInFrames": 232,
+   "beats": []
+  },
+  {
+   "n": 144,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "2D",
+   "visual": "New high-voltage lines draw between regions; power flows from warm to cold.",
+   "text": "",
+   "from": 17416,
+   "durationInFrames": 161,
+   "beats": []
+  },
+  {
+   "n": 145,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "2D",
+   "visual": "Big battery containers at a substation; bar chart of battery capacity growing over ten years.",
+   "text": "GRID BATTERIES",
+   "from": 17577,
+   "durationInFrames": 232,
+   "beats": []
+  },
+  {
+   "n": 146,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "3D",
+   "visual": "Control room drill: operators with a 'RESTORATION DRILL' sign.",
+   "text": "PRACTICE",
+   "from": 17810,
+   "durationInFrames": 72,
+   "beats": []
+  },
+  {
+   "n": 147,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "2D",
+   "visual": "Control room drill: operators rehearse with a black map, practice islands lighting up.",
+   "text": "RESTORATION DRILL",
+   "from": 17882,
+   "durationInFrames": 161,
+   "beats": []
+  },
+  {
+   "n": 148,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "2D",
+   "visual": "Islands light up in quick succession on the map.",
+   "text": "DAYS, NOT WEEKS",
+   "from": 18042,
+   "durationInFrames": 157,
+   "beats": []
+  },
+  {
+   "n": 149,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "3D",
+   "visual": "Camera flies from the transmission line down to a single house.",
+   "text": "OUR HOMES",
+   "from": 18200,
+   "durationInFrames": 179,
+   "beats": []
+  },
+  {
+   "n": 150,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "2D",
+   "visual": "Smart thermostat graph: preheat in the afternoon, ease off at 8 p.m.",
+   "text": "PREHEAT · EASE OFF",
+   "from": 18378,
+   "durationInFrames": 199,
+   "beats": []
+  },
+  {
+   "n": 151,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "2D",
+   "visual": "Millions of thermostats on the map shave the 8 p.m. demand peak.",
+   "text": "× MILLIONS",
+   "from": 18577,
+   "durationInFrames": 156,
+   "beats": []
+  },
+  {
+   "n": 152,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "3D",
+   "visual": "House cutaway: solar panels on the roof, a battery in the garage.",
+   "text": "",
+   "from": 18733,
+   "durationInFrames": 261,
+   "beats": [
+    {
+     "at": 224,
+     "visual": "Label.",
+     "text": "A MICROGRID"
+    }
+   ]
+  },
+  {
+   "n": 153,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "3D",
+   "visual": "Street goes dark; this house stays lit; furnace fan, fridge and phone icons glow.",
+   "text": "",
+   "from": 18994,
+   "durationInFrames": 178,
+   "beats": []
+  },
+  {
+   "n": 154,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "3D",
+   "visual": "Electric car in the driveway with a cable to the house.",
+   "text": "VEHICLE-TO-HOME",
+   "from": 19172,
+   "durationInFrames": 161,
+   "beats": []
+  },
+  {
+   "n": 155,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "2D",
+   "visual": "Map: thousands of home battery dots pulse together like one power plant.",
+   "text": "VIRTUAL POWER PLANT",
+   "from": 19334,
+   "durationInFrames": 275,
+   "beats": [
+    {
+     "at": 182,
+     "visual": "Arrows from every battery dot flow into the grid at the evening peak.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 156,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "3D",
+   "visual": "More and more houses on the street stay lit.",
+   "text": "",
+   "from": 19609,
+   "durationInFrames": 228,
+   "beats": []
+  },
+  {
+   "n": 157,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "3D",
+   "visual": "A small wall-mounted battery, not a giant one.",
+   "text": "",
+   "from": 19837,
+   "durationInFrames": 74,
+   "beats": []
+  },
+  {
+   "n": 158,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "2D",
+   "visual": "Battery gauge with four essentials lighting up: furnace fan, fridge, lights, phones.",
+   "text": "1–2 DAYS OF ESSENTIALS",
+   "from": 19911,
+   "durationInFrames": 282,
+   "beats": []
+  },
+  {
+   "n": 159,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "3D",
+   "visual": "A family in a lit living room on a dark street, the battery's small status light glowing.",
+   "text": "THE STRETCH THAT MATTERS",
+   "from": 20193,
+   "durationInFrames": 82,
+   "beats": []
+  },
+  {
+   "n": 160,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "2D",
+   "visual": "Price tag falling.",
+   "text": "",
+   "from": 20276,
+   "durationInFrames": 98,
+   "beats": []
+  },
+  {
+   "n": 161,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "2D",
+   "visual": "Three logos-free icons join hands: POWER COMPANY + BATTERY MAKER + GOVERNMENT PROGRAM; price tag drops to a few hundred dollars.",
+   "text": "A FEW HUNDRED DOLLARS",
+   "from": 20373,
+   "durationInFrames": 223,
+   "beats": []
+  },
+  {
+   "n": 162,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "2D",
+   "visual": "Two-sided deal card.",
+   "text": "",
+   "from": 20596,
+   "durationInFrames": 311,
+   "beats": [
+    {
+     "at": 35,
+     "visual": "Left: house powered in an outage. Right: arrow from battery to grid on a cold night.",
+     "text": "YOUR BACKUP · THEIR HELP"
+    },
+    {
+     "at": 268,
+     "visual": "Stamp.",
+     "text": "EVERYBODY WINS"
+    }
+   ]
+  },
+  {
+   "n": 163,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "2D",
+   "visual": "A small program icon grows larger.",
+   "text": "",
+   "from": 20907,
+   "durationInFrames": 75,
+   "beats": []
+  },
+  {
+   "n": 164,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "2D",
+   "visual": "Subsidy coins flow to three houses: an older couple, a rural farmhouse, an apartment.",
+   "text": "",
+   "from": 20982,
+   "durationInFrames": 261,
+   "beats": []
+  },
+  {
+   "n": 165,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "3D",
+   "visual": "The street at night: more windows stay lit.",
+   "text": "",
+   "from": 21243,
+   "durationInFrames": 185,
+   "beats": []
+  },
+  {
+   "n": 166,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "2D",
+   "visual": "Energy mix comparison begins.",
+   "text": "",
+   "from": 21429,
+   "durationInFrames": 110,
+   "beats": []
+  },
+  {
+   "n": 167,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "2D",
+   "visual": "Left: one fuel through one pipe; pipe freezes, all lights go out.",
+   "text": "ONE FUEL",
+   "from": 21539,
+   "durationInFrames": 173,
+   "beats": []
+  },
+  {
+   "n": 168,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "2D",
+   "visual": "Right: wind (cold-weather kit), solar, batteries, dual-fuel plant; some fail, lights stay on.",
+   "text": "MANY SOURCES",
+   "from": 21712,
+   "durationInFrames": 250,
+   "beats": []
+  },
+  {
+   "n": 169,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "2D kinetic",
+   "visual": "Card.",
+   "text": "VARIETY IS RESILIENCE",
+   "from": 21962,
+   "durationInFrames": 145,
+   "beats": [
+    {
+     "at": 64,
+     "visual": "Clean sky over the town.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 170,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "3D",
+   "visual": "Inside a home: a small kit: blankets, water, a power bank.",
+   "text": "FOR THE REST OF US",
+   "from": 22106,
+   "durationInFrames": 179,
+   "beats": []
+  },
+  {
+   "n": 171,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "3D",
+   "visual": "Someone knocking on an older neighbor's door, snow falling.",
+   "text": "CHECK ON NEIGHBORS",
+   "from": 22285,
+   "durationInFrames": 177,
+   "beats": []
+  },
+  {
+   "n": 172,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "3D",
+   "visual": "Control room, calm, the 60.00 readout in green.",
+   "text": "",
+   "from": 22462,
+   "durationInFrames": 115,
+   "beats": []
+  },
+  {
+   "n": 173,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "3D",
+   "visual": "Slow push-in on the 60.00 Hz readout.",
+   "text": "60.00 Hz",
+   "from": 22577,
+   "durationInFrames": 228,
+   "beats": [
+    {
+     "at": 99,
+     "visual": "Readout ticks; still 60.00.",
+     "text": ""
+    },
+    {
+     "at": 170,
+     "visual": "Snowy night outside the control room window.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 174,
+   "kind": "shot",
+   "chapter": "The same night, done right",
+   "type": "2D",
+   "visual": "The clock spins back to 6 p.m.; replay icon.",
+   "text": "REPLAY",
+   "from": 22806,
+   "durationInFrames": 65,
+   "beats": []
+  },
+  {
+   "n": 175,
+   "kind": "shot",
+   "chapter": "The same night, done right",
+   "type": "2D",
+   "visual": "Same weather map, same arctic air.",
+   "text": "",
+   "from": 22870,
+   "durationInFrames": 89,
+   "beats": []
+  },
+  {
+   "n": 176,
+   "kind": "shot",
+   "chapter": "The same night, done right",
+   "type": "3D",
+   "visual": "Ohio bath, warm light (callback).",
+   "text": "8:00 PM · OHIO",
+   "from": 22959,
+   "durationInFrames": 228,
+   "beats": [
+    {
+     "at": 97,
+     "visual": "Georgia living room (callback).",
+     "text": ""
+    },
+    {
+     "at": 148,
+     "visual": "Pennsylvania gamer (callback).",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 177,
+   "kind": "shot",
+   "chapter": "The same night, done right",
+   "type": "2D",
+   "visual": "Smart thermostat curve: preheated, easing off at 8 p.m.",
+   "text": "SMARTER THERMOSTATS",
+   "from": 23187,
+   "durationInFrames": 62,
+   "beats": []
+  },
+  {
+   "n": 178,
+   "kind": "shot",
+   "chapter": "The same night, done right",
+   "type": "3D",
+   "visual": "Afternoon sun in a living room as the thermostat preheats; cut to 8 p.m. as it eases off a degree.",
+   "text": "PREHEATED · EASING OFF",
+   "from": 23249,
+   "durationInFrames": 198,
+   "beats": []
+  },
+  {
+   "n": 179,
+   "kind": "shot",
+   "chapter": "The same night, done right",
+   "type": "3D",
+   "visual": "Power plant in snow, sensing lines with glowing heat tracing.",
+   "text": "11:00 PM",
+   "from": 23447,
+   "durationInFrames": 82,
+   "beats": []
+  },
+  {
+   "n": 180,
+   "kind": "shot",
+   "chapter": "The same night, done right",
+   "type": "3D",
+   "visual": "Compressor station lights on, CRITICAL tag; plant steam keeps flowing.",
+   "text": "",
+   "from": 23529,
+   "durationInFrames": 244,
+   "beats": [
+    {
+     "at": 188,
+     "visual": "Wide: the power plant's steam plumes keep rising into the freezing night.",
+     "text": "THE PLANTS KEEP RUNNING"
+    }
+   ]
+  },
+  {
+   "n": 181,
+   "kind": "shot",
+   "chapter": "The same night, done right",
+   "type": "3D",
+   "visual": "3 a.m.: the line sags into the tree again; arc.",
+   "text": "3:04 AM",
+   "from": 23773,
+   "durationInFrames": 114,
+   "beats": []
+  },
+  {
+   "n": 182,
+   "kind": "shot",
+   "chapter": "The same night, done right",
+   "type": "3D",
+   "visual": "Ice on the line, close.",
+   "text": "",
+   "from": 23887,
+   "durationInFrames": 57,
+   "beats": []
+  },
+  {
+   "n": 183,
+   "kind": "shot",
+   "chapter": "The same night, done right",
+   "type": "2D",
+   "visual": "Map: thousands of home battery dots push power into the grid.",
+   "text": "",
+   "from": 23944,
+   "durationInFrames": 152,
+   "beats": []
+  },
+  {
+   "n": 184,
+   "kind": "shot",
+   "chapter": "The same night, done right",
+   "type": "2D",
+   "visual": "Power flows in from a warmer region along new lines.",
+   "text": "",
+   "from": 24096,
+   "durationInFrames": 77,
+   "beats": []
+  },
+  {
+   "n": 185,
+   "kind": "shot",
+   "chapter": "The same night, done right",
+   "type": "3D",
+   "visual": "Control room: readout dips to 59.90.",
+   "text": "",
+   "from": 24173,
+   "durationInFrames": 149,
+   "beats": [
+    {
+     "at": 58,
+     "visual": "Holds at 59.90.",
+     "text": "59.90 Hz"
+    },
+    {
+     "at": 111,
+     "visual": "Climbs back to 60.00; operators exhale.",
+     "text": "60.00 Hz"
+    }
+   ]
+  },
+  {
+   "n": 186,
+   "kind": "shot",
+   "chapter": "The same night, done right",
+   "type": "3D",
+   "visual": "A neighbor knocks; the door opens; warm light spills out.",
+   "text": "",
+   "from": 24322,
+   "durationInFrames": 146,
+   "beats": []
+  },
+  {
+   "n": 187,
+   "kind": "shot",
+   "chapter": "The same night, done right",
+   "type": "3D",
+   "visual": "Sunrise over the street, every chimney steaming, every window warm.",
+   "text": "Clock box: 7:10 AM",
+   "from": 24468,
+   "durationInFrames": 98,
+   "beats": []
+  },
+  {
+   "n": 188,
+   "kind": "shot",
+   "chapter": "The same night, done right",
+   "type": "2D kinetic",
+   "visual": "A newspaper with an empty front page.",
+   "text": "",
+   "from": 24566,
+   "durationInFrames": 91,
+   "beats": [
+    {
+     "at": 46,
+     "visual": "A video player with nothing to play.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 189,
+   "kind": "shot",
+   "chapter": "The same night, done right",
+   "type": "3D",
+   "visual": "Slow pull back over the whole town in morning light.",
+   "text": "",
+   "from": 24657,
+   "durationInFrames": 58,
+   "beats": []
+  },
+  {
+   "n": 190,
+   "kind": "shot",
+   "chapter": "The same night, done right",
+   "type": "2D kinetic",
+   "visual": "Card.",
+   "text": "BORING IS THE GOAL",
+   "from": 24715,
+   "durationInFrames": 156,
+   "beats": []
+  },
+  {
+   "n": 191,
+   "kind": "shot",
+   "chapter": "End",
+   "type": "End card",
+   "visual": "The video's title over a quiet night street with every window lit.",
+   "text": "STAY WARM OUT THERE",
+   "from": 24870,
+   "durationInFrames": 939,
+   "beats": [
+    {
+     "at": 36,
+     "visual": "Like-and-subscribe demo clicks LIKE, SUBSCRIBE and the bell on the spoken words; then 20 s of plain end-screen space with music fading.",
+     "text": "LIKE · SUBSCRIBE"
+    }
+   ]
+  }
+ ]
+}
