@@ -227,8 +227,13 @@ export const Cockpit: React.FC<CockpitProps> = ({
   fuelPage = false,
 }) => {
   const shell = useToon("#3a4049");
-  const panel = useToon("#2c3139");
-  const glare = useToon("#22262c");
+  // Instrument panels: a lighter Boeing-style gray with a little self-light, so screens and
+  // dials read clearly even in the shadow of the glareshield or at night.
+  const panel = useMemo(
+    () => new THREE.MeshToonMaterial({ color: "#58616c", emissive: "#2a3038", gradientMap: toonGradient() }),
+    [],
+  );
+  const glare = useToon("#3a4049");
   const floor = useToon("#30343a");
   const frame = useToon("#1d2127");
   const lit = useGlow(colors.amber, 1);
