@@ -942,25 +942,35 @@ export const Shot70: React.FC = () => {
   const abs = useAbs(70);
   const { durationInFrames: d } = shotByNumber(70);
   const p = lerp(f, 0, d, 0, 1, Easing.inOut(Easing.sin));
-  const cam: CameraSpec = { position: mix3(p, [-30, 92, 6], [-26, 80, 3]), target: [2, 0, 0], fov: 44 };
+  // Camera centered on the jet's axis, so the wings sit level on screen.
+  const cam: CameraSpec = { position: mix3(p, [-30, 92, 0], [-26, 80, 0]), target: [2, 0, 0], fov: 44 };
   const a = toScreen(cam, [-8.4, 0.8, -23.8]);
   const b = toScreen(cam, [-8.4, 0.8, 23.8]);
   const dimAt = local(70, "S101:wingspan") - 6;
   const draw = interpolate(f, [dimAt, dimAt + 18], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
   const text = useEnter(local(70, "S101:hundred") - 6, 200, 16);
-  const y = Math.min(a[1], b[1]) - 110;
-  const mid = (a[0] + b[0]) / 2;
-  const half = ((b[0] - a[0]) / 2) * draw;
+  // Dimension line parallel to the wingtip-to-wingtip axis, offset toward the nose.
+  const mid: P = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+  const len = Math.hypot(b[0] - a[0], b[1] - a[1]);
+  const angle = (Math.atan2(b[1] - a[1], b[0] - a[0]) * 180) / Math.PI;
+  const off = -110;
+  const half = (len / 2) * draw;
   return (
     <AbsoluteFill>
       <CruiseScene camera={cam} abs={abs} leftStop={LEFT_STOP()} rightStop={RIGHT_STOP()} sky={SKY_DUSK} fog={FOG_DUSK} contrails={false} jet={{ rat: 1, ratSpin: abs * 0.9 }} />
       <svg width={1920} height={1080} style={{ position: "absolute" }}>
-        <g opacity={draw > 0 ? 1 : 0} stroke={colors.white} strokeWidth={5} style={{ filter: "drop-shadow(2px 3px 0 rgba(0,0,0,0.5))" }}>
-          <line x1={a[0]} y1={a[1]} x2={a[0]} y2={y - 20} strokeDasharray="10 8" opacity={draw} />
-          <line x1={b[0]} y1={b[1]} x2={b[0]} y2={y - 20} strokeDasharray="10 8" opacity={draw} />
-          <line x1={mid - half} y1={y} x2={mid + half} y2={y} />
-          <path d={`M ${mid - half + 26} ${y - 16} L ${mid - half} ${y} L ${mid - half + 26} ${y + 16}`} fill="none" />
-          <path d={`M ${mid + half - 26} ${y - 16} L ${mid + half} ${y} L ${mid + half - 26} ${y + 16}`} fill="none" />
+        <g
+          transform={`translate(${mid[0]} ${mid[1]}) rotate(${angle})`}
+          opacity={draw > 0 ? 1 : 0}
+          stroke={colors.white}
+          strokeWidth={5}
+          style={{ filter: "drop-shadow(2px 3px 0 rgba(0,0,0,0.5))" }}
+        >
+          <line x1={-len / 2} y1={0} x2={-len / 2} y2={off - 20} strokeDasharray="10 8" opacity={draw} />
+          <line x1={len / 2} y1={0} x2={len / 2} y2={off - 20} strokeDasharray="10 8" opacity={draw} />
+          <line x1={-half} y1={off} x2={half} y2={off} />
+          <path d={`M ${-half + 26} ${off - 16} L ${-half} ${off} L ${-half + 26} ${off + 16}`} fill="none" />
+          <path d={`M ${half - 26} ${off - 16} L ${half} ${off} L ${half - 26} ${off + 16}`} fill="none" />
         </g>
       </svg>
       <TopCard text="WINGSPAN 156 ft (47.6 m)" p={text} />
