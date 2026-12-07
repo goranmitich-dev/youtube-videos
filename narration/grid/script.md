@@ -140,23 +140,27 @@ Two. Systems that depend on each other fail together. Gas needs power. Power nee
 
 Three. Warnings with no owner. In real life, every big cold-weather scare has ended with a report and a list of recommendations. Recommendations don't insulate pipes. Somebody with a budget has to.
 
-## 10. Making sure it never happens (8:35 – 9:50)
+## 10. Making sure it never happens (8:35 – 10:40)
 
-So how do we make sure this night stays a story? The good news is that none of the fixes are mysterious. Most of them are already starting.
+So how do we make sure this night stays a story? The good news is that none of the fixes are mysterious. Most of them have already started. And they run all the way from the power plant to your living room.
 
-First, build for the worst night, not the average one. Wrap the pipes. Heat the sensing lines. Put walls around equipment that sits out in the wind. And make it a rule, with real inspections and real fines, not a suggestion in a report. Texas did exactly that after its close call, and national cold-weather standards are getting tougher too.
+It starts at the plants themselves. Build for the worst night, not the average one. Wrap the pipes. Heat the sensing lines. Put walls around equipment that sits out in the wind. And make it a rule, with real inspections and real fines, not a suggestion in a report. Texas did exactly that after its close call, and national cold-weather standards are getting tougher too.
 
-Second, cut the loops. Gas facilities that keep power plants running should be marked as critical, so a rolling blackout never switches them off. Power plants can keep fuel on site, or be able to burn a second fuel, so one frozen pipeline can't take them down.
+Then there's the fuel. Gas facilities that keep power plants running should be marked as critical, so a rolling blackout never switches them off. And power plants can keep fuel on site, or be able to burn a second fuel, so one frozen pipeline can't take them down.
 
-Third, build more ways to share. When one region is freezing, another one usually isn't. More high-voltage lines between regions let a cold grid borrow power from a warmer one. And big batteries, which barely existed on the grid ten years ago, can now cover the evening peak while plants struggle to start.
+Between regions, the answer is more ways to share. When one part of the country is freezing, another part usually isn't. More high-voltage lines between regions let a cold grid borrow power from a warmer one. And big batteries, which barely existed on the grid ten years ago, can now cover the evening peak while slower plants struggle to start.
 
-Fourth, use the demand side. A smart thermostat that preheats your house in the afternoon and eases off at eight p.m. barely changes your comfort. Multiply that by millions of homes, and it takes the edge off the worst hour of the night.
+In the control rooms, it's practice. Black-start units get tested, and operators rehearse rebuilding the grid island by island, so that if the worst ever happens, the dark lasts days, not weeks.
 
-And fifth, practice the restart. Black-start units get tested, and operators rehearse rebuilding the grid island by island, so that if the worst ever happens, the dark lasts days, not weeks.
+And then there's the part of the grid that's changing fastest. The edges. Our homes.
 
-Sixth, and this one is new: the grid is starting to grow at the edges. Solar panels on the roof, and a battery in the garage, can turn a house into its own tiny power system. A microgrid. When the grid goes down, the house disconnects and keeps the furnace fan, the fridge and the phones running. Some electric cars can do the same thing, running a house for days from the battery in the driveway.
+A smart thermostat that preheats your house in the afternoon and eases off at eight p.m. barely changes your comfort. Multiply that by millions of homes, and it takes the edge off the worst hour of the night.
+
+Go one step further, and solar panels on the roof with a battery in the garage can turn a house into its own tiny power system. A microgrid. When the grid goes down, the house disconnects and keeps the furnace fan, the fridge and the phones running. Some electric cars can do the same thing, running a house for days from the battery in the driveway.
 
 And when the grid is up, thousands of those home batteries can work together, like one big power plant, and push power back at the worst hour of the night. The more homes that can stand on their own, the fewer people are left in the cold, and the less the grid has to carry on its worst night.
+
+The catch is the price. Right now, a home battery system costs about as much as a used car, and the people who need it most are often the least able to pay for it. This is where public money could do a lot of good. Rebates and subsidies that bring the cost down, especially for older people, rural homes and low-income families, would make every neighborhood a little more resilient. And every house that can ride out a blackout on its own is one less emergency on the worst night of the year.
 
 That's the bigger picture with newer, cleaner technology, too. A grid that leans on one fuel, delivered through one set of pipelines, can fail all at once. A grid with wind built for the cold, solar, batteries, and power plants that can switch fuels has a lot more ways to keep the lights on. Variety is resilience. And cleaner air is a pretty nice bonus.
 
@@ -200,3 +204,4 @@ What if the grid failed on the coldest night of the year? Let's make sure we nev
 - *["Largest machine ever built": a common description of the North American grid (National Academy of Engineering called electrification the greatest engineering achievement of the 20th century). Kept as a figure of speech.]*
 - *[Fixes (section 10): Texas SB 3 (2021) weatherization rules with PUC inspections and penalties; NERC cold-weather standards EOP-012 revised after 2021 and 2022; critical gas facilities mapped and exempted from load shed in Texas (SB 3); dual-fuel / on-site fuel and firm gas contracts recommended by FERC/NERC; interregional transmission (DOE and FERC studies show winter benefits); grid batteries grew from almost nothing to tens of gigawatts in the US, led by Texas and California; demand response and smart-thermostat preheating programs exist at many utilities; black-start testing and restoration drills are NERC requirements (EOP-005). Kept general where numbers change fast.]*
 - *[Home microgrids: rooftop solar plus home batteries with automatic islanding (a transfer switch disconnects the house from the grid); several electric pickups and cars support vehicle-to-home backup power, a few days for a typical home depending on use. Virtual power plants that pool home batteries already run in California, Texas and New England. Winterized wind turbines run reliably in cold climates (Canada, Scandinavia); many Texas turbines in 2021 lacked cold-weather packages. Phrase "cleaner air is a pretty nice bonus" keeps it light, not preachy.]*
+- *[Home battery cost "about as much as a used car": installed whole-home battery systems typically run roughly $10,000–$20,000 before incentives. Subsidies: the federal 30% residential clean energy tax credit for solar and batteries (25D) ended for systems installed after December 31, 2025; some states and utilities still offer rebates. The script argues for subsidies in general and names no current program, so it stays true as programs change.]*
