@@ -25,6 +25,7 @@ How this channel's videos are made, written after the first one, **"Sweden Spent
   - **Visual:** reuse `LikeSubscribe` in `src/gimli/shots/Chapter4.tsx`: an "ENJOYING THE STORY?" card, LIKE / SUBSCRIBE / bell buttons, and a cursor that clicks each one on the spoken word ("like", "subscribe", "support"), with bursts and SUBSCRIBE turning to a gray "SUBSCRIBED ✓".
   - **Audio:** record the line as its own clip (`public/<video>/remind.mp3`, same voice and model; about 100 credits) and play it in a `hold_after` gap in shots.json (`hold_seconds` ≈ clip length + 0.4 s), so the main narration doesn't need re-recording. Caption it by adding its word timings as extra caption pages (see `REMIND_WORDS` in Chapter4.tsx and `src/gimli/Captions.tsx`).
   - Plan both reminders in the script and storyboard from the start.
+- **End screen space (owner's request, every video):** finish each video with **20 seconds of blank space** after the narration and end card, so YouTube can place its end-screen elements (links to other videos, subscribe button). Keep it visually quiet: a plain background, with the music fading out. No text, captions or graphics where the end-screen elements go. Add it as the last shot in shots.json (a `pause_after` of 20 s on the final sentence) so the timeline and the full render include it.
 
 ## 2. Working with the channel owner
 
