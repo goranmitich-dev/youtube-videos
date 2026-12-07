@@ -152,7 +152,8 @@ The full guide is `narration/vasa/style-guide.md`. In short:
   - One array of `{name, file, from, dur, vol, fadeIn, fadeOut, loop?}` in `VasaVideo.tsx`, rendered as `<Sequence>` + `<Audio>` with a volume envelope.
   - Place each sound by word cue (`cueFrame(...)`) or by shot (`sh(n).from`).
   - Vasa used: harbor ambience, storm, wax-seal stamp, shipyard, frost, ballast stones, running crew, hull creak, drawer, water gushing, sinking, ink stamp (three times), underwater loop, winch, breaking the surface.
-- **Final loudness:** about -14 LUFS, true peak no higher than -1 dBFS. The full render overshot to +0.4 dBFS, so always finish with `scripts/finish-audio.sh out/<video>-full.mp4`.
+- **Final loudness:** about -14 LUFS, true peak no higher than -1 dBFS. Full renders come out off target (Vasa +0.4 dBFS peak; Gimli -16.9 LUFS), so always finish with `scripts/finish-audio.sh out/<video>-full.mp4`: it adds the gain to reach -14 LUFS and limits peaks at 4x oversampling (a plain 48 kHz limiter let peaks through to +0.9 dBFS).
+- **Flicker check on a full render:** `flicker-check.py` streams frames, so it works on the whole video; every hit should be at a shot start or beat in `timeline.json`.
 
 ## 9. Archival photos (Wikimedia Commons)
 
