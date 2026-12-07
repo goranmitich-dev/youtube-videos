@@ -39,6 +39,7 @@ How this channel's videos are made, written after the first one, **"Sweden Spent
   7. Description.
   8. Titles.
   9. Thumbnails.
+- **Costs: always give ElevenLabs costs in both credits and dollars** (owner's request). Rate on this account: about **$0.20 per 1,000 credits** (a 190-credit image was billed at 3.8 cents). Example: "about 1,200 credits (≈ $0.24)".
 - **Ask before spending ElevenLabs credits on sound effects.** Propose the list with where each one goes; generate only after a yes. Voiceover and thumbnail images were requested directly; still give the cost.
 - **Sources:** the owner likes real archival photos where they exist. Check licenses and credit every one.
 - **Git:**
