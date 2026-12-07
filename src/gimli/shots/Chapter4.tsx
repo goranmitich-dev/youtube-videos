@@ -904,24 +904,151 @@ export const Shot55: React.FC = () => {
   );
 };
 
-/** Shot 56: the notebook closes; the jet's silhouette over it. */
-export const Shot56: React.FC = () => {
-  const f = useCurrentFrame();
-  const close = interpolate(f, [0, 22], [0, 1], { ...clamp, easing: ease });
-  const jet = interpolate(f, [16, 34], [0, 1], clamp);
+/* ------------------------------------------------------------------ like & subscribe */
+
+const ThumbUp: React.FC<{ fill: number; size?: number }> = ({ fill, size = 120 }) => (
+  <svg width={size} height={size} viewBox="0 0 100 100">
+    <path
+      d="M 12 46 L 28 46 L 28 88 L 12 88 Z M 32 46 L 48 16 C 56 14 60 20 58 28 L 55 40 L 82 40 C 90 40 93 47 90 54 L 82 82 C 80 87 76 88 72 88 L 32 88 Z"
+      fill={fill > 0.5 ? "#3ea6ff" : "none"}
+      stroke={fill > 0.5 ? "#3ea6ff" : colors.ink}
+      strokeWidth={7}
+      strokeLinejoin="round"
+    />
+  </svg>
+);
+
+const Bell: React.FC<{ ring: number; size?: number }> = ({ ring, size = 110 }) => (
+  <svg width={size} height={size} viewBox="0 0 100 100" style={{ overflow: "visible" }}>
+    <g transform={`rotate(${Math.sin(ring * Math.PI * 6) * 22 * (1 - ring)} 50 12)`}>
+      <path d="M 50 12 C 30 12 24 30 24 46 L 24 64 L 14 76 L 86 76 L 76 64 L 76 46 C 76 30 70 12 50 12 Z" fill={ring > 0 ? colors.gold : "none"} stroke={colors.ink} strokeWidth={7} strokeLinejoin="round" />
+      <circle cx={50} cy={86} r={8} fill={colors.ink} />
+    </g>
+    {ring > 0 && ring < 1
+      ? [-1, 1].map((sd) => (
+          <g key={sd} stroke={colors.gold} strokeWidth={6} strokeLinecap="round" opacity={1 - ring}>
+            <path d={`M ${50 + sd * 44} 30 Q ${50 + sd * 54} 46 ${50 + sd * 44} 62`} fill="none" />
+            <path d={`M ${50 + sd * 56} 22 Q ${50 + sd * 70} 46 ${50 + sd * 56} 70`} fill="none" />
+          </g>
+        ))
+      : null}
+  </svg>
+);
+
+const Cursor: React.FC = () => (
+  <svg width={70} height={90} viewBox="0 0 70 90" style={{ filter: "drop-shadow(4px 5px 0 rgba(0,0,0,0.4))" }}>
+    <path d="M 4 4 L 4 70 L 20 56 L 32 84 L 44 78 L 32 52 L 54 52 Z" fill="#fff" stroke={colors.ink} strokeWidth={5} strokeLinejoin="round" />
+  </svg>
+);
+
+/** Burst of short rays around a point, 0..1. */
+const Burst: React.FC<{ p: number; color: string; r?: number }> = ({ p, color, r = 90 }) =>
+  p > 0 && p < 1 ? (
+    <svg width={r * 3} height={r * 3} style={{ position: "absolute", left: "50%", top: "50%", translate: "-50% -50%", pointerEvents: "none" }}>
+      {Array.from({ length: 10 }, (_, i) => {
+        const a = (i / 10) * Math.PI * 2;
+        const r0 = r * (0.6 + 0.5 * p);
+        const r1 = r0 + 26 * (1 - p);
+        return (
+          <line key={i} x1={r * 1.5 + Math.cos(a) * r0} y1={r * 1.5 + Math.sin(a) * r0} x2={r * 1.5 + Math.cos(a) * r1} y2={r * 1.5 + Math.sin(a) * r1} stroke={color} strokeWidth={7} strokeLinecap="round" opacity={1 - p} />
+        );
+      })}
+    </svg>
+  ) : null;
+
+/**
+ * Quick like-and-subscribe reminder: the buttons pop in, a cursor clicks LIKE,
+ * then SUBSCRIBE, then the bell. `g` is frames since it started.
+ */
+const LikeSubscribe: React.FC<{ g: number }> = ({ g }) => {
+  const popIn = (at: number) => interpolate(g, [at, at + 8], [0, 1], { ...clamp, easing: Easing.out(Easing.back(2.2)) });
+  const LIKE = 24;
+  const SUB = 46;
+  const BELL = 64;
+  const press = (at: number) => 1 - 0.12 * interpolate(g, [at - 2, at, at + 4], [0, 1, 0], clamp);
+  const burst = (at: number) => interpolate(g, [at, at + 12], [0, 1], clamp);
+  // Button centers (video px)
+  const pts: [number, number][] = [
+    [500, 560],
+    [960, 560],
+    [1420, 560],
+  ];
+  const path: [number, number, number][] = [
+    [0, 1500, 900],
+    [LIKE - 2, pts[0][0] + 10, pts[0][1] + 20],
+    [SUB - 2, pts[1][0] + 40, pts[1][1] + 20],
+    [BELL - 2, pts[2][0] + 10, pts[2][1] + 20],
+    [BELL + 30, pts[2][0] + 160, pts[2][1] + 260],
+  ];
+  const tx = path.map((q) => q[0]);
+  const cx = interpolate(g, tx, path.map((q) => q[1]), { ...clamp, easing: Easing.inOut(Easing.quad) });
+  const cy = interpolate(g, tx, path.map((q) => q[2]), { ...clamp, easing: Easing.inOut(Easing.quad) });
+  const subbed = g >= SUB;
+  const title = popIn(0);
+  const box: React.CSSProperties = {
+    position: "absolute",
+    translate: "-50% -50%",
+    display: "flex",
+    alignItems: "center",
+    gap: 18,
+    border: `4px solid ${colors.ink}`,
+    boxShadow: "8px 10px 0 rgba(0,0,0,0.4)",
+    fontFamily: fonts.mono,
+    fontWeight: 700,
+    fontSize: 54,
+    letterSpacing: 3,
+  };
   return (
-    <GridBackground>
-      <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingBottom: 80 }}>
-        <div style={{ scale: "0.9" }}>
-          <Notebook ticks={1} close={close} />
-        </div>
-      </AbsoluteFill>
-      <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingBottom: 80, paddingLeft: 690 }}>
-        <div style={{ opacity: jet, scale: String(interpolate(jet, [0, 1], [0.9, 1])) }}>
-          <PlaneIcon size={420} color={colors.parchment} rotate={90} />
-        </div>
-      </AbsoluteFill>
-    </GridBackground>
+    <AbsoluteFill>
+      <div style={{ position: "absolute", left: 960, top: 360, translate: "-50% -50%", opacity: title, scale: String(interpolate(title, [0, 1], [0.8, 1])) }}>
+        <ParchmentCard style={{ fontSize: 56, fontWeight: 700, letterSpacing: 5, whiteSpace: "nowrap" }}>ENJOYING THE STORY?</ParchmentCard>
+      </div>
+      <div style={{ ...box, left: pts[0][0], top: pts[0][1], padding: "14px 34px", borderRadius: 60, background: "#f4efe2", color: g >= LIKE ? "#1f6fd1" : colors.ink, scale: String(popIn(6) * press(LIKE) * (g >= LIKE && g < LIKE + 8 ? 1.08 : 1)) }}>
+        <ThumbUp fill={g >= LIKE ? 1 : 0} size={84} /> LIKE
+        <Burst p={burst(LIKE)} color="#3ea6ff" r={110} />
+      </div>
+      <div style={{ ...box, left: pts[1][0], top: pts[1][1], padding: "22px 0", width: 470, justifyContent: "center", borderRadius: 12, background: subbed ? "#4a4e55" : "#d6262e", color: "#fff", scale: String(popIn(10) * press(SUB)) }}>
+        {subbed ? "SUBSCRIBED ✓" : "SUBSCRIBE"}
+        <Burst p={burst(SUB)} color="#d6262e" r={150} />
+      </div>
+      <div style={{ ...box, left: pts[2][0], top: pts[2][1], padding: 14, borderRadius: "50%", background: "#f4efe2", scale: String(popIn(14) * press(BELL)) }}>
+        <Bell ring={interpolate(g, [BELL, BELL + 26], [0, 1], clamp)} size={92} />
+      </div>
+      <div style={{ position: "absolute", left: cx, top: cy, opacity: interpolate(g, [4, 10], [0, 1], clamp) }}>
+        <Cursor />
+      </div>
+    </AbsoluteFill>
   );
 };
 
+/** Shot 56: the notebook closes; the jet's silhouette over it; then a like-and-subscribe reminder (music only). */
+export const Shot56: React.FC = () => {
+  const f = useCurrentFrame();
+  const { durationInFrames: d } = shotByNumber(56);
+  const close = interpolate(f, [0, 22], [0, 1], { ...clamp, easing: ease });
+  const jet = interpolate(f, [16, 34], [0, 1], clamp);
+  const REMIND = 40;
+  const away = interpolate(f, [REMIND - 4, REMIND + 6], [1, 0], clamp);
+  const fadeOut = interpolate(f, [d - 8, d], [1, 0], clamp);
+  return (
+    <GridBackground>
+      <AbsoluteFill style={{ opacity: away }}>
+        <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingBottom: 80 }}>
+          <div style={{ scale: "0.9" }}>
+            <Notebook ticks={1} close={close} />
+          </div>
+        </AbsoluteFill>
+        <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingBottom: 80, paddingLeft: 690 }}>
+          <div style={{ opacity: jet, scale: String(interpolate(jet, [0, 1], [0.9, 1])) }}>
+            <PlaneIcon size={420} color={colors.parchment} rotate={90} />
+          </div>
+        </AbsoluteFill>
+      </AbsoluteFill>
+      {f >= REMIND ? (
+        <AbsoluteFill style={{ opacity: fadeOut }}>
+          <LikeSubscribe g={f - REMIND} />
+        </AbsoluteFill>
+      ) : null}
+    </GridBackground>
+  );
+};

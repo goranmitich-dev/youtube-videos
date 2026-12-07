@@ -54,6 +54,10 @@ for s in data["shots"]:
     if "pause_after" in s:
         n = int(s["pause_after"][1:])
         pauses.append((sentences[n - 1][-1]["endMs"] / 1000 + 0.25, s["seconds"]))
+    # A held shot: a music-only gap after sentence `hold_after`, inside this shot (no new shot).
+    if "hold_after" in s:
+        n = int(s["hold_after"][1:])
+        pauses.append((sentences[n - 1][-1]["endMs"] / 1000 + 0.25, s["hold_seconds"]))
 pauses.sort()
 
 

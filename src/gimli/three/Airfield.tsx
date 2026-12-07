@@ -44,14 +44,14 @@ const Runway: React.FC<{ z: number }> = ({ z }) => {
       </mesh>
       {dashes.map((x) => (
         <mesh key={x} position={[x, 0.22, 0]} rotation={[-Math.PI / 2, 0, 0]} material={paint}>
-          <planeGeometry args={[30, 0.9]} />
+          <planeGeometry args={[30, 1.5]} />
         </mesh>
       ))}
       {/* threshold bars at both ends */}
       {[-1, 1].map((e) =>
-        Array.from({ length: 8 }, (_, i) => (
-          <mesh key={`${e}-${i}`} position={[e * (RWY_LEN / 2 - 30), 0.22, -24 + i * 6.8 + (i >= 4 ? 6 : 0) - 3]} rotation={[-Math.PI / 2, 0, 0]} material={paint}>
-            <planeGeometry args={[40, 3]} />
+        [-22, -12, 12, 22].map((z) => (
+          <mesh key={`${e}${z}`} position={[e * (RWY_LEN / 2 - 30), 0.25, z]} rotation={[-Math.PI / 2, 0, 0]} material={paint}>
+            <planeGeometry args={[40, 6]} />
           </mesh>
         )),
       )}
@@ -288,10 +288,6 @@ export const Airfield: React.FC<{ frame: number; crowd?: boolean }> = ({ frame, 
       }).filter((p) => Math.abs(p.z) > 520 || Math.abs(p.x) > RWY_LEN / 2 + 300),
     [patchColors.length],
   );
-  const town = useMemo(
-    () => Array.from({ length: 60 }, (_, i) => ({ x: 1200 + rand(i + 700) * 900, z: 1700 + rand(i + 800) * 600, h: 5 + rand(i + 900) * 6 })),
-    [],
-  );
   return (
     <group>
       <mesh position={[0, 0, 0]} rotation={[-Math.PI / 2, 0, 0]} material={ground} renderOrder={-1000}>
@@ -310,12 +306,6 @@ export const Airfield: React.FC<{ frame: number; crowd?: boolean }> = ({ frame, 
       <mesh position={[0, 0.06, 2600 + 7000]} rotation={[-Math.PI / 2, 0, 0]} material={lake} renderOrder={-400}>
         <planeGeometry args={[30000, 14000]} />
       </mesh>
-      {/* the town of Gimli on the shore */}
-      {town.map((b, i) => (
-        <mesh key={i} position={[b.x, b.h / 2, b.z]} material={i % 3 ? hangar : roof}>
-          <boxGeometry args={[14, b.h, 12]} />
-        </mesh>
-      ))}
       <Runway z={RWY_L_Z} />
       <Runway z={RWY_R_Z} />
       {/* connecting taxiway */}

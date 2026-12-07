@@ -51,6 +51,8 @@ export const Scene3D: React.FC<{
   sun?: { position: [number, number, number]; color: string; intensity: number };
   /** Logarithmic depth buffer: for huge scenes with flat layers close together (no z-fighting). */
   logDepth?: boolean;
+  /** Render at 2× and scale down (supersampling): steadies thin, distant detail. Slower. */
+  supersample?: boolean;
 }> = ({
   camera,
   children,
@@ -60,6 +62,7 @@ export const Scene3D: React.FC<{
   fogRange,
   sun = { position: [-30, 22, 25], color: "#ffd59a", intensity: 2.4 },
   logDepth = false,
+  supersample = false,
 }) => {
   const { width, height } = useVideoConfig();
   const frame = useCurrentFrame();
@@ -92,6 +95,7 @@ export const Scene3D: React.FC<{
       <ThreeCanvas
         width={width}
         height={height}
+        dpr={supersample ? 2 : 1}
         gl={{ alpha: true, antialias: true, preserveDrawingBuffer: true, logarithmicDepthBuffer: logDepth }}
         onCreated={(state) => {
           state.gl.localClippingEnabled = true;

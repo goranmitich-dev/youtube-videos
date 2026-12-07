@@ -483,8 +483,10 @@
   {
    "cue": "S77",
    "type": "2D",
-   "visual": "The notebook closes; the jet's silhouette over it.",
-   "text": ""
+   "visual": "The notebook closes; the jet's silhouette over it. Then a quick like-and-subscribe reminder (music only).",
+   "text": "LIKE · SUBSCRIBE",
+   "hold_after": "S77",
+   "hold_seconds": 3
   },
   {
    "chapter": "41,000 feet"
