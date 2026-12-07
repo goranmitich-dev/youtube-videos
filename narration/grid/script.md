@@ -100,7 +100,7 @@ Most gas furnaces stop too, by the way. They need electricity for the igniter, t
 
 Your phone still works. The cell towers have backup batteries. Some last a few hours. Some have generators, and generators need fuel.
 
-By sunrise, a typical house has lost a good part of its heat. Outside it's minus twenty. Inside, it's dropping a few degrees every hour, and the most dangerous place in America is a cold bedroom with an elderly person in it who doesn't want to bother anyone.
+By sunrise, a typical house has lost a good part of its heat. Outside it's minus twenty. Inside, it's dropping a few degrees every hour, and the most dangerous place in America is a cold bedroom with an elderly person in it who doesn't want to bother anyone. Or worse, who doesn't have anyone to bother. No family nearby. No neighbor who knows to knock. Just a dark house, getting colder.
 
 ## 7. Day two: everything depends on everything (5:05 – 6:20)
 
@@ -140,11 +140,25 @@ Two. Systems that depend on each other fail together. Gas needs power. Power nee
 
 Three. Warnings with no owner. In real life, every big cold-weather scare has ended with a report and a list of recommendations. Recommendations don't insulate pipes. Somebody with a budget has to.
 
-The good news: after some very close calls, a lot of that work is finally happening. Plants are being winterized. Gas and power companies are being told to talk to each other. The grid you have today is tougher than the one you had five years ago.
+## 10. Making sure it never happens (8:35 – 9:50)
 
-But the number on the wall still has to stay at sixty. Every second. Every night. Especially the coldest one.
+So how do we make sure this night stays a story? The good news is that none of the fixes are mysterious. Most of them are already starting.
 
-## 10. End card
+First, build for the worst night, not the average one. Wrap the pipes. Heat the sensing lines. Put walls around equipment that sits out in the wind. And make it a rule, with real inspections and real fines, not a suggestion in a report. Texas did exactly that after its close call, and national cold-weather standards are getting tougher too.
+
+Second, cut the loops. Gas facilities that keep power plants running should be marked as critical, so a rolling blackout never switches them off. Power plants can keep fuel on site, or be able to burn a second fuel, so one frozen pipeline can't take them down.
+
+Third, build more ways to share. When one region is freezing, another one usually isn't. More high-voltage lines between regions let a cold grid borrow power from a warmer one. And big batteries, which barely existed on the grid ten years ago, can now cover the evening peak while plants struggle to start.
+
+Fourth, use the demand side. A smart thermostat that preheats your house in the afternoon and eases off at eight p.m. barely changes your comfort. Multiply that by millions of homes, and it takes the edge off the worst hour of the night.
+
+And fifth, practice the restart. Black-start units get tested, and operators rehearse rebuilding the grid island by island, so that if the worst ever happens, the dark lasts days, not weeks.
+
+There's a part for the rest of us, too. Keep some blankets, water and a charged power bank for the bad night. And when a big freeze is coming, check on the people near you who live alone. That one costs nothing at all.
+
+The grid you have today is tougher than the one you had five years ago. But the number on the wall still has to stay at sixty. Every second. Every night. Especially the coldest one.
+
+## 11. End card
 
 What if the grid failed on the coldest night of the year? Let's make sure we never find out. Thanks for watching.
 
@@ -178,4 +192,4 @@ What if the grid failed on the coldest night of the year? Let's make sure we nev
 - *[Water systems losing pressure, boil-water notices, burst pipes on thaw: Texas 2021 (millions under boil-water notices); Jackson, Mississippi and Memphis, December 2022–2023.]*
 - *[Black start: units able to start without grid power (hydro, gas turbines with batteries or diesel starters); build islands, add load in blocks, synchronize. ERCOT's own estimate for a full black start: days to weeks; its CEO said weeks or longer in deep cold. About half of Texas's black-start units had problems during the 2021 storm.]*
 - *["Largest machine ever built": a common description of the North American grid (National Academy of Engineering called electrification the greatest engineering achievement of the 20th century). Kept as a figure of speech.]*
-- *[Fixes: Texas SB 3 (2021) weatherization rules; NERC cold-weather standards EOP-012 revised after 2021 and 2022; FERC pushing gas–electric coordination. Kept general.]*
+- *[Fixes (section 10): Texas SB 3 (2021) weatherization rules with PUC inspections and penalties; NERC cold-weather standards EOP-012 revised after 2021 and 2022; critical gas facilities mapped and exempted from load shed in Texas (SB 3); dual-fuel / on-site fuel and firm gas contracts recommended by FERC/NERC; interregional transmission (DOE and FERC studies show winter benefits); grid batteries grew from almost nothing to tens of gigawatts in the US, led by Texas and California; demand response and smart-thermostat preheating programs exist at many utilities; black-start testing and restoration drills are NERC requirements (EOP-005). Kept general where numbers change fast.]*
