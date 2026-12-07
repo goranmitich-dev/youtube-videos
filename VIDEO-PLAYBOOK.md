@@ -73,6 +73,7 @@ For a new video, create `narration/<video>/`, `public/<video>/` and `src/<video>
 
 ## 4. Script
 
+- **Length:** the owner is fine with longer videos when the story needs it (the grid video runs about 14 minutes; "A longer video is fine. Don't trim."). Mention the length, but don't push to cut.
 - Aim for **~1,200–1,350 words** at ~150 wpm for 8:00–9:00 of narration. With pauses that lands at 8:15–9:30.
 - Short sentences, one idea each. Numbers written as words in the narration ("sixty-four cannons"), digits on screen.
 - Keep to what the main sources agree on; word uncertain points carefully ("at least thirty", "nobody can prove"); leave a fact-check note.
