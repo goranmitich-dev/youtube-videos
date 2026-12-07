@@ -223,24 +223,6 @@ const Hangar: React.FC = () => {
           ))}
         </group>
       ))}
-      {/* Work stands */}
-      {[
-        [8, -9],
-        [-10, 9],
-      ].map(([x, z], i) => (
-        <group key={i} position={[x, 0, z]}>
-          <mesh position={[0, 2.5, 0]}>
-            <boxGeometry args={[4, 0.3, 2]} />
-            <meshToonMaterial color="#d8b23a" gradientMap={toon} />
-          </mesh>
-          {[-1.8, 1.8].map((dx) => (
-            <mesh key={dx} position={[dx, 1.25, 0]}>
-              <boxGeometry args={[0.2, 2.5, 0.2]} />
-              <meshToonMaterial color="#8a7424" gradientMap={toon} />
-            </mesh>
-          ))}
-        </group>
-      ))}
     </group>
   );
 };
@@ -438,7 +420,7 @@ export const Shot18: React.FC = () => {
   return (
     <AbsoluteFill style={{ filter: "sepia(0.25)" }}>
       <CockpitScene camera={cam}>
-        <Cockpit classic engineerHighlight={hl} seatsLit={0.6} />
+        <Cockpit classic engineerHighlight={hl} seatsLit={0.6} engineerSeat={false} />
       </CockpitScene>
       <Label
         text="FLIGHT ENGINEER"

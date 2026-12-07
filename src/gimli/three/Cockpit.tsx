@@ -208,6 +208,8 @@ export type CockpitProps = {
   seatsLit?: number;
   /** Show a ghost outline of a third (engineer) seat in the modern cockpit. */
   ghostSeat?: number;
+  /** Show the flight engineer's seat (classic cockpit only). */
+  engineerSeat?: boolean;
   /** Amber highlight on the flight engineer's fuel dials (classic). */
   engineerHighlight?: number;
   /** Show the lower center screen as the fuel page instead of alerts. */
@@ -220,6 +222,7 @@ export const Cockpit: React.FC<CockpitProps> = ({
   fuelGauges = 1,
   seatsLit = 0,
   ghostSeat = 0,
+  engineerSeat = true,
   engineerHighlight = 0,
   fuelPage = false,
 }) => {
@@ -359,7 +362,7 @@ export const Cockpit: React.FC<CockpitProps> = ({
               );
             })}
           </group>
-          <Seat position={[-0.9, 0, 0.6]} rotation={-Math.PI / 2} lit={seatsLit} />
+          {engineerSeat ? <Seat position={[-0.9, 0, 0.6]} rotation={-Math.PI / 2} lit={seatsLit} /> : null}
         </group>
       ) : null}
     </group>

@@ -143,48 +143,69 @@ const skinPoint = (x: number, phi: number) => {
   return { p, n };
 };
 
-/** Windshield: two front panes and two side panes each side, set on the nose skin. */
+/** Windshield: one continuous level band of glass wrapping around the nose. */
 const CockpitWindows: React.FC = () => {
-  const glass = useToon("#22344d");
-  const frame = useToon("#111820");
-  const panes = useMemo(() => {
-    const deg = Math.PI / 180;
-    const list: { x: number; phi: number; w: number; h: number }[] = [];
-    // All panes sit on one level band (y = BAND above the fuselage axis), from the
-    // front pair back along each side; phi is solved so each lands on the skin.
-    const BAND = 1.12;
-    const stations = [23.3, 22.75, 22.1, 21.4];
-    for (const side of [-1, 1]) {
-      stations.forEach((x, i) => {
-        const r = radiusAt(x) * 1.04;
-        const phi = Math.acos(Math.min(0.99, (BAND - centerYAt(x)) / r));
-        list.push({ x, phi: side * phi, w: i === 0 ? 0.62 : 0.74, h: 0.5 });
-      });
-    }
-    void deg;
-    return list.map((q) => {
-      const { p, n } = skinPoint(q.x, q.phi);
-      // Keep each pane level: its width runs along the horizontal tangent of the skin,
-      // so the bottom edges sit level like a real windshield, not tilted with the curve.
-      const across = new THREE.Vector3().crossVectors(new THREE.Vector3(0, 1, 0), n).normalize();
-      const up = new THREE.Vector3().crossVectors(n, across).normalize();
-      const m = new THREE.Matrix4().makeBasis(across, up, n);
-      const quat = new THREE.Quaternion().setFromRotationMatrix(m);
-      return { pos: p.add(n.clone().multiplyScalar(0.02)), quat, w: q.w, h: q.h };
+  const { frameGeom, glassGeom } = useMemo(() => {
+    const BAND = 1.45; // height of the band's center above the fuselage axis
+    const X_BACK = 20.9; // aft end of the side windows
+    // phi at which the band meets the skin at station x
+    const phiAt = (x: number) => Math.acos(Math.max(-1, Math.min(1, (BAND - centerYAt(x)) / (radiusAt(x) * 1.04))));
+    // Station x where the band reaches angle phi (phi shrinks toward the nose): bisection.
+    let xTip = X_BACK;
+    while (phiAt(xTip + 0.01) > 1e-3 && xTip < NOSE) xTip += 0.01;
+    const phiBack = phiAt(X_BACK);
+    const xFor = (phi: number) => {
+      let lo = X_BACK;
+      let hi = xTip;
+      for (let k = 0; k < 40; k++) {
+        const m = (lo + hi) / 2;
+        if (phiAt(m) > phi) lo = m;
+        else hi = m;
+      }
+      return (lo + hi) / 2;
+    };
+    const N = 160;
+    const pts = Array.from({ length: N + 1 }, (_, i) => {
+      const phi = -phiBack + (2 * phiBack * i) / N;
+      return skinPoint(xFor(Math.abs(phi)), phi);
     });
+    const frames = pts.map((q, i) => {
+      const a = pts[Math.max(0, i - 1)].p;
+      const b = pts[Math.min(N, i + 1)].p;
+      const t = b.clone().sub(a).normalize();
+      let up = new THREE.Vector3().crossVectors(t, q.n).normalize();
+      if (up.y < 0) up = up.negate();
+      return { p: q.p, n: q.n, t, up };
+    });
+    const ribbon = (h: number, off: number) => {
+      const pos: number[] = [];
+      const idx: number[] = [];
+      frames.forEach(({ p, n, up }, i) => {
+        for (const s of [-1, 1]) {
+          const v = p.clone().addScaledVector(n, off).addScaledVector(up, (s * h) / 2);
+          pos.push(v.x, v.y, v.z);
+        }
+        if (i < N) {
+          const k = i * 2;
+          idx.push(k, k + 2, k + 1, k + 1, k + 2, k + 3);
+        }
+      });
+      const g = new THREE.BufferGeometry();
+      g.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3));
+      g.setIndex(idx);
+      g.computeVertexNormals();
+      return g;
+    };
+    return { frameGeom: ribbon(0.66, 0.03), glassGeom: ribbon(0.5, 0.055) };
   }, []);
   return (
     <group>
-      {panes.map((q, i) => (
-        <group key={i} position={q.pos} quaternion={q.quat}>
-          <mesh material={frame}>
-            <boxGeometry args={[q.w + 0.12, q.h + 0.12, 0.05]} />
-          </mesh>
-          <mesh position={[0, 0, 0.03]} material={glass}>
-            <boxGeometry args={[q.w, q.h, 0.05]} />
-          </mesh>
-        </group>
-      ))}
+      <mesh geometry={frameGeom}>
+        <meshToonMaterial attach="material" color="#111820" side={THREE.DoubleSide} gradientMap={toonGradient()} />
+      </mesh>
+      <mesh geometry={glassGeom}>
+        <meshToonMaterial attach="material" color="#22344d" side={THREE.DoubleSide} gradientMap={toonGradient()} />
+      </mesh>
     </group>
   );
 };
