@@ -467,7 +467,12 @@ const GaugeIcon: React.FC = () => (
     <text y={14} textAnchor="middle" fill={colors.ink} fontFamily={fonts.mono} fontSize={22} fontWeight={600}>
       - - -
     </text>
-    <path d="M -30 -26 L -8 -6 L -16 4 L 10 22 L 30 30" fill="none" stroke={colors.redBright} strokeWidth={4} strokeLinejoin="round" />
+    <g fill="none" stroke={colors.ink} strokeWidth={2} strokeLinejoin="round" strokeLinecap="round" opacity={0.85}>
+      <path d="M -34 -22 L -12 -6 L -18 6 L 6 20 L 28 30" />
+      <path d="M -12 -6 L 4 -20 L 12 -36" />
+      <path d="M -18 6 L -34 14" />
+      <path d="M 6 20 L 10 38" />
+    </g>
   </svg>
 );
 const CalculatorIcon: React.FC = () => (

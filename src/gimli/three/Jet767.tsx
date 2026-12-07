@@ -150,17 +150,24 @@ const CockpitWindows: React.FC = () => {
   const panes = useMemo(() => {
     const deg = Math.PI / 180;
     const list: { x: number; phi: number; w: number; h: number }[] = [];
+    // All panes sit on one level band (y = BAND above the fuselage axis), from the
+    // front pair back along each side; phi is solved so each lands on the skin.
+    const BAND = 1.12;
+    const stations = [23.3, 22.75, 22.1, 21.4];
     for (const side of [-1, 1]) {
-      list.push({ x: 22.75, phi: side * 22 * deg, w: 0.78, h: 0.62 });
-      list.push({ x: 22.3, phi: side * 52 * deg, w: 0.9, h: 0.6 });
-      list.push({ x: 21.55, phi: side * 70 * deg, w: 0.7, h: 0.5 });
+      stations.forEach((x, i) => {
+        const r = radiusAt(x) * 1.04;
+        const phi = Math.acos(Math.min(0.99, (BAND - centerYAt(x)) / r));
+        list.push({ x, phi: side * phi, w: i === 0 ? 0.62 : 0.74, h: 0.5 });
+      });
     }
+    void deg;
     return list.map((q) => {
       const { p, n } = skinPoint(q.x, q.phi);
-      // Pane width runs around the nose; height runs fore-aft along the skin.
-      const around = new THREE.Vector3(0, -Math.sin(q.phi), Math.cos(q.phi));
-      const up = new THREE.Vector3().crossVectors(n, around).normalize();
-      const across = new THREE.Vector3().crossVectors(up, n).normalize();
+      // Keep each pane level: its width runs along the horizontal tangent of the skin,
+      // so the bottom edges sit level like a real windshield, not tilted with the curve.
+      const across = new THREE.Vector3().crossVectors(new THREE.Vector3(0, 1, 0), n).normalize();
+      const up = new THREE.Vector3().crossVectors(n, across).normalize();
       const m = new THREE.Matrix4().makeBasis(across, up, n);
       const quat = new THREE.Quaternion().setFromRotationMatrix(m);
       return { pos: p.add(n.clone().multiplyScalar(0.02)), quat, w: q.w, h: q.h };
