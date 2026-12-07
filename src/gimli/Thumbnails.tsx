@@ -43,7 +43,7 @@ export const GimliNoEngines: React.FC<{ circle?: Ellipse }> = ({ circle = [800, 
     <Vignette strength={0.35} />
     <RedEllipse e={circle} />
     <ParchmentTag text="23 JUL 1983" style={{ left: 50, top: 50, fontSize: 64 }} />
-    <BigText lines={["NO ENGINES"]} underline={[0]} size={190} align="center" style={{ left: 0, right: 0, bottom: 44 }} />
+    <BigText lines={["NO ENGINES"]} underline={[0]} size={230} stretch={1.28} align="center" style={{ left: 0, right: 0, bottom: 44 }} />
   </AbsoluteFill>
 );
 
@@ -55,7 +55,7 @@ export const GimliWrongUnit: React.FC<{ circle?: Ellipse }> = ({ circle = [1185,
     <Vignette strength={0.35} />
     <RedEllipse e={circle} />
     <ParchmentTag text="POUNDS ≠ KILOS" style={{ left: 50, top: 50, fontSize: 64, ...RED_TAG }} />
-    <BigText lines={["WRONG UNIT?"]} underline={[0]} size={200} align="center" style={{ left: 0, right: 0, bottom: 44 }} />
+    <BigText lines={["OUT OF FUEL"]} underline={[0]} size={200} align="center" style={{ left: 0, right: 0, bottom: 44 }} />
   </AbsoluteFill>
 );
 
