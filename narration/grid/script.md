@@ -194,16 +194,20 @@ And that's the whole goal. The best thing a power grid can ever be on the coldes
 
 *[On screen, silent: the video's title over a quiet night street with every window lit.]*
 
-Stay warm out there. And thanks for watching.
+Stay warm out there.
 
-*[End reminder over the end card, then 20 s of blank end-screen space.]*
+*[Like-and-subscribe demo animation from here: LIKE, SUBSCRIBE and the bell clicked on the spoken words.]*
+
+And if this made you think about the grid a little differently, hit like and subscribe. It's free, and it really helps the channel. Thanks for watching.
+
+*[Then 20 s of blank end-screen space.]*
 
 ---
 
 ## Like-and-subscribe reminders (recorded as separate clips)
 
 - **First (after chapter 5):** "If you're liking this video, please hit like and subscribe. It's a free way to support this channel."
-- **End:** "If you enjoyed this, hit like and subscribe. It really helps the channel."
+- **End:** now part of the main narration (end card, section 12), so it is recorded with everything else; no separate clip needed.
 
 ---
 
