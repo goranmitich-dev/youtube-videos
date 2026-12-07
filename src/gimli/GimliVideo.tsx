@@ -5,6 +5,7 @@ import { GimliCaptions } from "./Captions";
 import { FPS, timeline, voToVideo } from "./data";
 import { Shot1, Shot2, Shot3, Shot4, Shot5, Shot6, Shot7, Shot8, Shot9 } from "./shots/Chapter1";
 import { Shot10, Shot11, Shot12, Shot13, Shot14, Shot15, Shot16, Shot17, Shot18, Shot19, Shot20, Shot21 } from "./shots/Chapter2";
+import { Shot22, Shot23, Shot24, Shot25, Shot26, Shot27, Shot28, Shot29, Shot30, Shot31, Shot32, Shot33, Shot34, Shot35, Shot36 } from "./shots/Chapter3";
 import { colors, fonts } from "./theme";
 import { Finish, GridBackground } from "./ui";
 
@@ -31,6 +32,21 @@ const SHOTS: Record<number, React.FC> = {
   19: Shot19,
   20: Shot20,
   21: Shot21,
+  22: Shot22,
+  23: Shot23,
+  24: Shot24,
+  25: Shot25,
+  26: Shot26,
+  27: Shot27,
+  28: Shot28,
+  29: Shot29,
+  30: Shot30,
+  31: Shot31,
+  32: Shot32,
+  33: Shot33,
+  34: Shot34,
+  35: Shot35,
+  36: Shot36,
 };
 
 const Placeholder: React.FC<{ n: number }> = ({ n }) => {
@@ -112,6 +128,7 @@ const chapterStart = (title: string) => timeline.shots.find((s) => s.chapter ===
 export const GimliCompositions: React.FC = () => {
   const ch2 = chapterStart("A new jet, a new unit");
   const ch3 = chapterStart("The gauges go blank");
+  const ch4 = chapterStart("The math");
   return (
     <>
       <Composition
@@ -140,6 +157,15 @@ export const GimliCompositions: React.FC = () => {
         width={1920}
         height={1080}
         defaultProps={{ endFrame: ch3 }}
+      />
+      <Composition
+        id="GimliChapter3"
+        component={GimliVideo}
+        durationInFrames={ch4}
+        fps={FPS}
+        width={1920}
+        height={1080}
+        defaultProps={{ endFrame: ch4 }}
       />
     </>
   );
