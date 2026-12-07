@@ -205,10 +205,11 @@ export const FreqReadout: React.FC<{ hz: number; size?: number; label?: boolean 
 };
 
 /** Wall of screens with the big frequency readout; operators at desks in the foreground. */
-export const ControlRoom: React.FC<{ hz: number; alarm?: number; operatorLook?: number; children?: React.ReactNode }> = ({
+export const ControlRoom: React.FC<{ hz: number; alarm?: number; operatorLook?: number; reserves?: number; children?: React.ReactNode }> = ({
   hz,
   alarm = 0,
   operatorLook = 0,
+  reserves = 1,
   children,
 }) => {
   const f = useCurrentFrame();
@@ -225,7 +226,7 @@ export const ControlRoom: React.FC<{ hz: number; alarm?: number; operatorLook?: 
         <rect x={150} y={420} width={420} height={230} fill="#081022" stroke="#2c3d66" strokeWidth={4} />
         <text x={170} y={455} fill="#8fa3d0" fontFamily="IBM Plex Mono" fontSize={20}>RESERVES</text>
         {[0, 1, 2, 3, 4, 5].map((i) => (
-          <rect key={i} x={175 + i * 62} y={600 - (120 - i * 16)} width={42} height={120 - i * 16} fill={i < 4 ? "#3c7fcf" : colors.hzAmber} />
+          <rect key={i} x={175 + i * 62} y={600 - (120 - i * 16) * reserves} width={42} height={(120 - i * 16) * reserves} fill={reserves < 0.35 ? colors.hzRed : i < 4 ? "#3c7fcf" : colors.hzAmber} />
         ))}
         <rect x={1350} y={160} width={420} height={490} fill="#081022" stroke="#2c3d66" strokeWidth={4} />
         <text x={1370} y={195} fill="#8fa3d0" fontFamily="IBM Plex Mono" fontSize={20}>ALARMS</text>
@@ -249,7 +250,7 @@ export const ControlRoom: React.FC<{ hz: number; alarm?: number; operatorLook?: 
           [520, 0],
           [1330, 1],
         ].map(([x, i]) => {
-          const tilt = interpolate(operatorLook, [0, 1], [0, -10]);
+          const tilt = interpolate(operatorLook, [0, 1], [0, i === 0 ? 12 : -12]);
           return (
             <g key={i}>
               {/* monitors */}
