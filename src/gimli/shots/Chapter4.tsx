@@ -774,7 +774,7 @@ export const Shot53: React.FC = () => {
   const flip = interpolate(f, [at, at + 12], [0, 1], { ...clamp, easing: ease });
   return (
     <GridBackground>
-      <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingBottom: 60 }}>
+      <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingBottom: 60, scale: String(lerp(f, 0, 101, 1, 1.05, Easing.linear)) }}>
         <JetDisplay flip={flip} />
       </AbsoluteFill>
       <TopCard text={<>REALITY: <U u="22,300 lb" /></>} p={interpolate(f, [at + 6, at + 18], [0, 1], clamp)} />
@@ -788,7 +788,7 @@ export const Shot54: React.FC = () => {
   const bar = interpolate(f, [4, 40], [0, 0.45], { ...clamp, easing: Easing.out(Easing.cubic) });
   return (
     <GridBackground>
-      <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingBottom: 60, scale: String(lerp(f, 0, 100, 1, 1.04, Easing.linear)) }}>
+      <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingBottom: 60, scale: String(lerp(f, 0, 100, 1.05, 1.3, Easing.inOut(Easing.sin))) }}>
         <JetDisplay flip={1} bar={bar} />
       </AbsoluteFill>
     </GridBackground>
