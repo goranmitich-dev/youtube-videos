@@ -758,7 +758,7 @@ const JetDisplay: React.FC<{ flip: number; bar?: number }> = ({ flip, bar }) => 
 /** Shot 52: THE JET THOUGHT: 22,300 kg. */
 export const Shot52: React.FC = () => (
   <GridBackground>
-    <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingBottom: 60 }}>
+    <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingTop: 90 }}>
       <div style={rise(useEnter(0, 200, 14))}>
         <JetDisplay flip={0} />
       </div>
@@ -774,7 +774,7 @@ export const Shot53: React.FC = () => {
   const flip = interpolate(f, [at, at + 12], [0, 1], { ...clamp, easing: ease });
   return (
     <GridBackground>
-      <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingBottom: 60, scale: String(lerp(f, 0, 101, 1, 1.05, Easing.linear)) }}>
+      <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingTop: 90, scale: String(lerp(f, 0, 101, 1, 1.05, Easing.linear)) }}>
         <JetDisplay flip={flip} />
       </AbsoluteFill>
       <TopCard text={<>REALITY: <U u="22,300 lb" /></>} p={interpolate(f, [at + 6, at + 18], [0, 1], clamp)} />
@@ -788,9 +788,11 @@ export const Shot54: React.FC = () => {
   const bar = interpolate(f, [4, 40], [0, 0.45], { ...clamp, easing: Easing.out(Easing.cubic) });
   return (
     <GridBackground>
-      <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingBottom: 60, scale: String(lerp(f, 0, 100, 1.05, 1.3, Easing.inOut(Easing.sin))) }}>
+      <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingTop: 90, scale: String(lerp(f, 0, 100, 1.05, 1.28, Easing.inOut(Easing.sin))) }}>
         <JetDisplay flip={1} bar={bar} />
       </AbsoluteFill>
+      {/* Carried over from shot 53 so the zoom still reads as REALITY */}
+      <TopCard text={<>REALITY: <U u="22,300 lb" /></>} p={1} />
     </GridBackground>
   );
 };
