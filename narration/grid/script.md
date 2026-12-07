@@ -76,6 +76,16 @@ Then the relays at the big power plants do exactly what they're designed to do. 
 
 Engineers have a cheerful name for this. A cascade.
 
+*[Animation: a long line of dominoes standing in the dark, each labeled as a part of the grid: TRANSMISSION LINE, GAS COMPRESSOR, POWER PLANT, POWER PLANT, SUBSTATION, CITY. A finger taps the first one. They fall slowly at first, then faster, the camera pulling back to show the line splitting into branches across a map of the eastern US. A hand reaches in to catch one; the ones behind it knock it out of the way.]*
+
+Think of it like dominoes. Knocking over the first one takes almost nothing. A tap. A tree branch. A frozen sensor.
+
+But each domino that falls pushes on the next one a little harder. And the line doesn't just get longer. It branches. One falling plant pushes on three others. Those push on ten more.
+
+That's the cruel part. A cascade is easy to start and almost impossible to stop. By the time you can see it coming, it's already moving faster than any person can react. Operators have seconds. The machines have milliseconds.
+
+There's no time to call a meeting. There's barely time to look up.
+
 At three-sixteen, the Eastern grid breaks into pieces. Most of them go dark.
 
 [pause]
