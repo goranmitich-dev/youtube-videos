@@ -150,6 +150,60 @@ const Dial: React.FC<{ r?: number; on?: number; highlight?: number }> = ({ r = 0
   );
 };
 
+/** A small round standby instrument; glow 0..1 lights its face. */
+const StandbyDial: React.FC<{ glow: number }> = ({ glow }) => {
+  const rim = useToon("#1c2026");
+  const face = useGlow("#f2e6c4", glow);
+  const needle = useGlow("#1a1a1a", glow);
+  return (
+    <group>
+      <mesh material={rim}>
+        <cylinderGeometry args={[0.052, 0.052, 0.02, 20]} />
+      </mesh>
+      <mesh position={[0, 0.011, 0]} rotation={[-Math.PI / 2, 0, 0]} material={face}>
+        <circleGeometry args={[0.042, 20]} />
+      </mesh>
+      <mesh position={[0, 0.013, -0.012]} rotation={[-Math.PI / 2, 0, 0.5]} material={needle}>
+        <planeGeometry args={[0.005, 0.04]} />
+      </mesh>
+    </group>
+  );
+};
+
+/** Simple seated pilot: white shirt, head, uniform cap. Faces +x. */
+const Pilot: React.FC<{ z: number; captain?: boolean }> = ({ z }) => {
+  const shirt = useToon("#dfe4ea");
+  const skin = useToon("#c99a7a");
+  const cap = useToon("#1b2440");
+  const trousers = useToon("#262c3a");
+  return (
+    <group position={[0.02, 0, z]}>
+      <mesh position={[0.2, 0.68, 0]} rotation={[0, 0, Math.PI / 2]} material={trousers}>
+        <capsuleGeometry args={[0.13, 0.3, 4, 10]} />
+      </mesh>
+      <mesh position={[-0.02, 0.98, 0]} material={shirt}>
+        <capsuleGeometry args={[0.17, 0.4, 4, 12]} />
+        <Outlines thickness={2} color={OUT} />
+      </mesh>
+      {[-1, 1].map((s) => (
+        <mesh key={s} position={[0.17, 1.06, s * 0.2]} rotation={[0, 0, -1.9]} material={shirt}>
+          <capsuleGeometry args={[0.05, 0.28, 4, 8]} />
+        </mesh>
+      ))}
+      <mesh position={[0.0, 1.4, 0]} material={skin}>
+        <sphereGeometry args={[0.12, 16, 12]} />
+        <Outlines thickness={2} color={OUT} />
+      </mesh>
+      <mesh position={[0.0, 1.5, 0]} material={cap}>
+        <cylinderGeometry args={[0.125, 0.13, 0.08, 16]} />
+      </mesh>
+      <mesh position={[0.1, 1.47, 0]} rotation={[0, 0, -0.2]} material={cap}>
+        <boxGeometry args={[0.1, 0.015, 0.2]} />
+      </mesh>
+    </group>
+  );
+};
+
 /** Pilot seat. lit adds a warm pool of light on it. */
 const Seat: React.FC<{ position: [number, number, number]; lit?: number; ghost?: boolean; rotation?: number }> = ({
   position,
@@ -214,6 +268,13 @@ export type CockpitProps = {
   engineerHighlight?: number;
   /** Show the lower center screen as the fuel page instead of alerts. */
   fuelPage?: boolean;
+  /** Two simple pilot figures in the seats. */
+  pilots?: boolean;
+  /** Standby instruments below the screens; the value is their glow (0..1). Omit to hide them. */
+  standby?: number;
+  /** Warning lights on the glareshield (0..1) and their color. */
+  warn?: number;
+  warnColor?: string;
 };
 
 export const Cockpit: React.FC<CockpitProps> = ({
@@ -225,7 +286,12 @@ export const Cockpit: React.FC<CockpitProps> = ({
   engineerSeat = true,
   engineerHighlight = 0,
   fuelPage = false,
+  pilots = false,
+  standby,
+  warn = 0,
+  warnColor = colors.amber,
 }) => {
+  const warnMat = useGlow(warnColor, warn);
   const shell = useToon("#3a4049");
   // Instrument panels: a lighter Boeing-style gray with a little self-light, so screens and
   // dials read clearly even in the shadow of the glareshield or at night.
@@ -327,8 +393,29 @@ export const Cockpit: React.FC<CockpitProps> = ({
                   ))}
                 </group>
               ))}
+          {standby !== undefined && !classic
+            ? [-0.33, -0.11, 0.11, 0.33].map((x) => (
+                <group key={x} position={[x, -0.15, 0.03]} rotation={[Math.PI / 2, 0, 0]}>
+                  <StandbyDial glow={standby} />
+                </group>
+              ))
+            : null}
         </group>
       </group>
+      {/* Master warning lights on the glareshield */}
+      {warn > 0
+        ? [-0.5, 0.5].map((z) => (
+            <mesh key={z} position={[0.885, 1.17, z]} material={warnMat}>
+              <boxGeometry args={[0.02, 0.05, 0.1]} />
+            </mesh>
+          ))
+        : null}
+      {pilots ? (
+        <>
+          <Pilot z={-0.62} captain />
+          <Pilot z={0.62} />
+        </>
+      ) : null}
       {/* Center pedestal with thrust levers */}
       <mesh position={[0.55, 0.45, 0]} material={panel}>
         <boxGeometry args={[0.9, 0.9, 0.32]} />

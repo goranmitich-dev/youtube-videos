@@ -7,6 +7,7 @@ import { Shot1, Shot2, Shot3, Shot4, Shot5, Shot6, Shot7, Shot8, Shot9 } from ".
 import { Shot10, Shot11, Shot12, Shot13, Shot14, Shot15, Shot16, Shot17, Shot18, Shot19, Shot20, Shot21 } from "./shots/Chapter2";
 import { Shot22, Shot23, Shot24, Shot25, Shot26, Shot27, Shot28, Shot29, Shot30, Shot31, Shot32, Shot33, Shot34, Shot35, Shot36 } from "./shots/Chapter3";
 import { Shot37, Shot38, Shot39, Shot40, Shot41, Shot42, Shot43, Shot44, Shot45, Shot46, Shot47, Shot48, Shot49, Shot50, Shot51, Shot52, Shot53, Shot54, Shot55, Shot56 } from "./shots/Chapter4";
+import { Shot57, Shot58, Shot59, Shot60, Shot61, Shot62, Shot63, Shot64, Shot65, Shot66, Shot67, Shot68, Shot69, Shot70, Shot71 } from "./shots/Chapter5";
 import { colors, fonts } from "./theme";
 import { Finish, GridBackground } from "./ui";
 
@@ -68,6 +69,21 @@ const SHOTS: Record<number, React.FC> = {
   54: Shot54,
   55: Shot55,
   56: Shot56,
+  57: Shot57,
+  58: Shot58,
+  59: Shot59,
+  60: Shot60,
+  61: Shot61,
+  62: Shot62,
+  63: Shot63,
+  64: Shot64,
+  65: Shot65,
+  66: Shot66,
+  67: Shot67,
+  68: Shot68,
+  69: Shot69,
+  70: Shot70,
+  71: Shot71,
 };
 
 const Placeholder: React.FC<{ n: number }> = ({ n }) => {
@@ -155,6 +171,7 @@ export const GimliCompositions: React.FC = () => {
   const ch3 = chapterStart("The gauges go blank");
   const ch4 = chapterStart("The math");
   const ch5 = chapterStart("41,000 feet");
+  const ch6 = chapterStart("Glider math");
   return (
     <>
       <Composition
@@ -201,6 +218,15 @@ export const GimliCompositions: React.FC = () => {
         width={1920}
         height={1080}
         defaultProps={{ endFrame: ch5 }}
+      />
+      <Composition
+        id="GimliChapter5"
+        component={GimliVideo}
+        durationInFrames={ch6}
+        fps={FPS}
+        width={1920}
+        height={1080}
+        defaultProps={{ endFrame: ch6 }}
       />
     </>
   );

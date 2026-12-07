@@ -56,7 +56,7 @@ type SumState = {
 /** Writes a string on character by character with p (0..1). */
 const typed = (s: string, p: number) => s.slice(0, Math.round(s.length * Math.max(0, Math.min(1, p))));
 
-const SumCard: React.FC<SumState> = ({ lines, checks = 0, wrong = 0, ellipse = 0, kgWobble = 0, scale = 1, title, titleP = 1 }) => {
+export const SumCard: React.FC<SumState> = ({ lines, checks = 0, wrong = 0, ellipse = 0, kgWobble = 0, scale = 1, title, titleP = 1 }) => {
   const f = useCurrentFrame();
   const pulse = ellipse > 1 ? 1 + 0.08 * Math.sin(f / 3) : 1;
   const E: React.FC<{ children: React.ReactNode }> = ({ children }) => (

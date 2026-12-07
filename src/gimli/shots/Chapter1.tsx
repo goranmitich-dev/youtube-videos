@@ -2,7 +2,7 @@ import React from "react";
 import { AbsoluteFill, Easing, interpolate, useCurrentFrame } from "remotion";
 import { cueFrame, shotByNumber } from "../data";
 import { CloudLayer, Contrail, FOG_CRUISE, FOG_DUSK, SKY_CRUISE, SKY_DUSK } from "../three/Sky";
-import { fanAngleAt, Jet767 } from "../three/Jet767";
+import { fanAngleAt, Jet767, JetProps } from "../three/Jet767";
 import { CameraSpec, Scene3D } from "../three/World";
 import { colors, fonts } from "../theme";
 import { DataBox, DateBox, GridBackground, ParchmentCard, useEnter } from "../ui";
@@ -21,18 +21,18 @@ export const mix3 = (p: number, a: V3, b: V3): V3 => [
 export const local = (n: number, cue: string) => cueFrame(cue) - shotByNumber(n).from;
 
 /** Absolute video frame → used so clouds and fans keep moving across cuts. */
-const useAbs = (n: number) => useCurrentFrame() + shotByNumber(n).from;
+export const useAbs = (n: number) => useCurrentFrame() + shotByNumber(n).from;
 
 /** Absolute frames at which each engine stops (shot 3). */
 const LEFT_STOP = () => cueFrame("S3:left");
 const RIGHT_STOP = () => cueFrame("S4") + 4;
 
 /** Engine exhaust points for contrails (world, jet at origin). */
-const EXHAUST_L: V3 = [-2.4, -2.9, -7.9];
-const EXHAUST_R: V3 = [-2.4, -2.9, 7.9];
+export const EXHAUST_L: V3 = [-2.4, -2.9, -7.9];
+export const EXHAUST_R: V3 = [-2.4, -2.9, 7.9];
 
 /** The cruising jet over the cloud deck, with contrails. */
-const CruiseScene: React.FC<{
+export const CruiseScene: React.FC<{
   camera: CameraSpec;
   abs: number;
   leftStop?: number;
@@ -43,6 +43,8 @@ const CruiseScene: React.FC<{
   contrails?: boolean;
   jetPos?: V3;
   jetRot?: V3;
+  /** Extra props for the jet (ram air turbine, gear, ...). */
+  jet?: Partial<JetProps>;
 }> = ({
   camera,
   abs,
@@ -54,6 +56,7 @@ const CruiseScene: React.FC<{
   contrails = true,
   jetPos = [0, 0, 0],
   jetRot = [0, 0, 0],
+  jet = {},
 }) => (
   <Scene3D
     camera={camera}
@@ -64,7 +67,7 @@ const CruiseScene: React.FC<{
   >
     {clouds ? <CloudLayer frame={abs} /> : null}
     <group position={jetPos} rotation={jetRot}>
-      <Jet767 fanLeft={fanAngleAt(abs, leftStop)} fanRight={fanAngleAt(abs, rightStop)} />
+      <Jet767 fanLeft={fanAngleAt(abs, leftStop)} fanRight={fanAngleAt(abs, rightStop)} {...jet} />
       {contrails ? (
         <>
           <Contrail from={EXHAUST_L} frame={abs} stopFrame={leftStop} />
