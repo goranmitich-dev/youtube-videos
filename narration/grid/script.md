@@ -24,7 +24,7 @@ So what if they all happened on the same night? What would actually fail first? 
 
 Let's find out. Hour by hour.
 
-## 3. Six p.m.: the balancing act (0:35 – 1:40)
+## 3. Six p.m.: the balancing act (0:35 – 2:20)
 
 Six in the evening. An arctic air mass has been sliding south for three days. People come home, turn up the heat, start cooking dinner.
 
@@ -34,7 +34,21 @@ Operators know they're in balance by watching the frequency. In America, the cur
 
 And there isn't one American grid. There are three: the West, Texas, and the Eastern grid, which covers everything from the Atlantic to the Great Plains. Around two-thirds of Americans. Tonight, that's the one in trouble.
 
-By eight o'clock, demand is heading for an all-time winter record. Heat pumps, which are very efficient on a mild night, switch on backup heaters when it gets this cold. Those work like giant toasters.
+Eight o'clock. Across the country, it looks like any other winter night.
+
+*[Montage, one quick vignette per line: kitchen, dishwasher and bath; living room with a game on TV; teenager's room with a gaming console; a laptop on a kitchen table; a dryer spinning; then the thermostat clicking up. Warm window light against a dark, freezing street.]*
+
+A family in Ohio loads the dishwasher and runs a bath for the kids. In Georgia, somebody turns the game up a little louder. A teenager in Pennsylvania is three hours into a video game that was supposed to take twenty minutes. Someone is finishing tomorrow's work on a laptop at the kitchen table. Somewhere, a dryer is spinning.
+
+And in every one of those houses, the thermostat clicks up another degree.
+
+Nobody thinks twice about it. Why would they? The lights always come on.
+
+But outside, the temperature keeps falling. Heat pumps, which are very efficient on a mild night, switch on their backup heaters. Those work like giant toasters. Millions of them, all at once. Demand climbs toward an all-time winter record.
+
+And nobody notices. Not really. The danger doesn't make a sound. It just builds quietly, one degree at a time, behind a perfectly ordinary night.
+
+Nobody's watching the number on the wall. Except a few people in a control room, who are starting to get nervous.
 
 ## 4. Eleven p.m.: things start to freeze (1:40 – 2:55)
 
