@@ -24,6 +24,15 @@ const useToon = (color: string) => {
   return useMemo(() => new THREE.MeshToonMaterial({ color, gradientMap: g }), [color, g]);
 };
 
+/**
+ * Flat ground layers (fields, mown grass, lake) lie on top of each other. They are
+ * drawn in a fixed order without writing depth, so overlapping layers never fight.
+ */
+const useFlat = (color: string) => {
+  const g = toonGradient();
+  return useMemo(() => new THREE.MeshToonMaterial({ color, gradientMap: g, depthWrite: false }), [color, g]);
+};
+
 const Runway: React.FC<{ z: number }> = ({ z }) => {
   const asphalt = useToon(colors.runway);
   const paint = useToon("#e9e6dc");
@@ -263,13 +272,13 @@ export const RaceDay: React.FC<{ frame: number }> = ({ frame }) => {
 
 /** The whole airfield on the prairie. */
 export const Airfield: React.FC<{ frame: number; crowd?: boolean }> = ({ frame, crowd = true }) => {
-  const ground = useToon(colors.prairie);
-  const lake = useToon(colors.lake);
+  const ground = useFlat(colors.prairie);
+  const lake = useFlat(colors.lake);
   const hangar = useToon("#8b9188");
   const roof = useToon("#6c726b");
-  const grass = useToon("#7d9150");
+  const grass = useFlat("#7d9150");
   const patchColors = [colors.prairieDark, "#a5a35b", "#93a35a", "#b3a76a", "#7a8a45"];
-  const patchMats = patchColors.map((c) => useToon(c)); // eslint-disable-line react-hooks/rules-of-hooks
+  const patchMats = patchColors.map((c) => useFlat(c)); // eslint-disable-line react-hooks/rules-of-hooks
   const patches = useMemo(
     () =>
       Array.from({ length: 70 }, (_, i) => {
@@ -285,20 +294,20 @@ export const Airfield: React.FC<{ frame: number; crowd?: boolean }> = ({ frame, 
   );
   return (
     <group>
-      <mesh position={[0, 0, 0]} rotation={[-Math.PI / 2, 0, 0]} material={ground}>
+      <mesh position={[0, 0, 0]} rotation={[-Math.PI / 2, 0, 0]} material={ground} renderOrder={-1000}>
         <planeGeometry args={[30000, 30000]} />
       </mesh>
       {patches.map((p, i) => (
-        <mesh key={i} position={[p.x, 0.04, p.z]} rotation={[-Math.PI / 2, 0, 0]} material={patchMats[p.m]}>
+        <mesh key={i} position={[p.x, 0.04, p.z]} rotation={[-Math.PI / 2, 0, 0]} material={patchMats[p.m]} renderOrder={-900 + i}>
           <planeGeometry args={[p.w, p.d]} />
         </mesh>
       ))}
       {/* mown grass around the runways */}
-      <mesh position={[0, 0.05, 0]} rotation={[-Math.PI / 2, 0, 0]} material={grass}>
+      <mesh position={[0, 0.05, 0]} rotation={[-Math.PI / 2, 0, 0]} material={grass} renderOrder={-500}>
         <planeGeometry args={[RWY_LEN + 300, 900]} />
       </mesh>
       {/* Lake Winnipeg, off to the east */}
-      <mesh position={[0, 0.06, 2600 + 7000]} rotation={[-Math.PI / 2, 0, 0]} material={lake}>
+      <mesh position={[0, 0.06, 2600 + 7000]} rotation={[-Math.PI / 2, 0, 0]} material={lake} renderOrder={-400}>
         <planeGeometry args={[30000, 14000]} />
       </mesh>
       {/* the town of Gimli on the shore */}

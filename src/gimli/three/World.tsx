@@ -49,6 +49,8 @@ export const Scene3D: React.FC<{
   fogRange?: [number, number];
   /** Sun direction and color. */
   sun?: { position: [number, number, number]; color: string; intensity: number };
+  /** Logarithmic depth buffer: for huge scenes with flat layers close together (no z-fighting). */
+  logDepth?: boolean;
 }> = ({
   camera,
   children,
@@ -57,6 +59,7 @@ export const Scene3D: React.FC<{
   studio = false,
   fogRange,
   sun = { position: [-30, 22, 25], color: "#ffd59a", intensity: 2.4 },
+  logDepth = false,
 }) => {
   const { width, height } = useVideoConfig();
   const frame = useCurrentFrame();
@@ -89,7 +92,7 @@ export const Scene3D: React.FC<{
       <ThreeCanvas
         width={width}
         height={height}
-        gl={{ alpha: true, antialias: true, preserveDrawingBuffer: true }}
+        gl={{ alpha: true, antialias: true, preserveDrawingBuffer: true, logarithmicDepthBuffer: logDepth }}
         onCreated={(state) => {
           state.gl.localClippingEnabled = true;
         }}

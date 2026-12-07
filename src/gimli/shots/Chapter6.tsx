@@ -445,7 +445,7 @@ export const Shot79: React.FC = () => {
 
 const AIR_FOG = "#e2c799";
 const FieldScene: React.FC<{ camera: CameraSpec; frame: number; children?: React.ReactNode }> = ({ camera, frame, children }) => (
-  <Scene3D camera={{ far: 30000, ...camera }} fog={AIR_FOG} fogRange={[3000, 16000]} sun={{ position: [-40, 30, 30], color: "#ffd59a", intensity: 2.4 }}>
+  <Scene3D logDepth camera={{ far: 30000, ...camera }} fog={AIR_FOG} fogRange={[3000, 16000]} sun={{ position: [-40, 30, 30], color: "#ffd59a", intensity: 2.4 }}>
     <Airfield frame={frame} />
     {children}
   </Scene3D>
