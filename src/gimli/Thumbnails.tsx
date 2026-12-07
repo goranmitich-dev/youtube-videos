@@ -27,7 +27,7 @@ const RED_TAG: React.CSSProperties = { background: "#ff3b2f", color: "#ffffff" }
 /* 1. NOWHERE TO LAND? the silent jet gliding above the clouds */
 export const GimliOutOfFuel: React.FC = () => (
   <AbsoluteFill>
-    <Photo src="gimli/thumbs/glide.png" style={{ filter: "brightness(1.08) contrast(1.06) saturate(1.1)", transform: "scale(1.25)", transformOrigin: "86% 38%" }} />
+    <Photo src="gimli/thumbs/glide.png" style={{ filter: "brightness(1.08) contrast(1.06) saturate(1.1)", transform: "scale(1.5625)", transformOrigin: "75% 36%" }} />
     <AbsoluteFill style={{ background: "linear-gradient(0deg, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0) 30%)" }} />
     <Vignette strength={0.3} />
     <ParchmentTag text="41,000 FT" style={{ left: 50, top: 50, fontSize: 64 }} />
