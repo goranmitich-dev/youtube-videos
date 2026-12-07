@@ -419,7 +419,7 @@ export const Shot53: React.FC = () => {
           </g>
           {/* ring lines */}
           {[0, 1, 2].map((i) => (
-            <path key={i} d={`M${640 - i * 30},${420 - i * 30} q-30,60 0,120`} stroke={colors.white} strokeWidth={8} fill="none" strokeLinecap="round" opacity={(1 - lift) * (Math.floor(f / 6) % 2 ? 0.8 : 0.3)} />
+            <path key={i} d={`M${640 - i * 30},${420 - i * 30} q-30,60 0,120`} stroke={colors.white} strokeWidth={8} fill="none" strokeLinecap="round" opacity={(1 - lift) * (0.55 + 0.25 * Math.sin((f / 30) * Math.PI * 4))} />
           ))}
         </Svg>
       </SlowZoom>
@@ -437,11 +437,14 @@ export const Shot54: React.FC = () => {
         <Center>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(6, 150px)", gap: 18 }}>
             {Array.from({ length: 24 }, (_, i) => {
-              const group = (i * 7) % 4;
-              const off = Math.floor((f + 4) / 14) % 4 === group && f > 6;
+              const group = (i * 7) % 3;
+              // one group at a time fades out, then back in (smooth, no blinking)
+              const ph = (f - 6) / 22 - group;
+              const off = f > 6 ? clamp(Math.sin(clamp(ph, 0, 1) * Math.PI) * 1.4) : 0;
               return (
-                <div key={i} style={{ height: 110, background: off ? "#141a2c" : colors.window, border: "3px solid #0b0f1c", opacity: off ? 1 : 0.9 }}>
-                  <div style={{ margin: 18, height: 74, background: off ? "#0b0f1c" : "#ffd590", opacity: 0.6 }} />
+                <div key={i} style={{ height: 110, background: "#141a2c", border: "3px solid #0b0f1c", position: "relative" }}>
+                  <div style={{ position: "absolute", inset: 0, background: colors.window, opacity: 0.9 * (1 - off) }} />
+                  <div style={{ position: "absolute", left: 18, right: 18, top: 18, height: 74, background: "#ffd590", opacity: 0.6 * (1 - off) }} />
                 </div>
               );
             })}

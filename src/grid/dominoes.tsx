@@ -71,7 +71,7 @@ export const BRANCHES: Node[] = (() => {
   const r = () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296);
   const grow = (x: number, y: number, dir: number, t: number, depth: number) => {
     // a run of dominoes along `dir`, then split into 3 (depth < 3)
-    const run = 5;
+    const run = depth < 2 ? 5 : 4;
     let cx = x;
     let cy = y;
     let ct = t;
@@ -82,12 +82,12 @@ export const BRANCHES: Node[] = (() => {
       out.push({ x: cx, y: cy, dir, t: ct, depth });
       dir += (r() - 0.5) * 0.15;
     }
-    if (depth < 4) {
+    if (depth < 3) {
       const n = depth === 0 ? 3 : 2 + Math.round(r());
-      for (let j = 0; j < n; j++) grow(cx, cy, dir + (j - (n - 1) / 2) * 0.7, ct, depth + 1);
+      for (let j = 0; j < n; j++) grow(cx, cy, dir + (j - (n - 1) / 2) * (0.8 - depth * 0.12), ct, depth + 1);
     }
   };
-  grow(960, 560, -Math.PI / 2 - 0.0, 0, 0);
+  grow(960, 990, -Math.PI / 2, 0, 0);
   return out;
 })();
 

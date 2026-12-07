@@ -194,7 +194,7 @@ export const Shot62: React.FC = () => {
   const d = shotLen(62);
   const b = 87;
   const hz = f < b ? lerp(59.9, 59.5, ramp(f, 4, 50)) : lerp(59.5, 59.3, ramp(f, b - 6, b + 10));
-  const strobe = f >= b ? (Math.floor(f / 8) % 2 ? 0.16 : 0.04) : 0;
+  const strobe = f >= b ? 0.05 + 0.07 * (0.5 + 0.5 * Math.sin(((f - b) / 30) * Math.PI * 2)) : 0;
   return (
     <AbsoluteFill>
       <SlowZoom durationInFrames={d} from={1.1} to={1.22} origin="50% 38%">
@@ -467,7 +467,7 @@ export const Shot71: React.FC = () => {
   const d = shotLen(71);
   return (
     <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 50%, #1c2850, #04060d 75%)" }}>
-      <SlowZoom durationInFrames={d} from={2.2} to={1.6} origin="50% 52%">
+      <SlowZoom durationInFrames={d} from={2.0} to={1.5} origin="50% 85%">
         <Svg>
           <DominoField f={f + 10} maxDepth={1} />
         </Svg>
@@ -483,7 +483,7 @@ export const Shot72: React.FC = () => {
   const b1 = 72;
   return (
     <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 50%, #1c2850, #04060d 75%)" }}>
-      <SlowZoom durationInFrames={d} from={1.5} to={0.95} origin="50% 48%">
+      <SlowZoom durationInFrames={d} from={1.35} to={1.0} origin="50% 70%">
         <Svg>
           <DominoField f={30 + f * 0.75} />
         </Svg>
@@ -586,7 +586,7 @@ export const Shot75: React.FC = () => {
 export const Shot76: React.FC = () => {
   const f = useCurrentFrame();
   const d = shotLen(76);
-  const strobe = Math.floor(f / 8) % 2 ? 0.14 : 0.04;
+  const strobe = 0.05 + 0.07 * (0.5 + 0.5 * Math.sin((f / 30) * Math.PI * 2));
   return (
     <AbsoluteFill>
       <SlowZoom durationInFrames={d} from={1} to={1.08} origin="50% 60%">
@@ -623,7 +623,7 @@ const IslandMap: React.FC<{ crack: number; dark: (i: number) => number }> = ({ c
           key={i}
           d={pts.map((p, k) => `${k ? "L" : "M"}${p[0]},${p[1]}`).join("")}
           stroke="#05070f"
-          strokeWidth={10}
+          strokeWidth={16}
           fill="none"
           pathLength={1}
           strokeDasharray={1}
