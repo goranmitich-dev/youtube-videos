@@ -1,0 +1,140 @@
+import { Audio } from "@remotion/media";
+import React from "react";
+import { AbsoluteFill, Composition, interpolate, Sequence, staticFile, useCurrentFrame } from "remotion";
+import { GridCaptions } from "./Captions";
+import { FPS, timeline, voToVideo } from "./data";
+import { REMIND_FROM, REMIND_VO_DELAY } from "./remind";
+import { Shot1, Shot2, Shot3, Shot4, Shot5, Shot6, Shot7, Shot8, Shot9, Shot10, Shot11 } from "./shots/Chapter1";
+import { Shot12, Shot13, Shot14, Shot15, Shot16, Shot17, Shot18, Shot19, Shot20, Shot21, Shot22, Shot23 } from "./shots/Chapter2";
+import { colors, fonts } from "./theme";
+import { Finish, GridBackground, ScenarioTag } from "./ui";
+
+/** Shots built so far, by storyboard number. Others show a placeholder card. */
+const SHOTS: Record<number, React.FC> = {
+  1: Shot1, 2: Shot2, 3: Shot3, 4: Shot4, 5: Shot5, 6: Shot6, 7: Shot7, 8: Shot8, 9: Shot9, 10: Shot10, 11: Shot11,
+  12: Shot12, 13: Shot13, 14: Shot14, 15: Shot15, 16: Shot16, 17: Shot17, 18: Shot18, 19: Shot19, 20: Shot20, 21: Shot21, 22: Shot22, 23: Shot23,
+};
+
+const Placeholder: React.FC<{ n: number }> = ({ n }) => {
+  const s = timeline.shots[n - 1];
+  return (
+    <GridBackground>
+      <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", padding: 200 }}>
+        <div style={{ fontFamily: fonts.mono, color: colors.white, fontSize: 34, textAlign: "center", opacity: 0.8 }}>
+          SHOT {n} · {s.type}
+          <div style={{ fontFamily: fonts.serif, fontSize: 40, marginTop: 20 }}>{s.visual}</div>
+        </div>
+      </AbsoluteFill>
+    </GridBackground>
+  );
+};
+
+/** Voiceover split at the music-only pauses: each segment starts at its video time. */
+const voiceoverSegments = (() => {
+  const cuts = [0, ...Array.from(new Set(timeline.pauses.map((p) => p.voiceoverAt))).sort((a, b) => a - b)];
+  return cuts.map((a, i) => {
+    const b = cuts[i + 1];
+    return {
+      from: Math.round(voToVideo(a) * FPS),
+      trimBefore: Math.round(a * FPS),
+      trimAfter: b === undefined ? undefined : Math.round(b * FPS),
+    };
+  });
+})();
+
+/** Music level: lower under narration, up for the title card (the first pause). */
+const MUSIC_FRAMES = Math.floor(285.1 * FPS); // echoes-of-time-v2.mp3 is 285.15 s
+const MUSIC_XFADE = 90;
+const title = timeline.shots.find((s) => s.kind === "pause")!;
+
+const musicVolume = (f: number, end: number) => {
+  const base = interpolate(
+    f,
+    [0, 20, title.from - 15, title.from + 10, title.from + title.durationInFrames - 20, title.from + title.durationInFrames + 10],
+    [0, 0.22, 0.22, 0.5, 0.5, 0.12],
+    { extrapolateLeft: "clamp", extrapolateRight: "clamp" },
+  );
+  const fadeOut = interpolate(f, [end - 150, end], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  return base * fadeOut;
+};
+
+/** SCENARIO tag throughout, hidden on the title card and the end card. */
+const Scenario: React.FC = () => {
+  const f = useCurrentFrame();
+  const endCard = timeline.shots.find((s) => s.chapter === "End")?.from ?? timeline.durationInFrames;
+  const o = Math.min(
+    interpolate(f, [24, 40], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }),
+    interpolate(f, [title.from - 8, title.from, title.from + title.durationInFrames, title.from + title.durationInFrames + 8], [1, 0, 0, 1], {
+      extrapolateLeft: "clamp",
+      extrapolateRight: "clamp",
+    }),
+    interpolate(f, [endCard - 8, endCard], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }),
+  );
+  return <ScenarioTag opacity={o} />;
+};
+
+export const GridVideo: React.FC<{ endFrame: number }> = ({ endFrame }) => {
+  return (
+    <AbsoluteFill style={{ background: "#000" }}>
+      {timeline.shots
+        .filter((s) => s.from < endFrame)
+        .map((s) => {
+          const C = SHOTS[s.n];
+          const next = timeline.shots[timeline.shots.indexOf(s) + 1];
+          const dur = next ? next.from - s.from : s.durationInFrames;
+          return (
+            <Sequence key={s.n} name={`Shot ${s.n}: ${s.visual.slice(0, 40)}`} from={s.from} durationInFrames={dur}>
+              {C ? <C /> : <Placeholder n={s.n} />}
+            </Sequence>
+          );
+        })}
+      <Finish />
+      <Scenario />
+      <Sequence name="Captions" layout="none">
+        <GridCaptions />
+      </Sequence>
+      {voiceoverSegments
+        .filter((s) => s.from < endFrame)
+        .map((s, i) => (
+          <Sequence key={i} name={`Voiceover ${i + 1}`} from={s.from} layout="none">
+            <Audio src={staticFile("grid/voiceover.mp3")} trimBefore={s.trimBefore} trimAfter={s.trimAfter} />
+          </Sequence>
+        ))}
+      {REMIND_FROM < endFrame ? (
+        <Sequence name="Voiceover: like and subscribe" from={REMIND_FROM + REMIND_VO_DELAY} layout="none">
+          <Audio src={staticFile("grid/remind.mp3")} />
+        </Sequence>
+      ) : null}
+      {Array.from({ length: Math.ceil(endFrame / (MUSIC_FRAMES - MUSIC_XFADE)) }, (_, k) => {
+        const start = k * (MUSIC_FRAMES - MUSIC_XFADE);
+        return (
+          <Sequence key={k} name={`Music: Echoes of Time v2 (Kevin MacLeod) #${k + 1}`} from={start} durationInFrames={MUSIC_FRAMES} layout="none">
+            <Audio
+              src={staticFile("music/echoes-of-time-v2.mp3")}
+              volume={(f) => {
+                const fadeIn = k === 0 ? 1 : Math.min(1, f / MUSIC_XFADE);
+                const fadeOut = Math.min(1, Math.max(0, (MUSIC_FRAMES - f) / MUSIC_XFADE));
+                return musicVolume(start + f, endFrame) * fadeIn * fadeOut;
+              }}
+            />
+          </Sequence>
+        );
+      })}
+    </AbsoluteFill>
+  );
+};
+
+/** First frame of a chapter (by its title in shots.json). */
+export const chapterStart = (t: string) => timeline.shots.find((s) => s.chapter === t)!.from;
+
+const CHAPTERS = Array.from(new Set(timeline.shots.map((s) => s.chapter)));
+
+export const GridCompositions: React.FC = () => (
+  <>
+    <Composition id="Grid" component={GridVideo} durationInFrames={timeline.durationInFrames} fps={FPS} width={1920} height={1080} defaultProps={{ endFrame: timeline.durationInFrames }} />
+    {CHAPTERS.map((c, i) => {
+      const end = i + 1 < CHAPTERS.length ? chapterStart(CHAPTERS[i + 1]) : timeline.durationInFrames;
+      return <Composition key={c} id={`GridChapter${i + 1}`} component={GridVideo} durationInFrames={end} fps={FPS} width={1920} height={1080} defaultProps={{ endFrame: end }} />;
+    })}
+  </>
+);
