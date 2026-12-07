@@ -24,14 +24,14 @@ const RedEllipse: React.FC<{ e: Ellipse }> = ({ e }) => (
 
 const RED_TAG: React.CSSProperties = { background: "#ff3b2f", color: "#ffffff" };
 
-/* 1. OUT OF FUEL: the silent jet gliding above the clouds */
+/* 1. NOWHERE TO LAND? the silent jet gliding above the clouds */
 export const GimliOutOfFuel: React.FC = () => (
   <AbsoluteFill>
     <Photo src="gimli/thumbs/glide.png" style={{ filter: "brightness(1.08) contrast(1.06) saturate(1.1)" }} />
     <AbsoluteFill style={{ background: "linear-gradient(0deg, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0) 30%)" }} />
     <Vignette strength={0.3} />
     <ParchmentTag text="41,000 FT" style={{ left: 50, top: 50, fontSize: 64 }} />
-    <BigText lines={["OUT OF FUEL"]} underline={[0]} size={200} align="center" style={{ left: 0, right: 0, bottom: 44 }} />
+    <BigText lines={["NOWHERE TO LAND?"]} underline={[0]} size={170} align="center" style={{ left: 0, right: 0, bottom: 44 }} />
   </AbsoluteFill>
 );
 
