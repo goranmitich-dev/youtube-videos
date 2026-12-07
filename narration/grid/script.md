@@ -192,7 +192,9 @@ And that's the whole goal. The best thing a power grid can ever be on the coldes
 
 ## 12. End card
 
-What if the grid failed on the coldest night of the year? With a little work, we never have to find out. Thanks for watching.
+*[On screen, silent: the video's title over a quiet night street with every window lit.]*
+
+Stay warm out there. And thanks for watching.
 
 *[End reminder over the end card, then 20 s of blank end-screen space.]*
 
