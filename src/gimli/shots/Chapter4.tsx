@@ -828,7 +828,7 @@ export const Shot54: React.FC = () => {
 
 /* ------------------------------------------------------------------ shots 55–56: write the units */
 
-const Notebook: React.FC<{ ticks: number; close?: number }> = ({ ticks, close = 0 }) => {
+export const Notebook: React.FC<{ ticks: number; close?: number }> = ({ ticks, close = 0 }) => {
   const lines: [string, string][] = [
     ["7,682 L × 0.803 kg/L", "= 6,170 kg"],
     ["22,300 kg − 6,170 kg", "= 16,130 kg"],
@@ -960,12 +960,11 @@ const Burst: React.FC<{ p: number; color: string; r?: number }> = ({ p, color, r
  * Quick like-and-subscribe reminder: the buttons pop in, a cursor clicks LIKE,
  * then SUBSCRIBE, then the bell. `g` is frames since it started.
  */
-const LikeSubscribe: React.FC<{ g: number }> = ({ g }) => {
+/** Like / subscribe / bell demo. `clicks` are the frames (from g = 0) where the cursor clicks each button, on the spoken words. */
+export const LikeSubscribe: React.FC<{ g: number; clicks?: [number, number, number]; title?: string }> = ({ g, clicks, title: heading = "ENJOYING THE STORY?" }) => {
   const popIn = (at: number) => interpolate(g, [at, at + 8], [0, 1], { ...clamp, easing: Easing.out(Easing.back(2.2)) });
-  // clicks land on the spoken words of the reminder (remind.mp3 starts at g = REMIND_VO_DELAY)
-  const LIKE = REMIND_VO_DELAY + 60; // "like"
-  const SUB = REMIND_VO_DELAY + 78; // "subscribe"
-  const BELL = REMIND_VO_DELAY + 128; // "support"
+  // default: clicks on "like", "subscribe", "support" in remind.mp3, which starts at g = REMIND_VO_DELAY
+  const [LIKE, SUB, BELL] = clicks ?? [REMIND_VO_DELAY + 60, REMIND_VO_DELAY + 78, REMIND_VO_DELAY + 128];
   const press = (at: number) => 1 - 0.12 * interpolate(g, [at - 2, at, at + 4], [0, 1, 0], clamp);
   const burst = (at: number) => interpolate(g, [at, at + 12], [0, 1], clamp);
   // Button centers (video px)
@@ -1002,7 +1001,7 @@ const LikeSubscribe: React.FC<{ g: number }> = ({ g }) => {
   return (
     <AbsoluteFill>
       <div style={{ position: "absolute", left: 960, top: 360, translate: "-50% -50%", opacity: title, scale: String(interpolate(title, [0, 1], [0.8, 1])) }}>
-        <ParchmentCard style={{ fontSize: 56, fontWeight: 700, letterSpacing: 5, whiteSpace: "nowrap" }}>ENJOYING THE STORY?</ParchmentCard>
+        <ParchmentCard style={{ fontSize: 56, fontWeight: 700, letterSpacing: 5, whiteSpace: "nowrap" }}>{heading}</ParchmentCard>
       </div>
       <div style={{ ...box, left: pts[0][0], top: pts[0][1], padding: "14px 34px", borderRadius: 60, background: "#f4efe2", color: g >= LIKE ? "#1f6fd1" : colors.ink, scale: String(popIn(6) * press(LIKE) * (g >= LIKE && g < LIKE + 8 ? 1.08 : 1)) }}>
         <ThumbUp fill={g >= LIKE ? 1 : 0} size={84} /> LIKE

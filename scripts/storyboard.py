@@ -82,7 +82,8 @@ for s in data["shots"]:
     entries.append({**s, "kind": kind, "chapter": chapter, "start": round(start, 2)})
 
 entries.sort(key=lambda e: e["start"])
-total = to_video(vo_end) + data.get("end_tail_seconds", 2.0)
+# a hold after the last sentence (e.g. end-screen space) extends the video
+total = to_video(vo_end) + sum(sec for at, sec in pauses if at > vo_end) + data.get("end_tail_seconds", 2.0)
 entries[0]["start"] = 0.0
 # A beat is an event inside the current shot; a shot lasts until the next non-beat entry.
 cuts = [e for e in entries if not e.get("beat")]

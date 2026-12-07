@@ -1,7 +1,7 @@
 # Storyboard: A Unit Mix-Up Left a Passenger Jet With No Fuel at 41,000 Feet
 
-**Running time:** 9:06.8 (546.8 s) · **Shots:** 115 (+ 45 beats inside shots) · **Music-only pauses:** 5 (22.7 s)
-**Average shot length:** 4.6 s (reference video: 3–7 s)
+**Running time:** 9:29.8 (569.8 s) · **Shots:** 115 (+ 45 beats inside shots) · **Music-only pauses:** 5 (45.7 s)
+**Average shot length:** 4.7 s (reference video: 3–7 s)
 
 Times are video times (pauses included). Captions run bottom-center throughout; labels and data boxes stay in the top two-thirds.
 
@@ -225,5 +225,9 @@ Times are video times (pauses included). Captions run bottom-center throughout; 
 | 118 | 8:48.0 | 3.7s | 3D | The 767 glides into a sunset; title type appears. | THE GIMLI GLIDER | Its nickname followed it everywhere: the Gimli Glider. |
 | 119 | 8:51.8 | 6.5s | 2D | The sum again, every line with its unit in teal. | WRITE THE UNITS ON EVERY LINE | So, write the units on every line. |
 | ↳ | 8:56.0 | +4.2s | beat |  | ESPECIALLY WHEN YOU'RE SURE | Especially when you're sure. |
-| 120 | 8:58.3 | 8.6s | End card | End card over the gliding jet. | AIR CANADA FLIGHT 143 · 23 JULY 1983 · THANKS FOR WATCHING | Air Canada Flight 143. |
+| 120 | 8:58.3 | 31.6s | End card | End card over the gliding jet. Then the spoken like-and-subscribe reminder (remind-end.mp3) and 20 s of plain end-screen space. | AIR CANADA FLIGHT 143 · 23 JULY 1983 · THANKS FOR WATCHING | Air Canada Flight 143. |
+
+## Shots outside 2–10 s
+
+- #120 at 8:58.3: 31.6s
 

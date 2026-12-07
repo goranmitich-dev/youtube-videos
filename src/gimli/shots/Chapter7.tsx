@@ -649,7 +649,7 @@ export const Shot101: React.FC = () => {
 };
 
 /** A real photo with a slow zoom and pan, vignette, optional date tag and a credit line. */
-const ArchivePhoto: React.FC<{ src: string; f: number; dur: number; zoom: [number, number]; pan: [[number, number], [number, number]]; credit: string; tag?: string }> = ({
+export const ArchivePhoto: React.FC<{ src: string; f: number; dur: number; zoom: [number, number]; pan: [[number, number], [number, number]]; credit: string; tag?: string }> = ({
   src,
   f,
   dur,

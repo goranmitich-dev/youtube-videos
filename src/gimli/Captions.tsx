@@ -3,6 +3,7 @@ import React, { useMemo } from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
 import { sentences, shotByNumber } from "./data";
 import { REMIND, REMIND_VO_DELAY, REMIND_WORDS } from "./shots/Chapter4";
+import { END_VO_DELAY, END_WORDS, endReminderStart } from "./shots/Chapter9";
 import { fonts } from "./theme";
 
 type Page = { words: Caption[]; startMs: number; endMs: number };
@@ -27,6 +28,10 @@ const buildPages = (): Page[] => {
   const t0 = ((shotByNumber(56).from + REMIND + REMIND_VO_DELAY) / 30) * 1000;
   const words: Caption[] = REMIND_WORDS.map(([w, a, b], i) => ({ text: (i ? " " : "") + w, startMs: t0 + a * 1000, endMs: t0 + b * 1000, timestampMs: null, confidence: 1 }));
   for (const part of [words.slice(0, 10), words.slice(10)]) pages.push({ words: part, startMs: part[0].startMs, endMs: part[part.length - 1].endMs });
+  // the end reminder (remind-end.mp3 in shot 120)
+  const t1 = ((shotByNumber(120).from + endReminderStart() + END_VO_DELAY) / 30) * 1000;
+  const endWords: Caption[] = END_WORDS.map(([w, a, b], i) => ({ text: (i ? " " : "") + w, startMs: t1 + a * 1000, endMs: t1 + b * 1000, timestampMs: null, confidence: 1 }));
+  for (const part of [endWords.slice(0, 9), endWords.slice(9)]) pages.push({ words: part, startMs: part[0].startMs, endMs: part[part.length - 1].endMs });
   pages.sort((a, b) => a.startMs - b.startMs);
   return pages;
 };

@@ -59,17 +59,24 @@ const Runway: React.FC<{ z: number }> = ({ z }) => {
   );
 };
 
-/** Concrete guardrail down the middle of the drag strip, with a start line. */
+/** Steel guardrail (a W-beam on posts) down the middle of the drag strip, with a start line. */
 const DragStrip: React.FC = () => {
-  const concrete = useToon("#ece8dc");
+  const steel = useToon("#8c939a");
+  const post = useToon("#5e656c");
   const paint = useToon("#f4f1e8");
   const tree = useToon("#2b2f35");
   const len = DRAG_X1 - DRAG_X0;
+  const posts = useMemo(() => Array.from({ length: Math.floor(len / 4) + 1 }, (_, i) => DRAG_X0 + i * 4), [len]);
   return (
     <group position={[0, 0, RWY_L_Z]}>
-      <mesh position={[(DRAG_X0 + DRAG_X1) / 2, 0.6, 0]} material={concrete}>
-        <boxGeometry args={[len, 1.2, 1.2]} />
+      <mesh position={[(DRAG_X0 + DRAG_X1) / 2, 0.62, 0]} material={steel}>
+        <boxGeometry args={[len, 0.32, 0.12]} />
       </mesh>
+      {posts.map((x) => (
+        <mesh key={x} position={[x, 0.37, 0]} material={post}>
+          <boxGeometry args={[0.15, 0.74, 0.15]} />
+        </mesh>
+      ))}
       <mesh position={[DRAG_X0 + 20, 0.23, 0]} rotation={[-Math.PI / 2, 0, 0]} material={paint}>
         <planeGeometry args={[1.2, RWY_W - 4]} />
       </mesh>

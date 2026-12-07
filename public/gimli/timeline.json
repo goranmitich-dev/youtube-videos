@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "durationInFrames": 16405,
+ "durationInFrames": 17095,
  "pauses": [
   {
    "voiceoverAt": 18.164,
@@ -31,6 +31,11 @@
    "voiceoverAt": 430.922,
    "seconds": 4,
    "videoFrame": 13489
+  },
+  {
+   "voiceoverAt": 521.399,
+   "seconds": 23,
+   "videoFrame": 16323
   }
  ],
  "shots": [
@@ -1606,10 +1611,10 @@
    "kind": "shot",
    "chapter": "The unit syndrome",
    "type": "End card",
-   "visual": "End card over the gliding jet.",
+   "visual": "End card over the gliding jet. Then the spoken like-and-subscribe reminder (remind-end.mp3) and 20 s of plain end-screen space.",
    "text": "AIR CANADA FLIGHT 143 · 23 JULY 1983 · THANKS FOR WATCHING",
    "from": 16149,
-   "durationInFrames": 256,
+   "durationInFrames": 946,
    "beats": []
   }
  ]

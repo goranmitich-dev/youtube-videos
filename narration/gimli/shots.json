@@ -1069,8 +1069,10 @@
   {
    "cue": "S171",
    "type": "End card",
-   "visual": "End card over the gliding jet.",
-   "text": "AIR CANADA FLIGHT 143 · 23 JULY 1983 · THANKS FOR WATCHING"
+   "visual": "End card over the gliding jet. Then the spoken like-and-subscribe reminder (remind-end.mp3) and 20 s of plain end-screen space.",
+   "text": "AIR CANADA FLIGHT 143 · 23 JULY 1983 · THANKS FOR WATCHING",
+   "hold_after": "S173",
+   "hold_seconds": 23
   }
  ]
 }

@@ -11,6 +11,7 @@ import { Shot57, Shot58, Shot59, Shot60, Shot61, Shot62, Shot63, Shot64, Shot65,
 import { Shot72, Shot73, Shot74, Shot75, Shot76, Shot77, Shot78, Shot79, Shot80, Shot81, Shot82, Shot83, Shot84, Shot85, Shot86 } from "./shots/Chapter6";
 import { Shot87, Shot88, Shot89, Shot90, Shot91, Shot92, Shot93, Shot94, Shot95, Shot96, Shot97, Shot98, Shot99, Shot100, Shot101, Shot102, Shot103 } from "./shots/Chapter7";
 import { Shot104, Shot105, Shot106, Shot107, Shot108, Shot109, Shot110, Shot111, Shot112 } from "./shots/Chapter8";
+import { END_VO_DELAY, endReminderStart, Shot113, Shot114, Shot115, Shot116, Shot117, Shot118, Shot119, Shot120 } from "./shots/Chapter9";
 import { colors, fonts } from "./theme";
 import { Finish, GridBackground } from "./ui";
 
@@ -128,6 +129,14 @@ const SHOTS: Record<number, React.FC> = {
   110: Shot110,
   111: Shot111,
   112: Shot112,
+  113: Shot113,
+  114: Shot114,
+  115: Shot115,
+  116: Shot116,
+  117: Shot117,
+  118: Shot118,
+  119: Shot119,
+  120: Shot120,
 };
 
 const Placeholder: React.FC<{ n: number }> = ({ n }) => {
@@ -158,6 +167,9 @@ const voiceoverSegments = (() => {
 })();
 
 /** Music level: lower under narration, up for the title card (the first pause). */
+const MUSIC_FRAMES = Math.floor(285.1 * FPS); // echoes-of-time-v2.mp3 is 285.15 s
+const MUSIC_XFADE = 90;
+
 const musicVolume = (f: number, end: number) => {
   const title = timeline.shots.find((s) => s.kind === "pause")!;
   const base = interpolate(
@@ -166,7 +178,7 @@ const musicVolume = (f: number, end: number) => {
     [0, 0.22, 0.22, 0.5, 0.5, 0.12],
     { extrapolateLeft: "clamp", extrapolateRight: "clamp" },
   );
-  const fadeOut = interpolate(f, [end - 45, end], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const fadeOut = interpolate(f, [end - 150, end], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return base * fadeOut;
 };
 
@@ -201,11 +213,25 @@ export const GimliVideo: React.FC<{ endFrame: number }> = ({ endFrame }) => {
       <Sequence name="Voiceover: like and subscribe" from={shotByNumber(56).from + REMIND + REMIND_VO_DELAY} layout="none">
         <Audio src={staticFile("gimli/remind.mp3")} />
       </Sequence>
-      <Audio
-        name="Music: Echoes of Time v2 (Kevin MacLeod)"
-        src={staticFile("music/echoes-of-time-v2.mp3")}
-        volume={(f) => musicVolume(f, endFrame)}
-      />
+      <Sequence name="Voiceover: end reminder" from={shotByNumber(120).from + endReminderStart() + END_VO_DELAY} layout="none">
+        <Audio src={staticFile("gimli/remind-end.mp3")} />
+      </Sequence>
+      {/* The track is 4:45; play it again with a 3 s crossfade until the video ends. */}
+      {Array.from({ length: Math.ceil(endFrame / (MUSIC_FRAMES - MUSIC_XFADE)) }, (_, k) => {
+        const start = k * (MUSIC_FRAMES - MUSIC_XFADE);
+        return (
+          <Sequence key={k} name={`Music: Echoes of Time v2 (Kevin MacLeod) #${k + 1}`} from={start} durationInFrames={MUSIC_FRAMES} layout="none">
+            <Audio
+              src={staticFile("music/echoes-of-time-v2.mp3")}
+              volume={(f) => {
+                const fadeIn = k === 0 ? 1 : Math.min(1, f / MUSIC_XFADE);
+                const fadeOut = Math.min(1, Math.max(0, (MUSIC_FRAMES - f) / MUSIC_XFADE));
+                return musicVolume(start + f, endFrame) * fadeIn * fadeOut;
+              }}
+            />
+          </Sequence>
+        );
+      })}
     </AbsoluteFill>
   );
 };
@@ -304,6 +330,15 @@ export const GimliCompositions: React.FC = () => {
         width={1920}
         height={1080}
         defaultProps={{ endFrame: ch9 }}
+      />
+      <Composition
+        id="GimliChapter9"
+        component={GimliVideo}
+        durationInFrames={timeline.durationInFrames}
+        fps={FPS}
+        width={1920}
+        height={1080}
+        defaultProps={{ endFrame: timeline.durationInFrames }}
       />
     </>
   );
