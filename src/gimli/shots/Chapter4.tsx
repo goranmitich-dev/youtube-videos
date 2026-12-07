@@ -734,7 +734,7 @@ export const Shot51: React.FC = () => {
 };
 
 /** The jet's own fuel display: TOTAL FUEL with a value and a unit that can flip kg → lb. */
-const JetDisplay: React.FC<{ flip: number; bar?: number }> = ({ flip, bar }) => {
+const JetDisplay: React.FC<{ flip: number; bar?: number; barIn?: number; circle?: number }> = ({ flip, bar, barIn = 1, circle = 0 }) => {
   const sy = Math.abs(Math.cos(flip * Math.PI));
   const unit = flip < 0.5 ? "KG" : "LB";
   return (
@@ -743,10 +743,17 @@ const JetDisplay: React.FC<{ flip: number; bar?: number }> = ({ flip, bar }) => 
         <div style={{ fontSize: 36, letterSpacing: 6, color: "#9fb3d1" }}>TOTAL FUEL</div>
         <div style={{ display: "flex", alignItems: "baseline", gap: 30, marginTop: 10 }}>
           <span style={{ fontSize: 170, fontWeight: 600, textShadow: "0 0 14px rgba(255,255,255,0.4)" }}>22,300</span>
-          <span style={{ fontSize: 110, fontWeight: 600, color: flip < 0.5 ? colors.kg : colors.lb, display: "inline-block", scale: `1 ${Math.max(0.03, sy)}` }}>{unit}</span>
+          <span style={{ position: "relative", display: "inline-block" }}>
+            <span style={{ fontSize: 110, fontWeight: 600, color: flip < 0.5 ? colors.kg : colors.lb, display: "inline-block", scale: `1 ${Math.max(0.03, sy)}` }}>{unit}</span>
+            {circle > 0 ? (
+              <svg width={240} height={180} viewBox="0 0 260 190" style={{ position: "absolute", left: "50%", top: "50%", translate: "-44% -46%", overflow: "visible" }}>
+                <ellipse cx={130} cy={95} rx={118} ry={78} fill="none" stroke={colors.redBright} strokeWidth={10} strokeLinecap="round" strokeDasharray={640} strokeDashoffset={640 * (1 - circle)} transform="rotate(-8 130 95)" />
+              </svg>
+            ) : null}
+          </span>
         </div>
         {bar !== undefined ? (
-          <div style={{ marginTop: 20, height: 40, border: `4px solid ${colors.kg}`, position: "relative" }}>
+          <div style={{ marginTop: 20, height: 40, border: `4px solid ${colors.kg}`, position: "relative", opacity: barIn }}>
             <div style={{ position: "absolute", left: 0, top: 0, bottom: 0, width: `${bar * 100}%`, background: colors.lb }} />
           </div>
         ) : null}
@@ -755,12 +762,34 @@ const JetDisplay: React.FC<{ flip: number; bar?: number }> = ({ flip, bar }) => 
   );
 };
 
+/** "REALITY" in large red letters, shared by shots 53 and 54 so it carries across the cut unchanged. */
+const RealityTitle: React.FC<{ p: number }> = ({ p }) => (
+  <div
+    style={{
+      position: "absolute",
+      top: 70,
+      left: 0,
+      right: 0,
+      textAlign: "center",
+      opacity: p,
+      fontFamily: fonts.serif,
+      fontWeight: 700,
+      fontSize: 130,
+      letterSpacing: 16,
+      color: colors.redBright,
+      textShadow: "6px 8px 0 rgba(0,0,0,0.45)",
+    }}
+  >
+    REALITY
+  </div>
+);
+
 /** Shot 52: THE JET THOUGHT: 22,300 kg. */
 export const Shot52: React.FC = () => (
   <GridBackground>
     <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingTop: 90 }}>
       <div style={rise(useEnter(0, 200, 14))}>
-        <JetDisplay flip={0} />
+        <JetDisplay flip={0} bar={0} barIn={0} />
       </div>
     </AbsoluteFill>
     <TopCard text={<>THE JET THOUGHT: <U u="22,300 kg" /></>} p={useEnter(local(52, "S73:thought") - 4, 200, 14)} />
@@ -775,9 +804,9 @@ export const Shot53: React.FC = () => {
   return (
     <GridBackground>
       <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingTop: 90, scale: String(lerp(f, 0, 101, 1, 1.05, Easing.linear)) }}>
-        <JetDisplay flip={flip} />
+        <JetDisplay flip={flip} bar={0} barIn={0} />
       </AbsoluteFill>
-      <TopCard text={<>REALITY: <U u="22,300 lb" /></>} p={interpolate(f, [at + 6, at + 18], [0, 1], clamp)} />
+      <RealityTitle p={interpolate(f, [at + 6, at + 16], [0, 1], clamp)} />
     </GridBackground>
   );
 };
@@ -789,10 +818,10 @@ export const Shot54: React.FC = () => {
   return (
     <GridBackground>
       <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingTop: 90, scale: String(lerp(f, 0, 100, 1.05, 1.28, Easing.inOut(Easing.sin))) }}>
-        <JetDisplay flip={1} bar={bar} />
+        <JetDisplay flip={1} bar={bar} barIn={interpolate(f, [0, 8], [0, 1], clamp)} circle={interpolate(f, [12, 34], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) })} />
       </AbsoluteFill>
-      {/* Carried over from shot 53 so the zoom still reads as REALITY */}
-      <TopCard text={<>REALITY: <U u="22,300 lb" /></>} p={1} />
+      {/* Same title as shot 53, fully on, so it carries straight across the cut */}
+      <RealityTitle p={1} />
     </GridBackground>
   );
 };
