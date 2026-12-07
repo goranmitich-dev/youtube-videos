@@ -2,6 +2,7 @@ import { Audio } from "@remotion/media";
 import React from "react";
 import { AbsoluteFill, Composition, interpolate, Sequence, staticFile } from "remotion";
 import { GimliCaptions } from "./Captions";
+import { GimliSfx } from "./Sfx";
 import { FPS, shotByNumber, timeline, voToVideo } from "./data";
 import { Shot1, Shot2, Shot3, Shot4, Shot5, Shot6, Shot7, Shot8, Shot9 } from "./shots/Chapter1";
 import { Shot10, Shot11, Shot12, Shot13, Shot14, Shot15, Shot16, Shot17, Shot18, Shot19, Shot20, Shot21 } from "./shots/Chapter2";
@@ -213,6 +214,7 @@ export const GimliVideo: React.FC<{ endFrame: number }> = ({ endFrame }) => {
       <Sequence name="Voiceover: like and subscribe" from={shotByNumber(56).from + REMIND + REMIND_VO_DELAY} layout="none">
         <Audio src={staticFile("gimli/remind.mp3")} />
       </Sequence>
+      <GimliSfx endFrame={endFrame} />
       <Sequence name="Voiceover: end reminder" from={shotByNumber(120).from + endReminderStart() + END_VO_DELAY} layout="none">
         <Audio src={staticFile("gimli/remind-end.mp3")} />
       </Sequence>

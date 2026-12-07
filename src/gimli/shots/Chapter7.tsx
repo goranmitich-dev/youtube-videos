@@ -706,7 +706,7 @@ export const Shot102: React.FC = () => {
   ].filter((r) => f >= r.at - 4);
   return (
     <AbsoluteFill>
-      <ArchivePhoto src="gimli/photos/gimli-1983-faa.jpg" f={f} dur={d} zoom={[1.0, 1.08]} pan={[[0, 0], [0, -1]]} tag="23 JULY 1983 · GIMLI" credit="PHOTO: WIKIMEDIA COMMONS" />
+      <ArchivePhoto src="gimli/photos/gimli-1983-faa.jpg" f={f} dur={d} zoom={[1.0, 1.08]} pan={[[0, 0], [0, -1]]} tag="23 JULY 1983 · GIMLI" credit="PHOTO: FAA · PUBLIC DOMAIN" />
       <DataBox from={local(102, "S141:seventeen") - 4} rows={rows.map((r) => ({ label: r.label, value: r.value, color: r.value === "0" ? GREEN : undefined }))} />
     </AbsoluteFill>
   );
@@ -716,7 +716,7 @@ export const Shot102: React.FC = () => {
 export const Shot103: React.FC = () => {
   const f = useCurrentFrame();
   const { durationInFrames: d } = shotByNumber(103);
-  return <ArchivePhoto src="gimli/photos/gimli-1983-front.jpg" f={f} dur={d} zoom={[1.0, 1.1]} pan={[[0, 0], [0, 0.5]]} credit="PHOTO: WIKIMEDIA COMMONS" />;
+  return <ArchivePhoto src="gimli/photos/gimli-1983-front.jpg" f={f} dur={d} zoom={[1.0, 1.1]} pan={[[0, 0], [0, 0.5]]} credit="PHOTO: WIKIMEDIA COMMONS · CC BY-SA 3.0" />;
 };
 
 // Keep these referenced so the airfield layout stays the single source of truth.
