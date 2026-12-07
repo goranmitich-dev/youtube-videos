@@ -9,15 +9,17 @@ export type CameraSpec = {
   position: [number, number, number];
   target: [number, number, number];
   fov?: number;
+  /** Far clip plane (default 2000; raise it for wide aerial views). */
+  far?: number;
 };
 
-const CameraRig: React.FC<CameraSpec> = ({ position, target, fov = 40 }) => {
+const CameraRig: React.FC<CameraSpec> = ({ position, target, fov = 40, far = 2000 }) => {
   const ref = React.useRef<THREE.PerspectiveCamera>(null);
   // Set before R3F advances the frame (that happens in an effect after render).
   React.useLayoutEffect(() => {
     ref.current?.lookAt(...target);
   });
-  return <PerspectiveCamera ref={ref} makeDefault position={position} fov={fov} near={0.3} far={2000} />;
+  return <PerspectiveCamera ref={ref} makeDefault position={position} fov={fov} near={far > 2000 ? 1 : 0.3} far={far} />;
 };
 
 /** Golden-afternoon sky behind a transparent 3D canvas, with fog and a warm low sun. */
