@@ -2,13 +2,14 @@ import { Audio } from "@remotion/media";
 import React from "react";
 import { AbsoluteFill, Composition, interpolate, Sequence, staticFile } from "remotion";
 import { GimliCaptions } from "./Captions";
-import { FPS, timeline, voToVideo } from "./data";
+import { FPS, shotByNumber, timeline, voToVideo } from "./data";
 import { Shot1, Shot2, Shot3, Shot4, Shot5, Shot6, Shot7, Shot8, Shot9 } from "./shots/Chapter1";
 import { Shot10, Shot11, Shot12, Shot13, Shot14, Shot15, Shot16, Shot17, Shot18, Shot19, Shot20, Shot21 } from "./shots/Chapter2";
 import { Shot22, Shot23, Shot24, Shot25, Shot26, Shot27, Shot28, Shot29, Shot30, Shot31, Shot32, Shot33, Shot34, Shot35, Shot36 } from "./shots/Chapter3";
-import { Shot37, Shot38, Shot39, Shot40, Shot41, Shot42, Shot43, Shot44, Shot45, Shot46, Shot47, Shot48, Shot49, Shot50, Shot51, Shot52, Shot53, Shot54, Shot55, Shot56 } from "./shots/Chapter4";
+import { Shot37, Shot38, Shot39, Shot40, Shot41, Shot42, Shot43, Shot44, Shot45, Shot46, Shot47, Shot48, Shot49, Shot50, Shot51, Shot52, Shot53, Shot54, Shot55, Shot56, REMIND, REMIND_VO_DELAY } from "./shots/Chapter4";
 import { Shot57, Shot58, Shot59, Shot60, Shot61, Shot62, Shot63, Shot64, Shot65, Shot66, Shot67, Shot68, Shot69, Shot70, Shot71 } from "./shots/Chapter5";
 import { Shot72, Shot73, Shot74, Shot75, Shot76, Shot77, Shot78, Shot79, Shot80, Shot81, Shot82, Shot83, Shot84, Shot85, Shot86 } from "./shots/Chapter6";
+import { Shot87, Shot88, Shot89, Shot90, Shot91, Shot92, Shot93, Shot94, Shot95, Shot96, Shot97, Shot98, Shot99, Shot100, Shot101, Shot102, Shot103 } from "./shots/Chapter7";
 import { colors, fonts } from "./theme";
 import { Finish, GridBackground } from "./ui";
 
@@ -100,6 +101,23 @@ const SHOTS: Record<number, React.FC> = {
   84: Shot84,
   85: Shot85,
   86: Shot86,
+  87: Shot87,
+  88: Shot88,
+  89: Shot89,
+  90: Shot90,
+  91: Shot91,
+  92: Shot92,
+  93: Shot93,
+  94: Shot94,
+  95: Shot95,
+  96: Shot96,
+  97: Shot97,
+  98: Shot98,
+  99: Shot99,
+  100: Shot100,
+  101: Shot101,
+  102: Shot102,
+  103: Shot103,
 };
 
 const Placeholder: React.FC<{ n: number }> = ({ n }) => {
@@ -170,6 +188,9 @@ export const GimliVideo: React.FC<{ endFrame: number }> = ({ endFrame }) => {
             <Audio src={staticFile("gimli/voiceover.mp3")} trimBefore={s.trimBefore} trimAfter={s.trimAfter} />
           </Sequence>
         ))}
+      <Sequence name="Voiceover: like and subscribe" from={shotByNumber(56).from + REMIND + REMIND_VO_DELAY} layout="none">
+        <Audio src={staticFile("gimli/remind.mp3")} />
+      </Sequence>
       <Audio
         name="Music: Echoes of Time v2 (Kevin MacLeod)"
         src={staticFile("music/echoes-of-time-v2.mp3")}
@@ -189,6 +210,7 @@ export const GimliCompositions: React.FC = () => {
   const ch5 = chapterStart("41,000 feet");
   const ch6 = chapterStart("Glider math");
   const ch7 = chapterStart("The landing");
+  const ch8 = chapterStart("The blame");
   return (
     <>
       <Composition
@@ -253,6 +275,15 @@ export const GimliCompositions: React.FC = () => {
         width={1920}
         height={1080}
         defaultProps={{ endFrame: ch7 }}
+      />
+      <Composition
+        id="GimliChapter7"
+        component={GimliVideo}
+        durationInFrames={ch8}
+        fps={FPS}
+        width={1920}
+        height={1080}
+        defaultProps={{ endFrame: ch8 }}
       />
     </>
   );

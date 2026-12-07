@@ -19,6 +19,12 @@ How this channel's videos are made, written after the first one, **"Sweden Spent
 - **Narrator's own experience: sparingly.** One mention in the framing, and at most one or two short personal asides in the whole script. Prefer general lines ("every math teacher tells you…") over "I have been that guy".
 - **Language:** **American English** everywhere: script, narration, captions, labels, description (math, center, meter, color, harbor).
 - **Captions:** on, burned in, bottom-center. Labels and data boxes stay in the top two-thirds of the frame.
+- **Like-and-subscribe reminders (owner's request, every video from now on):** two per video, each spoken by the narrator *and* shown with an animated demo of liking and subscribing.
+  - **First: about a third of the way in,** at a natural chapter break (Gimli: end of chapter 4, shot 56). Line: "If you're liking this video, please hit like and subscribe. It's a free way to support this channel."
+  - **Second: at the end,** over or just before the end card: a short ask to like and subscribe.
+  - **Visual:** reuse `LikeSubscribe` in `src/gimli/shots/Chapter4.tsx`: an "ENJOYING THE STORY?" card, LIKE / SUBSCRIBE / bell buttons, and a cursor that clicks each one on the spoken word ("like", "subscribe", "support"), with bursts and SUBSCRIBE turning to a gray "SUBSCRIBED ✓".
+  - **Audio:** record the line as its own clip (`public/<video>/remind.mp3`, same voice and model; about 100 credits) and play it in a `hold_after` gap in shots.json (`hold_seconds` ≈ clip length + 0.4 s), so the main narration doesn't need re-recording. Caption it by adding its word timings as extra caption pages (see `REMIND_WORDS` in Chapter4.tsx and `src/gimli/Captions.tsx`).
+  - Plan both reminders in the script and storyboard from the start.
 
 ## 2. Working with the channel owner
 

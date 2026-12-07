@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "durationInFrames": 16324,
+ "durationInFrames": 16405,
  "pauses": [
   {
    "voiceoverAt": 18.164,
@@ -14,23 +14,23 @@
   },
   {
    "voiceoverAt": 247.589,
-   "seconds": 3,
+   "seconds": 5.7,
    "videoFrame": 7608
   },
   {
    "voiceoverAt": 292.58,
    "seconds": 2,
-   "videoFrame": 9047
+   "videoFrame": 9128
   },
   {
    "voiceoverAt": 410.188,
    "seconds": 5,
-   "videoFrame": 12636
+   "videoFrame": 12717
   },
   {
    "voiceoverAt": 430.922,
    "seconds": 4,
-   "videoFrame": 13408
+   "videoFrame": 13489
   }
  ],
  "shots": [
@@ -753,10 +753,10 @@
    "kind": "shot",
    "chapter": "The math",
    "type": "2D",
-   "visual": "The notebook closes; the jet's silhouette over it. Then a quick like-and-subscribe reminder (music only).",
+   "visual": "The notebook closes; the jet's silhouette over it. Then a quick like-and-subscribe reminder, spoken (separate clip remind.mp3).",
    "text": "LIKE · SUBSCRIBE",
    "from": 7570,
-   "durationInFrames": 151,
+   "durationInFrames": 232,
    "beats": []
   },
   {
@@ -766,7 +766,7 @@
    "type": "2D",
    "visual": "Map: Ottawa → Edmonton route draws west across Canada.",
    "text": "OTTAWA → EDMONTON",
-   "from": 7721,
+   "from": 7802,
    "durationInFrames": 151,
    "beats": [
     {
@@ -783,7 +783,7 @@
    "type": "3D",
    "visual": "Cockpit from behind the seats: two pilots.",
    "text": "Labels: CAPT. BOB PEARSON · F/O MAURICE QUINTAL",
-   "from": 7872,
+   "from": 7953,
    "durationInFrames": 118,
    "beats": []
   },
@@ -794,7 +794,7 @@
    "type": "3D",
    "visual": "Exterior at cruise over the lakes of northwestern Ontario; amber light on the screen.",
    "text": "Data box: OVER RED LAKE, ONTARIO · 41,000 ft",
-   "from": 7990,
+   "from": 8071,
    "durationInFrames": 123,
    "beats": []
   },
@@ -805,7 +805,7 @@
    "type": "3D",
    "visual": "Screen close-up: FUEL PRESS L, amber.",
    "text": "LOW FUEL PRESSURE · LEFT",
-   "from": 8113,
+   "from": 8194,
    "durationInFrames": 118,
    "beats": [
     {
@@ -822,7 +822,7 @@
    "type": "3D",
    "visual": "Fuel page on the screen: a big healthy number.",
    "text": "COMPUTER: PLENTY OF FUEL",
-   "from": 8231,
+   "from": 8312,
    "durationInFrames": 208,
    "beats": [
     {
@@ -844,7 +844,7 @@
    "type": "3D",
    "visual": "Left engine spools down; data box updates.",
    "text": "Data box: ENGINES 1",
-   "from": 8439,
+   "from": 8520,
    "durationInFrames": 68,
    "beats": []
   },
@@ -855,7 +855,7 @@
    "type": "2D",
    "visual": "Map: route bends toward Winnipeg; Winnipeg pin pulses.",
    "text": "DIVERT: WINNIPEG",
-   "from": 8507,
+   "from": 8588,
    "durationInFrames": 133,
    "beats": []
   },
@@ -866,7 +866,7 @@
    "type": "3D",
    "visual": "Slow push-in on the pilots' faces in cockpit light.",
    "text": "",
-   "from": 8640,
+   "from": 8721,
    "durationInFrames": 111,
    "beats": []
   },
@@ -877,7 +877,7 @@
    "type": "2D",
    "visual": "A waveform of a long tone; text card.",
    "text": "\"ALL ENGINES OUT\"",
-   "from": 8751,
+   "from": 8832,
    "durationInFrames": 146,
    "beats": [
     {
@@ -894,7 +894,7 @@
    "type": "3D",
    "visual": "Right engine stops; the jet goes silent.",
    "text": "Data box: ENGINES 0",
-   "from": 8896,
+   "from": 8978,
    "durationInFrames": 151,
    "beats": [
     {
@@ -916,7 +916,7 @@
    "type": "3D",
    "visual": "Exterior: the jet gliding in total silence over clouds at sunset. Music only.",
    "text": "",
-   "from": 9047,
+   "from": 9128,
    "durationInFrames": 69,
    "beats": []
   },
@@ -927,7 +927,7 @@
    "type": "3D",
    "visual": "Under the belly: a small propeller swings down and spins.",
    "text": "Label: RAM AIR TURBINE",
-   "from": 9116,
+   "from": 9197,
    "durationInFrames": 227,
    "beats": []
   },
@@ -938,16 +938,16 @@
    "type": "3D",
    "visual": "Panel close-up: four standby instruments light up in turn.",
    "text": "",
-   "from": 9343,
+   "from": 9424,
    "durationInFrames": 225,
    "beats": [
     {
-     "at": 85,
+     "at": 86,
      "visual": "Airspeed indicator.",
      "text": "SPEED"
     },
     {
-     "at": 107,
+     "at": 108,
      "visual": "Altimeter.",
      "text": "HEIGHT"
     },
@@ -957,7 +957,7 @@
      "text": "HORIZON"
     },
     {
-     "at": 173,
+     "at": 174,
      "visual": "Magnetic compass.",
      "text": "COMPASS"
     }
@@ -970,7 +970,7 @@
    "type": "3D",
    "visual": "Wide top-down: the 767 gliding; wingspan dimension line.",
    "text": "WINGSPAN 156 ft (47.6 m)",
-   "from": 9568,
+   "from": 9649,
    "durationInFrames": 140,
    "beats": []
   },
@@ -981,7 +981,7 @@
    "type": "2D",
    "visual": "Checklist binder flips through; no page.",
    "text": "NO CHECKLIST",
-   "from": 9709,
+   "from": 9790,
    "durationInFrames": 81,
    "beats": []
   },
@@ -992,7 +992,7 @@
    "type": "2D kinetic",
    "visual": "Card: LUCK #1.",
    "text": "LUCK #1",
-   "from": 9790,
+   "from": 9871,
    "durationInFrames": 62,
    "beats": []
   },
@@ -1003,7 +1003,7 @@
    "type": "3D",
    "visual": "A small white sailplane soaring; cross-dissolve to the 767 in the same pose.",
    "text": "Label: PEARSON · GLIDER PILOT",
-   "from": 9852,
+   "from": 9933,
    "durationInFrames": 77,
    "beats": []
   },
@@ -1014,7 +1014,7 @@
    "type": "2D",
    "visual": "Glide curve: speed vs distance; a dot finds the peak.",
    "text": "BEST GLIDE SPEED",
-   "from": 9929,
+   "from": 10010,
    "durationInFrames": 129,
    "beats": []
   },
@@ -1025,7 +1025,7 @@
    "type": "3D",
    "visual": "Cockpit: Quintal with a pencil and the radar distances.",
    "text": "",
-   "from": 10058,
+   "from": 10139,
    "durationInFrames": 88,
    "beats": []
   },
@@ -1036,7 +1036,7 @@
    "type": "2D",
    "visual": "Glide triangle: −5,000 ft over 10 nm; numbers on their words.",
    "text": "−5,000 ft PER 10 nm",
-   "from": 10147,
+   "from": 10228,
    "durationInFrames": 232,
    "beats": []
   },
@@ -1047,7 +1047,7 @@
    "type": "2D",
    "visual": "Ratio card.",
    "text": "GLIDE RATIO ≈ 12 : 1",
-   "from": 10379,
+   "from": 10460,
    "durationInFrames": 79,
    "beats": []
   },
@@ -1058,7 +1058,7 @@
    "type": "2D",
    "visual": "Map: glide-range circle shrinks; Winnipeg falls outside it.",
    "text": "WINNIPEG: OUT OF REACH",
-   "from": 10458,
+   "from": 10539,
    "durationInFrames": 115,
    "beats": [
     {
@@ -1075,7 +1075,7 @@
    "type": "2D kinetic",
    "visual": "Card: LUCK #2.",
    "text": "LUCK #2",
-   "from": 10573,
+   "from": 10654,
    "durationInFrames": 212,
    "beats": [
     {
@@ -1097,7 +1097,7 @@
    "type": "3D",
    "visual": "Aerial: two long runways on the prairie.",
    "text": "Label: 6,800 ft RUNWAYS",
-   "from": 10784,
+   "from": 10865,
    "durationInFrames": 67,
    "beats": []
   },
@@ -1108,7 +1108,7 @@
    "type": "2D",
    "visual": "Stamp on the base card: CLOSED.",
    "text": "CLOSED",
-   "from": 10852,
+   "from": 10933,
    "durationInFrames": 82,
    "beats": []
   },
@@ -1119,7 +1119,7 @@
    "type": "3D",
    "visual": "Push-in: one runway has a drag strip, guardrail down the middle.",
    "text": "Label: NOW A DRAG STRIP",
-   "from": 10934,
+   "from": 11015,
    "durationInFrames": 77,
    "beats": []
   },
@@ -1130,7 +1130,7 @@
    "type": "3D",
    "visual": "Ground level: race day, cars lined up, family day banner.",
    "text": "FAMILY DAY",
-   "from": 11011,
+   "from": 11092,
    "durationInFrames": 79,
    "beats": []
   },
@@ -1141,7 +1141,7 @@
    "type": "3D",
    "visual": "Campers, kids on bikes, barbecue smoke.",
    "text": "",
-   "from": 11090,
+   "from": 11171,
    "durationInFrames": 110,
    "beats": []
   },
@@ -1152,7 +1152,7 @@
    "type": "3D",
    "visual": "Low angle from the strip: the jet a silent speck in the evening sky.",
    "text": "",
-   "from": 11200,
+   "from": 11282,
    "durationInFrames": 96,
    "beats": []
   },
@@ -1163,7 +1163,7 @@
    "type": "3D",
    "visual": "The speck grows; nobody has looked up yet.",
    "text": "",
-   "from": 11297,
+   "from": 11378,
    "durationInFrames": 91,
    "beats": []
   },
@@ -1174,7 +1174,7 @@
    "type": "3D",
    "visual": "Under the wings: the main gear drops on its own weight.",
    "text": "GEAR DOWN BY GRAVITY",
-   "from": 11387,
+   "from": 11468,
    "durationInFrames": 110,
    "beats": []
   },
@@ -1185,7 +1185,7 @@
    "type": "2D",
    "visual": "Gear indicator: two green.",
    "text": "MAIN GEAR: LOCKED",
-   "from": 11498,
+   "from": 11579,
    "durationInFrames": 88,
    "beats": [
     {
@@ -1202,7 +1202,7 @@
    "type": "2D",
    "visual": "Approach profile: the jet's path is above the glide slope.",
    "text": "TOO HIGH",
-   "from": 11586,
+   "from": 11667,
    "durationInFrames": 129,
    "beats": [
     {
@@ -1219,7 +1219,7 @@
    "type": "3D",
    "visual": "Chase camera behind the jet, runway ahead.",
    "text": "",
-   "from": 11715,
+   "from": 11796,
    "durationInFrames": 108,
    "beats": []
   },
@@ -1230,7 +1230,7 @@
    "type": "2D kinetic",
    "visual": "Card: FORWARD SLIP.",
    "text": "FORWARD SLIP",
-   "from": 11823,
+   "from": 11904,
    "durationInFrames": 90,
    "beats": []
   },
@@ -1241,7 +1241,7 @@
    "type": "3D",
    "visual": "Head-on: the jet banks and yaws sideways, crossed controls; diagram inset of rudder and ailerons.",
    "text": "Label: CROSSED CONTROLS · FUSELAGE AS A BRAKE",
-   "from": 11914,
+   "from": 11994,
    "durationInFrames": 189,
    "beats": []
   },
@@ -1252,7 +1252,7 @@
    "type": "3D",
    "visual": "Side view: steep drop, then the jet straightens just before the threshold.",
    "text": "",
-   "from": 12103,
+   "from": 12184,
    "durationInFrames": 132,
    "beats": []
   },
@@ -1263,7 +1263,7 @@
    "type": "3D",
    "visual": "Main wheels touch down; tire smoke.",
    "text": "",
-   "from": 12235,
+   "from": 12316,
    "durationInFrames": 87,
    "beats": [
     {
@@ -1280,7 +1280,7 @@
    "type": "3D",
    "visual": "The nose gear folds; the nose scrapes, sparks fly.",
    "text": "",
-   "from": 12322,
+   "from": 12403,
    "durationInFrames": 211,
    "beats": [
     {
@@ -1297,7 +1297,7 @@
    "type": "3D",
    "visual": "Wide from the crowd end: the jet stops; distance line to the people.",
    "text": "Label: A FEW HUNDRED FEET",
-   "from": 12532,
+   "from": 12614,
    "durationInFrames": 103,
    "beats": []
   },
@@ -1308,7 +1308,7 @@
    "type": "3D",
    "visual": "Dust settles; the jet nose-down on the strip in evening light. Music only.",
    "text": "",
-   "from": 12636,
+   "from": 12717,
    "durationInFrames": 160,
    "beats": []
   },
@@ -1319,7 +1319,7 @@
    "type": "3D",
    "visual": "Smoke from the nose.",
    "text": "SMALL FIRE · NOSE",
-   "from": 12796,
+   "from": 12877,
    "durationInFrames": 60,
    "beats": []
   },
@@ -1330,7 +1330,7 @@
    "type": "3D",
    "visual": "Racers run in with extinguishers; white spray.",
    "text": "",
-   "from": 12856,
+   "from": 12937,
    "durationInFrames": 112,
    "beats": []
   },
@@ -1341,7 +1341,7 @@
    "type": "3D",
    "visual": "Slides deploy.",
    "text": "EVACUATION",
-   "from": 12968,
+   "from": 13049,
    "durationInFrames": 186,
    "beats": [
     {
@@ -1358,7 +1358,7 @@
    "type": "2D",
    "visual": "Data box: injuries.",
    "text": "MINOR INJURIES",
-   "from": 13154,
+   "from": 13235,
    "durationInFrames": 125,
    "beats": [
     {
@@ -1375,7 +1375,7 @@
    "type": "ArchivePhoto",
    "visual": "Real photo: the aircraft at Gimli after the landing (FAA, public domain).",
    "text": "Tag: 23 JULY 1983 · GIMLI · Data box: 17 MIN · 69 PEOPLE · 0 DEAD",
-   "from": 13279,
+   "from": 13360,
    "durationInFrames": 129,
    "beats": []
   },
@@ -1386,7 +1386,7 @@
    "type": "ArchivePhoto",
    "visual": "Second real photo (front view at Gimli), slow push-in. Music only.",
    "text": "",
-   "from": 13408,
+   "from": 13489,
    "durationInFrames": 135,
    "beats": []
   },
@@ -1397,7 +1397,7 @@
    "type": "2D",
    "visual": "Case file reopens: BLAME tab.",
    "text": "WHO WAS TO BLAME?",
-   "from": 13542,
+   "from": 13623,
    "durationInFrames": 149,
    "beats": [
     {
@@ -1414,7 +1414,7 @@
    "type": "2D",
    "visual": "Stamp on Pearson's card.",
    "text": "PEARSON: DEMOTED 6 MONTHS",
-   "from": 13691,
+   "from": 13772,
    "durationInFrames": 68,
    "beats": []
   },
@@ -1425,7 +1425,7 @@
    "type": "2D",
    "visual": "Stamp on Quintal's card.",
    "text": "QUINTAL: SUSPENDED 2 WEEKS",
-   "from": 13760,
+   "from": 13840,
    "durationInFrames": 71,
    "beats": []
   },
@@ -1436,7 +1436,7 @@
    "type": "2D",
    "visual": "Three ground-crew cards stamped.",
    "text": "3 GROUND WORKERS: SUSPENDED",
-   "from": 13830,
+   "from": 13911,
    "durationInFrames": 71,
    "beats": []
   },
@@ -1447,7 +1447,7 @@
    "type": "2D",
    "visual": "Report cover slides in.",
    "text": "BOARD OF INQUIRY · FINAL REPORT · 1985",
-   "from": 13901,
+   "from": 13982,
    "durationInFrames": 112,
    "beats": []
   },
@@ -1458,7 +1458,7 @@
    "type": "2D",
    "visual": "The blame arrows fan out from the pilots to the whole org chart.",
    "text": "",
-   "from": 14014,
+   "from": 14095,
    "durationInFrames": 68,
    "beats": []
   },
@@ -1469,7 +1469,7 @@
    "type": "2D",
    "visual": "Findings list, items tick in.",
    "text": "WEAK PROCEDURES",
-   "from": 14082,
+   "from": 14163,
    "durationInFrames": 235,
    "beats": [
     {
@@ -1491,7 +1491,7 @@
    "type": "2D",
    "visual": "The system diagram with two small figures at the end, glowing.",
    "text": "THE SYSTEM SET THEM UP",
-   "from": 14317,
+   "from": 14398,
    "durationInFrames": 204,
    "beats": []
   },
@@ -1502,7 +1502,7 @@
    "type": "2D",
    "visual": "Diploma card.",
    "text": "FAI DIPLOMA FOR OUTSTANDING AIRMANSHIP · PEARSON · QUINTAL",
-   "from": 14521,
+   "from": 14602,
    "durationInFrames": 205,
    "beats": []
   },
@@ -1513,7 +1513,7 @@
    "type": "2D",
    "visual": "Clipboard: DIAGNOSIS.",
    "text": "DIAGNOSIS",
-   "from": 14726,
+   "from": 14807,
    "durationInFrames": 182,
    "beats": [
     {
@@ -1530,7 +1530,7 @@
    "type": "2D",
    "visual": "Slot 1 fills: an empty chair where the flight engineer sat.",
    "text": "1 · A CHANGE WITH NO OWNER",
-   "from": 14908,
+   "from": 14989,
    "durationInFrames": 188,
    "beats": []
   },
@@ -1541,7 +1541,7 @@
    "type": "2D",
    "visual": "Slot 2 fills: two speech bubbles, no paper.",
    "text": "2 · A HANDOVER WITH NO PAPER TRAIL",
-   "from": 15096,
+   "from": 15177,
    "durationInFrames": 287,
    "beats": []
   },
@@ -1552,7 +1552,7 @@
    "type": "2D",
    "visual": "Slot 3 fills: 1.77 with no unit, red ellipse.",
    "text": "3 · NUMBERS WITHOUT UNITS",
-   "from": 15382,
+   "from": 15464,
    "durationInFrames": 211,
    "beats": []
   },
@@ -1563,7 +1563,7 @@
    "type": "ArchivePhoto",
    "visual": "Real photo: C-GAUN in service, Toronto 1984.",
    "text": "Tag: TORONTO · 1984",
-   "from": 15594,
+   "from": 15675,
    "durationInFrames": 167,
    "beats": [
     {
@@ -1580,7 +1580,7 @@
    "type": "3D",
    "visual": "The 767 glides into a sunset; title type appears.",
    "text": "THE GIMLI GLIDER",
-   "from": 15760,
+   "from": 15841,
    "durationInFrames": 112,
    "beats": []
   },
@@ -1591,7 +1591,7 @@
    "type": "2D",
    "visual": "The sum again, every line with its unit in teal.",
    "text": "WRITE THE UNITS ON EVERY LINE",
-   "from": 15872,
+   "from": 15953,
    "durationInFrames": 196,
    "beats": [
     {
@@ -1608,7 +1608,7 @@
    "type": "End card",
    "visual": "End card over the gliding jet.",
    "text": "AIR CANADA FLIGHT 143 · 23 JULY 1983 · THANKS FOR WATCHING",
-   "from": 16068,
+   "from": 16149,
    "durationInFrames": 256,
    "beats": []
   }

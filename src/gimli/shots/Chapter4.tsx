@@ -962,9 +962,10 @@ const Burst: React.FC<{ p: number; color: string; r?: number }> = ({ p, color, r
  */
 const LikeSubscribe: React.FC<{ g: number }> = ({ g }) => {
   const popIn = (at: number) => interpolate(g, [at, at + 8], [0, 1], { ...clamp, easing: Easing.out(Easing.back(2.2)) });
-  const LIKE = 24;
-  const SUB = 46;
-  const BELL = 64;
+  // clicks land on the spoken words of the reminder (remind.mp3 starts at g = REMIND_VO_DELAY)
+  const LIKE = REMIND_VO_DELAY + 60; // "like"
+  const SUB = REMIND_VO_DELAY + 78; // "subscribe"
+  const BELL = REMIND_VO_DELAY + 128; // "support"
   const press = (at: number) => 1 - 0.12 * interpolate(g, [at - 2, at, at + 4], [0, 1, 0], clamp);
   const burst = (at: number) => interpolate(g, [at, at + 12], [0, 1], clamp);
   // Button centers (video px)
@@ -1021,13 +1022,23 @@ const LikeSubscribe: React.FC<{ g: number }> = ({ g }) => {
   );
 };
 
+/** Local frame of shot 56 where the reminder starts, and the delay before the spoken line. */
+export const REMIND = 40;
+export const REMIND_VO_DELAY = 8;
+/** Word timings (s) of public/gimli/remind.mp3, for its caption. */
+export const REMIND_WORDS: [string, number, number][] = [
+  ["If", 0, 0.16], ["you're", 0.19, 0.24], ["liking", 0.32, 0.56], ["this", 0.64, 0.72], ["video,", 0.8, 1.36],
+  ["please", 1.44, 1.68], ["hit", 1.76, 1.84], ["like", 2, 2.24], ["and", 2.32, 2.4], ["subscribe.", 2.48, 3.36],
+  ["It's", 3.4, 3.52], ["a", 3.6, 3.68], ["free", 3.8, 3.92], ["way", 4, 4.16], ["to", 4.2, 4.24], ["support", 4.32, 4.56],
+  ["this", 4.68, 4.8], ["channel.", 4.96, 5.28],
+];
+
 /** Shot 56: the notebook closes; the jet's silhouette over it; then a like-and-subscribe reminder (music only). */
 export const Shot56: React.FC = () => {
   const f = useCurrentFrame();
   const { durationInFrames: d } = shotByNumber(56);
   const close = interpolate(f, [0, 22], [0, 1], { ...clamp, easing: ease });
   const jet = interpolate(f, [16, 34], [0, 1], clamp);
-  const REMIND = 40;
   const away = interpolate(f, [REMIND - 4, REMIND + 6], [1, 0], clamp);
   const fadeOut = interpolate(f, [d - 8, d], [1, 0], clamp);
   return (
