@@ -172,9 +172,27 @@ There's a part for the rest of us, too. Keep some blankets, water and a charged 
 
 The grid you have today is tougher than the one you had five years ago. But the number on the wall still has to stay at sixty. Every second. Every night. Especially the coldest one.
 
-## 11. End card
+## 11. The same night, done right (10:40 – 11:40)
 
-What if the grid failed on the coldest night of the year? Let's make sure we never find out. Thanks for watching.
+*[Callback montage: the same houses, families and control room from the eight o'clock scene, now in warm light. Same freezing street outside.]*
+
+So let's run that night one more time. Same arctic air. Same record cold.
+
+At eight o'clock, the family in Ohio is running the bath. The game is on in Georgia. The teenager in Pennsylvania is still playing. And the thermostats are smarter now. They warmed the houses up in the afternoon, and now they ease off, just a little, right when the grid needs it most.
+
+At eleven, the cold hits the power plants. But the sensing lines are heated, the pipes are wrapped, and the gas compressors are on a list that never gets switched off. The plants keep running.
+
+At three in the morning, a power line still sags into a tree. Ice doesn't care how well we planned. But this time, thousands of home batteries quietly push power back into the grid. Power flows in from a region where it's warmer. The number on the wall dips. Fifty-nine point nine. And it holds.
+
+And down the street, somebody knocks on the door of the neighbor who lives alone. Just to check.
+
+By morning, it was just a very cold night. Nobody writes the headline. Nobody makes the video.
+
+And that's the whole goal. The best thing a power grid can ever be on the coldest night of the year is boring.
+
+## 12. End card
+
+What if the grid failed on the coldest night of the year? With a little work, we never have to find out. Thanks for watching.
 
 *[End reminder over the end card, then 20 s of blank end-screen space.]*
 
