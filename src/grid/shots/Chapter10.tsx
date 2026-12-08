@@ -195,7 +195,7 @@ export const Shot137: React.FC = () => {
       <TopTag from={6} color={colors.window}>
         AT THE PLANTS
       </TopTag>
-      <At x={960} y={260}>
+      <At x={1360} y={420}>
         <Badge p={ramp(f, worst - 4, worst + 8)} color={colors.ice} size={40}>
           BUILD FOR THE WORST NIGHT
         </Badge>
@@ -360,9 +360,9 @@ export const Shot141: React.FC = () => {
       <SlowZoom durationInFrames={d} from={1.0} to={1.08} origin="50% 55%">
         <Svg>
           {/* neighborhood blocks around it; they roll dark */}
-          {Array.from({ length: 12 }, (_, i) => {
-            const x = 60 + (i % 6) * 310 + (i % 6 > 2 ? 0 : 0);
-            const y = i < 6 ? 120 : 860;
+          {Array.from({ length: 10 }, (_, i) => {
+            const x = i < 6 ? 60 + i * 310 : i < 8 ? 60 : 1610;
+            const y = i < 6 ? 170 : i % 2 ? 380 : 520;
             const dark = ramp(f, roll + i * 6, roll + i * 6 + 12);
             return (
               <g key={i}>
@@ -376,7 +376,7 @@ export const Shot141: React.FC = () => {
           <Compressor lights={1} x={650} y={480} s={1} />
           <rect y={780} width={1920} height={20} fill="#3a4252" opacity={0.6} />
         </Svg>
-        <At x={960} y={400}>
+        <At x={960} y={700}>
           <div style={{ rotate: "-4deg", opacity: clamp(tag), scale: String(lerp(1.4, 1, clamp(tag))) }}>
             <Badge p={1} color={colors.hzGreen} size={52}>
               CRITICAL · KEEP ON
