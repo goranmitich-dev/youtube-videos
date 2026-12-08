@@ -57,7 +57,7 @@ const Nut: React.FC<{ x: number; y: number; s?: number; color?: string; glow?: n
 /* Rod diagram: roof, 4th-floor beam, 2nd-floor beam                   */
 /* ------------------------------------------------------------------ */
 
-export const ROOF_Y = 150;
+export const ROOF_Y = 205;
 export const B4_Y = 430;
 export const B2_Y = 760;
 const BEAM_H = 64;
