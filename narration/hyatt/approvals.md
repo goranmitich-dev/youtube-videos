@@ -17,3 +17,5 @@ Given 2026-12-08, after the storyboard was sent:
 | Thumbnail redo: 3 photoreal atrium views (stacked walkways), gpt-image-2.5-sunburst, 190 each | 571 |
 | Thumbnail redo 2: looking-up and evening views with full-span walkways, 190 each | 381 |
 | Collapse version of side view (image edit) | 433 |
+| First-failure version of side view (image edit) | 433 |
+| First-failure version, second pass (visible drop) | 433 |
