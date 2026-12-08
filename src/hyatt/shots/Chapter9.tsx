@@ -56,7 +56,7 @@ const Shot94: React.FC = () => {
     <AbsoluteFill style={{ background: colors.blueDeep }}>
       <SlowZoom durationInFrames={d} from={1.0} to={1.05}>
         <div style={{ position: "absolute", left: 960, top: 560, width: 1240, height: 700, translate: "-50% -50%", background: "#f1ecdc", border: `4px solid ${INK}`, boxShadow: "14px 16px 0 rgba(0,0,0,0.35)", padding: "44px 70px", boxSizing: "border-box", fontFamily: fonts.mono, color: INK }}>
-          <div style={{ fontSize: 26, letterSpacing: 4 }}>MISSOURI BOARD · ARCHITECTS, PROFESSIONAL ENGINEERS & LAND SURVEYORS</div>
+          <div style={{ fontSize: 26, letterSpacing: 4 }}>STATE OF MISSOURI · ENGINEERING LICENSE CASE</div>
           <div style={{ fontFamily: fonts.serif, fontWeight: 700, fontSize: 60, marginTop: 10 }}>Findings · 1984</div>
           <div style={{ height: 4, background: INK, margin: "18px 0 26px" }} />
           {rows.map(([name, role, from]) => {

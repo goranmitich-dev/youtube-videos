@@ -140,7 +140,7 @@ const ReportCover: React.FC<{ x?: number; y?: number; rot?: number; flip?: numbe
   <div style={{ position: "absolute", left: x, top: y, width: 680, height: 860, translate: "-50% -50%", rotate: `${rot}deg`, perspective: 2000 }}>
     {/* page underneath with an empty bar chart */}
     <div style={{ position: "absolute", inset: 0, background: "#f3efe4", border: `3px solid ${INK}`, padding: 50, boxSizing: "border-box", fontFamily: fonts.mono, color: INK }}>
-      <div style={{ fontSize: 22, letterSpacing: 3 }}>TABLE 4 · CONNECTION CAPACITY</div>
+      <div style={{ fontSize: 22, letterSpacing: 3 }}>CONNECTION CAPACITY</div>
       <svg width={560} height={420} style={{ marginTop: 50 }}>
         <line x1={40} y1={10} x2={40} y2={390} stroke={INK} strokeWidth={4} />
         <line x1={40} y1={390} x2={550} y2={390} stroke={INK} strokeWidth={4} />

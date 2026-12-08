@@ -187,7 +187,7 @@ const Shot109: React.FC = () => {
           <div style={{ position: "absolute", left: 30, top: -52, width: 200, height: 54, background: "#c9a86a", border: `4px solid ${INK}`, borderBottom: "none", borderRadius: "10px 10px 0 0", fontFamily: fonts.mono, fontWeight: 700, fontSize: 30, letterSpacing: 6, display: "flex", alignItems: "center", justifyContent: "center", color: "#2a2216" }}>
             ROOF
           </div>
-          <div style={{ position: "absolute", left: 30, top: 40, fontFamily: fonts.mono, fontSize: 24, letterSpacing: 3, color: "#4a3c22" }}>CONSTRUCTION INCIDENT · 1979</div>
+          <div style={{ position: "absolute", left: 30, top: 40, fontFamily: fonts.mono, fontSize: 24, letterSpacing: 3, color: "#4a3c22" }}>CONSTRUCTION INCIDENT</div>
         </div>
         <ReviewStamp at={filed} text="FILED" sub="ROOF PROBLEM" x={1480} y={600} size={0.7} rotate={-8} />
       </SlowZoom>

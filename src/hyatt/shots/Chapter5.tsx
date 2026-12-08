@@ -182,7 +182,7 @@ const Shot55: React.FC = () => {
           <div style={{ position: "absolute", left: 40, top: -58, width: 260, height: 60, background: "#c9a86a", border: "4px solid #1a1a1a", borderBottom: "none", borderRadius: "10px 10px 0 0", fontFamily: fonts.mono, fontWeight: 700, fontSize: 34, letterSpacing: 6, display: "flex", alignItems: "center", justifyContent: "center", color: "#2a2216" }}>
             ROOF
           </div>
-          <div style={{ position: "absolute", right: 40, bottom: 30, fontFamily: fonts.mono, fontSize: 26, letterSpacing: 3, color: "#4a3c22" }}>INVESTIGATION · OCT. 1979</div>
+          <div style={{ position: "absolute", right: 40, bottom: 30, fontFamily: fonts.mono, fontSize: 26, letterSpacing: 3, color: "#4a3c22" }}>CONSTRUCTION INCIDENT</div>
         </div>
         {/* memo sliding out */}
         <div style={{ position: "absolute", left: 540, top: lerp(420, 250, memo), width: 840, height: 520, background: "#f3efe4", border: "3px solid #1a1a1a", opacity: ramp(f, 12, 20), fontFamily: fonts.mono, color: "#2a2a2a", padding: "36px 44px", boxSizing: "border-box" }}>
