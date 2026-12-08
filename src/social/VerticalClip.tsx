@@ -63,7 +63,7 @@ export const CLIPS: ClipDef[] = [
   { id: "ClipGimliLanding", video: "gimli", from: 126, to: 141, hook: ["NO FUEL.", "NO ENGINES.", "ONE TRICK LEFT."] },
   { id: "ClipGridColdOpen", video: "grid", from: 1, to: 17, hook: ["WHAT IF HALF", "OF AMERICA", "WENT DARK?"], fit: [[1, 2], [9, 12]] },
   { id: "ClipGridCascade", video: "grid", from: 88, to: 110, hook: ["HOW A POWER GRID", "COLLAPSES IN", "SECONDS"], fit: [[94, 96], [105, 106]] },
-  { id: "ClipHyattOneChange", video: "hyatt", from: 50, to: 63, hook: ["ONE SMALL CHANGE", "DOUBLED", "THE LOAD"] },
+  { id: "ClipHyattOneChange", video: "hyatt", from: 50, to: 63, hook: ["ONE SMALL CHANGE", "DOUBLED", "THE LOAD"], fit: [[50, 61]] },
   { id: "ClipHyattNobodyOwned", video: "hyatt", from: 127, to: 146, hook: ["EVERYONE THOUGHT", "SOMEONE ELSE", "DID THE MATH"] },
   { id: "ClipOrbitColdOpen", video: "orbit", from: 1, to: 20, hook: ["WHAT IF SOMEONE", "BROKE ORBIT", "ON PURPOSE?"] },
   { id: "ClipOrbitFingernail", video: "orbit", from: 21, to: 35, hook: ["A FINGERNAIL", "HITS LIKE", "A CAR"] },
@@ -83,7 +83,7 @@ export const clipRange = (c: ClipDef): [number, number] => {
 
 type Page = { words: Caption[]; startMs: number; endMs: number };
 const MAX_WORDS = 4;
-const MAX_CHARS = 24;
+const MAX_CHARS = 20;
 
 const buildPages = (sents: Caption[][]): Page[] => {
   const pages: Page[] = [];
@@ -120,7 +120,7 @@ const BigCaptions: React.FC<{ pages: Page[]; offsetMs: number }> = ({ pages, off
         display: "flex",
         flexWrap: "wrap",
         justifyContent: "center",
-        alignContent: "center",
+        alignContent: "flex-start",
         columnGap: 22,
         rowGap: 4,
         fontFamily: fonts.sans,
