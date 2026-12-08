@@ -39,7 +39,7 @@ const useToon = (color: string, extra: Partial<THREE.MeshToonMaterialParameters>
 const Box: React.FC<{ p: [number, number, number]; s: [number, number, number]; m: THREE.Material; outline?: number; glow?: string }> = ({ p, s, m, outline = 1.4, glow }) => (
   <mesh position={p} material={m}>
     <boxGeometry args={s} />
-    {outline ? <Outlines thickness={glow ? outline * 3 : outline} color={glow ?? OUT} /> : null}
+    {outline ? <Outlines thickness={glow ? 7 : outline} color={glow ?? OUT} /> : null}
   </mesh>
 );
 
@@ -104,7 +104,6 @@ export type AtriumProps = {
   rodsBright?: boolean;
 };
 
-const GLOW = "#f2c230";
 
 export const Atrium: React.FC<AtriumProps> = ({
   mood = "evening",
@@ -125,7 +124,6 @@ export const Atrium: React.FC<AtriumProps> = ({
   const floor = useToon(M.floor);
   const wall = useToon(M.wall);
   const wallShade = useToon(dark ? "#5d6575" : "#cdbb98");
-  const deck = useToon(dark ? "#7d7f86" : "#d9d3c6");
   const side = useToon(dark ? "#4a4f59" : "#8a96a3");
   const rail = useToon(dark ? "#5b616b" : "#9aa5b1");
   const glass = useToon("#bcd8e6", { transparent: true, opacity: 0.28, depthWrite: false });
@@ -141,7 +139,15 @@ export const Atrium: React.FC<AtriumProps> = ({
   const window_ = useToon(dark ? "#f4b860" : "#9fc3d6");
   const people = [person, person2, person3];
 
-  const glowColor = (g: number) => (g > 0.02 ? GLOW : undefined);
+  const glowColor = (_g: number): string | undefined => undefined;
+  const deck2 = useToon("#ffffff");
+  const deck3 = useToon("#ffffff");
+  const deck4 = useToon("#ffffff");
+  const base = new THREE.Color(dark ? "#7d7f86" : "#d9d3c6");
+  const gold = new THREE.Color("#f2b630");
+  deck2.color.copy(base).lerp(gold, glow2);
+  deck3.color.copy(base).lerp(gold, glow3);
+  deck4.color.copy(base).lerp(gold, glow4);
 
   const dancerSpots = useMemo(
     () =>
@@ -193,21 +199,21 @@ export const Atrium: React.FC<AtriumProps> = ({
       ))}
       {rebuilt ? (
         <group>
-          <Walkway x={STACK_X} y={Y2} glow={glowColor(glow2)} deck={deck} side={side} rail={rail} glass={glass} />
+          <Walkway x={STACK_X} y={Y2} glow={glowColor(glow2)} deck={deck2} side={side} rail={rail} glass={glass} />
           {[-WALK_HALF / 2, 0, WALK_HALF / 2].map((z) =>
             [-1, 1].map((e) => (
               <mesh key={`${z}${e}`} position={[STACK_X + e * 1.2, Y2 / 2 - 0.4, z]} material={column}>
                 <cylinderGeometry args={[0.45, 0.45, Y2 - 0.8, 12]} />
-                <Outlines thickness={glow2 > 0.02 ? 3 : 1.2} color={glow2 > 0.02 ? GLOW : OUT} />
+                <Outlines thickness={1.2} color={OUT} />
               </mesh>
             )),
           )}
         </group>
       ) : (
         <group>
-          <Walkway x={STACK_X} y={Y4} glow={glowColor(glow4)} deck={deck} side={side} rail={rail} glass={glass} />
-          <Walkway x={STACK_X} y={Y2} glow={glowColor(glow2)} deck={deck} side={side} rail={rail} glass={glass} />
-          {!hideThird ? <Walkway x={THIRD_X} y={Y3} glow={glowColor(glow3)} deck={deck} side={side} rail={rail} glass={glass} /> : null}
+          <Walkway x={STACK_X} y={Y4} glow={glowColor(glow4)} deck={deck4} side={side} rail={rail} glass={glass} />
+          <Walkway x={STACK_X} y={Y2} glow={glowColor(glow2)} deck={deck2} side={side} rail={rail} glass={glass} />
+          {!hideThird ? <Walkway x={THIRD_X} y={Y3} glow={glowColor(glow3)} deck={deck3} side={side} rail={rail} glass={glass} /> : null}
           {/* hanger rods: roof → 4th → 2nd for the stack, roof → 3rd for the offset walkway */}
           {[-WALK_HALF / 2, 0, WALK_HALF / 2].map((z) =>
             [-1, 1].map((e) => (
