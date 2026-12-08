@@ -246,3 +246,17 @@ The full guide is `narration/vasa/style-guide.md`. In short:
 8. Find archival photos (§9), check licenses, add them with credits.
 9. Full render → `finish-audio.sh` → verify → send.
 10. Description (§11) → title options → thumbnail concepts → generate and lay out thumbnails → check them at phone size.
+
+## 14. Lessons from video 3 (power grid, "what if" scenario, 14:23)
+
+- **Format variant that worked:** a hypothetical scenario told hour by hour ("this night hasn't happened, but every link in it already has"), then the fixes, then the same night replayed with the fixes ("boring is the goal"). Mark it SCENARIO on screen; back every link with a real event in the script notes. Longer than 8–10 min is fine ("Don't trim").
+- **Voice fixes:** to add a pause inside a sentence, re-record the line with the pause spoken (e.g. "3:04 a.m. … And then ice"); an inserted silent gap sounds like a cut. Keep such pauses short (about 0.7 s).
+- **Music:** loop "Echoes of Time v2" at 276.4 s (see §8); the file ends in 8.5 s of silence.
+- **Soundtrack-only re-renders:** after an audio change, render `--codec=wav` for the whole composition (about 5 min) and mux it onto existing video instead of re-rendering the picture.
+- **Thumbnails (owner's notes):**
+  - Nothing may be pure black: a blacked-out city still needs a visible skyline outline (lift the sky behind it, `mix-blend-mode: lighten` with a dark navy on the silhouettes).
+  - Brighter, recognizable at phone size: a neighborhood must read as a winter neighborhood; dark night shots of a tree and line do not.
+  - AI ice looks fake when uniform; ask for uneven, chunky ice of mixed sizes.
+  - A spark drawn in SVG looks fake, however detailed; use a real-looking event in the photo (an exploding transformer, by AI edit) instead.
+  - AI image **edits** (a reference image wired in) cost about 433 credits (~$0.08), more than a new image (~190). Say so before starting one.
+- **Final grid set:** LIGHTS OUT (half-dark skyline), NO POWER. (dark frozen street), IT STARTS HERE (exploding transformer on an iced pole).
