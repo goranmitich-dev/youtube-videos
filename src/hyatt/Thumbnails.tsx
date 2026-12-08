@@ -55,11 +55,33 @@ export const HyattFatalFlaw: React.FC = () => (
   </AbsoluteFill>
 );
 
+/* 5. DEADLY DESIGN CHANGE (title #5): the intact atrium, a rod where it meets the upper walkway circled */
+export const HyattDeadlyChange: React.FC = () => (
+  <AbsoluteFill>
+    <Photo src="hyatt/thumbs/atrium-side.png" style={{ filter: "brightness(1.03) contrast(1.08) saturate(1.08)" }} />
+    <AbsoluteFill style={{ background: "linear-gradient(0deg, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0) 30%)" }} />
+    <RedEllipse e={[945, 370, 95, 130, 0]} />
+    <BigText lines={["DEADLY DESIGN CHANGE"]} underline={[0]} size={140} align="center" color="#ffffff" style={{ left: 0, right: 0, bottom: 60 }} />
+  </AbsoluteFill>
+);
+
+/* 6. DEADLY RUBBER STAMP (title #11): looking up at the stacked walkways; text in the skylight */
+export const HyattRubberStamp: React.FC = () => (
+  <AbsoluteFill>
+    <Photo src="hyatt/thumbs/atrium-up.png" style={{ filter: "brightness(1.02) contrast(1.08) saturate(1.08)" }} />
+    <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0.45) 0%, rgba(0,0,0,0) 28%)" }} />
+    <RedEllipse e={[720, 440, 95, 130, 0]} />
+    <BigText lines={["DEADLY RUBBER STAMP"]} underline={[0]} size={140} align="center" color="#ffffff" style={{ left: 0, right: 0, top: 36 }} />
+  </AbsoluteFill>
+);
+
 export const HyattThumbnailCompositions: React.FC = () => (
   <>
     <Composition id="HyattOneChange" component={HyattOneChange} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="HyattSameThing" component={HyattSameThing} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="HyattFatalFlaw" component={HyattFatalFlaw} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="HyattDeadlyChange" component={HyattDeadlyChange} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="HyattRubberStamp" component={HyattRubberStamp} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="HyattWhyItFell" component={HyattWhyItFell} durationInFrames={1} fps={30} width={1920} height={1080} />
   </>
 );
