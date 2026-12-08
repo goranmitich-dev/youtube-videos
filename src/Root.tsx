@@ -5,6 +5,7 @@ import { ThumbnailCompositions } from "./vasa/Thumbnails";
 import { GimliCompositions } from "./gimli/GimliVideo";
 import { GimliThumbnailCompositions } from "./gimli/Thumbnails";
 import { GridCompositions } from "./grid/GridVideo";
+import { GridThumbnailCompositions } from "./grid/Thumbnails";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -16,6 +17,7 @@ export const RemotionRoot: React.FC = () => {
       <GimliCompositions />
       <GimliThumbnailCompositions />
       <GridCompositions />
+      <GridThumbnailCompositions />
     </>
   );
 };
