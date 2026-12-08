@@ -22,11 +22,13 @@ export const GridLightsOut: React.FC = () => (
     <Photo
       src="grid/thumbs/city.png"
       style={{
-        filter: "brightness(2.6) contrast(1.15) saturate(0.85)",
+        filter: "brightness(3.0) contrast(1.15) saturate(0.85)",
         WebkitMaskImage: "linear-gradient(90deg, transparent 49%, black 53%)",
         maskImage: "linear-gradient(90deg, transparent 49%, black 53%)",
       }}
     />
+    {/* lift the blacked-out buildings to dark navy, so their shapes read (lighten: brighter sky stays as it is) */}
+    <AbsoluteFill style={{ background: "#111723", mixBlendMode: "lighten", WebkitMaskImage: "linear-gradient(90deg, transparent 49%, black 53%)", maskImage: "linear-gradient(90deg, transparent 49%, black 53%)" }} />
     <AbsoluteFill style={{ background: "linear-gradient(0deg, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0) 32%)" }} />
     <Vignette strength={0.3} />
     <ParchmentTag text="3:04 A.M." style={{ right: 50, top: 50, fontSize: 64, ...RED_TAG }} />
@@ -51,7 +53,9 @@ export const GridNoPower: React.FC = () => (
 /* 3. IT STARTS HERE: an iced line arcing onto a snowy branch at dusk; glow and red ellipse on the arc */
 export const GridItStarts: React.FC<{ circle?: Ellipse }> = ({ circle = [858, 500, 150, 110, -20] }) => (
   <AbsoluteFill>
-    <Photo src="grid/thumbs/arc2.png" style={{ filter: "brightness(1.08) contrast(1.05) saturate(1.1)" }} />
+    <Photo src="grid/thumbs/arc3.png" style={{ filter: "brightness(1.08) contrast(1.05) saturate(1.1)" }} />
+    {/* darker sky (top and right), the iced pole and lines stay bright */}
+    <AbsoluteFill style={{ background: "linear-gradient(195deg, rgba(4,8,26,0.62) 0%, rgba(4,8,26,0.42) 35%, rgba(4,8,26,0) 62%)" }} />
     {/* a bigger flash, so the arc reads at phone size */}
     <AbsoluteFill style={{ background: "radial-gradient(circle at 858px 495px, rgba(235,245,255,0.95) 0px, rgba(150,200,255,0.55) 45px, rgba(120,170,255,0.18) 130px, rgba(120,170,255,0) 230px)", mixBlendMode: "screen" }} />
     <Vignette strength={0.2} />
