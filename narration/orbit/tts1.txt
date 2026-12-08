@@ -1,0 +1,35 @@
+Low Earth orbit. Two hundred miles up. Fifteen thousand working satellites, all moving faster than a bullet.
+
+One morning, somebody decides to break it on purpose.
+
+Within hours, the first satellites start dying. Within days, there are thousands of new pieces of shrapnel up there. And within a few years, the sky we depend on for almost everything could be closed for business. For a generation.
+
+This hasn't happened. Not yet. But every single step in it already has. A satellite smashed by a missile. Two satellites colliding by accident. Astronauts hiding from debris. A whole batch of brand-new satellites lost in a week.
+
+And just a few days ago, the government approved one company's plan to put up to a million more satellites into orbit.
+
+So what if someone wanted to start a chain reaction up there? How fast would it spread? And what would stop working down here?
+
+Let's find out.
+
+First, the part almost nobody thinks about.
+
+Satellites don't float. They fall. They're just moving sideways so fast, about seventeen thousand miles an hour, that they keep missing the ground. That's an orbit.
+
+And at that speed, a collision isn't a fender bender. Two objects in different orbits can meet at more than twenty thousand miles an hour. A chip of aluminum the size of a fingernail hits like a small car at twenty-five miles an hour. A piece the size of a baseball can destroy a satellite outright.
+
+Now look at how crowded it already is. Around fifteen thousand working satellites. Another thirty thousand tracked objects that are dead or broken: old rocket stages, dead satellites, fragments. And an estimated one and a half million pieces between half an inch and four inches. Too small to track. Big enough to kill.
+
+And it's about to get a lot busier. In late November, the FCC approved SpaceX's request to launch up to one million satellites. Not for internet. For data centers. Computers in orbit. The plan calls for a hundred thousand of them within about ten years.
+
+For comparison: everything humanity has launched since Sputnik adds up to a few tens of thousands of satellites.
+
+The satellites already up there are doing a lot of dodging. In six months, Starlink alone reported more than two hundred thousand collision-avoidance maneuvers. That's a satellite stepping out of the way of something, over a thousand times a day.
+
+That works, as long as two things are true. Everything dangerous is tracked. And there's time to move.
+
+In nineteen seventy-eight, a NASA scientist named Donald Kessler asked what happens if that stops being true. If enough debris builds up at one altitude, collisions make more debris, which makes more collisions. A chain reaction. Engineers still call it the Kessler syndrome.
+
+Most experts think it would take decades to get going on its own. A little like a forest fire on a wet day. Hard to start.
+
+Unless somebody starts it on purpose.

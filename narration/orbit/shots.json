@@ -1,0 +1,1347 @@
+{
+ "title": "What If Someone Started a Chain Reaction in Earth's Orbit?",
+ "notes": "cue = sentence number (S#) from the voiceover, optionally with a word. SCENARIO tag in a corner throughout the scenario chapters; THIS REALLY HAPPENED tags on real events. Sensitivity: nobody dies on screen; the adversary is fictional and unnamed, no flags or country shapes; no strikes on cities. Time tag top-left in the scenario chapters. Labels in the top two-thirds; captions bottom-center. American English.",
+ "end_tail_seconds": 0,
+ "shots": [
+  {
+   "chapter": "Hook"
+  },
+  {
+   "cue": "S1",
+   "type": "3D",
+   "visual": "Fade up from black: low-poly Earth from orbit, day side, thin cyan atmosphere rim; slow drift.",
+   "text": "Tag: SCENARIO (corner, stays through the scenario chapters)"
+  },
+  {
+   "cue": "S2",
+   "type": "3D",
+   "visual": "Camera eases in; a thin cyan shell ring appears around the planet at ~200 mi.",
+   "text": "~200 MI / 320 KM"
+  },
+  {
+   "cue": "S3",
+   "type": "3D",
+   "visual": "The shell fills with thousands of white satellite dots streaming around the planet.",
+   "text": "15,000+ WORKING SATELLITES"
+  },
+  {
+   "cue": "S3:faster",
+   "type": "2D overlay",
+   "visual": "Speed comparison bar slides in: bullet vs satellite.",
+   "text": "BULLET ~1,700 MPH · SATELLITE ~17,000 MPH",
+   "beat": true
+  },
+  {
+   "cue": "S4",
+   "type": "3D",
+   "visual": "Night side of Earth, city lights; a single red point blinks on the dark ground (generic, no country shapes).",
+   "text": ""
+  },
+  {
+   "cue": "S5",
+   "type": "3D",
+   "visual": "Close orbit view: a satellite's panel lights flicker and go dark; it tumbles. Its dot on the shell turns orange.",
+   "text": "+ HOURS"
+  },
+  {
+   "cue": "S6",
+   "type": "3D",
+   "visual": "A red debris swarm blooms and spreads along the orbit.",
+   "text": "+ DAYS"
+  },
+  {
+   "cue": "S7",
+   "type": "3D",
+   "visual": "Pull far back: the whole planet wrapped in a hazy orange ring of debris.",
+   "text": "+ YEARS"
+  },
+  {
+   "cue": "S8",
+   "type": "2D kinetic",
+   "visual": "Ring holds; text fades in center.",
+   "text": "CLOSED FOR A GENERATION",
+   "beat": true
+  },
+  {
+   "cue": "S9",
+   "type": "2D kinetic",
+   "visual": "Dark navy card, quiet.",
+   "text": "THIS HASN'T HAPPENED"
+  },
+  {
+   "cue": "S10",
+   "type": "2D kinetic",
+   "visual": "Second line under the first.",
+   "text": "NOT YET.",
+   "beat": true
+  },
+  {
+   "cue": "S11",
+   "type": "2D",
+   "visual": "Four empty evidence slots in a 2x2 grid, each with a THIS REALLY HAPPENED tag.",
+   "text": "EVERY STEP ALREADY HAS"
+  },
+  {
+   "cue": "S12",
+   "type": "2D",
+   "visual": "Slot 1 fills: missile icon and satellite icon meet, fragments fly.",
+   "text": "2007 · 2021 · ANTI-SATELLITE TESTS",
+   "beat": true
+  },
+  {
+   "cue": "S13",
+   "type": "2D",
+   "visual": "Slot 2 fills: two satellite icons collide.",
+   "text": "2009 · ACCIDENTAL COLLISION",
+   "beat": true
+  },
+  {
+   "cue": "S14",
+   "type": "2D",
+   "visual": "Slot 3 fills: generic space-station silhouette with a capsule; alert icon.",
+   "text": "2021 · CREW SHELTERS",
+   "beat": true
+  },
+  {
+   "cue": "S15",
+   "type": "2D",
+   "visual": "Slot 4 fills: row of small satellites, most fading out.",
+   "text": "2022 · ~38 NEW SATELLITES LOST",
+   "beat": true
+  },
+  {
+   "cue": "S16",
+   "type": "2D",
+   "visual": "Plain headline card slides over the grid (outlet name and date, no logo).",
+   "text": "FCC APPROVES SPACEX PLAN FOR UP TO 1,000,000 SATELLITES · NOV 25, 2026"
+  },
+  {
+   "cue": "S17",
+   "type": "3D",
+   "visual": "Back to the crowded shell; one dot flashes red.",
+   "text": ""
+  },
+  {
+   "cue": "S18",
+   "type": "3D",
+   "visual": "The red spreads to neighbors along the shell.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S19",
+   "type": "3D",
+   "visual": "Camera tilts down toward the night side, city lights.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S20",
+   "type": "3D",
+   "visual": "Push in on the glowing ring around Earth.",
+   "text": ""
+  },
+  {
+   "pause_after": "S20",
+   "seconds": 4,
+   "type": "Title card",
+   "visual": "Title over the slowly turning Earth with its ring of satellites; a single orange fragment drifts across. Music sting.",
+   "text": "CHAIN REACTION IN ORBIT"
+  },
+  {
+   "chapter": "Before: a very crowded highway"
+  },
+  {
+   "cue": "S21",
+   "type": "2D",
+   "visual": "Navy grid card, section title.",
+   "text": "A VERY CROWDED HIGHWAY"
+  },
+  {
+   "cue": "S22",
+   "type": "2D explainer",
+   "visual": "Cannonball diagram: a mountain on a small Earth; a cannon fires and the ball falls short.",
+   "text": "SATELLITES DON'T FLOAT"
+  },
+  {
+   "cue": "S23",
+   "type": "2D explainer",
+   "visual": "Second shot goes further, still falls.",
+   "text": "THEY FALL",
+   "beat": true
+  },
+  {
+   "cue": "S24",
+   "type": "2D explainer",
+   "visual": "Third shot, faster, curves all the way around the planet.",
+   "text": "~17,000 MPH SIDEWAYS"
+  },
+  {
+   "cue": "S25",
+   "type": "2D explainer",
+   "visual": "The path closes into a circle; label.",
+   "text": "= ORBIT",
+   "beat": true
+  },
+  {
+   "cue": "S26",
+   "type": "3D",
+   "visual": "Close view: two satellites in crossing orbits drifting toward each other (slow motion).",
+   "text": ""
+  },
+  {
+   "cue": "S27",
+   "type": "2D overlay",
+   "visual": "Closing-speed meter ticks up.",
+   "text": "CLOSING SPEED 20,000+ MPH",
+   "beat": true
+  },
+  {
+   "cue": "S28",
+   "type": "2D explainer",
+   "visual": "Size card: a fingernail-size aluminum chip on the left, equals sign, a small car with speed lines.",
+   "text": "FINGERNAIL CHIP = SMALL CAR AT 25 MPH"
+  },
+  {
+   "cue": "S29",
+   "type": "2D explainer",
+   "visual": "A baseball icon beside a satellite icon; the satellite cracks apart.",
+   "text": "BASEBALL-SIZE = SATELLITE DESTROYED"
+  },
+  {
+   "cue": "S30",
+   "type": "3D",
+   "visual": "Pull back to the crowded shell.",
+   "text": ""
+  },
+  {
+   "cue": "S31",
+   "type": "3D",
+   "visual": "White dots highlight; counter.",
+   "text": "~15,800 WORKING",
+   "beat": true
+  },
+  {
+   "cue": "S32",
+   "type": "3D",
+   "visual": "Orange dots and rocket stages added, doubling the crowd.",
+   "text": "~31,500 TRACKED DEAD OR BROKEN",
+   "beat": true
+  },
+  {
+   "cue": "S33",
+   "type": "3D",
+   "visual": "A fine haze of tiny particles fills the shell.",
+   "text": "~1.5 MILLION · 1–10 CM (0.4–4 IN)",
+   "beat": true
+  },
+  {
+   "cue": "S34",
+   "type": "2D overlay",
+   "visual": "Radar sweep passes over the haze and sees nothing.",
+   "text": "TOO SMALL TO TRACK"
+  },
+  {
+   "cue": "S35",
+   "type": "2D overlay",
+   "visual": "Red line under the first.",
+   "text": "BIG ENOUGH TO KILL",
+   "beat": true
+  },
+  {
+   "cue": "S36",
+   "type": "3D",
+   "visual": "Launch-pad wide shot at dawn, a generic rocket stack.",
+   "text": ""
+  },
+  {
+   "cue": "S37",
+   "type": "2D",
+   "visual": "Headline card (no logo).",
+   "text": "FCC APPROVES SPACEX \"STARMIND\" · UP TO 1,000,000 SATELLITES · NOV 25, 2026"
+  },
+  {
+   "cue": "S38",
+   "type": "2D kinetic",
+   "visual": "Wi-Fi icon crossed out.",
+   "text": "NOT FOR INTERNET"
+  },
+  {
+   "cue": "S39",
+   "type": "2D kinetic",
+   "visual": "Server-rack icon.",
+   "text": "DATA CENTERS",
+   "beat": true
+  },
+  {
+   "cue": "S40",
+   "type": "3D",
+   "visual": "Low-poly orbital data-center satellite with big solar wings.",
+   "text": "COMPUTERS IN ORBIT",
+   "beat": true
+  },
+  {
+   "cue": "S41",
+   "type": "2D",
+   "visual": "Timeline bar: now → ~2035.",
+   "text": "100,000 BY ~2035"
+  },
+  {
+   "cue": "S42",
+   "type": "2D chart",
+   "visual": "Bar chart: all satellites ever launched since 1957 (a few tens of thousands) vs 1,000,000 approved; the second bar runs off the top of the screen.",
+   "text": "SINCE SPUTNIK (1957): ~TENS OF THOUSANDS"
+  },
+  {
+   "cue": "S43",
+   "type": "3D",
+   "visual": "Close view: a satellite fires a tiny thruster and sidesteps a passing fragment.",
+   "text": ""
+  },
+  {
+   "cue": "S44",
+   "type": "2D",
+   "visual": "Counter rolls up.",
+   "text": "207,152 MANEUVERS · DEC 2025–MAY 2026 · STARLINK REPORT"
+  },
+  {
+   "cue": "S45",
+   "type": "2D",
+   "visual": "Second line.",
+   "text": "~1,100+ A DAY",
+   "beat": true
+  },
+  {
+   "cue": "S46",
+   "type": "2D",
+   "visual": "Two checkboxes appear.",
+   "text": "IT WORKS IF…"
+  },
+  {
+   "cue": "S47",
+   "type": "2D",
+   "visual": "First box ticks.",
+   "text": "✓ EVERYTHING DANGEROUS IS TRACKED",
+   "beat": true
+  },
+  {
+   "cue": "S48",
+   "type": "2D",
+   "visual": "Second box ticks.",
+   "text": "✓ THERE'S TIME TO MOVE",
+   "beat": true
+  },
+  {
+   "cue": "S49",
+   "type": "2D",
+   "visual": "Archival-style photo card: Donald Kessler portrait (NASA, public domain if available; otherwise a generic 1978 NASA document card).",
+   "text": "DONALD KESSLER · NASA · 1978"
+  },
+  {
+   "cue": "S50",
+   "type": "2D explainer",
+   "visual": "Chain diagram: 1 collision → 2 → 4 → 8 → 16, fragments branching.",
+   "text": "MORE DEBRIS → MORE COLLISIONS"
+  },
+  {
+   "cue": "S51",
+   "type": "2D explainer",
+   "visual": "Diagram fills the screen.",
+   "text": "CHAIN REACTION",
+   "beat": true
+  },
+  {
+   "cue": "S52",
+   "type": "2D kinetic",
+   "visual": "Title card.",
+   "text": "THE KESSLER SYNDROME"
+  },
+  {
+   "cue": "S53",
+   "type": "2D",
+   "visual": "Slow time arrow.",
+   "text": "ON ITS OWN: DECADES"
+  },
+  {
+   "cue": "S54",
+   "type": "2D",
+   "visual": "Forest on a rainy day; a match flickers and goes out.",
+   "text": ""
+  },
+  {
+   "cue": "S55",
+   "type": "2D",
+   "visual": "Same scene.",
+   "text": "HARD TO START",
+   "beat": true
+  },
+  {
+   "cue": "S56",
+   "type": "3D",
+   "visual": "Night side of Earth; the red point on the ground blinks again.",
+   "text": "UNLESS…"
+  },
+  {
+   "chapter": "Hour zero: the attack"
+  },
+  {
+   "cue": "S57",
+   "type": "2D kinetic",
+   "visual": "Big date card.",
+   "text": "A FEW YEARS FROM NOW"
+  },
+  {
+   "cue": "S58",
+   "type": "3D",
+   "visual": "The shells now much denser, including the big data-center satellites.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S59",
+   "type": "2D",
+   "visual": "Time tag fades in top-left; dark tracking room establishing shot.",
+   "text": "HOUR 0 · 6:00 A.M. ET"
+  },
+  {
+   "cue": "S60",
+   "type": "2D",
+   "visual": "A plain world map with no country shapes highlighted; a generic red marker labeled only 'ADVERSARY'.",
+   "text": "FICTIONAL ADVERSARY"
+  },
+  {
+   "cue": "S61",
+   "type": "2D",
+   "visual": "A city skyline icon stays untouched; an arrow swings up to the sky.",
+   "text": "NO SHOT AT A CITY"
+  },
+  {
+   "cue": "S62",
+   "type": "3D",
+   "visual": "Camera tilts up from the dark horizon to the satellite shells.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S63",
+   "type": "3D",
+   "visual": "Remote desert launch pad at dawn: four silhouetted missiles lift off, distant rumble.",
+   "text": "4 LAUNCHES"
+  },
+  {
+   "cue": "S64",
+   "type": "2D explainer",
+   "visual": "Cutaway of a kill vehicle: a metal slug, no warhead.",
+   "text": "NO EXPLOSIVE"
+  },
+  {
+   "cue": "S65",
+   "type": "2D explainer",
+   "visual": "Label.",
+   "text": "SPEED IS THE WEAPON",
+   "beat": true
+  },
+  {
+   "cue": "S66",
+   "type": "3D",
+   "visual": "Four interceptor trails curving up toward the shells.",
+   "text": ""
+  },
+  {
+   "cue": "S67",
+   "type": "3D",
+   "visual": "Two trails reach the amber 500-mile shell and meet big dead satellites: flash, red cloud.",
+   "text": "~500 MI / 800 KM · DEBRIS LASTS DECADES"
+  },
+  {
+   "cue": "S68",
+   "type": "3D",
+   "visual": "Two more meet satellites in the crowded cyan 340-mile shell.",
+   "text": "~340 MI / 550 KM · BUSIEST LAYER"
+  },
+  {
+   "cue": "S69",
+   "type": "3D",
+   "visual": "Slow-motion close-up: one satellite disintegrating into thousands of red fragments.",
+   "text": "THOUSANDS OF FRAGMENTS EACH"
+  },
+  {
+   "cue": "S70",
+   "type": "2D",
+   "visual": "Card flips to evidence style.",
+   "text": "THIS REALLY HAPPENED"
+  },
+  {
+   "cue": "S71",
+   "type": "2D",
+   "visual": "Evidence card: weather satellite icon, missile path.",
+   "text": "2007 · CHINA · FENGYUN-1C"
+  },
+  {
+   "cue": "S72",
+   "type": "2D",
+   "visual": "Counter: tracked fragments; half still in orbit.",
+   "text": "3,000+ PIECES · HALF STILL UP 14 YEARS LATER"
+  },
+  {
+   "cue": "S73",
+   "type": "2D",
+   "visual": "Second evidence card.",
+   "text": "2021 · RUSSIA · COSMOS 1408"
+  },
+  {
+   "cue": "S74",
+   "type": "2D",
+   "visual": "Generic space-station silhouette, crew capsule docked, alert lights.",
+   "text": "ISS CREW SHELTERS FOR HOURS"
+  },
+  {
+   "cue": "S75",
+   "type": "3D",
+   "visual": "Back in the scenario: four red clouds on the globe.",
+   "text": "SCENARIO: FOUR AT ONCE"
+  },
+  {
+   "cue": "S76",
+   "type": "2D overlay",
+   "visual": "Target markers on the four points.",
+   "text": "CHOSEN FOR MAXIMUM DAMAGE",
+   "beat": true
+  },
+  {
+   "chapter": "Hour two: the clouds spread"
+  },
+  {
+   "cue": "S77",
+   "type": "3D",
+   "visual": "Time tag; a tight red swarm moves along its orbit.",
+   "text": "HOUR 1"
+  },
+  {
+   "cue": "S78",
+   "type": "3D",
+   "visual": "The swarm starts to smear forward and back.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S79",
+   "type": "2D explainer",
+   "visual": "Fragments with little speed arrows of different lengths.",
+   "text": "DIFFERENT SPEEDS"
+  },
+  {
+   "cue": "S80",
+   "type": "3D",
+   "visual": "Time-lapse: each cloud stretches into a full ring around the planet.",
+   "text": "CLOUD → RING"
+  },
+  {
+   "cue": "S81",
+   "type": "3D",
+   "visual": "One satellite's orbit highlighted; two flash points where it crosses the ring.",
+   "text": "2 CROSSINGS PER ORBIT"
+  },
+  {
+   "cue": "S82",
+   "type": "2D overlay",
+   "visual": "Counter.",
+   "text": "~30 TIMES A DAY",
+   "beat": true
+  },
+  {
+   "cue": "S83",
+   "type": "2D",
+   "visual": "Tracking room: a radar screen floods with new blips.",
+   "text": ""
+  },
+  {
+   "cue": "S84",
+   "type": "2D",
+   "visual": "Object counter jumps.",
+   "text": "+ THOUSANDS",
+   "beat": true
+  },
+  {
+   "cue": "S85",
+   "type": "2D",
+   "visual": "Pipeline: FIND → TRACK → CATALOG.",
+   "text": ""
+  },
+  {
+   "cue": "S86",
+   "type": "2D",
+   "visual": "Clock icon.",
+   "text": "DAYS",
+   "beat": true
+  },
+  {
+   "cue": "S87",
+   "type": "2D",
+   "visual": "Some blips flicker and fade from the screen.",
+   "text": "SOME NEVER FOUND"
+  },
+  {
+   "cue": "S88",
+   "type": "2D",
+   "visual": "Warning list fills with red rows.",
+   "text": "COLLISION WARNINGS"
+  },
+  {
+   "cue": "S89",
+   "type": "2D",
+   "visual": "Normal: a calendar countdown.",
+   "text": "NORMAL: DAYS OF NOTICE"
+  },
+  {
+   "cue": "S90",
+   "type": "2D",
+   "visual": "Countdown drops.",
+   "text": "NOW: HOURS",
+   "beat": true
+  },
+  {
+   "cue": "S91",
+   "type": "2D",
+   "visual": "Drops again.",
+   "text": "MINUTES",
+   "beat": true
+  },
+  {
+   "cue": "S92",
+   "type": "2D",
+   "visual": "Warning row goes blank.",
+   "text": "UNTRACKED: NO WARNING",
+   "beat": true
+  },
+  {
+   "cue": "S93",
+   "type": "3D",
+   "visual": "Space-station silhouette; hatch closes on the docked capsule.",
+   "text": "SHELTER ORDER"
+  },
+  {
+   "cue": "S94",
+   "type": "3D",
+   "visual": "Capsule lights come on.",
+   "text": "READY TO COME HOME",
+   "beat": true
+  },
+  {
+   "chapter": "Day one: the first chain links"
+  },
+  {
+   "cue": "S95",
+   "type": "2D kinetic",
+   "visual": "Time tag.",
+   "text": "DAY 1"
+  },
+  {
+   "cue": "S96",
+   "type": "3D",
+   "visual": "A white satellite (not a target) flashes and breaks up; nobody's marker on it.",
+   "text": "FIRST BYSTANDER LOST"
+  },
+  {
+   "cue": "S97",
+   "type": "2D overlay",
+   "visual": "Small text.",
+   "text": "CAUSE: UNKNOWN",
+   "beat": true
+  },
+  {
+   "cue": "S98",
+   "type": "3D",
+   "visual": "More dots turn orange across the shell, dusk on the Earth below.",
+   "text": "DOZENS",
+   "beat": true
+  },
+  {
+   "cue": "S99",
+   "type": "2D explainer",
+   "visual": "Chain diagram returns.",
+   "text": ""
+  },
+  {
+   "cue": "S100",
+   "type": "2D explainer",
+   "visual": "Hit satellite icon breaks.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S101",
+   "type": "2D explainer",
+   "visual": "It becomes a new cloud.",
+   "text": "NEW CLOUD",
+   "beat": true
+  },
+  {
+   "cue": "S102",
+   "type": "2D explainer",
+   "visual": "Dead satellite icon with a crossed-out thruster.",
+   "text": "DEAD = CAN'T DODGE"
+  },
+  {
+   "cue": "S103",
+   "type": "2D explainer",
+   "visual": "Each new cloud reaches neighbors; branches multiply.",
+   "text": ""
+  },
+  {
+   "cue": "S104",
+   "type": "2D",
+   "visual": "The diagram labeled.",
+   "text": "THE KESSLER CHAIN",
+   "beat": true
+  },
+  {
+   "cue": "S105",
+   "type": "2D",
+   "visual": "Alerts stream nonstop on an operator screen.",
+   "text": "DESIGNED FOR A FEW A DAY → NONSTOP"
+  },
+  {
+   "cue": "S106",
+   "type": "2D",
+   "visual": "Fuel gauge dropping with each sidestep.",
+   "text": "EVERY MOVE COSTS FUEL"
+  },
+  {
+   "cue": "S107",
+   "type": "3D",
+   "visual": "White dots drop to a lower shell.",
+   "text": "LOWERING TO ESCAPE"
+  },
+  {
+   "cue": "S108",
+   "type": "3D",
+   "visual": "Satellites weaving through a storm of fragments like cars in hail.",
+   "text": ""
+  },
+  {
+   "cue": "S109",
+   "type": "2D",
+   "visual": "Evidence card style.",
+   "text": "THIS REALLY HAPPENED"
+  },
+  {
+   "cue": "S110",
+   "type": "2D",
+   "visual": "Map of Siberia (plain); two satellite icons collide over it.",
+   "text": "2009 · IRIDIUM 33 × COSMOS 2251"
+  },
+  {
+   "cue": "S111",
+   "type": "2D",
+   "visual": "Counter.",
+   "text": "2 SATELLITES → 2,000+ PIECES",
+   "beat": true
+  },
+  {
+   "cue": "S112",
+   "type": "3D",
+   "visual": "Back in the scenario: collision flashes popping around the ring, one after another.",
+   "text": "AGAIN AND AGAIN"
+  },
+  {
+   "pause_after": "S112",
+   "seconds": 2,
+   "type": "3D",
+   "visual": "Quiet ring around Earth (2 s, music only). Then the like-and-subscribe reminder card: LIKE, SUBSCRIBE and the bell clicked on the spoken words (separate clip remind.mp3).",
+   "text": "FINDING THIS USEFUL?",
+   "hold_after": "S112",
+   "hold_seconds": 6.2
+  },
+  {
+   "chapter": "Day three: going dark"
+  },
+  {
+   "cue": "S113",
+   "type": "2D kinetic",
+   "visual": "Time tag.",
+   "text": "DAY 3"
+  },
+  {
+   "cue": "S114",
+   "type": "3D",
+   "visual": "Night side of Earth; the camera drifts down toward the surface.",
+   "text": ""
+  },
+  {
+   "cue": "S115",
+   "type": "2D",
+   "visual": "A map of the world with points of light, a few dimming here and there.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S117",
+   "type": "2D explainer",
+   "visual": "Undersea cable map: glowing lines across the ocean floor.",
+   "text": "MOST INTERNET = OCEAN CABLES"
+  },
+  {
+   "cue": "S119",
+   "type": "2D",
+   "visual": "City phone with full signal bars.",
+   "text": "CITIES: STILL WORKING"
+  },
+  {
+   "cue": "S120",
+   "type": "2D",
+   "visual": "Icon grid of satellite users, all lit.",
+   "text": ""
+  },
+  {
+   "cue": "S121",
+   "type": "2D",
+   "visual": "Ship at sea; its signal icon blinks out.",
+   "text": "SHIPS",
+   "beat": true
+  },
+  {
+   "cue": "S122",
+   "type": "2D",
+   "visual": "Airplane over the ocean; signal icon out.",
+   "text": "AIRPLANES",
+   "beat": true
+  },
+  {
+   "cue": "S123",
+   "type": "2D",
+   "visual": "Oil rig icon.",
+   "text": "OIL RIGS",
+   "beat": true
+  },
+  {
+   "cue": "S124",
+   "type": "2D",
+   "visual": "Rural house with a dish under a big sky.",
+   "text": "RURAL TOWNS",
+   "beat": true
+  },
+  {
+   "cue": "S125",
+   "type": "2D",
+   "visual": "Field tents icon.",
+   "text": "DISASTER ZONES",
+   "beat": true
+  },
+  {
+   "cue": "S126",
+   "type": "2D",
+   "visual": "Generic field radio icon (no flags).",
+   "text": "ARMIES",
+   "beat": true
+  },
+  {
+   "cue": "S127",
+   "type": "2D",
+   "visual": "Hospital and bank icons with a backup-line label.",
+   "text": "BACKUP LINES",
+   "beat": true
+  },
+  {
+   "cue": "S128",
+   "type": "2D",
+   "visual": "All icons dim one by one.",
+   "text": "DROPPING OUT"
+  },
+  {
+   "cue": "S129",
+   "type": "3D",
+   "visual": "Wide view: higher orbits shown as rings much farther out.",
+   "text": ""
+  },
+  {
+   "cue": "S130",
+   "type": "3D",
+   "visual": "GPS ring at 12,500 mi highlighted green.",
+   "text": "GPS · ~12,500 MI"
+  },
+  {
+   "cue": "S131",
+   "type": "3D",
+   "visual": "Geostationary ring even farther out, satellites parked over one spot.",
+   "text": "TV & WEATHER · ~22,000 MI",
+   "beat": true
+  },
+  {
+   "cue": "S132",
+   "type": "3D",
+   "visual": "Debris ring far below them.",
+   "text": "OUT OF REACH",
+   "beat": true
+  },
+  {
+   "cue": "S133",
+   "type": "3D",
+   "visual": "Polar weather satellite circling over the poles, crossing the debris ring.",
+   "text": "POLAR WEATHER SATELLITES"
+  },
+  {
+   "cue": "S134",
+   "type": "3D",
+   "visual": "Its path glows red where it crosses.",
+   "text": "IN THE DEBRIS ZONE",
+   "beat": true
+  },
+  {
+   "cue": "S135",
+   "type": "2D",
+   "visual": "Weather map; a slice of the data feed greys out.",
+   "text": "A BIG SHARE OF FORECAST DATA"
+  },
+  {
+   "cue": "S136",
+   "type": "2D kinetic",
+   "visual": "Time tag.",
+   "text": "DAY 5"
+  },
+  {
+   "cue": "S137",
+   "type": "3D",
+   "visual": "A capsule's parachutes open over the ocean at dawn (safe splashdown).",
+   "text": "CREW SAFE"
+  },
+  {
+   "cue": "S138",
+   "type": "2D kinetic",
+   "visual": "Counter.",
+   "text": "PEOPLE IN SPACE: 0 · FIRST TIME IN ~25 YEARS"
+  },
+  {
+   "chapter": "Week two: the bill arrives"
+  },
+  {
+   "cue": "S139",
+   "type": "2D kinetic",
+   "visual": "Time tag.",
+   "text": "WEEK 2"
+  },
+  {
+   "cue": "S140",
+   "type": "2D",
+   "visual": "Pull back from the orbit to a busy street at dusk.",
+   "text": "EVERYBODY'S STORY"
+  },
+  {
+   "cue": "S141",
+   "type": "2D",
+   "visual": "Insurance document stamped in red.",
+   "text": "NO COVERAGE: LOW ORBIT"
+  },
+  {
+   "cue": "S142",
+   "type": "2D",
+   "visual": "Domino: no insurance → no launch.",
+   "text": "NO INSURANCE = NO LAUNCH",
+   "beat": true
+  },
+  {
+   "cue": "S143",
+   "type": "2D",
+   "visual": "Launch board flipping to DELAYED.",
+   "text": "LAUNCHES FROZEN",
+   "beat": true
+  },
+  {
+   "cue": "S144",
+   "type": "3D",
+   "visual": "Rocket waiting on the pad under clouds, gantry still attached.",
+   "text": ""
+  },
+  {
+   "cue": "S145",
+   "type": "2D",
+   "visual": "Forecast map slightly blurrier each week (three steps).",
+   "text": "FORECASTS SLIPPING"
+  },
+  {
+   "cue": "S146",
+   "type": "2D",
+   "visual": "Hurricane icon with a warning clock losing hours.",
+   "text": "LESS WARNING",
+   "beat": true
+  },
+  {
+   "cue": "S147",
+   "type": "2D",
+   "visual": "Frost on a crop field.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S148",
+   "type": "2D",
+   "visual": "Ship on a map moving slower.",
+   "text": "SHIPPING SLOWS"
+  },
+  {
+   "cue": "S149",
+   "type": "2D",
+   "visual": "Cost tags stacking on a cargo ship.",
+   "text": "HARDER · MORE EXPENSIVE",
+   "beat": true
+  },
+  {
+   "cue": "S150",
+   "type": "2D",
+   "visual": "Big number.",
+   "text": "SPACE ECONOMY: $613 BILLION/YR"
+  },
+  {
+   "cue": "S151",
+   "type": "2D",
+   "visual": "Ledger with write-offs in red.",
+   "text": "WRITE-OFFS: BILLIONS"
+  },
+  {
+   "cue": "S152",
+   "type": "2D",
+   "visual": "Stock ticker sliding red.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S153",
+   "type": "2D",
+   "visual": "A calm city skyline at night, untouched.",
+   "text": "NO BOMBS ON CITIES"
+  },
+  {
+   "cue": "S155",
+   "type": "2D",
+   "visual": "Same skyline.",
+   "text": "IT DIDN'T NEED ONE",
+   "beat": true
+  },
+  {
+   "chapter": "Year one, and after: the closed sky"
+  },
+  {
+   "cue": "S156",
+   "type": "2D kinetic",
+   "visual": "Time tag.",
+   "text": "YEAR 1+"
+  },
+  {
+   "cue": "S157",
+   "type": "2D explainer",
+   "visual": "Decay chart by altitude: the 340-mile line sinks into the atmosphere.",
+   "text": "~340 MI: DRAG PULLS IT DOWN"
+  },
+  {
+   "cue": "S158",
+   "type": "3D",
+   "visual": "Fragments glowing and burning up as they fall.",
+   "text": "A FEW YEARS",
+   "beat": true
+  },
+  {
+   "cue": "S159",
+   "type": "3D",
+   "visual": "The cyan shell clears.",
+   "text": "THIS LAYER HEALS",
+   "beat": true
+  },
+  {
+   "cue": "S160",
+   "type": "2D explainer",
+   "visual": "Decay chart: the 500-mile line barely moves.",
+   "text": "~500 MI: STAYS"
+  },
+  {
+   "cue": "S161",
+   "type": "2D explainer",
+   "visual": "Timeline bar extends.",
+   "text": "DECADES",
+   "beat": true
+  },
+  {
+   "cue": "S162",
+   "type": "2D explainer",
+   "visual": "Bar runs off the edge.",
+   "text": "SOME: A CENTURY",
+   "beat": true
+  },
+  {
+   "cue": "S163",
+   "type": "3D",
+   "visual": "The amber ring thickens as more satellites break up inside it.",
+   "text": "SELF-FEEDING"
+  },
+  {
+   "cue": "S164",
+   "type": "3D",
+   "visual": "Pull far back: the amber ring wrapping the planet.",
+   "text": ""
+  },
+  {
+   "cue": "S166",
+   "type": "2D overlay",
+   "visual": "Text over the ring.",
+   "text": "A LAYER OF SKY CLOSED FOR A GENERATION"
+  },
+  {
+   "cue": "S167",
+   "type": "2D",
+   "visual": "Space-station icon crossed out.",
+   "text": "NO NEW STATIONS",
+   "beat": true
+  },
+  {
+   "cue": "S168",
+   "type": "2D",
+   "visual": "Telescope icon crossed out.",
+   "text": "NO TELESCOPES AT THAT HEIGHT",
+   "beat": true
+  },
+  {
+   "cue": "S169",
+   "type": "3D",
+   "visual": "A rocket climbing to a higher orbit has to pass through the amber band.",
+   "text": "EVERY LAUNCH CROSSES IT"
+  },
+  {
+   "cue": "S170",
+   "type": "3D",
+   "visual": "The attacker's own satellites (generic, no flags) in the same shell.",
+   "text": ""
+  },
+  {
+   "cue": "S171",
+   "type": "3D",
+   "visual": "They break up too.",
+   "text": "THE ATTACKER LOSES TOO",
+   "beat": true
+  },
+  {
+   "cue": "S172",
+   "type": "2D overlay",
+   "visual": "Text.",
+   "text": "DEBRIS DOESN'T CHECK FLAGS",
+   "beat": true
+  },
+  {
+   "chapter": "The orbit syndrome"
+  },
+  {
+   "cue": "S173",
+   "type": "2D",
+   "visual": "Clipboard diagnosis card on the navy grid.",
+   "text": "DIAGNOSIS"
+  },
+  {
+   "cue": "S174",
+   "type": "2D",
+   "visual": "Five numbered empty rows.",
+   "text": "5 SYMPTOMS",
+   "beat": true
+  },
+  {
+   "cue": "S176",
+   "type": "2D",
+   "visual": "Row 1 fills; icon: open field everyone grazes.",
+   "text": "1 · A SHARED RESOURCE NOBODY OWNS"
+  },
+  {
+   "cue": "S180",
+   "type": "2D",
+   "visual": "Row 2 fills; icon: constellation boxes stacking up.",
+   "text": "2 · GROWTH WITHOUT A LIMIT"
+  },
+  {
+   "cue": "S184",
+   "type": "2D",
+   "visual": "Row 3 fills; icon: two checkboxes, one unticks.",
+   "text": "3 · WORKS ONLY WHEN EVERYTHING GOES RIGHT"
+  },
+  {
+   "cue": "S188",
+   "type": "2D",
+   "visual": "Row 4 fills; icon: hourglass outlasting a career timeline.",
+   "text": "4 · DAMAGE OUTLASTS ITS MAKERS"
+  },
+  {
+   "cue": "S191",
+   "type": "2D",
+   "visual": "Row 5 fills; icon: many arrows pointing at one layer.",
+   "text": "5 · EVERYTHING DEPENDS ON ONE LAYER"
+  },
+  {
+   "cue": "S194",
+   "type": "2D",
+   "visual": "Red stamp across row 5.",
+   "text": "SINGLE POINT OF FAILURE"
+  },
+  {
+   "chapter": "Making sure it never happens"
+  },
+  {
+   "cue": "S196",
+   "type": "2D",
+   "visual": "Card flips to a green-tinted plan card.",
+   "text": "THE FIXES EXIST"
+  },
+  {
+   "cue": "S199",
+   "type": "2D",
+   "visual": "Fix 1 row.",
+   "text": "1 · BAN THE TESTS"
+  },
+  {
+   "cue": "S200",
+   "type": "2D",
+   "visual": "Evidence card: UN vote tally graphic.",
+   "text": "2022 · US PLEDGE · UN RESOLUTION 77/41",
+   "beat": true
+  },
+  {
+   "cue": "S201",
+   "type": "2D",
+   "visual": "Stamp: PROMISE vs TREATY.",
+   "text": "A PROMISE, NOT A TREATY"
+  },
+  {
+   "cue": "S203",
+   "type": "2D",
+   "visual": "Globe with everyone's satellites in one shell.",
+   "text": "AN ATTACK ON ORBIT = AN ATTACK ON EVERYONE"
+  },
+  {
+   "cue": "S204",
+   "type": "2D",
+   "visual": "Fix 2 row.",
+   "text": "2 · CLEAN UP"
+  },
+  {
+   "cue": "S205",
+   "type": "3D",
+   "visual": "A small capture spacecraft grabbing a dead satellite with an arm and pulling it down.",
+   "text": "ACTIVE DEBRIS REMOVAL"
+  },
+  {
+   "cue": "S206",
+   "type": "3D",
+   "visual": "Big dead objects in the amber shell highlighted first.",
+   "text": "BIGGEST FIRST",
+   "beat": true
+  },
+  {
+   "cue": "S207",
+   "type": "2D",
+   "visual": "Fix 3 row.",
+   "text": "3 · DESIGN TO FAIL SAFELY"
+  },
+  {
+   "cue": "S208",
+   "type": "2D explainer",
+   "visual": "Decay chart: low orbit clears in years.",
+   "text": "FLY LOW"
+  },
+  {
+   "cue": "S209",
+   "type": "2D",
+   "visual": "Satellite end-of-life path curving down to burn up.",
+   "text": ""
+  },
+  {
+   "cue": "S210",
+   "type": "2D",
+   "visual": "Rule card.",
+   "text": "US RULE: DEORBIT WITHIN 5 YEARS",
+   "beat": true
+  },
+  {
+   "cue": "S211",
+   "type": "2D",
+   "visual": "Globe stamp.",
+   "text": "MAKE IT UNIVERSAL",
+   "beat": true
+  },
+  {
+   "cue": "S212",
+   "type": "2D",
+   "visual": "Fix 4 row.",
+   "text": "4 · SHARE THE TRAFFIC DATA"
+  },
+  {
+   "cue": "S213",
+   "type": "2D",
+   "visual": "Open catalog screen with positions from everyone.",
+   "text": "ONE OPEN CATALOG"
+  },
+  {
+   "cue": "S214",
+   "type": "2D",
+   "visual": "Air-traffic-control style scope over orbit lanes.",
+   "text": "AIR TRAFFIC CONTROL FOR ORBIT",
+   "beat": true
+  },
+  {
+   "cue": "S215",
+   "type": "2D",
+   "visual": "Fix 5 row.",
+   "text": "5 · KEEP A PLAN B"
+  },
+  {
+   "cue": "S216",
+   "type": "2D",
+   "visual": "Ocean cable map lights up.",
+   "text": "OCEAN CABLES",
+   "beat": true
+  },
+  {
+   "cue": "S217",
+   "type": "2D",
+   "visual": "Ground timing and navigation towers.",
+   "text": "GROUND BACKUPS",
+   "beat": true
+  },
+  {
+   "cue": "S218",
+   "type": "2D",
+   "visual": "Weather radar dome.",
+   "text": "WEATHER RADARS",
+   "beat": true
+  },
+  {
+   "cue": "S219",
+   "type": "2D",
+   "visual": "Speedometer slowing, not stopping.",
+   "text": "SLOWER, NOT STOPPED"
+  },
+  {
+   "cue": "S220",
+   "type": "3D",
+   "visual": "Earth with clean, orderly shells of white satellites, lanes clear.",
+   "text": ""
+  },
+  {
+   "cue": "S221",
+   "type": "3D",
+   "visual": "Slow pull back.",
+   "text": "KEEP THE LANES CLEAR",
+   "beat": true
+  },
+  {
+   "chapter": "End"
+  },
+  {
+   "cue": "S222",
+   "type": "End card",
+   "visual": "Night side of Earth with city lights and a thin line of satellites passing over; title text.",
+   "text": "KEEP LOOKING UP"
+  },
+  {
+   "cue": "S223",
+   "type": "End card",
+   "visual": "Like-and-subscribe demo clicks LIKE, SUBSCRIBE and the bell on the spoken words; then 20 s of plain end-screen space with music fading.",
+   "text": "LIKE · SUBSCRIBE",
+   "hold_after": "S225",
+   "hold_seconds": 22
+  }
+ ]
+}

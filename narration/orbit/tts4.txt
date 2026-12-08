@@ -1,0 +1,29 @@
+So what's the diagnosis? Five symptoms. I see versions of them on projects down here all the time.
+
+One. A shared resource nobody owns. Everybody uses the sky. Nobody's responsible for keeping it clean.
+
+Two. Growth without a limit. Each new constellation makes sense on its own. Nobody adds them all up.
+
+Three. A system that only works when everything goes right. Collision avoidance depends on tracking everything, and having time to move. Take away either, and it falls apart.
+
+Four. Damage that lasts longer than the people who caused it. Debris at five hundred miles will outlive the careers of everyone who put it there.
+
+Five. Everything depends on one layer. We moved communications, weather and backups into the same few hundred miles of sky. That's a single point of failure. Engineers are supposed to hate those.
+
+The good news? Most of the fixes already exist. They just need to be finished.
+
+Ban the tests. In twenty twenty-two, the United States promised to stop destructive missile tests against satellites, and most of the world voted for that at the United Nations. But it's a promise, not a treaty. Make it binding. And treat an attack on orbit as an attack on everyone who uses it, because it is.
+
+Clean up. Missions to capture dead satellites and drag them down are already being built and tested. The biggest, deadest objects at five hundred miles should go first.
+
+Design to fail safely. Fly low, where debris burns up in a few years instead of a few decades. Require every satellite to come down quickly at the end of its life. That rule now exists in the US, at five years. Make it universal.
+
+Share the traffic data. One open catalog, everyone's positions, automatic coordination. Air traffic control for orbit.
+
+And on the ground, keep a plan B. Ocean cables. Ground-based backups for timing and navigation. Weather radars. If a satellite network goes down, the world should get slower, not stop.
+
+Space is the most useful shared highway we have ever built. It's worth keeping the lanes clear.
+
+Keep looking up.
+
+And if this made you look at the night sky a little differently, hit like and subscribe. It's free, and it really helps the channel. Thanks for watching.
