@@ -1,6 +1,6 @@
 # YouTube description: Hyatt Regency walkway collapse
 
-**Title:** One Changed Rod Turned a Hotel Party Into a Collapse
+**Title:** The Engineering Mistake That Brought Down a Hotel Walkway (see the A/B pairings below)
 
 Copy everything between the lines into the YouTube description box.
 
@@ -58,11 +58,12 @@ In memory of the 114 people who died, and with respect for the survivors and the
 - **End screen:** the last 20 seconds (from about 9:36) are plain background for YouTube's end-screen elements.
 - **Length:** 9:56.
 
-## Title options
+## Titles and thumbnails (chosen by the owner)
 
-1. **One Changed Rod Turned a Hotel Party Into a Collapse** (working title; says what failed and why)
-2. Two Rods Instead of One: The Hyatt Regency Walkway Collapse (searchable: "Hyatt Regency walkway collapse")
-3. The Small Design Change That Brought Down the Hyatt Walkways
-4. An Engineer's Post-Mortem of the Hyatt Regency Walkway Collapse
+| Title | Thumbnail | Text |
+| --- | --- | --- |
+| The Engineering Mistake That Brought Down a Hotel Walkway | `out/thumbnails/HyattFatalFlaw.png` (first failure, break circled) | FATAL FLAW |
+| 114 Dead: The Engineering Error Behind the Hyatt Walkway Collapse | `out/thumbnails/HyattDeadlyChange.png` (intact atrium, rod circled) | DEADLY DESIGN CHANGE |
+| The Engineering Error Nobody Checked: The Hyatt Regency Collapse | `out/thumbnails/HyattRubberStamp.png` (looking up, rod circled) | DEADLY RUBBER STAMP |
 
-The playbook formula ("[Who] spent years building [X]. It [failed] in [time].") doesn't fit well here: the walkways stood for a year, and the cause is a design change, not speed. Options 1 and 2 lead with the change, which is the story.
+Upload with the first pair; YouTube's Test & Compare can test the other thumbnails (and titles, where your channel has title testing).
