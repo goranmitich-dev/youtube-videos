@@ -145,6 +145,7 @@ The full guide is `narration/vasa/style-guide.md`. In short:
 - **Music:**
   - Kevin MacLeod, "Echoes of Time v2" (incompetech.com), CC BY 4.0.
   - Levels (`musicVolume` in `VasaVideo.tsx`): 0.22 under narration, up to 0.5 for the title card, then 0.12, with a 45-frame fade at the end.
+  - **Looping:** the track ends with 8.5 s of silence (276.6–285.15 s). Loop it at 276.4 s (`MUSIC_FRAMES` in `GridVideo.tsx`), not at the file length, or every loop boundary leaves a music gap. The Gimli video still loops at 285.1 s.
   - A second track was offered but never chosen. Scott Buckley (also CC BY 4.0) fits the style.
 - **Sound effects (ask first):**
   - Tool: `mcp__Elevenlabs_MCP__creative_generate_in_flow` with `node_type: "sfx"`, `model_id: "eleven_text_to_sound_v3"`, `generations_count: 1`. About 17 credits each.
