@@ -51,3 +51,12 @@ All visuals are original animation and graphics made for this video.
 - **Photos:** this video uses no archival photos, so there are no photo credits.
 - **AI voice:** the narration is an ElevenLabs voice over clearly animated visuals; YouTube's synthetic-content label usually isn't needed, but it's your call at upload.
 - **End screen:** the last 20 seconds (from about 14:03) are plain background for YouTube's end-screen elements.
+
+## Title options
+
+1. **What If America's Power Grid Failed During the Coldest Night of the Year?** (working title; clear "what if" hook, searchable: power grid, coldest night)
+2. The Power Grid Fails at 3 A.M. on the Coldest Night. Here's What Happens Next.
+3. How One Frozen Sensor Could Black Out Half of America
+4. An Engineer Walks Through a Winter Blackout, Hour by Hour
+
+Keep "power grid" in the title for search; avoid "EVERYONE WILL DIE"-style alarm wording (the video is calm, and the fixes are half of it).
