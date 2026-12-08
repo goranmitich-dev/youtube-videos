@@ -119,14 +119,26 @@ export const HotelExterior: React.FC<ExteriorProps> = ({ time = "day", emergency
         {Array.from({ length: 12 }, (_, i) => (
           <rect key={i} x={i * 170 + 20} y={950} width={90} height={10} fill={night ? "#3a3f4a" : "#e8e2c8"} />
         ))}
-        {/* cranes (silhouettes) */}
+        {/* mobile cranes (silhouettes): booms lean in over the atrium roof, cables lift */}
         {cranes > 0
-          ? [820, 1180].map((x, i) => {
-              const ang = lerp(-25, -55, clamp(cranes)) + i * 8;
+          ? [
+              { x: 540, side: 1 },
+              { x: 1440, side: -1 },
+            ].map(({ x, side }, i) => {
+              const ang = ((lerp(52, 62, clamp(cranes)) + i * 3) * Math.PI) / 180;
+              const len = 600;
+              const bx = x + side * Math.cos(ang) * len;
+              const by = 770 - Math.sin(ang) * len;
+              const hook = lerp(470, 380, clamp(cranes)) + Math.sin(f / 30 + i) * 6;
               return (
-                <g key={x} stroke="#05070d" strokeWidth={14} strokeLinecap="round" opacity={clamp(cranes * 3)}>
-                  <rect x={x - 70} y={760} width={140} height={60} fill="#05070d" />
-                  <line x1={x} y1={760} x2={x + Math.cos((ang * Math.PI) / 180) * 620 * (i ? -1 : 1)} y2={760 + Math.sin((ang * Math.PI) / 180) * 620} />
+                <g key={x} opacity={clamp(cranes * 3)}>
+                  <rect x={x - 110} y={770} width={220} height={40} rx={8} fill="#0b0e16" />
+                  <rect x={x - 60 - side * 20} y={735} width={120} height={40} fill="#0b0e16" />
+                  <line x1={x} y1={765} x2={bx} y2={by} stroke="#0b0e16" strokeWidth={18} strokeLinecap="round" />
+                  <line x1={x} y1={765} x2={bx} y2={by} stroke="#2a3346" strokeWidth={4} strokeDasharray="14 18" />
+                  <line x1={bx} y1={by} x2={bx} y2={hook} stroke="#0b0e16" strokeWidth={4} />
+                  <rect x={bx - 14} y={hook} width={28} height={22} fill="#0b0e16" />
+                  <circle cx={bx} cy={by} r={6} fill="#ff5a3c" opacity={0.5 + 0.5 * Math.sin(f / 8 + i * 2)} />
                 </g>
               );
             })
