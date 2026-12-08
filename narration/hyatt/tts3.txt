@@ -1,0 +1,19 @@
+The tea dance was a regular Friday event in the atrium. A big band played. People danced on the lobby floor, and when it got crowded, they went up onto the walkways to watch.
+
+By around seven, about forty people were on the second-floor walkway. Somewhere around sixteen to twenty more were on the fourth-floor walkway directly above them.
+
+Witnesses later described popping sounds. Then the fourth-floor walkway dropped. Its connections, the ones carrying both walkways, had given way at the beams. The fourth-floor walkway came down onto the second-floor walkway, and both fell onto the crowded lobby floor.
+
+Rescue crews worked through the night. The walkways were heavy steel and concrete, and they had to be lifted off with cranes, carefully, piece by piece. Doctors set up triage outside the hotel. It took until the next morning to bring everyone out.
+
+One hundred and fourteen people died. More than two hundred were injured. For decades afterward, it was one of the deadliest accidental structural collapses in American history.
+
+Within days, the Kansas City Star hired its own structural engineer to look at the wreckage and the drawings. He found the rod change almost immediately. The Star's coverage went on to win a Pulitzer Prize.
+
+The federal investigation, by the National Bureau of Standards, came out the next year. It found that the collapse started at one connection: the east end of the middle beam on the fourth-floor walkway. Those beams were made of two steel channels, welded together into a box. The rod went through the box, right along the welded seam, with a nut and washer underneath. Under the doubled load, the steel around the nut bent and tore, and the nut pulled straight through the beam.
+
+And then the report found something even more uncomfortable. Even the original design, the one with continuous rods, would only have had about sixty percent of the strength that Kansas City's building code required.
+
+So the original design was already short. The change cut it roughly in half again. On the night of the collapse, the connection failed under a load that the code would have expected it to carry about three times over.
+
+That's the thing about safety factors. They're not there for the normal day. They're there for the day you didn't plan, the drawing you didn't check, and the crowd that came to watch.

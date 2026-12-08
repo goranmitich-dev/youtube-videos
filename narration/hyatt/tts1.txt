@@ -1,0 +1,23 @@
+July seventeenth, nineteen eighty-one. A Friday evening in Kansas City. About sixteen hundred people are at a tea dance in the lobby of a brand-new hotel. Some of them are watching from the walkways that hang above the dance floor.
+
+At five past seven, two of those walkways fall.
+
+One hundred and fourteen people are killed. More than two hundred are injured.
+
+This is the Hyatt Regency walkway collapse. Almost every engineering student hears about it. And almost all of it comes down to one steel rod, one nut, and a change that looked like it saved a little work.
+
+I'm an engineer, and to me this is a project post-mortem. So let's do one. Carefully.
+
+The Hyatt Regency opened in July, nineteen-eighty. It was part of Crown Center, a big development in the middle of Kansas City. And its centerpiece was the atrium: a tall glass lobby, wide open, with three walkways crossing it in midair.
+
+They connected the hotel's two buildings at the second, third and fourth floors. The third-floor walkway ran off to one side. The fourth-floor walkway ran directly above the second.
+
+And here's the design idea. The walkways didn't stand on columns. They hung from the roof on thin steel rods, so they seemed to float across the room. Architects love that. Engineers can do that. But floating things have a very simple rule: everything hangs from something. And whatever it hangs from has to hold it.
+
+In the original drawings, each line of rods was simple. One long steel rod came down from the roof. It passed through the beams of the fourth-floor walkway, kept going, and passed through the beams of the second-floor walkway below. At each walkway, a nut on the rod held the beam up.
+
+Think of two people hanging from the same rope. Each one holds on with their own hands. The rope carries both of them. But each person's grip only carries their own weight.
+
+That's the original design. The nut at the fourth floor held the fourth-floor walkway. The nut at the second floor held the second-floor walkway. And the rod carried both, all the way up to the roof.
+
+There was just one catch, and nobody noticed it at the time. The connection itself, the nut, the washer, the beam it pressed against, was never really designed. It was sketched. In Kansas City at the time, it was common to leave typical steel connections to the steel fabricator to work out. The fabricator, it turned out, assumed the engineers had worked it out. That gap will come back.
