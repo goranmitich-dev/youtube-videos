@@ -23,15 +23,15 @@ export const HyattOneChange: React.FC = () => (
   </AbsoluteFill>
 );
 
-/* 2. SAME THING?: designed connection (one rod) next to the built one (two rods) */
-export const HyattSameThing: React.FC = () => (
+/* 2. A DEADLY SHORTCUT: designed connection (one rod) next to the built one (two rods) */
+export const HyattDeadlyShortcut: React.FC = () => (
   <AbsoluteFill>
     <Photo src="hyatt/thumbs/blueprint.png" style={{ filter: "brightness(1.06) saturate(1.1)" }} />
     <AbsoluteFill style={{ background: "linear-gradient(0deg, rgba(0,0,0,0.45) 0%, rgba(0,0,0,0) 30%)" }} />
     <RedEllipse e={[1385, 350, 190, 290, 0]} />
     <ParchmentTag text="DESIGNED" style={{ left: 150, top: 560, fontSize: 54 }} />
     <ParchmentTag text="BUILT" style={{ left: 1560, top: 560, fontSize: 54, background: "#ff3b2f", color: "#fff" }} />
-    <BigText lines={["SAME THING?"]} underline={[0]} size={190} align="center" style={{ left: 0, right: 0, bottom: 60 }} />
+    <BigText lines={["A DEADLY SHORTCUT"]} underline={[0]} size={170} align="center" color="#ffffff" style={{ left: 0, right: 0, bottom: 60 }} />
   </AbsoluteFill>
 );
 
@@ -65,23 +65,23 @@ export const HyattDeadlyChange: React.FC = () => (
   </AbsoluteFill>
 );
 
-/* 6. DEADLY RUBBER STAMP (title #11): looking up at the stacked walkways; text in the skylight */
-export const HyattRubberStamp: React.FC = () => (
+/* 6. DEADLY DESIGN CHANGE on the looking-up view (title #11): looking up at the stacked walkways; text in the skylight */
+export const HyattDesignChangeUp: React.FC = () => (
   <AbsoluteFill>
     <Photo src="hyatt/thumbs/atrium-up.png" style={{ filter: "brightness(1.02) contrast(1.08) saturate(1.08)" }} />
     <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0.45) 0%, rgba(0,0,0,0) 28%)" }} />
     <RedEllipse e={[720, 440, 95, 130, 0]} />
-    <BigText lines={["DEADLY RUBBER STAMP"]} underline={[0]} size={140} align="center" color="#ffffff" style={{ left: 0, right: 0, top: 36 }} />
+    <BigText lines={["DEADLY DESIGN CHANGE"]} underline={[0]} size={140} align="center" color="#ffffff" style={{ left: 0, right: 0, top: 36 }} />
   </AbsoluteFill>
 );
 
 export const HyattThumbnailCompositions: React.FC = () => (
   <>
     <Composition id="HyattOneChange" component={HyattOneChange} durationInFrames={1} fps={30} width={1920} height={1080} />
-    <Composition id="HyattSameThing" component={HyattSameThing} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="HyattDeadlyShortcut" component={HyattDeadlyShortcut} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="HyattFatalFlaw" component={HyattFatalFlaw} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="HyattDeadlyChange" component={HyattDeadlyChange} durationInFrames={1} fps={30} width={1920} height={1080} />
-    <Composition id="HyattRubberStamp" component={HyattRubberStamp} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="HyattDesignChangeUp" component={HyattDesignChangeUp} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="HyattWhyItFell" component={HyattWhyItFell} durationInFrames={1} fps={30} width={1920} height={1080} />
   </>
 );

@@ -1,6 +1,6 @@
 # YouTube description: Hyatt Regency walkway collapse
 
-**Title:** The Engineering Mistake That Brought Down a Hotel Walkway (see the A/B pairings below)
+**Title:** The Engineering Mistake That Brought Down a Hotel Walkway (other options below)
 
 Copy everything between the lines into the YouTube description box.
 
@@ -60,10 +60,14 @@ In memory of the 114 people who died, and with respect for the survivors and the
 
 ## Titles and thumbnails (chosen by the owner)
 
-| Title | Thumbnail | Text |
-| --- | --- | --- |
-| The Engineering Mistake That Brought Down a Hotel Walkway | `out/thumbnails/HyattFatalFlaw.png` (first failure, break circled) | FATAL FLAW |
-| 114 Dead: The Engineering Error Behind the Hyatt Walkway Collapse | `out/thumbnails/HyattDeadlyChange.png` (intact atrium, rod circled) | DEADLY DESIGN CHANGE |
-| The Engineering Error Nobody Checked: The Hyatt Regency Collapse | `out/thumbnails/HyattRubberStamp.png` (looking up, rod circled) | DEADLY RUBBER STAMP |
+Titles:
+1. The Engineering Mistake That Brought Down a Hotel Walkway
+2. 114 Dead: The Engineering Error Behind the Hyatt Walkway Collapse
+3. The Engineering Error Nobody Checked: The Hyatt Regency Collapse
 
-Upload with the first pair; YouTube's Test & Compare can test the other thumbnails (and titles, where your channel has title testing).
+Thumbnails (render with `npx remotion still <id> out/thumbnails/<id>.png --scale=0.6667`):
+- `HyattFatalFlaw`: FATAL FLAW, photoreal atrium at the first failure, break circled (suggested with title 1)
+- `HyattDeadlyShortcut`: A DEADLY SHORTCUT, blueprint of the designed vs. built connection
+- `HyattDesignChangeUp`: DEADLY DESIGN CHANGE, looking up at the stacked walkways
+
+Pairings for titles 2 and 3: still to be decided.
