@@ -260,3 +260,28 @@ The full guide is `narration/vasa/style-guide.md`. In short:
   - A spark drawn in SVG looks fake, however detailed; use a real-looking event in the photo (an exploding transformer, by AI edit) instead.
   - AI image **edits** (a reference image wired in) cost about 433 credits (~$0.08), more than a new image (~190). Say so before starting one.
 - **Final grid set:** LIGHTS OUT (half-dark skyline), NO POWER. (dark frozen street), IT STARTS HERE (exploding transformer on an iced pole).
+
+## 15. Lessons from video 4 (Hyatt Regency walkway collapse, 9:56)
+
+- **Channel status:** first set of five before going live: Vasa, Gimli Glider, power grid (scenario), Hyatt. **One more to make.** The owner posts to YouTube.
+- **Unattended mode worked:** after the storyboard, the owner gave standing approvals in `narration/hyatt/approvals.md`: build all chapters without waiting, self-QA, send each for an optional look, fix notes in one batch, with credit caps per item and a spend log. Reuse that file as the template.
+- **Disasters with deaths (sensitivity rules):**
+  - Humor only about the engineering and paperwork.
+  - No victims on screen. In the video, the collapse is a diagram and the rescue is seen from outside; people appear only as faceless silhouettes, and only before the event.
+  - Labels must not claim more than the sources say (no invented dates or table numbers); paraphrased defenses are marked "paraphrased".
+- **Owner's review notes (fix these up front next time):**
+  - A 3D flip (`rotateY`) past 90° shows a mirrored back face for a few frames, which reads as a flicker. Use `backfaceVisibility: "hidden"`, hide the element before it turns edge-on, and don't apply a perspective transform while it is still flat. The flicker check does not catch this; look at stills of every flip.
+  - **Archival photos stay up at least ~3 s.** If the shot ends too soon, carry the photo across the cut into the next shot.
+  - **No droning sound beds** (a looping projector hum) that don't add to the story. A short effect is fine.
+- **Titles:** the owner wants it clear **what kind of place** it was (a hotel) and that **an engineering error** caused it. Chosen set for A/B testing: "The Engineering Mistake That Brought Down a Hotel Walkway", "114 Dead: The Engineering Error Behind the Hyatt Walkway Collapse", "The Engineering Error Nobody Checked: The Hyatt Regency Collapse". Brainstorm grouped title lists, give picks, and let the owner choose.
+- **Thumbnails (owner's notes):**
+  - **Photorealistic and true to the real place:** it must look like the actual site. Here: the two walkways stacked one directly above the other, **spanning the whole atrium between two buildings**, never cut off at the ends.
+  - A dramatized event should show **how it first failed** (as in the video): one connection letting go and the walkway starting to drop in a V. Not a rubble cloud.
+  - Dark or evening shots are rejected: "you can't see what's going on".
+  - **Workflow: backgrounds first, then a list of text suggestions; render text only when the owner says.** Use the owner's exact words (DEADLY SHORTCUT, not "A DEADLY SHORTCUT").
+  - Owner's text rule here: **3 words that make clear it was deadly**.
+  - Pure white letters: pass `color="#ffffff"` to `BigText` (its default is the theme's cream).
+  - Image edits from a reference: about 433 credits each; the first "subtle" edit needed a second pass. Budget for two.
+- **Final Hyatt set:** FATAL FLAW (first failure, break circled), DEADLY SHORTCUT (designed vs. built blueprint), DEADLY DESIGN CHANGE (looking up at the stacked walkways). All in `src/hyatt/Thumbnails.tsx`.
+- **Timing:** a full 10-minute render takes about 26 minutes, plus 5–8 minutes for audio finishing and QA; longer if other renders compete for the CPU.
+- **Cue gotcha:** hyphenated words are single caption tokens (cue "S93:walkway#2", not "second").
