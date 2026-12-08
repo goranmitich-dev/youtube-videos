@@ -118,14 +118,27 @@ const Shot38: React.FC = () => {
   const f = useCurrentFrame();
   return (
     <LaunchSite>
+      {/* Exhaust: from each missile's flame straight down to its launch point. */}
+      <svg width={1920} height={1080} style={{ position: "absolute", inset: 0 }}>
+        {[0, 1, 2, 3].map((i) => {
+          const go = Math.max(0, f - 6 - i * 9);
+          if (go <= 0) return null;
+          const x = 300 + i * 220 + 95;
+          const tail = 700 - go * go * 0.09 + 176;
+          const ground = 700 + 176;
+          return (
+            <g key={i}>
+              <path d={`M ${x - 9} ${tail} L ${x + 9} ${tail} L ${x + 22} ${ground} L ${x - 22} ${ground} Z`} fill="#e8dcc8" opacity={0.55} />
+              <ellipse cx={x} cy={ground} rx={30 + Math.min(go, 40) * 1.2} ry={14 + Math.min(go, 40) * 0.4} fill="#e8dcc8" opacity={0.45} />
+            </g>
+          );
+        })}
+      </svg>
       {[0, 1, 2, 3].map((i) => {
         const go = Math.max(0, f - 6 - i * 9);
         const y = 700 - go * go * 0.09;
         return (
           <div key={i} style={{ position: "absolute", left: 300 + i * 220, top: y }}>
-            <svg width={60} height={600} style={{ position: "absolute", left: 30, top: 190, overflow: "visible" }}>
-              {go > 0 ? <line x1={30} y1={0} x2={30} y2={Math.min(700, go * 12)} stroke="#e8dcc8" strokeWidth={26} opacity={0.55} strokeLinecap="round" /> : null}
-            </svg>
             <MissileIcon size={190} />
           </div>
         );
