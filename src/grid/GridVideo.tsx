@@ -2,6 +2,7 @@ import { Audio } from "@remotion/media";
 import React from "react";
 import { AbsoluteFill, Composition, interpolate, Sequence, staticFile, useCurrentFrame } from "remotion";
 import { GridCaptions } from "./Captions";
+import { GridSfx } from "./Sfx";
 import { FPS, timeline, voToVideo } from "./data";
 import { REMIND_FROM, REMIND_VO_DELAY } from "./remind";
 import { Shot1, Shot2, Shot3, Shot4, Shot5, Shot6, Shot7, Shot8, Shot9, Shot10, Shot11 } from "./shots/Chapter1";
@@ -118,6 +119,7 @@ export const GridVideo: React.FC<{ endFrame: number }> = ({ endFrame }) => {
             <Audio src={staticFile("grid/voiceover.mp3")} trimBefore={s.trimBefore} trimAfter={s.trimAfter} />
           </Sequence>
         ))}
+      <GridSfx endFrame={endFrame} />
       {REMIND_FROM < endFrame ? (
         <Sequence name="Voiceover: like and subscribe" from={REMIND_FROM + REMIND_VO_DELAY} layout="none">
           <Audio src={staticFile("grid/remind.mp3")} />
