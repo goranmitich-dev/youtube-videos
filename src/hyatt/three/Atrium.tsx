@@ -92,6 +92,8 @@ export type AtriumProps = {
   band?: boolean;
   /** People walking across the walkways (with luggage), 0 = none. */
   walkers?: number;
+  /** Small figures running across the second-floor walkway. */
+  runners?: number;
   /** 0..1 outline glow on a walkway. */
   glow4?: number;
   glow2?: number;
@@ -111,6 +113,7 @@ export const Atrium: React.FC<AtriumProps> = ({
   onWalkways = 0,
   band = false,
   walkers = 0,
+  runners = 0,
   glow4 = 0,
   glow2 = 0,
   glow3 = 0,
@@ -256,6 +259,10 @@ export const Atrium: React.FC<AtriumProps> = ({
         const y = i % 3 === 2 ? Y4 : i % 3 === 1 ? Y3 : Y2;
         const x = (y === Y3 ? THIRD_X : STACK_X) + (i % 2 ? 0.6 : -0.6);
         return <Figure key={i} p={[x, y + 0.18, dir * z]} m={people[i % 3]} rotY={dir > 0 ? 0 : Math.PI} bob={Math.abs(Math.sin(f / 5 + i)) * 0.05} suitcase={i % 2 === 0 ? side : undefined} />;
+      })}
+      {Array.from({ length: runners }, (_, i) => {
+        const z = -WALK_HALF + ((f * 0.2 + i * 2.2) % (2 * WALK_HALF));
+        return <Figure key={`r${i}`} p={[STACK_X + (i % 2 ? 0.5 : -0.4), Y2 + 0.18, z]} h={1.05} m={people[(i + 1) % 3]} bob={Math.abs(Math.sin(f / 2.5 + i)) * 0.12} />;
       })}
     </group>
   );
