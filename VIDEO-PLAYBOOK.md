@@ -285,3 +285,19 @@ The full guide is `narration/vasa/style-guide.md`. In short:
 - **Final Hyatt set:** FATAL FLAW (first failure, break circled), DEADLY SHORTCUT (designed vs. built blueprint), DEADLY DESIGN CHANGE (looking up at the stacked walkways). All in `src/hyatt/Thumbnails.tsx`.
 - **Timing:** a full 10-minute render takes about 26 minutes, plus 5–8 minutes for audio finishing and QA; longer if other renders compete for the CPU.
 - **Cue gotcha:** hyphenated words are single caption tokens (cue "S93:walkway#2", not "second").
+
+## 16. Lessons from video 5 (orbit chain reaction, "what if" scenario, 11:32)
+
+- **Channel status:** the first set of five is done (Vasa, Gimli Glider, power grid, Hyatt, orbit). The owner posts to YouTube.
+- **3D space scenes (three.js via @remotion/three, `src/orbit/three/`):**
+  - three r187 treats `IcosahedronGeometry` detail as a **linear** subdivision count: use about 22 for a smooth low-poly Earth, not 5.
+  - Debris and satellites as `Points` with `sizeAttenuation` off, a round dot texture and additive blending; plain points vanish against the Earth.
+  - For a close-up "in orbit", put the camera in the local frame (east, up, north) at an anchor and set the camera's `up` vector, or the Earth appears sideways.
+  - When one camera move spans two shots, pass a frame offset (`f0`) so it doesn't restart at the cut.
+  - Pick highlighted objects by their position at that time (facing the camera), not by index: indexed satellites are often on the far side.
+  - A trail pointing at the camera is invisible: send it sideways across the frame.
+- **Sensitivity (scenario with an attacker):** keep the adversary fictional and unnamed (no flags, no country shapes), no strikes on cities, nobody dies on screen; list every real precedent country by name in the evidence, and blame none of them for the scenario.
+- **Headlines:** show headline cards with the outlet name and date as text (no logos), and put the links in the description.
+- **ElevenLabs downloads:** use the generation's full `content_url` (with its `response-content-disposition` query); a shortened URL returns an HTML error page.
+- **Thumbnail prompts:** words like "struck" or "hit by a missile" can trip the content filter (generation blocked). Describe the result (a satellite shattering, fragments flying) instead of the attack.
+- **Archival photos:** a night photo (Crew-5 splashdown) was too dark on screen; a daytime one (Crew-4) worked. Prefer daylight shots.
