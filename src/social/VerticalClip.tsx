@@ -51,6 +51,7 @@ export type ClipDef = {
   from: number; // first sentence
   to: number; // last sentence
   hook: string[]; // hook title lines; the last line gets the red underline
+  focusX?: number; // horizontal crop position, 0 = left edge, 0.5 = center, 1 = right edge
 };
 
 /** The first round of clips (see narration/social/posts.md for the post copy). */
@@ -113,8 +114,8 @@ const BigCaptions: React.FC<{ pages: Page[]; offsetMs: number }> = ({ pages, off
         position: "absolute",
         left: 70,
         right: 110,
-        top: 1280,
-        height: 230,
+        top: 1375,
+        height: 190,
         display: "flex",
         flexWrap: "wrap",
         justifyContent: "center",
@@ -123,7 +124,7 @@ const BigCaptions: React.FC<{ pages: Page[]; offsetMs: number }> = ({ pages, off
         rowGap: 4,
         fontFamily: fonts.sans,
         fontWeight: 700,
-        fontSize: 82,
+        fontSize: 76,
         lineHeight: 1.12,
         textTransform: "uppercase",
         textAlign: "center",
@@ -189,9 +190,9 @@ const Brand: React.FC<{ top: number }> = ({ top }) => (
 );
 
 const Hook: React.FC<{ lines: string[] }> = ({ lines }) => {
-  const size = Math.min(104, Math.floor(1480 / Math.max(...lines.map((l) => l.length))));
+  const size = Math.min(96, Math.floor(1480 / Math.max(...lines.map((l) => l.length))));
   return (
-    <div style={{ position: "absolute", top: 300, left: 50, right: 50, height: 300, display: "flex", flexDirection: "column", justifyContent: "center", alignItems: "center" }}>
+    <div style={{ position: "absolute", top: 250, left: 50, right: 50, height: 280, display: "flex", flexDirection: "column", justifyContent: "center", alignItems: "center" }}>
       {lines.map((l, i) => (
         <div key={i} style={{ position: "relative", fontFamily: fonts.sans, fontWeight: 700, fontSize: size, lineHeight: 1.02, color: "#fff", WebkitTextStroke: "12px #000", paintOrder: "stroke fill", textAlign: "center", whiteSpace: "nowrap" }}>
           {l}
@@ -204,8 +205,10 @@ const Hook: React.FC<{ lines: string[] }> = ({ lines }) => {
   );
 };
 
-const VIDEO_TOP = 650;
-const VIDEO_H = Math.round((W * 1080) / 1920); // 608
+const VIDEO_TOP = 560;
+const VIDEO_H = 800; // the 16:9 picture scaled to 800 tall and cropped to the full width
+const VIDEO_SCALE = VIDEO_H / 1080;
+const VIDEO_W = 1920 * VIDEO_SCALE; // 1422: shows the middle 76% of the frame
 
 const ScenarioBadge: React.FC = () => (
   <div
@@ -262,11 +265,11 @@ export const VerticalClip: React.FC<{ clip: string }> = ({ clip }) => {
     <AbsoluteFill style={{ background: "#060a17" }}>
       <Background />
       <Sequence name="Clip" durationInFrames={len} layout="none">
-        <Brand top={235} />
+        <Brand top={200} />
         <Hook lines={c.hook} />
-        <div style={{ position: "absolute", top: VIDEO_TOP, left: 0, width: W, height: VIDEO_H, overflow: "hidden", boxShadow: "0 0 0 4px rgba(255,255,255,0.12), 0 20px 60px rgba(0,0,0,0.6)" }}>
-          <div style={{ width: 1920, height: 1080, transform: `scale(${W / 1920})`, transformOrigin: "0 0" }}>
-            <Sequence from={-start} layout="none">
+        <div style={{ position: "absolute", top: VIDEO_TOP, left: 0, width: W, height: VIDEO_H, overflow: "hidden", background: "#000" }}>
+          <div style={{ position: "relative", width: 1920, height: 1080, transform: `translateX(${-(VIDEO_W - W) * (c.focusX ?? 0.5)}px) scale(${VIDEO_SCALE})`, transformOrigin: "0 0" }}>
+            <Sequence from={-start} width={1920} height={1080} layout="none">
               <Component endFrame={v.data.timeline.durationInFrames} noCaptions />
             </Sequence>
           </div>
