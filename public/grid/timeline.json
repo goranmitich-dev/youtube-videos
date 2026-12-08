@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "durationInFrames": 25880,
+ "durationInFrames": 25899,
  "pauses": [
   {
    "voiceoverAt": 44.341,
@@ -8,29 +8,24 @@
    "videoFrame": 1330
   },
   {
-   "voiceoverAt": 222.212,
-   "seconds": 0.6,
-   "videoFrame": 6786
-  },
-  {
-   "voiceoverAt": 303.984,
+   "voiceoverAt": 305.203,
    "seconds": 3,
-   "videoFrame": 9429
+   "videoFrame": 9447
   },
   {
-   "voiceoverAt": 303.984,
+   "voiceoverAt": 305.203,
    "seconds": 5.7,
-   "videoFrame": 9348
+   "videoFrame": 9366
   },
   {
-   "voiceoverAt": 464.487,
+   "voiceoverAt": 465.706,
    "seconds": 3,
-   "videoFrame": 14334
+   "videoFrame": 14352
   },
   {
-   "voiceoverAt": 823.62,
+   "voiceoverAt": 824.839,
    "seconds": 23,
-   "videoFrame": 25198
+   "videoFrame": 25216
   }
  ],
  "shots": [
@@ -750,7 +745,7 @@
    "visual": "Loop diagram: GAS → POWER arrow, then POWER → GAS arrow; the loop starts spinning.",
    "text": "LESS POWER → LESS GAS",
    "from": 6608,
-   "durationInFrames": 148,
+   "durationInFrames": 147,
    "beats": [
     {
      "at": 64,
@@ -766,11 +761,11 @@
    "type": "3D",
    "visual": "Clock box flips to 3:04; ice storm across transmission towers.",
    "text": "Clock box: 3:04 AM · −24°F",
-   "from": 6757,
-   "durationInFrames": 161,
+   "from": 6755,
+   "durationInFrames": 176,
    "beats": [
     {
-     "at": 50,
+     "at": 63,
      "visual": "Close-up: ice thickening on a high-voltage line, sagging.",
      "text": ""
     }
@@ -783,8 +778,8 @@
    "type": "3D",
    "visual": "The line sags into a tree; flash and arc; it goes dead.",
    "text": "LINE TRIPS",
-   "from": 6918,
-   "durationInFrames": 71,
+   "from": 6931,
+   "durationInFrames": 77,
    "beats": []
   },
   {
@@ -794,7 +789,7 @@
    "type": "2D",
    "visual": "Network diagram: flow arrows reroute onto neighboring lines, which glow hot.",
    "text": "",
-   "from": 6989,
+   "from": 7008,
    "durationInFrames": 196,
    "beats": [
     {
@@ -816,7 +811,7 @@
    "type": "3D",
    "visual": "Control room: the readout drops to 59.50, amber.",
    "text": "59.50 Hz",
-   "from": 7186,
+   "from": 7204,
    "durationInFrames": 134,
    "beats": [
     {
@@ -833,7 +828,7 @@
    "type": "2D",
    "visual": "Map: automatic load shedding: city blocks go dark in rings.",
    "text": "AUTOMATIC LOAD SHEDDING",
-   "from": 7320,
+   "from": 7339,
    "durationInFrames": 98,
    "beats": []
   },
@@ -844,7 +839,7 @@
    "type": "3D",
    "visual": "Readout hesitates at 59.28.",
    "text": "",
-   "from": 7418,
+   "from": 7437,
    "durationInFrames": 66,
    "beats": [
     {
@@ -861,7 +856,7 @@
    "type": "2D",
    "visual": "Relay box on a power plant with a countdown timer.",
    "text": "",
-   "from": 7484,
+   "from": 7503,
    "durationInFrames": 133,
    "beats": []
   },
@@ -872,7 +867,7 @@
    "type": "2D",
    "visual": "Generator turbine spinning slow, stress cracks glowing; breaker opens.",
    "text": "DISCONNECT",
-   "from": 7617,
+   "from": 7635,
    "durationInFrames": 122,
    "beats": []
   },
@@ -883,8 +878,8 @@
    "type": "2D",
    "visual": "Power plant icons drop off the map one after another, frequency line falling with each.",
    "text": "",
-   "from": 7739,
-   "durationInFrames": 181,
+   "from": 7757,
+   "durationInFrames": 182,
    "beats": []
   },
   {
@@ -894,7 +889,7 @@
    "type": "2D kinetic",
    "visual": "Navy card.",
    "text": "ENGINEERS CALL IT…",
-   "from": 7920,
+   "from": 7939,
    "durationInFrames": 101,
    "beats": [
     {
@@ -911,7 +906,7 @@
    "type": "3D",
    "visual": "Dominoes standing in the dark, each labeled: TRANSMISSION LINE, GAS COMPRESSOR, POWER PLANT, POWER PLANT, SUBSTATION, CITY.",
    "text": "LIKE DOMINOES",
-   "from": 8021,
+   "from": 8039,
    "durationInFrames": 212,
    "beats": [
     {
@@ -943,7 +938,7 @@
    "type": "3D",
    "visual": "Dominoes falling, each a little faster.",
    "text": "",
-   "from": 8233,
+   "from": 8252,
    "durationInFrames": 127,
    "beats": []
   },
@@ -954,7 +949,7 @@
    "type": "3D",
    "visual": "Camera pulls back: the line keeps going.",
    "text": "",
-   "from": 8360,
+   "from": 8378,
    "durationInFrames": 98,
    "beats": [
     {
@@ -971,7 +966,7 @@
    "type": "3D",
    "visual": "One domino knocks three.",
    "text": "1 → 3",
-   "from": 8458,
+   "from": 8476,
    "durationInFrames": 169,
    "beats": [
     {
@@ -993,7 +988,7 @@
    "type": "3D",
    "visual": "A hand reaches in to catch one domino; the ones behind push it out of the way.",
    "text": "EASY TO START · HARD TO STOP",
-   "from": 8627,
+   "from": 8646,
    "durationInFrames": 119,
    "beats": []
   },
@@ -1004,7 +999,7 @@
    "type": "3D",
    "visual": "Dominoes falling too fast to see, motion blur.",
    "text": "",
-   "from": 8746,
+   "from": 8764,
    "durationInFrames": 148,
    "beats": []
   },
@@ -1015,7 +1010,7 @@
    "type": "2D kinetic",
    "visual": "Split card.",
    "text": "OPERATORS: SECONDS",
-   "from": 8894,
+   "from": 8913,
    "durationInFrames": 113,
    "beats": [
     {
@@ -1032,7 +1027,7 @@
    "type": "3D",
    "visual": "Control room: operators on their feet, screens flashing red.",
    "text": "",
-   "from": 9007,
+   "from": 9026,
    "durationInFrames": 104,
    "beats": []
   },
@@ -1043,7 +1038,7 @@
    "type": "2D",
    "visual": "Dominoes become the eastern US map, breaking into islands.",
    "text": "Clock box: 3:16 AM",
-   "from": 9111,
+   "from": 9130,
    "durationInFrames": 110,
    "beats": []
   },
@@ -1054,7 +1049,7 @@
    "type": "2D",
    "visual": "Islands go dark one by one.",
    "text": "DARK",
-   "from": 9221,
+   "from": 9240,
    "durationInFrames": 207,
    "beats": []
   },
@@ -1065,7 +1060,7 @@
    "type": "3D",
    "visual": "The snowy street, every window black, only wind (3 s, music only). Then the like-and-subscribe reminder card: LIKE, SUBSCRIBE and the bell clicked on the spoken words (separate clip remind.mp3).",
    "text": "ENJOYING THE STORY?",
-   "from": 9428,
+   "from": 9447,
    "durationInFrames": 99,
    "beats": []
   },
@@ -1076,8 +1071,8 @@
    "type": "3D",
    "visual": "Dark living room, moonlight through the window, breath visible.",
    "text": "Clock box: 3:20 AM · −25°F",
-   "from": 9528,
-   "durationInFrames": 54,
+   "from": 9546,
+   "durationInFrames": 53,
    "beats": []
   },
   {
@@ -1087,8 +1082,8 @@
    "type": "3D",
    "visual": "Slow push on a silent fridge; its little light off.",
    "text": "",
-   "from": 9581,
-   "durationInFrames": 103,
+   "from": 9600,
+   "durationInFrames": 104,
    "beats": [
     {
      "at": 32,
@@ -1109,7 +1104,7 @@
    "type": "2D",
    "visual": "Furnace cutaway: igniter, controls, blower fan, each with a plug icon.",
    "text": "GAS FURNACES NEED POWER TOO",
-   "from": 9685,
+   "from": 9703,
    "durationInFrames": 175,
    "beats": []
   },
@@ -1120,7 +1115,7 @@
    "type": "2D",
    "visual": "House icons with different heat sources; all show the same plug symbol, crossed out.",
    "text": "IF IT NEEDS A PLUG, IT'S OFF",
-   "from": 9859,
+   "from": 9878,
    "durationInFrames": 137,
    "beats": []
   },
@@ -1131,7 +1126,7 @@
    "type": "3D",
    "visual": "Phone screen lighting a dark room, one bar.",
    "text": "",
-   "from": 9997,
+   "from": 10015,
    "durationInFrames": 136,
    "beats": [
     {
@@ -1148,7 +1143,7 @@
    "type": "3D",
    "visual": "A generator at the tower base, fuel gauge falling.",
    "text": "",
-   "from": 10132,
+   "from": 10151,
    "durationInFrames": 94,
    "beats": []
   },
@@ -1159,7 +1154,7 @@
    "type": "3D",
    "visual": "Sunrise over the frozen street; no smoke from chimneys.",
    "text": "Clock box: 7:10 AM",
-   "from": 10226,
+   "from": 10244,
    "durationInFrames": 115,
    "beats": []
   },
@@ -1170,7 +1165,7 @@
    "type": "2D",
    "visual": "Two thermometers: OUTSIDE −20°F, INSIDE falling 62… 58… 54.",
    "text": "INSIDE: −3°F PER HOUR",
-   "from": 10340,
+   "from": 10359,
    "durationInFrames": 63,
    "beats": []
   },
@@ -1181,7 +1176,7 @@
    "type": "3D",
    "visual": "A cold bedroom: a figure under a pile of blankets in an armchair, a framed family photo, frost on the window. Gentle, not distressing.",
    "text": "",
-   "from": 10404,
+   "from": 10422,
    "durationInFrames": 275,
    "beats": [
     {
@@ -1198,7 +1193,7 @@
    "type": "3D",
    "visual": "Slow pull back: the house alone on the street.",
    "text": "",
-   "from": 10678,
+   "from": 10697,
    "durationInFrames": 130,
    "beats": [
     {
@@ -1215,7 +1210,7 @@
    "type": "3D",
    "visual": "A neighbor's door, closed.",
    "text": "",
-   "from": 10808,
+   "from": 10827,
    "durationInFrames": 51,
    "beats": []
   },
@@ -1226,7 +1221,7 @@
    "type": "3D",
    "visual": "The dark house, getting smaller as the camera pulls away.",
    "text": "",
-   "from": 10859,
+   "from": 10878,
    "durationInFrames": 82,
    "beats": []
   },
@@ -1237,7 +1232,7 @@
    "type": "2D",
    "visual": "Calendar flips.",
    "text": "DAY 2",
-   "from": 10941,
+   "from": 10960,
    "durationInFrames": 106,
    "beats": [
     {
@@ -1254,7 +1249,7 @@
    "type": "3D",
    "visual": "Water treatment plant, pumps silent.",
    "text": "",
-   "from": 11048,
+   "from": 11066,
    "durationInFrames": 105,
    "beats": []
   },
@@ -1265,7 +1260,7 @@
    "type": "3D",
    "visual": "Backup generator running.",
    "text": "",
-   "from": 11152,
+   "from": 11171,
    "durationInFrames": 104,
    "beats": [
     {
@@ -1282,7 +1277,7 @@
    "type": "3D",
    "visual": "Kitchen faucet: a trickle, then nothing; boil-water notice on a phone.",
    "text": "BOIL-WATER NOTICE",
-   "from": 11257,
+   "from": 11276,
    "durationInFrames": 138,
    "beats": []
   },
@@ -1293,7 +1288,7 @@
    "type": "2D",
    "visual": "Pipe cross-section: ice forming.",
    "text": "",
-   "from": 11395,
+   "from": 11414,
    "durationInFrames": 65,
    "beats": []
   },
@@ -1304,7 +1299,7 @@
    "type": "2D",
    "visual": "Ice expands; pipe bursts; water sprays.",
    "text": "",
-   "from": 11460,
+   "from": 11479,
    "durationInFrames": 88,
    "beats": []
   },
@@ -1315,7 +1310,7 @@
    "type": "2D kinetic",
    "visual": "Plumber's calendar fully booked.",
    "text": "BOOKED FOR MONTHS",
-   "from": 11548,
+   "from": 11567,
    "durationInFrames": 68,
    "beats": []
   },
@@ -1326,7 +1321,7 @@
    "type": "3D",
    "visual": "Gas station canopy in snow, pumps dark.",
    "text": "FUEL UNDERGROUND · NO POWER TO PUMP",
-   "from": 11617,
+   "from": 11635,
    "durationInFrames": 117,
    "beats": []
   },
@@ -1337,7 +1332,7 @@
    "type": "3D",
    "visual": "Fuel truck on an icy highway, crawling.",
    "text": "",
-   "from": 11734,
+   "from": 11752,
    "durationInFrames": 152,
    "beats": []
   },
@@ -1348,7 +1343,7 @@
    "type": "3D",
    "visual": "Hospital at night, lit windows, generator exhaust.",
    "text": "",
-   "from": 11886,
+   "from": 11904,
    "durationInFrames": 107,
    "beats": []
   },
@@ -1359,7 +1354,7 @@
    "type": "2D",
    "visual": "Diesel tank gauge dropping day by day; a truck icon with a question mark.",
    "text": "HOW MUCH FUEL? NEXT TRUCK?",
-   "from": 11992,
+   "from": 12011,
    "durationInFrames": 185,
    "beats": []
   },
@@ -1370,7 +1365,7 @@
    "type": "2D",
    "visual": "Dependency web: every node with a backup icon.",
    "text": "",
-   "from": 12177,
+   "from": 12196,
    "durationInFrames": 55,
    "beats": []
   },
@@ -1381,8 +1376,8 @@
    "type": "2D",
    "visual": "Backup links light up and all point back to the dead power node; they go dark together.",
    "text": "",
-   "from": 12232,
-   "durationInFrames": 128,
+   "from": 12250,
+   "durationInFrames": 129,
    "beats": []
   },
   {
@@ -1392,7 +1387,7 @@
    "type": "2D kinetic",
    "visual": "Card.",
    "text": "THE REAL LESSON",
-   "from": 12361,
+   "from": 12379,
    "durationInFrames": 72,
    "beats": []
   },
@@ -1403,7 +1398,7 @@
    "type": "2D",
    "visual": "Web shatters at every link at once.",
    "text": "NOT ONE FAILURE · EVERY CONNECTION",
-   "from": 12432,
+   "from": 12451,
    "durationInFrames": 153,
    "beats": []
   },
@@ -1414,7 +1409,7 @@
    "type": "3D",
    "visual": "Control room at dawn, coffee cups, tired operators, a big black map.",
    "text": "DAY 3",
-   "from": 12585,
+   "from": 12604,
    "durationInFrames": 208,
    "beats": [
     {
@@ -1431,7 +1426,7 @@
    "type": "2D",
    "visual": "A giant light switch; a hand flips it; nothing happens.",
    "text": "",
-   "from": 12793,
+   "from": 12812,
    "durationInFrames": 67,
    "beats": []
   },
@@ -1442,7 +1437,7 @@
    "type": "2D",
    "visual": "Power plant cutaway: pumps, fans, controls, each needing a plug.",
    "text": "",
-   "from": 12860,
+   "from": 12878,
    "durationInFrames": 149,
    "beats": []
   },
@@ -1453,7 +1448,7 @@
    "type": "2D",
    "visual": "Plant icon with a 'NEEDS POWER TO START' tag.",
    "text": "",
-   "from": 13010,
+   "from": 13028,
    "durationInFrames": 100,
    "beats": []
   },
@@ -1464,7 +1459,7 @@
    "type": "2D",
    "visual": "On the black map, a few special icons glow.",
    "text": "BLACK-START UNITS",
-   "from": 13110,
+   "from": 13128,
    "durationInFrames": 127,
    "beats": []
   },
@@ -1475,7 +1470,7 @@
    "type": "3D",
    "visual": "Hydro dam in winter, water rushing through spillways.",
    "text": "",
-   "from": 13236,
+   "from": 13255,
    "durationInFrames": 120,
    "beats": [
     {
@@ -1492,7 +1487,7 @@
    "type": "2D kinetic",
    "visual": "Card.",
    "text": "A BLACK START",
-   "from": 13356,
+   "from": 13375,
    "durationInFrames": 53,
    "beats": []
   },
@@ -1503,7 +1498,7 @@
    "type": "2D",
    "visual": "A small island lights up: plant → line → substation → neighborhood.",
    "text": "",
-   "from": 13409,
+   "from": 13428,
    "durationInFrames": 182,
    "beats": []
   },
@@ -1514,7 +1509,7 @@
    "type": "2D",
    "visual": "Load added in blocks; frequency wobbles; one island collapses and resets.",
    "text": "",
-   "from": 13592,
+   "from": 13610,
    "durationInFrames": 213,
    "beats": []
   },
@@ -1525,7 +1520,7 @@
    "type": "2D",
    "visual": "Two islands' frequency dials line up; a switch closes; they merge.",
    "text": "SYNC TO A FRACTION OF A HERTZ",
-   "from": 13804,
+   "from": 13823,
    "durationInFrames": 187,
    "beats": []
   },
@@ -1536,7 +1531,7 @@
    "type": "2D",
    "visual": "Timeline bar: summer restoration = 1–2 days.",
    "text": "SUMMER: 1–2 DAYS",
-   "from": 13992,
+   "from": 14010,
    "durationInFrames": 68,
    "beats": []
   },
@@ -1547,7 +1542,7 @@
    "type": "2D",
    "visual": "Winter bar stretches longer; frozen plant and gas icons.",
    "text": "WINTER: LONGER",
-   "from": 14060,
+   "from": 14078,
    "durationInFrames": 136,
    "beats": []
   },
@@ -1558,8 +1553,8 @@
    "type": "2D",
    "visual": "Map: city islands light up on day 3.",
    "text": "DAY 3",
-   "from": 14195,
-   "durationInFrames": 138,
+   "from": 14214,
+   "durationInFrames": 139,
    "beats": [
     {
      "at": 76,
@@ -1575,7 +1570,7 @@
    "type": "3D",
    "visual": "A single street light flickers on over the snowy street. Music only.",
    "text": "",
-   "from": 14334,
+   "from": 14352,
    "durationInFrames": 106,
    "beats": []
   },
@@ -1586,7 +1581,7 @@
    "type": "2D",
    "visual": "Case-file card on the navy grid.",
    "text": "WHY?",
-   "from": 14440,
+   "from": 14459,
    "durationInFrames": 82,
    "beats": []
   },
@@ -1597,7 +1592,7 @@
    "type": "2D",
    "visual": "Three slots appear.",
    "text": "",
-   "from": 14522,
+   "from": 14540,
    "durationInFrames": 66,
    "beats": []
   },
@@ -1608,7 +1603,7 @@
    "type": "2D",
    "visual": "Slot 1 fills.",
    "text": "1 · PLANNING FOR THE AVERAGE DAY",
-   "from": 14588,
+   "from": 14606,
    "durationInFrames": 78,
    "beats": []
   },
@@ -1619,7 +1614,7 @@
    "type": "2D",
    "visual": "Close-up: a few dollars of insulation wrapped on a sensing line.",
    "text": "$",
-   "from": 14666,
+   "from": 14684,
    "durationInFrames": 89,
    "beats": []
   },
@@ -1630,7 +1625,7 @@
    "type": "2D",
    "visual": "A plant-wide checklist with cost bars; a red pen strikes 'winterization'.",
    "text": "",
-   "from": 14755,
+   "from": 14774,
    "durationInFrames": 193,
    "beats": []
   },
@@ -1641,7 +1636,7 @@
    "type": "3D",
    "visual": "Frozen sensing line, ice crystals.",
    "text": "",
-   "from": 14948,
+   "from": 14967,
    "durationInFrames": 56,
    "beats": []
   },
@@ -1652,8 +1647,8 @@
    "type": "2D",
    "visual": "Slot 2 fills.",
    "text": "2 · SYSTEMS THAT DEPEND ON EACH OTHER",
-   "from": 15004,
-   "durationInFrames": 116,
+   "from": 15022,
+   "durationInFrames": 117,
    "beats": []
   },
   {
@@ -1663,7 +1658,7 @@
    "type": "2D",
    "visual": "Arrows appear on their words: GAS → POWER, POWER → GAS, POWER → WATER, FUEL → HOSPITALS.",
    "text": "",
-   "from": 15121,
+   "from": 15139,
    "durationInFrames": 186,
    "beats": []
   },
@@ -1674,7 +1669,7 @@
    "type": "2D",
    "visual": "A backup generator plugged into the dead grid, red X.",
    "text": "",
-   "from": 15307,
+   "from": 15325,
    "durationInFrames": 121,
    "beats": []
   },
@@ -1685,7 +1680,7 @@
    "type": "2D",
    "visual": "Slot 3 fills.",
    "text": "3 · WARNINGS WITH NO OWNER",
-   "from": 15427,
+   "from": 15446,
    "durationInFrames": 83,
    "beats": []
   },
@@ -1696,7 +1691,7 @@
    "type": "2D",
    "visual": "A stack of report covers: 2011, 2014, 2018, 2021, 2022, each landing on the pile.",
    "text": "THIS HAPPENED: REPORT AFTER REPORT",
-   "from": 15511,
+   "from": 15529,
    "durationInFrames": 170,
    "beats": []
   },
@@ -1707,7 +1702,7 @@
    "type": "2D",
    "visual": "A report lying on a frozen pipe.",
    "text": "",
-   "from": 15681,
+   "from": 15700,
    "durationInFrames": 73,
    "beats": []
   },
@@ -1718,7 +1713,7 @@
    "type": "2D",
    "visual": "A budget line with no name next to it; a name gets written in.",
    "text": "",
-   "from": 15754,
+   "from": 15773,
    "durationInFrames": 61,
    "beats": []
   },
@@ -1729,7 +1724,7 @@
    "type": "3D",
    "visual": "Snowy street at dawn, warm light starting to come back.",
    "text": "",
-   "from": 15815,
+   "from": 15834,
    "durationInFrames": 92,
    "beats": []
   },
@@ -1740,7 +1735,7 @@
    "type": "2D",
    "visual": "Card on the navy grid: a wrench and a checklist, no question marks.",
    "text": "NONE OF THE FIXES ARE MYSTERIOUS",
-   "from": 15908,
+   "from": 15926,
    "durationInFrames": 143,
    "beats": []
   },
@@ -1751,7 +1746,7 @@
    "type": "2D",
    "visual": "A path draws from a power plant to a living room; fix icons pop up along it.",
    "text": "PLANT → FUEL → REGIONS → CONTROL ROOM → HOME",
-   "from": 16051,
+   "from": 16070,
    "durationInFrames": 101,
    "beats": []
   },
@@ -1762,7 +1757,7 @@
    "type": "3D",
    "visual": "Power plant in snow, crews wrapping pipes.",
    "text": "AT THE PLANTS",
-   "from": 16153,
+   "from": 16171,
    "durationInFrames": 145,
    "beats": []
   },
@@ -1773,8 +1768,8 @@
    "type": "2D",
    "visual": "Pipe gets wrapped.",
    "text": "",
-   "from": 16298,
-   "durationInFrames": 164,
+   "from": 16316,
+   "durationInFrames": 165,
    "beats": [
     {
      "at": 35,
@@ -1782,7 +1777,7 @@
      "text": ""
     },
     {
-     "at": 77,
+     "at": 78,
      "visual": "Wind walls rise around equipment.",
      "text": ""
     }
@@ -1795,7 +1790,7 @@
    "type": "2D",
    "visual": "Inspector with a clipboard; a fine stamp.",
    "text": "RULES · INSPECTIONS · FINES",
-   "from": 16462,
+   "from": 16480,
    "durationInFrames": 169,
    "beats": []
   },
@@ -1806,7 +1801,7 @@
    "type": "2D",
    "visual": "Texas outline stamps 'DONE'; US map with a 'STANDARDS TIGHTENING' tag.",
    "text": "THIS HAPPENED: TEXAS",
-   "from": 16630,
+   "from": 16649,
    "durationInFrames": 176,
    "beats": []
   },
@@ -1817,7 +1812,7 @@
    "type": "3D",
    "visual": "Gas compressor station with its lights on, a green 'CRITICAL' tag.",
    "text": "THE FUEL",
-   "from": 16807,
+   "from": 16826,
    "durationInFrames": 240,
    "beats": []
   },
@@ -1828,7 +1823,7 @@
    "type": "2D",
    "visual": "Power plant with an on-site fuel tank and a dual-fuel switch.",
    "text": "SECOND FUEL",
-   "from": 17047,
+   "from": 17066,
    "durationInFrames": 207,
    "beats": []
   },
@@ -1839,7 +1834,7 @@
    "type": "2D",
    "visual": "US map: cold region blue, warm region orange.",
    "text": "BETWEEN REGIONS",
-   "from": 17254,
+   "from": 17273,
    "durationInFrames": 232,
    "beats": []
   },
@@ -1850,8 +1845,8 @@
    "type": "2D",
    "visual": "New high-voltage lines draw between regions; power flows from warm to cold.",
    "text": "",
-   "from": 17487,
-   "durationInFrames": 161,
+   "from": 17505,
+   "durationInFrames": 162,
    "beats": []
   },
   {
@@ -1861,7 +1856,7 @@
    "type": "2D",
    "visual": "Big battery containers at a substation; bar chart of battery capacity growing over ten years.",
    "text": "GRID BATTERIES",
-   "from": 17648,
+   "from": 17667,
    "durationInFrames": 232,
    "beats": []
   },
@@ -1872,7 +1867,7 @@
    "type": "3D",
    "visual": "Control room drill: operators with a 'RESTORATION DRILL' sign.",
    "text": "PRACTICE",
-   "from": 17880,
+   "from": 17899,
    "durationInFrames": 72,
    "beats": []
   },
@@ -1883,7 +1878,7 @@
    "type": "2D",
    "visual": "Control room drill: operators rehearse with a black map, practice islands lighting up.",
    "text": "RESTORATION DRILL",
-   "from": 17953,
+   "from": 17971,
    "durationInFrames": 161,
    "beats": []
   },
@@ -1894,7 +1889,7 @@
    "type": "2D",
    "visual": "Islands light up in quick succession on the map.",
    "text": "DAYS, NOT WEEKS",
-   "from": 18113,
+   "from": 18132,
    "durationInFrames": 157,
    "beats": []
   },
@@ -1905,7 +1900,7 @@
    "type": "3D",
    "visual": "Camera flies from the transmission line down to a single house.",
    "text": "OUR HOMES",
-   "from": 18271,
+   "from": 18289,
    "durationInFrames": 179,
    "beats": []
   },
@@ -1916,7 +1911,7 @@
    "type": "2D",
    "visual": "Smart thermostat graph: preheat in the afternoon, ease off at 8 p.m.",
    "text": "PREHEAT · EASE OFF",
-   "from": 18449,
+   "from": 18468,
    "durationInFrames": 199,
    "beats": []
   },
@@ -1927,7 +1922,7 @@
    "type": "2D",
    "visual": "Millions of thermostats on the map shave the 8 p.m. demand peak.",
    "text": "× MILLIONS",
-   "from": 18648,
+   "from": 18667,
    "durationInFrames": 156,
    "beats": []
   },
@@ -1938,7 +1933,7 @@
    "type": "3D",
    "visual": "House cutaway: solar panels on the roof, a battery in the garage.",
    "text": "",
-   "from": 18804,
+   "from": 18823,
    "durationInFrames": 261,
    "beats": [
     {
@@ -1955,7 +1950,7 @@
    "type": "3D",
    "visual": "Street goes dark; this house stays lit; furnace fan, fridge and phone icons glow.",
    "text": "",
-   "from": 19065,
+   "from": 19084,
    "durationInFrames": 178,
    "beats": []
   },
@@ -1966,7 +1961,7 @@
    "type": "3D",
    "visual": "Electric car in the driveway with a cable to the house.",
    "text": "VEHICLE-TO-HOME",
-   "from": 19243,
+   "from": 19262,
    "durationInFrames": 162,
    "beats": []
   },
@@ -1977,7 +1972,7 @@
    "type": "2D",
    "visual": "Map: thousands of home battery dots pulse together like one power plant.",
    "text": "VIRTUAL POWER PLANT",
-   "from": 19405,
+   "from": 19423,
    "durationInFrames": 275,
    "beats": [
     {
@@ -1994,7 +1989,7 @@
    "type": "3D",
    "visual": "More and more houses on the street stay lit.",
    "text": "",
-   "from": 19680,
+   "from": 19699,
    "durationInFrames": 228,
    "beats": []
   },
@@ -2005,7 +2000,7 @@
    "type": "3D",
    "visual": "A small wall-mounted battery, not a giant one.",
    "text": "",
-   "from": 19908,
+   "from": 19927,
    "durationInFrames": 74,
    "beats": []
   },
@@ -2016,7 +2011,7 @@
    "type": "2D",
    "visual": "Battery gauge with four essentials lighting up: furnace fan, fridge, lights, phones.",
    "text": "1–2 DAYS OF ESSENTIALS",
-   "from": 19982,
+   "from": 20001,
    "durationInFrames": 282,
    "beats": []
   },
@@ -2027,7 +2022,7 @@
    "type": "3D",
    "visual": "A family in a lit living room on a dark street, the battery's small status light glowing.",
    "text": "THE STRETCH THAT MATTERS",
-   "from": 20264,
+   "from": 20283,
    "durationInFrames": 82,
    "beats": []
   },
@@ -2038,7 +2033,7 @@
    "type": "2D",
    "visual": "Price tag falling.",
    "text": "",
-   "from": 20346,
+   "from": 20365,
    "durationInFrames": 98,
    "beats": []
   },
@@ -2049,7 +2044,7 @@
    "type": "2D",
    "visual": "Three logos-free icons join hands: POWER COMPANY + BATTERY MAKER + GOVERNMENT PROGRAM; price tag drops to a few hundred dollars.",
    "text": "A FEW HUNDRED DOLLARS",
-   "from": 20444,
+   "from": 20463,
    "durationInFrames": 223,
    "beats": []
   },
@@ -2060,7 +2055,7 @@
    "type": "2D",
    "visual": "Two-sided deal card.",
    "text": "",
-   "from": 20667,
+   "from": 20686,
    "durationInFrames": 311,
    "beats": [
     {
@@ -2082,7 +2077,7 @@
    "type": "2D",
    "visual": "A small program icon grows larger.",
    "text": "",
-   "from": 20978,
+   "from": 20997,
    "durationInFrames": 75,
    "beats": []
   },
@@ -2093,7 +2088,7 @@
    "type": "2D",
    "visual": "Subsidy coins flow to three houses: an older couple, a rural farmhouse, an apartment.",
    "text": "",
-   "from": 21053,
+   "from": 21072,
    "durationInFrames": 261,
    "beats": []
   },
@@ -2104,7 +2099,7 @@
    "type": "3D",
    "visual": "The street at night: more windows stay lit.",
    "text": "",
-   "from": 21314,
+   "from": 21333,
    "durationInFrames": 185,
    "beats": []
   },
@@ -2115,7 +2110,7 @@
    "type": "2D",
    "visual": "Energy mix comparison begins.",
    "text": "",
-   "from": 21500,
+   "from": 21518,
    "durationInFrames": 110,
    "beats": []
   },
@@ -2126,7 +2121,7 @@
    "type": "2D",
    "visual": "Left: one fuel through one pipe; pipe freezes, all lights go out.",
    "text": "ONE FUEL",
-   "from": 21610,
+   "from": 21628,
    "durationInFrames": 173,
    "beats": []
   },
@@ -2137,7 +2132,7 @@
    "type": "2D",
    "visual": "Right: wind (cold-weather kit), solar, batteries, dual-fuel plant; some fail, lights stay on.",
    "text": "MANY SOURCES",
-   "from": 21783,
+   "from": 21801,
    "durationInFrames": 250,
    "beats": []
   },
@@ -2148,7 +2143,7 @@
    "type": "2D kinetic",
    "visual": "Card.",
    "text": "VARIETY IS RESILIENCE",
-   "from": 22033,
+   "from": 22051,
    "durationInFrames": 145,
    "beats": [
     {
@@ -2165,7 +2160,7 @@
    "type": "3D",
    "visual": "Inside a home: a small kit: blankets, water, a power bank.",
    "text": "FOR THE REST OF US",
-   "from": 22178,
+   "from": 22196,
    "durationInFrames": 179,
    "beats": []
   },
@@ -2176,7 +2171,7 @@
    "type": "3D",
    "visual": "Someone knocking on an older neighbor's door, snow falling.",
    "text": "CHECK ON NEIGHBORS",
-   "from": 22356,
+   "from": 22375,
    "durationInFrames": 177,
    "beats": []
   },
@@ -2187,7 +2182,7 @@
    "type": "3D",
    "visual": "Control room, calm, the 60.00 readout in green.",
    "text": "",
-   "from": 22533,
+   "from": 22552,
    "durationInFrames": 115,
    "beats": []
   },
@@ -2198,7 +2193,7 @@
    "type": "3D",
    "visual": "Slow push-in on the 60.00 Hz readout.",
    "text": "60.00 Hz",
-   "from": 22648,
+   "from": 22667,
    "durationInFrames": 228,
    "beats": [
     {
@@ -2220,7 +2215,7 @@
    "type": "2D",
    "visual": "The clock spins back to 6 p.m.; replay icon.",
    "text": "REPLAY",
-   "from": 22877,
+   "from": 22895,
    "durationInFrames": 65,
    "beats": []
   },
@@ -2231,7 +2226,7 @@
    "type": "2D",
    "visual": "Same weather map, same arctic air.",
    "text": "",
-   "from": 22942,
+   "from": 22960,
    "durationInFrames": 89,
    "beats": []
   },
@@ -2242,7 +2237,7 @@
    "type": "3D",
    "visual": "Ohio bath, warm light (callback).",
    "text": "8:00 PM · OHIO",
-   "from": 23030,
+   "from": 23049,
    "durationInFrames": 228,
    "beats": [
     {
@@ -2264,7 +2259,7 @@
    "type": "2D",
    "visual": "Smart thermostat curve: preheated, easing off at 8 p.m.",
    "text": "SMARTER THERMOSTATS",
-   "from": 23258,
+   "from": 23277,
    "durationInFrames": 62,
    "beats": []
   },
@@ -2275,7 +2270,7 @@
    "type": "3D",
    "visual": "Afternoon sun in a living room as the thermostat preheats; cut to 8 p.m. as it eases off a degree.",
    "text": "PREHEATED · EASING OFF",
-   "from": 23320,
+   "from": 23338,
    "durationInFrames": 198,
    "beats": []
   },
@@ -2286,7 +2281,7 @@
    "type": "3D",
    "visual": "Power plant in snow, sensing lines with glowing heat tracing.",
    "text": "11:00 PM",
-   "from": 23518,
+   "from": 23537,
    "durationInFrames": 82,
    "beats": []
   },
@@ -2297,7 +2292,7 @@
    "type": "3D",
    "visual": "Compressor station lights on, CRITICAL tag; plant steam keeps flowing.",
    "text": "",
-   "from": 23600,
+   "from": 23619,
    "durationInFrames": 244,
    "beats": [
     {
@@ -2314,7 +2309,7 @@
    "type": "3D",
    "visual": "3 a.m.: the line sags into the tree again; arc.",
    "text": "3:04 AM",
-   "from": 23844,
+   "from": 23863,
    "durationInFrames": 114,
    "beats": []
   },
@@ -2325,7 +2320,7 @@
    "type": "3D",
    "visual": "Ice on the line, close.",
    "text": "",
-   "from": 23958,
+   "from": 23977,
    "durationInFrames": 57,
    "beats": []
   },
@@ -2336,7 +2331,7 @@
    "type": "2D",
    "visual": "Map: thousands of home battery dots push power into the grid.",
    "text": "",
-   "from": 24015,
+   "from": 24034,
    "durationInFrames": 152,
    "beats": []
   },
@@ -2347,7 +2342,7 @@
    "type": "2D",
    "visual": "Power flows in from a warmer region along new lines.",
    "text": "",
-   "from": 24167,
+   "from": 24185,
    "durationInFrames": 77,
    "beats": []
   },
@@ -2358,7 +2353,7 @@
    "type": "3D",
    "visual": "Control room: readout dips to 59.90.",
    "text": "",
-   "from": 24244,
+   "from": 24263,
    "durationInFrames": 149,
    "beats": [
     {
@@ -2380,7 +2375,7 @@
    "type": "3D",
    "visual": "A neighbor knocks; the door opens; warm light spills out.",
    "text": "",
-   "from": 24393,
+   "from": 24412,
    "durationInFrames": 146,
    "beats": []
   },
@@ -2391,7 +2386,7 @@
    "type": "3D",
    "visual": "Sunrise over the street, every chimney steaming, every window warm.",
    "text": "Clock box: 7:10 AM",
-   "from": 24539,
+   "from": 24558,
    "durationInFrames": 98,
    "beats": []
   },
@@ -2402,7 +2397,7 @@
    "type": "2D kinetic",
    "visual": "A newspaper with an empty front page.",
    "text": "",
-   "from": 24637,
+   "from": 24656,
    "durationInFrames": 91,
    "beats": [
     {
@@ -2419,7 +2414,7 @@
    "type": "3D",
    "visual": "Slow pull back over the whole town in morning light.",
    "text": "",
-   "from": 24728,
+   "from": 24746,
    "durationInFrames": 58,
    "beats": []
   },
@@ -2430,7 +2425,7 @@
    "type": "2D kinetic",
    "visual": "Card.",
    "text": "BORING IS THE GOAL",
-   "from": 24786,
+   "from": 24804,
    "durationInFrames": 156,
    "beats": []
   },
@@ -2441,7 +2436,7 @@
    "type": "End card",
    "visual": "The video's title over a quiet night street with every window lit.",
    "text": "STAY WARM OUT THERE",
-   "from": 24941,
+   "from": 24960,
    "durationInFrames": 939,
    "beats": [
     {

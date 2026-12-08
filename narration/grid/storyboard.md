@@ -1,6 +1,6 @@
 # Storyboard: What If America's Power Grid Failed During the Coldest Night of the Year?
 
-**Running time:** 14:22.7 (862.7 s) · **Shots:** 188 (+ 55 beats inside shots) · **Music-only pauses:** 3 (39.3 s)
+**Running time:** 14:23.3 (863.3 s) · **Shots:** 188 (+ 55 beats inside shots) · **Music-only pauses:** 3 (38.7 s)
 **Average shot length:** 4.5 s (reference video: 3–7 s)
 
 Times are video times (pauses included). Captions run bottom-center throughout; labels and data boxes stay in the top two-thirds.
@@ -12,13 +12,13 @@ Times are video times (pauses included). Captions run bottom-center throughout; 
 1:37 8 p.m.: An ordinary night
 2:39 11 p.m.: Things start to freeze
 3:45 3:04 a.m.: The cascade
-5:17 Hour one: the quiet
-6:04 Day two: everything depends on everything
-6:59 Day three: the black start
+5:18 Hour one: the quiet
+6:05 Day two: everything depends on everything
+7:00 Day three: the black start
 8:01 Why it would happen
 8:47 Making sure it never happens
-12:42 The same night, done right
-13:51 End
+12:43 The same night, done right
+13:52 End
 
 ## The coldest night
 
@@ -110,233 +110,233 @@ Times are video times (pauses included). Captions run bottom-center throughout; 
 | 55 | 3:27.7 | 5.9s | 3D | Street: one block of houses goes dark, then lights back on as the next block goes dark. | 15 MIN OFF · 15 MIN ON | Fifteen minutes off, then on, neighborhood by neighborhood, to keep… |
 | 56 | 3:33.6 | 3.3s | 3D | Snowy compressor station in one of the dark blocks; its lights go out. | GAS COMPRESSOR STATION | But one of those neighborhoods has a gas compressor station in it. |
 | 57 | 3:36.9 | 3.3s | 2D | Pipe from the compressor branching to three power plant icons; flow stops. | → 3 POWER PLANTS | And that compressor pushes gas to three power plants. |
-| 58 | 3:40.3 | 5.0s | 2D | Loop diagram: GAS → POWER arrow, then POWER → GAS arrow; the loop starts spinning. | LESS POWER → LESS GAS | Less power means less gas. |
+| 58 | 3:40.3 | 4.9s | 2D | Loop diagram: GAS → POWER arrow, then POWER → GAS arrow; the loop starts spinning. | LESS POWER → LESS GAS | Less power means less gas. |
 | ↳ | 3:42.4 | +2.1s | beat | Loop spins faster, turns red. | LESS GAS → LESS POWER | Less gas means less power. |
 
 ## 3:04 a.m.: The cascade
 
 | # | Time | Len | Type | What we see | On-screen text | Narration starts |
 |---|---|---|---|---|---|---|
-| 59 | 3:45.2 | 5.4s | 3D | Clock box flips to 3:04; ice storm across transmission towers. | Clock box: 3:04 AM · −24°F | Three-oh-four a.m. |
-| ↳ | 3:46.9 | +1.7s | beat | Close-up: ice thickening on a high-voltage line, sagging. |  | Ice has been building on a major transmission line for hours. |
-| 60 | 3:50.6 | 2.4s | 3D | The line sags into a tree; flash and arc; it goes dead. | LINE TRIPS | It sags into a tree and trips. |
-| 61 | 3:53.0 | 6.5s | 2D | Network diagram: flow arrows reroute onto neighboring lines, which glow hot. |  | The power it was carrying shifts onto the lines next to it. |
-| ↳ | 3:56.1 | +3.1s | beat | Neighboring lines turn red. | OVERLOAD | They overload. |
-| ↳ | 3:57.3 | +4.3s | beat | They snap off one by one. | +2 MIN | Two minutes later, they trip too. |
-| 62 | 3:59.5 | 4.5s | 3D | Control room: the readout drops to 59.50, amber. | 59.50 Hz | The frequency drops to fifty-nine point five. |
-| ↳ | 4:02.4 | +2.9s | beat | 59.30, red; alarm strobe. | 59.30 Hz | Fifty-nine point three. |
-| 63 | 4:04.0 | 3.3s | 2D | Map: automatic load shedding: city blocks go dark in rings. | AUTOMATIC LOAD SHEDDING | Automatic systems start cutting customers to stop the fall. |
-| 64 | 4:07.3 | 2.2s | 3D | Readout hesitates at 59.28. |  | It slows. |
-| ↳ | 4:08.5 | +1.2s | beat | …then ticks down again. | 59.27 | Almost. |
-| 65 | 4:09.5 | 4.4s | 2D | Relay box on a power plant with a countdown timer. |  | Then the relays at the big power plants do exactly what they're des… |
-| 66 | 4:13.9 | 4.1s | 2D | Generator turbine spinning slow, stress cracks glowing; breaker opens. | DISCONNECT | Running too slow can tear a generator apart, so they disconnect. |
-| 67 | 4:18.0 | 6.0s | 2D | Power plant icons drop off the map one after another, frequency line falling with each. |  | Each plant that drops off makes the shortage worse, which drags the… |
-| 68 | 4:24.0 | 3.4s | 2D kinetic | Navy card. | ENGINEERS CALL IT… | Engineers have a cheerful name for this. |
-| ↳ | 4:26.1 | +2.1s | beat | Word slams in. | A CASCADE | A cascade. |
-| 69 | 4:27.4 | 7.1s | 3D | Dominoes standing in the dark, each labeled: TRANSMISSION LINE, GAS COMPRESSOR, POWER PLANT, POWER PLANT, SUBSTATION, CITY. | LIKE DOMINOES | Think of it like dominoes. |
-| ↳ | 4:28.8 | +1.5s | beat | A finger reaches toward the first domino. |  | Knocking over the first one takes almost nothing. |
-| ↳ | 4:31.5 | +4.2s | beat | Tap. It tips. |  | A tap. |
-| ↳ | 4:32.3 | +4.9s | beat | Icon flash: a tree branch. |  | A tree branch. |
-| ↳ | 4:33.2 | +5.8s | beat | Icon flash: a frozen sensor. |  | A frozen sensor. |
-| 70 | 4:34.4 | 4.2s | 3D | Dominoes falling, each a little faster. |  | But each domino that falls pushes on the next one a little harder. |
-| 71 | 4:38.7 | 3.3s | 3D | Camera pulls back: the line keeps going. |  | And the line doesn't just get longer. |
-| ↳ | 4:40.6 | +1.9s | beat | The line splits into branches. |  | It branches. |
-| 72 | 4:41.9 | 5.6s | 3D | One domino knocks three. | 1 → 3 | One falling plant pushes on three others. |
-| ↳ | 4:44.3 | +2.4s | beat | Three knock ten. | 3 → 10 | Those push on ten more. |
-| ↳ | 4:46.1 | +4.2s | beat | Overhead: branching lines of falling dominoes spreading out of frame. |  | That's the cruel part. |
-| 73 | 4:47.6 | 4.0s | 3D | A hand reaches in to catch one domino; the ones behind push it out of the way. | EASY TO START · HARD TO STOP | A cascade is easy to start and almost impossible to stop. |
-| 74 | 4:51.5 | 4.9s | 3D | Dominoes falling too fast to see, motion blur. |  | By the time you can see it coming, it's already moving faster than… |
-| 75 | 4:56.5 | 3.8s | 2D kinetic | Split card. | OPERATORS: SECONDS | Operators have seconds. |
-| ↳ | 4:58.1 | +1.6s | beat | Second half. | MACHINES: MILLISECONDS | The machines have milliseconds. |
-| 76 | 5:00.2 | 3.5s | 3D | Control room: operators on their feet, screens flashing red. |  | There's no time to call a meeting. |
-| 77 | 5:03.7 | 3.7s | 2D | Dominoes become the eastern US map, breaking into islands. | Clock box: 3:16 AM | At three-sixteen, the Eastern grid breaks into pieces. |
-| 78 | 5:07.4 | 6.9s | 2D | Islands go dark one by one. | DARK | Most of them go dark. |
-| 79 | 5:14.3 | 3.3s | 3D | The snowy street, every window black, only wind (3 s, music only). Then the like-and-subscribe reminder card: LIKE, SUBSCRIBE and the bell clicked on the spoken words (separate clip remind.mp3). | ENJOYING THE STORY? | *(music only)* |
+| 59 | 3:45.2 | 5.9s | 3D | Clock box flips to 3:04; ice storm across transmission towers. | Clock box: 3:04 AM · −24°F | Three-oh-four a.m. |
+| ↳ | 3:47.3 | +2.1s | beat | Close-up: ice thickening on a high-voltage line, sagging. |  | Ice has been building on a major transmission line for hours. |
+| 60 | 3:51.0 | 2.6s | 3D | The line sags into a tree; flash and arc; it goes dead. | LINE TRIPS | It sags into a tree and trips. |
+| 61 | 3:53.6 | 6.5s | 2D | Network diagram: flow arrows reroute onto neighboring lines, which glow hot. |  | The power it was carrying shifts onto the lines next to it. |
+| ↳ | 3:56.8 | +3.1s | beat | Neighboring lines turn red. | OVERLOAD | They overload. |
+| ↳ | 3:57.9 | +4.3s | beat | They snap off one by one. | +2 MIN | Two minutes later, they trip too. |
+| 62 | 4:00.2 | 4.5s | 3D | Control room: the readout drops to 59.50, amber. | 59.50 Hz | The frequency drops to fifty-nine point five. |
+| ↳ | 4:03.1 | +2.9s | beat | 59.30, red; alarm strobe. | 59.30 Hz | Fifty-nine point three. |
+| 63 | 4:04.6 | 3.3s | 2D | Map: automatic load shedding: city blocks go dark in rings. | AUTOMATIC LOAD SHEDDING | Automatic systems start cutting customers to stop the fall. |
+| 64 | 4:07.9 | 2.2s | 3D | Readout hesitates at 59.28. |  | It slows. |
+| ↳ | 4:09.1 | +1.2s | beat | …then ticks down again. | 59.27 | Almost. |
+| 65 | 4:10.1 | 4.4s | 2D | Relay box on a power plant with a countdown timer. |  | Then the relays at the big power plants do exactly what they're des… |
+| 66 | 4:14.5 | 4.1s | 2D | Generator turbine spinning slow, stress cracks glowing; breaker opens. | DISCONNECT | Running too slow can tear a generator apart, so they disconnect. |
+| 67 | 4:18.6 | 6.0s | 2D | Power plant icons drop off the map one after another, frequency line falling with each. |  | Each plant that drops off makes the shortage worse, which drags the… |
+| 68 | 4:24.6 | 3.4s | 2D kinetic | Navy card. | ENGINEERS CALL IT… | Engineers have a cheerful name for this. |
+| ↳ | 4:26.8 | +2.1s | beat | Word slams in. | A CASCADE | A cascade. |
+| 69 | 4:28.0 | 7.1s | 3D | Dominoes standing in the dark, each labeled: TRANSMISSION LINE, GAS COMPRESSOR, POWER PLANT, POWER PLANT, SUBSTATION, CITY. | LIKE DOMINOES | Think of it like dominoes. |
+| ↳ | 4:29.5 | +1.5s | beat | A finger reaches toward the first domino. |  | Knocking over the first one takes almost nothing. |
+| ↳ | 4:32.1 | +4.2s | beat | Tap. It tips. |  | A tap. |
+| ↳ | 4:32.9 | +4.9s | beat | Icon flash: a tree branch. |  | A tree branch. |
+| ↳ | 4:33.8 | +5.8s | beat | Icon flash: a frozen sensor. |  | A frozen sensor. |
+| 70 | 4:35.1 | 4.2s | 3D | Dominoes falling, each a little faster. |  | But each domino that falls pushes on the next one a little harder. |
+| 71 | 4:39.3 | 3.3s | 3D | Camera pulls back: the line keeps going. |  | And the line doesn't just get longer. |
+| ↳ | 4:41.2 | +1.9s | beat | The line splits into branches. |  | It branches. |
+| 72 | 4:42.6 | 5.6s | 3D | One domino knocks three. | 1 → 3 | One falling plant pushes on three others. |
+| ↳ | 4:44.9 | +2.4s | beat | Three knock ten. | 3 → 10 | Those push on ten more. |
+| ↳ | 4:46.8 | +4.2s | beat | Overhead: branching lines of falling dominoes spreading out of frame. |  | That's the cruel part. |
+| 73 | 4:48.2 | 4.0s | 3D | A hand reaches in to catch one domino; the ones behind push it out of the way. | EASY TO START · HARD TO STOP | A cascade is easy to start and almost impossible to stop. |
+| 74 | 4:52.1 | 4.9s | 3D | Dominoes falling too fast to see, motion blur. |  | By the time you can see it coming, it's already moving faster than… |
+| 75 | 4:57.1 | 3.8s | 2D kinetic | Split card. | OPERATORS: SECONDS | Operators have seconds. |
+| ↳ | 4:58.7 | +1.6s | beat | Second half. | MACHINES: MILLISECONDS | The machines have milliseconds. |
+| 76 | 5:00.9 | 3.5s | 3D | Control room: operators on their feet, screens flashing red. |  | There's no time to call a meeting. |
+| 77 | 5:04.3 | 3.7s | 2D | Dominoes become the eastern US map, breaking into islands. | Clock box: 3:16 AM | At three-sixteen, the Eastern grid breaks into pieces. |
+| 78 | 5:08.0 | 6.9s | 2D | Islands go dark one by one. | DARK | Most of them go dark. |
+| 79 | 5:14.9 | 3.3s | 3D | The snowy street, every window black, only wind (3 s, music only). Then the like-and-subscribe reminder card: LIKE, SUBSCRIBE and the bell clicked on the spoken words (separate clip remind.mp3). | ENJOYING THE STORY? | *(music only)* |
 
 ## Hour one: the quiet
 
 | # | Time | Len | Type | What we see | On-screen text | Narration starts |
 |---|---|---|---|---|---|---|
-| 80 | 5:17.6 | 1.8s | 3D | Dark living room, moonlight through the window, breath visible. | Clock box: 3:20 AM · −25°F | Here's what you'd notice first. |
-| 81 | 5:19.4 | 3.4s | 3D | Slow push on a silent fridge; its little light off. |  | Silence. |
-| ↳ | 5:20.4 | +1.1s | beat | Furnace vent with no air moving; a ribbon tied to it hangs still. |  | No furnace fan. |
-| ↳ | 5:21.7 | +2.3s | beat | Fridge close-up, silent. |  | No fridge hum. |
-| 82 | 5:22.8 | 5.8s | 2D | Furnace cutaway: igniter, controls, blower fan, each with a plug icon. | GAS FURNACES NEED POWER TOO | Most gas furnaces stop too, by the way. |
-| 83 | 5:28.6 | 4.6s | 2D | House icons with different heat sources; all show the same plug symbol, crossed out. | IF IT NEEDS A PLUG, IT'S OFF | So it doesn't matter much what your house is heated with. |
-| 84 | 5:33.2 | 4.5s | 3D | Phone screen lighting a dark room, one bar. |  | Your phone still works. |
-| ↳ | 5:34.4 | +1.2s | beat | Cell tower in snow; battery icon in a cabinet at the base. | BACKUP: A FEW HOURS | The cell towers have backup batteries. |
-| 85 | 5:37.7 | 3.1s | 3D | A generator at the tower base, fuel gauge falling. |  | Some have generators, and generators need fuel. |
-| 86 | 5:40.9 | 3.8s | 3D | Sunrise over the frozen street; no smoke from chimneys. | Clock box: 7:10 AM | By sunrise, a typical house has lost a good part of its heat. |
-| 87 | 5:44.7 | 2.1s | 2D | Two thermometers: OUTSIDE −20°F, INSIDE falling 62… 58… 54. | INSIDE: −3°F PER HOUR | Outside it's minus twenty. |
-| 88 | 5:46.8 | 9.2s | 3D | A cold bedroom: a figure under a pile of blankets in an armchair, a framed family photo, frost on the window. Gentle, not distressing. |  | Inside, it's dropping a few degrees every hour, and the most danger… |
-| ↳ | 5:50.2 | +3.4s | beat | Slow move toward a cold bedroom door, frost on the window. |  | dangerous place in America is a cold bedroom with an elderly person… |
-| 89 | 5:55.9 | 4.3s | 3D | Slow pull back: the house alone on the street. |  | Or worse, who doesn't have anyone to bother. |
-| ↳ | 5:58.9 | +2.9s | beat | Empty driveway, no footprints in the snow. |  | No family nearby. |
-| 90 | 6:00.3 | 1.7s | 3D | A neighbor's door, closed. |  | No neighbor who knows to knock. |
-| 91 | 6:02.0 | 2.7s | 3D | The dark house, getting smaller as the camera pulls away. |  | Just a dark house, getting colder. |
+| 80 | 5:18.2 | 1.8s | 3D | Dark living room, moonlight through the window, breath visible. | Clock box: 3:20 AM · −25°F | Here's what you'd notice first. |
+| 81 | 5:20.0 | 3.5s | 3D | Slow push on a silent fridge; its little light off. |  | Silence. |
+| ↳ | 5:21.1 | +1.1s | beat | Furnace vent with no air moving; a ribbon tied to it hangs still. |  | No furnace fan. |
+| ↳ | 5:22.3 | +2.3s | beat | Fridge close-up, silent. |  | No fridge hum. |
+| 82 | 5:23.4 | 5.8s | 2D | Furnace cutaway: igniter, controls, blower fan, each with a plug icon. | GAS FURNACES NEED POWER TOO | Most gas furnaces stop too, by the way. |
+| 83 | 5:29.3 | 4.6s | 2D | House icons with different heat sources; all show the same plug symbol, crossed out. | IF IT NEEDS A PLUG, IT'S OFF | So it doesn't matter much what your house is heated with. |
+| 84 | 5:33.8 | 4.5s | 3D | Phone screen lighting a dark room, one bar. |  | Your phone still works. |
+| ↳ | 5:35.0 | +1.2s | beat | Cell tower in snow; battery icon in a cabinet at the base. | BACKUP: A FEW HOURS | The cell towers have backup batteries. |
+| 85 | 5:38.4 | 3.1s | 3D | A generator at the tower base, fuel gauge falling. |  | Some have generators, and generators need fuel. |
+| 86 | 5:41.5 | 3.8s | 3D | Sunrise over the frozen street; no smoke from chimneys. | Clock box: 7:10 AM | By sunrise, a typical house has lost a good part of its heat. |
+| 87 | 5:45.3 | 2.1s | 2D | Two thermometers: OUTSIDE −20°F, INSIDE falling 62… 58… 54. | INSIDE: −3°F PER HOUR | Outside it's minus twenty. |
+| 88 | 5:47.4 | 9.2s | 3D | A cold bedroom: a figure under a pile of blankets in an armchair, a framed family photo, frost on the window. Gentle, not distressing. |  | Inside, it's dropping a few degrees every hour, and the most danger… |
+| ↳ | 5:50.8 | +3.4s | beat | Slow move toward a cold bedroom door, frost on the window. |  | dangerous place in America is a cold bedroom with an elderly person… |
+| 89 | 5:56.6 | 4.3s | 3D | Slow pull back: the house alone on the street. |  | Or worse, who doesn't have anyone to bother. |
+| ↳ | 5:59.5 | +2.9s | beat | Empty driveway, no footprints in the snow. |  | No family nearby. |
+| 90 | 6:00.9 | 1.7s | 3D | A neighbor's door, closed. |  | No neighbor who knows to knock. |
+| 91 | 6:02.6 | 2.7s | 3D | The dark house, getting smaller as the camera pulls away. |  | Just a dark house, getting colder. |
 
 ## Day two: everything depends on everything
 
 | # | Time | Len | Type | What we see | On-screen text | Narration starts |
 |---|---|---|---|---|---|---|
-| 92 | 6:04.7 | 3.5s | 2D | Calendar flips. | DAY 2 | Day two. |
-| ↳ | 6:05.9 | +1.2s | beat | Web of dependencies drawn on the navy grid: power in the middle. |  | This is where the dependencies show up. |
-| 93 | 6:08.2 | 3.5s | 3D | Water treatment plant, pumps silent. |  | Water utilities need electricity to pump and treat water. |
-| 94 | 6:11.8 | 3.5s | 3D | Backup generator running. |  | Many have backup generators. |
-| ↳ | 6:13.4 | +1.7s | beat | Generator sputters. |  | Many don't have enough of them. |
-| 95 | 6:15.2 | 4.6s | 3D | Kitchen faucet: a trickle, then nothing; boil-water notice on a phone. | BOIL-WATER NOTICE | Pressure drops, and boil-water notices go out to people who can't b… |
-| 96 | 6:19.8 | 2.2s | 2D | Pipe cross-section: ice forming. |  | Pipes freeze inside cold houses. |
-| 97 | 6:22.0 | 2.9s | 2D | Ice expands; pipe bursts; water sprays. |  | And when power comes back and they thaw, they burst. |
-| 98 | 6:24.9 | 2.3s | 2D kinetic | Plumber's calendar fully booked. | BOOKED FOR MONTHS | Plumbers will be booked for months. |
-| 99 | 6:27.2 | 3.9s | 3D | Gas station canopy in snow, pumps dark. | FUEL UNDERGROUND · NO POWER TO PUMP | Gas stations have fuel underground and no electricity to pump it. |
-| 100 | 6:31.1 | 5.1s | 3D | Fuel truck on an icy highway, crawling. |  | The fuel trucks that supply hospital generators need diesel, and th… |
-| 101 | 6:36.2 | 3.6s | 3D | Hospital at night, lit windows, generator exhaust. |  | Hospitals are good at this. |
-| 102 | 6:39.8 | 6.2s | 2D | Diesel tank gauge dropping day by day; a truck icon with a question mark. | HOW MUCH FUEL? NEXT TRUCK? | But every day, the question gets a little harder: how much fuel is… |
-| 103 | 6:45.9 | 1.8s | 2D | Dependency web: every node with a backup icon. |  | Every system has a backup. |
-| 104 | 6:47.7 | 4.3s | 2D | Backup links light up and all point back to the dead power node; they go dark together. |  | And almost every backup depends on another system that is also down. |
-| 105 | 6:52.0 | 2.4s | 2D kinetic | Card. | THE REAL LESSON | That's the real lesson of a winter blackout. |
-| 106 | 6:54.4 | 5.1s | 2D | Web shatters at every link at once. | NOT ONE FAILURE · EVERY CONNECTION | It's not one failure. |
+| 92 | 6:05.3 | 3.5s | 2D | Calendar flips. | DAY 2 | Day two. |
+| ↳ | 6:06.6 | +1.2s | beat | Web of dependencies drawn on the navy grid: power in the middle. |  | This is where the dependencies show up. |
+| 93 | 6:08.9 | 3.5s | 3D | Water treatment plant, pumps silent. |  | Water utilities need electricity to pump and treat water. |
+| 94 | 6:12.4 | 3.5s | 3D | Backup generator running. |  | Many have backup generators. |
+| ↳ | 6:14.1 | +1.7s | beat | Generator sputters. |  | Many don't have enough of them. |
+| 95 | 6:15.9 | 4.6s | 3D | Kitchen faucet: a trickle, then nothing; boil-water notice on a phone. | BOIL-WATER NOTICE | Pressure drops, and boil-water notices go out to people who can't b… |
+| 96 | 6:20.4 | 2.2s | 2D | Pipe cross-section: ice forming. |  | Pipes freeze inside cold houses. |
+| 97 | 6:22.6 | 2.9s | 2D | Ice expands; pipe bursts; water sprays. |  | And when power comes back and they thaw, they burst. |
+| 98 | 6:25.6 | 2.3s | 2D kinetic | Plumber's calendar fully booked. | BOOKED FOR MONTHS | Plumbers will be booked for months. |
+| 99 | 6:27.8 | 3.9s | 3D | Gas station canopy in snow, pumps dark. | FUEL UNDERGROUND · NO POWER TO PUMP | Gas stations have fuel underground and no electricity to pump it. |
+| 100 | 6:31.7 | 5.1s | 3D | Fuel truck on an icy highway, crawling. |  | The fuel trucks that supply hospital generators need diesel, and th… |
+| 101 | 6:36.8 | 3.6s | 3D | Hospital at night, lit windows, generator exhaust. |  | Hospitals are good at this. |
+| 102 | 6:40.4 | 6.2s | 2D | Diesel tank gauge dropping day by day; a truck icon with a question mark. | HOW MUCH FUEL? NEXT TRUCK? | But every day, the question gets a little harder: how much fuel is… |
+| 103 | 6:46.5 | 1.8s | 2D | Dependency web: every node with a backup icon. |  | Every system has a backup. |
+| 104 | 6:48.4 | 4.3s | 2D | Backup links light up and all point back to the dead power node; they go dark together. |  | And almost every backup depends on another system that is also down. |
+| 105 | 6:52.6 | 2.4s | 2D kinetic | Card. | THE REAL LESSON | That's the real lesson of a winter blackout. |
+| 106 | 6:55.0 | 5.1s | 2D | Web shatters at every link at once. | NOT ONE FAILURE · EVERY CONNECTION | It's not one failure. |
 
 ## Day three: the black start
 
 | # | Time | Len | Type | What we see | On-screen text | Narration starts |
 |---|---|---|---|---|---|---|
-| 107 | 6:59.5 | 6.9s | 3D | Control room at dawn, coffee cups, tired operators, a big black map. | DAY 3 | Meanwhile, in the control rooms, people are trying to restart the l… |
-| ↳ | 7:05.2 | +5.7s | beat | Map is completely black. |  | From nothing. |
-| 108 | 7:06.4 | 2.2s | 2D | A giant light switch; a hand flips it; nothing happens. |  | You can't just flip the grid back on. |
-| 109 | 7:08.7 | 5.0s | 2D | Power plant cutaway: pumps, fans, controls, each needing a plug. |  | Most power plants need electricity to start: pumps, fans, controls. |
-| 110 | 7:13.6 | 3.3s | 2D | Plant icon with a 'NEEDS POWER TO START' tag. |  | A big plant needs a lot of power just to wake up. |
-| 111 | 7:17.0 | 4.2s | 2D | On the black map, a few special icons glow. | BLACK-START UNITS | So restarting begins with a few special units that can start on the… |
-| 112 | 7:21.2 | 4.0s | 3D | Hydro dam in winter, water rushing through spillways. |  | Hydro dams. |
-| ↳ | 7:22.5 | +1.3s | beat | Small gas turbine with a battery bank. |  | Small gas turbines with their own batteries. |
-| 113 | 7:25.2 | 1.8s | 2D kinetic | Card. | A BLACK START | It's called a black start. |
-| 114 | 7:27.0 | 6.1s | 2D | A small island lights up: plant → line → substation → neighborhood. |  | Each one lights a small island: a power plant, a line, a substation… |
-| 115 | 7:33.1 | 7.1s | 2D | Load added in blocks; frequency wobbles; one island collapses and resets. |  | Operators add customers in careful blocks, because a big jump in de… |
-| 116 | 7:40.1 | 6.2s | 2D | Two islands' frequency dials line up; a switch closes; they merge. | SYNC TO A FRACTION OF A HERTZ | Then they stitch the islands together, matching their frequency to… |
-| 117 | 7:46.4 | 2.3s | 2D | Timeline bar: summer restoration = 1–2 days. | SUMMER: 1–2 DAYS | In the summer, this takes a day or two. |
-| 118 | 7:48.6 | 4.5s | 2D | Winter bar stretches longer; frozen plant and gas icons. | WINTER: LONGER | In a deep freeze, with frozen plants, short of gas, it takes longer. |
-| 119 | 7:53.2 | 4.6s | 2D | Map: city islands light up on day 3. | DAY 3 | Some cities get power back on day three. |
-| ↳ | 7:55.7 | +2.5s | beat | Patches remain dark. | SOME: MORE THAN A WEEK | Some neighborhoods wait more than a week. |
-| 120 | 7:57.8 | 3.5s | 3D | A single street light flickers on over the snowy street. Music only. |  | *(music only)* |
+| 107 | 7:00.1 | 6.9s | 3D | Control room at dawn, coffee cups, tired operators, a big black map. | DAY 3 | Meanwhile, in the control rooms, people are trying to restart the l… |
+| ↳ | 7:05.8 | +5.7s | beat | Map is completely black. |  | From nothing. |
+| 108 | 7:07.1 | 2.2s | 2D | A giant light switch; a hand flips it; nothing happens. |  | You can't just flip the grid back on. |
+| 109 | 7:09.3 | 5.0s | 2D | Power plant cutaway: pumps, fans, controls, each needing a plug. |  | Most power plants need electricity to start: pumps, fans, controls. |
+| 110 | 7:14.3 | 3.4s | 2D | Plant icon with a 'NEEDS POWER TO START' tag. |  | A big plant needs a lot of power just to wake up. |
+| 111 | 7:17.6 | 4.2s | 2D | On the black map, a few special icons glow. | BLACK-START UNITS | So restarting begins with a few special units that can start on the… |
+| 112 | 7:21.8 | 4.0s | 3D | Hydro dam in winter, water rushing through spillways. |  | Hydro dams. |
+| ↳ | 7:23.1 | +1.3s | beat | Small gas turbine with a battery bank. |  | Small gas turbines with their own batteries. |
+| 113 | 7:25.8 | 1.8s | 2D kinetic | Card. | A BLACK START | It's called a black start. |
+| 114 | 7:27.6 | 6.1s | 2D | A small island lights up: plant → line → substation → neighborhood. |  | Each one lights a small island: a power plant, a line, a substation… |
+| 115 | 7:33.7 | 7.1s | 2D | Load added in blocks; frequency wobbles; one island collapses and resets. |  | Operators add customers in careful blocks, because a big jump in de… |
+| 116 | 7:40.8 | 6.2s | 2D | Two islands' frequency dials line up; a switch closes; they merge. | SYNC TO A FRACTION OF A HERTZ | Then they stitch the islands together, matching their frequency to… |
+| 117 | 7:47.0 | 2.3s | 2D | Timeline bar: summer restoration = 1–2 days. | SUMMER: 1–2 DAYS | In the summer, this takes a day or two. |
+| 118 | 7:49.3 | 4.5s | 2D | Winter bar stretches longer; frozen plant and gas icons. | WINTER: LONGER | In a deep freeze, with frozen plants, short of gas, it takes longer. |
+| 119 | 7:53.8 | 4.6s | 2D | Map: city islands light up on day 3. | DAY 3 | Some cities get power back on day three. |
+| ↳ | 7:56.3 | +2.5s | beat | Patches remain dark. | SOME: MORE THAN A WEEK | Some neighborhoods wait more than a week. |
+| 120 | 7:58.4 | 3.5s | 3D | A single street light flickers on over the snowy street. Music only. |  | *(music only)* |
 
 ## Why it would happen
 
 | # | Time | Len | Type | What we see | On-screen text | Narration starts |
 |---|---|---|---|---|---|---|
-| 121 | 8:01.3 | 2.7s | 2D | Case-file card on the navy grid. | WHY? | So why would a night like this ever happen? |
-| 122 | 8:04.1 | 2.2s | 2D | Three slots appear. |  | It comes down to three things. |
-| 123 | 8:06.3 | 2.6s | 2D | Slot 1 fills. | 1 · PLANNING FOR THE AVERAGE DAY | One. |
-| 124 | 8:08.9 | 3.0s | 2D | Close-up: a few dollars of insulation wrapped on a sensing line. | $ | Insulating a sensing line costs almost nothing. |
-| 125 | 8:11.8 | 6.4s | 2D | A plant-wide checklist with cost bars; a red pen strikes 'winterization'. |  | Insulating every line at every plant, for a storm that comes once a… |
-| 126 | 8:18.3 | 1.9s | 3D | Frozen sensing line, ice crystals. |  | Until the night it isn't. |
-| 127 | 8:20.1 | 3.9s | 2D | Slot 2 fills. | 2 · SYSTEMS THAT DEPEND ON EACH OTHER | Two. |
-| 128 | 8:24.0 | 6.2s | 2D | Arrows appear on their words: GAS → POWER, POWER → GAS, POWER → WATER, FUEL → HOSPITALS. |  | Gas needs power. |
-| 129 | 8:30.2 | 4.0s | 2D | A backup generator plugged into the dead grid, red X. |  | A backup that depends on the thing that just failed isn't a backup. |
-| 130 | 8:34.2 | 2.8s | 2D | Slot 3 fills. | 3 · WARNINGS WITH NO OWNER | Three. |
-| 131 | 8:37.0 | 5.7s | 2D | A stack of report covers: 2011, 2014, 2018, 2021, 2022, each landing on the pile. | THIS HAPPENED: REPORT AFTER REPORT | In real life, every big cold-weather scare has ended with a report… |
-| 132 | 8:42.7 | 2.4s | 2D | A report lying on a frozen pipe. |  | Recommendations don't insulate pipes. |
-| 133 | 8:45.1 | 2.0s | 2D | A budget line with no name next to it; a name gets written in. |  | Somebody with a budget has to. |
+| 121 | 8:02.0 | 2.7s | 2D | Case-file card on the navy grid. | WHY? | So why would a night like this ever happen? |
+| 122 | 8:04.7 | 2.2s | 2D | Three slots appear. |  | It comes down to three things. |
+| 123 | 8:06.9 | 2.6s | 2D | Slot 1 fills. | 1 · PLANNING FOR THE AVERAGE DAY | One. |
+| 124 | 8:09.5 | 3.0s | 2D | Close-up: a few dollars of insulation wrapped on a sensing line. | $ | Insulating a sensing line costs almost nothing. |
+| 125 | 8:12.4 | 6.4s | 2D | A plant-wide checklist with cost bars; a red pen strikes 'winterization'. |  | Insulating every line at every plant, for a storm that comes once a… |
+| 126 | 8:18.9 | 1.9s | 3D | Frozen sensing line, ice crystals. |  | Until the night it isn't. |
+| 127 | 8:20.8 | 3.9s | 2D | Slot 2 fills. | 2 · SYSTEMS THAT DEPEND ON EACH OTHER | Two. |
+| 128 | 8:24.6 | 6.2s | 2D | Arrows appear on their words: GAS → POWER, POWER → GAS, POWER → WATER, FUEL → HOSPITALS. |  | Gas needs power. |
+| 129 | 8:30.8 | 4.0s | 2D | A backup generator plugged into the dead grid, red X. |  | A backup that depends on the thing that just failed isn't a backup. |
+| 130 | 8:34.9 | 2.8s | 2D | Slot 3 fills. | 3 · WARNINGS WITH NO OWNER | Three. |
+| 131 | 8:37.6 | 5.7s | 2D | A stack of report covers: 2011, 2014, 2018, 2021, 2022, each landing on the pile. | THIS HAPPENED: REPORT AFTER REPORT | In real life, every big cold-weather scare has ended with a report… |
+| 132 | 8:43.3 | 2.4s | 2D | A report lying on a frozen pipe. |  | Recommendations don't insulate pipes. |
+| 133 | 8:45.8 | 2.0s | 2D | A budget line with no name next to it; a name gets written in. |  | Somebody with a budget has to. |
 
 ## Making sure it never happens
 
 | # | Time | Len | Type | What we see | On-screen text | Narration starts |
 |---|---|---|---|---|---|---|
-| 134 | 8:47.2 | 3.1s | 3D | Snowy street at dawn, warm light starting to come back. |  | So how do we make sure this night stays a story? |
-| 135 | 8:50.3 | 4.8s | 2D | Card on the navy grid: a wrench and a checklist, no question marks. | NONE OF THE FIXES ARE MYSTERIOUS | The good news is that none of the fixes are mysterious. |
-| 136 | 8:55.0 | 3.4s | 2D | A path draws from a power plant to a living room; fix icons pop up along it. | PLANT → FUEL → REGIONS → CONTROL ROOM → HOME | And they run all the way from the power plant to your living room. |
-| 137 | 8:58.4 | 4.8s | 3D | Power plant in snow, crews wrapping pipes. | AT THE PLANTS | It starts at the plants themselves. |
-| 138 | 9:03.2 | 5.5s | 2D | Pipe gets wrapped. |  | Wrap the pipes. |
-| ↳ | 9:04.4 | +1.2s | beat | Heat-tracing cable glows on a sensing line. |  | Heat the sensing lines. |
-| ↳ | 9:05.8 | +2.6s | beat | Wind walls rise around equipment. |  | Put walls around equipment that sits out in the wind. |
-| 139 | 9:08.7 | 5.6s | 2D | Inspector with a clipboard; a fine stamp. | RULES · INSPECTIONS · FINES | And make it a rule, with real inspections and real fines, not a sug… |
-| 140 | 9:14.4 | 5.9s | 2D | Texas outline stamps 'DONE'; US map with a 'STANDARDS TIGHTENING' tag. | THIS HAPPENED: TEXAS | Texas did exactly that after its close call, and national cold-weat… |
-| 141 | 9:20.2 | 8.0s | 3D | Gas compressor station with its lights on, a green 'CRITICAL' tag. | THE FUEL | Then there's the fuel. |
-| 142 | 9:28.2 | 6.9s | 2D | Power plant with an on-site fuel tank and a dual-fuel switch. | SECOND FUEL | And power plants can keep fuel on site, or be able to burn a second… |
-| 143 | 9:35.1 | 7.8s | 2D | US map: cold region blue, warm region orange. | BETWEEN REGIONS | Between regions, the answer is more ways to share. |
-| 144 | 9:42.9 | 5.4s | 2D | New high-voltage lines draw between regions; power flows from warm to cold. |  | More high-voltage lines between regions let a cold grid borrow powe… |
-| 145 | 9:48.3 | 7.7s | 2D | Big battery containers at a substation; bar chart of battery capacity growing over ten years. | GRID BATTERIES | And big batteries, which barely existed on the grid ten years ago,… |
-| 146 | 9:56.0 | 2.4s | 3D | Control room drill: operators with a 'RESTORATION DRILL' sign. | PRACTICE | In the control rooms, it's practice. |
-| 147 | 9:58.4 | 5.4s | 2D | Control room drill: operators rehearse with a black map, practice islands lighting up. | RESTORATION DRILL | Black-start units get tested, and operators rehearse rebuilding the… |
-| 148 | 10:03.8 | 5.2s | 2D | Islands light up in quick succession on the map. | DAYS, NOT WEEKS | so that if the worst ever happens, the dark lasts days, not weeks. |
-| 149 | 10:09.0 | 6.0s | 3D | Camera flies from the transmission line down to a single house. | OUR HOMES | And then there's the part of the grid that's changing fastest. |
-| 150 | 10:15.0 | 6.6s | 2D | Smart thermostat graph: preheat in the afternoon, ease off at 8 p.m. | PREHEAT · EASE OFF | A smart thermostat that preheats your house in the afternoon and ea… |
-| 151 | 10:21.6 | 5.2s | 2D | Millions of thermostats on the map shave the 8 p.m. demand peak. | × MILLIONS | Multiply that by millions of homes, and it takes the edge off the w… |
-| 152 | 10:26.8 | 8.7s | 3D | House cutaway: solar panels on the roof, a battery in the garage. |  | Go one step further, and solar panels on the roof with a battery in… |
-| ↳ | 10:34.3 | +7.5s | beat | Label. | A MICROGRID | A microgrid. |
-| 153 | 10:35.5 | 5.9s | 3D | Street goes dark; this house stays lit; furnace fan, fridge and phone icons glow. |  | When the grid goes down, the house disconnects and keeps the furnac… |
-| 154 | 10:41.4 | 5.4s | 3D | Electric car in the driveway with a cable to the house. | VEHICLE-TO-HOME | Some electric cars can do the same thing, running a house for days… |
-| 155 | 10:46.8 | 9.2s | 2D | Map: thousands of home battery dots pulse together like one power plant. | VIRTUAL POWER PLANT | And when the grid is up, thousands of those home batteries can work… |
-| ↳ | 10:52.9 | +6.1s | beat | Arrows from every battery dot flow into the grid at the evening peak. |  | push power back at the worst hour of the night. |
-| 156 | 10:56.0 | 7.6s | 3D | More and more houses on the street stay lit. |  | The more homes that can stand on their own, the fewer people are le… |
-| 157 | 11:03.6 | 2.5s | 3D | A small wall-mounted battery, not a giant one. |  | It doesn't have to be a giant system, either. |
-| 158 | 11:06.1 | 9.4s | 2D | Battery gauge with four essentials lighting up: furnace fan, fridge, lights, phones. | 1–2 DAYS OF ESSENTIALS | A modest home battery won't run the whole house forever, but it can… |
-| 159 | 11:15.5 | 2.7s | 3D | A family in a lit living room on a dark street, the battery's small status light glowing. | THE STRETCH THAT MATTERS | Which is exactly the stretch that matters. |
-| 160 | 11:18.2 | 3.3s | 2D | Price tag falling. |  | And the price is starting to come down in a clever way. |
-| 161 | 11:21.5 | 7.4s | 2D | Three logos-free icons join hands: POWER COMPANY + BATTERY MAKER + GOVERNMENT PROGRAM; price tag drops to a few hundred dollars. | A FEW HUNDRED DOLLARS | Some power companies now team up with battery makers and government… |
-| 162 | 11:28.9 | 10.4s | 2D | Two-sided deal card. |  | The deal is simple. |
-| ↳ | 11:30.1 | +1.2s | beat | Left: house powered in an outage. Right: arrow from battery to grid on a cold night. | YOUR BACKUP · THEIR HELP | The battery keeps your house going in an outage, and on the toughes… |
-| ↳ | 11:37.8 | +8.9s | beat | Stamp. | EVERYBODY WINS | Everybody wins. |
-| 163 | 11:39.3 | 2.5s | 2D | A small program icon grows larger. |  | Programs like that deserve to grow. |
-| 164 | 11:41.8 | 8.7s | 2D | Subsidy coins flow to three houses: an older couple, a rural farmhouse, an apartment. |  | Subsidies that bring the cost down, especially for older people, ru… |
-| 165 | 11:50.5 | 6.2s | 3D | The street at night: more windows stay lit. |  | And every house that can ride out a blackout on its own is one less… |
-| 166 | 11:56.7 | 3.7s | 2D | Energy mix comparison begins. |  | That's the bigger picture with newer, cleaner technology, too. |
-| 167 | 12:00.3 | 5.8s | 2D | Left: one fuel through one pipe; pipe freezes, all lights go out. | ONE FUEL | A grid that leans on one fuel, delivered through one set of pipelin… |
-| 168 | 12:06.1 | 8.3s | 2D | Right: wind (cold-weather kit), solar, batteries, dual-fuel plant; some fail, lights stay on. | MANY SOURCES | A grid with wind built for the cold, solar, batteries, and power pl… |
-| 169 | 12:14.4 | 4.8s | 2D kinetic | Card. | VARIETY IS RESILIENCE | Variety is resilience. |
-| ↳ | 12:16.6 | +2.1s | beat | Clean sky over the town. |  | And cleaner air is a pretty nice bonus. |
-| 170 | 12:19.2 | 6.0s | 3D | Inside a home: a small kit: blankets, water, a power bank. | FOR THE REST OF US | There's a part for the rest of us, too. |
-| 171 | 12:25.2 | 5.9s | 3D | Someone knocking on an older neighbor's door, snow falling. | CHECK ON NEIGHBORS | And when a big freeze is coming, check on the people near you who l… |
-| 172 | 12:31.1 | 3.8s | 3D | Control room, calm, the 60.00 readout in green. |  | The grid you have today is tougher than the one you had five years… |
-| 173 | 12:35.0 | 7.6s | 3D | Slow push-in on the 60.00 Hz readout. | 60.00 Hz | But the number on the wall still has to stay at sixty. |
-| ↳ | 12:38.2 | +3.3s | beat | Readout ticks; still 60.00. |  | Every second. |
-| ↳ | 12:40.6 | +5.6s | beat | Snowy night outside the control room window. |  | Especially the coldest one. |
+| 134 | 8:47.8 | 3.1s | 3D | Snowy street at dawn, warm light starting to come back. |  | So how do we make sure this night stays a story? |
+| 135 | 8:50.9 | 4.8s | 2D | Card on the navy grid: a wrench and a checklist, no question marks. | NONE OF THE FIXES ARE MYSTERIOUS | The good news is that none of the fixes are mysterious. |
+| 136 | 8:55.7 | 3.4s | 2D | A path draws from a power plant to a living room; fix icons pop up along it. | PLANT → FUEL → REGIONS → CONTROL ROOM → HOME | And they run all the way from the power plant to your living room. |
+| 137 | 8:59.0 | 4.8s | 3D | Power plant in snow, crews wrapping pipes. | AT THE PLANTS | It starts at the plants themselves. |
+| 138 | 9:03.9 | 5.5s | 2D | Pipe gets wrapped. |  | Wrap the pipes. |
+| ↳ | 9:05.0 | +1.2s | beat | Heat-tracing cable glows on a sensing line. |  | Heat the sensing lines. |
+| ↳ | 9:06.5 | +2.6s | beat | Wind walls rise around equipment. |  | Put walls around equipment that sits out in the wind. |
+| 139 | 9:09.4 | 5.6s | 2D | Inspector with a clipboard; a fine stamp. | RULES · INSPECTIONS · FINES | And make it a rule, with real inspections and real fines, not a sug… |
+| 140 | 9:15.0 | 5.9s | 2D | Texas outline stamps 'DONE'; US map with a 'STANDARDS TIGHTENING' tag. | THIS HAPPENED: TEXAS | Texas did exactly that after its close call, and national cold-weat… |
+| 141 | 9:20.9 | 8.0s | 3D | Gas compressor station with its lights on, a green 'CRITICAL' tag. | THE FUEL | Then there's the fuel. |
+| 142 | 9:28.9 | 6.9s | 2D | Power plant with an on-site fuel tank and a dual-fuel switch. | SECOND FUEL | And power plants can keep fuel on site, or be able to burn a second… |
+| 143 | 9:35.8 | 7.7s | 2D | US map: cold region blue, warm region orange. | BETWEEN REGIONS | Between regions, the answer is more ways to share. |
+| 144 | 9:43.5 | 5.4s | 2D | New high-voltage lines draw between regions; power flows from warm to cold. |  | More high-voltage lines between regions let a cold grid borrow powe… |
+| 145 | 9:48.9 | 7.7s | 2D | Big battery containers at a substation; bar chart of battery capacity growing over ten years. | GRID BATTERIES | And big batteries, which barely existed on the grid ten years ago,… |
+| 146 | 9:56.6 | 2.4s | 3D | Control room drill: operators with a 'RESTORATION DRILL' sign. | PRACTICE | In the control rooms, it's practice. |
+| 147 | 9:59.0 | 5.4s | 2D | Control room drill: operators rehearse with a black map, practice islands lighting up. | RESTORATION DRILL | Black-start units get tested, and operators rehearse rebuilding the… |
+| 148 | 10:04.4 | 5.2s | 2D | Islands light up in quick succession on the map. | DAYS, NOT WEEKS | so that if the worst ever happens, the dark lasts days, not weeks. |
+| 149 | 10:09.6 | 6.0s | 3D | Camera flies from the transmission line down to a single house. | OUR HOMES | And then there's the part of the grid that's changing fastest. |
+| 150 | 10:15.6 | 6.6s | 2D | Smart thermostat graph: preheat in the afternoon, ease off at 8 p.m. | PREHEAT · EASE OFF | A smart thermostat that preheats your house in the afternoon and ea… |
+| 151 | 10:22.2 | 5.2s | 2D | Millions of thermostats on the map shave the 8 p.m. demand peak. | × MILLIONS | Multiply that by millions of homes, and it takes the edge off the w… |
+| 152 | 10:27.4 | 8.7s | 3D | House cutaway: solar panels on the roof, a battery in the garage. |  | Go one step further, and solar panels on the roof with a battery in… |
+| ↳ | 10:34.9 | +7.5s | beat | Label. | A MICROGRID | A microgrid. |
+| 153 | 10:36.1 | 5.9s | 3D | Street goes dark; this house stays lit; furnace fan, fridge and phone icons glow. |  | When the grid goes down, the house disconnects and keeps the furnac… |
+| 154 | 10:42.0 | 5.4s | 3D | Electric car in the driveway with a cable to the house. | VEHICLE-TO-HOME | Some electric cars can do the same thing, running a house for days… |
+| 155 | 10:47.4 | 9.2s | 2D | Map: thousands of home battery dots pulse together like one power plant. | VIRTUAL POWER PLANT | And when the grid is up, thousands of those home batteries can work… |
+| ↳ | 10:53.5 | +6.1s | beat | Arrows from every battery dot flow into the grid at the evening peak. |  | push power back at the worst hour of the night. |
+| 156 | 10:56.6 | 7.6s | 3D | More and more houses on the street stay lit. |  | The more homes that can stand on their own, the fewer people are le… |
+| 157 | 11:04.2 | 2.5s | 3D | A small wall-mounted battery, not a giant one. |  | It doesn't have to be a giant system, either. |
+| 158 | 11:06.7 | 9.4s | 2D | Battery gauge with four essentials lighting up: furnace fan, fridge, lights, phones. | 1–2 DAYS OF ESSENTIALS | A modest home battery won't run the whole house forever, but it can… |
+| 159 | 11:16.1 | 2.7s | 3D | A family in a lit living room on a dark street, the battery's small status light glowing. | THE STRETCH THAT MATTERS | Which is exactly the stretch that matters. |
+| 160 | 11:18.8 | 3.3s | 2D | Price tag falling. |  | And the price is starting to come down in a clever way. |
+| 161 | 11:22.1 | 7.4s | 2D | Three logos-free icons join hands: POWER COMPANY + BATTERY MAKER + GOVERNMENT PROGRAM; price tag drops to a few hundred dollars. | A FEW HUNDRED DOLLARS | Some power companies now team up with battery makers and government… |
+| 162 | 11:29.5 | 10.4s | 2D | Two-sided deal card. |  | The deal is simple. |
+| ↳ | 11:30.7 | +1.2s | beat | Left: house powered in an outage. Right: arrow from battery to grid on a cold night. | YOUR BACKUP · THEIR HELP | The battery keeps your house going in an outage, and on the toughes… |
+| ↳ | 11:38.5 | +8.9s | beat | Stamp. | EVERYBODY WINS | Everybody wins. |
+| 163 | 11:39.9 | 2.5s | 2D | A small program icon grows larger. |  | Programs like that deserve to grow. |
+| 164 | 11:42.4 | 8.7s | 2D | Subsidy coins flow to three houses: an older couple, a rural farmhouse, an apartment. |  | Subsidies that bring the cost down, especially for older people, ru… |
+| 165 | 11:51.1 | 6.2s | 3D | The street at night: more windows stay lit. |  | And every house that can ride out a blackout on its own is one less… |
+| 166 | 11:57.3 | 3.7s | 2D | Energy mix comparison begins. |  | That's the bigger picture with newer, cleaner technology, too. |
+| 167 | 12:01.0 | 5.8s | 2D | Left: one fuel through one pipe; pipe freezes, all lights go out. | ONE FUEL | A grid that leans on one fuel, delivered through one set of pipelin… |
+| 168 | 12:06.7 | 8.3s | 2D | Right: wind (cold-weather kit), solar, batteries, dual-fuel plant; some fail, lights stay on. | MANY SOURCES | A grid with wind built for the cold, solar, batteries, and power pl… |
+| 169 | 12:15.0 | 4.8s | 2D kinetic | Card. | VARIETY IS RESILIENCE | Variety is resilience. |
+| ↳ | 12:17.2 | +2.1s | beat | Clean sky over the town. |  | And cleaner air is a pretty nice bonus. |
+| 170 | 12:19.9 | 6.0s | 3D | Inside a home: a small kit: blankets, water, a power bank. | FOR THE REST OF US | There's a part for the rest of us, too. |
+| 171 | 12:25.8 | 5.9s | 3D | Someone knocking on an older neighbor's door, snow falling. | CHECK ON NEIGHBORS | And when a big freeze is coming, check on the people near you who l… |
+| 172 | 12:31.7 | 3.8s | 3D | Control room, calm, the 60.00 readout in green. |  | The grid you have today is tougher than the one you had five years… |
+| 173 | 12:35.6 | 7.6s | 3D | Slow push-in on the 60.00 Hz readout. | 60.00 Hz | But the number on the wall still has to stay at sixty. |
+| ↳ | 12:38.9 | +3.3s | beat | Readout ticks; still 60.00. |  | Every second. |
+| ↳ | 12:41.2 | +5.6s | beat | Snowy night outside the control room window. |  | Especially the coldest one. |
 
 ## The same night, done right
 
 | # | Time | Len | Type | What we see | On-screen text | Narration starts |
 |---|---|---|---|---|---|---|
-| 174 | 12:42.6 | 2.2s | 2D | The clock spins back to 6 p.m.; replay icon. | REPLAY | So let's run that night one more time. |
-| 175 | 12:44.7 | 3.0s | 2D | Same weather map, same arctic air. |  | Same arctic air. |
-| 176 | 12:47.7 | 7.6s | 3D | Ohio bath, warm light (callback). | 8:00 PM · OHIO | At eight o'clock, the family in Ohio is running the bath. |
-| ↳ | 12:50.9 | +3.2s | beat | Georgia living room (callback). |  | The game is on in Georgia. |
-| ↳ | 12:52.6 | +4.9s | beat | Pennsylvania gamer (callback). |  | The teenager in Pennsylvania is still playing. |
-| 177 | 12:55.3 | 2.1s | 2D | Smart thermostat curve: preheated, easing off at 8 p.m. | SMARTER THERMOSTATS | And the thermostats are smarter now. |
-| 178 | 12:57.3 | 6.6s | 3D | Afternoon sun in a living room as the thermostat preheats; cut to 8 p.m. as it eases off a degree. | PREHEATED · EASING OFF | They warmed the houses up in the afternoon, and now they ease off,… |
-| 179 | 13:03.9 | 2.7s | 3D | Power plant in snow, sensing lines with glowing heat tracing. | 11:00 PM | At eleven, the cold hits the power plants. |
-| 180 | 13:06.7 | 8.1s | 3D | Compressor station lights on, CRITICAL tag; plant steam keeps flowing. |  | But the sensing lines are heated, the pipes are wrapped, and the ga… |
-| ↳ | 13:12.9 | +6.3s | beat | Wide: the power plant's steam plumes keep rising into the freezing night. | THE PLANTS KEEP RUNNING | The plants keep running. |
-| 181 | 13:14.8 | 3.8s | 3D | 3 a.m.: the line sags into the tree again; arc. | 3:04 AM | At three in the morning, a power line still sags into a tree. |
-| 182 | 13:18.6 | 1.9s | 3D | Ice on the line, close. |  | Ice doesn't care how well we planned. |
-| 183 | 13:20.5 | 5.1s | 2D | Map: thousands of home battery dots push power into the grid. |  | But this time, thousands of home batteries quietly push power back… |
-| 184 | 13:25.6 | 2.6s | 2D | Power flows in from a warmer region along new lines. |  | Power flows in from a region where it's warmer. |
-| 185 | 13:28.1 | 5.0s | 3D | Control room: readout dips to 59.90. |  | The number on the wall dips. |
-| ↳ | 13:30.1 | +1.9s | beat | Holds at 59.90. | 59.90 Hz | Fifty-nine point nine. |
-| ↳ | 13:31.8 | +3.7s | beat | Climbs back to 60.00; operators exhale. | 60.00 Hz | And it holds. |
-| 186 | 13:33.1 | 4.9s | 3D | A neighbor knocks; the door opens; warm light spills out. |  | And down the street, somebody knocks on the door of the neighbor wh… |
-| 187 | 13:38.0 | 3.3s | 3D | Sunrise over the street, every chimney steaming, every window warm. | Clock box: 7:10 AM | By morning, it was just a very cold night. |
-| 188 | 13:41.2 | 3.0s | 2D kinetic | A newspaper with an empty front page. |  | Nobody writes the headline. |
-| ↳ | 13:42.8 | +1.5s | beat | A video player with nothing to play. |  | Nobody makes the video. |
-| 189 | 13:44.3 | 1.9s | 3D | Slow pull back over the whole town in morning light. |  | And that's the whole goal. |
-| 190 | 13:46.2 | 5.2s | 2D kinetic | Card. | BORING IS THE GOAL | The best thing a power grid can ever be on the coldest night of the… |
+| 174 | 12:43.2 | 2.2s | 2D | The clock spins back to 6 p.m.; replay icon. | REPLAY | So let's run that night one more time. |
+| 175 | 12:45.3 | 3.0s | 2D | Same weather map, same arctic air. |  | Same arctic air. |
+| 176 | 12:48.3 | 7.6s | 3D | Ohio bath, warm light (callback). | 8:00 PM · OHIO | At eight o'clock, the family in Ohio is running the bath. |
+| ↳ | 12:51.5 | +3.2s | beat | Georgia living room (callback). |  | The game is on in Georgia. |
+| ↳ | 12:53.2 | +4.9s | beat | Pennsylvania gamer (callback). |  | The teenager in Pennsylvania is still playing. |
+| 177 | 12:55.9 | 2.1s | 2D | Smart thermostat curve: preheated, easing off at 8 p.m. | SMARTER THERMOSTATS | And the thermostats are smarter now. |
+| 178 | 12:58.0 | 6.6s | 3D | Afternoon sun in a living room as the thermostat preheats; cut to 8 p.m. as it eases off a degree. | PREHEATED · EASING OFF | They warmed the houses up in the afternoon, and now they ease off,… |
+| 179 | 13:04.6 | 2.7s | 3D | Power plant in snow, sensing lines with glowing heat tracing. | 11:00 PM | At eleven, the cold hits the power plants. |
+| 180 | 13:07.3 | 8.1s | 3D | Compressor station lights on, CRITICAL tag; plant steam keeps flowing. |  | But the sensing lines are heated, the pipes are wrapped, and the ga… |
+| ↳ | 13:13.6 | +6.3s | beat | Wide: the power plant's steam plumes keep rising into the freezing night. | THE PLANTS KEEP RUNNING | The plants keep running. |
+| 181 | 13:15.4 | 3.8s | 3D | 3 a.m.: the line sags into the tree again; arc. | 3:04 AM | At three in the morning, a power line still sags into a tree. |
+| 182 | 13:19.2 | 1.9s | 3D | Ice on the line, close. |  | Ice doesn't care how well we planned. |
+| 183 | 13:21.1 | 5.1s | 2D | Map: thousands of home battery dots push power into the grid. |  | But this time, thousands of home batteries quietly push power back… |
+| 184 | 13:26.2 | 2.6s | 2D | Power flows in from a warmer region along new lines. |  | Power flows in from a region where it's warmer. |
+| 185 | 13:28.8 | 5.0s | 3D | Control room: readout dips to 59.90. |  | The number on the wall dips. |
+| ↳ | 13:30.7 | +1.9s | beat | Holds at 59.90. | 59.90 Hz | Fifty-nine point nine. |
+| ↳ | 13:32.5 | +3.7s | beat | Climbs back to 60.00; operators exhale. | 60.00 Hz | And it holds. |
+| 186 | 13:33.7 | 4.9s | 3D | A neighbor knocks; the door opens; warm light spills out. |  | And down the street, somebody knocks on the door of the neighbor wh… |
+| 187 | 13:38.6 | 3.3s | 3D | Sunrise over the street, every chimney steaming, every window warm. | Clock box: 7:10 AM | By morning, it was just a very cold night. |
+| 188 | 13:41.9 | 3.0s | 2D kinetic | A newspaper with an empty front page. |  | Nobody writes the headline. |
+| ↳ | 13:43.4 | +1.5s | beat | A video player with nothing to play. |  | Nobody makes the video. |
+| 189 | 13:44.9 | 1.9s | 3D | Slow pull back over the whole town in morning light. |  | And that's the whole goal. |
+| 190 | 13:46.8 | 5.2s | 2D kinetic | Card. | BORING IS THE GOAL | The best thing a power grid can ever be on the coldest night of the… |
 
 ## End
 
 | # | Time | Len | Type | What we see | On-screen text | Narration starts |
 |---|---|---|---|---|---|---|
-| 191 | 13:51.4 | 31.3s | End card | The video's title over a quiet night street with every window lit. | STAY WARM OUT THERE | Stay warm out there. |
-| ↳ | 13:52.6 | +1.2s | beat | Like-and-subscribe demo clicks LIKE, SUBSCRIBE and the bell on the spoken words; then 20 s of plain end-screen space with music fading. | LIKE · SUBSCRIBE | And if this made you think about the grid a little differently, hit… |
+| 191 | 13:52.0 | 31.3s | End card | The video's title over a quiet night street with every window lit. | STAY WARM OUT THERE | Stay warm out there. |
+| ↳ | 13:53.2 | +1.2s | beat | Like-and-subscribe demo clicks LIKE, SUBSCRIBE and the bell on the spoken words; then 20 s of plain end-screen space with music fading. | LIKE · SUBSCRIBE | And if this made you think about the grid a little differently, hit… |
 
 ## Shots outside 2–10 s
 
 - #32 at 2:06.5: 1.9s
 - #53 at 3:24.0: 1.7s
-- #80 at 5:17.6: 1.8s
-- #90 at 6:00.3: 1.7s
-- #103 at 6:45.9: 1.8s
-- #113 at 7:25.2: 1.8s
-- #126 at 8:18.3: 1.9s
-- #162 at 11:28.9: 10.4s
-- #182 at 13:18.6: 1.9s
-- #189 at 13:44.3: 1.9s
-- #191 at 13:51.4: 31.3s
+- #80 at 5:18.2: 1.8s
+- #90 at 6:00.9: 1.7s
+- #103 at 6:46.5: 1.8s
+- #113 at 7:25.8: 1.8s
+- #126 at 8:18.9: 1.9s
+- #162 at 11:29.5: 10.4s
+- #182 at 13:19.2: 1.9s
+- #189 at 13:44.9: 1.9s
+- #191 at 13:52.0: 31.3s
 
