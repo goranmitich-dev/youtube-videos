@@ -12,12 +12,12 @@ const RedEllipse: React.FC<{ e: Ellipse }> = ({ e }) => (
   </svg>
 );
 
-/* Title 1: SKY GOES DARK on two satellites colliding over the bright Earth; the impact circled. */
-export const OrbitSkyGoesDark: React.FC = () => (
+/* Title 1: ONE HIT. CHAOS. on two satellites colliding over the bright Earth; the impact circled. */
+export const OrbitOneHitChaos: React.FC = () => (
   <AbsoluteFill>
     <Photo src="orbit/thumbs/collision.png" style={{ filter: "brightness(1.04) contrast(1.06) saturate(1.06)" }} />
     <RedEllipse e={[1312, 380, 230, 175, 0]} />
-    <BigText lines={["SKY", "GOES", "DARK"]} underline={[2]} size={140} color="#ffffff" style={{ left: 50, top: 24 }} />
+    <BigText lines={["ONE", "HIT.", "CHAOS."]} underline={[2]} size={175} color="#ffffff" style={{ left: 50, top: 10 }} />
   </AbsoluteFill>
 );
 
@@ -26,22 +26,22 @@ export const OrbitItStartsHere: React.FC = () => (
   <AbsoluteFill>
     <Photo src="orbit/thumbs/missile.png" style={{ filter: "brightness(1.04) contrast(1.06) saturate(1.06)" }} />
     <RedEllipse e={[1150, 405, 300, 120, -55]} />
-    <BigText lines={["IT STARTS", "HERE"]} underline={[1]} size={140} color="#ffffff" style={{ left: 50, top: 24 }} />
+    <BigText lines={["IT", "STARTS", "HERE"]} underline={[2]} size={190} color="#ffffff" style={{ left: 50, top: 10 }} />
   </AbsoluteFill>
 );
 
-/* Title 3: CHAIN REACTION: the debris ring sweeping past the camera, wrecks filling the foreground; the nearest wreck circled. */
+/* Title 3: CHAIN REACTION: the debris ring around the bright Earth; the densest band circled; text fills the empty bottom left. */
 export const OrbitChainReaction: React.FC = () => (
   <AbsoluteFill>
-    <Photo src="orbit/thumbs/debris-ring2.png" style={{ filter: "brightness(1.05) contrast(1.06) saturate(1.06)" }} />
-    <RedEllipse e={[320, 830, 245, 170, -20]} />
-    <BigText lines={["CHAIN", "REACTION"]} underline={[1]} size={130} color="#ffffff" style={{ left: 50, top: 24 }} />
+    <Photo src="orbit/thumbs/debris-ring.png" style={{ filter: "brightness(1.05) contrast(1.06) saturate(1.06)" }} />
+    <RedEllipse e={[1120, 615, 250, 125, -22]} />
+    <BigText lines={["CHAIN", "REACTION"]} underline={[1]} size={155} color="#ffffff" style={{ left: 50, bottom: 40 }} />
   </AbsoluteFill>
 );
 
 export const OrbitThumbnailCompositions: React.FC = () => (
   <>
-    <Composition id="OrbitSkyGoesDark" component={OrbitSkyGoesDark} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="OrbitOneHitChaos" component={OrbitOneHitChaos} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="OrbitItStartsHere" component={OrbitItStartsHere} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="OrbitChainReaction" component={OrbitChainReaction} durationInFrames={1} fps={30} width={1920} height={1080} />
   </>
