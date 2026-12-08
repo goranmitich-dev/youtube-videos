@@ -240,12 +240,12 @@ export const RodDiagram: React.FC<RodDiagramProps> = ({
       {/* title block */}
       {title ? (
         <g opacity={titleOpacity}>
-          <rect x={1400} y={880} width={440} height={110} fill={colors.blueDeep} stroke={L} strokeWidth={3} />
-          <line x1={1400} y1={920} x2={1840} y2={920} stroke={L} strokeWidth={2} />
-          <text x={1416} y={910} fill={L} fontFamily={mono} fontSize={22} opacity={0.7}>
+          <rect x={1400} y={190} width={440} height={110} fill={colors.blueDeep} stroke={L} strokeWidth={3} />
+          <line x1={1400} y1={230} x2={1840} y2={230} stroke={L} strokeWidth={2} />
+          <text x={1416} y={220} fill={L} fontFamily={mono} fontSize={22} opacity={0.7}>
             HANGER ROD DETAIL · NOT TO SCALE
           </text>
-          <text x={1416} y={970} fill={L} fontFamily={mono} fontWeight={600} fontSize={44}>
+          <text x={1416} y={280} fill={L} fontFamily={mono} fontWeight={600} fontSize={44}>
             {title}
           </text>
         </g>
@@ -360,11 +360,11 @@ export const BoxBeam: React.FC<{
 /** Simple faceless figure: head, body, arms up to a grip point (hx, hy). */
 const Person: React.FC<{ x: number; y: number; hx: number; hy: number; color: string; belt?: boolean }> = ({ x, y, hx, hy, color, belt }) => (
   <g>
-    {/* arms to the grip */}
-    <path d={`M${x - 26},${y + 70} Q${x - 40},${(y + hy) / 2} ${hx - 10},${hy}`} stroke={color} strokeWidth={16} fill="none" strokeLinecap="round" />
-    <path d={`M${x + 26},${y + 70} Q${x + 40},${(y + hy) / 2} ${hx + 10},${hy}`} stroke={color} strokeWidth={16} fill="none" strokeLinecap="round" />
-    <circle cx={x} cy={y + 30} r={30} fill={color} />
-    <rect x={x - 38} y={y + 64} width={76} height={130} rx={30} fill={color} />
+    {/* arms from the shoulders up to the grip, outside the head */}
+    <path d={`M${x - 30},${y + 80} C${x - 62},${y + 20} ${hx - 40},${hy + 30} ${hx - 9},${hy}`} stroke={color} strokeWidth={15} fill="none" strokeLinecap="round" />
+    <path d={`M${x + 30},${y + 80} C${x + 62},${y + 20} ${hx + 40},${hy + 30} ${hx + 9},${hy}`} stroke={color} strokeWidth={15} fill="none" strokeLinecap="round" />
+    <rect x={x - 38} y={y + 66} width={76} height={128} rx={30} fill={color} />
+    <circle cx={x} cy={y + 34} r={28} fill={color} stroke="#0b1329" strokeWidth={4} />
     {belt ? <rect x={x - 40} y={y + 150} width={80} height={14} fill={colors.gold} /> : null}
     <rect x={x - 32} y={y + 180} width={24} height={110} rx={12} fill={color} />
     <rect x={x + 8} y={y + 180} width={24} height={110} rx={12} fill={color} />
@@ -395,12 +395,12 @@ export const Rope: React.FC<{
   /** 0..1 the lower person lets go (hands drift off the rope before reaching the belt). */
   letGo?: number;
   x?: number;
-}> = ({ belt = 0, meters = 0, ropeGlow = 0, letGo = 0, x = 860 }) => {
+}> = ({ belt = 0, meters = 0, ropeGlow = 0, letGo = 0, x = 900 }) => {
   const f = useCurrentFrame();
   const sway = Math.sin(f / 35) * 4;
-  const topY = 110;
-  const upperY = 250;
-  const lowerY = 640;
+  const topY = 210;
+  const upperY = 330;
+  const lowerY = 680;
   const b = clamp(belt);
   // lower person's grip: on the rope (x, lowerY - 40) → on the upper person's belt (x, upperY + 157)
   const gripY = lerp(lowerY - 40, upperY + 157 + 290 - 300, b);

@@ -77,3 +77,12 @@ export const Statement: React.FC<{ text: React.ReactNode; color?: string; size?:
     </AbsoluteFill>
   );
 };
+
+/** Label in the empty right half (for the rope shots). */
+export const SideTag: React.FC<{ children: React.ReactNode; from?: number; color?: string; size?: number; top?: number; left?: number }> = ({ children, from = 4, color = colors.white, size = 50, top = 560, left = 1240 }) => (
+  <div style={{ position: "absolute", top, left }}>
+    <Tag from={from} size={size} color={color}>
+      {children}
+    </Tag>
+  </div>
+);
