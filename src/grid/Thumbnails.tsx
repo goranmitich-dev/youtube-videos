@@ -18,6 +18,15 @@ const RED_TAG: React.CSSProperties = { background: "#ff3b2f", color: "#ffffff" }
 export const GridLightsOut: React.FC = () => (
   <AbsoluteFill>
     <Photo src="grid/thumbs/city.png" style={{ filter: "brightness(1.12) contrast(1.06) saturate(1.1)" }} />
+    {/* The blacked-out half, lifted so the dark skyline still reads as a city (moonlit sky behind it). */}
+    <Photo
+      src="grid/thumbs/city.png"
+      style={{
+        filter: "brightness(2.6) contrast(1.15) saturate(0.85)",
+        WebkitMaskImage: "linear-gradient(90deg, transparent 49%, black 53%)",
+        maskImage: "linear-gradient(90deg, transparent 49%, black 53%)",
+      }}
+    />
     <AbsoluteFill style={{ background: "linear-gradient(0deg, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0) 32%)" }} />
     <Vignette strength={0.3} />
     <ParchmentTag text="3:04 A.M." style={{ right: 50, top: 50, fontSize: 64, ...RED_TAG }} />
@@ -29,21 +38,26 @@ export const GridLightsOut: React.FC = () => (
 /* 2. NO POWER: the dark, frozen street under the moon; text in the empty sky */
 export const GridNoPower: React.FC = () => (
   <AbsoluteFill>
-    <Photo src="grid/thumbs/street.png" style={{ filter: "brightness(1.2) contrast(1.05) saturate(1.1)" }} />
-    <Vignette strength={0.3} />
+    <Photo src="grid/thumbs/street.png" style={{ filter: "brightness(1.38) contrast(1.04) saturate(1.12)" }} />
+    {/* The one lit window (house on the right) switched off: same photo, darkened inside the window. */}
+    <Photo src="grid/thumbs/street.png" style={{ filter: "brightness(0.55) saturate(0.4)", clipPath: "inset(668px 148px 340px 1714px)" }} />
+    <div style={{ position: "absolute", left: 1727, top: 680, width: 40, height: 52, background: "linear-gradient(160deg, #3a4866 0%, #1b2335 70%)", opacity: 0.92, filter: "blur(0.6px)" }} />
+    <Vignette strength={0.22} />
     <ParchmentTag text="COLDEST NIGHT" style={{ left: 60, top: 300, fontSize: 56 }} />
     <BigText lines={["NO POWER."]} underline={[0]} size={200} align="left" style={{ left: 120, top: 50, whiteSpace: "nowrap" }} />
   </AbsoluteFill>
 );
 
-/* 3. IT STARTS HERE: the iced line arcing into a tree; red ellipse on the arc */
-export const GridItStarts: React.FC<{ circle?: Ellipse }> = ({ circle = [650, 410, 190, 140, -10] }) => (
+/* 3. IT STARTS HERE: an iced line arcing onto a snowy branch at dusk; glow and red ellipse on the arc */
+export const GridItStarts: React.FC<{ circle?: Ellipse }> = ({ circle = [858, 500, 150, 110, -20] }) => (
   <AbsoluteFill>
-    <Photo src="grid/thumbs/arc.png" style={{ filter: "brightness(1.15) contrast(1.05)" }} />
-    <Vignette strength={0.3} />
+    <Photo src="grid/thumbs/arc2.png" style={{ filter: "brightness(1.08) contrast(1.05) saturate(1.1)" }} />
+    {/* a bigger flash, so the arc reads at phone size */}
+    <AbsoluteFill style={{ background: "radial-gradient(circle at 858px 495px, rgba(235,245,255,0.95) 0px, rgba(150,200,255,0.55) 45px, rgba(120,170,255,0.18) 130px, rgba(120,170,255,0) 230px)", mixBlendMode: "screen" }} />
+    <Vignette strength={0.2} />
     <RedEllipse e={circle} />
-    <ParchmentTag text="3:04 A.M." style={{ right: 60, bottom: 60, fontSize: 64, ...RED_TAG }} />
-    <BigText lines={["IT STARTS", "HERE"]} underline={[1]} size={180} align="center" style={{ right: 20, top: 440, width: 1120, whiteSpace: "nowrap" }} />
+    <BigText lines={["IT STARTS", "HERE"]} underline={[1]} size={170} align="center" style={{ right: 30, top: 70, width: 900, whiteSpace: "nowrap" }} />
+    <ParchmentTag text="3:04 A.M." style={{ right: 230, top: 470, fontSize: 58, background: "#ff3b2f", color: "#ffffff" }} />
   </AbsoluteFill>
 );
 
