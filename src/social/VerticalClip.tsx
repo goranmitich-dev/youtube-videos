@@ -67,7 +67,7 @@ export const CLIPS: ClipDef[] = [
   { id: "ClipHyattNobodyOwned", video: "hyatt", from: 127, to: 146, hook: ["EVERYONE THOUGHT", "SOMEONE ELSE", "DID THE MATH"] },
   { id: "ClipOrbitColdOpen", video: "orbit", from: 1, to: 20, hook: ["WHAT IF SOMEONE", "BROKE ORBIT", "ON PURPOSE?"], fit: [[11, 15]] },
   { id: "ClipOrbitFingernail", video: "orbit", from: 21, to: 35, hook: ["A FINGERNAIL", "HITS LIKE", "A CAR"], fit: [[26, 28], [30, 33]] },
-  { id: "ClipOrbitChainReaction", video: "orbit", from: 95, to: 108, hook: ["ONE HIT BECOMES", "A CHAIN", "REACTION"] },
+  { id: "ClipOrbitChainReaction", video: "orbit", from: 95, to: 108, hook: ["ONE HIT BECOMES", "A CHAIN", "REACTION"], fit: [[103, 106]] },
 ];
 
 /** Video frames a clip covers: [start, end). */
