@@ -58,8 +58,8 @@ export type ClipDef = {
 /** The first round of clips (see narration/social/posts.md for the post copy). */
 export const CLIPS: ClipDef[] = [
   { id: "ClipVasaColdOpen", video: "vasa", from: 1, to: 10, hook: ["64 CANNONS.", "SANK IN", "20 MINUTES."], fit: [[6, 6]] },
-  { id: "ClipVasaFailedTest", video: "vasa", from: 66, to: 79, hook: ["THE TEST FAILED.", "THEY LAUNCHED", "ANYWAY."] },
-  { id: "ClipGimliBadMath", video: "gimli", from: 55, to: 74, hook: ["ONE WRONG NUMBER.", "BOTH ENGINES", "STOPPED."] },
+  { id: "ClipVasaFailedTest", video: "vasa", from: 66, to: 79, hook: ["THE TEST FAILED.", "THEY LAUNCHED", "ANYWAY."], fit: [[69, 72]] },
+  { id: "ClipGimliBadMath", video: "gimli", from: 55, to: 74, hook: ["ONE WRONG NUMBER.", "BOTH ENGINES", "STOPPED."], fit: [[55, 55], [68, 68]] },
   { id: "ClipGimliLanding", video: "gimli", from: 126, to: 141, hook: ["NO FUEL.", "NO ENGINES.", "ONE TRICK LEFT."] },
   { id: "ClipGridColdOpen", video: "grid", from: 1, to: 17, hook: ["WHAT IF HALF", "OF AMERICA", "WENT DARK?"] },
   { id: "ClipGridCascade", video: "grid", from: 88, to: 110, hook: ["HOW A POWER GRID", "COLLAPSES IN", "SECONDS"] },
