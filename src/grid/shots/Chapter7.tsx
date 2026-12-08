@@ -230,11 +230,11 @@ export const Shot95: React.FC = () => {
             <path d="M560,770 Q560,900 700,900 L900,900 Q1040,900 1040,770Z" fill="#b8c0ca" stroke="#0b0f1c" strokeWidth={5} />
             <path d="M760,760 L760,560 Q760,500 820,500 L900,500 L900,540" stroke="#9aa1a8" strokeWidth={34} fill="none" strokeLinecap="round" />
             {flow > 0.05 ? <rect x={892} y={556} width={16 * flow} height={260} fill="#9fd4f0" opacity={0.8} /> : null}
-            {flow <= 0.05 ? <circle cx={900} cy={570 + ((f % 40) / 40) * 200} r={8} fill="#9fd4f0" opacity={(f % 40) < 30 ? 0.8 : 0} /> : null}
+            {flow <= 0.05 ? <circle cx={900} cy={570 + ((f % 40) / 40) * 200} r={8} fill="#9fd4f0" opacity={0.8 * Math.sin(((f % 40) / 40) * Math.PI)} /> : null}
           </Svg>
         </Room>
       </SlowZoom>
-      <div style={{ position: "absolute", right: 170, top: 230, width: 560, padding: 28, background: "#f4efe2", border: `4px solid ${colors.ink}`, borderRadius: 18, boxShadow: "8px 10px 0 rgba(0,0,0,0.4)", opacity: alert, translate: `0px ${lerp(-30, 0, alert)}px`, fontFamily: fonts.mono }}>
+      <div style={{ position: "absolute", left: 130, top: 200, width: 560, padding: 28, background: "#f4efe2", border: `4px solid ${colors.ink}`, borderRadius: 18, boxShadow: "8px 10px 0 rgba(0,0,0,0.4)", opacity: alert, translate: `0px ${lerp(-30, 0, alert)}px`, fontFamily: fonts.mono }}>
         <div style={{ color: colors.redBright, fontWeight: 600, fontSize: 40, letterSpacing: 2 }}>⚠ BOIL-WATER NOTICE</div>
         <div style={{ marginTop: 12, fontSize: 28, color: colors.ink }}>Boil all tap water before drinking.</div>
       </div>
@@ -352,8 +352,8 @@ export const Shot99: React.FC = () => (
             </g>
           ))}
           {/* underground tank */}
-          <rect x={560} y={880} width={800} height={120} rx={60} fill="#3a2a1e" stroke="#c8a640" strokeWidth={4} strokeDasharray="16 10" />
-          <text x={960} y={952} textAnchor="middle" fill="#c8a640" fontFamily="IBM Plex Mono" fontWeight={600} fontSize={34}>
+          <rect x={600} y={782} width={720} height={84} rx={42} fill="#3a2a1e" stroke="#c8a640" strokeWidth={4} strokeDasharray="16 10" />
+          <text x={960} y={836} textAnchor="middle" fill="#c8a640" fontFamily="IBM Plex Mono" fontWeight={600} fontSize={34}>
             FUEL
           </text>
         </Svg>
@@ -419,7 +419,7 @@ export const Shot101: React.FC = () => {
           <rect x={1500} y={680} width={240} height={120} fill={colors.gold} stroke="#0b0f1c" strokeWidth={5} />
           {[0, 1, 2].map((i) => {
             const t = ((f + i * 14) % 42) / 42;
-            return <circle key={i} cx={1700 + t * 60} cy={660 - t * 160} r={18 + t * 30} fill="#5a5e66" opacity={0.55 * (1 - t)} />;
+            return <circle key={i} cx={1700 + t * 60} cy={660 - t * 160} r={18 + t * 30} fill="#5a5e66" opacity={0.55 * Math.sin(t * Math.PI)} />;
           })}
         </Svg>
         <Snow opacity={0.6} />
@@ -438,9 +438,9 @@ export const Shot102: React.FC = () => {
     <GridBackground>
       <SlowZoom durationInFrames={d} to={1.05}>
         <Svg>
-          <rect x={420} y={250} width={420} height={600} rx={30} fill="#16213f" stroke={colors.white} strokeWidth={6} />
-          <rect x={440} y={270 + 560 * (1 - level)} width={380} height={560 * level} rx={16} fill={level < 0.35 ? colors.hzRed : colors.gold} />
-          <text x={630} y={910} textAnchor="middle" fill={colors.white} fontFamily="IBM Plex Mono" fontWeight={600} fontSize={40}>
+          <rect x={420} y={240} width={420} height={520} rx={30} fill="#16213f" stroke={colors.white} strokeWidth={6} />
+          <rect x={440} y={260 + 480 * (1 - level)} width={380} height={480 * level} rx={16} fill={level < 0.35 ? colors.hzRed : colors.gold} />
+          <text x={630} y={815} textAnchor="middle" fill={colors.white} fontFamily="IBM Plex Mono" fontWeight={600} fontSize={40}>
             DIESEL · DAY {day}
           </text>
           <g transform="translate(1080,440)">

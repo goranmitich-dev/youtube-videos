@@ -67,13 +67,13 @@ export const Shot109: React.FC = () => {
   return (
     <GridBackground>
       <SlowZoom durationInFrames={d} to={1.05}>
-        <div style={{ position: "absolute", left: 240, top: 260 }}>
+        <div style={{ position: "absolute", left: 160, top: 40, scale: "1.45", transformOrigin: "0 0" }}>
           <PlantIcon size={560} steam={false} />
         </div>
         {parts.map(([label, cue], i) => {
           const t = at(109, cue) - 4;
           return (
-            <div key={label} style={{ position: "absolute", left: 1000, top: 270 + i * 200, display: "flex", alignItems: "center", gap: 26, opacity: ramp(f, t, t + 8) }}>
+            <div key={label} style={{ position: "absolute", left: 1240, top: 270 + i * 200, display: "flex", alignItems: "center", gap: 26, opacity: ramp(f, t, t + 8) }}>
               <Plug size={110} off={0} />
               <div style={{ fontFamily: fonts.mono, fontWeight: 600, fontSize: 54, color: colors.white, letterSpacing: 4 }}>{label}</div>
             </div>
@@ -90,8 +90,10 @@ export const Shot110: React.FC = () => {
   return (
     <GridBackground>
       <SlowZoom durationInFrames={d} from={1.0} to={1.08}>
-        <Center style={{ flexDirection: "column", gap: 30 }}>
-          <PlantIcon size={460} steam={false} />
+        <Center style={{ flexDirection: "column", gap: 150, paddingBottom: 170 }}>
+          <div style={{ scale: "1.45" }}>
+            <PlantIcon size={460} steam={false} />
+          </div>
           <Tag from={8} size={52} color={colors.hzAmber}>
             NEEDS POWER TO START
           </Tag>
@@ -160,7 +162,7 @@ export const Shot112: React.FC = () => {
                 <rect x={x - 30} y={520} width={60} height={120} fill="#2a3142" />
                 {Array.from({ length: 5 }, (_, k) => {
                   const t = ((f * 2 + k * 20 + i * 7) % 100) / 100;
-                  return <rect key={k} x={x - 26 + (k % 2) * 4} y={640 + t * 260} width={52} height={40} fill="#cfe8f6" opacity={0.8 * (1 - t)} />;
+                  return <rect key={k} x={x - 26 + (k % 2) * 4} y={640 + t * 260} width={52} height={40} fill="#cfe8f6" opacity={0.8 * Math.sin(t * Math.PI)} />;
                 })}
               </g>
             ))}

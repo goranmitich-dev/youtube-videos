@@ -79,7 +79,7 @@ export const Shot81: React.FC = () => {
             {/* ribbon hanging straight down: no air */}
             <path d="M960,580 L950,760 L972,760 L970,580Z" fill={colors.redBright} />
           </Svg>
-          <div style={{ position: "absolute", left: 1200, top: 440 }}>
+          <div style={{ position: "absolute", left: 300, top: 440 }}>
             <Tag from={b1 + 2} size={40}>
               NO FURNACE FAN
             </Tag>
@@ -96,7 +96,7 @@ export const Shot81: React.FC = () => {
           <Fridge x={700} y={160} />
         </Svg>
         {close ? (
-          <div style={{ position: "absolute", left: 1120, top: 330 }}>
+          <div style={{ position: "absolute", left: 1120, top: 560 }}>
             <Tag from={b2 + 2} size={34}>
               NO FRIDGE HUM
             </Tag>
@@ -190,11 +190,11 @@ const CellTower: React.FC<{ battery: number; gen?: boolean; fuel?: number }> = (
   const f = useCurrentFrame();
   return (
     <Svg>
-      <path d="M900,760 L950,160 L970,160 L1020,760" stroke="#c9ced6" strokeWidth={8} fill="none" />
-      {Array.from({ length: 6 }, (_, i) => (
+      <path d="M900,760 L945,280 L975,280 L1020,760" stroke="#c9ced6" strokeWidth={8} fill="none" />
+      {Array.from({ length: 5 }, (_, i) => (
         <path key={i} d={`M${905 + i * 4},${740 - i * 100} L${1015 - i * 4},${640 - i * 100} M${1015 - i * 4},${740 - i * 100} L${905 + i * 4},${640 - i * 100}`} stroke="#c9ced6" strokeWidth={4} />
       ))}
-      {[[-1, 200], [1, 200], [-1, 290], [1, 290]].map(([s, y], i) => (
+      {[[-1, 300], [1, 300], [-1, 390], [1, 390]].map(([s, y], i) => (
         <rect key={i} x={960 + s * 40 - 12} y={y} width={24} height={70} fill="#e9ecef" stroke="#0b0f1c" strokeWidth={3} />
       ))}
       <rect x={1080} y={600} width={260} height={160} fill="#8a8f98" stroke="#0b0f1c" strokeWidth={5} />
@@ -209,7 +209,7 @@ const CellTower: React.FC<{ battery: number; gen?: boolean; fuel?: number }> = (
           <text x={700} y={700} textAnchor="middle" fontFamily="IBM Plex Mono" fontSize={18} fill={colors.white}>
             FUEL
           </text>
-          {fuel > 0.1 ? <circle cx={600 - ((f % 30) / 30) * 50} cy={630 - ((f % 30) / 30) * 60} r={14 + ((f % 30) / 30) * 20} fill="#9aa1a8" opacity={0.5 * (1 - (f % 30) / 30)} /> : null}
+          {fuel > 0.1 ? <circle cx={600 - ((f % 30) / 30) * 50} cy={630 - ((f % 30) / 30) * 60} r={14 + ((f % 30) / 30) * 20} fill="#9aa1a8" opacity={0.5 * Math.sin(((f % 30) / 30) * Math.PI)} /> : null}
         </g>
       ) : null}
     </Svg>

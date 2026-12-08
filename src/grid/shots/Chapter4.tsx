@@ -267,7 +267,7 @@ export const Shot49: React.FC = () => {
           <Svg>
             {[0, 1, 2].map((i) => {
               const t = ((f + i * 30) % 90) / 90;
-              return <ellipse key={i} cx={620 + t * 40} cy={260 - t * 200} rx={160 + t * 120} ry={80 + t * 50} fill="#dfe6ef" opacity={0.5 * (1 - t)} />;
+              return <ellipse key={i} cx={620 + t * 40} cy={260 - t * 200} rx={160 + t * 120} ry={80 + t * 50} fill="#dfe6ef" opacity={0.5 * Math.sin(t * Math.PI)} />;
             })}
             <path d="M420,770 Q500,520 470,300 L770,300 Q740,520 820,770Z" fill="#b9c0ca" stroke="#0b0f1c" strokeWidth={6} />
             <rect x={900} y={560} width={260} height={210} fill="#8794a8" stroke="#0b0f1c" strokeWidth={6} />
