@@ -4,7 +4,7 @@ import { Bathtub, Dishwasher, Dryer, GamingDesk, LaptopTable, LightSwitch, Room,
 import { project } from "../map";
 import { ALL_LIT, ControlRoom, Street, WallClock } from "../scenes";
 import { colors, fonts } from "../theme";
-import { ClockBox, clamp, GridBackground, lerp, SlowZoom, useEnter } from "../ui";
+import { ClockBox, clamp, GridBackground, lerp, SlowZoom } from "../ui";
 import { at, Center, shotLen, Tag, USMap } from "./common";
 
 const ease = Easing.inOut(Easing.cubic);

@@ -181,7 +181,7 @@ export const Shot46: React.FC = () => {
 };
 
 /** Pipe, thin sensing tube and sensor box (shots 47–48). */
-const SensingLine: React.FC<{ ice: number; haywire: number; trip: number }> = ({ ice, haywire, trip }) => {
+export const SensingLine: React.FC<{ ice: number; haywire: number; trip: number }> = ({ ice, haywire, trip }) => {
   const f = useCurrentFrame();
   const r = Math.sin(f * 12.9898) * 43758.5453;
   const noise = r - Math.floor(r);

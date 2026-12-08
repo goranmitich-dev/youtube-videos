@@ -4,7 +4,7 @@ import { Room, Svg } from "../interiors";
 import { Snow } from "../scenes";
 import { colors, fonts } from "../theme";
 import { clamp, GridBackground, lerp, SlowZoom, useEnter } from "../ui";
-import { at, Center, shotLen, Tag } from "./common";
+import { at, Center, shotLen } from "./common";
 import { ramp } from "./Chapter3";
 import { TopTag } from "./Chapter6";
 
@@ -166,7 +166,7 @@ export const Shot93: React.FC = () => (
 );
 
 /** Diesel generator; `run` 0..1 (shake and exhaust). */
-const Generator: React.FC<{ run: number }> = ({ run }) => {
+export const Generator: React.FC<{ run: number }> = ({ run }) => {
   const f = useCurrentFrame();
   const shake = run * Math.sin(f * 2.1) * 3;
   return (
@@ -184,7 +184,7 @@ const Generator: React.FC<{ run: number }> = ({ run }) => {
       </g>
       {[0, 1, 2].map((i) => {
         const t = ((f + i * 12) % 36) / 36;
-        return <circle key={i} cx={1265 + t * 70} cy={290 - t * 160} r={20 + t * 40} fill="#5a5e66" opacity={0.6 * (1 - t) * run} />;
+        return <circle key={i} cx={1265 + t * 70} cy={290 - t * 160} r={20 + t * 40} fill="#5a5e66" opacity={0.6 * Math.sin(t * Math.PI) * run} />;
       })}
       <rect y={780} width={1920} height={300} fill="#3a4252" />
     </Svg>
@@ -243,7 +243,7 @@ export const Shot95: React.FC = () => {
 };
 
 /** Pipe cross-section; `ice` 0..1 fills the bore; `burst` 0..1 splits it. */
-const Pipe: React.FC<{ ice: number; burst: number }> = ({ ice, burst }) => {
+export const Pipe: React.FC<{ ice: number; burst: number }> = ({ ice, burst }) => {
   const f = useCurrentFrame();
   return (
     <Svg>
@@ -266,7 +266,7 @@ const Pipe: React.FC<{ ice: number; burst: number }> = ({ ice, burst }) => {
             const a = -Math.PI / 2 + (i - 5.5) * 0.12;
             const t = ((f * 1.4 + i * 9) % 30) / 30;
             const r = 40 + t * 380 * burst;
-            return <circle key={i} cx={975 + Math.cos(a) * r} cy={440 + Math.sin(a) * r + t * t * 120} r={10 - t * 4} fill="#7fc4e6" opacity={1 - t} />;
+            return <circle key={i} cx={975 + Math.cos(a) * r} cy={440 + Math.sin(a) * r + t * t * 120} r={10 - t * 4} fill="#7fc4e6" opacity={Math.sin(t * Math.PI)} />;
           })}
         </g>
       ) : null}

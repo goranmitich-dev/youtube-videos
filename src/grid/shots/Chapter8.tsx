@@ -4,7 +4,7 @@ import { LightSwitch, Room, Svg } from "../interiors";
 import { project } from "../map";
 import { ControlRoom, FreqReadout, Street } from "../scenes";
 import { colors, fonts } from "../theme";
-import { clamp, GridBackground, lerp, SlowZoom, useEnter } from "../ui";
+import { clamp, GridBackground, lerp, SlowZoom } from "../ui";
 import { at, Center, PlantIcon, PowerLine, shotLen, Tag, USMap } from "./common";
 import { ramp } from "./Chapter3";
 import { Plug, TopTag } from "./Chapter6";
