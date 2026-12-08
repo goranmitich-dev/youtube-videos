@@ -5,7 +5,7 @@ import { project } from "../map";
 import { ControlRoom, Snow, Street } from "../scenes";
 import { colors, fonts } from "../theme";
 import { ClockBox, clamp, GridBackground, HappenedTag, lerp, SlowZoom } from "../ui";
-import { at, BalanceScale, Center, PlantIcon, PowerLine, shotLen, Tag, USMap } from "./common";
+import { at, BalanceScale, Center, PlantIcon, PowerLine, settle, shotLen, Tag, USMap, weights } from "./common";
 import { Frost, ramp } from "./Chapter3";
 
 const TopTag: React.FC<{ children: React.ReactNode; from?: number; color?: string; size?: number }> = ({ children, from = 4, color = colors.white, size = 50 }) => (
@@ -46,11 +46,17 @@ export const Shot43: React.FC = () => {
     );
   }
   const g = f - b;
-  const lost = Math.floor(clamp((g - 20) / 22, 0, 3));
+  // three plants lift off the supply pan, one by one; the beam tips toward demand each time
+  let supply = 7;
+  let tilt = 0;
+  for (let k = 0; k < 3; k++) {
+    supply -= weights(g, 0, 1, 14 + k * 24);
+    tilt -= 4 * settle(g, 18 + k * 24);
+  }
   return (
     <GridBackground>
       <SlowZoom durationInFrames={d - b} to={1.05} origin="50% 60%">
-        <BalanceScale tilt={-lost * 4 - ramp(g, 20, 40) * 2} supply={7 - lost} demand={8} y={540} />
+        <BalanceScale tilt={tilt} supply={supply} demand={8} y={540} />
       </SlowZoom>
       <TopTag from={b + 4} color={colors.hzAmber}>
         SUPPLY STARTS TO FALL

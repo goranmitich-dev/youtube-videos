@@ -476,7 +476,9 @@
    "cue": "S76",
    "type": "3D",
    "visual": "Clock box flips to 3:04; ice storm across transmission towers.",
-   "text": "Clock box: 3:04 AM · −24°F"
+   "text": "Clock box: 3:04 AM · −24°F",
+   "hold_after": "S76",
+   "hold_seconds": 0.6
   },
   {
    "cue": "S77",

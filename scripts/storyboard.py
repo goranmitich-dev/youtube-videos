@@ -48,16 +48,26 @@ def cue_time(cue):
     return words[0]["startMs"] / 1000
 
 
+def gap_point(n):
+    """Where a pause after sentence n is cut into the voiceover: 0.25 s after it ends,
+    or halfway to the next sentence if that starts sooner (so no word is cut)."""
+    end = sentences[n - 1][-1]["endMs"] / 1000
+    if n < len(sentences):
+        nxt = sentences[n][0]["startMs"] / 1000
+        return min(end + 0.25, (end + nxt) / 2)
+    return end + 0.25
+
+
 # Pauses: (voiceover time they're inserted at, seconds)
 pauses = []
 for s in data["shots"]:
     if "pause_after" in s:
         n = int(s["pause_after"][1:])
-        pauses.append((sentences[n - 1][-1]["endMs"] / 1000 + 0.25, s["seconds"]))
+        pauses.append((gap_point(n), s["seconds"]))
     # A held shot: a music-only gap after sentence `hold_after`, inside this shot (no new shot).
     if "hold_after" in s:
         n = int(s["hold_after"][1:])
-        pauses.append((sentences[n - 1][-1]["endMs"] / 1000 + 0.25, s["hold_seconds"]))
+        pauses.append((gap_point(n), s["hold_seconds"]))
 pauses.sort()
 
 
@@ -73,7 +83,7 @@ for s in data["shots"]:
         continue
     if "pause_after" in s:
         n = int(s["pause_after"][1:])
-        at = sentences[n - 1][-1]["endMs"] / 1000 + 0.25
+        at = gap_point(n)
         start = to_video(at) - s["seconds"]
         kind = "pause"
     else:

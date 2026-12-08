@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
+import { AbsoluteFill, interpolate, spring, useCurrentFrame } from "remotion";
 import { cueFrame, shotByNumber } from "../data";
 import { LIGHTS, NEIGHBOR_PATHS, project, TEXAS_PATH, US_PATH, WEST_PATH } from "../map";
 import { colors, fonts } from "../theme";
@@ -237,11 +237,14 @@ export const BalanceScale: React.FC<{ tilt: number; supply: number; demand: numb
       <line x1={px} y1={py} x2={px - 120} y2={py + 150} stroke={colors.white} strokeWidth={3} />
       <line x1={px} y1={py} x2={px + 120} y2={py + 150} stroke={colors.white} strokeWidth={3} />
       <path d={`M${px - 150},${py + 150} L${px + 150},${py + 150} Q${px},${py + 210} ${px - 150},${py + 150}Z`} fill="#2a3656" stroke={colors.white} strokeWidth={4} />
-      {Array.from({ length: Math.floor(count) }, (_, i) => {
+      {Array.from({ length: Math.ceil(count) }, (_, i) => {
         const col = i % 4;
         const row = Math.floor(i / 4);
+        // the last weight may be partial: it drops in from above (or lifts out) and fades
+        const p = Math.min(1, count - i);
+        const drop = (1 - p) * (1 - p) * 90;
         return (
-          <g key={i} transform={`translate(${px - 112 + col * 58}, ${py + 98 - row * 52})`}>
+          <g key={i} transform={`translate(${px - 112 + col * 58}, ${py + 98 - row * 52 - drop})`} opacity={Math.min(1, p * 1.6)}>
             {kind === "plant" ? (
               <g>
                 <rect x={0} y={14} width={48} height={36} fill={color} stroke="#1a1a1a" strokeWidth={3} />
@@ -275,3 +278,14 @@ export const BalanceScale: React.FC<{ tilt: number; supply: number; demand: numb
 export const Center: React.FC<{ children: React.ReactNode; style?: React.CSSProperties }> = ({ children, style }) => (
   <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", ...style }}>{children}</AbsoluteFill>
 );
+
+/**
+ * Smooth 0→1 step for the balance scale: a gently damped spring (small overshoot,
+ * no jerk) starting at frame `at`.
+ */
+export const settle = (f: number, at: number, frames = 40) =>
+  f <= at ? 0 : spring({ frame: f - at, fps: 30, config: { damping: 16, stiffness: 70, mass: 1.2 }, durationInFrames: frames });
+
+/** Weight count that eases from `a` to `b` starting at frame `at` (for drop-ins and lift-outs). */
+export const weights = (f: number, a: number, b: number, at: number, frames = 16) =>
+  a + (b - a) * interpolate(f, [at, at + frames], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });

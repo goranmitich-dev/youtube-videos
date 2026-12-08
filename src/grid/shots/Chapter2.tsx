@@ -4,7 +4,7 @@ import { project } from "../map";
 import { ALL_LIT, Car, ControlRoom, FreqReadout, Kitchen, Street } from "../scenes";
 import { colors, fonts } from "../theme";
 import { ClockBox, clamp, GridBackground, lerp, SlowZoom, useEnter } from "../ui";
-import { at, BalanceScale, BatteryIcon, HouseIcon, PlantIcon, PowerLine, shotLen, Tag, USMap } from "./common";
+import { at, BalanceScale, BatteryIcon, HouseIcon, PlantIcon, PowerLine, settle, shotLen, Tag, USMap, weights } from "./common";
 
 const ease = Easing.inOut(Easing.cubic);
 const ramp = (f: number, a: number, b: number, from = 0, to = 1, easing = ease) =>
@@ -134,12 +134,17 @@ export const Shot16: React.FC = () => {
   const d = shotLen(16);
   const b1 = 157;
   const b2 = 187;
-  // weights are added alternately; the beam wobbles a little and settles each time
-  const steps = Math.floor(clamp((f - 20) / 24, 0, 9));
-  const supply = 2 + Math.ceil(steps / 2);
-  const demand = 2 + Math.floor(steps / 2);
-  const since = (f - 20) % 24;
-  const wobble = f > 20 && steps < 9 ? (steps % 2 ? 1 : -1) * 4 * Math.exp(-since / 8) * Math.cos(since / 3) : 0;
+  // pairs of weights: one plant drops in (the beam dips a little), then one house (it levels again)
+  const pairs = 4;
+  const T = (k: number) => 20 + k * 32;
+  let supply = 2;
+  let demand = 2;
+  let tilt = 0;
+  for (let k = 0; k < pairs; k++) {
+    supply += weights(f, 0, 1, T(k));
+    demand += weights(f, 0, 1, T(k) + 14);
+    tilt += 3 * settle(f, T(k) + 6) - 3 * settle(f, T(k) + 20);
+  }
   const head = useEnter(4);
   const rough = useEnter(b1);
   const strike = ramp(f, b1 + 10, b1 + 20);
@@ -147,7 +152,7 @@ export const Shot16: React.FC = () => {
   return (
     <GridBackground>
       <SlowZoom durationInFrames={d} to={1.05} origin="50% 60%">
-        <BalanceScale tilt={wobble} supply={supply} demand={demand} y={540} />
+        <BalanceScale tilt={tilt} supply={supply} demand={demand} y={540} />
       </SlowZoom>
       <div style={{ position: "absolute", top: 100, width: "100%", display: "flex", justifyContent: "center", opacity: head }}>
         <Tag size={56}>SUPPLY = DEMAND</Tag>
@@ -228,15 +233,18 @@ export const Shot19: React.FC = () => {
   const f = useCurrentFrame();
   const d = shotLen(19);
   const b = 116;
-  const up = ramp(f, 14, 50);
-  const down = ramp(f, b, b + 36);
+  const up = settle(f, 14, 50);
+  const down = settle(f, b, 50);
   const tilt = up * 9 - down * 18;
-  const hz = f < b ? lerp(60, 60.02, up) : lerp(60.02, 59.97, down);
+  // at the beat, two plants lift out and three houses drop in, one after another
+  const supply = 6 - weights(f, 0, 1, b - 6) - weights(f, 0, 1, b + 2);
+  const demand = 4 + weights(f, 0, 1, b - 2) + weights(f, 0, 1, b + 6) + weights(f, 0, 1, b + 14);
+  const hz = lerp(60, 60.02, up) - 0.05 * down;
   const shown = Math.round(hz * 100) / 100;
   return (
     <GridBackground>
       <SlowZoom durationInFrames={d} to={1.05} origin="50% 60%">
-        <BalanceScale tilt={tilt} supply={f < b ? 6 : 4} demand={f < b ? 4 : 7} y={560} />
+        <BalanceScale tilt={tilt} supply={supply} demand={demand} y={560} />
       </SlowZoom>
       <div style={{ position: "absolute", top: 90, width: "100%", display: "flex", justifyContent: "center" }}>
         <FreqReadout hz={shown} size={120} label={false} />
