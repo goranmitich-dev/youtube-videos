@@ -2,6 +2,12 @@
 // Each clip plays a stretch of a finished video (its own picture, voice, sound
 // and music), letterboxed under a hook title, with large word-by-word captions
 // below and a short end card pointing to the full video.
+//
+// SOUND: a clip that starts partway into a video renders WITHOUT its
+// voiceover (the voice segments start before the clip's first frame and are
+// dropped). Always replace each clip's sound with the finished video's:
+//   scripts/clip-audio-from-master.sh out/social/raw/<Clip>.mp4 out/<video>-full.mp4 <start> <end> out/social/<Clip>.mp4
+// where <start> <end> are clipRange(clip) in video frames.
 import type { Caption } from "@remotion/captions";
 import React, { useMemo } from "react";
 import { AbsoluteFill, Audio, Composition, Easing, interpolate, Sequence, staticFile, useCurrentFrame } from "remotion";
