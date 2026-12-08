@@ -65,7 +65,7 @@ export const CLIPS: ClipDef[] = [
   { id: "ClipGridCascade", video: "grid", from: 88, to: 110, hook: ["HOW A POWER GRID", "COLLAPSES IN", "SECONDS"], fit: [[94, 96], [105, 106]] },
   { id: "ClipHyattOneChange", video: "hyatt", from: 50, to: 63, hook: ["ONE SMALL CHANGE", "DOUBLED", "THE LOAD"], fit: [[50, 61]] },
   { id: "ClipHyattNobodyOwned", video: "hyatt", from: 127, to: 146, hook: ["EVERYONE THOUGHT", "SOMEONE ELSE", "DID THE MATH"] },
-  { id: "ClipOrbitColdOpen", video: "orbit", from: 1, to: 20, hook: ["WHAT IF SOMEONE", "BROKE ORBIT", "ON PURPOSE?"] },
+  { id: "ClipOrbitColdOpen", video: "orbit", from: 1, to: 20, hook: ["WHAT IF SOMEONE", "BROKE ORBIT", "ON PURPOSE?"], fit: [[11, 15]] },
   { id: "ClipOrbitFingernail", video: "orbit", from: 21, to: 35, hook: ["A FINGERNAIL", "HITS LIKE", "A CAR"] },
   { id: "ClipOrbitChainReaction", video: "orbit", from: 95, to: 108, hook: ["ONE HIT BECOMES", "A CHAIN", "REACTION"] },
 ];
