@@ -250,12 +250,12 @@ export const Shot115: React.FC = () => {
   const d = shotLen(115);
   const crash = at(115, "S159:crash");
   // blocks of load added every 26 frames; after the crash, back to zero, then restart
-  const blocks = f < crash ? Math.min(5, Math.floor((f - 6) / 26) + 1) : Math.max(0, Math.floor((f - crash - 40) / 26) + 1);
+  const blocks = f < crash + 8 ? Math.min(5, Math.floor((f - 6) / 26) + 1) : Math.max(0, Math.floor((f - crash - 40) / 26) + 1);
   const since = f < crash ? (f - 6) % 26 : (f - crash - 40) % 26;
   const wob = since >= 0 && blocks > 0 ? -0.35 * Math.exp(-since / 10) * Math.cos(since / 3) : 0;
   const crashed = f >= crash + 8 && f < crash + 40;
   const fadeOut = f >= crash && f < crash + 8 ? ramp(f, crash, crash + 8) : 0;
-  const hz = f >= crash && f < crash + 40 ? lerp(59.6, 57.5, ramp(f, crash, crash + 10)) : 60 + wob;
+  const hz = f >= crash && f < crash + 40 ? lerp(59.95, 57.5, ramp(f, crash, crash + 12)) : 60 + wob;
   return (
     <GridBackground>
       <SlowZoom durationInFrames={d} to={1.05}>
