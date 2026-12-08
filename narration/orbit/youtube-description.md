@@ -92,3 +92,13 @@ News tie-in:
 11. A Million New Satellites, and Someone Blows One Up. What Happens?
 
 Picks: 1 (cleanest), 8 (most viral), 5 (stakes; pair with a SCENARIO tag on the thumbnail). A/B set: 1, 8, 9.
+
+## Chosen titles (owner)
+1. What If Someone Destroyed Our Satellites on Purpose?
+2. What If an Enemy Blew Up Our Satellites? A Chain Reaction Scenario
+3. A Million New Satellites, and Someone Blows One Up. What Happens?
+
+## Thumbnail text options (3 words; awaiting the owner's pick)
+- Title 1 (background A, first domino): BROKEN ON PURPOSE · ONE HIT. CHAOS. · THE FIRST DOMINO · SKY GOES DARK
+- Title 2 (background C, intercept): NO WAY BACK · IT STARTS HERE · ONE SHOT FIRED · TARGET: OUR SKY
+- Title 3 (background B, debris ring): SPACE IS CLOSED · TRAPPED FOR DECADES · SKY: OUT OF ORDER · 50 YEARS OF JUNK
