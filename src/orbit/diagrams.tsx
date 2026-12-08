@@ -283,3 +283,78 @@ export const landPoints = (w: number, h: number, n: number, seed = 3) => {
   }
   return out;
 };
+
+/** City skyline at dusk or night with lit windows; `lit` 0..1. */
+export const Skyline: React.FC<{ night?: number; lit?: number; children?: React.ReactNode }> = ({ night = 0, lit = 1, children }) => {
+  const b = React.useMemo(() => {
+    const g = rng(31);
+    const out: { x: number; w: number; h: number }[] = [];
+    let x = -20;
+    while (x < 1940) {
+      const w = 70 + g() * 120;
+      out.push({ x, w, h: 160 + g() * 420 });
+      x += w + 6;
+    }
+    return out;
+  }, []);
+  const sky = night > 0.5 ? "linear-gradient(180deg, #050914 0%, #0f1a36 70%, #1d2a4f 100%)" : "linear-gradient(180deg, #1a2550 0%, #6a4a7a 55%, #e08a5a 85%, #f2b36d 100%)";
+  return (
+    <AbsoluteFill style={{ background: sky }}>
+      <svg width={1920} height={1080} style={{ position: "absolute", inset: 0 }}>
+        {b.map((q, i) => (
+          <g key={i}>
+            <rect x={q.x} y={880 - q.h} width={q.w} height={q.h + 10} fill={night > 0.5 ? "#0b1226" : "#1c2238"} />
+            {Array.from({ length: Math.floor(q.h / 34) }, (_, r) =>
+              Array.from({ length: Math.floor(q.w / 26) }, (_, c) => ((r * 7 + c * 13 + i * 5) % 5 < 3 ? <rect key={`${r}-${c}`} x={q.x + 8 + c * 26} y={880 - q.h + 14 + r * 34} width={12} height={16} fill={colors.window} opacity={lit * 0.9} /> : null)),
+            )}
+          </g>
+        ))}
+        <rect x={0} y={880} width={1920} height={200} fill="#0a0d16" />
+        <line x1={0} y1={980} x2={1920} y2={980} stroke="#f2c230" strokeWidth={6} strokeDasharray="60 50" opacity={0.6} />
+      </svg>
+      {children}
+    </AbsoluteFill>
+  );
+};
+
+/** Altitude-vs-time chart: how long debris stays. low/high: 0..1 drawing progress of the two lines. */
+export const DecayChart: React.FC<{ low: number; high: number; highLen?: number }> = ({ low, high, highLen = 1 }) => {
+  const X0 = 300;
+  const X1 = 1680;
+  const Y = (mi: number) => 860 - (mi / 600) * 640;
+  const X = (yr: number) => X0 + (yr / 100) * (X1 - X0);
+  const lowPath: string[] = [];
+  for (let i = 0; i <= 60; i++) {
+    const yr = (i / 60) * 6;
+    const mi = 340 - 240 * Math.pow(yr / 6, 2.2);
+    if (i / 60 <= low) lowPath.push(`${X(yr)},${Y(mi)}`);
+  }
+  const highPath: string[] = [];
+  for (let i = 0; i <= 100; i++) {
+    const yr = (i / 100) * 100 * highLen;
+    const mi = 500 - 70 * (yr / 100);
+    if (i / 100 <= high) highPath.push(`${X(yr)},${Y(mi)}`);
+  }
+  return (
+    <svg width={1920} height={1080} style={{ position: "absolute", inset: 0 }}>
+      <rect x={X0} y={Y(100)} width={X1 - X0} height={Y(0) - Y(100)} fill="#e2452f" opacity={0.18} />
+      <text x={X1 - 10} y={Y(100) + 40} textAnchor="end" fill={colors.hot} fontFamily={fonts.mono} fontWeight={600} fontSize={28}>
+        THICKER AIR: DEBRIS BURNS UP
+      </text>
+      <line x1={X0} y1={Y(0)} x2={X1} y2={Y(0)} stroke={colors.white} strokeWidth={4} />
+      <line x1={X0} y1={Y(0)} x2={X0} y2={Y(600)} stroke={colors.white} strokeWidth={4} />
+      {[0, 25, 50, 75, 100].map((yr) => (
+        <text key={yr} x={X(yr)} y={Y(0) + 44} textAnchor="middle" fill={colors.white} fontFamily={fonts.mono} fontSize={28}>
+          {yr === 0 ? "0" : `${yr} YR`}
+        </text>
+      ))}
+      {[100, 340, 500].map((mi) => (
+        <text key={mi} x={X0 - 16} y={Y(mi) + 10} textAnchor="end" fill={colors.white} fontFamily={fonts.mono} fontSize={28}>
+          {mi} MI
+        </text>
+      ))}
+      <polyline points={lowPath.join(" ")} fill="none" stroke={colors.shellLow} strokeWidth={8} strokeLinecap="round" />
+      <polyline points={highPath.join(" ")} fill="none" stroke={colors.shellHigh} strokeWidth={8} strokeLinecap="round" />
+    </svg>
+  );
+};
