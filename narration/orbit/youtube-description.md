@@ -104,6 +104,6 @@ Picks: 1 (cleanest), 8 (most viral), 5 (stakes; pair with a SCENARIO tag on the 
 - Title 3 (background B, debris ring): SPACE IS CLOSED · TRAPPED FOR DECADES · SKY: OUT OF ORDER · 50 YEARS OF JUNK
 
 ## Final thumbnails (render with `npx remotion still <id> out/thumbnails/<id>.png --scale=0.6667`)
-- `OrbitOneHitChaos`: ONE HIT. CHAOS. on two satellites colliding (title 1)
+- `OrbitFirstDomino`: THE FIRST DOMINO on two satellites colliding (title 1)
 - `OrbitItStartsHere`: IT STARTS HERE on a missile climbing at a satellite (title 2)
 - `OrbitChainReaction`: CHAIN REACTION on the debris ring around Earth, text in the bottom left (title 3)

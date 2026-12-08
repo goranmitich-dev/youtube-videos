@@ -12,12 +12,12 @@ const RedEllipse: React.FC<{ e: Ellipse }> = ({ e }) => (
   </svg>
 );
 
-/* Title 1: ONE HIT. CHAOS. on two satellites colliding over the bright Earth; the impact circled. */
-export const OrbitOneHitChaos: React.FC = () => (
+/* Title 1: THE FIRST DOMINO on two satellites colliding over the bright Earth; the impact circled. */
+export const OrbitFirstDomino: React.FC = () => (
   <AbsoluteFill>
     <Photo src="orbit/thumbs/collision.png" style={{ filter: "brightness(1.04) contrast(1.06) saturate(1.06)" }} />
     <RedEllipse e={[1312, 380, 230, 175, 0]} />
-    <BigText lines={["ONE", "HIT.", "CHAOS."]} underline={[2]} size={175} color="#ffffff" style={{ left: 50, top: 10 }} />
+    <BigText lines={["THE", "FIRST", "DOMINO"]} underline={[2]} size={158} color="#ffffff" style={{ left: 50, top: 10 }} />
   </AbsoluteFill>
 );
 
@@ -41,7 +41,7 @@ export const OrbitChainReaction: React.FC = () => (
 
 export const OrbitThumbnailCompositions: React.FC = () => (
   <>
-    <Composition id="OrbitOneHitChaos" component={OrbitOneHitChaos} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="OrbitFirstDomino" component={OrbitFirstDomino} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="OrbitItStartsHere" component={OrbitItStartsHere} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="OrbitChainReaction" component={OrbitChainReaction} durationInFrames={1} fps={30} width={1920} height={1080} />
   </>
