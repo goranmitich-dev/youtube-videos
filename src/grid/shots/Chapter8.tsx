@@ -12,12 +12,10 @@ import { StatementCard } from "./Chapter7";
 
 /** 107: day 3: the control room at dawn; the big map is completely black. */
 export const Shot107: React.FC = () => {
-  const f = useCurrentFrame();
   const d = shotLen(107);
-  const b = 171;
   return (
     <AbsoluteFill>
-      <SlowZoom durationInFrames={d} from={1.0} to={f < b ? 1.12 : 1.3} origin="50% 38%">
+      <SlowZoom durationInFrames={d} from={1.0} to={1.3} origin="50% 38%">
         <ControlRoom hz={0} reserves={0} alarm={0.3} operatorLook={0.3}>
           <Svg>
             {/* coffee cups */}
@@ -255,8 +253,9 @@ export const Shot115: React.FC = () => {
   const blocks = f < crash ? Math.min(5, Math.floor((f - 6) / 26) + 1) : Math.max(0, Math.floor((f - crash - 40) / 26) + 1);
   const since = f < crash ? (f - 6) % 26 : (f - crash - 40) % 26;
   const wob = since >= 0 && blocks > 0 ? -0.35 * Math.exp(-since / 10) * Math.cos(since / 3) : 0;
-  const crashed = f >= crash && f < crash + 40;
-  const hz = crashed ? lerp(59.6, 57.5, ramp(f, crash, crash + 10)) : 60 + wob;
+  const crashed = f >= crash + 8 && f < crash + 40;
+  const fadeOut = f >= crash && f < crash + 8 ? ramp(f, crash, crash + 8) : 0;
+  const hz = f >= crash && f < crash + 40 ? lerp(59.6, 57.5, ramp(f, crash, crash + 10)) : 60 + wob;
   return (
     <GridBackground>
       <SlowZoom durationInFrames={d} to={1.05}>
@@ -266,15 +265,17 @@ export const Shot115: React.FC = () => {
         <Center style={{ flexDirection: "row", gap: 30, paddingTop: 160 }}>
           {Array.from({ length: 5 }, (_, i) => {
             const on = !crashed && i < blocks;
+            const lit = on ? 1 - fadeOut : 0;
             return (
-              <div key={i} style={{ width: 190, height: 190, background: on ? colors.window : "#141a2c", border: "4px solid #0b0f1c", opacity: on ? 1 : 0.7 }}>
-                <div style={{ margin: 26, height: 138, background: on ? "#ffd590" : "#0b0f1c", opacity: 0.6 }} />
+              <div key={i} style={{ width: 190, height: 190, background: "#141a2c", border: "4px solid #0b0f1c", position: "relative" }}>
+                <div style={{ position: "absolute", inset: 0, background: colors.window, opacity: lit }} />
+                <div style={{ position: "relative", margin: 26, height: 138, background: lit > 0 ? "#ffd590" : "#0b0f1c", opacity: 0.6 * Math.max(lit, 0.7) }} />
               </div>
             );
           })}
         </Center>
       </SlowZoom>
-      {crashed ? (
+      {f >= crash && f < crash + 40 ? (
         <TopTag from={crash} color={colors.hzRed}>
           BACK TO ZERO
         </TopTag>
