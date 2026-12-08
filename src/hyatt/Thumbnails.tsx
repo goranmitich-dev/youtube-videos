@@ -23,7 +23,7 @@ export const HyattOneChange: React.FC = () => (
   </AbsoluteFill>
 );
 
-/* 2. A DEADLY SHORTCUT: designed connection (one rod) next to the built one (two rods) */
+/* 2. DEADLY SHORTCUT: designed connection (one rod) next to the built one (two rods) */
 export const HyattDeadlyShortcut: React.FC = () => (
   <AbsoluteFill>
     <Photo src="hyatt/thumbs/blueprint.png" style={{ filter: "brightness(1.06) saturate(1.1)" }} />
@@ -31,7 +31,7 @@ export const HyattDeadlyShortcut: React.FC = () => (
     <RedEllipse e={[1385, 350, 190, 290, 0]} />
     <ParchmentTag text="DESIGNED" style={{ left: 150, top: 560, fontSize: 54 }} />
     <ParchmentTag text="BUILT" style={{ left: 1560, top: 560, fontSize: 54, background: "#ff3b2f", color: "#fff" }} />
-    <BigText lines={["A DEADLY SHORTCUT"]} underline={[0]} size={170} align="center" color="#ffffff" style={{ left: 0, right: 0, bottom: 60 }} />
+    <BigText lines={["DEADLY SHORTCUT"]} underline={[0]} size={175} align="center" color="#ffffff" style={{ left: 0, right: 0, bottom: 60 }} />
   </AbsoluteFill>
 );
 

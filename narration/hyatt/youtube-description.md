@@ -67,7 +67,7 @@ Titles:
 
 Thumbnails (render with `npx remotion still <id> out/thumbnails/<id>.png --scale=0.6667`):
 - `HyattFatalFlaw`: FATAL FLAW, photoreal atrium at the first failure, break circled (suggested with title 1)
-- `HyattDeadlyShortcut`: A DEADLY SHORTCUT, blueprint of the designed vs. built connection
+- `HyattDeadlyShortcut`: DEADLY SHORTCUT, blueprint of the designed vs. built connection
 - `HyattDesignChangeUp`: DEADLY DESIGN CHANGE, looking up at the stacked walkways
 
 Pairings for titles 2 and 3: still to be decided.
