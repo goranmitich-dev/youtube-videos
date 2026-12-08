@@ -92,7 +92,6 @@ export const sfxCues = (): Cue[] => {
   // Today and the end
   add("City day", "wind", sh(115).from, beat(115, 0) + 10 - sh(115).from, 0.35, { fadeIn: 10, fadeOut: 15 });
   add("Memorial at dusk", "dawn", sh(116).from, sh(116).durationInFrames, 0.3, { fadeIn: 20, fadeOut: 20 });
-  add("Projector", "projector", sh(117).from, span(117, 118), 0.4, { fadeIn: 8, fadeOut: 20, loop: true });
   for (const cue of ["S165:like", "S165:subscribe", "S166:help"]) add(`End click: ${cue}`, "click", cueFrame(cue), S, 0.6);
   add("Memorial (end)", "wind", sh(119).from, sh(119).durationInFrames + 200, 0.25, { fadeIn: 30, fadeOut: 60, loop: true });
   return c;

@@ -241,6 +241,15 @@ const Shot83: React.FC = () => {
   );
 };
 
+/** The NBS photo of a pulled-through connection, over a dark overlay (shots 84 → 85). */
+const NutPhoto: React.FC<{ opacity: number }> = ({ opacity }) =>
+  opacity <= 0 ? null : (
+    <>
+      <AbsoluteFill style={{ background: "rgba(8,16,32,0.75)", opacity }} />
+      <PhotoPrint src="hyatt/photos/nbs-fig-5-7.jpg" x={960} y={560} w={760} h={600} opacity={opacity} credit="NBS investigation, Fig. 5.7 · NIST · public domain" />
+    </>
+  );
+
 /** 84: the doubled load; flanges bend and tear; the nut pulls through. */
 const Shot84: React.FC = () => {
   const f = useCurrentFrame();
@@ -252,8 +261,7 @@ const Shot84: React.FC = () => {
       <SlowZoom durationInFrames={d} from={1.1} to={1.18} origin="50% 60%">
         <BoxBeam load={ramp(f, 4, 20)} labels={0} tear={interpolate(f, [b - 6, p, p + 30], [0, 0.55, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })} />
       </SlowZoom>
-      <AbsoluteFill style={{ background: "rgba(8,16,32,0.75)", opacity: ramp(f, p + 34, p + 50) }} />
-      <PhotoPrint src="hyatt/photos/nbs-fig-5-7.jpg" x={960} y={560} w={760} h={600} opacity={ramp(f, p + 36, p + 52)} credit="NBS investigation, Fig. 5.7 · NIST · public domain" />
+      <NutPhoto opacity={ramp(f, p + 26, p + 38)} />
       <TopTag from={p + 6} color={colors.overload}>
         THE NUT PULLED THROUGH
       </TopTag>
@@ -270,6 +278,8 @@ const Shot85: React.FC = () => {
       <SlowZoom durationInFrames={d} from={0.86} to={0.94} origin="50% 55%">
         <ReportCover y={600} flip={ramp(f, at(85, "S109:uncomfortable") - 20, at(85, "S109:uncomfortable") + 6)} />
       </SlowZoom>
+      {/* the photo from 84 stays up across the cut (about 3 s in all), then clears for the report */}
+      <NutPhoto opacity={ramp(f, 52, 62, 1, 0)} />
     </AbsoluteFill>
   );
 };

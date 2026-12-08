@@ -168,7 +168,7 @@ const Shot9: React.FC = () => {
   const d = shotLen(9);
   const open = beatAt(9, 0);
   const care = beatAt(9, 1);
-  const flip = ramp(f, open, open + 16, 0, 1, Easing.inOut(Easing.cubic));
+  const flip = ramp(f, open, open + 24, 0, 1, Easing.inOut(Easing.cubic));
   return (
     <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 45%, #3a2c22 0%, #1a130e 75%)" }}>
       <SlowZoom durationInFrames={d} from={1.0} to={1.08} origin="50% 45%">
@@ -191,8 +191,9 @@ const Shot9: React.FC = () => {
             border: "3px solid #0e1526",
             boxShadow: "8px 12px 0 rgba(0,0,0,0.35)",
             transformOrigin: "0% 50%",
-            transform: `perspective(2200px) rotateY(${-flip * 105}deg)`,
-            opacity: flip > 0.98 ? 0 : 1,
+            transform: flip > 0 ? `perspective(2200px) rotateY(${-flip * 105}deg)` : undefined,
+            opacity: flip > 0.85 ? 0 : 1,
+            backfaceVisibility: "hidden",
             display: "flex",
             flexDirection: "column",
             justifyContent: "center",
