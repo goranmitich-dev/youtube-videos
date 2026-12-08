@@ -4,7 +4,7 @@
 // below and a short end card pointing to the full video.
 import type { Caption } from "@remotion/captions";
 import React, { useMemo } from "react";
-import { AbsoluteFill, Audio, Composition, interpolate, Sequence, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Audio, Composition, Easing, interpolate, Sequence, staticFile, useCurrentFrame } from "remotion";
 import { fonts } from "../vasa/theme";
 import { VasaVideo } from "../vasa/VasaVideo";
 import { GimliVideo } from "../gimli/GimliVideo";
@@ -52,11 +52,12 @@ export type ClipDef = {
   to: number; // last sentence
   hook: string[]; // hook title lines; the last line gets the red underline
   focusX?: number; // horizontal crop position, 0 = left edge, 0.5 = center, 1 = right edge
+  fit?: [number, number][]; // sentence ranges where the picture zooms out to show the full width (wide on-screen text)
 };
 
 /** The first round of clips (see narration/social/posts.md for the post copy). */
 export const CLIPS: ClipDef[] = [
-  { id: "ClipVasaColdOpen", video: "vasa", from: 1, to: 10, hook: ["64 CANNONS.", "SANK IN", "20 MINUTES."] },
+  { id: "ClipVasaColdOpen", video: "vasa", from: 1, to: 10, hook: ["64 CANNONS.", "SANK IN", "20 MINUTES."], fit: [[6, 6]] },
   { id: "ClipVasaFailedTest", video: "vasa", from: 66, to: 79, hook: ["THE TEST FAILED.", "THEY LAUNCHED", "ANYWAY."] },
   { id: "ClipGimliBadMath", video: "gimli", from: 55, to: 74, hook: ["ONE WRONG NUMBER.", "BOTH ENGINES", "STOPPED."] },
   { id: "ClipGimliLanding", video: "gimli", from: 126, to: 141, hook: ["NO FUEL.", "NO ENGINES.", "ONE TRICK LEFT."] },
@@ -208,7 +209,6 @@ const Hook: React.FC<{ lines: string[] }> = ({ lines }) => {
 const VIDEO_TOP = 560;
 const VIDEO_H = 800; // the 16:9 picture scaled to 800 tall and cropped to the full width
 const VIDEO_SCALE = VIDEO_H / 1080;
-const VIDEO_W = 1920 * VIDEO_SCALE; // 1422: shows the middle 76% of the frame
 
 const ScenarioBadge: React.FC = () => (
   <div
@@ -261,14 +261,27 @@ export const VerticalClip: React.FC<{ clip: string }> = ({ clip }) => {
   const len = end - start;
   const pages = useMemo(() => buildPages(v.data.sentences.slice(c.from - 1, c.to)), [v, c]);
   const { Component } = v;
+  const frame = useCurrentFrame();
+  const vf = start + frame;
+  const fitT = Math.max(
+    0,
+    ...(c.fit ?? []).map(([a, b]) => {
+      const fa = v.data.cueFrame(`S${a}`) - 6;
+      const fb = v.data.sentenceEndFrame(b) + 6;
+      return interpolate(vf, [fa - 12, fa, fb, fb + 12], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.inOut(Easing.cubic) });
+    }),
+  );
+  const scale = VIDEO_SCALE + (W / 1920 - VIDEO_SCALE) * fitT;
+  const tx = -(1920 * scale - W) * (c.focusX ?? 0.5);
+  const ty = (VIDEO_H - 1080 * scale) / 2;
   return (
     <AbsoluteFill style={{ background: "#060a17" }}>
       <Background />
       <Sequence name="Clip" durationInFrames={len} layout="none">
         <Brand top={200} />
         <Hook lines={c.hook} />
-        <div style={{ position: "absolute", top: VIDEO_TOP, left: 0, width: W, height: VIDEO_H, overflow: "hidden", background: "#000" }}>
-          <div style={{ position: "relative", width: 1920, height: 1080, transform: `translateX(${-(VIDEO_W - W) * (c.focusX ?? 0.5)}px) scale(${VIDEO_SCALE})`, transformOrigin: "0 0" }}>
+        <div style={{ position: "absolute", top: VIDEO_TOP, left: 0, width: W, height: VIDEO_H, overflow: "hidden" }}>
+          <div style={{ position: "relative", width: 1920, height: 1080, transform: `translate(${tx}px, ${ty}px) scale(${scale})`, transformOrigin: "0 0" }}>
             <Sequence from={-start} width={1920} height={1080} layout="none">
               <Component endFrame={v.data.timeline.durationInFrames} noCaptions />
             </Sequence>
