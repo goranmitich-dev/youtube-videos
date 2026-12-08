@@ -7,6 +7,7 @@ import { GimliThumbnailCompositions } from "./gimli/Thumbnails";
 import { GridCompositions } from "./grid/GridVideo";
 import { GridThumbnailCompositions } from "./grid/Thumbnails";
 import { HyattCompositions } from "./hyatt/HyattVideo";
+import { HyattThumbnailCompositions } from "./hyatt/Thumbnails";
 import { AtriumPreviews, DiagramPreviews } from "./hyatt/three/Preview";
 
 export const RemotionRoot: React.FC = () => {
@@ -21,6 +22,7 @@ export const RemotionRoot: React.FC = () => {
       <GridCompositions />
       <GridThumbnailCompositions />
       <HyattCompositions />
+      <HyattThumbnailCompositions />
       <AtriumPreviews />
       <DiagramPreviews />
     </>

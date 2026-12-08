@@ -13,3 +13,4 @@ Given 2026-12-08, after the storyboard was sent:
 | --- | --- |
 | SFX: 9 new effects (construction, tea dance, metal pops, distant boom, night street with sirens, dawn, projector, steel tearing, weld), 16.7 each | 150 |
 | SFX reused from the grid video (stamp, click, phone, pages, folder, typewriter, coins, chime, wind, footsteps, tone) | 0 |
+| Thumbnail backgrounds: 3 images (atrium, rod and nut, blueprint), gpt-image-2.5-sunburst, 190 each | 571 |
