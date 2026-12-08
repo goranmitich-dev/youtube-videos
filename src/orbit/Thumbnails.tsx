@@ -17,7 +17,8 @@ export const OrbitFirstDomino: React.FC = () => (
   <AbsoluteFill>
     <Photo src="orbit/thumbs/collision.png" style={{ filter: "brightness(1.04) contrast(1.06) saturate(1.06)" }} />
     <RedEllipse e={[1312, 380, 230, 175, 0]} />
-    <BigText lines={["THE", "FIRST", "DOMINO"]} underline={[2]} size={158} color="#ffffff" style={{ left: 50, top: 10 }} />
+    <AbsoluteFill style={{ background: "linear-gradient(0deg, rgba(0,0,0,0.45) 0%, rgba(0,0,0,0) 30%)" }} />
+    <BigText lines={["THE FIRST DOMINO"]} underline={[0]} size={190} align="center" color="#ffffff" style={{ left: 0, right: 0, bottom: 44 }} />
   </AbsoluteFill>
 );
 
