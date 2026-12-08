@@ -64,7 +64,7 @@ const musicVolume = (f: number, end: number) => {
   return (base + lift) * fadeOut;
 };
 
-export const HyattVideo: React.FC<{ endFrame: number }> = ({ endFrame }) => (
+export const HyattVideo: React.FC<{ endFrame: number; noCaptions?: boolean }> = ({ endFrame, noCaptions }) => (
   <AbsoluteFill style={{ background: "#000" }}>
     {timeline.shots
       .filter((s) => s.from < endFrame)
@@ -79,9 +79,11 @@ export const HyattVideo: React.FC<{ endFrame: number }> = ({ endFrame }) => (
         );
       })}
     <Finish />
-    <Sequence name="Captions" layout="none">
-      <HyattCaptions />
-    </Sequence>
+    {noCaptions ? null : (
+      <Sequence name="Captions" layout="none">
+        <HyattCaptions />
+      </Sequence>
+    )}
     {voiceoverSegments
       .filter((s) => s.from < endFrame)
       .map((s, i) => (

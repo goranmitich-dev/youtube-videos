@@ -92,7 +92,7 @@ const Scenario: React.FC = () => {
   return <ScenarioTag opacity={o} />;
 };
 
-export const GridVideo: React.FC<{ endFrame: number }> = ({ endFrame }) => {
+export const GridVideo: React.FC<{ endFrame: number; noCaptions?: boolean }> = ({ endFrame, noCaptions }) => {
   return (
     <AbsoluteFill style={{ background: "#000" }}>
       {timeline.shots
@@ -109,9 +109,11 @@ export const GridVideo: React.FC<{ endFrame: number }> = ({ endFrame }) => {
         })}
       <Finish />
       <Scenario />
-      <Sequence name="Captions" layout="none">
-        <GridCaptions />
-      </Sequence>
+      {noCaptions ? null : (
+        <Sequence name="Captions" layout="none">
+          <GridCaptions />
+        </Sequence>
+      )}
       {voiceoverSegments
         .filter((s) => s.from < endFrame)
         .map((s, i) => (

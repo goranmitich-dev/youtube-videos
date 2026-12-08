@@ -66,7 +66,7 @@ const chapterFrom = (t: string) => timeline.shots.find((s) => s.chapter === t)!.
 const SCEN_A = chapterFrom("Hour zero: the attack");
 const SCEN_B = chapterFrom("The orbit syndrome");
 
-export const OrbitVideo: React.FC<{ endFrame: number }> = ({ endFrame }) => (
+export const OrbitVideo: React.FC<{ endFrame: number; noCaptions?: boolean }> = ({ endFrame, noCaptions }) => (
   <AbsoluteFill style={{ background: "#000" }}>
     {timeline.shots
       .filter((s) => s.from < endFrame)
@@ -84,9 +84,11 @@ export const OrbitVideo: React.FC<{ endFrame: number }> = ({ endFrame }) => (
       <ScenarioTag />
     </Sequence>
     <Finish />
-    <Sequence name="Captions" layout="none">
-      <OrbitCaptions />
-    </Sequence>
+    {noCaptions ? null : (
+      <Sequence name="Captions" layout="none">
+        <OrbitCaptions />
+      </Sequence>
+    )}
     {voiceoverSegments
       .filter((s) => s.from < endFrame)
       .map((s, i) => (

@@ -183,7 +183,7 @@ const musicVolume = (f: number, end: number) => {
   return base * fadeOut;
 };
 
-export const GimliVideo: React.FC<{ endFrame: number }> = ({ endFrame }) => {
+export const GimliVideo: React.FC<{ endFrame: number; noCaptions?: boolean }> = ({ endFrame, noCaptions }) => {
   return (
     <AbsoluteFill style={{ background: "#000" }}>
       {timeline.shots
@@ -201,9 +201,11 @@ export const GimliVideo: React.FC<{ endFrame: number }> = ({ endFrame }) => {
           );
         })}
       <Finish />
-      <Sequence name="Captions" layout="none">
-        <GimliCaptions />
-      </Sequence>
+      {noCaptions ? null : (
+        <Sequence name="Captions" layout="none">
+          <GimliCaptions />
+        </Sequence>
+      )}
       {voiceoverSegments
         .filter((s) => s.from < endFrame)
         .map((s, i) => (
