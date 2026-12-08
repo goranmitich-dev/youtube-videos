@@ -92,7 +92,7 @@ const Scenario: React.FC = () => {
   return <ScenarioTag opacity={o} />;
 };
 
-export const GridVideo: React.FC<{ endFrame: number; noCaptions?: boolean }> = ({ endFrame, noCaptions }) => {
+export const GridVideo: React.FC<{ endFrame: number; noCaptions?: boolean; noScenarioTag?: boolean }> = ({ endFrame, noCaptions, noScenarioTag }) => {
   return (
     <AbsoluteFill style={{ background: "#000" }}>
       {timeline.shots
@@ -108,7 +108,7 @@ export const GridVideo: React.FC<{ endFrame: number; noCaptions?: boolean }> = (
           );
         })}
       <Finish />
-      <Scenario />
+      {noScenarioTag ? null : <Scenario />}
       {noCaptions ? null : (
         <Sequence name="Captions" layout="none">
           <GridCaptions />

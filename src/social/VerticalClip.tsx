@@ -32,7 +32,7 @@ type VideoKey = "vasa" | "gimli" | "grid" | "hyatt" | "orbit";
 const VIDEOS: Record<
   VideoKey,
   {
-    Component: React.FC<{ endFrame: number; noCaptions?: boolean }>;
+    Component: React.FC<{ endFrame: number; noCaptions?: boolean; noScenarioTag?: boolean }>;
     data: typeof vasa;
     remindAt?: number; // video frame where a like-and-subscribe line starts
     scenario: boolean;
@@ -61,7 +61,7 @@ export const CLIPS: ClipDef[] = [
   { id: "ClipVasaFailedTest", video: "vasa", from: 66, to: 79, hook: ["THE TEST FAILED.", "THEY LAUNCHED", "ANYWAY."], fit: [[69, 72]] },
   { id: "ClipGimliBadMath", video: "gimli", from: 55, to: 74, hook: ["ONE WRONG NUMBER.", "BOTH ENGINES", "STOPPED."], fit: [[55, 55], [68, 68]] },
   { id: "ClipGimliLanding", video: "gimli", from: 126, to: 141, hook: ["NO FUEL.", "NO ENGINES.", "ONE TRICK LEFT."] },
-  { id: "ClipGridColdOpen", video: "grid", from: 1, to: 17, hook: ["WHAT IF HALF", "OF AMERICA", "WENT DARK?"] },
+  { id: "ClipGridColdOpen", video: "grid", from: 1, to: 17, hook: ["WHAT IF HALF", "OF AMERICA", "WENT DARK?"], fit: [[1, 2], [9, 12]] },
   { id: "ClipGridCascade", video: "grid", from: 88, to: 110, hook: ["HOW A POWER GRID", "COLLAPSES IN", "SECONDS"] },
   { id: "ClipHyattOneChange", video: "hyatt", from: 50, to: 63, hook: ["ONE SMALL CHANGE", "DOUBLED", "THE LOAD"] },
   { id: "ClipHyattNobodyOwned", video: "hyatt", from: 127, to: 146, hook: ["EVERYONE THOUGHT", "SOMEONE ELSE", "DID THE MATH"] },
@@ -283,7 +283,7 @@ export const VerticalClip: React.FC<{ clip: string }> = ({ clip }) => {
         <div style={{ position: "absolute", top: VIDEO_TOP, left: 0, width: W, height: VIDEO_H, overflow: "hidden" }}>
           <div style={{ position: "relative", width: 1920, height: 1080, transform: `translate(${tx}px, ${ty}px) scale(${scale})`, transformOrigin: "0 0" }}>
             <Sequence from={-start} width={1920} height={1080} layout="none">
-              <Component endFrame={v.data.timeline.durationInFrames} noCaptions />
+              <Component endFrame={v.data.timeline.durationInFrames} noCaptions noScenarioTag />
             </Sequence>
           </div>
         </div>
