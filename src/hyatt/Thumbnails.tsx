@@ -45,10 +45,21 @@ export const HyattWhyItFell: React.FC = () => (
   </AbsoluteFill>
 );
 
+/* 4. FATAL FLAW: photoreal atrium, the upper walkway just letting go at one hanger; break circled */
+export const HyattFatalFlaw: React.FC = () => (
+  <AbsoluteFill>
+    <Photo src="hyatt/thumbs/atrium-side-first-failure.png" style={{ filter: "brightness(1.03) contrast(1.08) saturate(1.08)" }} />
+    <AbsoluteFill style={{ background: "linear-gradient(0deg, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0) 30%)" }} />
+    <RedEllipse e={[952, 440, 150, 200, 0]} />
+    <BigText lines={["FATAL FLAW"]} underline={[0]} size={220} align="center" color="#ffffff" style={{ left: 0, right: 0, bottom: 50 }} />
+  </AbsoluteFill>
+);
+
 export const HyattThumbnailCompositions: React.FC = () => (
   <>
     <Composition id="HyattOneChange" component={HyattOneChange} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="HyattSameThing" component={HyattSameThing} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="HyattFatalFlaw" component={HyattFatalFlaw} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="HyattWhyItFell" component={HyattWhyItFell} durationInFrames={1} fps={30} width={1920} height={1080} />
   </>
 );

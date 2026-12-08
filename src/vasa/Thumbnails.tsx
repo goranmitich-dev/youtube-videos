@@ -25,7 +25,9 @@ export const BigText: React.FC<{
   align?: "left" | "center" | "right";
   /** Horizontal stretch of the lettering (1 = natural), to make a line span a given width. */
   stretch?: number;
-}> = ({ lines, red = [], underline = [], size, style, align = "left", stretch = 1 }) => (
+  /** Letter color (default: the theme's warm white). */
+  color?: string;
+}> = ({ lines, red = [], underline = [], size, style, align = "left", stretch = 1, color = colors.white }) => (
   <div
     style={{
       position: "absolute",
@@ -35,7 +37,7 @@ export const BigText: React.FC<{
       lineHeight: 0.95,
       letterSpacing: -1,
       textAlign: align,
-      color: colors.white,
+      color,
       WebkitTextStroke: `${Math.round(size * 0.09)}px #0b0b0b`,
       paintOrder: "stroke fill",
       textShadow: `0 ${size * 0.06}px ${size * 0.12}px rgba(0,0,0,0.65)`,
@@ -63,7 +65,7 @@ export const BigText: React.FC<{
           ) : null}
           <span style={{ position: "relative" }}>
             {l.split(" ").map((w, j) => (
-              <span key={j} style={{ color: red.includes(w) ? "#ff3b2f" : colors.white }}>
+              <span key={j} style={{ color: red.includes(w) ? "#ff3b2f" : color }}>
                 {j > 0 ? " " : ""}
                 {w}
               </span>
