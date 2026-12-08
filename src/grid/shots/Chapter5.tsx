@@ -37,7 +37,7 @@ const Tower: React.FC<{ x: number; base: number; h: number }> = ({ x, base, h })
 );
 
 /** Night field with transmission towers; `sag` 0..1 droops the middle span; `ice` thickens the lines. */
-const Towers: React.FC<{ sag: number; ice: number; dead?: number; arc?: number; tree?: boolean }> = ({ sag, ice, dead = 0, arc = 0, tree = false }) => {
+export const Towers: React.FC<{ sag: number; ice: number; dead?: number; arc?: number; tree?: boolean }> = ({ sag, ice, dead = 0, arc = 0, tree = false }) => {
   const xs = [-200, 520, 1400, 2120];
   const top = (x: number) => [x, 760 - 520 * 0.85] as const;
   return (

@@ -11,7 +11,7 @@ const ramp = (f: number, a: number, b: number, from = 0, to = 1, easing = ease) 
   interpolate(f, [a, b], [from, to], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing });
 
 /** Weather map: the arctic air mass slides south over three days. */
-const AirMass: React.FC<{ f: number; d: number }> = ({ f, d }) => {
+export const AirMass: React.FC<{ f: number; d: number }> = ({ f, d }) => {
   const t = ramp(f, 4, d - 8, 0, 1, Easing.inOut(Easing.quad));
   const day = 1 + Math.min(2, Math.floor(t * 3));
   const [cx, cy] = project(-95, lerp(49, 38, t));

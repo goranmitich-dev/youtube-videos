@@ -443,7 +443,7 @@ export const Shot142: React.FC = () => {
 /* ---------------- 143–145: between regions ---------------- */
 
 /** Cold (north/east) and warm (south/west) blobs on the map. */
-const ColdWarm: React.FC<{ p: number }> = ({ p }) => {
+export const ColdWarm: React.FC<{ p: number }> = ({ p }) => {
   const [cx, cy] = project(-84, 43);
   const [wx, wy] = project(-104, 32);
   return (
