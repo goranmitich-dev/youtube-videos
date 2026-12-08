@@ -62,7 +62,7 @@ export const CLIPS: ClipDef[] = [
   { id: "ClipGimliBadMath", video: "gimli", from: 55, to: 74, hook: ["ONE WRONG NUMBER.", "BOTH ENGINES", "STOPPED."], fit: [[55, 55], [68, 68]] },
   { id: "ClipGimliLanding", video: "gimli", from: 126, to: 141, hook: ["NO FUEL.", "NO ENGINES.", "ONE TRICK LEFT."] },
   { id: "ClipGridColdOpen", video: "grid", from: 1, to: 17, hook: ["WHAT IF HALF", "OF AMERICA", "WENT DARK?"], fit: [[1, 2], [9, 12]] },
-  { id: "ClipGridCascade", video: "grid", from: 88, to: 110, hook: ["HOW A POWER GRID", "COLLAPSES IN", "SECONDS"] },
+  { id: "ClipGridCascade", video: "grid", from: 88, to: 110, hook: ["HOW A POWER GRID", "COLLAPSES IN", "SECONDS"], fit: [[94, 96], [105, 106]] },
   { id: "ClipHyattOneChange", video: "hyatt", from: 50, to: 63, hook: ["ONE SMALL CHANGE", "DOUBLED", "THE LOAD"] },
   { id: "ClipHyattNobodyOwned", video: "hyatt", from: 127, to: 146, hook: ["EVERYONE THOUGHT", "SOMEONE ELSE", "DID THE MATH"] },
   { id: "ClipOrbitColdOpen", video: "orbit", from: 1, to: 20, hook: ["WHAT IF SOMEONE", "BROKE ORBIT", "ON PURPOSE?"] },
