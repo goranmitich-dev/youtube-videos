@@ -484,7 +484,7 @@ export const Shot55: React.FC = () => {
 };
 
 /** Compressor station building with pipes; `lights` 0..1. */
-const Compressor: React.FC<{ lights: number; x?: number; y?: number; s?: number }> = ({ lights, x = 560, y = 420, s = 1 }) => (
+export const Compressor: React.FC<{ lights: number; x?: number; y?: number; s?: number }> = ({ lights, x = 560, y = 420, s = 1 }) => (
   <g transform={`translate(${x},${y}) scale(${s})`}>
     <rect x={0} y={0} width={620} height={300} fill="#5b6478" stroke="#0b0f1c" strokeWidth={6} />
     <polygon points="-20,0 310,-90 640,0" fill="#3a4152" stroke="#0b0f1c" strokeWidth={6} />
