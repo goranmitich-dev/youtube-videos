@@ -210,3 +210,76 @@ export const CityMap: React.FC<{ highlight?: number; pin?: number }> = ({ highli
     </AbsoluteFill>
   );
 };
+
+/* ------------------------------------------------------------------ */
+/* Skywalk Memorial at dusk (stylized): a lit ring across the street   */
+/* ------------------------------------------------------------------ */
+
+export const Memorial: React.FC<{ glow?: number }> = ({ glow = 1 }) => {
+  const f = useCurrentFrame();
+  const r = rand;
+  const shimmer = 0.85 + 0.15 * Math.sin(f / 40);
+  return (
+    <AbsoluteFill>
+      <svg width={1920} height={1080} viewBox="0 0 1920 1080">
+        <defs>
+          <linearGradient id="mem-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#253058" />
+            <stop offset="0.55" stopColor="#6d5a86" />
+            <stop offset="1" stopColor="#efa46c" />
+          </linearGradient>
+          <radialGradient id="mem-glow">
+            <stop offset="0" stopColor="#ffe3a6" stopOpacity="0.55" />
+            <stop offset="1" stopColor="#ffe3a6" stopOpacity="0" />
+          </radialGradient>
+          <linearGradient id="mem-ground" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#3b3346" />
+            <stop offset="1" stopColor="#1f1b27" />
+          </linearGradient>
+        </defs>
+        <rect width={1920} height={1080} fill="url(#mem-sky)" />
+        {/* hotel across the street */}
+        <rect x={180} y={200} width={360} height={460} fill="#3a3550" />
+        {Array.from({ length: 10 }, (_, row) =>
+          Array.from({ length: 7 }, (_, c) => (r(row * 7 + c + 400) > 0.5 ? <rect key={`${row}${c}`} x={205 + c * 48} y={225 + row * 42} width={30} height={20} fill={colors.window} opacity={0.8} /> : null)),
+        )}
+        <path d="M540,400 L1080,460 L1080,660 L540,660 Z" fill="#4a5578" />
+        {Array.from({ length: 8 }, (_, i) => (
+          <line key={i} x1={540 + i * 77} y1={400 + i * 8.6} x2={540 + i * 77} y2={660} stroke="#6f7ca0" strokeWidth={3} />
+        ))}
+        <path d="M540,400 L1080,460 L1080,660 L540,660 Z" fill={colors.warm} opacity={0.18} />
+        <rect x={1080} y={500} width={420} height={160} fill="#3a3550" />
+        <rect x={1100} y={540} width={380} height={26} fill={colors.window} opacity={0.6} />
+        {/* street and park */}
+        <rect x={0} y={660} width={1920} height={60} fill="#2a2633" />
+        {Array.from({ length: 12 }, (_, i) => (
+          <rect key={i} x={i * 170 + 30} y={686} width={80} height={6} fill="#8a8295" opacity={0.6} />
+        ))}
+        <rect x={0} y={720} width={1920} height={360} fill="url(#mem-ground)" />
+        {/* trees */}
+        {[120, 300, 1560, 1760].map((x, i) => (
+          <g key={x}>
+            <rect x={x - 8} y={640 + (i % 2) * 20} width={16} height={110} fill="#1a1620" />
+            <circle cx={x} cy={620 + (i % 2) * 20} r={70} fill="#2a2a3a" />
+          </g>
+        ))}
+        {/* plaza */}
+        <ellipse cx={960} cy={900} rx={620} ry={120} fill="#4a4152" />
+        <ellipse cx={960} cy={900} rx={560} ry={100} fill="none" stroke="#6b5f73" strokeWidth={4} />
+        {/* the lit ring */}
+        <ellipse cx={960} cy={640} rx={420} ry={300} fill="url(#mem-glow)" opacity={glow * shimmer} />
+        <rect x={930} y={820} width={60} height={70} fill="#2a2430" />
+        <ellipse cx={960} cy={620} rx={200} ry={220} fill="none" stroke="#2a2430" strokeWidth={34} />
+        <ellipse cx={960} cy={620} rx={200} ry={220} fill="none" stroke="#ffd98a" strokeWidth={12} opacity={0.35 + 0.65 * glow * shimmer} />
+        {/* lamp posts */}
+        {[520, 1400].map((x) => (
+          <g key={x}>
+            <rect x={x - 5} y={760} width={10} height={150} fill="#1a1620" />
+            <circle cx={x} cy={756} r={14} fill="#ffe3a6" />
+            <circle cx={x} cy={756} r={60} fill="url(#mem-glow)" />
+          </g>
+        ))}
+      </svg>
+    </AbsoluteFill>
+  );
+};
