@@ -7,7 +7,7 @@ import { BoxBeam, CapacityBars } from "../diagrams";
 import { colors, fonts } from "../theme";
 import { camAt, AtriumShot } from "../three/AtriumScene";
 import { Y4 } from "../three/Atrium";
-import { at, Blueprint, ramp, shotLen, Tag, TopTag } from "./common";
+import { at, Blueprint, PhotoPrint, ramp, shotLen, Tag, TopTag } from "./common";
 
 const INK = "#1d1d1d";
 const PAPER = "#ece5d3";
@@ -205,6 +205,7 @@ const Shot81: React.FC = () => {
           EAST END · MIDDLE BEAM · 4TH FLOOR
         </Tag>
       </div>
+      <PhotoPrint src="hyatt/photos/beam-support.png" x={1540} y={330} w={400} h={277} rot={2} opacity={ramp(f, at(81, "S105:east") + 40, at(81, "S105:east") + 56)} credit="4th-floor beam, 1981 · Lee Lowery Jr. · public domain" />
       <TopTag from={10}>WHERE IT STARTED</TopTag>
     </AbsoluteFill>
   );
@@ -251,6 +252,8 @@ const Shot84: React.FC = () => {
       <SlowZoom durationInFrames={d} from={1.1} to={1.18} origin="50% 60%">
         <BoxBeam load={ramp(f, 4, 20)} labels={0} tear={interpolate(f, [b - 6, p, p + 30], [0, 0.55, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })} />
       </SlowZoom>
+      <AbsoluteFill style={{ background: "rgba(8,16,32,0.75)", opacity: ramp(f, p + 34, p + 50) }} />
+      <PhotoPrint src="hyatt/photos/nbs-fig-5-7.jpg" x={960} y={560} w={760} h={600} opacity={ramp(f, p + 36, p + 52)} credit="NBS investigation, Fig. 5.7 · NIST · public domain" />
       <TopTag from={p + 6} color={colors.overload}>
         THE NUT PULLED THROUGH
       </TopTag>

@@ -11,3 +11,5 @@ Given 2026-12-08, after the storyboard was sent:
 ## Spend log
 | Item | Credits |
 | --- | --- |
+| SFX: 9 new effects (construction, tea dance, metal pops, distant boom, night street with sirens, dawn, projector, steel tearing, weld), 16.7 each | 150 |
+| SFX reused from the grid video (stamp, click, phone, pages, folder, typewriter, coins, chime, wind, footsteps, tone) | 0 |

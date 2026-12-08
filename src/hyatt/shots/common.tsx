@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Easing, interpolate } from "remotion";
+import { AbsoluteFill, Easing, Img, interpolate, staticFile } from "remotion";
 import { Tag } from "../../grid/shots/common";
 import { cueFrame, shotByNumber } from "../data";
 import { colors, fonts } from "../theme";
@@ -84,5 +84,17 @@ export const SideTag: React.FC<{ children: React.ReactNode; from?: number; color
     <Tag from={from} size={size} color={color}>
       {children}
     </Tag>
+  </div>
+);
+
+/** A real photo as a print: white border, shadow, small credit line underneath. */
+export const PhotoPrint: React.FC<{ src: string; x: number; y: number; w: number; h: number; credit: string; opacity?: number; rot?: number; fit?: "cover" | "contain"; position?: string }> = ({ src, x, y, w, h, credit, opacity = 1, rot = 0, fit = "cover", position = "50% 50%" }) => (
+  <div style={{ position: "absolute", left: x, top: y, width: w + 28, translate: "-50% -50%", rotate: `${rot}deg`, opacity }}>
+    <div style={{ background: "#f4f1e8", padding: 14, boxShadow: "14px 16px 0 rgba(0,0,0,0.4)" }}>
+      <Img src={staticFile(src)} style={{ width: w, height: h, objectFit: fit, objectPosition: position, display: "block", background: "#222" }} />
+    </div>
+    <div style={{ display: "flex", justifyContent: "flex-end", marginTop: 10 }}>
+      <div style={{ fontFamily: fonts.mono, fontSize: 18, letterSpacing: 1, color: "rgba(255,255,255,0.9)", background: "rgba(0,0,0,0.6)", padding: "4px 10px", whiteSpace: "nowrap" }}>{credit}</div>
+    </div>
   </div>
 );

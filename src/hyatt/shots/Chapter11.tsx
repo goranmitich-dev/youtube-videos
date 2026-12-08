@@ -1,15 +1,15 @@
 import React from "react";
-import { AbsoluteFill, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Img, staticFile, useCurrentFrame } from "remotion";
 import { LikeSubscribe } from "../../gimli/shots/Chapter4";
 import type { CameraSpec } from "../../gimli/three/World";
 import { toScreen } from "../../gimli/three/World";
 import { SlowZoom } from "../../grid/ui";
-import { HotelExterior, Memorial } from "../scenes";
+import { Memorial } from "../scenes";
 import { colors, fonts } from "../theme";
 import { camAt, AtriumShot } from "../three/AtriumScene";
 import { Y2 } from "../three/Atrium";
 import { LectureSlide } from "./Chapter1";
-import { at, beatAt, ramp, shotLen, Tag, TopTag } from "./common";
+import { at, beatAt, PhotoPrint, ramp, shotLen, Tag, TopTag } from "./common";
 
 /** 115: the hotel today; then the rebuilt atrium: one walkway, on columns. */
 const Shot115: React.FC = () => {
@@ -26,8 +26,9 @@ const Shot115: React.FC = () => {
     <AbsoluteFill>
       {x < 1 ? (
         <AbsoluteFill>
-          <SlowZoom durationInFrames={b + 10} from={1.0} to={1.06} origin="50% 60%">
-            <HotelExterior time="day" />
+          <Img src={staticFile("hyatt/photos/hotel-today.jpg")} style={{ position: "absolute", inset: 0, width: 1920, height: 1080, objectFit: "cover", filter: "blur(28px) brightness(0.55)", scale: "1.1" }} />
+          <SlowZoom durationInFrames={b + 10} from={1.0} to={1.05} origin="50% 50%">
+            <PhotoPrint src="hyatt/photos/hotel-today.jpg" x={960} y={555} w={400} h={581} credit="Photo: Charvex, 2008 · public domain" />
           </SlowZoom>
           <TopTag from={6}>STILL THERE</TopTag>
         </AbsoluteFill>
