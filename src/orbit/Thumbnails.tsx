@@ -12,30 +12,30 @@ const RedEllipse: React.FC<{ e: Ellipse }> = ({ e }) => (
   </svg>
 );
 
-/* Title 1: SKY GOES DARK on the first domino: the nearest satellite shattering into the line behind it. */
+/* Title 1: SKY GOES DARK on two satellites colliding over the bright Earth; the impact circled. */
 export const OrbitSkyGoesDark: React.FC = () => (
   <AbsoluteFill>
-    <Photo src="orbit/thumbs/first-domino.png" style={{ filter: "brightness(1.04) contrast(1.06) saturate(1.06)" }} />
-    <RedEllipse e={[1650, 470, 230, 300, 12]} />
-    <BigText lines={["SKY GOES", "DARK"]} underline={[1]} size={165} color="#ffffff" style={{ left: 56, top: 34 }} />
+    <Photo src="orbit/thumbs/collision.png" style={{ filter: "brightness(1.04) contrast(1.06) saturate(1.06)" }} />
+    <RedEllipse e={[1312, 380, 230, 175, 0]} />
+    <BigText lines={["SKY", "GOES", "DARK"]} underline={[2]} size={140} color="#ffffff" style={{ left: 50, top: 24 }} />
   </AbsoluteFill>
 );
 
-/* Title 2: IT STARTS HERE on the intercept: the interceptor a split second from the satellite; its tip circled. */
+/* Title 2: IT STARTS HERE: a missile climbing at the satellite, just before they meet; the missile circled. */
 export const OrbitItStartsHere: React.FC = () => (
   <AbsoluteFill>
-    <Photo src="orbit/thumbs/intercept.png" style={{ filter: "brightness(1.04) contrast(1.06) saturate(1.06)" }} />
-    <RedEllipse e={[1168, 222, 95, 95, 0]} />
-    <BigText lines={["IT STARTS", "HERE"]} underline={[1]} size={160} color="#ffffff" style={{ left: 56, top: 34 }} />
+    <Photo src="orbit/thumbs/missile.png" style={{ filter: "brightness(1.04) contrast(1.06) saturate(1.06)" }} />
+    <RedEllipse e={[1150, 405, 300, 120, -55]} />
+    <BigText lines={["IT STARTS", "HERE"]} underline={[1]} size={140} color="#ffffff" style={{ left: 50, top: 24 }} />
   </AbsoluteFill>
 );
 
-/* Title 3: CHAIN REACTION on the debris ring around the bright Earth; the densest band circled. */
+/* Title 3: CHAIN REACTION: the debris ring sweeping past the camera, wrecks filling the foreground; the nearest wreck circled. */
 export const OrbitChainReaction: React.FC = () => (
   <AbsoluteFill>
-    <Photo src="orbit/thumbs/debris-ring.png" style={{ filter: "brightness(1.05) contrast(1.06) saturate(1.06)" }} />
-    <RedEllipse e={[1060, 640, 260, 130, -22]} />
-    <BigText lines={["CHAIN", "REACTION"]} underline={[1]} size={150} color="#ffffff" style={{ left: 50, top: 40 }} />
+    <Photo src="orbit/thumbs/debris-ring2.png" style={{ filter: "brightness(1.05) contrast(1.06) saturate(1.06)" }} />
+    <RedEllipse e={[320, 830, 245, 170, -20]} />
+    <BigText lines={["CHAIN", "REACTION"]} underline={[1]} size={130} color="#ffffff" style={{ left: 50, top: 24 }} />
   </AbsoluteFill>
 );
 

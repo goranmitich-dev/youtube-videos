@@ -19,4 +19,5 @@ Given 2026-12-08, after the script draft was sent ("Same standing approvals as l
 | Sound effects: 12 new (launch, impact, whoosh, ping, alarm, static, burn-up, servo, blips, ship horn, rain, split-flap), eleven_text_to_sound_v3, 16.7 each | 200 |
 | Sound effects reused from earlier videos (stamp, click, pages, folder, typewriter, phone, chime, tone, boom, wind, footsteps, night street, coins) | 0 |
 | Thumbnail backgrounds: 4 prompts, gpt-image-2.5-sunburst, 190 each (one blocked by the content filter; counted in case it was charged) | 761 |
-| **Total so far** | **11,835 (≈ $2.37)** |
+| Thumbnail redo: collision, visible missile, debris ring filling the frame (owner notes), 190 each | 571 |
+| **Total so far** | **12,406 (≈ $2.48)** |
