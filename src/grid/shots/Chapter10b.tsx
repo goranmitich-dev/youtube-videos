@@ -82,17 +82,19 @@ export const Shot155: React.FC = () => {
     <AbsoluteFill style={{ background: "#050915" }}>
       <SlowZoom durationInFrames={d} from={1.0} to={1.06}>
         <USMap>
+          <g clipPath="url(#us-clip)">
           {dots.map(([x, y], i) => {
             const own = 0.5 + 0.5 * Math.sin(f / 9 + i * 1.7);
             const a = lerp(own, pulse, sync);
             const p = ramp(f, 4 + (i % 40), 14 + (i % 40));
             return (
               <g key={i} opacity={p}>
-                {pushing > 0 ? <line x1={x} y1={y} x2={lerp(x, gx, 0.35 * pushing)} y2={lerp(y, gy, 0.35 * pushing)} stroke={colors.gold} strokeWidth={2.5} opacity={0.6 * pushing} /> : null}
+                {pushing > 0 ? <line x1={x} y1={y} x2={lerp(x, gx, 0.12 * pushing)} y2={lerp(y, gy, 0.12 * pushing)} stroke={colors.gold} strokeWidth={3} opacity={0.7 * pushing} /> : null}
                 <circle cx={x} cy={y} r={6 + 3 * a} fill={colors.hzGreen} opacity={0.45 + 0.5 * a} />
               </g>
             );
           })}
+          </g>
         </USMap>
       </SlowZoom>
       <TopTag from={thousands + 20} color={colors.hzGreen}>

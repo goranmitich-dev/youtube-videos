@@ -360,9 +360,9 @@ export const Shot141: React.FC = () => {
       <SlowZoom durationInFrames={d} from={1.0} to={1.08} origin="50% 55%">
         <Svg>
           {/* neighborhood blocks around it; they roll dark */}
-          {Array.from({ length: 10 }, (_, i) => {
-            const x = i < 6 ? 60 + i * 310 : i < 8 ? 60 : 1610;
-            const y = i < 6 ? 170 : i % 2 ? 380 : 520;
+          {Array.from({ length: 8 }, (_, i) => {
+            const x = [60, 370, 1300, 1610, 60, 60, 1610, 1610][i];
+            const y = i < 4 ? 250 : i % 2 ? 420 : 560;
             const dark = ramp(f, roll + i * 6, roll + i * 6 + 12);
             return (
               <g key={i}>
