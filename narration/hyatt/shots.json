@@ -1,0 +1,1064 @@
+{
+ "title": "One Changed Rod Turned a Hotel Party Into a Collapse",
+ "notes": "cue = sentence number (S#) from the voiceover, optionally with a word. Sensitivity: no victims on screen; the collapse is a diagram only; rescue shown from outside. People only as faceless low-poly silhouettes in the before scenes. Date/place tag top-left in the event chapters. Labels stay in the top two-thirds; captions bottom-center. American English.",
+ "end_tail_seconds": 0,
+ "shots": [
+  {
+   "chapter": "Hook"
+  },
+  {
+   "cue": "S1",
+   "type": "3D",
+   "visual": "Fade up: the Hyatt Regency atrium at golden hour, empty dance floor under the glass roof, three walkways hanging in midair; slow push-in.",
+   "text": "Tag: KANSAS CITY · JULY 17, 1981"
+  },
+  {
+   "cue": "S3",
+   "type": "3D",
+   "visual": "The same atrium, now with a big band on a riser and faceless low-poly silhouettes dancing; slow orbit.",
+   "text": "~1,600 PEOPLE"
+  },
+  {
+   "cue": "S4",
+   "type": "3D",
+   "visual": "Low angle up at the second- and fourth-floor walkways, silhouettes leaning on the railings; the thin hanger rods catch the light.",
+   "text": ""
+  },
+  {
+   "cue": "S5",
+   "type": "3D",
+   "visual": "Slow push toward the stacked walkways. On \"fall\" the image dims to near-black (no collapse animation).",
+   "text": "7:05 P.M."
+  },
+  {
+   "cue": "S6",
+   "type": "2D kinetic",
+   "visual": "Dark navy card; numbers fade in quietly, no motion beyond a slow drift.",
+   "text": "114 KILLED"
+  },
+  {
+   "cue": "S7",
+   "type": "2D kinetic",
+   "visual": "Second line fades in under the first.",
+   "text": "200+ INJURED",
+   "beat": true
+  },
+  {
+   "cue": "S8",
+   "type": "3D",
+   "visual": "The atrium empty and cool-lit after, glass roof at dusk; slow pull back.",
+   "text": "THE HYATT REGENCY WALKWAY COLLAPSE"
+  },
+  {
+   "cue": "S9",
+   "type": "2D",
+   "visual": "A lecture-hall slide in an engineering class: the famous two-rod sketch on a projector screen, slow zoom.",
+   "text": ""
+  },
+  {
+   "cue": "S10",
+   "type": "2D",
+   "visual": "Blueprint close-up: one steel rod, one nut. Icons pop in on the words.",
+   "text": "ONE ROD · ONE NUT · ONE CHANGE"
+  },
+  {
+   "cue": "S11",
+   "type": "2D",
+   "visual": "A post-mortem report cover slides in on the desk: project file with a red tab.",
+   "text": "PROJECT POST-MORTEM"
+  },
+  {
+   "cue": "S12",
+   "type": "2D",
+   "visual": "The report flips open to a blank first page; a pen clicks.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S13",
+   "type": "2D",
+   "visual": "Slow push on the open report.",
+   "text": "CAREFULLY.",
+   "beat": true
+  },
+  {
+   "pause_after": "S13",
+   "seconds": 4,
+   "type": "Title card",
+   "visual": "Title over the empty atrium at dusk, the walkway rods catching the last light. Music sting.",
+   "text": "ONE CHANGED ROD"
+  },
+  {
+   "chapter": "A hotel that wanted to float"
+  },
+  {
+   "cue": "S14",
+   "type": "3D",
+   "visual": "Exterior: the new hotel tower and its glass atrium on opening day, flags, clear sky; slow push-in.",
+   "text": "OPENED JULY 1980"
+  },
+  {
+   "cue": "S15",
+   "type": "2D",
+   "visual": "Stylized map of Kansas City with Crown Center highlighted; pin drops on the hotel.",
+   "text": "CROWN CENTER · KANSAS CITY"
+  },
+  {
+   "cue": "S16",
+   "type": "3D",
+   "visual": "Inside the atrium: camera rises from the lobby floor up through the space to the glass roof, the three walkways crossing overhead.",
+   "text": "THE ATRIUM"
+  },
+  {
+   "cue": "S17",
+   "type": "3D",
+   "visual": "Cutaway of the two buildings with the walkways linking them; floor labels appear at 2, 3 and 4.",
+   "text": "2ND · 3RD · 4TH FLOORS"
+  },
+  {
+   "cue": "S18",
+   "type": "3D",
+   "visual": "Top-down view: the third-floor walkway slides out to one side and highlights.",
+   "text": "3RD FLOOR: OFFSET"
+  },
+  {
+   "cue": "S19",
+   "type": "3D",
+   "visual": "Side view: the fourth-floor walkway highlights directly above the second; a dashed line connects them.",
+   "text": "4TH DIRECTLY ABOVE 2ND"
+  },
+  {
+   "cue": "S20",
+   "type": "3D",
+   "visual": "Camera tilts up from the walkways toward the roof trusses.",
+   "text": ""
+  },
+  {
+   "cue": "S21",
+   "type": "2D",
+   "visual": "Simple sketch: a walkway on columns gets a red X; the columns fade away.",
+   "text": "NO COLUMNS",
+   "beat": true
+  },
+  {
+   "cue": "S22",
+   "type": "3D",
+   "visual": "Close-up of the thin hanger rods from roof to walkway; slow pan along them, the walkway seeming to float.",
+   "text": "HUNG FROM THE ROOF"
+  },
+  {
+   "cue": "S23",
+   "type": "2D kinetic",
+   "visual": "Architect's sketchbook doodle of a floating bridge with sparkles.",
+   "text": "ARCHITECTS: ♥"
+  },
+  {
+   "cue": "S24",
+   "type": "2D kinetic",
+   "visual": "Engineer's calculator and pencil slide in next to the doodle.",
+   "text": "ENGINEERS: ✓",
+   "beat": true
+  },
+  {
+   "cue": "S25",
+   "type": "2D",
+   "visual": "Blueprint: a load arrow travels from the walkway up the rod to the roof, then from the roof to the columns.",
+   "text": "EVERYTHING HANGS FROM SOMETHING"
+  },
+  {
+   "cue": "S26",
+   "type": "2D",
+   "visual": "The roof connection glows gold as the arrow arrives.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "chapter": "The original design"
+  },
+  {
+   "cue": "S27",
+   "type": "2D",
+   "visual": "Blueprint paper unrolls: \"ORIGINAL DESIGN\" title block; side view of roof, 4th-floor beam, 2nd-floor beam.",
+   "text": "ORIGINAL DESIGN"
+  },
+  {
+   "cue": "S28",
+   "type": "2D",
+   "visual": "A single long rod draws down from the roof.",
+   "text": ""
+  },
+  {
+   "cue": "S29",
+   "type": "2D",
+   "visual": "The rod passes through the 4th-floor box beam, continues, and passes through the 2nd-floor beam.",
+   "text": "ONE CONTINUOUS ROD",
+   "beat": true
+  },
+  {
+   "cue": "S30",
+   "type": "2D",
+   "visual": "Close-ups: a nut and washer snap onto the rod under each beam.",
+   "text": "A NUT UNDER EACH BEAM"
+  },
+  {
+   "cue": "S31",
+   "type": "2D",
+   "visual": "Rope analogy: a rope from a beam overhead, two simple faceless figures hanging from it one above the other.",
+   "text": "THE ROPE"
+  },
+  {
+   "cue": "S32",
+   "type": "2D",
+   "visual": "Each figure's hands grip the rope; a small grip meter appears by each pair of hands.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S33",
+   "type": "2D",
+   "visual": "The rope glows gold along its length.",
+   "text": "ROPE: BOTH"
+  },
+  {
+   "cue": "S34",
+   "type": "2D",
+   "visual": "Each grip meter fills to the same level, labeled 1×.",
+   "text": "EACH GRIP: 1×",
+   "beat": true
+  },
+  {
+   "cue": "S35",
+   "type": "2D",
+   "visual": "Back to the blueprint, rope and blueprint side by side.",
+   "text": "ORIGINAL"
+  },
+  {
+   "cue": "S36",
+   "type": "2D",
+   "visual": "Load arrow from the 4th-floor walkway into its nut: gold, 1×.",
+   "text": "4TH-FLOOR NUT: 1 WALKWAY",
+   "beat": true
+  },
+  {
+   "cue": "S37",
+   "type": "2D",
+   "visual": "Load arrow from the 2nd-floor walkway into its nut: gold, 1×.",
+   "text": "2ND-FLOOR NUT: 1 WALKWAY",
+   "beat": true
+  },
+  {
+   "cue": "S38",
+   "type": "2D",
+   "visual": "Both arrows travel up the rod to the roof, the rod glowing.",
+   "text": "ROD: BOTH"
+  },
+  {
+   "cue": "S39",
+   "type": "2D",
+   "visual": "Zoom toward the 4th-floor nut; a small question mark appears.",
+   "text": ""
+  },
+  {
+   "cue": "S40",
+   "type": "2D",
+   "visual": "Close-up cutaway of the connection: nut, washer, beam flange labeled one by one.",
+   "text": "NUT · WASHER · BEAM"
+  },
+  {
+   "cue": "S41",
+   "type": "2D",
+   "visual": "The detail turns into a rough pencil sketch with no numbers.",
+   "text": "SKETCHED, NOT DESIGNED",
+   "beat": true
+  },
+  {
+   "cue": "S42",
+   "type": "2D",
+   "visual": "Two desks: ENGINEERS and STEEL FABRICATOR; the sketch slides from one desk to the other.",
+   "text": "\"THE FABRICATOR WILL WORK IT OUT\""
+  },
+  {
+   "cue": "S43",
+   "type": "2D",
+   "visual": "At the fabricator desk, a thought bubble points back at the engineers.",
+   "text": "\"THE ENGINEERS WORKED IT OUT\""
+  },
+  {
+   "cue": "S44",
+   "type": "2D",
+   "visual": "The sketch sits in the gap between the desks; slow push in.",
+   "text": "THE GAP"
+  },
+  {
+   "chapter": "The change"
+  },
+  {
+   "cue": "S45",
+   "type": "3D",
+   "visual": "A steel fabrication shop: long rods on racks, a gantry crane, sparks in the background (no people up close).",
+   "text": "HAVENS STEEL"
+  },
+  {
+   "cue": "S46",
+   "type": "3D",
+   "visual": "Camera tracks along one very long rod on the rack.",
+   "text": ""
+  },
+  {
+   "cue": "S47",
+   "type": "2D",
+   "visual": "Blueprint: the long rod with threads drawn along a long stretch from the 4th floor down.",
+   "text": "THREADS ALONG THE ROD"
+  },
+  {
+   "cue": "S48",
+   "type": "2D",
+   "visual": "A nut spins its way up the long threaded stretch, a turn counter ticking up fast.",
+   "text": ""
+  },
+  {
+   "cue": "S49",
+   "type": "2D",
+   "visual": "The counter keeps going; a small sweat-drop icon on the wrench.",
+   "text": "AWKWARD TO MAKE AND BUILD"
+  },
+  {
+   "cue": "S50",
+   "type": "2D",
+   "visual": "Blueprint sheet slides in titled \"PROPOSED CHANGE\".",
+   "text": "THE CHANGE"
+  },
+  {
+   "cue": "S51",
+   "type": "2D",
+   "visual": "The long rod splits into two shorter rods.",
+   "text": "TWO RODS INSTEAD OF ONE",
+   "beat": true
+  },
+  {
+   "cue": "S52",
+   "type": "2D",
+   "visual": "Rod 1 draws from the roof down to the 4th-floor beam and stops.",
+   "text": "ROD 1: ROOF → 4TH"
+  },
+  {
+   "cue": "S53",
+   "type": "2D",
+   "visual": "Rod 2 draws from the same 4th-floor beam, offset a few inches, down to the 2nd-floor beam.",
+   "text": "ROD 2: 4TH → 2ND"
+  },
+  {
+   "cue": "S54",
+   "type": "2D",
+   "visual": "ORIGINAL and AS BUILT drawings side by side, almost identical.",
+   "text": "SAME THING?"
+  },
+  {
+   "cue": "S55",
+   "type": "2D",
+   "visual": "Matching parts highlight in both: rods, nuts, walkways.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S56",
+   "type": "2D",
+   "visual": "The AS BUILT drawing gets a red outline.",
+   "text": "NOT THE SAME THING",
+   "beat": true
+  },
+  {
+   "cue": "S57",
+   "type": "2D",
+   "visual": "Back to the rope with the two figures.",
+   "text": "THE ROPE"
+  },
+  {
+   "cue": "S58",
+   "type": "2D",
+   "visual": "The lower figure lets go of the rope.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S59",
+   "type": "2D",
+   "visual": "The lower figure now holds the upper figure's belt.",
+   "text": "HOLDING THE BELT",
+   "beat": true
+  },
+  {
+   "cue": "S60",
+   "type": "2D",
+   "visual": "The rope still glows gold, same total.",
+   "text": "ROPE: SAME TOTAL"
+  },
+  {
+   "cue": "S61",
+   "type": "2D",
+   "visual": "The upper figure's grip meter climbs to 2× and turns red.",
+   "text": "TOP GRIP: 2×",
+   "beat": true
+  },
+  {
+   "cue": "S62",
+   "type": "2D",
+   "visual": "Blueprint AS BUILT: load arrow from the 2nd-floor walkway goes up rod 2 into the 4th-floor beam; the 4th-floor arrow joins it at the same nut.",
+   "text": "4TH-FLOOR NUT: BOTH WALKWAYS"
+  },
+  {
+   "cue": "S63",
+   "type": "2D",
+   "visual": "The arrow under the 4th-floor nut doubles in length and turns red.",
+   "text": "LOAD × 2"
+  },
+  {
+   "cue": "S64",
+   "type": "2D",
+   "visual": "A shop drawing on a desk with a big question mark.",
+   "text": "HOW WAS IT APPROVED?"
+  },
+  {
+   "cue": "S65",
+   "type": "2D",
+   "visual": "The question mark splits into two speech bubbles.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S66",
+   "type": "2D",
+   "visual": "A desk phone rings on the HAVENS side; a speech bubble.",
+   "text": "HAVENS: \"WE CALLED.\""
+  },
+  {
+   "cue": "S67",
+   "type": "2D",
+   "visual": "Cord stretches toward a door sign: JACK D. GILLUM AND ASSOCIATES.",
+   "text": "\"IT WAS FINE.\"",
+   "beat": true
+  },
+  {
+   "cue": "S68",
+   "type": "2D",
+   "visual": "Engineers' side: the phone sits silent, a speech bubble.",
+   "text": "ENGINEERS: \"NO CALL.\""
+  },
+  {
+   "cue": "S69",
+   "type": "2D",
+   "visual": "Both bubbles fade; the shop drawing slides to center.",
+   "text": "UNDISPUTED"
+  },
+  {
+   "cue": "S70",
+   "type": "2D",
+   "visual": "The drawing travels to the engineers' desk and back; a red review stamp thumps down.",
+   "text": "REVIEWED"
+  },
+  {
+   "cue": "S71",
+   "type": "2D",
+   "visual": "Slow push on the stamp.",
+   "text": "STAMP = CHECKED?"
+  },
+  {
+   "cue": "S72",
+   "type": "2D",
+   "visual": "Under the stamp, the connection detail has an empty box where the calculation should be.",
+   "text": "NO CALCULATION"
+  },
+  {
+   "chapter": "The warning"
+  },
+  {
+   "cue": "S73",
+   "type": "3D",
+   "visual": "The hotel under construction: steel frame, cranes, a half-built atrium roof.",
+   "text": "A WARNING"
+  },
+  {
+   "cue": "S74",
+   "type": "2D",
+   "visual": "Diagram of the atrium roof; one section drops out, shown as an engineering sketch only.",
+   "text": "ROOF COLLAPSE DURING CONSTRUCTION"
+  },
+  {
+   "cue": "S75",
+   "type": "2D",
+   "visual": "Small tag.",
+   "text": "NO ONE KILLED",
+   "beat": true
+  },
+  {
+   "cue": "S76",
+   "type": "2D",
+   "visual": "An investigation folder: \"ROOF\"; a memo line: \"review atrium connections\" with \"reportedly\".",
+   "text": "\"REVIEW THE CONNECTIONS\" (REPORTEDLY)"
+  },
+  {
+   "cue": "S77",
+   "type": "2D",
+   "visual": "Zoom out from the roof plan to the whole atrium section; the walkway hangers sit in the same drawing.",
+   "text": "SAME ATRIUM"
+  },
+  {
+   "cue": "S78",
+   "type": "2D",
+   "visual": "The red doubled arrow is still there at the 4th-floor nut.",
+   "text": "STILL 2×"
+  },
+  {
+   "cue": "S79",
+   "type": "2D",
+   "visual": "A checklist item stays unchecked.",
+   "text": "NOT CAUGHT",
+   "beat": true
+  },
+  {
+   "cue": "S80",
+   "type": "3D",
+   "visual": "The finished atrium in daylight; calendar pages flip in a corner.",
+   "text": "ONE YEAR"
+  },
+  {
+   "cue": "S81",
+   "type": "3D",
+   "visual": "Silhouettes cross the walkway pulling suitcases.",
+   "text": ""
+  },
+  {
+   "cue": "S82",
+   "type": "3D",
+   "visual": "Small silhouettes run across the walkway.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S83",
+   "type": "3D",
+   "visual": "The empty walkway at night, quiet.",
+   "text": "NOTHING HAPPENED",
+   "beat": true
+  },
+  {
+   "cue": "S84",
+   "type": "2D",
+   "visual": "A card on the blueprint background.",
+   "text": "\"IT HASN'T FAILED YET\""
+  },
+  {
+   "pause_after": "S84",
+   "seconds": 2,
+   "type": "3D",
+   "visual": "The quiet atrium at night (2 s, music only). Then the like-and-subscribe reminder card: LIKE, SUBSCRIBE and the bell clicked on the spoken words (separate clip remind.mp3).",
+   "text": "FINDING THIS USEFUL?",
+   "hold_after": "S84",
+   "hold_seconds": 6.2
+  },
+  {
+   "chapter": "July 17, 1981"
+  },
+  {
+   "cue": "S85",
+   "type": "3D",
+   "visual": "The atrium at early evening, warm light; a banner for the tea dance.",
+   "text": "Tag: KANSAS CITY · JULY 17, 1981 · TEA DANCE"
+  },
+  {
+   "cue": "S86",
+   "type": "3D",
+   "visual": "A big band on a riser (silhouettes), brass catching the light.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S87",
+   "type": "3D",
+   "visual": "Silhouettes dancing on the lobby floor; camera rises to show more on the walkways looking down.",
+   "text": ""
+  },
+  {
+   "cue": "S88",
+   "type": "3D",
+   "visual": "Side view: the 2nd-floor walkway with simple silhouettes along the rail; a count label.",
+   "text": "2ND FLOOR: ~40"
+  },
+  {
+   "cue": "S89",
+   "type": "3D",
+   "visual": "Camera tilts up to the 4th-floor walkway directly above.",
+   "text": "4TH FLOOR: ~16–20"
+  },
+  {
+   "cue": "S90",
+   "type": "2D",
+   "visual": "Blueprint close-up of the 4th-floor connection; small crack lines and an audio-wave icon.",
+   "text": "\"POPPING SOUNDS\""
+  },
+  {
+   "cue": "S91",
+   "type": "2D",
+   "visual": "Diagram: the 4th-floor beam drops a step at the connection.",
+   "text": ""
+  },
+  {
+   "cue": "S92",
+   "type": "2D",
+   "visual": "Cutaway: the nut pulls through the box beam (diagram only).",
+   "text": "CONNECTIONS FAILED"
+  },
+  {
+   "cue": "S93",
+   "type": "2D",
+   "visual": "Diagram only: the 4th-floor walkway outline drops onto the 2nd-floor outline and both drop to the floor line; the drawing fades to dark.",
+   "text": ""
+  },
+  {
+   "pause_after": "S93",
+   "seconds": 5,
+   "type": "3D",
+   "visual": "Dark cut, then the empty atrium in cool dim light, no people, a slow push-in. Music only.",
+   "text": ""
+  },
+  {
+   "chapter": "The rescue"
+  },
+  {
+   "cue": "S94",
+   "type": "3D",
+   "visual": "Outside the hotel at night: emergency lights reflecting on the glass, empty street.",
+   "text": "THROUGH THE NIGHT"
+  },
+  {
+   "cue": "S95",
+   "type": "3D",
+   "visual": "Crane silhouettes against the night sky above the atrium roof, slowly lifting.",
+   "text": "CRANES"
+  },
+  {
+   "cue": "S96",
+   "type": "3D",
+   "visual": "Outside, tents and lights on the drive (no people up close).",
+   "text": "TRIAGE OUTSIDE"
+  },
+  {
+   "cue": "S97",
+   "type": "3D",
+   "visual": "Dawn breaks over the hotel; the emergency lights still on.",
+   "text": "THE NEXT MORNING"
+  },
+  {
+   "cue": "S98",
+   "type": "2D kinetic",
+   "visual": "Dark navy card, quiet.",
+   "text": "114 DIED"
+  },
+  {
+   "cue": "S99",
+   "type": "2D kinetic",
+   "visual": "Second line.",
+   "text": "200+ INJURED",
+   "beat": true
+  },
+  {
+   "cue": "S100",
+   "type": "2D",
+   "visual": "Card on blueprint: a slow push.",
+   "text": "ONE OF THE DEADLIEST STRUCTURAL COLLAPSES IN U.S. HISTORY"
+  },
+  {
+   "chapter": "The investigation"
+  },
+  {
+   "cue": "S101",
+   "type": "2D",
+   "visual": "Stylized newspaper (generic masthead \"THE STAR\") with an engineer's drawing on the front page.",
+   "text": "THE KANSAS CITY STAR"
+  },
+  {
+   "cue": "S102",
+   "type": "2D",
+   "visual": "On the page, the one-rod and two-rod drawings circled in red.",
+   "text": "FOUND: THE ROD CHANGE"
+  },
+  {
+   "cue": "S103",
+   "type": "2D",
+   "visual": "A gold medal icon stamps beside the paper.",
+   "text": "PULITZER PRIZE"
+  },
+  {
+   "cue": "S104",
+   "type": "2D",
+   "visual": "A thick report cover slides in.",
+   "text": "NATIONAL BUREAU OF STANDARDS · 1982"
+  },
+  {
+   "cue": "S105",
+   "type": "3D",
+   "visual": "3D model of the 4th-floor walkway with its three box beams; the east end of the middle beam glows red.",
+   "text": "WHERE IT STARTED"
+  },
+  {
+   "cue": "S106",
+   "type": "2D",
+   "visual": "Box beam cutaway: two C-channels slide together and a weld line draws along the seam.",
+   "text": "TWO CHANNELS, WELDED"
+  },
+  {
+   "cue": "S107",
+   "type": "2D",
+   "visual": "The rod drops through the seam; washer and nut snap on underneath.",
+   "text": "ROD THROUGH THE SEAM"
+  },
+  {
+   "cue": "S108",
+   "type": "2D",
+   "visual": "Red doubled arrow pushes; the channel flanges bend and tear; the nut pulls through.",
+   "text": "THE NUT PULLED THROUGH"
+  },
+  {
+   "cue": "S109",
+   "type": "2D",
+   "visual": "The report flips to a page with a bar chart outline.",
+   "text": ""
+  },
+  {
+   "cue": "S110",
+   "type": "2D",
+   "visual": "Capacity bar: CODE REQUIRED = 100%; ORIGINAL DESIGN grows to ~60%.",
+   "text": "ORIGINAL ≈ 60% OF CODE"
+  },
+  {
+   "cue": "S111",
+   "type": "2D",
+   "visual": "The 60% bar gets a red outline.",
+   "text": "ALREADY SHORT"
+  },
+  {
+   "cue": "S112",
+   "type": "2D",
+   "visual": "AS BUILT bar shrinks to ~30%.",
+   "text": "AS BUILT ≈ 30%"
+  },
+  {
+   "cue": "S113",
+   "type": "2D",
+   "visual": "A small load marker sits at about a third of the CODE bar: the night's load.",
+   "text": "FAILED AT ~1/3 OF CODE LOAD"
+  },
+  {
+   "cue": "S114",
+   "type": "2D",
+   "visual": "Safety factor diagram: a load bar with a big margin above it.",
+   "text": "SAFETY FACTORS"
+  },
+  {
+   "cue": "S115",
+   "type": "2D",
+   "visual": "A calendar marked \"NORMAL DAY\" gets crossed out.",
+   "text": ""
+  },
+  {
+   "cue": "S116",
+   "type": "2D",
+   "visual": "Three icons pop in, one per phrase: calendar, unchecked drawing, crowd silhouette.",
+   "text": "THE DAY YOU DIDN'T PLAN"
+  },
+  {
+   "chapter": "The blame"
+  },
+  {
+   "cue": "S117",
+   "type": "2D",
+   "visual": "Two engineering license cards on a desk.",
+   "text": "LICENSES"
+  },
+  {
+   "cue": "S118",
+   "type": "2D",
+   "visual": "A hearing-room card: Missouri board, names appear in turn.",
+   "text": "1984 · DANIEL DUNCAN · JACK GILLUM · G.C.E."
+  },
+  {
+   "cue": "S119",
+   "type": "2D",
+   "visual": "A red REVOKED stamp across the license cards.",
+   "text": "REVOKED"
+  },
+  {
+   "cue": "S120",
+   "type": "2D",
+   "visual": "An appeal folder slides in and is stamped DENIED.",
+   "text": "APPEALS LOST"
+  },
+  {
+   "cue": "S121",
+   "type": "2D",
+   "visual": "A speech bubble from the firm's side.",
+   "text": "\"I DIDN'T DO THE WORK.\""
+  },
+  {
+   "cue": "S122",
+   "type": "2D",
+   "visual": "The bubble shrinks away.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S123",
+   "type": "2D",
+   "visual": "The title block of the drawing: ENGINEER OF RECORD highlights.",
+   "text": "ENGINEER OF RECORD"
+  },
+  {
+   "cue": "S124",
+   "type": "2D",
+   "visual": "An engineer's seal presses onto the sheet.",
+   "text": "HIS SEAL",
+   "beat": true
+  },
+  {
+   "cue": "S125",
+   "type": "2D",
+   "visual": "Slow push on the seal.",
+   "text": "HIS RESPONSIBILITY",
+   "beat": true
+  },
+  {
+   "cue": "S126",
+   "type": "2D",
+   "visual": "Stacks of legal files, a total counter rolls up.",
+   "text": "~$140 MILLION IN SETTLEMENTS"
+  },
+  {
+   "chapter": "The one-rod syndrome"
+  },
+  {
+   "cue": "S127",
+   "type": "2D",
+   "visual": "A doctor's chart titled DIAGNOSIS on a clipboard.",
+   "text": "DIAGNOSIS"
+  },
+  {
+   "cue": "S128",
+   "type": "2D",
+   "visual": "Five empty lines appear on the chart.",
+   "text": "5 SYMPTOMS",
+   "beat": true
+  },
+  {
+   "cue": "S129",
+   "type": "2D",
+   "visual": "Symptom card 1 slides in.",
+   "text": "1. A SMALL CHANGE, JUDGED BY LOOKS"
+  },
+  {
+   "cue": "S131",
+   "type": "2D",
+   "visual": "One-rod and two-rod drawings side by side.",
+   "text": ""
+  },
+  {
+   "cue": "S132",
+   "type": "2D",
+   "visual": "A calculator with a 5-minute timer.",
+   "text": "A FEW MINUTES OF MATH",
+   "beat": true
+  },
+  {
+   "cue": "S133",
+   "type": "2D",
+   "visual": "The timer stays at 0:00.",
+   "text": "NOBODY SPENT THEM",
+   "beat": true
+  },
+  {
+   "cue": "S134",
+   "type": "2D",
+   "visual": "Symptom card 2.",
+   "text": "2. A PART NOBODY OWNED"
+  },
+  {
+   "cue": "S136",
+   "type": "2D",
+   "visual": "The ENGINEERS desk points at the FABRICATOR desk.",
+   "text": ""
+  },
+  {
+   "cue": "S137",
+   "type": "2D",
+   "visual": "The FABRICATOR desk points back.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S138",
+   "type": "2D",
+   "visual": "The connection sketch floats in the gap, nobody's name on it.",
+   "text": "EVERYONE ASSUMED"
+  },
+  {
+   "cue": "S139",
+   "type": "2D",
+   "visual": "Symptom card 3.",
+   "text": "3. A STAMP THAT MEANT LESS"
+  },
+  {
+   "cue": "S141",
+   "type": "2D",
+   "visual": "The red review stamp: CHECKED.",
+   "text": "\"CHECKED\""
+  },
+  {
+   "cue": "S142",
+   "type": "2D",
+   "visual": "The stamp text flips to SEEN.",
+   "text": "\"SEEN\"",
+   "beat": true
+  },
+  {
+   "cue": "S143",
+   "type": "2D",
+   "visual": "Symptom card 4.",
+   "text": "4. A WARNING FILED AS BAD LUCK"
+  },
+  {
+   "cue": "S145",
+   "type": "2D",
+   "visual": "The roof-collapse folder, every atrium connection lighting up in the drawing.",
+   "text": ""
+  },
+  {
+   "cue": "S146",
+   "type": "2D",
+   "visual": "The folder is filed under ROOF.",
+   "text": "\"A ROOF PROBLEM\"",
+   "beat": true
+  },
+  {
+   "cue": "S147",
+   "type": "2D",
+   "visual": "Symptom card 5.",
+   "text": "5. \"IT'S BEEN FINE FOR A YEAR\""
+  },
+  {
+   "cue": "S149",
+   "type": "2D",
+   "visual": "Load-over-time graph: a flat line of normal days, then one spike.",
+   "text": "NOT THE AVERAGE DAY"
+  },
+  {
+   "cue": "S150",
+   "type": "2D",
+   "visual": "The spike highlights red.",
+   "text": "THE WORST ONE",
+   "beat": true
+  },
+  {
+   "cue": "S151",
+   "type": "3D",
+   "visual": "The walkways on a Friday night, warm light, silhouettes on the rails (no fall).",
+   "text": ""
+  },
+  {
+   "cue": "S152",
+   "type": "2D",
+   "visual": "Back to the rope, original version.",
+   "text": "THE ROPE"
+  },
+  {
+   "cue": "S153",
+   "type": "2D",
+   "visual": "Two figures, each with their own grip, meters at 1×.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S154",
+   "type": "2D",
+   "visual": "The lower figure grabs the upper one's belt.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S155",
+   "type": "2D",
+   "visual": "Kinetic text, one line at a time.",
+   "text": "SAME ROPE."
+  },
+  {
+   "cue": "S156",
+   "type": "2D",
+   "visual": "",
+   "text": "SAME PEOPLE.",
+   "beat": true
+  },
+  {
+   "cue": "S157",
+   "type": "2D",
+   "visual": "The upper grip meter jumps to 2×, red.",
+   "text": "TWICE THE LOAD ON ONE GRIP",
+   "beat": true
+  },
+  {
+   "chapter": "Today"
+  },
+  {
+   "cue": "S158",
+   "type": "3D",
+   "visual": "The hotel today, daylight exterior; slow push-in.",
+   "text": "STILL THERE"
+  },
+  {
+   "cue": "S159",
+   "type": "3D",
+   "visual": "Rebuilt atrium: a single walkway on the second floor standing on columns; columns highlight.",
+   "text": "ONE WALKWAY · ON COLUMNS",
+   "beat": true
+  },
+  {
+   "cue": "S160",
+   "type": "3D",
+   "visual": "The Skywalk Memorial across the street at dusk, the circle of the memorial lit; slow push-in.",
+   "text": "SKYWALK MEMORIAL · 2015"
+  },
+  {
+   "cue": "S161",
+   "type": "2D",
+   "visual": "Lecture-hall projector slide: the one-rod vs two-rod drawing.",
+   "text": "STILL ON THE SLIDE"
+  },
+  {
+   "cue": "S162",
+   "type": "2D",
+   "visual": "The slide's caption types in.",
+   "text": "A SMALL CHANGE CAN DOUBLE A LOAD"
+  },
+  {
+   "chapter": "End"
+  },
+  {
+   "cue": "S163",
+   "type": "End card",
+   "visual": "The memorial at dusk, slow drift; title text.",
+   "text": "THE HYATT REGENCY · KANSAS CITY"
+  },
+  {
+   "cue": "S164",
+   "type": "End card",
+   "visual": "Date fades in under it.",
+   "text": "JULY 17, 1981",
+   "beat": true
+  },
+  {
+   "cue": "S165",
+   "type": "End card",
+   "visual": "Like-and-subscribe demo clicks LIKE, SUBSCRIBE and the bell on the spoken words; then 20 s of plain end-screen space with music fading.",
+   "text": "LIKE · SUBSCRIBE",
+   "hold_after": "S167",
+   "hold_seconds": 22
+  }
+ ]
+}
