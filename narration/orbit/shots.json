@@ -16,7 +16,8 @@
    "cue": "S2",
    "type": "3D",
    "visual": "Camera eases in; a thin cyan shell ring appears around the planet at ~200 mi.",
-   "text": "~200 MI / 320 KM"
+   "text": "~200 MI / 320 KM",
+   "beat": true
   },
   {
    "cue": "S3",
@@ -139,7 +140,8 @@
    "cue": "S20",
    "type": "3D",
    "visual": "Push in on the glowing ring around Earth.",
-   "text": ""
+   "text": "",
+   "beat": true
   },
   {
    "pause_after": "S20",
@@ -468,14 +470,15 @@
   {
    "cue": "S70",
    "type": "2D",
-   "visual": "Card flips to evidence style.",
+   "visual": "Card flips to evidence style: weather satellite icon, missile path.",
    "text": "THIS REALLY HAPPENED"
   },
   {
    "cue": "S71",
    "type": "2D",
-   "visual": "Evidence card: weather satellite icon, missile path.",
-   "text": "2007 · CHINA · FENGYUN-1C"
+   "visual": "Evidence details appear.",
+   "text": "2007 · CHINA · FENGYUN-1C",
+   "beat": true
   },
   {
    "cue": "S72",
@@ -632,15 +635,16 @@
   },
   {
    "cue": "S95",
-   "type": "2D kinetic",
-   "visual": "Time tag.",
+   "type": "3D",
+   "visual": "Tag DAY 1 top-left over the crowded shell at dusk; a white satellite (not a target) flashes and breaks up.",
    "text": "DAY 1"
   },
   {
    "cue": "S96",
    "type": "3D",
-   "visual": "A white satellite (not a target) flashes and breaks up; nobody's marker on it.",
-   "text": "FIRST BYSTANDER LOST"
+   "visual": "Label under the broken satellite.",
+   "text": "FIRST BYSTANDER LOST",
+   "beat": true
   },
   {
    "cue": "S97",
@@ -758,15 +762,16 @@
   },
   {
    "cue": "S113",
-   "type": "2D kinetic",
-   "visual": "Time tag.",
+   "type": "3D",
+   "visual": "Tag DAY 3 top-left; night side of Earth.",
    "text": "DAY 3"
   },
   {
    "cue": "S114",
    "type": "3D",
    "visual": "Night side of Earth; the camera drifts down toward the surface.",
-   "text": ""
+   "text": "",
+   "beat": true
   },
   {
    "cue": "S115",
@@ -895,15 +900,16 @@
   },
   {
    "cue": "S136",
-   "type": "2D kinetic",
-   "visual": "Time tag.",
+   "type": "3D",
+   "visual": "Tag DAY 5 top-left; dawn over the ocean.",
    "text": "DAY 5"
   },
   {
    "cue": "S137",
    "type": "3D",
    "visual": "A capsule's parachutes open over the ocean at dawn (safe splashdown).",
-   "text": "CREW SAFE"
+   "text": "CREW SAFE",
+   "beat": true
   },
   {
    "cue": "S138",
@@ -916,15 +922,16 @@
   },
   {
    "cue": "S139",
-   "type": "2D kinetic",
-   "visual": "Time tag.",
+   "type": "2D",
+   "visual": "Tag WEEK 2 top-left; view drops from orbit toward a city street at dusk.",
    "text": "WEEK 2"
   },
   {
    "cue": "S140",
    "type": "2D",
    "visual": "Pull back from the orbit to a busy street at dusk.",
-   "text": "EVERYBODY'S STORY"
+   "text": "EVERYBODY'S STORY",
+   "beat": true
   },
   {
    "cue": "S141",
@@ -1022,15 +1029,16 @@
   },
   {
    "cue": "S156",
-   "type": "2D kinetic",
-   "visual": "Time tag.",
+   "type": "2D explainer",
+   "visual": "Tag YEAR 1+ top-left; decay chart by altitude appears.",
    "text": "YEAR 1+"
   },
   {
    "cue": "S157",
    "type": "2D explainer",
    "visual": "Decay chart by altitude: the 340-mile line sinks into the atmosphere.",
-   "text": "~340 MI: DRAG PULLS IT DOWN"
+   "text": "~340 MI: DRAG PULLS IT DOWN",
+   "beat": true
   },
   {
    "cue": "S158",
@@ -1155,8 +1163,15 @@
   {
    "cue": "S184",
    "type": "2D",
-   "visual": "Row 3 fills; icon: two checkboxes, one unticks.",
+   "visual": "Row 3 fills; icon: a house of cards.",
    "text": "3 · WORKS ONLY WHEN EVERYTHING GOES RIGHT"
+  },
+  {
+   "cue": "S186",
+   "type": "2D",
+   "visual": "The two checkboxes from earlier; one unticks.",
+   "text": "TRACKING + TIME",
+   "beat": true
   },
   {
    "cue": "S188",
@@ -1212,15 +1227,16 @@
   },
   {
    "cue": "S204",
-   "type": "2D",
-   "visual": "Fix 2 row.",
+   "type": "3D",
+   "visual": "Fix 2 label top-left over a capture-spacecraft scene.",
    "text": "2 · CLEAN UP"
   },
   {
    "cue": "S205",
    "type": "3D",
    "visual": "A small capture spacecraft grabbing a dead satellite with an arm and pulling it down.",
-   "text": "ACTIVE DEBRIS REMOVAL"
+   "text": "ACTIVE DEBRIS REMOVAL",
+   "beat": true
   },
   {
    "cue": "S206",
@@ -1231,15 +1247,16 @@
   },
   {
    "cue": "S207",
-   "type": "2D",
-   "visual": "Fix 3 row.",
+   "type": "2D explainer",
+   "visual": "Fix 3 label top-left over the decay chart.",
    "text": "3 · DESIGN TO FAIL SAFELY"
   },
   {
    "cue": "S208",
    "type": "2D explainer",
    "visual": "Decay chart: low orbit clears in years.",
-   "text": "FLY LOW"
+   "text": "FLY LOW",
+   "beat": true
   },
   {
    "cue": "S209",
@@ -1264,14 +1281,15 @@
   {
    "cue": "S212",
    "type": "2D",
-   "visual": "Fix 4 row.",
+   "visual": "Fix 4 label top-left over an open catalog screen.",
    "text": "4 · SHARE THE TRAFFIC DATA"
   },
   {
    "cue": "S213",
    "type": "2D",
    "visual": "Open catalog screen with positions from everyone.",
-   "text": "ONE OPEN CATALOG"
+   "text": "ONE OPEN CATALOG",
+   "beat": true
   },
   {
    "cue": "S214",
@@ -1332,7 +1350,7 @@
   {
    "cue": "S222",
    "type": "End card",
-   "visual": "Night side of Earth with city lights and a thin line of satellites passing over; title text.",
+   "visual": "Night side of Earth with city lights and a thin line of satellites passing over; title text. Then the like-and-subscribe demo below it.",
    "text": "KEEP LOOKING UP"
   },
   {
@@ -1340,6 +1358,7 @@
    "type": "End card",
    "visual": "Like-and-subscribe demo clicks LIKE, SUBSCRIBE and the bell on the spoken words; then 20 s of plain end-screen space with music fading.",
    "text": "LIKE · SUBSCRIBE",
+   "beat": true,
    "hold_after": "S225",
    "hold_seconds": 22
   }
