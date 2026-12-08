@@ -21,7 +21,7 @@ const DROP_L = 900;
 const DROP_R = 1180;
 
 /** Section through the atrium: roof truss, walls, and the three hanging walkways. */
-const AtriumSection: React.FC<{ walkways?: number; drop?: number; glowConn?: number; roofLabel?: number }> = ({ walkways = 1, drop = 0, glowConn = 0, roofLabel = 0 }) => {
+export const AtriumSection: React.FC<{ walkways?: number; drop?: number; glowConn?: number; roofLabel?: number; allConn?: number }> = ({ walkways = 1, drop = 0, glowConn = 0, roofLabel = 0, allConn = 0 }) => {
   const truss = (x0: number, x1: number, key: string) => {
     const n = Math.round((x1 - x0) / 70);
     const w = (x1 - x0) / n;
@@ -89,6 +89,14 @@ const AtriumSection: React.FC<{ walkways?: number; drop?: number; glowConn?: num
         </g>
         {glowConn > 0
           ? [650, 1150].map((x) => <circle key={x} cx={x} cy={479} r={34} stroke={colors.overload} strokeWidth={6} opacity={glowConn} fill="rgba(224,70,58,0.18)" />)
+          : null}
+        {allConn > 0
+          ? [
+              [650, 479], [1150, 479], [650, 729], [1150, 729], [1390, 609], [1530, 609],
+              [650, ROOF], [1150, ROOF], [1390, ROOF], [1530, ROOF],
+            ].map(([x, y], i) => (
+              <circle key={i} cx={x} cy={y} r={26} stroke={colors.load} strokeWidth={5} fill="rgba(212,162,58,0.2)" opacity={ramp(allConn, i * 0.07, i * 0.07 + 0.3)} />
+            ))
           : null}
       </g>
     </svg>

@@ -15,7 +15,7 @@ const PAPER = "#ece5d3";
 /* ---------------- newspaper ---------------- */
 
 /** The front-page sketch: one continuous rod vs. two offset rods. */
-const MiniRods: React.FC<{ circle?: number }> = ({ circle = 0 }) => {
+export const MiniRods: React.FC<{ circle?: number }> = ({ circle = 0 }) => {
   const panel = (x0: number, asBuilt: boolean, label: string) => (
     <g>
       <rect x={x0} y={0} width={250} height={300} fill="#f6f1e4" stroke={INK} strokeWidth={3} />
