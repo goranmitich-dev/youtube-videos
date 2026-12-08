@@ -60,7 +60,8 @@ const voiceoverSegments = (() => {
 })();
 
 /** Music level: lower under narration, up for the title card (the first pause). */
-const MUSIC_FRAMES = Math.floor(285.1 * FPS); // echoes-of-time-v2.mp3 is 285.15 s
+// echoes-of-time-v2.mp3 is 285.15 s, but the last 8.5 s (from 276.6 s) are silence: loop before it.
+const MUSIC_FRAMES = Math.floor(276.4 * FPS);
 const MUSIC_XFADE = 90;
 const title = timeline.shots.find((s) => s.kind === "pause")!;
 

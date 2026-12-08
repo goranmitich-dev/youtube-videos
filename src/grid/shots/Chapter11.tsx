@@ -138,24 +138,33 @@ export const Shot178: React.FC = () => {
   const f = useCurrentFrame();
   const d = shotLen(178);
   const ease = at(178, "S248:ease") - 4;
-  const sun = f < ease;
-  const setpoint = sun ? (f < 30 ? 70 : 71) : f < ease + 24 ? 71 : 70;
+  // 3 PM dissolves into 8 PM over 14 frames: no hard switch of the labels.
+  const x = ramp(f, ease - 7, ease + 7);
+  const layer = (sun: boolean) => {
+    const setpoint = sun ? (f < 30 ? 70 : 71) : f < ease + 24 ? 71 : 70;
+    return (
+      <AbsoluteFill style={{ opacity: sun ? 1 - x : x }}>
+        <SlowZoom durationInFrames={d} from={1.0} to={1.09}>
+          <Room wall={sun ? "#d8b07a" : "#a07a52"} window={[1380, 150]} warm={1} glowAt={[960, 420]} sky={sun ? "#9fb6d2" : "#16204a"}>
+            {sun ? <AbsoluteFill style={{ background: "linear-gradient(115deg, rgba(255,230,160,0.0) 40%, rgba(255,230,160,0.35) 55%, rgba(255,230,160,0) 70%)" }} /> : null}
+            <At x={700} y={480}>
+              <Thermostat setpoint={setpoint} size={360} click={sun ? ramp(f, 28, 32) * (1 - ramp(f, 32, 40)) : ramp(f, ease + 22, ease + 26) * (1 - ramp(f, ease + 26, ease + 34))} />
+            </At>
+          </Room>
+        </SlowZoom>
+        <ClockBox time={sun ? "3:00 PM" : "8:00 PM"} temp={sun ? "2°F" : "−8°F"} hz="60.00 Hz" hzColor={colors.hzGreen} />
+        <At x={960} y={860}>
+          <Badge p={1} color={sun ? colors.window : colors.ice} size={40}>
+            {sun ? "PREHEATED" : "EASING OFF"}
+          </Badge>
+        </At>
+      </AbsoluteFill>
+    );
+  };
   return (
     <AbsoluteFill>
-      <SlowZoom durationInFrames={sun ? ease + 10 : d - ease} from={sun ? 1.0 : 1.04} to={sun ? 1.05 : 1.09}>
-        <Room wall={sun ? "#d8b07a" : "#a07a52"} window={[1380, 150]} warm={1} glowAt={[960, 420]}>
-          {sun ? <AbsoluteFill style={{ background: "linear-gradient(115deg, rgba(255,230,160,0.0) 40%, rgba(255,230,160,0.35) 55%, rgba(255,230,160,0) 70%)" }} /> : null}
-          <At x={700} y={480}>
-            <Thermostat setpoint={setpoint} size={360} click={sun ? ramp(f, 28, 32) * (1 - ramp(f, 32, 40)) : ramp(f, ease + 22, ease + 26) * (1 - ramp(f, ease + 26, ease + 34))} />
-          </At>
-        </Room>
-      </SlowZoom>
-      <ClockBox time={sun ? "3:00 PM" : "8:00 PM"} temp={sun ? "2°F" : "−8°F"} hz="60.00 Hz" hzColor={colors.hzGreen} />
-      <At x={960} y={860}>
-        <Badge p={1} color={sun ? colors.window : colors.ice} size={40}>
-          {sun ? "PREHEATED" : "EASING OFF"}
-        </Badge>
-      </At>
+      {x < 1 ? layer(true) : null}
+      {x > 0 ? layer(false) : null}
     </AbsoluteFill>
   );
 };

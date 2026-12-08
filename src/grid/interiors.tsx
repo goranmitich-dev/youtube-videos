@@ -12,13 +12,14 @@ import { clamp, lerp } from "./ui";
 const OUT = "#0b0f1c";
 
 /** Warm room: wall, floor, a night window with snow, and a lamp glow. `warm` 0 = dark room. */
-export const Room: React.FC<{ wall?: string; floor?: string; window?: [number, number]; warm?: number; children?: React.ReactNode; glowAt?: [number, number] }> = ({
+export const Room: React.FC<{ wall?: string; floor?: string; window?: [number, number]; warm?: number; children?: React.ReactNode; glowAt?: [number, number]; sky?: string }> = ({
   wall = "#c99b62",
   floor = "#6b4a33",
   window = [140, 150],
   warm = 1,
   children,
   glowAt = [960, 400],
+  sky = "#16204a",
 }) => {
   const f = useCurrentFrame();
   return (
@@ -34,7 +35,7 @@ export const Room: React.FC<{ wall?: string; floor?: string; window?: [number, n
         <rect x={0} y={820} width={1920} height={260} fill={floor} />
         <rect x={0} y={810} width={1920} height={14} fill="#3b2a1e" />
         {/* window */}
-        <rect x={window[0]} y={window[1]} width={380} height={360} fill="#16204a" stroke="#4a3626" strokeWidth={16} />
+        <rect x={window[0]} y={window[1]} width={380} height={360} fill={sky} stroke="#4a3626" strokeWidth={16} />
         {Array.from({ length: 18 }, (_, i) => {
           const y = window[1] + ((i * 53 + f * (1.2 + (i % 3) * 0.4)) % 340);
           const x = window[0] + 12 + ((i * 97) % 356);
