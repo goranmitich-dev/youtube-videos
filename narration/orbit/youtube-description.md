@@ -70,12 +70,25 @@ All other visuals are original 3D animation and graphics made for this video. Th
 - **End screen:** the last 20 seconds (from about 11:12) are plain background for YouTube's end-screen elements.
 - **Length:** 11:32.
 
-## Title options (pick one)
+## Title options (owner asked: viral, and clear it's a scenario of intentional satellite destruction)
 
-1. What If Someone Started a Chain Reaction in Orbit?
-2. One Attack Could Close Earth's Orbit for a Generation
-3. How One Attack Could Shut Down Space for 50 Years
-4. The Kessler Syndrome: What Happens If Someone Breaks Orbit on Purpose
-5. A Million New Satellites, and One Attack: The Kessler Scenario
+"What if" framing:
+1. What If Someone Destroyed Satellites on Purpose?
+2. What If an Enemy Blew Up Our Satellites? A Chain Reaction Scenario
+3. What Happens If Someone Starts Destroying Satellites?
+4. What If Someone Shot Down Satellites to Trigger a Chain Reaction?
 
-My pick: **1** for curiosity, with a thumbnail that shows the moment the first satellite shatters; or **2** if you want the stakes up front.
+Stakes up front:
+5. One Satellite Attack Could Close Space for 50 Years
+6. Destroy 4 Satellites, Lose the Whole Sky: A Kessler Scenario
+7. How Blowing Up 4 Satellites Could Shut Down Orbit for a Generation
+8. 4 Missiles, 1 Chain Reaction: What If Someone Attacked Our Satellites?
+
+Timeline hook:
+9. Someone Destroys Satellites on Purpose. Here's the Next 50 Years.
+10. Hour 1 to Year 50: What If Someone Attacked Earth's Satellites?
+
+News tie-in:
+11. A Million New Satellites, and Someone Blows One Up. What Happens?
+
+Picks: 1 (cleanest), 8 (most viral), 5 (stakes; pair with a SCENARIO tag on the thumbnail). A/B set: 1, 8, 9.
