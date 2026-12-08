@@ -9,6 +9,9 @@ import { Shot12, Shot13, Shot14, Shot15, Shot16, Shot17, Shot18, Shot19, Shot20,
 import { Shot24, Shot25, Shot26, Shot27, Shot28, Shot29, Shot30, Shot31, Shot32, Shot33, Shot34, Shot35, Shot36, Shot37, Shot38, Shot39, Shot40, Shot41, Shot42 } from "./shots/Chapter3";
 import { Shot43, Shot44, Shot45, Shot46, Shot47, Shot48, Shot49, Shot50, Shot51, Shot52, Shot53, Shot54, Shot55, Shot56, Shot57, Shot58 } from "./shots/Chapter4";
 import { Shot59, Shot60, Shot61, Shot62, Shot63, Shot64, Shot65, Shot66, Shot67, Shot68, Shot69, Shot70, Shot71, Shot72, Shot73, Shot74, Shot75, Shot76, Shot77, Shot78, Shot79 } from "./shots/Chapter5";
+import { Shot80, Shot81, Shot82, Shot83, Shot84, Shot85, Shot86, Shot87, Shot88, Shot89, Shot90, Shot91 } from "./shots/Chapter6";
+import { Shot92, Shot93, Shot94, Shot95, Shot96, Shot97, Shot98, Shot99, Shot100, Shot101, Shot102, Shot103, Shot104, Shot105, Shot106 } from "./shots/Chapter7";
+import { Shot107, Shot108, Shot109, Shot110, Shot111, Shot112, Shot113, Shot114, Shot115, Shot116, Shot117, Shot118, Shot119, Shot120 } from "./shots/Chapter8";
 import { colors, fonts } from "./theme";
 import { Finish, GridBackground, ScenarioTag } from "./ui";
 
@@ -18,6 +21,7 @@ const SHOTS: Record<number, React.FC> = {
   12: Shot12, 13: Shot13, 14: Shot14, 15: Shot15, 16: Shot16, 17: Shot17, 18: Shot18, 19: Shot19, 20: Shot20, 21: Shot21, 22: Shot22, 23: Shot23,
   24: Shot24, 25: Shot25, 26: Shot26, 27: Shot27, 28: Shot28, 29: Shot29, 30: Shot30, 31: Shot31, 32: Shot32, 33: Shot33, 34: Shot34, 35: Shot35, 36: Shot36, 37: Shot37, 38: Shot38, 39: Shot39, 40: Shot40, 41: Shot41, 42: Shot42, 43: Shot43, 44: Shot44, 45: Shot45, 46: Shot46, 47: Shot47, 48: Shot48, 49: Shot49, 50: Shot50, 51: Shot51, 52: Shot52, 53: Shot53, 54: Shot54, 55: Shot55, 56: Shot56, 57: Shot57, 58: Shot58,
   59: Shot59, 60: Shot60, 61: Shot61, 62: Shot62, 63: Shot63, 64: Shot64, 65: Shot65, 66: Shot66, 67: Shot67, 68: Shot68, 69: Shot69, 70: Shot70, 71: Shot71, 72: Shot72, 73: Shot73, 74: Shot74, 75: Shot75, 76: Shot76, 77: Shot77, 78: Shot78, 79: Shot79,
+  80: Shot80, 81: Shot81, 82: Shot82, 83: Shot83, 84: Shot84, 85: Shot85, 86: Shot86, 87: Shot87, 88: Shot88, 89: Shot89, 90: Shot90, 91: Shot91, 92: Shot92, 93: Shot93, 94: Shot94, 95: Shot95, 96: Shot96, 97: Shot97, 98: Shot98, 99: Shot99, 100: Shot100, 101: Shot101, 102: Shot102, 103: Shot103, 104: Shot104, 105: Shot105, 106: Shot106, 107: Shot107, 108: Shot108, 109: Shot109, 110: Shot110, 111: Shot111, 112: Shot112, 113: Shot113, 114: Shot114, 115: Shot115, 116: Shot116, 117: Shot117, 118: Shot118, 119: Shot119, 120: Shot120,
 };
 
 const Placeholder: React.FC<{ n: number }> = ({ n }) => {
