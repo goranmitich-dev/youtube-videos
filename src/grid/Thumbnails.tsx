@@ -53,7 +53,7 @@ export const GridNoPower: React.FC = () => (
 /* 3. IT STARTS HERE: an iced line arcing onto a snowy branch at dusk; glow and red ellipse on the arc */
 export const GridItStarts: React.FC<{ circle?: Ellipse }> = ({ circle = [858, 500, 150, 110, -20] }) => (
   <AbsoluteFill>
-    <Photo src="grid/thumbs/arc3.png" style={{ filter: "brightness(1.08) contrast(1.05) saturate(1.1)" }} />
+    <Photo src="grid/thumbs/arc4.png" style={{ filter: "brightness(1.08) contrast(1.05) saturate(1.1)" }} />
     {/* darker sky (top and right), the iced pole and lines stay bright */}
     <AbsoluteFill style={{ background: "linear-gradient(195deg, rgba(4,8,26,0.62) 0%, rgba(4,8,26,0.42) 35%, rgba(4,8,26,0) 62%)" }} />
     {/* a bigger flash, so the arc reads at phone size */}
