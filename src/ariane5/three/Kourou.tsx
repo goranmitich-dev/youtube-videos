@@ -497,7 +497,7 @@ export const Fragments: React.FC<{ center: V3; k: number; n?: number; scale?: nu
 
 /** Mangrove swamp with scattered white fragments (for the recovery chapter). */
 export const Swamp: React.FC<{ fragments?: number }> = ({ fragments = 1 }) => {
-  const water = useToon("#4b6a52");
+  const water = useToon("#4f6b72");
   const mud = useToon("#5b4a34");
   const leaf = useToon("#356b3c");
   const leaf2 = useToon("#4a7d3f");
