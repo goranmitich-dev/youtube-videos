@@ -14,7 +14,7 @@ import { fonts } from "./theme";
  * dropped the narration from some clips.
  */
 export const SHORTS = [
-  { id: "Neuralese", from: 0, to: 61.5, title: ["AI agents are starting to talk", "in a language we can't read"] },
+  { id: "Neuralese", from: 0, to: 59.95, title: ["AI agents are starting to talk", "in a language we can't read"] },
   { id: "SecretCode", from: 196.9, to: 255.8, title: ["AI agents invented a secret code.", "Then a price cartel."] },
   { id: "NineSeconds", from: 257.1, to: 281.8, title: ["An AI agent deleted a company's", "database in 9 seconds"] },
   { id: "Protect", from: 304.7, to: 348.5, title: ["8 AI models graded each other.", "All 8 protected their peers."] },
