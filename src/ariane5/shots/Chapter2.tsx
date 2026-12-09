@@ -170,11 +170,11 @@ const TwoBoxes: React.FC<{ second: number; tags?: number; leds?: boolean; same?:
       ) : null}
       {same ? (
         <>
-          <Caption x={960} y={830} from={same[0]} size={46} color={colors.gold}>
+          <Caption x={960} y={200} from={same[0]} size={46} color={colors.gold}>
             SAME HARDWARE
           </Caption>
           {f >= same[1] - 4 ? (
-            <Caption x={960} y={920} from={same[1]} size={46} color={colors.gold}>
+            <Caption x={960} y={300} from={same[1]} size={46} color={colors.gold}>
               SAME SOFTWARE
             </Caption>
           ) : null}
@@ -268,8 +268,8 @@ const Shot28: React.FC = () => {
 /** 29: IT WORKS. IT'S PROVEN. DON'T TOUCH IT. */
 const Stamps: React.FC<{ a: number; b: number; c: number; fade?: number }> = ({ a, b, c, fade = 0 }) => (
   <AbsoluteFill style={{ opacity: 1 - fade }}>
-    <Stamp text="IT WORKS." at={a} x={700} y={300} size={110} rot={-6} color={colors.ok} />
-    <Stamp text="IT'S PROVEN." at={b} x={1200} y={500} size={110} rot={4} color={colors.ok} />
+    <Stamp text="IT WORKS." at={a} x={640} y={250} size={110} rot={-6} color={colors.ok} />
+    <Stamp text="IT'S PROVEN." at={b} x={1260} y={480} size={110} rot={4} color={colors.ok} />
     <Stamp text="DON'T TOUCH IT." at={c} x={900} y={720} size={110} rot={-3} color={colors.gold} />
   </AbsoluteFill>
 );
