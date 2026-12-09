@@ -35,17 +35,29 @@ Open PowerShell in the project folder (`cd $env:USERPROFILE\youtube-videos`):
 
 - Big files are not in GitHub: `out/`, `review/` (finished videos) and `public/*/voiceover.wav`. The voiceover `.mp3` files are. To make a `.wav` from one: `ffmpeg -i public\hyatt\voiceover.mp3 public\hyatt\voiceover.wav`.
 - ElevenLabs, vidIQ and the other connectors are claude.ai account connectors, not software on the computer; they work in any Claude session on your account.
-- To let a cloud Claude session work on this computer directly: Claude desktop app → Settings → Claude Code → Remote Control, and share the `youtube-videos` folder.
+- To work with Claude on this computer directly: in the Claude desktop app, start a Claude Code session in the `youtube-videos` folder. Turn on Settings → Claude Code → Remote Control → Connect new sessions to Remote Control to reach that session from your other devices.
 
 ## Working on the desktop and the laptop
 
-The desktop is the main computer; the laptop is used now and then.
+The desktop is the main computer; the laptop is used now and then. GitHub is the hand-off between them; nothing syncs by itself.
 
-GitHub is the hand-off between the desktop and the laptop; nothing syncs by itself.
+### The routine
 
-- **Before you start** on either computer: `git pull`.
-- **Before you leave**: commit and push (`git add -A`, `git commit -m "..."`, `git push`), or ask Claude to. Unpushed work stays on that computer.
-- **Files GitHub doesn't carry** (`out\`, `review\`, `public\*\voiceover.wav`): rebuild the `.wav` from the `.mp3` with ffmpeg (see Notes), re-render `out\` clips, and copy finished videos from `review\` by USB drive or cloud storage if you need them.
-- **Remote Control**: share the `youtube-videos` folder on each computer you want Claude to work on directly. A cloud session stays tied to the first computer it connects to, so start a new session to switch computers.
+1. **When you sit down** at either computer: `git pull` in the project folder.
+2. **When you finish**: commit and push (`git add -A`, `git commit -m "..."`, `git push`), or ask Claude to "commit and push". Unpushed work stays only on that computer.
+3. **Don't work on the same video on both computers at once** without pushing and pulling in between, or the two copies can conflict.
+
+### What carries over
+
+| What | How |
+| --- | --- |
+| Project files: scripts, shot lists, code, captions, thumbnails, voiceover `.mp3` | GitHub (push on one computer, `git pull` on the other) |
+| Voiceover `.wav` (`public\*\voiceover.wav`) | Not in GitHub: remake it from the `.mp3` with ffmpeg on each computer (see Notes) |
+| Finished videos (`out\`, `review\`) | Not in GitHub: re-render, or copy by USB drive or cloud storage |
+| Claude sessions | A Claude Code session started in the Claude desktop app runs on that computer and uses its files. With **Settings → Claude Code → Remote Control → Connect new sessions to Remote Control** on, you can open it from the other computer or your phone, as long as the computer it runs on is on, awake and has the Claude app open. |
+| ElevenLabs, vidIQ, GitHub | Account connectors and logins, the same on both computers |
+
+### Other tips
+
 - **Going back to the laptop** after a while: `git pull` first, and if setup ever changes, run `setup-windows.ps1` again (it skips what's already installed).
 - **Long renders and transcriptions**: set Power & sleep to "Never" for the run, and keep the laptop plugged in. If a work network blocks a download, run the step again on another network.
