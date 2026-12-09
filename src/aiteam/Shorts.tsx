@@ -8,7 +8,9 @@ import { fonts } from "./theme";
 /**
  * Shorts cut from the finished AI video, at sentence boundaries (times in seconds of the full video).
  * Each has a vertical (1080×1920) and a horizontal (1920×1080) version. The scenario tag and clock are
- * hidden: the clips stand alone. Audio fades are added after rendering (ffmpeg afade).
+ * hidden: the clips stand alone. The soundtrack is replaced after rendering with the same span of the finished
+ * full video (out/aiteam-full.mp4), with short fades: rendering the voiceover inside a deeply shifted Sequence
+ * dropped the narration from some clips.
  */
 export const SHORTS = [
   { id: "Neuralese", from: 0, to: 61.5, title: ["AI agents are starting to talk", "in a language we can't read"] },
