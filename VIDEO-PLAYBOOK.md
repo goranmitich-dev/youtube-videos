@@ -301,3 +301,10 @@ The full guide is `narration/vasa/style-guide.md`. In short:
 - **ElevenLabs downloads:** use the generation's full `content_url` (with its `response-content-disposition` query); a shortened URL returns an HTML error page.
 - **Thumbnail prompts:** words like "struck" or "hit by a missile" can trip the content filter (generation blocked). Describe the result (a satellite shattering, fragments flying) instead of the attack.
 - **Archival photos:** a night photo (Crew-5 splashdown) was too dark on screen; a daytime one (Crew-4) worked. Prefer daylight shots.
+
+## 17. Publishing to the channel (owner's rules, from video 6)
+
+- **Never make anything public without the owner's approval.** Every upload (videos, Shorts, anything) goes up as **private** first. Switch it to public, unlisted or scheduled only after the owner says so for that item.
+- Uploads go through the vidIQ connector, which is linked to the Engineered to Fail channel (@engineeredtofailucs): `vidiq_video_upload` (localFile) → `vidiq_social_post_draft_create` (YouTube, `privacyStatus: "private"`) → show the draft → `vidiq_social_post_publish` only after the owner says "post it". Record the YouTube video ID in `narration/<video>/youtube-upload.json`.
+- **Thumbnails:** from video 6 on, the owner makes thumbnails elsewhere. Don't generate or lay out thumbnails unless asked.
+- **Shorts:** cut from the finished video at sentence boundaries, in both vertical (1080×1920) and horizontal (1920×1080) forms, and send them for review before any upload.

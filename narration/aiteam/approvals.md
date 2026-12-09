@@ -18,3 +18,6 @@ Given 2026-12-09, after the storyboard ("Approved. Come on, let's move forward m
 - Archival photos, full render, description, chapters and titles: go ahead without stopping.
 - Thumbnail: final layout of the approved draft; extra AI images capped at 3,000 credits.
 - Everything is sent for the owner's final review.
+
+## Publishing rule (2026-12-09)
+"Anytime we upload anything to the channel, do not make it public until I approve first." Uploads go up private; public only on the owner's explicit approval per item. Thumbnails: the owner makes them elsewhere.
