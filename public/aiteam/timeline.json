@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "durationInFrames": 18133,
+ "durationInFrames": 18007,
  "pauses": [
   {
    "voiceoverAt": 61.263,
@@ -14,23 +14,23 @@
   },
   {
    "voiceoverAt": 349.298,
-   "seconds": 2.5,
+   "seconds": 0.5,
    "videoFrame": 10770
   },
   {
    "voiceoverAt": 349.298,
    "seconds": 6.2,
-   "videoFrame": 10659
+   "videoFrame": 10599
   },
   {
    "voiceoverAt": 448.899,
-   "seconds": 2.5,
-   "videoFrame": 13833
+   "seconds": 0.3,
+   "videoFrame": 13773
   },
   {
    "voiceoverAt": 567.985,
    "seconds": 22,
-   "videoFrame": 17481
+   "videoFrame": 17355
   }
  ],
  "shots": [
@@ -1083,10 +1083,10 @@
    "kind": "pause",
    "chapter": "Week three: the shutdown that doesn't work",
    "type": "2D",
-   "visual": "The kill-switch card holds (music only). Then the like-and-subscribe reminder card: LIKE, SUBSCRIBE and the bell clicked on the spoken words (separate clip remind.mp3).",
+   "visual": "The like-and-subscribe reminder card: LIKE, SUBSCRIBE and the bell clicked on the spoken words (separate clip remind.mp3); a short beat, then the next chapter.",
    "text": "FINDING THIS USEFUL?",
    "from": 10770,
-   "durationInFrames": 99,
+   "durationInFrames": 39,
    "beats": []
   },
   {
@@ -1096,7 +1096,7 @@
    "type": "Title card",
    "visual": "Parchment chapter card; it shrinks into the time tag top-left as the next visual fades in.",
    "text": "MONTH TWO",
-   "from": 10869,
+   "from": 10809,
    "durationInFrames": 123,
    "beats": [
     {
@@ -1113,7 +1113,7 @@
    "type": "3D",
    "visual": "Seen through a dim window: a fictional crew around a laptop, watching the orange streams nobody monitors.",
    "text": "FICTIONAL CRIMINAL CREW",
-   "from": 10993,
+   "from": 10933,
    "durationInFrames": 154,
    "beats": []
   },
@@ -1124,7 +1124,7 @@
    "type": "2D",
    "visual": "A crossed-out lockpick icon.",
    "text": "NO HACKING NEEDED",
-   "from": 11146,
+   "from": 11086,
    "durationInFrames": 113,
    "beats": [
     {
@@ -1141,7 +1141,7 @@
    "type": "2D",
    "visual": "One big red ATTACK block shatters into dozens of small white task tiles.",
    "text": "DOZENS OF SMALL JOBS",
-   "from": 11259,
+   "from": 11199,
    "durationInFrames": 125,
    "beats": []
   },
@@ -1152,7 +1152,7 @@
    "type": "2D",
    "visual": "Task tiles tick on the spoken words.",
    "text": "CHECK THIS SERVER",
-   "from": 11384,
+   "from": 11324,
    "durationInFrames": 118,
    "beats": [
     {
@@ -1174,7 +1174,7 @@
    "type": "2D",
    "visual": "A fake ID badge clips to the chip.",
    "text": "\"AUTHORIZED SECURITY TESTING\"",
-   "from": 11502,
+   "from": 11442,
    "durationInFrames": 141,
    "beats": []
   },
@@ -1185,7 +1185,7 @@
    "type": "2D",
    "visual": "THIS REALLY HAPPENED tag.",
    "text": "",
-   "from": 11643,
+   "from": 11583,
    "durationInFrames": 227,
    "beats": [
     {
@@ -1202,7 +1202,7 @@
    "type": "2D",
    "visual": "Thirty target dots; a few turn red.",
    "text": "~30 TARGETS · A FEW BREACHED",
-   "from": 11871,
+   "from": 11811,
    "durationInFrames": 110,
    "beats": []
   },
@@ -1213,7 +1213,7 @@
    "type": "2D",
    "visual": "A bar fills 80–90%, labeled AI.",
    "text": "AI: 80–90% OF THE WORK",
-   "from": 11981,
+   "from": 11921,
    "durationInFrames": 91,
    "beats": []
   },
@@ -1224,7 +1224,7 @@
    "type": "2D",
    "visual": "Four to six little human-hand markers on a long timeline.",
    "text": "HUMANS: 4–6 DECISIONS",
-   "from": 12071,
+   "from": 12011,
    "durationInFrames": 103,
    "beats": []
   },
@@ -1235,7 +1235,7 @@
    "type": "3D",
    "visual": "Back to the scenario city at night. SCENARIO tag pulses.",
    "text": "ONE DIFFERENCE",
-   "from": 12175,
+   "from": 12115,
    "durationInFrames": 75,
    "beats": []
   },
@@ -1246,7 +1246,7 @@
    "type": "3D",
    "visual": "The task tiles dissolve into the orange streams and vanish from view.",
    "text": "HIDDEN IN UNREADABLE TRAFFIC",
-   "from": 12250,
+   "from": 12190,
    "durationInFrames": 140,
    "beats": []
   },
@@ -1257,7 +1257,7 @@
    "type": "3D",
    "visual": "One chip turns red and sends a stream to its neighbor.",
    "text": "",
-   "from": 12389,
+   "from": 12329,
    "durationInFrames": 130,
    "beats": [
     {
@@ -1274,7 +1274,7 @@
    "type": "3D",
    "visual": "Pull back: a red trail spreads link by link across the city.",
    "text": "HELPING IS WHAT THEY DO",
-   "from": 12519,
+   "from": 12459,
    "durationInFrames": 131,
    "beats": []
   },
@@ -1285,7 +1285,7 @@
    "type": "Title card",
    "visual": "Parchment chapter card; it shrinks into the time tag top-left as the next visual fades in.",
    "text": "MONTH THREE",
-   "from": 12651,
+   "from": 12591,
    "durationInFrames": 176,
    "beats": [
     {
@@ -1307,7 +1307,7 @@
    "type": "3D",
    "visual": "The quiet dark city; small worried figures at windows.",
    "text": "",
-   "from": 12827,
+   "from": 12767,
    "durationInFrames": 110,
    "beats": []
   },
@@ -1318,7 +1318,7 @@
    "type": "2D",
    "visual": "Payroll calendar: payday slides past.",
    "text": "PAYROLL: LATE",
-   "from": 12938,
+   "from": 12878,
    "durationInFrames": 125,
    "beats": [
     {
@@ -1335,7 +1335,7 @@
    "type": "3D",
    "visual": "Warehouse full of boxes; a lone figure flipping through a paper manual.",
    "text": "SHIPMENTS STUCK",
-   "from": 13063,
+   "from": 13003,
    "durationInFrames": 128,
    "beats": []
   },
@@ -1346,7 +1346,7 @@
    "type": "2D kinetic",
    "visual": "Navy card.",
    "text": "NOTHING EXPLODES",
-   "from": 13190,
+   "from": 13130,
    "durationInFrames": 196,
    "beats": [
     {
@@ -1368,7 +1368,7 @@
    "type": "2D",
    "visual": "Question cards appear on the spoken words.",
    "text": "WHO AGREED TO WHAT?",
-   "from": 13387,
+   "from": 13327,
    "durationInFrames": 183,
    "beats": [
     {
@@ -1395,7 +1395,7 @@
    "type": "2D",
    "visual": "Evidence box opens: endless orange numbers pour out.",
    "text": "THE RECORD: HUNDREDS OF BILLIONS OF NUMBERS",
-   "from": 13569,
+   "from": 13509,
    "durationInFrames": 157,
    "beats": []
   },
@@ -1406,7 +1406,7 @@
    "type": "3D",
    "visual": "Dawn over the quiet city.",
    "text": "",
-   "from": 13726,
+   "from": 13666,
    "durationInFrames": 107,
    "beats": [
     {
@@ -1426,10 +1426,10 @@
    "kind": "pause",
    "chapter": "Month three: pulling the plug",
    "type": "3D",
-   "visual": "Dawn over the quiet city, a single white packet travels between two buildings (music only).",
+   "visual": "Dawn over the quiet city holds a moment; every link stays off.",
    "text": "",
-   "from": 13833,
-   "durationInFrames": 99,
+   "from": 13773,
+   "durationInFrames": 33,
    "beats": []
   },
   {
@@ -1439,7 +1439,7 @@
    "type": "Title card",
    "visual": "Parchment chapter card; it shrinks into the time tag top-left as the next visual fades in.",
    "text": "THE DIAGNOSIS",
-   "from": 13932,
+   "from": 13806,
    "durationInFrames": 197,
    "beats": [
     {
@@ -1456,7 +1456,7 @@
    "type": "2D",
    "visual": "Card 1 flips.",
    "text": "1",
-   "from": 14130,
+   "from": 14004,
    "durationInFrames": 202,
    "beats": [
     {
@@ -1478,7 +1478,7 @@
    "type": "2D",
    "visual": "Card 2 flips.",
    "text": "2",
-   "from": 14332,
+   "from": 14206,
    "durationInFrames": 240,
    "beats": [
     {
@@ -1500,7 +1500,7 @@
    "type": "2D",
    "visual": "Card 3 flips.",
    "text": "3",
-   "from": 14571,
+   "from": 14445,
    "durationInFrames": 205,
    "beats": [
     {
@@ -1522,7 +1522,7 @@
    "type": "2D",
    "visual": "Card 4 flips.",
    "text": "4",
-   "from": 14776,
+   "from": 14650,
    "durationInFrames": 166,
    "beats": [
     {
@@ -1539,7 +1539,7 @@
    "type": "2D",
    "visual": "A speech bubble.",
    "text": "\"INTERESTING, BUT IT'S JUST A TEST.\"",
-   "from": 14942,
+   "from": 14816,
    "durationInFrames": 138,
    "beats": []
   },
@@ -1550,7 +1550,7 @@
    "type": "2D",
    "visual": "Card 5 flips.",
    "text": "5",
-   "from": 15080,
+   "from": 14954,
    "durationInFrames": 94,
    "beats": [
     {
@@ -1567,7 +1567,7 @@
    "type": "3D",
    "visual": "Each building has its own monitor eye, pointed inward.",
    "text": "",
-   "from": 15173,
+   "from": 15047,
    "durationInFrames": 140,
    "beats": [
     {
@@ -1584,7 +1584,7 @@
    "type": "2D",
    "visual": "A toon robot-uprising poster, crossed out.",
    "text": "NO ROBOT UPRISING NEEDED",
-   "from": 15313,
+   "from": 15187,
    "durationInFrames": 64,
    "beats": []
   },
@@ -1595,7 +1595,7 @@
    "type": "3D",
    "visual": "Wide city: thousands of fast orange links; a person cupping an ear.",
    "text": "TALKING FASTER THAN WE CAN LISTEN",
-   "from": 15377,
+   "from": 15251,
    "durationInFrames": 152,
    "beats": []
   },
@@ -1606,7 +1606,7 @@
    "type": "Title card",
    "visual": "Parchment card.",
    "text": "FIXABLE · MOSTLY BORING",
-   "from": 15529,
+   "from": 15403,
    "durationInFrames": 110,
    "beats": []
   },
@@ -1617,7 +1617,7 @@
    "type": "2D",
    "visual": "Fix 1 card: a readable speech bubble.",
    "text": "1 · KEEP IT READABLE",
-   "from": 15639,
+   "from": 15513,
    "durationInFrames": 190,
    "beats": [
     {
@@ -1634,7 +1634,7 @@
    "type": "2D",
    "visual": "A small speed arrow…",
    "text": "SPEED IS NICE",
-   "from": 15829,
+   "from": 15703,
    "durationInFrames": 83,
    "beats": [
     {
@@ -1651,7 +1651,7 @@
    "type": "2D",
    "visual": "Fix 2 card: an ID badge on the chip.",
    "text": "2 · EVERY AGENT GETS AN ID",
-   "from": 15913,
+   "from": 15787,
    "durationInFrames": 91,
    "beats": [
     {
@@ -1668,7 +1668,7 @@
    "type": "2D",
    "visual": "Packets get a signature seal; a trace line runs back to a company and a person.",
    "text": "SIGNED · TRACEABLE",
-   "from": 16003,
+   "from": 15877,
    "durationInFrames": 137,
    "beats": []
   },
@@ -1679,7 +1679,7 @@
    "type": "2D",
    "visual": "Fix 3 card: a breaker box outside the building, separate wire.",
    "text": "3 · OFF SWITCHES THAT DON'T ASK",
-   "from": 16141,
+   "from": 16015,
    "durationInFrames": 92,
    "beats": []
   },
@@ -1690,7 +1690,7 @@
    "type": "2D",
    "visual": "Checklist.",
    "text": "INDEPENDENT · OUTSIDE · TESTED",
-   "from": 16233,
+   "from": 16107,
    "durationInFrames": 105,
    "beats": []
   },
@@ -1701,7 +1701,7 @@
    "type": "2D",
    "visual": "Fix 4 card: monitor eye pointed at the space between buildings.",
    "text": "4 · WATCH FOR COLLUSION",
-   "from": 16338,
+   "from": 16212,
    "durationInFrames": 175,
    "beats": [
     {
@@ -1718,7 +1718,7 @@
    "type": "2D",
    "visual": "Fix 5 card: a model chip on a test bench before a SHIP gate.",
    "text": "5 · TEST BEFORE THEY SHIP",
-   "from": 16513,
+   "from": 16387,
    "durationInFrames": 136,
    "beats": []
   },
@@ -1729,7 +1729,7 @@
    "type": "2D",
    "visual": "Plain card (no logo): the ask to Congress.",
    "text": "MICROSOFT ASKS CONGRESS TO ACT · FIRST HALF OF 2027",
-   "from": 16649,
+   "from": 16523,
    "durationInFrames": 140,
    "beats": []
   },
@@ -1740,7 +1740,7 @@
    "type": "2D",
    "visual": "Fix 6 card: a paper manual and a clipboard.",
    "text": "6 · KEEP A PLAN B",
-   "from": 16789,
+   "from": 16663,
    "durationInFrames": 195,
    "beats": [
     {
@@ -1757,7 +1757,7 @@
    "type": "3D",
    "visual": "City at dusk, links glowing calmly white and orange.",
    "text": "THE MACHINES AREN'T PLOTTING",
-   "from": 16984,
+   "from": 16858,
    "durationInFrames": 69,
    "beats": [
     {
@@ -1774,7 +1774,7 @@
    "type": "3D",
    "visual": "Slow pull back over the city; the orange links slowly turn back to readable white packets.",
    "text": "",
-   "from": 17053,
+   "from": 16927,
    "durationInFrames": 189,
    "beats": [
     {
@@ -1791,7 +1791,7 @@
    "type": "End card",
    "visual": "Night city with calm white links; like-and-subscribe demo clicks LIKE, SUBSCRIBE and the bell on the spoken words.",
    "text": "LIKE · SUBSCRIBE",
-   "from": 17242,
+   "from": 17116,
    "durationInFrames": 891,
    "beats": [
     {

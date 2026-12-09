@@ -810,9 +810,9 @@
   },
   {
    "pause_after": "S119",
-   "seconds": 2.5,
+   "seconds": 0.5,
    "type": "2D",
-   "visual": "The kill-switch card holds (music only). Then the like-and-subscribe reminder card: LIKE, SUBSCRIBE and the bell clicked on the spoken words (separate clip remind.mp3).",
+   "visual": "The like-and-subscribe reminder card: LIKE, SUBSCRIBE and the bell clicked on the spoken words (separate clip remind.mp3); a short beat, then the next chapter.",
    "text": "FINDING THIS USEFUL?",
    "hold_after": "S119",
    "hold_seconds": 6.2
@@ -1069,9 +1069,9 @@
   },
   {
    "pause_after": "S157",
-   "seconds": 2.5,
+   "seconds": 0.3,
    "type": "3D",
-   "visual": "Dawn over the quiet city, a single white packet travels between two buildings (music only).",
+   "visual": "Dawn over the quiet city holds a moment; every link stays off.",
    "text": ""
   },
   {

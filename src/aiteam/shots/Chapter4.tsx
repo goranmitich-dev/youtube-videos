@@ -33,7 +33,7 @@ const Shot35: React.FC = () => {
             <Pin3D cam={cam} p={chipPos(A)} text="COMPANY A" f={g} from={b + 4} />
             <Pin3D cam={cam} p={chipPos(B)} text="COMPANY B" f={g} from={b + 10} />
             <div style={{ position: "absolute", left: 960, top: 300, translate: "-50% -50%", opacity: ramp(g, b + 16, b + 28) }}>
-              <div style={{ width: 200, height: 250, background: AI.paper, border: "4px solid #000", boxShadow: "10px 12px 0 rgba(0,0,0,0.4)", padding: 20, fontFamily: fonts.serif, fontWeight: 700, fontSize: 34 }}>
+              <div style={{ width: 250, height: 260, boxSizing: "border-box", background: AI.paper, border: "4px solid #000", boxShadow: "10px 12px 0 rgba(0,0,0,0.4)", padding: 20, fontFamily: fonts.serif, fontWeight: 700, fontSize: 30, letterSpacing: 1, textAlign: "center" }}>
                 CONTRACT
                 {[0, 1, 2, 3].map((k) => (
                   <div key={k} style={{ height: 8, background: "#999", marginTop: 18, width: `${90 - k * 12}%` }} />

@@ -144,7 +144,7 @@ sh("S117","2D","The OFF switch sits off the path.","A GOAL IS EASIER WITH THE TE
 sh("S118","3D","Engineer figure types WHY? into a console.","")
 sh("S119","3D","The reply comes back as a wall of orange digits.","THE MESSAGES ARE NUMBERS")
 sh("S119:numbers","2D","Concept card: a kill switch whose wire runs straight through the machine it is meant to switch off.","",beat=True)
-pause("S119",2.5,"2D","The kill-switch card holds (music only). Then the like-and-subscribe reminder card: LIKE, SUBSCRIBE and the bell clicked on the spoken words (separate clip remind.mp3).","FINDING THIS USEFUL?",hold_after="S119",hold_seconds=6.2)
+pause("S119",0.5,"2D","The like-and-subscribe reminder card: LIKE, SUBSCRIBE and the bell clicked on the spoken words (separate clip remind.mp3); a short beat, then the next chapter.","FINDING THIS USEFUL?",hold_after="S119",hold_seconds=6.2)
 
 ch("Month two: someone else notices")
 sh("S120","Title card","Parchment chapter card; it shrinks into the time tag top-left as the next visual fades in.","MONTH TWO")
@@ -187,7 +187,7 @@ sh("S154","2D","Evidence box opens: endless orange numbers pour out.","THE RECOR
 sh("S155","3D","Dawn over the quiet city.","")
 sh("S156","2D kinetic","Text, quiet.","NOT THE OUTAGE",beat=True)
 sh("S157","2D kinetic","Second line.","THE TRUST",beat=True)
-pause("S157",2.5,"3D","Dawn over the quiet city, a single white packet travels between two buildings (music only).","")
+pause("S157",0.3,"3D","Dawn over the quiet city holds a moment; every link stays off.","")
 
 ch("The diagnosis")
 sh("S158","Title card","Parchment chapter card; it shrinks into the time tag top-left as the next visual fades in.","THE DIAGNOSIS")

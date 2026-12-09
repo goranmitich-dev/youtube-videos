@@ -517,28 +517,16 @@ const Shot66: React.FC = () => {
   );
 };
 
-/** 67 (music only): the reminder finishes; the kill-switch card returns. */
+/** 67 (music only): a short beat on the reminder card, then the next chapter. */
 const Shot67: React.FC = () => {
   const f = useCurrentFrame();
   const s = shotByNumber(67);
   const g = f + s.from - REMIND_FROM;
-  const bell = remindClicks()[2];
-  const out = Math.max(0, bell + 16 - (s.from - REMIND_FROM));
-  const back = ramp(f, out, out + 16);
   return (
     <AbsoluteFill>
-      {back > 0 ? (
-        <AbsoluteFill style={{ opacity: back }}>
-          <KillSwitchCard p={1} />
-        </AbsoluteFill>
-      ) : null}
-      {back < 1 ? (
-        <AbsoluteFill style={{ opacity: 1 - back }}>
-          <Dark>
-            <LikeSubscribe g={g} clicks={remindClicks()} title="FINDING THIS USEFUL?" />
-          </Dark>
-        </AbsoluteFill>
-      ) : null}
+      <Dark>
+        <LikeSubscribe g={g} clicks={remindClicks()} title="FINDING THIS USEFUL?" />
+      </Dark>
     </AbsoluteFill>
   );
 };

@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
+import { AbsoluteFill, interpolate, Sequence, useCurrentFrame } from "remotion";
 import { rand } from "../../gimli/three/toon";
 import { useEnter } from "../../grid/ui";
 import { CrossOut } from "../../orbit/icons";
@@ -7,7 +7,7 @@ import { AI, Bubble, ChipIcon, NumberWall, PacketStream, PaperCard, Person } fro
 import { colors, fonts } from "../theme";
 import { AGENTS, Building, CAM, CHIP, chipPos, CityShot, Link, NAMED } from "../three/City";
 import { HappenedTag } from "../ui";
-import { only, Pin3D } from "./Chapter2";
+import { Pin3D } from "./Chapter2";
 import { beatAt, ramp, shotLen, TopTag } from "./common";
 import { ChapterOpen, Dark, Gavel } from "./kit";
 
@@ -551,19 +551,12 @@ const Shot89: React.FC = () => {
   );
 };
 
-/** 90 (music only): dawn; a single white message travels between two buildings. */
-const Shot90: React.FC = () => {
-  const f = useCurrentFrame();
-  const A = NAMED.officeA;
-  const B = NAMED.officeB;
-  const off = shotLen(89);
-  return (
-    <AbsoluteFill>
-      <CityShot d={off + shotLen(90)} f0={off} mood="dawn" t0={450} from={{ position: [80, 46, 100], target: [0, 10, 0], fov: 40 }} to={{ position: [70, 40, 88], target: [0, 10, 0], fov: 40 }} win={0.15} link={only([[A, B, "white", ramp(f, 10, 40)]])} chip={(c) => ({ color: c === A || c === B ? CHIP.cyan : CHIP.off, glow: c === A || c === B ? 1 : 0 })} />
-      <AbsoluteFill style={{ background: `rgba(5,8,20,${0.35 * (1 - ramp(f, 0, 20))})` }} />
-    </AbsoluteFill>
-  );
-};
+/** 90 (music only): a brief hold on the end of shot 89; all links stay off. */
+const Shot90: React.FC = () => (
+  <Sequence from={-shotLen(89)} layout="none">
+    <Shot89 />
+  </Sequence>
+);
 
 export const CH6: Record<number, React.FC> = { 68: Shot68, 69: Shot69, 70: Shot70, 71: Shot71, 72: Shot72, 73: Shot73, 74: Shot74, 75: Shot75, 76: Shot76, 77: Shot77, 78: Shot78, 79: Shot79, 80: Shot80, 81: Shot81, 82: Shot82, 83: Shot83, 84: Shot84, 85: Shot85, 86: Shot86, 87: Shot87, 88: Shot88, 89: Shot89, 90: Shot90 };
 export const _u6 = [useEnter, PacketStream, AGENTS];
