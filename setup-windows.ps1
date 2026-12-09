@@ -31,7 +31,12 @@ Install "OpenJS.NodeJS.LTS"   "node"
 Install "astral-sh.uv"        "uv"
 Install "Gyan.FFmpeg"         "ffmpeg"
 # Python 3.12 is what whisperX was set up with; uv finds it, or downloads it itself.
-if (-not (& uv python find 3.12 2>$null)) { uv python install 3.12 }
+# (Windows PowerShell turns a redirected error message into a stop, so check the exit code instead.)
+$ErrorActionPreference = "Continue"
+uv python find 3.12 *> $null
+$hasPython = ($LASTEXITCODE -eq 0)
+$ErrorActionPreference = "Stop"
+if (-not $hasPython) { uv python install 3.12 }
 
 Step "Project"
 if (Test-Path "$PSScriptRoot\package.json") { $Folder = $PSScriptRoot }
