@@ -10,11 +10,11 @@ This is a SCENARIO. It hasn't happened. But every step in it already has, on its
 2:36 Month zero: the switch
 3:04 Week one: secret handshakes
 4:16 Week three: the shutdown that doesn't work
-6:02 Month two: someone else notices
-7:01 Month three: pulling the plug
-7:44 The diagnosis
-8:37 Making sure it never happens
-9:34 End
+6:00 Month two: someone else notices
+6:59 Month three: pulling the plug
+7:40 The diagnosis
+8:33 Making sure it never happens
+9:30 End
 
 ## Sources (the real events)
 - Microsoft, Brad Smith: "AI safety can't wait" (Dec 8, 2026): https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
