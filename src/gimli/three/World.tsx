@@ -38,6 +38,13 @@ const CommitSync: React.FC<{ frame: number; onDone: (frame: number) => void }> =
   return null;
 };
 
+/**
+ * The pixel size the 3D canvas draws at. Defaults to the composition's size; set it when a 1920×1080
+ * scene is shown inside a composition of another shape (e.g. a vertical Short), or the canvas draws
+ * at the wrong size and part of the frame stays empty.
+ */
+export const CanvasSize = React.createContext<{ width: number; height: number } | null>(null);
+
 export const Scene3D: React.FC<{
   camera: CameraSpec;
   children: React.ReactNode;
@@ -64,7 +71,10 @@ export const Scene3D: React.FC<{
   logDepth = false,
   supersample = false,
 }) => {
-  const { width, height } = useVideoConfig();
+  const video = useVideoConfig();
+  const size = React.useContext(CanvasSize);
+  const width = size?.width ?? video.width;
+  const height = size?.height ?? video.height;
   const frame = useCurrentFrame();
   const { delayRender, continueRender } = useDelayRender();
   const committed = React.useRef(-1);

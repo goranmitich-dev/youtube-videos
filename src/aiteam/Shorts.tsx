@@ -1,5 +1,6 @@
 import React from "react";
 import { AbsoluteFill, Composition, interpolate, Sequence, useCurrentFrame } from "remotion";
+import { CanvasSize } from "../gimli/three/World";
 import { AiTeamVideo } from "./AiTeamVideo";
 import { AiCaptions } from "./Captions";
 import { FPS } from "./data";
@@ -7,7 +8,7 @@ import { fonts } from "./theme";
 
 /**
  * Shorts cut from the finished AI video, at sentence boundaries (times in seconds of the full video).
- * Each has a vertical (1080×1920) and a horizontal (1920×1080) version. The scenario tag and clock are
+ * Vertical only (1080×1920): the owner doesn't use horizontal versions. The scenario tag and clock are
  * hidden: the clips stand alone. The soundtrack is replaced after rendering with the same span of the finished
  * full video (out/aiteam-full.mp4), with short fades: rendering the voiceover inside a deeply shifted Sequence
  * dropped the narration from some clips.
@@ -25,9 +26,11 @@ const frames = (s: number) => Math.round(s * FPS);
 
 /** The full video, shifted so the clip starts at frame 0. */
 const Clip: React.FC<{ from: number; to: number; captions: boolean }> = ({ from, to, captions }) => (
-  <Sequence from={-frames(from)} layout="none">
-    <AiTeamVideo endFrame={frames(to) + 15} noCaptions={!captions} noScenarioTag />
-  </Sequence>
+  <CanvasSize.Provider value={{ width: 1920, height: 1080 }}>
+    <Sequence from={-frames(from)} layout="none">
+      <AiTeamVideo endFrame={frames(to) + 15} noCaptions={!captions} noScenarioTag />
+    </Sequence>
+  </CanvasSize.Provider>
 );
 
 const Fade: React.FC<{ d: number }> = ({ d }) => {
@@ -83,49 +86,11 @@ const VerticalShort: React.FC<Props> = ({ from, to, title }) => {
   );
 };
 
-const HorizontalShort: React.FC<Props> = ({ from, to, title }) => {
-  const f = useCurrentFrame();
-  const d = frames(to - from);
-  const t = interpolate(f, [6, 16, 110, 124], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-  return (
-    <AbsoluteFill style={{ background: "#000" }}>
-      <Clip from={from} to={to} captions />
-      {t > 0 ? (
-        <div
-          style={{
-            position: "absolute",
-            top: 60,
-            left: "50%",
-            translate: "-50% 0",
-            padding: "14px 34px 16px",
-            background: "rgba(8,10,18,0.82)",
-            border: "3px solid #000",
-            textAlign: "center",
-            fontFamily: fonts.serif,
-            fontWeight: 700,
-            fontSize: 52,
-            lineHeight: 1.15,
-            color: "#ffffff",
-            opacity: t,
-            whiteSpace: "nowrap",
-          }}
-        >
-          {title.map((x) => (
-            <div key={x}>{x}</div>
-          ))}
-        </div>
-      ) : null}
-      <Fade d={d} />
-    </AbsoluteFill>
-  );
-};
-
 export const AiShortCompositions: React.FC = () => (
   <>
     {SHORTS.map((s) => (
       <React.Fragment key={s.id}>
         <Composition id={`AiShort${s.id}Vertical`} component={VerticalShort} durationInFrames={frames(s.to - s.from)} fps={FPS} width={1080} height={1920} defaultProps={{ from: s.from, to: s.to, title: s.title }} />
-        <Composition id={`AiShort${s.id}Horizontal`} component={HorizontalShort} durationInFrames={frames(s.to - s.from)} fps={FPS} width={1920} height={1080} defaultProps={{ from: s.from, to: s.to, title: s.title }} />
       </React.Fragment>
     ))}
   </>
