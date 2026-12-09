@@ -63,11 +63,11 @@ const Shot48: React.FC = () => {
         <div style={{ fontFamily: fonts.mono, fontWeight: 700, fontSize: 40, color: "#000", background: AI.paper, border: "3px solid #000", padding: "4px 20px", marginBottom: 16, display: "inline-block", rotate: `${-8 * look}deg` }}>
           {look > 0.5 ? "test?" : "LIVE"}
         </div>
-        <DatabaseIcon size={260} crumble={del1} label="LIVE" color="#8fb6e8" />
+        <DatabaseIcon size={260} crumble={del1} color="#8fb6e8" />
       </div>
       <div style={{ position: "absolute", left: 1000, top: 470, translate: "-50% -50%", textAlign: "center" }}>
         <div style={{ fontFamily: fonts.mono, fontWeight: 700, fontSize: 40, color: "#000", background: AI.paper, border: "3px solid #000", padding: "4px 20px", marginBottom: 16, display: "inline-block" }}>BACKUP</div>
-        <DatabaseIcon size={260} crumble={del2} label="BACKUP" color="#a9c99a" />
+        <DatabaseIcon size={260} crumble={del2} color="#a9c99a" />
       </div>
       <div style={{ position: "absolute", left: 1520, top: 470, translate: "-50% -50%", opacity: ramp(f, b2 - 4, b2 + 6) }}>
         <Stopwatch size={340} sec={ramp(f, b2, b2 + 40) * 9} />

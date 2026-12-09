@@ -75,7 +75,7 @@ const Shot92: React.FC = () => {
         <div style={{ width: 0, height: 0, margin: "0 auto", borderLeft: "40px solid transparent", borderRight: "40px solid transparent", borderBottom: "70px solid #cfd6e4" }} />
       </div>
       {f > b ? (
-        <TopTag from={b} size={36} color={colors.frost} top={880}>
+        <TopTag from={b} size={36} color={colors.frost} top={820}>
           WE TRADED THE ONE RECORD WE COULD READ
         </TopTag>
       ) : null}
@@ -418,7 +418,7 @@ const Shot109: React.FC = () => {
   return (
     <Fix k={5} title="TEST BEFORE THEY SHIP" p={ramp(f, 2, 12)}>
       <div style={{ position: "absolute", left: 300, right: 300, top: 760, height: 16, background: "#cfd6e4", border: "3px solid #000" }} />
-      <div style={{ position: "absolute", left: 960, top: 560, translate: "-50% -50%", width: 320, height: 200, border: "5px dashed #fff", fontFamily: fonts.mono, fontWeight: 700, fontSize: 34, color: W, display: "flex", justifyContent: "center", alignItems: "flex-start", paddingTop: 10 }}>INDEPENDENT TEST</div>
+      <div style={{ position: "absolute", left: 960, top: 560, translate: "-50% -50%", width: 420, height: 200, border: "5px dashed #fff", fontFamily: fonts.mono, fontWeight: 700, fontSize: 34, color: W, display: "flex", justifyContent: "center", alignItems: "flex-start", paddingTop: 10 }}>INDEPENDENT TEST</div>
       <div style={{ position: "absolute", left: 1560, top: 600, translate: "-50% -50%", width: 160, height: 300, border: "6px solid #fff", fontFamily: fonts.mono, fontWeight: 700, fontSize: 34, color: W, display: "flex", justifyContent: "center", alignItems: "center", writingMode: "vertical-rl" }}>SHIP</div>
       <div style={{ position: "absolute", left: interpolate(mv, [0, 0.5, 0.6, 1], [400, 960, 960, 1380]), top: 640, translate: "-50% -50%" }}>
         <ChipIcon size={160} />
