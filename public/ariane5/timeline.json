@@ -1,0 +1,1675 @@
+{
+ "fps": 30,
+ "durationInFrames": 17080,
+ "pauses": [
+  {
+   "voiceoverAt": 34.756,
+   "seconds": 2,
+   "videoFrame": 1043
+  },
+  {
+   "voiceoverAt": 231.368,
+   "seconds": 0.5,
+   "videoFrame": 7172
+  },
+  {
+   "voiceoverAt": 231.368,
+   "seconds": 5.7,
+   "videoFrame": 7016
+  },
+  {
+   "voiceoverAt": 359.779,
+   "seconds": 2.5,
+   "videoFrame": 11039
+  },
+  {
+   "voiceoverAt": 536.887,
+   "seconds": 22,
+   "videoFrame": 16428
+  }
+ ],
+ "shots": [
+  {
+   "n": 1,
+   "kind": "shot",
+   "chapter": "Hook",
+   "type": "3D",
+   "visual": "Fade up: dawn over the Atlantic coast and the jungle at Kourou, slow drift. Date tag types on top-left.",
+   "text": "JUNE 4, 1996",
+   "from": 0,
+   "durationInFrames": 134,
+   "beats": [
+    {
+     "at": 74,
+     "visual": "Push toward the launch pad in a clearing: tower, white rocket, laterite road.",
+     "text": "KOUROU, FRENCH GUIANA"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "kind": "shot",
+   "chapter": "Hook",
+   "type": "3D",
+   "visual": "Low angle: the main engine lights, the two boosters fire, Ariane 5 rises on its plumes.",
+   "text": "ARIANE 5 · FLIGHT 501 · FIRST FLIGHT",
+   "from": 134,
+   "durationInFrames": 203,
+   "beats": []
+  },
+  {
+   "n": 3,
+   "kind": "shot",
+   "chapter": "Hook",
+   "type": "3D",
+   "visual": "Wide from the coast: the rocket climbs, then turns sideways and bursts into a toon smoke cloud with fragments.",
+   "text": "T+37 S",
+   "from": 337,
+   "durationInFrames": 163,
+   "beats": []
+  },
+  {
+   "n": 4,
+   "kind": "shot",
+   "chapter": "Hook",
+   "type": "2D",
+   "visual": "Navy grid card: a small green check mark beside a crew-cabin icon.",
+   "text": "NOBODY HURT",
+   "from": 500,
+   "durationInFrames": 212,
+   "beats": [
+    {
+     "at": 31,
+     "visual": "The cost stack builds beside it: rocket + four Cluster satellites = a price tag.",
+     "text": "~$370 MILLION · ROCKET + 4 SATELLITES (OFTEN-QUOTED ESTIMATE)"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "kind": "shot",
+   "chapter": "Hook",
+   "type": "2D kinetic",
+   "visual": "A single number box; a value too big for it spills over the edge in red.",
+   "text": "ONE NUMBER THAT DIDN'T FIT",
+   "from": 712,
+   "durationInFrames": 99,
+   "beats": []
+  },
+  {
+   "n": 6,
+   "kind": "shot",
+   "chapter": "Hook",
+   "type": "2D",
+   "visual": "Black terminal panel; a scrolling log ends in a red line.",
+   "text": "OPERAND ERROR",
+   "from": 811,
+   "durationInFrames": 105,
+   "beats": []
+  },
+  {
+   "n": 7,
+   "kind": "shot",
+   "chapter": "Hook",
+   "type": "2D",
+   "visual": "Parchment card slides over: a post-mortem form with blank fields (PROJECT, CAUSE, LESSONS).",
+   "text": "PROJECT POST-MORTEM",
+   "from": 916,
+   "durationInFrames": 127,
+   "beats": [
+    {
+     "at": 101,
+     "visual": "A pen stamps the form: OPEN.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "kind": "pause",
+   "chapter": "Hook",
+   "type": "Title card",
+   "visual": "Title over the rocket on the pad at dawn. Music sting.",
+   "text": "37 SECONDS: ARIANE 5 FLIGHT 501",
+   "from": 1043,
+   "durationInFrames": 72,
+   "beats": []
+  },
+  {
+   "n": 9,
+   "kind": "shot",
+   "chapter": "A bigger rocket",
+   "type": "Title card",
+   "visual": "Parchment chapter card; it shrinks into a corner tag as the next shot fades in.",
+   "text": "A BIGGER ROCKET",
+   "from": 1114,
+   "durationInFrames": 112,
+   "beats": []
+  },
+  {
+   "n": 10,
+   "kind": "shot",
+   "chapter": "A bigger rocket",
+   "type": "3D",
+   "visual": "Ariane 4 on its pad (slimmer, with strap-on boosters). Half of a world-map pie of commercial launches fills in blue.",
+   "text": "ARIANE 4 · ~50% OF COMMERCIAL LAUNCHES",
+   "from": 1226,
+   "durationInFrames": 144,
+   "beats": []
+  },
+  {
+   "n": 11,
+   "kind": "shot",
+   "chapter": "A bigger rocket",
+   "type": "2D",
+   "visual": "Three ticks on a ledger card on the spoken words.",
+   "text": "RELIABLE · PROFITABLE · PROVEN",
+   "from": 1370,
+   "durationInFrames": 181,
+   "beats": [
+    {
+     "at": 126,
+     "visual": "On the same card, a satellite icon grows heavier and a scale tips.",
+     "text": "SATELLITES GET HEAVIER"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "kind": "shot",
+   "chapter": "A bigger rocket",
+   "type": "3D",
+   "visual": "Ariane 4 and Ariane 5 side by side; camera tilts up the much bigger Ariane 5.",
+   "text": "ARIANE 5 · APPROVED 1987",
+   "from": 1551,
+   "durationInFrames": 137,
+   "beats": []
+  },
+  {
+   "n": 13,
+   "kind": "shot",
+   "chapter": "A bigger rocket",
+   "type": "3D",
+   "visual": "Close on the main engine; a label pins to it.",
+   "text": "NEW MAIN ENGINE (VULCAIN)",
+   "from": 1688,
+   "durationInFrames": 122,
+   "beats": [
+    {
+     "at": 40,
+     "visual": "The two huge solid boosters light up in turn with labels.",
+     "text": "2 SOLID BOOSTERS"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "kind": "shot",
+   "chapter": "A bigger rocket",
+   "type": "2D",
+   "visual": "A calendar strip runs through the years; a money counter ticks into billions.",
+   "text": "~A DECADE · BILLIONS",
+   "from": 1810,
+   "durationInFrames": 98,
+   "beats": []
+  },
+  {
+   "n": 15,
+   "kind": "shot",
+   "chapter": "A bigger rocket",
+   "type": "3D",
+   "visual": "Camera climbs to the fairing at the top of the rocket.",
+   "text": "",
+   "from": 1908,
+   "durationInFrames": 83,
+   "beats": []
+  },
+  {
+   "n": 16,
+   "kind": "shot",
+   "chapter": "A bigger rocket",
+   "type": "3D",
+   "visual": "Cutaway of the fairing: four identical Cluster satellites stacked; then the four fly in a tetrahedron formation around Earth's magnetic field lines.",
+   "text": "CLUSTER · 4 SATELLITES · SOLAR WIND × MAGNETIC FIELD",
+   "from": 1990,
+   "durationInFrames": 221,
+   "beats": []
+  },
+  {
+   "n": 17,
+   "kind": "shot",
+   "chapter": "A bigger rocket",
+   "type": "2D",
+   "visual": "Years-of-work ledger under the satellites; the rocket below has a FLIGHTS: 0 counter.",
+   "text": "FLIGHTS SO FAR: 0",
+   "from": 2212,
+   "durationInFrames": 128,
+   "beats": []
+  },
+  {
+   "n": 18,
+   "kind": "shot",
+   "chapter": "A bigger rocket",
+   "type": "2D",
+   "visual": "Test-flight checklist card; the box TEST FLIGHT is checked; next to it, REAL CARGO also checked.",
+   "text": "TEST FLIGHT + REAL CARGO",
+   "from": 2340,
+   "durationInFrames": 68,
+   "beats": []
+  },
+  {
+   "n": 19,
+   "kind": "shot",
+   "chapter": "A bigger rocket",
+   "type": "2D",
+   "visual": "Engineer silhouette with a thumbs-up speech bubble.",
+   "text": "ENGINEERS: \"CONFIDENCE\"",
+   "from": 2408,
+   "durationInFrames": 143,
+   "beats": [
+    {
+     "at": 67,
+     "visual": "Insurer silhouette with a raised eyebrow; the bubble just reads '…'.",
+     "text": "INSURERS: \"…\""
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "kind": "shot",
+   "chapter": "The box that knows where it is",
+   "type": "Title card",
+   "visual": "Parchment chapter card.",
+   "text": "THE BOX THAT KNOWS WHERE IT IS",
+   "from": 2552,
+   "durationInFrames": 158,
+   "beats": []
+  },
+  {
+   "n": 21,
+   "kind": "shot",
+   "chapter": "The box that knows where it is",
+   "type": "3D",
+   "visual": "X-ray view into the rocket's equipment bay; a gray box glows.",
+   "text": "INERTIAL REFERENCE SYSTEM (SRI)",
+   "from": 2710,
+   "durationInFrames": 141,
+   "beats": []
+  },
+  {
+   "n": 22,
+   "kind": "shot",
+   "chapter": "The box that knows where it is",
+   "type": "2D",
+   "visual": "Diagram of the box: gyroscopes and accelerometers feed a small computer; outputs POSITION, SPEED, ATTITUDE.",
+   "text": "GYROS + ACCELEROMETERS + COMPUTER",
+   "from": 2851,
+   "durationInFrames": 190,
+   "beats": []
+  },
+  {
+   "n": 23,
+   "kind": "shot",
+   "chapter": "The box that knows where it is",
+   "type": "2D",
+   "visual": "Arrow from the SRI to the main flight computer (OBC).",
+   "text": "SRI → FLIGHT COMPUTER",
+   "from": 3040,
+   "durationInFrames": 192,
+   "beats": [
+    {
+     "at": 95,
+     "visual": "The nozzles swivel a little; the rocket stays on a dotted course line.",
+     "text": "FLIGHT COMPUTER → NOZZLES"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "kind": "shot",
+   "chapter": "The box that knows where it is",
+   "type": "2D",
+   "visual": "A second identical box appears beside the first.",
+   "text": "×2",
+   "from": 3233,
+   "durationInFrames": 92,
+   "beats": []
+  },
+  {
+   "n": 25,
+   "kind": "shot",
+   "chapter": "The box that knows where it is",
+   "type": "2D",
+   "visual": "Tags snap on: ACTIVE (green LED) and BACKUP (amber LED); a switch arrow between them.",
+   "text": "ACTIVE · HOT BACKUP",
+   "from": 3325,
+   "durationInFrames": 117,
+   "beats": []
+  },
+  {
+   "n": 26,
+   "kind": "shot",
+   "chapter": "The box that knows where it is",
+   "type": "2D",
+   "visual": "Both boxes get the same label on the spoken word.",
+   "text": "SAME HARDWARE",
+   "from": 3442,
+   "durationInFrames": 67,
+   "beats": [
+    {
+     "at": 30,
+     "visual": "Second label.",
+     "text": "SAME SOFTWARE"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "kind": "shot",
+   "chapter": "The box that knows where it is",
+   "type": "2D",
+   "visual": "A floppy-disk-style software card slides in, stamped with a big old date.",
+   "text": "SOFTWARE: FROM ARIANE 4",
+   "from": 3509,
+   "durationInFrames": 171,
+   "beats": [
+    {
+     "at": 52,
+     "visual": "The card carries a stack of flight stickers: years of Ariane 4 successes.",
+     "text": "FLOWN FOR YEARS · NO PROBLEMS"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "kind": "shot",
+   "chapter": "The box that knows where it is",
+   "type": "2D",
+   "visual": "A project manager silhouette beams beside a Gantt chart.",
+   "text": "",
+   "from": 3680,
+   "durationInFrames": 81,
+   "beats": []
+  },
+  {
+   "n": 29,
+   "kind": "shot",
+   "chapter": "The box that knows where it is",
+   "type": "2D kinetic",
+   "visual": "Three phrases stamp one after another on the spoken words.",
+   "text": "IT WORKS.",
+   "from": 3761,
+   "durationInFrames": 86,
+   "beats": [
+    {
+     "at": 22,
+     "visual": "",
+     "text": "IT'S PROVEN."
+    },
+    {
+     "at": 51,
+     "visual": "",
+     "text": "DON'T TOUCH IT."
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "kind": "shot",
+   "chapter": "The box that knows where it is",
+   "type": "2D",
+   "visual": "The three stamps fade; a sticky note says KEEP THAT THOUGHT.",
+   "text": "",
+   "from": 3847,
+   "durationInFrames": 106,
+   "beats": [
+    {
+     "at": 29,
+     "visual": "A small price tag starts ticking upward next to the note.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "kind": "shot",
+   "chapter": "The number that didn't fit",
+   "type": "Title card",
+   "visual": "Parchment chapter card.",
+   "text": "THE NUMBER THAT DIDN'T FIT",
+   "from": 3953,
+   "durationInFrames": 98,
+   "beats": []
+  },
+  {
+   "n": 32,
+   "kind": "shot",
+   "chapter": "The number that didn't fit",
+   "type": "2D",
+   "visual": "A wide gold 64-bit box with a long counter; huge numbers fit easily.",
+   "text": "64-BIT FLOATING POINT",
+   "from": 4051,
+   "durationInFrames": 116,
+   "beats": []
+  },
+  {
+   "n": 33,
+   "kind": "shot",
+   "chapter": "The number that didn't fit",
+   "type": "2D",
+   "visual": "A narrow 16-bit box drops in beside it.",
+   "text": "16-BIT SIGNED INTEGER",
+   "from": 4167,
+   "durationInFrames": 221,
+   "beats": [
+    {
+     "at": 83,
+     "visual": "The 16-bit box's lid reads its maximum.",
+     "text": "MAX 32,767"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "kind": "shot",
+   "chapter": "The number that didn't fit",
+   "type": "2D",
+   "visual": "A bigger value is pushed into the small box; it bulges and a red error pops.",
+   "text": "",
+   "from": 4388,
+   "durationInFrames": 141,
+   "beats": []
+  },
+  {
+   "n": 35,
+   "kind": "shot",
+   "chapter": "The number that didn't fit",
+   "type": "2D",
+   "visual": "Terminal panel: the error in red monospace.",
+   "text": "OPERAND ERROR",
+   "from": 4529,
+   "durationInFrames": 71,
+   "beats": []
+  },
+  {
+   "n": 36,
+   "kind": "shot",
+   "chapter": "The number that didn't fit",
+   "type": "2D",
+   "visual": "Terminal shows conversion lines in the SRI code (pseudo-code, not real source).",
+   "text": "CONVERT 64 → 16",
+   "from": 4600,
+   "durationInFrames": 214,
+   "beats": [
+    {
+     "at": 119,
+     "visual": "Several big boxes squeezed into small ones in a row.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "kind": "shot",
+   "chapter": "The number that didn't fit",
+   "type": "2D",
+   "visual": "Seven variable cards in a row.",
+   "text": "7 VARIABLES AT RISK",
+   "from": 4814,
+   "durationInFrames": 102,
+   "beats": []
+  },
+  {
+   "n": 38,
+   "kind": "shot",
+   "chapter": "The number that didn't fit",
+   "type": "2D",
+   "visual": "Four get a green check: a guard rail around their small box.",
+   "text": "4 PROTECTED",
+   "from": 4916,
+   "durationInFrames": 151,
+   "beats": [
+    {
+     "at": 110,
+     "visual": "Three stay bare; a red outline pulses.",
+     "text": "3 NOT"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "kind": "shot",
+   "chapter": "The number that didn't fit",
+   "type": "2D",
+   "visual": "Big question mark over the three.",
+   "text": "WHY NOT?",
+   "from": 5067,
+   "durationInFrames": 63,
+   "beats": [
+    {
+     "at": 32,
+     "visual": "Two reason slots appear.",
+     "text": "2 REASONS"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "kind": "shot",
+   "chapter": "The number that didn't fit",
+   "type": "2D",
+   "visual": "Reason 1: a CPU load gauge.",
+   "text": "1 · WORKLOAD LIMIT",
+   "from": 5130,
+   "durationInFrames": 253,
+   "beats": [
+    {
+     "at": 80,
+     "visual": "The gauge has a red line at 80%; each added check pushes the needle up.",
+     "text": "MAX 80%"
+    }
+   ]
+  },
+  {
+   "n": 41,
+   "kind": "shot",
+   "chapter": "The number that didn't fit",
+   "type": "2D",
+   "visual": "Reason 2: a sign-off note: VALUES CAN'T GET THAT BIG.",
+   "text": "2 · \"NEVER BIG ENOUGH\"",
+   "from": 5383,
+   "durationInFrames": 213,
+   "beats": [
+    {
+     "at": 129,
+     "visual": "Ariane 4 flight path curve; the three values stay well under the limit line.",
+     "text": "TRUE ON ARIANE 4"
+    }
+   ]
+  },
+  {
+   "n": 42,
+   "kind": "shot",
+   "chapter": "The number that didn't fit",
+   "type": "2D",
+   "visual": "One of the three cards flips to show its name.",
+   "text": "BH",
+   "from": 5596,
+   "durationInFrames": 116,
+   "beats": [
+    {
+     "at": 69,
+     "visual": "",
+     "text": "HORIZONTAL BIAS"
+    }
+   ]
+  },
+  {
+   "n": 43,
+   "kind": "shot",
+   "chapter": "The number that didn't fit",
+   "type": "3D",
+   "visual": "Rocket climbing with a sideways speed arrow; the arrow is linked to BH.",
+   "text": "≈ SIDEWAYS SPEED",
+   "from": 5712,
+   "durationInFrames": 99,
+   "beats": []
+  },
+  {
+   "n": 44,
+   "kind": "shot",
+   "chapter": "The number that didn't fit",
+   "type": "2D",
+   "visual": "BH card is connected by a line to a module box.",
+   "text": "ALIGNMENT FUNCTION",
+   "from": 5811,
+   "durationInFrames": 120,
+   "beats": []
+  },
+  {
+   "n": 45,
+   "kind": "shot",
+   "chapter": "The number that didn't fit",
+   "type": "3D",
+   "visual": "Rocket on the pad; a compass rose around the SRI settles before launch.",
+   "text": "BEFORE LAUNCH: WHERE AM I POINTING?",
+   "from": 5932,
+   "durationInFrames": 102,
+   "beats": []
+  },
+  {
+   "n": 46,
+   "kind": "shot",
+   "chapter": "The number that didn't fit",
+   "type": "3D",
+   "visual": "Liftoff; the compass rose fades to gray.",
+   "text": "AFTER LIFTOFF: NOTHING USEFUL",
+   "from": 6034,
+   "durationInFrames": 80,
+   "beats": []
+  },
+  {
+   "n": 47,
+   "kind": "shot",
+   "chapter": "The number that didn't fit",
+   "type": "2D",
+   "visual": "Inquiry-report quote card (plain text, no logos).",
+   "text": "\"…SERVES NO PURPOSE\" · INQUIRY BOARD, 1996",
+   "from": 6114,
+   "durationInFrames": 170,
+   "beats": []
+  },
+  {
+   "n": 48,
+   "kind": "shot",
+   "chapter": "The number that didn't fit",
+   "type": "2D",
+   "visual": "The alignment module's LED still blinking green.",
+   "text": "STILL RUNNING?",
+   "from": 6284,
+   "durationInFrames": 61,
+   "beats": []
+  },
+  {
+   "n": 49,
+   "kind": "shot",
+   "chapter": "The number that didn't fit",
+   "type": "2D",
+   "visual": "A timeline: liftoff, then the function running on for about 40 s.",
+   "text": "ARIANE 4: RUNS ~40 S INTO FLIGHT",
+   "from": 6346,
+   "durationInFrames": 154,
+   "beats": []
+  },
+  {
+   "n": 50,
+   "kind": "shot",
+   "chapter": "The number that didn't fit",
+   "type": "2D",
+   "visual": "Countdown clock stops at T-5 s; two options: quick restart vs. full alignment (45+ min clock).",
+   "text": "QUICK RESTART vs. 45+ MIN",
+   "from": 6500,
+   "durationInFrames": 238,
+   "beats": []
+  },
+  {
+   "n": 51,
+   "kind": "shot",
+   "chapter": "The number that didn't fit",
+   "type": "2D",
+   "visual": "A small badge on the timeline.",
+   "text": "USEFUL ON ARIANE 4",
+   "from": 6738,
+   "durationInFrames": 65,
+   "beats": []
+  },
+  {
+   "n": 52,
+   "kind": "shot",
+   "chapter": "The number that didn't fit",
+   "type": "2D",
+   "visual": "Usage counter: 1; tag Flight 33.",
+   "text": "USED ONCE · 1989",
+   "from": 6802,
+   "durationInFrames": 165,
+   "beats": [
+    {
+     "at": 107,
+     "visual": "An Ariane 5 card slides in next to the counter; a small 'not needed' note.",
+     "text": "ARIANE 5: NOT NEEDED"
+    }
+   ]
+  },
+  {
+   "n": 53,
+   "kind": "shot",
+   "chapter": "The number that didn't fit",
+   "type": "2D",
+   "visual": "An ON switch nobody touches; dust settles on it.",
+   "text": "NOBODY TURNED IT OFF",
+   "from": 6968,
+   "durationInFrames": 204,
+   "beats": []
+  },
+  {
+   "n": 54,
+   "kind": "pause",
+   "chapter": "The number that didn't fit",
+   "type": "2D",
+   "visual": "The like-and-subscribe reminder card: LIKE, SUBSCRIBE and the bell clicked on the spoken words (separate clip remind.mp3).",
+   "text": "LIKING THIS VIDEO?",
+   "from": 7172,
+   "durationInFrames": 37,
+   "beats": []
+  },
+  {
+   "n": 55,
+   "kind": "shot",
+   "chapter": "The test that never happened",
+   "type": "Title card",
+   "visual": "Parchment chapter card.",
+   "text": "THE TEST THAT NEVER HAPPENED",
+   "from": 7209,
+   "durationInFrames": 86,
+   "beats": []
+  },
+  {
+   "n": 56,
+   "kind": "shot",
+   "chapter": "The test that never happened",
+   "type": "2D",
+   "visual": "Two flight-path curves: Ariane 4 (blue) and Ariane 5 (white), first 60 s.",
+   "text": "ARIANE 4 vs. ARIANE 5",
+   "from": 7295,
+   "durationInFrames": 191,
+   "beats": [
+    {
+     "at": 43,
+     "visual": "Sideways-speed bars: Ariane 5's bar shoots past Ariane 4's.",
+     "text": "SIDEWAYS SPEED, FIRST MINUTE"
+    }
+   ]
+  },
+  {
+   "n": 57,
+   "kind": "shot",
+   "chapter": "The test that never happened",
+   "type": "2D",
+   "visual": "The BH needle races toward the 32,767 line.",
+   "text": "BH ↑",
+   "from": 7486,
+   "durationInFrames": 86,
+   "beats": []
+  },
+  {
+   "n": 58,
+   "kind": "shot",
+   "chapter": "The test that never happened",
+   "type": "2D",
+   "visual": "A test bench icon with a question mark.",
+   "text": "COULD TESTING HAVE CAUGHT IT?",
+   "from": 7573,
+   "durationInFrames": 69,
+   "beats": [
+    {
+     "at": 44,
+     "visual": "Green YES stamp.",
+     "text": "YES"
+    }
+   ]
+  },
+  {
+   "n": 59,
+   "kind": "shot",
+   "chapter": "The test that never happened",
+   "type": "2D",
+   "visual": "Requirements sheet (parchment): lines for Ariane 4 trajectory; the Ariane 5 line is blank.",
+   "text": "SRI REQUIREMENTS: NO ARIANE 5 TRAJECTORY",
+   "from": 7642,
+   "durationInFrames": 143,
+   "beats": []
+  },
+  {
+   "n": 60,
+   "kind": "shot",
+   "chapter": "The test that never happened",
+   "type": "2D",
+   "visual": "Old code card and an empty data sheet; a dotted 'check' line between them goes nowhere.",
+   "text": "NOBODY CHECKED",
+   "from": 7785,
+   "durationInFrames": 120,
+   "beats": []
+  },
+  {
+   "n": 61,
+   "kind": "shot",
+   "chapter": "The test that never happened",
+   "type": "2D",
+   "visual": "Test-rig diagram: real SRI boxes in the loop, a simulator feeding Ariane 5 flight data.",
+   "text": "FULL SYSTEM TEST: NEVER DONE",
+   "from": 7905,
+   "durationInFrames": 248,
+   "beats": []
+  },
+  {
+   "n": 62,
+   "kind": "shot",
+   "chapter": "The test that never happened",
+   "type": "2D",
+   "visual": "Test plan document, 'REAL SRIs' line highlighted.",
+   "text": "ORIGINAL PLAN: REAL BOXES",
+   "from": 8153,
+   "durationInFrames": 86,
+   "beats": []
+  },
+  {
+   "n": 63,
+   "kind": "shot",
+   "chapter": "The test that never happened",
+   "type": "2D",
+   "visual": "Date stamp slams: the line gets crossed out.",
+   "text": "1992",
+   "from": 8239,
+   "durationInFrames": 65,
+   "beats": []
+  },
+  {
+   "n": 64,
+   "kind": "shot",
+   "chapter": "The test that never happened",
+   "type": "2D",
+   "visual": "The SRI boxes in the rig fade into a laptop-style model icon; stamp: FULLY QUALIFIED.",
+   "text": "REPLACED WITH A COMPUTER MODEL",
+   "from": 8304,
+   "durationInFrames": 136,
+   "beats": []
+  },
+  {
+   "n": 65,
+   "kind": "shot",
+   "chapter": "The test that never happened",
+   "type": "2D",
+   "visual": "Split: the test that would have shown the bug, labeled ASSUMED OK.",
+   "text": "THE ONE TEST THAT ASSUMED THERE WAS NO PROBLEM",
+   "from": 8440,
+   "durationInFrames": 149,
+   "beats": []
+  },
+  {
+   "n": 66,
+   "kind": "shot",
+   "chapter": "The test that never happened",
+   "type": "2D",
+   "visual": "Meeting-room speech bubble, then the bubble drifts toward a rocket on a pad.",
+   "text": "\"SAME PART WE USED LAST TIME\"",
+   "from": 8589,
+   "durationInFrames": 202,
+   "beats": []
+  },
+  {
+   "n": 67,
+   "kind": "shot",
+   "chapter": "Thirty-seven seconds",
+   "type": "Title card",
+   "visual": "Parchment chapter card; it shrinks into the corner as the pad shot fades in.",
+   "text": "THIRTY-SEVEN SECONDS",
+   "from": 8792,
+   "durationInFrames": 159,
+   "beats": [
+    {
+     "at": 34,
+     "visual": "(inside the chapter-card shot) Pad at morning, low cloud; countdown clock holds; a visibility icon.",
+     "text": "COUNTDOWN HELD ~1 HOUR · VISIBILITY"
+    }
+   ]
+  },
+  {
+   "n": 68,
+   "kind": "shot",
+   "chapter": "Thirty-seven seconds",
+   "type": "3D",
+   "visual": "Close on the main engine: ignition flare. T+ clock starts top-left.",
+   "text": "09:33:59 LOCAL · H0",
+   "from": 8950,
+   "durationInFrames": 184,
+   "beats": [
+    {
+     "at": 144,
+     "visual": "Both boosters fire, smoke billowing over the jungle.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 69,
+   "kind": "shot",
+   "chapter": "Thirty-seven seconds",
+   "type": "3D",
+   "visual": "Liftoff, camera low at the pad.",
+   "text": "LIFTOFF",
+   "from": 9134,
+   "durationInFrames": 62,
+   "beats": []
+  },
+  {
+   "n": 70,
+   "kind": "shot",
+   "chapter": "Thirty-seven seconds",
+   "type": "3D",
+   "visual": "Chase camera on the climb; everything green: a small status panel of OK lights.",
+   "text": "T+36 S · ALL NOMINAL",
+   "from": 9196,
+   "durationInFrames": 107,
+   "beats": []
+  },
+  {
+   "n": 71,
+   "kind": "shot",
+   "chapter": "Thirty-seven seconds",
+   "type": "2D",
+   "visual": "BH counter rolls past 32,767; the number turns red.",
+   "text": "BH > 32,767",
+   "from": 9303,
+   "durationInFrames": 137,
+   "beats": []
+  },
+  {
+   "n": 72,
+   "kind": "shot",
+   "chapter": "Thirty-seven seconds",
+   "type": "2D",
+   "visual": "BACKUP SRI: LED turns red, terminal line OPERAND ERROR, box goes dark.",
+   "text": "BACKUP SRI: SHUTDOWN",
+   "from": 9440,
+   "durationInFrames": 130,
+   "beats": []
+  },
+  {
+   "n": 73,
+   "kind": "shot",
+   "chapter": "Thirty-seven seconds",
+   "type": "2D",
+   "visual": "A 0.05 s timer; the ACTIVE SRI does exactly the same.",
+   "text": "+0.05 S · ACTIVE SRI: SHUTDOWN",
+   "from": 9570,
+   "durationInFrames": 223,
+   "beats": []
+  },
+  {
+   "n": 74,
+   "kind": "shot",
+   "chapter": "Thirty-seven seconds",
+   "type": "2D",
+   "visual": "Both dark boxes side by side.",
+   "text": "IDENTICAL BACKUPS",
+   "from": 9793,
+   "durationInFrames": 141,
+   "beats": [
+    {
+     "at": 58,
+     "visual": "Two identical failure stamps.",
+     "text": "FAILING IDENTICALLY"
+    }
+   ]
+  },
+  {
+   "n": 75,
+   "kind": "shot",
+   "chapter": "Thirty-seven seconds",
+   "type": "2D",
+   "visual": "The dying active box sends a packet labeled DIAGNOSTIC.",
+   "text": "DIAGNOSTIC MESSAGE",
+   "from": 9934,
+   "durationInFrames": 140,
+   "beats": [
+    {
+     "at": 108,
+     "visual": "Packet opens: a bit pattern.",
+     "text": "AN ERROR REPORT"
+    }
+   ]
+  },
+  {
+   "n": 76,
+   "kind": "shot",
+   "chapter": "Thirty-seven seconds",
+   "type": "2D",
+   "visual": "The flight computer reads the packet as an attitude reading.",
+   "text": "READ AS FLIGHT DATA",
+   "from": 10074,
+   "durationInFrames": 78,
+   "beats": []
+  },
+  {
+   "n": 77,
+   "kind": "shot",
+   "chapter": "Thirty-seven seconds",
+   "type": "3D",
+   "visual": "Ghost rocket outline swings to a wildly wrong direction on the flight computer's display.",
+   "text": "\"WE'RE POINTING THE WRONG WAY\"",
+   "from": 10151,
+   "durationInFrames": 117,
+   "beats": []
+  },
+  {
+   "n": 78,
+   "kind": "shot",
+   "chapter": "Thirty-seven seconds",
+   "type": "2D",
+   "visual": "Flight computer card: CORRECTING.",
+   "text": "",
+   "from": 10269,
+   "durationInFrames": 61,
+   "beats": []
+  },
+  {
+   "n": 79,
+   "kind": "shot",
+   "chapter": "Thirty-seven seconds",
+   "type": "3D",
+   "visual": "Chase camera: the nozzles snap to full deflection.",
+   "text": "FULL NOZZLE DEFLECTION",
+   "from": 10329,
+   "durationInFrames": 179,
+   "beats": [
+    {
+     "at": 36,
+     "visual": "",
+     "text": ""
+    },
+    {
+     "at": 61,
+     "visual": "Close on the booster and main-engine nozzles swung all the way over.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 80,
+   "kind": "shot",
+   "chapter": "Thirty-seven seconds",
+   "type": "3D",
+   "visual": "The rocket pitches sideways; an angle gauge passes 20°.",
+   "text": "ANGLE OF ATTACK > 20°",
+   "from": 10508,
+   "durationInFrames": 127,
+   "beats": []
+  },
+  {
+   "n": 81,
+   "kind": "shot",
+   "chapter": "Thirty-seven seconds",
+   "type": "3D",
+   "visual": "Airflow lines hit the side; the boosters bend away.",
+   "text": "AERODYNAMIC LOADS",
+   "from": 10635,
+   "durationInFrames": 119,
+   "beats": []
+  },
+  {
+   "n": 82,
+   "kind": "shot",
+   "chapter": "Thirty-seven seconds",
+   "type": "3D",
+   "visual": "A booster separates; a red SELF-DESTRUCT tag flashes.",
+   "text": "SELF-DESTRUCT",
+   "from": 10754,
+   "durationInFrames": 126,
+   "beats": []
+  },
+  {
+   "n": 83,
+   "kind": "shot",
+   "chapter": "Thirty-seven seconds",
+   "type": "3D",
+   "visual": "Wide from the coast: the debris cloud spreads in the sky. T+ clock stops at 39.",
+   "text": "T+39 S · ~4 KM / 2.5 MI UP",
+   "from": 10880,
+   "durationInFrames": 160,
+   "beats": []
+  },
+  {
+   "n": 84,
+   "kind": "pause",
+   "chapter": "Thirty-seven seconds",
+   "type": "3D",
+   "visual": "Music only: the toon debris cloud drifting over the coast, fragments falling.",
+   "text": "",
+   "from": 11039,
+   "durationInFrames": 94,
+   "beats": []
+  },
+  {
+   "n": 85,
+   "kind": "shot",
+   "chapter": "Picking up the pieces",
+   "type": "2D",
+   "visual": "Map of the area east of the pad; a debris zone fills in.",
+   "text": "~12 KM² / 4.6 SQ MI",
+   "from": 11134,
+   "durationInFrames": 134,
+   "beats": []
+  },
+  {
+   "n": 86,
+   "kind": "shot",
+   "chapter": "Picking up the pieces",
+   "type": "3D",
+   "visual": "Low-poly mangrove swamp and savanna with scattered white fragments.",
+   "text": "MANGROVE SWAMP · SAVANNA",
+   "from": 11267,
+   "durationInFrames": 67,
+   "beats": []
+  },
+  {
+   "n": 87,
+   "kind": "shot",
+   "chapter": "Picking up the pieces",
+   "type": "3D",
+   "visual": "Silhouettes of a recovery team wading; a boat.",
+   "text": "",
+   "from": 11335,
+   "durationInFrames": 74,
+   "beats": []
+  },
+  {
+   "n": 88,
+   "kind": "shot",
+   "chapter": "Picking up the pieces",
+   "type": "3D",
+   "visual": "Hands lift a muddy gray box out of the swamp.",
+   "text": "BOTH SRIs RECOVERED",
+   "from": 11409,
+   "durationInFrames": 139,
+   "beats": []
+  },
+  {
+   "n": 89,
+   "kind": "shot",
+   "chapter": "Picking up the pieces",
+   "type": "2D",
+   "visual": "Both boxes on a bench, tagged.",
+   "text": "",
+   "from": 11547,
+   "durationInFrames": 95,
+   "beats": [
+    {
+     "at": 34,
+     "visual": "Memory readout scrolls on a terminal.",
+     "text": "MEMORY READOUT"
+    }
+   ]
+  },
+  {
+   "n": 90,
+   "kind": "shot",
+   "chapter": "Picking up the pieces",
+   "type": "2D",
+   "visual": "The readout zooms into the OPERAND ERROR line.",
+   "text": "THE WHOLE STORY",
+   "from": 11643,
+   "durationInFrames": 75,
+   "beats": []
+  },
+  {
+   "n": 91,
+   "kind": "shot",
+   "chapter": "The inquiry",
+   "type": "2D",
+   "visual": "Report cover (plain text): ARIANE 5 FLIGHT 501 FAILURE · REPORT BY THE INQUIRY BOARD. Chair's name below.",
+   "text": "CHAIR: JACQUES-LOUIS LIONS",
+   "from": 11718,
+   "durationInFrames": 139,
+   "beats": []
+  },
+  {
+   "n": 92,
+   "kind": "shot",
+   "chapter": "The inquiry",
+   "type": "2D",
+   "visual": "Calendar flips from June 4 to July 19, 1996.",
+   "text": "6 WEEKS",
+   "from": 11857,
+   "durationInFrames": 76,
+   "beats": []
+  },
+  {
+   "n": 93,
+   "kind": "shot",
+   "chapter": "The inquiry",
+   "type": "2D",
+   "visual": "The report gets a gold ribbon tag.",
+   "text": "STILL A MODEL FAILURE REPORT",
+   "from": 11932,
+   "durationInFrames": 106,
+   "beats": []
+  },
+  {
+   "n": 94,
+   "kind": "shot",
+   "chapter": "The inquiry",
+   "type": "2D",
+   "visual": "Cause chain: three linked cards light up on the spoken words.",
+   "text": "UNPROTECTED CONVERSION → OPERAND ERROR → 2 SRIs DOWN",
+   "from": 12039,
+   "durationInFrames": 239,
+   "beats": [
+    {
+     "at": 187,
+     "visual": "Camera pushes past the chain, deeper into the report.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 95,
+   "kind": "shot",
+   "chapter": "The inquiry",
+   "type": "2D",
+   "visual": "Spec card: ANY ERROR = HARDWARE FAULT → SHUT DOWN.",
+   "text": "DESIGN RULE",
+   "from": 12278,
+   "durationInFrames": 112,
+   "beats": []
+  },
+  {
+   "n": 96,
+   "kind": "shot",
+   "chapter": "The inquiry",
+   "type": "2D",
+   "visual": "Chip-failure diagram: one chip breaks, the backup takes over. Works.",
+   "text": "",
+   "from": 12390,
+   "durationInFrames": 171,
+   "beats": [
+    {
+     "at": 95,
+     "visual": "Random dice icon on the hardware side.",
+     "text": "RANDOM HARDWARE FAILURE: ✓"
+    }
+   ]
+  },
+  {
+   "n": 97,
+   "kind": "shot",
+   "chapter": "The inquiry",
+   "type": "2D",
+   "visual": "Software side: same code in both boxes, dice removed.",
+   "text": "SOFTWARE ERROR: NOT RANDOM",
+   "from": 12561,
+   "durationInFrames": 67,
+   "beats": []
+  },
+  {
+   "n": 98,
+   "kind": "shot",
+   "chapter": "The inquiry",
+   "type": "2D",
+   "visual": "Both boxes run the same code card.",
+   "text": "",
+   "from": 12628,
+   "durationInFrames": 118,
+   "beats": [
+    {
+     "at": 63,
+     "visual": "Both fail together.",
+     "text": "SAME CODE · SAME FAILURE"
+    }
+   ]
+  },
+  {
+   "n": 99,
+   "kind": "shot",
+   "chapter": "The inquiry",
+   "type": "2D",
+   "visual": "A lone programmer silhouette; the spotlight swings away from them.",
+   "text": "NO SINGLE CULPRIT",
+   "from": 12745,
+   "durationInFrames": 71,
+   "beats": []
+  },
+  {
+   "n": 100,
+   "kind": "shot",
+   "chapter": "The inquiry",
+   "type": "2D",
+   "visual": "Paraphrased finding card.",
+   "text": "REVIEWS AND TESTS DIDN'T ADEQUATELY COVER THE SRI (PARAPHRASED)",
+   "from": 12817,
+   "durationInFrames": 196,
+   "beats": []
+  },
+  {
+   "n": 101,
+   "kind": "shot",
+   "chapter": "The inquiry",
+   "type": "2D",
+   "visual": "Typo icon crossed out.",
+   "text": "NOT A TYPO",
+   "from": 13013,
+   "durationInFrames": 148,
+   "beats": [
+    {
+     "at": 66,
+     "visual": "A decision memo with an old date; a 'REVISIT?' sticky note that never got checked.",
+     "text": "A DECISION NOBODY REVISITED"
+    }
+   ]
+  },
+  {
+   "n": 102,
+   "kind": "shot",
+   "chapter": "The inquiry",
+   "type": "2D",
+   "visual": "Fourteen recommendation lines roll onto a parchment sheet.",
+   "text": "14 RECOMMENDATIONS",
+   "from": 13161,
+   "durationInFrames": 79,
+   "beats": []
+  },
+  {
+   "n": 103,
+   "kind": "shot",
+   "chapter": "The inquiry",
+   "type": "2D",
+   "visual": "R1 highlights.",
+   "text": "R1 · SWITCH OFF ALIGNMENT AFTER LIFTOFF",
+   "from": 13240,
+   "durationInFrames": 204,
+   "beats": [
+    {
+     "at": 116,
+     "visual": "Second line of R1.",
+     "text": "NO SOFTWARE IN FLIGHT UNLESS NEEDED"
+    }
+   ]
+  },
+  {
+   "n": 104,
+   "kind": "shot",
+   "chapter": "The proven-part syndrome",
+   "type": "Title card",
+   "visual": "Parchment chapter card.",
+   "text": "THE PROVEN-PART SYNDROME",
+   "from": 13444,
+   "durationInFrames": 144,
+   "beats": [
+    {
+     "at": 54,
+     "visual": "The chapter card turns into a diagnosis clipboard with five numbered slots; slot 1 fills on the spoken word.",
+     "text": "5 SYMPTOMS"
+    },
+    {
+     "at": 89,
+     "visual": "Slot 1 fills.",
+     "text": "1 · \"IT'S PROVEN\""
+    }
+   ]
+  },
+  {
+   "n": 105,
+   "kind": "shot",
+   "chapter": "The proven-part syndrome",
+   "type": "2D",
+   "visual": "Ariane 4 stamp on the proof certificate; Ariane 5 not listed.",
+   "text": "PROVEN ON A DIFFERENT ROCKET",
+   "from": 13588,
+   "durationInFrames": 182,
+   "beats": [
+    {
+     "at": 68,
+     "visual": "Fine print under the certificate.",
+     "text": "ONLY UNDER THE CONDITIONS TESTED"
+    }
+   ]
+  },
+  {
+   "n": 106,
+   "kind": "shot",
+   "chapter": "The proven-part syndrome",
+   "type": "2D",
+   "visual": "Slot 2 fills.",
+   "text": "2 · ASSUMPTIONS WITH NO EXPIRATION DATE",
+   "from": 13770,
+   "durationInFrames": 94,
+   "beats": []
+  },
+  {
+   "n": 107,
+   "kind": "shot",
+   "chapter": "The proven-part syndrome",
+   "type": "2D",
+   "visual": "An old sign-off note with no expiry date.",
+   "text": "\"NEVER THAT BIG\" (ARIANE 4)",
+   "from": 13864,
+   "durationInFrames": 186,
+   "beats": [
+    {
+     "at": 114,
+     "visual": "Unchecked checkbox.",
+     "text": "STILL TRUE?"
+    }
+   ]
+  },
+  {
+   "n": 108,
+   "kind": "shot",
+   "chapter": "The proven-part syndrome",
+   "type": "2D",
+   "visual": "Slot 3 fills.",
+   "text": "3 · CODE THAT RUNS BECAUSE NOBODY TURNED IT OFF",
+   "from": 14050,
+   "durationInFrames": 102,
+   "beats": []
+  },
+  {
+   "n": 109,
+   "kind": "shot",
+   "chapter": "The proven-part syndrome",
+   "type": "3D",
+   "visual": "The rocket at T+36 s with the alignment function's LED still blinking.",
+   "text": "NO JOB · CRITICAL MOMENT",
+   "from": 14152,
+   "durationInFrames": 125,
+   "beats": []
+  },
+  {
+   "n": 110,
+   "kind": "shot",
+   "chapter": "The proven-part syndrome",
+   "type": "2D",
+   "visual": "Slot 4 fills.",
+   "text": "4 · A BACKUP THAT WASN'T",
+   "from": 14276,
+   "durationInFrames": 97,
+   "beats": []
+  },
+  {
+   "n": 111,
+   "kind": "shot",
+   "chapter": "The proven-part syndrome",
+   "type": "2D",
+   "visual": "Two identical boxes, identical code cards.",
+   "text": "",
+   "from": 14373,
+   "durationInFrames": 246,
+   "beats": [
+    {
+     "at": 139,
+     "visual": "They go dark in sequence: a 0.05 s timer between.",
+     "text": "FAIL IN SEQUENCE · 0.05 S APART"
+    }
+   ]
+  },
+  {
+   "n": 112,
+   "kind": "shot",
+   "chapter": "The proven-part syndrome",
+   "type": "2D",
+   "visual": "Slot 5 fills.",
+   "text": "5 · SKIPPING THE EXPENSIVE TEST",
+   "from": 14619,
+   "durationInFrames": 84,
+   "beats": []
+  },
+  {
+   "n": 113,
+   "kind": "shot",
+   "chapter": "The proven-part syndrome",
+   "type": "2D",
+   "visual": "Price tag on the full system test.",
+   "text": "TEST: TIME + MONEY",
+   "from": 14703,
+   "durationInFrames": 163,
+   "beats": [
+    {
+     "at": 93,
+     "visual": "Price tag on not testing: the rocket.",
+     "text": "NOT TESTING: A ROCKET"
+    }
+   ]
+  },
+  {
+   "n": 114,
+   "kind": "shot",
+   "chapter": "The proven-part syndrome",
+   "type": "2D",
+   "visual": "Everything fades; the small 16-bit box returns center screen, its 32,767 lid glowing on the spoken number.",
+   "text": "",
+   "from": 14866,
+   "durationInFrames": 118,
+   "beats": [
+    {
+     "at": 34,
+     "visual": "32,767 on its lid glows.",
+     "text": "32,767"
+    }
+   ]
+  },
+  {
+   "n": 115,
+   "kind": "shot",
+   "chapter": "The proven-part syndrome",
+   "type": "3D",
+   "visual": "The 16-bit box sits on the pad's equipment bay; a rocket's shadow passes over it.",
+   "text": "A LIMIT THAT WAS ALWAYS THERE",
+   "from": 14984,
+   "durationInFrames": 138,
+   "beats": []
+  },
+  {
+   "n": 116,
+   "kind": "shot",
+   "chapter": "What happened next",
+   "type": "3D",
+   "visual": "Ariane 5 on the pad again, new dawn.",
+   "text": "FLIGHT 502 · OCT 30, 1997",
+   "from": 15122,
+   "durationInFrames": 100,
+   "beats": []
+  },
+  {
+   "n": 117,
+   "kind": "shot",
+   "chapter": "What happened next",
+   "type": "2D",
+   "visual": "Half-filled success meter.",
+   "text": "PARTLY SUCCESSFUL",
+   "from": 15222,
+   "durationInFrames": 115,
+   "beats": [
+    {
+     "at": 37,
+     "visual": "Orbit diagram: planned orbit (dashed) and the lower orbit reached.",
+     "text": "LOWER ORBIT THAN PLANNED"
+    }
+   ]
+  },
+  {
+   "n": 118,
+   "kind": "shot",
+   "chapter": "What happened next",
+   "type": "2D",
+   "visual": "Flight counter starts ticking.",
+   "text": "",
+   "from": 15337,
+   "durationInFrames": 84,
+   "beats": [
+    {
+     "at": 57,
+     "visual": "Counter speeds up, green checks piling.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 119,
+   "kind": "shot",
+   "chapter": "What happened next",
+   "type": "2D",
+   "visual": "Counter lands on 117 with the final date.",
+   "text": "117 FLIGHTS · 1996–2023",
+   "from": 15421,
+   "durationInFrames": 122,
+   "beats": []
+  },
+  {
+   "n": 120,
+   "kind": "shot",
+   "chapter": "What happened next",
+   "type": "3D",
+   "visual": "Ariane 5 lifts off on Christmas morning (or archival photo of the JWST launch, NASA, public domain).",
+   "text": "DEC 25, 2021 · JAMES WEBB SPACE TELESCOPE",
+   "from": 15543,
+   "durationInFrames": 134,
+   "beats": []
+  },
+  {
+   "n": 121,
+   "kind": "shot",
+   "chapter": "What happened next",
+   "type": "2D",
+   "visual": "Webb's fuel gauge: planned life 10 years, extended bar much longer.",
+   "text": "FUEL FOR MANY EXTRA YEARS",
+   "from": 15677,
+   "durationInFrames": 172,
+   "beats": []
+  },
+  {
+   "n": 122,
+   "kind": "shot",
+   "chapter": "What happened next",
+   "type": "3D",
+   "visual": "Four Cluster satellites in formation again; two pairs launch (stylized), then the four regroup.",
+   "text": "CLUSTER?",
+   "from": 15849,
+   "durationInFrames": 134,
+   "beats": [
+    {
+     "at": 29,
+     "visual": "Two pairs launch (stylized), then the four regroup.",
+     "text": "REBUILT · LAUNCHED 2000"
+    }
+   ]
+  },
+  {
+   "n": 123,
+   "kind": "shot",
+   "chapter": "What happened next",
+   "type": "3D",
+   "visual": "The four satellites orbit through Earth's magnetic field lines; a counter: 20+ years.",
+   "text": "20+ YEARS OF SCIENCE",
+   "from": 15983,
+   "durationInFrames": 118,
+   "beats": []
+  },
+  {
+   "n": 124,
+   "kind": "shot",
+   "chapter": "End",
+   "type": "End card",
+   "visual": "A quiet shot of Ariane 5 on the pad at sunrise; name and date on parchment.",
+   "text": "ARIANE 5 · FLIGHT 501 · JUNE 4, 1996",
+   "from": 16101,
+   "durationInFrames": 148,
+   "beats": []
+  },
+  {
+   "n": 125,
+   "kind": "shot",
+   "chapter": "End",
+   "type": "End card",
+   "visual": "Like-and-subscribe demo clicks LIKE, SUBSCRIBE and the bell on the spoken words.",
+   "text": "LIKE · SUBSCRIBE",
+   "from": 16249,
+   "durationInFrames": 831,
+   "beats": [
+    {
+     "at": 153,
+     "visual": "Thanks card; then 20 s of plain end-screen space with the music fading.",
+     "text": "THANKS FOR WATCHING"
+    }
+   ]
+  }
+ ]
+}
