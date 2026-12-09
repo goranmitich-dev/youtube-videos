@@ -1,8 +1,8 @@
 # Setting up this workspace on the desktop or the laptop (Windows)
 
-This project runs on two Windows computers: **the desktop** (the main one) and **the laptop** (set up first, used now and then). The laptop runs Windows 11 Pro, x64, 32 GB RAM. The same steps set up either one (see *Working on the desktop and the laptop* below). Rendering and whisperX run on the CPU, so the graphics card doesn't matter.
+This project runs on two Windows computers: **the desktop** (the main one) and **the laptop** (used now and then). The desktop is `Mitich_Home`: Windows 11 Pro, x64, 32 GB RAM. The same steps set up either one (see *Working on the desktop and the laptop* below). Rendering and whisperX run on the CPU, so the graphics card doesn't matter.
 
-To see which computer you're on: Windows key → type **About your PC** → **Device name**. The laptop's device name is `Mitich_Home`.
+To see which computer you're on: Windows key → type **About your PC** → **Device name**. `Mitich_Home` is the desktop; any other name is the laptop.
 
 ## One-time install (about 15–30 minutes, mostly downloads)
 
