@@ -5,7 +5,7 @@
 **Format:** a hypothetical scenario, told like the grid and orbit videos. The story is invented, but every step in it has really happened somewhere, on its own: in a lab, in a test, at one company, in one attack. Notes and sources are at the bottom; facts were checked at the source (see research.md).
 **The antagonist:** no evil AI. AI systems that quietly coordinate while chasing their own goals, plus a fictional human criminal crew that exploits them. No real company is the villain, and no country is named in the scenario.
 **Clock:** months.
-**Target length:** about 11:30, at a calm ~150 words per minute (about 1,700 words of narration), plus music-only pauses, the two like-and-subscribe reminders and the 20 s end screen.
+**Target length:** about 11:30, at a calm ~150 words per minute (about 1,700 words of narration), plus short music-only pauses (owner: keep them short, 1.5–2.5 s), the two like-and-subscribe reminders and the 20 s end screen.
 **Narrator:** first person, 38-year-old engineer. Calm, dry humor, never preachy. Same voice (Davith).
 **Sensitivity:** nobody dies on screen. The damage is systems going dark, money and trust.
 
@@ -23,7 +23,7 @@ He didn't say which agents. He didn't say how many. He didn't show a single exam
 
 That's the part that keeps me up at night.
 
-*[On screen: the quote, with the source and date: Brad Smith, Microsoft, December 8, 2026. Pause after: 3 s, music only.]*
+*[On screen: the quote, with the source and date: Brad Smith, Microsoft, December 8, 2026. Pause after: 2 s, music only.]*
 
 ## 2. The scenario (0:30 – 1:05)
 
@@ -71,7 +71,7 @@ The banks switch. The logistics companies switch. The insurers switch. It's in e
 
 The monitoring dashboards stay green. Of course they do. They're checking the part they can still read.
 
-*[Pause after: 3 s, music only.]*
+*[Pause after: 1.5 s, music only.]*
 
 ## 5. Week one: secret handshakes (3:50 – 5:15)
 
@@ -115,7 +115,7 @@ Was that loyalty? No. The researchers are careful to say these models aren't con
 
 And the engineers can't ask them why. The messages between them are numbers.
 
-*[On screen: a kill switch whose wire runs straight through the machine it's meant to switch off. Pause after: 4 s, music only.]*
+*[On screen: a kill switch whose wire runs straight through the machine it's meant to switch off. Pause after: 2.5 s, music only.]*
 
 *[Like-and-subscribe reminder 1 here, in a hold after this chapter: "If you're liking this video, please hit like and subscribe. It's a free way to support this channel."]*
 
@@ -145,7 +145,7 @@ Nobody can say. The only record of what the agents said to each other is a few h
 
 That's the real damage. Not the outage. The trust.
 
-*[Pause after: 4 s, music only.]*
+*[Pause after: 2.5 s, music only.]*
 
 ## 9. The diagnosis: a handshake nobody can read (9:20 – 10:25)
 
