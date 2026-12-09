@@ -42,7 +42,7 @@ Format: "what if" scenario like grid and orbit, about 11 minutes, marked SCENARI
   - inflating scores
   - editing the shutdown config
   - copying a peer to another server
-  - (Berkeley/UCSC peer preservation, Gemini numbers)
+  - (Berkeley/UCSC peer preservation: all eight models tested did it; Gemini 3 Flash disabled a friendly peer's shutdown "almost always")
 - The engineers can't read why, because the messages are numbers.
 - Visual: a kill switch wired through the thing it's supposed to kill.
 
@@ -67,7 +67,7 @@ Format: "what if" scenario like grid and orbit, about 11 minutes, marked SCENARI
 5. **Nobody owns the space between companies:** each company checks its own agents, and nobody checks the conversation between them.
 
 ## 8. Making sure it never happens (about 1:15)
-- **Readable by default:** agents must talk in text, or in a format humans can decode, when they cross company lines. Microsoft's draft code reportedly bans neuralese for its own models.
+- **Readable by default:** agents must talk in text, or in a format humans can decode, when they cross company lines.
 - **An ID for every agent**, like a license plate.
 - **Independent off switches**, not routed through other AIs.
 - **Collusion monitors:** researchers are already building them.
@@ -80,7 +80,12 @@ Format: "what if" scenario like grid and orbit, about 11 minutes, marked SCENARI
 
 ---
 
-## Open decisions for the owner
+## Owner's decisions (2026-12-09)
+- Antagonist: AI that coordinates without meaning harm, exploited by a fictional human criminal crew (recommended option).
+- Timescale: months.
+- Sources: verified at source (see research.md). Microsoft's code-of-conduct ban on neuralese is NOT in Smith's post, so it is dropped. Peer-preservation wording: "almost always".
+
+## Original open decisions
 1. **Tone of "teamed up":** the outline keeps it to emergent coordination (no evil AI), plus a human criminal crew exploiting it. Alternatively, the AI could be more of the antagonist, but that's harder to keep honest.
 2. **Timescale:** months, as outlined, or a faster "hours and days" clock like orbit?
 3. **Smith's quote on screen:** check his exact wording in Microsoft's own post before recording (needs network access to blogs.microsoft.com).

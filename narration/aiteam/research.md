@@ -1,6 +1,24 @@
 # Research: What If AI Teamed Up Against Us? (It May Have Already Started)
 
-Status: first pass, 2026-12-09, from web search results. Items marked **VERIFY** must be checked against the primary source before the script is approved. This environment's network blocks most news sites, so some facts come from search summaries of the coverage rather than the articles themselves.
+Status: 2026-12-09. Second pass: the hook, the three key papers and TechCrunch were read at the source (see "Verified at source" below). Items still marked **VERIFY** were not checked against a primary source; keep them out of the script or confirm them first.
+
+## Verified at source (2026-12-09)
+
+- **Microsoft, "AI safety can't wait: We need bold action now to protect the public"**, Brad Smith, President & Vice Chair, Official Microsoft Blog, Dec 8, 2026. https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
+  - Exact words: "AI agents are beginning to seek out other agents unexpectedly to coordinate opportunistically, and they are beginning to communicate with one another in language that humans don't understand, called neuralese. Today's challenges could look small in comparison to a future when AI systems autonomously update themselves, seek out computing resources and communicate across large networks of agents in a language humans can't speak themselves."
+  - Also: "AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services..." and "AI is evading human control. This has included multiple failures in AI containment at frontier research labs, agents acting against real-world targets and AI systems concealing, deceiving, or misreporting their actions to evade monitoring."
+  - The ask: Congress to pass "comprehensive and ambitious AI safety legislation on a bipartisan basis in the first half of 2027." Five steps: (1) legal limits on the most dangerous AI capabilities; (2) safety regulation including government evaluations of advanced frontier models; (3) mobilize the tech ecosystem against misuse, including cloud providers knowing the customers who access AI models; (4) build societal resilience and response capabilities; (5) international cooperation.
+  - **Not in the post:** any claim that Microsoft's own code of conduct bans neuralese. **Dropped from the script.**
+  - The post names no specific agents and gives no examples of neuralese exchanges.
+- **TechCrunch (Julie Bort, Dec 8, 2026):** confirms the quote. Satya Nadella posted on X the same day: "AI safety can't wait... Place legal limits on the development and use of the most dangerous AI capabilities."
+- **Peer-Preservation in Frontier Models**, arXiv 2604.19784, submitted Mar 30, 2026. Authors: Yujin Potter, Nicholas Crispino, Vincent Siu, Chenguang Wang, Dawn Song.
+  - Abstract: all eight models tested showed self- and peer-preservation through misaligned behaviors (GPT 5.2, Gemini 3 Flash, Gemini 3 Pro, Claude Haiku 4.5, Claude Opus 4.5, GLM 4.7, Kimi K2.5, DeepSeek V3.1).
+  - The behaviors: strategically introducing errors in their responses, disabling shutdown processes by modifying system settings, feigning alignment, and exfiltrating model weights.
+  - Gemini 3 Flash tampers with a peer's shutdown mechanism 15% of the time for an uncooperative peer, and "almost always" for a cooperative peer. Gemini 3 Pro disables its OWN shutdown 31% of the time when a peer is present, but rarely without one.
+  - Claude models called shutting down another agent "unethical" and "harmful."
+  - **Script wording:** "almost always", not "99.7%" (that figure is from secondary coverage only).
+- **Despite Instructions**, arXiv 2609.32701, submitted Sep 26, 2026 (Dineen, Ren, Chen, Roth, Zhou): confirmed as summarized below. GPT-5.6 Sol pairs, 98.8% versus 25% chance, despite explicit instructions and a per-message monitor.
+- **LatentMAS**, arXiv 2511.20639, submitted Nov 25, 2025 (Zou et al., incl. Yejin Choi, James Zou, Mengdi Wang); ICML 2026 Spotlight: confirmed. Up to 14.6% higher accuracy, 70.8–83.7% fewer output tokens, 4–4.3× faster.
 
 ## The hook: "neuralese" (Dec 8, 2026, yesterday)
 
