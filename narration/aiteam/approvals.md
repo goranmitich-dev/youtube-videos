@@ -7,6 +7,7 @@ Given 2026-12-09: "yes, record the voiceover" (Davith, eleven_v4, script as appr
 | --- | --- |
 | vidIQ: title scoring and preview | (vidIQ credits, logged in chat) |
 | Thumbnail background image (gpt-image-2.5-sunburst) | ~190 |
+| 4 more thumbnail backgrounds: skyline arcs, robot handshake, kill switch, chips by day (Dec 9) | ~761 |
 | Voiceover: 4 parts (Davith, eleven_v4): 2,433 + 3,210 + 1,572 + 1,981 | 9,196 |
 | Like-and-subscribe clip reused from the orbit video | 0 |
 
