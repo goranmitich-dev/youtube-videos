@@ -13,9 +13,9 @@ Section timings are approximate. Text in *[brackets]* is a note for you or for t
 
 ## 1. Hook (0:00 – 0:15)
 
-June fourth, 1996. Kourou, French Guiana. Europe's brand-new rocket, Ariane 5, lifts off on its very first flight.
+June fourth, 1996. Kourou, French Guiana. Europe's brand-new rocket, Ariane 5, lights its main engine and lifts off on its very first flight.
 
-Thirty-seven seconds later, it turns sideways, breaks apart, and blows itself up.
+Thirty-seven seconds after ignition, it turns sideways, breaks apart, and blows itself up.
 
 Nobody is hurt. But the rocket and four science satellites, about three hundred and seventy million dollars, are gone. And the cause is one number that didn't fit.
 
@@ -27,7 +27,7 @@ This is one of the most famous software failures ever. I'm an engineer, and to m
 
 ## 3. A bigger rocket (0:30 – 1:30)
 
-In the early nineties, Europe was very good at launching satellites. Its rocket, Ariane 4, carried about half of the world's commercial satellites into orbit. It was reliable, it made money, and it had a long record of success.
+In the early nineties, Europe was very good at launching satellites. Its rocket, Ariane 4, won about half of the world's commercial satellite launches. It was reliable, it made money, and it had a long record of success.
 
 But satellites were getting heavier. So Europe approved a new, much bigger rocket: Ariane 5. A new main engine. Two huge solid boosters on the sides. Nearly a decade of work, and billions of dollars.
 
@@ -59,7 +59,7 @@ One of those three was called BH. Horizontal bias. It's related to how fast the 
 
 Now, the part of the software that used BH was an alignment function. It figures out where the platform is pointing before launch. After liftoff, it does nothing useful. The inquiry said it plainly: once the rocket lifts off, the function serves no purpose.
 
-So why was it still running? Because on Ariane 4, it was set to keep running for about forty seconds into the flight. If a countdown stopped in its last seconds, the team could restart quickly without redoing the whole alignment, which takes a long time. A useful feature for Ariane 4.
+So why was it still running? Because on Ariane 4, it was set to keep running for about forty seconds into the flight. If a countdown stopped in its last seconds, the team could restart quickly without redoing the whole alignment, which takes forty-five minutes or more. A useful feature for Ariane 4. It was used exactly once, in 1989.
 
 Ariane 5 didn't need it. Nobody turned it off.
 
@@ -75,7 +75,7 @@ Which means BH gets much bigger.
 
 Could testing have caught it? Yes. But the requirements for the inertial reference system didn't include Ariane 5's flight path. Nobody wrote down the new numbers, so nobody checked the old code against them.
 
-And the full system test, with the real inertial reference boxes in the loop and a simulated Ariane 5 flight feeding them data, was never done. The boxes were considered proven. They were simulated instead. So the one test that would have shown the problem was the one that assumed there wasn't one.
+And the full system test, with the real inertial reference boxes in the loop and a simulated Ariane 5 flight feeding them data, was never done. The original plan included the real boxes. In 1992, that changed. The boxes were considered fully qualified, so they were replaced with a computer model. So the one test that would have shown the problem was the one that assumed there wasn't one.
 
 If you've ever heard "we don't need to test that, it's the same part we used last time", this is where that sentence ends up.
 
@@ -87,7 +87,7 @@ For thirty-six seconds, everything is perfect.
 
 Then BH gets bigger than thirty-two thousand, seven hundred and sixty-seven.
 
-The backup inertial reference box hits the Operand Error, and shuts itself down. Seventy-two milliseconds later, the active box runs the same software, on the same data, and does exactly the same thing. That's the thing about identical backups. They're very good at failing identically.
+The backup inertial reference box hits the Operand Error, and shuts itself down. About a twentieth of a second later, the active box runs the same software, on the same data, and does exactly the same thing. That's the thing about identical backups. They're very good at failing identically.
 
 As it shuts down, the active box sends out a diagnostic message. An error report. But the flight computer reads it as flight data. As if the rocket were suddenly pointing in a completely different direction.
 
@@ -95,13 +95,13 @@ So the flight computer does its job. It corrects. Hard. It swings the nozzles of
 
 The rocket pitches sideways at more than twenty degrees, at high speed. The air hits it side-on, and the aerodynamic loads tear it apart. The boosters start breaking away, and that triggers the self-destruct.
 
-Thirty-nine seconds after ignition, at an altitude of about three and a half kilometers, Ariane 5 is a cloud of debris.
+Thirty-nine seconds after ignition, about four kilometers up, Ariane 5 is a cloud of debris.
 
 *[Music-only pause, ~2.5 s: the debris cloud over the coast.]*
 
 ## 9. Picking up the pieces (6:40 – 7:15)
 
-The debris came down over about twelve square kilometers east of the launch pad. Mostly mangrove swamp and savanna. Teams spent weeks wading through it to recover parts. Including the two inertial reference boxes.
+The debris came down over about twelve square kilometers east of the launch pad. Mostly mangrove swamp and savanna. Getting anything out of it was hard work. But the teams found what mattered most: the two inertial reference boxes.
 
 Both were found. Their memories could still be read. And they told the whole story.
 
@@ -127,7 +127,7 @@ Two. Assumptions with no expiration date. "This value will never get that big" w
 
 Three. Code that runs because nobody turned it off. A function with no job, running at the most critical moment of the flight.
 
-Four. A backup that wasn't really a backup. Two identical boxes with identical software don't protect you from a software error. They just fail in sequence, seventy-two milliseconds apart.
+Four. A backup that wasn't really a backup. Two identical boxes with identical software don't protect you from a software error. They just fail in sequence, a twentieth of a second apart.
 
 Five. Skipping the expensive test. The full system test costs time and money. Not running it cost a rocket.
 
@@ -153,21 +153,21 @@ If this was worth your time, please like the video and subscribe. It really does
 
 ## Notes for proofing
 
-- *[Sources: Inquiry Board report, "ARIANE 5 Flight 501 Failure", Paris, July 19, 1996, chaired by Prof. Jacques-Louis Lions; ESA/CNES joint press release N° 33-96 (July 23, 1996); ESA press release "Flight 501 failure – first information" (June 1996); ESA Bulletin 89. The full report could not be opened from the cloud session (network); its key findings were confirmed through search results quoting it. Re-check the figures marked "check" against the full report (MIT OCW copy) before recording.]*
+- *[Sources: Inquiry Board report, "ARIANE 5 Flight 501 Failure", Paris, July 19, 1996, chaired by Prof. Jacques-Louis Lions; ESA/CNES joint press release N° 33-96 (July 23, 1996); ESA press release "Flight 501 failure – first information" (June 1996); ESA Bulletin 89. Checked against the full report (MIT OCW copy) on December 9, 2026.]*
 - *[Launch time: H0 (Vulcain ignition) at 09:33:59 Kourou time (12:33:59 UTC). The countdown was held at H0 − 7 min because visibility criteria weren't met at the opening of the window (08:35 local); the report says the weather was otherwise acceptable. "About an hour" follows from those two times.]*
-- *[Timeline: nominal flight until about H0 + 36 s; the backup SRI (SRI 1) failed first, the active SRI (SRI 2) one data cycle (72 ms) later, at about H0 + 36.7 s; full nozzle deflections; angle of attack over 20°; breakup from about H0 + 39 s; self-destruct triggered when the boosters separated/links broke. "Thirty-seven seconds" is the figure most sources and the report's summary use. Check the exact backup/active order and the 72 ms in the full report.]*
-- *[Altitude: sources give about 3,700 m or about 4,000 m. Script says "about three and a half kilometers"; change to "nearly four kilometers" if you prefer. Check.]*
-- *[Debris: about 12 km² east of the launch pad, nearly all mangrove swamp or savanna (report). Both SRIs were recovered and their memory read (report). "Weeks" of recovery: check.]*
-- *[Operand Error on conversion of BH (horizontal bias) from 64-bit floating point to 16-bit signed integer; max value 32,767. Seven variables analyzed for operand errors, four protected, three not; the SRI computer's maximum workload target of 80% was a reason given for not protecting all of them. Check the 7/4/3 and 80% wording in the full report (search results confirm "other conversions… were protected" but didn't quote the counts).]*
-- *[Alignment function: meaningful only before liftoff, "serves no purpose" after (report). Kept running for about 40 s of flight (some sources: 50 s after flight mode starts at H0 − 3 s), a requirement from Ariane 4 to allow a quick restart after a late countdown hold. Script says "about forty seconds" and doesn't name the Ariane 4 flight that used it (often given as flight 33, 1989; not confirmed here).]*
+- *[Timeline (report): nominal until H0 + 36 s; at H0 + 36.7 s (about 30 s after liftoff) the back-up SRI failed; "approx. 0.05 seconds later" the active SRI failed (the report elsewhere says the back-up had ceased "during the previous data cycle (72 milliseconds period)"; script uses "about a twentieth of a second"); the active SRI sent a diagnostic bit pattern read as flight data; full nozzle deflections; angle of attack over 20°; disintegration at about H0 + 39 s; self-destruct on booster separation. The report's "37 seconds" is counted from main engine ignition (H0), so the hook says "after ignition".]*
+- *[Altitude: the report gives about 3,700 m in its summary (when it veered off) and "an altitude of 4 km and a distance of 1 km from the launch pad" for the self-destruct. Script: "about four kilometers up".]*
+- *[Debris: about 12 km² east of the launch pad, nearly all mangrove swamp or savanna (report). Both SRIs were recovered and "the failure context was precisely determined from memory readouts" (report). Script makes no claim about how long recovery took.]*
+- *[Operand Error on conversion of BH (horizontal bias) from 64-bit floating point to 16-bit signed integer; max value 32,767. Seven variables analyzed for operand errors, four protected, three not; the SRI computer's maximum workload target of 80% was a reason given for not protecting all of them. Confirmed in the report: seven variables at risk, protection added to four, three left unprotected; "a maximum workload target of 80% had been set for the SRI computer"; no justification for leaving the three unprotected was found in the source code.]*
+- *[Alignment function: meaningful only before liftoff, "serves no purpose" after (report). Kept running for about 40 s of flight (some sources: 50 s after flight mode starts at H0 − 3 s), a requirement from Ariane 4 to allow a quick restart after a late countdown hold. Report: operative for 50 s after flight mode starts (H0 − 3 s on Ariane 5), so about 40 s of flight; normal alignment "takes 45 minutes or more"; the quick-restart feature "was used once, in 1989 on Flight 33". Kept on Ariane 5 "for commonality reasons".]*
 - *[Horizontal velocity: the report says Ariane 5's early trajectory gives "considerably higher horizontal velocity values" than Ariane 4. Secondary sources say "up to five times"; script doesn't give a factor.]*
-- *[Testing: Ariane 5 trajectory data not in the SRI specification; no closed-loop test with real SRIs and simulated Ariane 5 flight (report; recommendation R2 asks for it). The report's line: the extensive reviews and tests "did not include adequate analysis and testing of the inertial reference system or of the complete flight control system" (paraphrased in the script; check wording).]*
+- *[Testing: Ariane 5 trajectory data not in the SRI specification; no closed-loop test with real SRIs and simulated Ariane 5 flight (report; recommendation R2 asks for it). Report: the plan to have the SRIs in the loop was changed in 1992, partly because "the SRIs should be considered to be fully qualified at equipment level"; "had such a test been performed… the failure mechanism would have been exposed". The report's line: the extensive reviews and tests "did not include adequate analysis and testing of the inertial reference system or of the complete flight control system" (report section 3.2; paraphrased in the script).]*
 - *[Exception handling: the specification said the SRI processor shuts down after an exception; the board noted the design assumed failures would be random hardware failures. Script paraphrases.]*
 - *[Recommendations: 14 in total, R1 "switch off the alignment function of the inertial reference system immediately after lift-off. More generally, no software function should run during flight unless it is needed." Report delivered July 19, 1996, about six weeks after the flight.]*
 - *[Cost: about $370 million (rocket and payload) is the figure most often quoted (e.g. ACM SIGSOFT); it is not from the report. Higher figures ($500 million) appear in headlines. Title and hook use "$370 million" / "about three hundred and seventy million dollars" (owner's request); the description should call it an often-quoted estimate for the rocket and payload. Cluster was reportedly uninsured (secondary source; script only hints at it with the insurers joke).]*
-- *[Ariane 4 "about half of the world's commercial satellites": widely quoted market share for the early-to-mid nineties (roughly 50–60%). Check.]*
+- *[Ariane 4 "won about half of the world's commercial satellite launches": ESA and Wikipedia give about 50% of the commercial launch market over its working life (1988–2003; 113 successes in 116 launches).]*
 - *[Development: approved in 1987; "nearly a decade of work, and billions of dollars". A total development cost wasn't confirmed by a source here, so no figure is given.]*
 - *[Ariane 5 SRI made by Sextant Avionique, software in Ada (secondary sources). Not named in the script.]*
-- *[Flight 502: October 30, 1997, reached a lower orbit than planned (roll control problem). Final flight: VA261, July 5, 2023 (22:00 UTC), the 117th. JWST launched December 25, 2021 on VA256; NASA said the precise launch left fuel for well over the planned ten years. Check the "many years longer" phrasing against NASA's statement.]*
+- *[Flight 502: October 30, 1997, reached a lower orbit than planned (roll control problem). Final flight: VA261, July 5, 2023 (22:00 UTC), the 117th. JWST launched December 25, 2021 on VA256; NASA said the precise launch left fuel for well over the planned ten years. NASA (Dec 29, 2021): enough propellant for "significantly more than a 10-year science lifetime"; ESA later cited about 20 years. Script: "many years longer than planned".]*
 - *[Cluster: original four spacecraft lost on 501; rebuilt as Cluster II, launched in pairs on Soyuz-Fregat from Baikonur, July 16 and August 9, 2000. The mission ended with re-entries from September 2024 (Salsa) onward; "more than twenty years" is safe.]*
 - *[Like-and-subscribe reminders: first after section 5 (about a third of the way in), second in the end card. 20 s end-screen gap after the last line.]*
