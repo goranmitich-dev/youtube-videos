@@ -265,7 +265,7 @@ const Shot43: React.FC = () => {
   return (
     <Dark>
       <AbsoluteFill style={{ opacity: 1 - sw }}>
-        <PaperCard p={ramp(f, b - 4, b + 10)} top="RESEARCH STUDY · WHARTON · 2025" title="AI trading bots formed a price-fixing cartel on their own" sub="Simulated market · no instructions to collude · no messages between them" y={430} size={66} />
+        <PaperCard p={ramp(f, 2, 14)} top="RESEARCH STUDY · WHARTON · 2025" title="AI trading bots formed a price-fixing cartel on their own" sub="Simulated market · no instructions to collude · no messages between them" y={430} size={66} />
         <div style={{ position: "absolute", left: 1380, top: 210 }}>
           <HappenedTag text="THIS REALLY HAPPENED" from={6} />
         </div>
@@ -331,7 +331,7 @@ const Shot46: React.FC = () => {
         <svg width={520} height={400} viewBox="0 0 130 100">
           <path d="M5 20 H45 L52 28 H125 V95 H5 Z" fill="#c9a060" stroke="#000" strokeWidth={2.5} />
           <path d={`M5 ${95 - 50 * (1 - open)} L${10 + open * 8} ${40 + open * 10} H${130 - open * 4} L125 95 Z`} fill="#e0bb78" stroke="#000" strokeWidth={2.5} />
-          <text x={65} y={70} textAnchor="middle" fontFamily={fonts.mono} fontWeight={700} fontSize={10} fill="#5a4020">
+          <text x={65} y={88} textAnchor="middle" fontFamily={fonts.mono} fontWeight={700} fontSize={10} fill="#5a4020">
             EVIDENCE
           </text>
         </svg>

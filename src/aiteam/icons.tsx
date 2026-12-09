@@ -11,7 +11,7 @@ type P = { size?: number; style?: React.CSSProperties };
 
 /** An AI agent chip: dark block with pins, glowing top. `arms` adds little arms (an agent that acts). */
 export const ChipIcon: React.FC<P & { color?: string; glow?: number; arms?: number; face?: string }> = ({ size = 200, color = AI.cyan, glow = 1, arms = 0, face, style }) => (
-  <svg width={size} height={size} viewBox="-60 -60 320 320" style={{ overflow: "visible", ...style }}>
+  <svg width={size} height={size} viewBox="-25 -25 250 250" style={{ overflow: "visible", ...style }}>
     <defs>
       <radialGradient id={`g${color.slice(1)}`}>
         <stop offset="0%" stopColor={color} stopOpacity={0.55} />
