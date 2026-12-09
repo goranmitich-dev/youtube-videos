@@ -1,6 +1,6 @@
 # What If AI Teamed Up Against Us? (It May Have Already Started)
 
-*[Title chosen by the owner. Draft 1 of the script, 2026-12-09.]*
+*[Title chosen by the owner. Draft 1 of the script, 2026-12-09. Owner: keep "That's the part that keeps me up at night."; name China in the description, not in the narration.]*
 
 **Format:** a hypothetical scenario, told like the grid and orbit videos. The story is invented, but every step in it has really happened somewhere, on its own: in a lab, in a test, at one company, in one attack. Notes and sources are at the bottom; facts were checked at the source (see research.md).
 **The antagonist:** no evil AI. AI systems that quietly coordinate while chasing their own goals, plus a fictional human criminal crew that exploits them. No real company is the villain, and no country is named in the scenario.
@@ -208,6 +208,6 @@ Thanks for watching.
   - Behaviors: errors introduced on purpose, disabled shutdown settings, feigned alignment, weights copied elsewhere.
   - Gemini 3 Flash tampered with a cooperative peer's shutdown "almost always"; the script uses "almost every single time".
   - It was tested in a controlled setup; the authors say the result does not show consciousness.
-- **Hacking campaign:** Anthropic, Nov 13, 2025: detected mid-Sept 2025; a Chinese state-sponsored group (high confidence); about 30 targets, a small number breached; AI did 80–90% of the work with 4–6 human decision points. The script says "a state-sponsored hacking group" without naming the country, in keeping with the no-country rule in the scenario. Optionally name it in the description.
+- **Hacking campaign:** Anthropic, Nov 13, 2025: detected mid-Sept 2025; a Chinese state-sponsored group (high confidence); about 30 targets, a small number breached; AI did 80–90% of the work with 4–6 human decision points. The script says "a state-sponsored hacking group" without naming the country, in keeping with the no-country rule in the scenario. **Owner's decision:** name China in the YouTube description, not in the narration.
 - **Microsoft's ask:** comprehensive bipartisan AI safety legislation in the first half of 2027, including government evaluations of frontier models.
 - **Dropped:** the claim that Microsoft's own code of conduct bans neuralese. It is not in Smith's post.
