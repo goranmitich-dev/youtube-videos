@@ -1,6 +1,6 @@
 # Setting up this workspace on a Windows PC
 
-Tested target: Windows 11 Pro, x64, 32 GB RAM (Mitich_Home). Rendering and whisperX run on the CPU, so the Intel graphics don't matter.
+Tested target: Windows 11 Pro, x64, 32 GB RAM (Mitich_Home). The same steps set up any further Windows 10/11 PC, such as the office desktop (see *Working on two PCs* below). Rendering and whisperX run on the CPU, so the Intel graphics don't matter.
 
 ## One-time install (about 15–30 minutes, mostly downloads)
 
@@ -10,8 +10,9 @@ Tested target: Windows 11 Pro, x64, 32 GB RAM (Mitich_Home). Rendering and whisp
    ```powershell
    powershell -ExecutionPolicy Bypass -File "$env:USERPROFILE\Downloads\setup-windows.ps1"
    ```
-4. Click **Yes** whenever Windows asks to allow an installer. A browser window opens once to sign in to GitHub so the project can be copied.
-5. When it prints **Done**, the project is in `C:\Users\<you>\youtube-videos`.
+4. Type your name and GitHub email when asked (once per PC, for commits).
+5. Click **Yes** whenever Windows asks to allow an installer. A browser window opens once to sign in to GitHub so the project can be copied.
+6. When it prints **Done**, the project is in `C:\Users\<you>\youtube-videos`.
 
 What it installs: Git (with Git Bash), Node.js LTS, uv with Python 3.12, ffmpeg, the project's Node packages (Remotion), Remotion's headless Chrome, and whisperX with its language data (about 3 GB in all).
 
@@ -33,3 +34,13 @@ Open PowerShell in the project folder (`cd $env:USERPROFILE\youtube-videos`):
 - Big files are not in GitHub: `out/`, `review/` (finished videos) and `public/*/voiceover.wav`. The voiceover `.mp3` files are. To make a `.wav` from one: `ffmpeg -i public\hyatt\voiceover.mp3 public\hyatt\voiceover.wav`.
 - ElevenLabs, vidIQ and the other connectors are claude.ai account connectors, not software on the PC; they work in any Claude session on your account.
 - To let a cloud Claude session work on this PC directly: Claude desktop app → Settings → Claude Code → Remote Control, and share the `youtube-videos` folder.
+
+## Working on two PCs (home and office)
+
+GitHub is the hand-off between them; nothing syncs by itself.
+
+- **Before you start** on either PC: `git pull`.
+- **Before you leave**: commit and push (`git add -A`, `git commit -m "..."`, `git push`), or ask Claude to. Unpushed work stays on that PC.
+- **Files GitHub doesn't carry** (`out\`, `review\`, `public\*\voiceover.wav`): rebuild the `.wav` from the `.mp3` with ffmpeg (see Notes), re-render `out\` clips, and copy finished videos from `review\` by USB drive or cloud storage if you need them.
+- **Remote Control**: share the `youtube-videos` folder on each PC you want Claude to work on directly. A cloud session stays tied to the first PC it connects to, so start a new session to switch PCs.
+- **Office checks**: keep the PC plugged in and set Power & sleep to "Never" while a long render or transcription runs; if the office network blocks a download during setup, run the script again on another network (it skips what's already installed).

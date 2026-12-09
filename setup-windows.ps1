@@ -41,6 +41,9 @@ if (-not (Test-Path "$Folder\package.json")) {
 }
 Set-Location $Folder
 git config core.autocrlf input   # keep the .sh scripts runnable in Git Bash
+# A name and email for commits, so work done on this PC can be pushed (asked once).
+if (-not (git config --global user.name))  { git config --global user.name  (Read-Host "Your name for git commits") }
+if (-not (git config --global user.email)) { git config --global user.email (Read-Host "Your GitHub email for git commits") }
 
 Step "Node packages (Remotion)"
 if (-not (Test-Path "node_modules")) { npm ci --no-audit --no-fund }
