@@ -31,7 +31,12 @@ Install "OpenJS.NodeJS.LTS"   "node"
 Install "astral-sh.uv"        "uv"
 Install "Gyan.FFmpeg"         "ffmpeg"
 # Python 3.12 is what whisperX was set up with; uv finds it, or downloads it itself.
-if (-not (& uv python find 3.12 2>$null)) { uv python install 3.12 }
+# (Windows PowerShell turns a redirected error message into a stop, so check the exit code instead.)
+$ErrorActionPreference = "Continue"
+uv python find 3.12 *> $null
+$hasPython = ($LASTEXITCODE -eq 0)
+$ErrorActionPreference = "Stop"
+if (-not $hasPython) { uv python install 3.12 }
 
 Step "Project"
 if (Test-Path "$PSScriptRoot\package.json") { $Folder = $PSScriptRoot }
@@ -41,6 +46,9 @@ if (-not (Test-Path "$Folder\package.json")) {
 }
 Set-Location $Folder
 git config core.autocrlf input   # keep the .sh scripts runnable in Git Bash
+# A name and email for commits, so work done on this PC can be pushed (asked once).
+if (-not (git config --global user.name))  { git config --global user.name  (Read-Host "Your name for git commits") }
+if (-not (git config --global user.email)) { git config --global user.email (Read-Host "Your GitHub email for git commits") }
 
 Step "Node packages (Remotion)"
 if (-not (Test-Path "node_modules")) { npm ci --no-audit --no-fund }
