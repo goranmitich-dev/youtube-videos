@@ -1,6 +1,6 @@
 # Setting up this workspace on a Windows PC
 
-Tested target: Windows 11 Pro, x64, 32 GB RAM (Mitich_Home). The same steps set up any further Windows 10/11 PC, such as the office desktop (see *Working on two PCs* below). Rendering and whisperX run on the CPU, so the Intel graphics don't matter.
+First set up on the business laptop: Windows 11 Pro, x64, 32 GB RAM (Mitich_Home). The same steps set up any further Windows 10/11 PC, such as the home desktop (see *Working on two PCs* below). Rendering and whisperX run on the CPU, so the Intel graphics don't matter.
 
 ## One-time install (about 15–30 minutes, mostly downloads)
 
@@ -35,7 +35,9 @@ Open PowerShell in the project folder (`cd $env:USERPROFILE\youtube-videos`):
 - ElevenLabs, vidIQ and the other connectors are claude.ai account connectors, not software on the PC; they work in any Claude session on your account.
 - To let a cloud Claude session work on this PC directly: Claude desktop app → Settings → Claude Code → Remote Control, and share the `youtube-videos` folder.
 
-## Working on two PCs (home and office)
+## Working on two PCs (home desktop and business laptop)
+
+The home desktop is the main production PC; the business laptop is used now and then.
 
 GitHub is the hand-off between them; nothing syncs by itself.
 
@@ -43,4 +45,5 @@ GitHub is the hand-off between them; nothing syncs by itself.
 - **Before you leave**: commit and push (`git add -A`, `git commit -m "..."`, `git push`), or ask Claude to. Unpushed work stays on that PC.
 - **Files GitHub doesn't carry** (`out\`, `review\`, `public\*\voiceover.wav`): rebuild the `.wav` from the `.mp3` with ffmpeg (see Notes), re-render `out\` clips, and copy finished videos from `review\` by USB drive or cloud storage if you need them.
 - **Remote Control**: share the `youtube-videos` folder on each PC you want Claude to work on directly. A cloud session stays tied to the first PC it connects to, so start a new session to switch PCs.
-- **Office checks**: keep the PC plugged in and set Power & sleep to "Never" while a long render or transcription runs; if the office network blocks a download during setup, run the script again on another network (it skips what's already installed).
+- **Picking the laptop back up** after a while: `git pull` first, and if setup ever changes, run `setup-windows.ps1` again (it skips what's already installed).
+- **Long renders and transcriptions**: set Power & sleep to "Never" for the run, and keep the laptop plugged in. If a business network blocks a download, run the step again on another network.
