@@ -30,7 +30,7 @@ const buildPages = (): Page[] => {
   return pages;
 };
 
-export const AiCaptions: React.FC = () => {
+export const AiCaptions: React.FC<{ size?: number; maxWidth?: number; marginBottom?: number; align?: "flex-end" | "flex-start" | "center" }> = ({ size = 46, maxWidth = 1500, marginBottom = 78, align = "flex-end" }) => {
   const frame = useCurrentFrame();
   const pages = useMemo(buildPages, []);
   const ms = (frame / FPS) * 1000;
@@ -42,21 +42,21 @@ export const AiCaptions: React.FC = () => {
   if (idx === -1) return null;
   const page = pages[idx];
   return (
-    <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", pointerEvents: "none" }}>
+    <AbsoluteFill style={{ justifyContent: align, alignItems: "center", pointerEvents: "none" }}>
       <div
         style={{
-          marginBottom: 78,
+          marginBottom,
           padding: "10px 26px 12px",
           background: "rgba(8, 10, 18, 0.72)",
           borderRadius: 6,
           fontFamily: fonts.sans,
           fontWeight: 600,
-          fontSize: 46,
+          fontSize: size,
           lineHeight: 1.2,
           color: "#f4efe2",
-          maxWidth: 1500,
+          maxWidth,
           textAlign: "center",
-          whiteSpace: "pre",
+          whiteSpace: size > 50 ? "pre-wrap" : "pre",
         }}
       >
         {page.words.map((w, i) => {

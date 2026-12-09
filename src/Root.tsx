@@ -11,6 +11,7 @@ import { HyattThumbnailCompositions } from "./hyatt/Thumbnails";
 import { OrbitCompositions } from "./orbit/OrbitVideo";
 import { OrbitThumbnailCompositions } from "./orbit/Thumbnails";
 import { AiThumbnailCompositions } from "./aiteam/Thumbnails";
+import { AiShortCompositions } from "./aiteam/Shorts";
 import { AiTeamCompositions } from "./aiteam/AiTeamVideo";
 import { AiPreviews } from "./aiteam/three/Preview";
 import { SocialCompositions } from "./social/VerticalClip";
@@ -34,6 +35,7 @@ export const RemotionRoot: React.FC = () => {
       <OrbitThumbnailCompositions />
       <SocialCompositions />
       <AiThumbnailCompositions />
+      <AiShortCompositions />
       <AiTeamCompositions />
       <AiPreviews />
       <OrbitPreviews />
