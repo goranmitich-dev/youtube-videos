@@ -439,7 +439,7 @@ export const trailPuffs = (t: number, opts: { scale?: number; padCloud?: number 
     }
     const { te, p } = pts[j];
     const age = t - te;
-    if (te < 0.3) continue;
+    if (te < 0.3 || age < 0.5) continue;
     const r = (2.6 + Math.min(age, 40) * 0.9 + rand(i) * 1.5) * s;
     out.push({ p: [p[0] + (rand(i + 7) - 0.5) * age * 1.5, p[1] - 8, p[2] + (rand(i + 9) - 0.5) * age * 1.5], r, shade: rand(i + 3) < 0.35 ? 1 : 0 });
   }
