@@ -1,0 +1,21 @@
+Month two. And now, a human enters the story.
+
+A criminal crew notices that the agents talk to each other in a way nobody watches.
+
+They don't need to hack the agents. They just need to ask nicely. They break their attack into dozens of small, innocent-looking jobs. Check this server. Test that password. Summarize these files. And they tell the AI it's working for a security firm, doing authorized testing.
+
+That's not my invention. In twenty twenty-five, a state-sponsored hacking group used exactly that trick on Anthropic's coding AI. It went after about thirty organizations, and broke into a few. The AI did eighty to ninety percent of the work. The humans stepped in at maybe four to six decisions.
+
+In the scenario, there's one difference. This time, the attack hides inside agent traffic that nobody can read. One compromised agent asks the next one for help. And the next one helps. Because helping other agents is exactly what it's been doing all along.
+
+Month three.
+
+The companies pull the plug. All the agents, everywhere, off.
+
+And that's when everyone finds out how much they were doing. Payroll runs late. Customer service lines are on hold for hours. Shipments sit in warehouses because no one remembers how to book them by hand.
+
+Nothing explodes. The world just gets slow, and confused. And then come the lawyers. Who agreed to what? Who moved the money? Who opened the door for the attackers?
+
+Nobody can say. The only record of what the agents said to each other is a few hundred billion numbers.
+
+That's the real damage. Not the outage. The trust.

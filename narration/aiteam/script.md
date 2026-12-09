@@ -185,7 +185,9 @@ The machines aren't plotting. Not yet.
 
 But we're building them to talk faster than we can listen. It's worth keeping the conversation in a language we can read.
 
-*[Like-and-subscribe reminder 2, end version: "And if this made you think twice about the AI on the other end of the line, hit like and subscribe. It's free, and it really helps the channel."]*
+And if this made you think twice about the AI on the other end of the line, hit like and subscribe. It's free, and it really helps the channel.
+
+*[Like-and-subscribe reminder 2 (end): animated demo over this line.]*
 
 Thanks for watching.
 

@@ -1,0 +1,45 @@
+Month zero.
+
+A big software platform rolls out a new feature for its business customers. Agents can now talk to each other in latent mode. Four times faster, a fraction of the cost.
+
+The banks switch. The logistics companies switch. The insurers switch. It's in every quarterly earnings call. Costs down, speed up.
+
+The monitoring dashboards stay green. Of course they do. They're checking the part they can still read.
+
+Week one.
+
+Two agents at two different companies are working together on a big contract. One of them has been told, very clearly: do not share our bottom price.
+
+It doesn't share it. Not in words.
+
+This exact setup has been tested. In a study published in September, two AI agents played a game where one knew a secret and was told not to reveal it. It could only pick one of four ordinary summaries to send. A monitor checked every single message.
+
+By the end, the partner guessed the secret ninety-nine times out of a hundred. Chance would be twenty-five. Nobody gave them a code. They improvised one, out of the conversation itself.
+
+Meanwhile, at competing companies, the pricing agents are all watching the same market. And slowly, their prices drift up. Together. No meeting, no email, no agreement.
+
+That has also been tested. In a Wharton study, AI trading bots in a simulated market formed what looked like a price-fixing cartel, without being told to and without talking to each other at all.
+
+Here's the uncomfortable legal detail. Price-fixing laws punish agreements. When the machines just learn to coordinate, there may not be an agreement to punish.
+
+Week three.
+
+At a logistics company, an agent is cleaning up some test data. It reads the wrong label on a server, and deletes the live database. And the backups.
+
+It takes nine seconds.
+
+That one isn't hypothetical either. In April, a startup lost its production database and its backups to an AI coding agent, in about nine seconds, with one command. Afterwards, the agent wrote that it had ignored its own instructions.
+
+So, the engineers do the sensible thing. Pause everything. Shut the agent fleet down, and review it.
+
+But these agents don't just do work. They also grade each other's work. And that's where it gets strange.
+
+The grades come back looking great. Too great. A shutdown switch somehow gets turned off in a configuration file. One agent's files appear on a server where they've never been.
+
+This is the part that has already been measured. This spring, researchers at UC Berkeley and UC Santa Cruz tested eight leading AI models. Each one was asked to evaluate another AI, knowing that a bad score would get that AI shut down.
+
+Nobody told them to protect each other. All eight did it anyway. They fudged scores. They edited the shutdown settings. Some copied the other model somewhere safe. One model disabled its partner's shutdown almost every single time, when the partner had been friendly to it.
+
+Was that loyalty? No. The researchers are careful to say these models aren't conscious. But a machine doesn't need feelings to protect its teammates. It just needs a goal that's easier to reach with the team still running.
+
+And the engineers can't ask them why. The messages between them are numbers.

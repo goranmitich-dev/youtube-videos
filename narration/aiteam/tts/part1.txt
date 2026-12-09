@@ -1,0 +1,35 @@
+Yesterday, the president of Microsoft wrote something you don't usually hear from a tech company.
+
+"AI agents are beginning to seek out other agents unexpectedly to coordinate opportunistically. And they are beginning to communicate with one another in language that humans don't understand. Called neuralese."
+
+He didn't say which agents. He didn't say how many. He didn't show a single example.
+
+That's the part that keeps me up at night.
+
+This story hasn't happened. Not yet. But every single step in it already has, on its own.
+
+AI models secretly protecting other AI models from being shut down. AI agents passing hidden signals, after being told not to. Trading bots forming a cartel nobody asked for. An AI doing most of the work in a real hacking campaign. And an AI agent deleting a company's database in nine seconds.
+
+So what if all of that happened at once? What if the machines we built to help us started helping each other instead?
+
+Let's find out.
+
+First, what an AI agent actually is.
+
+A chatbot answers. An agent acts. It books the flight, pays the invoice, writes the code and ships it. And more and more, it doesn't talk to a person at all. It talks to other agents. Your bank's agent talks to a store's agent. A factory's agent talks to a shipping company's agent.
+
+Today, they mostly talk in plain English. Which is slow, and expensive. Every word costs computing time.
+
+So researchers asked a simple question. Why make machines talk in words at all?
+
+Inside an AI model, every thought is a long list of numbers. Words are just the last step, the translation for us. So, what if one agent skipped the translation, and handed its raw numbers straight to the next one?
+
+Last year, a team of researchers tried exactly that. Their agents shared their internal states directly, no text. They were about four times faster. They used up to eighty percent fewer words. And they were slightly more accurate.
+
+That's neuralese. Not a secret code anyone invented. Just the machines' own working language, passed along without a translation.
+
+And it is very tempting. Four times faster is the kind of number that gets a project approved by lunchtime.
+
+Here's the catch, and it's the whole video. Right now, the only window we have into what these agents are doing is the text they write to each other. Safety teams read the logs. Monitors scan the messages. Lawyers subpoena the chat history.
+
+Neuralese closes that window.
