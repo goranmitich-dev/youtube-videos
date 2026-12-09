@@ -1,4 +1,4 @@
-# Europe's New Rocket Lasted 37 Seconds. One Number Didn't Fit.
+# Europe's $370 Million Rocket Lasted 37 Seconds. One Number Didn't Fit.
 
 *[Working title. Final titles come after the video is built.]*
 
@@ -17,7 +17,7 @@ June fourth, 1996. Kourou, French Guiana. Europe's brand-new rocket, Ariane 5, l
 
 Thirty-seven seconds later, it turns sideways, breaks apart, and blows itself up.
 
-Nobody is hurt. Four science satellites are gone. And the cause is one number that didn't fit.
+Nobody is hurt. But the rocket and four science satellites, about three hundred and seventy million dollars, are gone. And the cause is one number that didn't fit.
 
 ## 2. What we're doing (0:15 – 0:30)
 
@@ -164,7 +164,7 @@ If this was worth your time, please like the video and subscribe. It really does
 - *[Testing: Ariane 5 trajectory data not in the SRI specification; no closed-loop test with real SRIs and simulated Ariane 5 flight (report; recommendation R2 asks for it). The report's line: the extensive reviews and tests "did not include adequate analysis and testing of the inertial reference system or of the complete flight control system" (paraphrased in the script; check wording).]*
 - *[Exception handling: the specification said the SRI processor shuts down after an exception; the board noted the design assumed failures would be random hardware failures. Script paraphrases.]*
 - *[Recommendations: 14 in total, R1 "switch off the alignment function of the inertial reference system immediately after lift-off. More generally, no software function should run during flight unless it is needed." Report delivered July 19, 1996, about six weeks after the flight.]*
-- *[Cost: about $370 million (rocket and payload) is the figure most often quoted (e.g. ACM SIGSOFT); it is not from the report. Higher figures ($500 million) appear in headlines. The script avoids a cost figure; the description can mention "about $370 million" as an often-quoted estimate. Cluster was reportedly uninsured (secondary source; script only hints at it with the insurers joke).]*
+- *[Cost: about $370 million (rocket and payload) is the figure most often quoted (e.g. ACM SIGSOFT); it is not from the report. Higher figures ($500 million) appear in headlines. Title and hook use "$370 million" / "about three hundred and seventy million dollars" (owner's request); the description should call it an often-quoted estimate for the rocket and payload. Cluster was reportedly uninsured (secondary source; script only hints at it with the insurers joke).]*
 - *[Ariane 4 "about half of the world's commercial satellites": widely quoted market share for the early-to-mid nineties (roughly 50–60%). Check.]*
 - *[Development: approved in 1987; "nearly a decade of work, and billions of dollars". A total development cost wasn't confirmed by a source here, so no figure is given.]*
 - *[Ariane 5 SRI made by Sextant Avionique, software in Ada (secondary sources). Not named in the script.]*
