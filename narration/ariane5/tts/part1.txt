@@ -1,0 +1,25 @@
+June fourth, nineteen ninety-six. Kourou, French Guiana. Europe's brand-new rocket, Ariane five, lights its main engine and lifts off on its very first flight.
+
+Thirty-seven seconds after ignition, it turns sideways, breaks apart, and blows itself up.
+
+Nobody is hurt. But the rocket and four science satellites, about three hundred and seventy million dollars, are gone. And the cause is one number that didn't fit.
+
+This is one of the most famous software failures ever. I'm an engineer, and to me it's a project post-mortem. So let's do one.
+
+In the early nineties, Europe was very good at launching satellites. Its rocket, Ariane four, won about half of the world's commercial satellite launches. It was reliable, it made money, and it had a long record of success.
+
+But satellites were getting heavier. So Europe approved a new, much bigger rocket: Ariane five. A new main engine. Two huge solid boosters on the sides. Nearly a decade of work, and billions of dollars.
+
+For its first flight, it carried real cargo. Cluster: four identical satellites, built to fly in formation and study how the solar wind hits Earth's magnetic field. Years of scientific work, sitting on top of a rocket that had never flown.
+
+That's a bold choice for a test flight. Engineers would call it confidence. Insurers would call it something else.
+
+A rocket has to know which way it's pointing and how fast it's moving, every fraction of a second. On Ariane five, that job belonged to a box called the inertial reference system. Gyroscopes and accelerometers, plus a small computer that turns their readings into position, speed and attitude.
+
+The main flight computer reads those numbers, and steers. It swivels the engine nozzles to keep the rocket on course.
+
+Because this box is so important, there were two of them. One active, one hot backup, ready to take over instantly. Same hardware. Same software.
+
+And that software wasn't new. It came from Ariane four, where it had flown for years without a problem. That's the logic every project manager loves. It works. It's proven. Don't touch it.
+
+Keep that thought. It's about to cost a lot of money.

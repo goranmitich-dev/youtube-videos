@@ -1,0 +1,27 @@
+# Voice
+
+- **Voice:** Davith, "Conversational, Engaging, Bold" (ElevenLabs library), voice_id `A1hM8FCa7IxovjG1sySr`. Same as the earlier videos.
+- **Model:** eleven_v4, one take per part.
+- **Flow:** `tGWYMFk68hwWh8ujT5dn` (ElevenLabs).
+- **Speech text:** `tts/part1.txt`–`part4.txt`. Captions keep the script's wording (`narration-full.txt`). Changes for speech only:
+  - Years spelled as said: "nineteen ninety-six", "nineteen ninety-two", "nineteen eighty-nine", "nineteen ninety-seven", "twenty twenty-three", "twenty twenty-one", "two thousand".
+  - "Ariane 5 / 4" → "Ariane five / four"; "Flight 501" → "Flight five-oh-one".
+  - "BH" → "B-H" (said as letters).
+  - "Lions" → "Lee-ohn" (French pronunciation of Jacques-Louis Lions, not "lions").
+- **Parts** (split at section boundaries):
+  - part1: sections 1–4, hook to "It's about to cost a lot of money." (359 words)
+  - part2: section 5, "The number that didn't fit" (274 words)
+  - part3: sections 7–8, the test and the 37 seconds (371 words)
+  - part4: sections 9–13, recovery, inquiry, diagnosis, aftermath and the end card with the closing like-and-subscribe line (484 words)
+  - `remind.mp3`: the mid-video like-and-subscribe line ("If you're liking this video…"), reused from the grid video (no cost), played in a hold after section 5.
+- **Durations:** part1 129.04 s, part2 101.68 s, part3 127.68 s, part4 176.48 s.
+- **Splice:** parts joined with 0.65 s of silence → `public/ariane5/voiceover.wav` / `.mp3` (536.83 s = 8:57). About 166 words a minute. With the two music pauses (~4.5 s), the remind hold (~5.7 s) and the 20 s end screen, the video runs about 9:27.
+- **Cost:** 8,946 credits (≈ $1.63): 2,136 + 1,664 + 2,225 + 2,921. Reminder clip reused (0).
+- **Alignment:** whisperX medium; numbers re-aligned with `numbers.json`; five segment windows reset from the real pauses (`segment-fixes.json`: whisperX gave "One." 0.04 s and squeezed "It flew one hundred and seventeen times, until 2023" into 0.8 s); the "One." and "Two." captions widened to their spoken windows. Captions from `align-script.py` (174 sentences, 1,488 words).
+- **Windows note (desktop):** Smart App Control blocks scikit-learn's DLLs, which whisperX imports but doesn't need for transcription. Run whisperX (and `realign-words.py`) through `scripts/nosk-run.py`, which hides sklearn from transformers and stubs it for pyannote (see CLAUDE.md).
+- **To confirm by ear** (voiceover times; whisperX heard something different, probably misreads):
+  - 7:33, S143: heard "This value will never get that big. **It** was true for Ariane four." (script: no "It").
+  - 5:47, S107: heard "The air hits **its** side on" (script: "hits it side-on").
+  - 8:46, S170: heard "**Avion** five, Flight five-oh-one" at the end card (script: "Ariane 5").
+  - 0:00 and 8:48: "June fourth" heard as "June four" (whisper's date normalization, likely fine).
+- **Music-only pauses** (in shots.json, not in the audio): title card after section 2 (~2 s), the debris cloud after section 8 (~2.5 s), plus the 20 s end screen.

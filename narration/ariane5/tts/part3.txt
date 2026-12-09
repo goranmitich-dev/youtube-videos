@@ -1,0 +1,25 @@
+Ariane five is a much more powerful rocket. It climbs differently. In its first minute, it builds up sideways speed much faster than Ariane four ever did.
+
+Which means B-H gets much bigger.
+
+Could testing have caught it? Yes. But the requirements for the inertial reference system didn't include Ariane five's flight path. Nobody wrote down the new numbers, so nobody checked the old code against them.
+
+And the full system test, with the real inertial reference boxes in the loop and a simulated Ariane five flight feeding them data, was never done. The original plan included the real boxes. In nineteen ninety-two, that changed. The boxes were considered fully qualified, so they were replaced with a computer model. So the one test that would have shown the problem was the one that assumed there wasn't one.
+
+If you've ever heard "we don't need to test that, it's the same part we used last time", this is where that sentence ends up.
+
+Launch morning. The countdown is held for about an hour, waiting for visibility to improve. At nine thirty-three and fifty-nine seconds, local time, the main engine ignites. The boosters fire. Ariane five lifts off.
+
+For thirty-six seconds, everything is perfect.
+
+Then B-H gets bigger than thirty-two thousand, seven hundred and sixty-seven.
+
+The backup inertial reference box hits the Operand Error, and shuts itself down. About a twentieth of a second later, the active box runs the same software, on the same data, and does exactly the same thing. That's the thing about identical backups. They're very good at failing identically.
+
+As it shuts down, the active box sends out a diagnostic message. An error report. But the flight computer reads it as flight data. As if the rocket were suddenly pointing in a completely different direction.
+
+So the flight computer does its job. It corrects. Hard. It swings the nozzles of the boosters and the main engine all the way over.
+
+The rocket pitches sideways at more than twenty degrees, at high speed. The air hits it side-on, and the aerodynamic loads tear it apart. The boosters start breaking away, and that triggers the self-destruct.
+
+Thirty-nine seconds after ignition, about four kilometers up, Ariane five is a cloud of debris.

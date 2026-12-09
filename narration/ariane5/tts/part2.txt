@@ -1,0 +1,13 @@
+Computers store numbers in fixed-size boxes. A sixty-four-bit floating-point number can hold almost anything. A sixteen-bit signed integer can't. The biggest number it holds is thirty-two thousand, seven hundred and sixty-seven. Try to squeeze in a bigger one, and in this software, the computer raised an error. It called it an Operand Error.
+
+Inside the inertial reference software, there were several of these conversions. Big numbers, squeezed into small boxes. The developers had looked at seven variables that could overflow. Four of them got protection: a check that catches the problem. Three didn't.
+
+Why not? Two reasons. First, the computer had a workload limit. The target was to use no more than eighty percent of its capacity, and every check costs time. Second, the team decided those three values could never get big enough. On Ariane four's flight path, that was true.
+
+One of those three was called B-H. Horizontal bias. It's related to how fast the rocket is moving sideways.
+
+Now, the part of the software that used B-H was an alignment function. It figures out where the platform is pointing before launch. After liftoff, it does nothing useful. The inquiry said it plainly: once the rocket lifts off, the function serves no purpose.
+
+So why was it still running? Because on Ariane four, it was set to keep running for about forty seconds into the flight. If a countdown stopped in its last seconds, the team could restart quickly without redoing the whole alignment, which takes forty-five minutes or more. A useful feature for Ariane four. It was used exactly once, in nineteen eighty-nine.
+
+Ariane five didn't need it. Nobody turned it off.

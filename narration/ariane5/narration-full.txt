@@ -1,0 +1,121 @@
+
+June fourth, 1996. Kourou, French Guiana. Europe's brand-new rocket, Ariane 5, lights its main engine and lifts off on its very first flight.
+
+Thirty-seven seconds after ignition, it turns sideways, breaks apart, and blows itself up.
+
+Nobody is hurt. But the rocket and four science satellites, about three hundred and seventy million dollars, are gone. And the cause is one number that didn't fit.
+
+
+This is one of the most famous software failures ever. I'm an engineer, and to me it's a project post-mortem. So let's do one.
+
+
+
+In the early nineties, Europe was very good at launching satellites. Its rocket, Ariane 4, won about half of the world's commercial satellite launches. It was reliable, it made money, and it had a long record of success.
+
+But satellites were getting heavier. So Europe approved a new, much bigger rocket: Ariane 5. A new main engine. Two huge solid boosters on the sides. Nearly a decade of work, and billions of dollars.
+
+For its first flight, it carried real cargo. Cluster: four identical satellites, built to fly in formation and study how the solar wind hits Earth's magnetic field. Years of scientific work, sitting on top of a rocket that had never flown.
+
+That's a bold choice for a test flight. Engineers would call it confidence. Insurers would call it something else.
+
+
+A rocket has to know which way it's pointing and how fast it's moving, every fraction of a second. On Ariane 5, that job belonged to a box called the inertial reference system. Gyroscopes and accelerometers, plus a small computer that turns their readings into position, speed and attitude.
+
+The main flight computer reads those numbers, and steers. It swivels the engine nozzles to keep the rocket on course.
+
+Because this box is so important, there were two of them. One active, one hot backup, ready to take over instantly. Same hardware. Same software.
+
+And that software wasn't new. It came from Ariane 4, where it had flown for years without a problem. That's the logic every project manager loves. It works. It's proven. Don't touch it.
+
+Keep that thought. It's about to cost a lot of money.
+
+
+Computers store numbers in fixed-size boxes. A sixty-four-bit floating-point number can hold almost anything. A sixteen-bit signed integer can't. The biggest number it holds is thirty-two thousand, seven hundred and sixty-seven. Try to squeeze in a bigger one, and in this software, the computer raised an error. It called it an Operand Error.
+
+Inside the inertial reference software, there were several of these conversions. Big numbers, squeezed into small boxes. The developers had looked at seven variables that could overflow. Four of them got protection: a check that catches the problem. Three didn't.
+
+Why not? Two reasons. First, the computer had a workload limit. The target was to use no more than eighty percent of its capacity, and every check costs time. Second, the team decided those three values could never get big enough. On Ariane 4's flight path, that was true.
+
+One of those three was called BH. Horizontal bias. It's related to how fast the rocket is moving sideways.
+
+Now, the part of the software that used BH was an alignment function. It figures out where the platform is pointing before launch. After liftoff, it does nothing useful. The inquiry said it plainly: once the rocket lifts off, the function serves no purpose.
+
+So why was it still running? Because on Ariane 4, it was set to keep running for about forty seconds into the flight. If a countdown stopped in its last seconds, the team could restart quickly without redoing the whole alignment, which takes forty-five minutes or more. A useful feature for Ariane 4. It was used exactly once, in 1989.
+
+Ariane 5 didn't need it. Nobody turned it off.
+
+
+
+
+Ariane 5 is a much more powerful rocket. It climbs differently. In its first minute, it builds up sideways speed much faster than Ariane 4 ever did.
+
+Which means BH gets much bigger.
+
+Could testing have caught it? Yes. But the requirements for the inertial reference system didn't include Ariane 5's flight path. Nobody wrote down the new numbers, so nobody checked the old code against them.
+
+And the full system test, with the real inertial reference boxes in the loop and a simulated Ariane 5 flight feeding them data, was never done. The original plan included the real boxes. In 1992, that changed. The boxes were considered fully qualified, so they were replaced with a computer model. So the one test that would have shown the problem was the one that assumed there wasn't one.
+
+If you've ever heard "we don't need to test that, it's the same part we used last time", this is where that sentence ends up.
+
+
+Launch morning. The countdown is held for about an hour, waiting for visibility to improve. At nine thirty-three and fifty-nine seconds, local time, the main engine ignites. The boosters fire. Ariane 5 lifts off.
+
+For thirty-six seconds, everything is perfect.
+
+Then BH gets bigger than thirty-two thousand, seven hundred and sixty-seven.
+
+The backup inertial reference box hits the Operand Error, and shuts itself down. About a twentieth of a second later, the active box runs the same software, on the same data, and does exactly the same thing. That's the thing about identical backups. They're very good at failing identically.
+
+As it shuts down, the active box sends out a diagnostic message. An error report. But the flight computer reads it as flight data. As if the rocket were suddenly pointing in a completely different direction.
+
+So the flight computer does its job. It corrects. Hard. It swings the nozzles of the boosters and the main engine all the way over.
+
+The rocket pitches sideways at more than twenty degrees, at high speed. The air hits it side-on, and the aerodynamic loads tear it apart. The boosters start breaking away, and that triggers the self-destruct.
+
+Thirty-nine seconds after ignition, about four kilometers up, Ariane 5 is a cloud of debris.
+
+
+
+The debris came down over about twelve square kilometers east of the launch pad. Mostly mangrove swamp and savanna. Getting anything out of it was hard work. But the teams found what mattered most: the two inertial reference boxes.
+
+Both were found. Their memories could still be read. And they told the whole story.
+
+
+Europe set up an inquiry board, led by the French mathematician Jacques-Louis Lions. It delivered its report in just six weeks. And it's still one of the clearest failure reports ever written.
+
+The cause was simple: an unprotected conversion, an Operand Error, and two computers shutting down. But the board went deeper.
+
+The software was designed to treat any error as a hardware fault. If a chip fails, you shut it down and switch to the backup. That makes sense for a random hardware failure. But a software error isn't random. The backup runs the same code. It fails the same way.
+
+And the board didn't blame one programmer. It wrote that the reviews and tests in the program had not included adequate analysis and testing of this system. In other words, this wasn't a typo. It was a decision that nobody revisited.
+
+Then it listed fourteen recommendations. The first one: switch off the alignment function right after liftoff. Don't run software in flight unless it's needed.
+
+
+So here's my diagnosis. Five symptoms.
+
+One. "It's proven." It was proven on a different rocket. Proven only means it worked under the conditions it was tested in.
+
+Two. Assumptions with no expiration date. "This value will never get that big" was true for Ariane 4. Nobody checked whether it was still true.
+
+Three. Code that runs because nobody turned it off. A function with no job, running at the most critical moment of the flight.
+
+Four. A backup that wasn't really a backup. Two identical boxes with identical software don't protect you from a software error. They just fail in sequence, a twentieth of a second apart.
+
+Five. Skipping the expensive test. The full system test costs time and money. Not running it cost a rocket.
+
+Back to that number. Thirty-two thousand, seven hundred and sixty-seven. A limit that was always there, waiting for a rocket fast enough to find it.
+
+
+Ariane 5 flew again in October 1997. Partly successful. It reached orbit, but a lower one than planned. After that, it got good. Very good. It flew one hundred and seventeen times, until 2023. On Christmas Day, 2021, it launched the James Webb Space Telescope. A launch so precise that Webb saved enough fuel to work for many years longer than planned.
+
+And Cluster? The four satellites were rebuilt and launched in 2000. They studied Earth's magnetic field for more than twenty years.
+
+
+
+Ariane 5, Flight 501. June 4, 1996.
+
+If this was worth your time, please like the video and subscribe. It really does help the channel. Thanks for watching.
+
+
+

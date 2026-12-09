@@ -1,0 +1,7 @@
+[
+ {"match": "one.", "orig_start": 440.66, "start": 440.4, "end": 440.71},
+ {"match": "two.", "orig_start": 448.37, "start": 448.31, "end": 448.6},
+ {"match": "three.", "orig_start": 457.83, "start": 457.52, "end": 457.9},
+ {"match": "It flew one hundred and seventeen times", "orig_start": 503.34, "start": 503.3, "end": 506.94},
+ {"match": "On Christmas Day", "orig_start": 504.16, "start": 507.35, "end": 511.61}
+]

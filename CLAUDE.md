@@ -14,4 +14,6 @@
 - whisperX lives in `.venv-whisperx` (Python 3.12, standard PyPI PyTorch, run on CPU). NLTK punkt_tab is in `.venv-whisperx/share/nltk_data`.
 - ffmpeg is at /usr/bin/ffmpeg.
 - On the owner's two Windows computers, the desktop (main) and the laptop, both set up with `setup-windows.ps1` (see `WINDOWS-SETUP.md`): use `.\transcribe.ps1` and `.venv-whisperx\Scripts\python.exe` in place of `./transcribe.sh` and `.venv-whisperx/bin/python`; run `.sh` scripts in Git Bash.
+- On the desktop, Windows Smart App Control blocks scikit-learn's DLLs, which whisperX imports at load time. `transcribe.ps1` already runs whisperX through `scripts/nosk-run.py`; run other whisperX scripts the same way: `.venv-whisperx\Scripts\python.exe scripts/nosk-run.py scripts/realign-words.py ...`. Don't turn the Windows protection off.
+- Rendering on the desktop (Core Ultra 7 265, 20 cores): use `--concurrency=12`; about 20+ frames/s on 2D-heavy shots (vs ~5 in the cloud).
 - QA scripts: `python3 scripts/flicker-check.py out/<clip>.mp4 <first_frame>` (single-frame jumps; hits should be shot cuts only) and `scripts/finish-audio.sh out/<video>-full.mp4` (loudness check; limits peaks to about -1 dBFS without re-encoding video).

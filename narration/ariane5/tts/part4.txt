@@ -1,0 +1,35 @@
+The debris came down over about twelve square kilometers east of the launch pad. Mostly mangrove swamp and savanna. Getting anything out of it was hard work. But the teams found what mattered most: the two inertial reference boxes.
+
+Both were found. Their memories could still be read. And they told the whole story.
+
+Europe set up an inquiry board, led by the French mathematician Jacques-Louis Lee-ohn. It delivered its report in just six weeks. And it's still one of the clearest failure reports ever written.
+
+The cause was simple: an unprotected conversion, an Operand Error, and two computers shutting down. But the board went deeper.
+
+The software was designed to treat any error as a hardware fault. If a chip fails, you shut it down and switch to the backup. That makes sense for a random hardware failure. But a software error isn't random. The backup runs the same code. It fails the same way.
+
+And the board didn't blame one programmer. It wrote that the reviews and tests in the program had not included adequate analysis and testing of this system. In other words, this wasn't a typo. It was a decision that nobody revisited.
+
+Then it listed fourteen recommendations. The first one: switch off the alignment function right after liftoff. Don't run software in flight unless it's needed.
+
+So here's my diagnosis. Five symptoms.
+
+One. "It's proven." It was proven on a different rocket. Proven only means it worked under the conditions it was tested in.
+
+Two. Assumptions with no expiration date. "This value will never get that big" was true for Ariane four. Nobody checked whether it was still true.
+
+Three. Code that runs because nobody turned it off. A function with no job, running at the most critical moment of the flight.
+
+Four. A backup that wasn't really a backup. Two identical boxes with identical software don't protect you from a software error. They just fail in sequence, a twentieth of a second apart.
+
+Five. Skipping the expensive test. The full system test costs time and money. Not running it cost a rocket.
+
+Back to that number. Thirty-two thousand, seven hundred and sixty-seven. A limit that was always there, waiting for a rocket fast enough to find it.
+
+Ariane five flew again in October nineteen ninety-seven. Partly successful. It reached orbit, but a lower one than planned. After that, it got good. Very good. It flew one hundred and seventeen times, until twenty twenty-three. On Christmas Day, twenty twenty-one, it launched the James Webb Space Telescope. A launch so precise that Webb saved enough fuel to work for many years longer than planned.
+
+And Cluster? The four satellites were rebuilt and launched in two thousand. They studied Earth's magnetic field for more than twenty years.
+
+Ariane five, Flight five-oh-one. June fourth, nineteen ninety-six.
+
+If this was worth your time, please like the video and subscribe. It really does help the channel. Thanks for watching.
