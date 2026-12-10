@@ -380,7 +380,7 @@ const Shot15: React.FC = () => {
 };
 
 /** Earth with dipole field lines, the solar wind and the four Cluster satellites in formation. */
-const ClusterField: React.FC<{ f: number; p: number }> = ({ f, p }) => {
+export const ClusterField: React.FC<{ f: number; p: number }> = ({ f, p }) => {
   const ex = 620;
   const ey = 560;
   const loops = [90, 150, 220, 300];
