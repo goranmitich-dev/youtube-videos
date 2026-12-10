@@ -8,6 +8,7 @@
 | --- | --- |
 | Voiceover: 4 parts (Davith, eleven_v4): 2,136 + 1,664 + 2,225 + 2,921 | 8,946 (≈ $1.63 per ElevenLabs) |
 | Like-and-subscribe clip reused from the grid video | 0 |
+| Sound effects: 164 cues, all from the 23 sounds already in public/ariane5/sfx | 0 |
 
 ## Standing approvals for unattended work
 Given 2026-12-09: "I would still like to approve the storyboard but the rest is good to go." Same as the AI-team video:

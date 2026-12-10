@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { Stamp } from "../../aiteam/ui";
 import { LikeSubscribe } from "../../gimli/shots/Chapter4";
 import { ParchmentCard } from "../../grid/ui";
@@ -300,20 +300,35 @@ const Shot119: React.FC = () => {
   );
 };
 
-/** 120: liftoff on Christmas Day 2021 with the James Webb Space Telescope. */
+/** A real photo, full frame: cover crop at a vertical anchor (0 top, 100 bottom), a slow push-in, a vignette, a tag and a credit. */
+const Photo: React.FC<{ src: string; f: number; dur: number; y: number; zoom: [number, number]; credit: string; tag?: string }> = ({ src, f, dur, y, zoom, credit, tag }) => {
+  const z = interpolate(f, [0, dur], zoom, { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  return (
+    <AbsoluteFill style={{ background: "#0b0d12", overflow: "hidden" }}>
+      <Img src={staticFile(src)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: `50% ${y}%`, scale: String(z), transformOrigin: `50% ${y}%`, filter: "saturate(0.9) contrast(1.05)" }} />
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse at center, rgba(0,0,0,0) 55%, rgba(0,0,0,0.55) 100%)" }} />
+      {tag ? (
+        <div style={{ position: "absolute", top: 60, left: 80, opacity: ramp(f, 6, 18), background: colors.parchment, color: colors.ink, fontFamily: fonts.mono, fontWeight: 600, fontSize: 38, letterSpacing: 3, padding: "12px 26px", boxShadow: "0 8px 24px rgba(0,0,0,0.45)" }}>{tag}</div>
+      ) : null}
+      <div style={{ position: "absolute", right: 40, bottom: 30, fontFamily: fonts.mono, fontSize: 22, letterSpacing: 2, color: "rgba(255,255,255,0.85)", textShadow: "0 2px 6px rgba(0,0,0,0.8)" }}>{credit}</div>
+    </AbsoluteFill>
+  );
+};
+
+/** 120: Christmas Day 2021: two NASA photos of the Webb launch (public domain). */
 const Shot120: React.FC = () => {
   const f = useCurrentFrame();
-  const t = f / 30 + 1;
-  const { p } = flight(t);
+  const cut = 66;
+  const x = ramp(f, cut - 10, cut + 10);
+  const credit = "PHOTO: NASA/BILL INGALLS · PUBLIC DOMAIN";
   return (
     <AbsoluteFill>
-      <KourouScene mood="morning" camera={{ position: [80, 6, 100], target: [0, Math.max(34, p[1] + 26), 0], fov: 46 }}>
-        <FlyingA5 t={t} main={1} boosters={1} />
-        <Puffs puffs={trailPuffs(t + 1)} />
-      </KourouScene>
-      <TopTag from={4} size={40}>
-        DEC 25, 2021 · JAMES WEBB SPACE TELESCOPE
-      </TopTag>
+      <Photo src="ariane5/photos/jwst-launch-10.jpg" f={f} dur={cut + 10} y={8} zoom={[1, 1.06]} credit={credit} tag="DEC 25, 2021 · JAMES WEBB SPACE TELESCOPE" />
+      {f >= cut - 10 ? (
+        <AbsoluteFill style={{ opacity: x }}>
+          <Photo src="ariane5/photos/jwst-launch-15.jpg" f={f - cut + 10} dur={shotLen(120) - cut + 10} y={2} zoom={[1, 1.05]} credit={credit} tag="DEC 25, 2021 · JAMES WEBB SPACE TELESCOPE" />
+        </AbsoluteFill>
+      ) : null}
     </AbsoluteFill>
   );
 };
