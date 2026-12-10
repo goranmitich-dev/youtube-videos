@@ -112,11 +112,18 @@ const Shot88: React.FC = () => {
         <svg width={460} height={200} style={{ position: "absolute", left: -230, top: 40 }}>
           <path d="M 40 60 Q 120 120 200 70 Q 300 140 420 60" fill="none" stroke="#5b4a34" strokeWidth={26} strokeLinecap="round" opacity={0.85} />
         </svg>
-        <svg width={260} height={200} style={{ position: "absolute", left: -330, top: -20 }}>
-          <path d="M 20 140 Q 60 60 150 80 L 230 60 L 236 100 L 170 118 Q 120 180 40 190 Z" fill="#e9a23b" stroke={OUT} strokeWidth={6} />
-        </svg>
-        <svg width={260} height={200} style={{ position: "absolute", left: 70, top: -20, scale: "-1 1" }}>
-          <path d="M 20 140 Q 60 60 150 80 L 230 60 L 236 100 L 170 118 Q 120 180 40 190 Z" fill="#e9a23b" stroke={OUT} strokeWidth={6} />
+        <svg width={1400} height={1200} style={{ position: "absolute", left: -700, top: -300, overflow: "visible" }}>
+          {[1, -1].map((d) => {
+            const gx = 700 - d * 222;
+            return (
+              <g key={d}>
+                <path d={`M ${700 - d * 600} 1200 Q ${700 - d * 420} 600 ${gx - d * 28} 340`} fill="none" stroke={OUT} strokeWidth={84} strokeLinecap="round" />
+                <path d={`M ${700 - d * 600} 1200 Q ${700 - d * 420} 600 ${gx - d * 28} 340`} fill="none" stroke="#e9a23b" strokeWidth={70} strokeLinecap="round" />
+                <ellipse cx={gx} cy={318} rx={44} ry={62} fill="#3d4248" stroke={OUT} strokeWidth={6} />
+                <ellipse cx={gx + d * 30} cy={262} rx={30} ry={18} fill="#3d4248" stroke={OUT} strokeWidth={6} />
+              </g>
+            );
+          })}
         </svg>
       </div>
       <div style={{ position: "absolute", left: 0, top: 760, width: 1920, height: 320, background: "rgba(55,80,60,0.85)" }} />
