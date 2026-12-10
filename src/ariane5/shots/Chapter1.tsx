@@ -168,19 +168,22 @@ const Shot7: React.FC = () => {
   return (
     <Navy>
       <Doc
-        y={470}
-        w={1150}
+        y={450}
+        w={1300}
         p={ramp(f, 0, 14)}
+        size={40}
         title="PROJECT POST-MORTEM"
-        sub="FLIGHT 501 · JUNE 4, 1996"
+        sub="CASE FILE 501"
         rows={[
-          { text: "PROJECT:  ________________", mark: "blank" },
-          { text: "WHAT HAPPENED:  __________", mark: "blank" },
-          { text: "CAUSE:  __________________", mark: "blank" },
-          { text: "LESSONS:  ________________", mark: "blank" },
+          { text: "PROJECT:  ARIANE 5 · FLIGHT 501", at: 10 },
+          { text: "DATE:     JUNE 4, 1996 · KOUROU", at: 22 },
+          { text: "RESULT:   BROKE UP AT T+37 S", at: 34 },
+          { text: "LOSS:     ROCKET + 4 SATELLITES", at: 46 },
+          { text: "CAUSE:    ? ________________", mark: "blank", at: 58 },
+          { text: "LESSONS:  ? ________________", mark: "blank", at: 66 },
         ]}
       />
-      <Stamp text="OPEN" at={b + 4} x={1300} y={640} size={110} rot={-10} color={colors.redBright} />
+      <Stamp text="OPEN" at={b + 4} x={1330} y={600} size={110} rot={-10} color={colors.redBright} />
     </Navy>
   );
 };

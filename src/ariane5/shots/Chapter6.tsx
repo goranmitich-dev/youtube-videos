@@ -113,14 +113,19 @@ const Shot88: React.FC = () => {
           <path d="M 40 60 Q 120 120 200 70 Q 300 140 420 60" fill="none" stroke="#5b4a34" strokeWidth={26} strokeLinecap="round" opacity={0.85} />
         </svg>
         <svg width={1400} height={1200} style={{ position: "absolute", left: -700, top: -300, overflow: "visible" }}>
-          {[1, -1].map((d) => {
-            const gx = 700 - d * 222;
+          {/* Two hands in blue work gloves, orange sleeves rising from the water: palm on the box edge, four fingers over the front, thumb over the top. */}
+          {[-1, 1].map((d) => {
+            const G = "#4f8fd8";
             return (
-              <g key={d}>
-                <path d={`M ${700 - d * 600} 1200 Q ${700 - d * 420} 600 ${gx - d * 28} 340`} fill="none" stroke={OUT} strokeWidth={84} strokeLinecap="round" />
-                <path d={`M ${700 - d * 600} 1200 Q ${700 - d * 420} 600 ${gx - d * 28} 340`} fill="none" stroke="#e9a23b" strokeWidth={70} strokeLinecap="round" />
-                <ellipse cx={gx} cy={318} rx={44} ry={62} fill="#3d4248" stroke={OUT} strokeWidth={6} />
-                <ellipse cx={gx + d * 30} cy={262} rx={30} ry={18} fill="#3d4248" stroke={OUT} strokeWidth={6} />
+              <g key={d} transform={`translate(${700 + (d < 0 ? -186 : 212)} 300) scale(${d} 1)`}>
+                <path d="M 420 900 Q 220 420 70 70" fill="none" stroke={OUT} strokeWidth={92} strokeLinecap="round" />
+                <path d="M 420 900 Q 220 420 70 70" fill="none" stroke="#e9a23b" strokeWidth={78} strokeLinecap="round" />
+                <rect x={30} y={40} width={84} height={44} rx={10} fill="#2f6fb5" stroke={OUT} strokeWidth={6} transform="rotate(-24 72 62)" />
+                <rect x={2} y={-78} width={72} height={150} rx={32} fill={G} stroke={OUT} strokeWidth={6} />
+                {[0, 1, 2, 3].map((i) => (
+                  <rect key={i} x={-62 + i * 4} y={-62 + i * 34} width={92 - i * 4} height={30} rx={15} fill={G} stroke={OUT} strokeWidth={6} />
+                ))}
+                <rect x={-46} y={-112} width={96} height={30} rx={15} fill={G} stroke={OUT} strokeWidth={6} transform="rotate(8 2 -97)" />
               </g>
             );
           })}
