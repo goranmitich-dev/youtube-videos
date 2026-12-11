@@ -219,7 +219,8 @@ const Shot17: React.FC = () => {
 const Shot18: React.FC = () => {
   const f = useCurrentFrame();
   const b = beatAt(18, 0);
-  const cam = camAt({ position: [24, 12, 66], target: [-2, -1, 31], fov: 42 }, { position: [6, -1.4, 39], target: [-1, -0.2, 31], fov: 46 }, b, f);
+  // Push in toward the column, stopping just above the see-through deck (never through the garage wall).
+  const cam = camAt({ position: [24, 12, 66], target: [-2, -1, 31], fov: 42 }, { position: [16, 1.8, 49], target: [2, -1.6, 35], fov: 44 }, b, f);
   const sw = ramp(f, b - 8, b + 6);
   return (
     <AbsoluteFill>
