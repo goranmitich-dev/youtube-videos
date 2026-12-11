@@ -9,10 +9,11 @@ import { SurfSfx } from "./Sfx";
 import { CH1 } from "./shots/Chapter1";
 import { CH2 } from "./shots/Chapter2";
 import { CH3 } from "./shots/Chapter3";
+import { CH4 } from "./shots/Chapter4";
 import { colors, fonts } from "./theme";
 
 /** Shots built so far, by storyboard number. Others show a placeholder card. */
-const SHOTS: Record<number, React.FC> = { ...CH1, ...CH2, ...CH3 };
+const SHOTS: Record<number, React.FC> = { ...CH1, ...CH2, ...CH3, ...CH4 };
 
 const Placeholder: React.FC<{ n: number }> = ({ n }) => {
   const s = timeline.shots[n - 1];

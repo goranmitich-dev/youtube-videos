@@ -134,11 +134,11 @@ export const SlabSection: React.FC<SlabProps> = ({ zoom, loads = 0, crack = 0, d
           {/* planter */}
           {planter > 0 ? (
             <g opacity={planter} transform={`translate(0 ${(1 - planter) * -40 + drop})`}>
-              <rect x={300} y={SL.top - 150 - layerH(layers)} width={360} height={150} fill="#cbbfa6" stroke={OUT} strokeWidth={5} />
-              <rect x={312} y={SL.top - 150 - layerH(layers)} width={336} height={22} fill="#5a4632" />
-              <path d={`M 480 ${SL.top - 150 - layerH(layers)} l -8 -180`} stroke="#8a6a48" strokeWidth={16} />
+              <rect x={200} y={SL.top - 150 - layerH(layers)} width={360} height={150} fill="#cbbfa6" stroke={OUT} strokeWidth={5} />
+              <rect x={212} y={SL.top - 150 - layerH(layers)} width={336} height={22} fill="#5a4632" />
+              <path d={`M 380 ${SL.top - 150 - layerH(layers)} l -6 -100`} stroke="#8a6a48" strokeWidth={14} />
               {[-60, -20, 25, 65].map((a) => (
-                <path key={a} d={`M 472 ${SL.top - 330 - layerH(layers)} q ${a * 1.6} -30 ${a * 2.4} 30`} stroke={colors.palm} strokeWidth={16} fill="none" strokeLinecap="round" />
+                <path key={a} d={`M 374 ${SL.top - 250 - layerH(layers)} q ${a * 1.3} -24 ${a * 2} 26`} stroke={colors.palm} strokeWidth={14} fill="none" strokeLinecap="round" />
               ))}
             </g>
           ) : null}
