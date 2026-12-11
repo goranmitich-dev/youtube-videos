@@ -24,3 +24,5 @@
 | --- | --- |
 | Voiceover: 4 parts (Davith, eleven_v4): 1,629 + 895 + 1,190 + 1,693 | 5,407 |
 | Like-and-subscribe clip reused from the Hyatt video | 0 |
+| Sound effects: 2 new (surf, garage drip), eleven_text_to_sound_v3, 8.3 each; 22 reused from earlier videos | 17 |
+| **Total so far** | **5,424** |
