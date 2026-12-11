@@ -21,6 +21,7 @@ import { Ariane5Compositions } from "./ariane5/Ariane5Video";
 import { A5Previews } from "./ariane5/three/Preview";
 import { A5ShortCompositions } from "./ariane5/Shorts";
 import { SurfPreviews } from "./surfside/three/Preview";
+import { SurfShortCompositions } from "./surfside/Shorts";
 import { SurfsideCompositions } from "./surfside/SurfsideVideo";
 
 export const RemotionRoot: React.FC = () => {
@@ -51,6 +52,7 @@ export const RemotionRoot: React.FC = () => {
       <A5Previews />
       <SurfsideCompositions />
       <SurfPreviews />
+      <SurfShortCompositions />
     </>
   );
 };
