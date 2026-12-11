@@ -15,10 +15,11 @@ import { CH6 } from "./shots/Chapter6";
 import { CH7 } from "./shots/Chapter7";
 import { CH8 } from "./shots/Chapter8";
 import { CH9 } from "./shots/Chapter9";
+import { CH10 } from "./shots/Chapter10";
 import { colors, fonts } from "./theme";
 
 /** Shots built so far, by storyboard number. Others show a placeholder card. */
-const SHOTS: Record<number, React.FC> = { ...CH1, ...CH2, ...CH3, ...CH4, ...CH5, ...CH6, ...CH7, ...CH8, ...CH9 };
+const SHOTS: Record<number, React.FC> = { ...CH1, ...CH2, ...CH3, ...CH4, ...CH5, ...CH6, ...CH7, ...CH8, ...CH9, ...CH10 };
 
 const Placeholder: React.FC<{ n: number }> = ({ n }) => {
   const s = timeline.shots[n - 1];
