@@ -5,6 +5,7 @@
 **Story:** the partial collapse of Champlain Towers South, Surfside, Florida, June 24, 2021, and NIST's technical findings of June 22, 2026.
 **Target length:** ~12:00 at a calm ~150 words per minute (about 1,800 words of narration), plus short music-only pauses, the two like-and-subscribe reminders and the 20 s end screen.
 **Narrator:** first person, 38-year-old engineer with practical engineering, business and management experience. Calm, dry humor, never preachy. Same voice (Davith).
+**Personal aside:** section 7, the budget-meeting line (owner's request; the one personal aside in the script).
 **Tone note:** 98 people died, and this happened five years ago; families and survivors may watch. Follow the Hyatt sensitivity rules: humor only about the engineering and the paperwork, and gentler than usual; never about the night or the people. No victims on screen: the collapse is shown as diagrams; people appear only as faceless silhouettes, and only before the night. No individuals are blamed by name; the script follows NIST, which determines technical causes, not fault.
 
 Section timings are approximate. Text in *[brackets]* is a note for you or for the edit, not narration.
@@ -31,7 +32,7 @@ I'm an engineer, and to me this is a project post-mortem. So let's do one. Caref
 
 Champlain Towers South was finished in 1981. Twelve stories plus a penthouse, a hundred and thirty-six units, right on the Atlantic.
 
-It was built of reinforced concrete in a style called a flat plate. That means no beams under the floors. Each floor is a flat concrete slab, sitting directly on top of columns. It's simple, it's cheap to build, and it gives you nice flat ceilings.
+It was built of reinforced concrete in a style called a flat plate. That means no beams under the floors. Each floor is a flat concrete slab, sitting directly on top of columns. Architects like the flat ceilings. Contractors like how fast it goes up. Engineers like it too, as long as the math at the columns is right.
 
 Next to the tower, at street level, was the pool deck: a pool, a hot tub, planters, and part of the driveway. Under the deck was the building's parking garage. And the pool deck was built the same way. A flat concrete slab, sitting on columns in the garage below.
 
@@ -49,7 +50,7 @@ And the building didn't even match its own drawings. The top layer of steel in t
 
 The drawings called for four bars to cross over the top of each column in each direction. NIST found places with only two. And the bars near the columns were spaced twenty to forty percent wider than drawn.
 
-Were those changes approved? Did an inspector see them? The records don't exist.
+Were those changes approved? Did an inspector see them? The records don't exist. In engineering, if it isn't written down, it didn't happen. Here, it happened, and nobody wrote it down.
 
 So on the day it was finished, the pool deck already had very little to spare. In NIST's words, the margins against failure were too narrow from the start.
 
@@ -72,6 +73,8 @@ In 2018, an engineering firm inspected the building and found a major error from
 ## 7. The repair that was coming (4:20 – 5:00)
 
 Repairs like that cost a lot of money, and in a condominium, the residents pay. It took time to plan, to agree, and to raise the funds.
+
+Anyone who has sat in a budget meeting knows how this part goes. A big repair gets priced, discussed, and moved to next year. Nobody is saying no. Everyone is saying not yet.
 
 By April 2021, the plan was ready. A letter to residents described about fifteen million dollars of work, and said the concrete deterioration was accelerating. The board wrote that it had become "much worse" since 2018.
 
