@@ -288,8 +288,8 @@ const Shot51: React.FC = () => {
           w={1300}
           size={36}
           rows={[
-            { text: "Failure to replace the waterproofing", at: 0 },
-            { text: "in the near future will cause the extent", at: 0 },
+            { text: "Failure to replace waterproofing in", at: 0 },
+            { text: "the near future will cause the extent", at: 0 },
             { text: "of the concrete deterioration to expand", at: 0 },
             { text: "exponentially.", at: w - 4, mark: "hl" },
           ]}

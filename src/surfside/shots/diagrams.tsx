@@ -47,11 +47,12 @@ export type SlabProps = {
   aged?: number;
   /** Cover dimension callouts (0..1). */
   cover?: number;
-  /** Show inches labels on the cover dimension. */
+  /** Planter pulled away from the deck: shift in px (opens a dark gap). */
+  planterShift?: number;
   children?: React.ReactNode;
 };
 
-export const SlabSection: React.FC<SlabProps> = ({ zoom, loads = 0, crack = 0, drop = 0, rebar = "plain", drawnFade = 0, ring = 0, puddle = 0, rust = 0, layers = 0, planter = 0, aged = 0, cover = 0, children }) => {
+export const SlabSection: React.FC<SlabProps> = ({ zoom, loads = 0, crack = 0, drop = 0, rebar = "plain", drawnFade = 0, ring = 0, puddle = 0, rust = 0, layers = 0, planter = 0, aged = 0, cover = 0, planterShift = 0, children }) => {
   const tf = zoom ? `translate(960 470) scale(${zoom.s}) translate(${-zoom.cx} ${-zoom.cy})` : undefined;
   const conc = aged > 0 ? mix(colors.concrete, colors.concreteOld, aged) : colors.concrete;
   // the plug (stays on the column) and the outer slab (drops by `drop`)
@@ -133,7 +134,7 @@ export const SlabSection: React.FC<SlabProps> = ({ zoom, loads = 0, crack = 0, d
           {layers > 0 ? <Layers n={layers} drop={drop} /> : null}
           {/* planter */}
           {planter > 0 ? (
-            <g opacity={planter} transform={`translate(0 ${(1 - planter) * -40 + drop})`}>
+            <g opacity={planter} transform={`translate(${planterShift} ${(1 - planter) * -40 + drop}) rotate(${planterShift * 0.04} 560 ${SL.top})`}>
               <rect x={200} y={SL.top - 150 - layerH(layers)} width={360} height={150} fill="#cbbfa6" stroke={OUT} strokeWidth={5} />
               <rect x={212} y={SL.top - 150 - layerH(layers)} width={336} height={22} fill="#5a4632" />
               <path d={`M 380 ${SL.top - 150 - layerH(layers)} l -6 -100`} stroke="#8a6a48" strokeWidth={14} />
@@ -142,6 +143,7 @@ export const SlabSection: React.FC<SlabProps> = ({ zoom, loads = 0, crack = 0, d
               ))}
             </g>
           ) : null}
+          {planterShift > 0 ? <rect x={200} y={SL.top - layerH(layers) - 150} width={planterShift} height={150} fill="#0b0d12" opacity={0.85} /> : null}
           {/* puddle */}
           {puddle > 0 ? (
             <g transform={`translate(0 ${drop})`}>
@@ -567,7 +569,7 @@ export const GateDiagram: React.FC<{ drop?: number; label?: string; labelP?: num
           <g opacity={labelP}>
             <line x1={x0 - 120} y1={y} x2={x0 - 40} y2={y} stroke={colors.gold} strokeWidth={4} strokeDasharray="8 6" />
             <line x1={x0 - 80} y1={y} x2={x0 - 80} y2={y + drop} stroke={colors.gold} strokeWidth={6} />
-            <text x={x0 - 100} y={y + 90} textAnchor="end" fontFamily={fonts.mono} fontWeight={600} fontSize={34} fill={colors.gold}>
+            <text x={x0 - 100} y={y - 40} textAnchor="end" fontFamily={fonts.mono} fontWeight={600} fontSize={34} fill={colors.gold}>
               {label}
             </text>
           </g>
