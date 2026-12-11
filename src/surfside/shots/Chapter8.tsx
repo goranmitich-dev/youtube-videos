@@ -2,21 +2,37 @@ import React from "react";
 import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
 import { colors, fonts } from "../theme";
 import { Checklist, Doc, TimelineBar } from "./cards";
-import { at, beatAt, Blueprint, ramp, shotLen, Statement, TopTag } from "./common";
+import { at, beatAt, Blueprint, PhotoPrint, ramp, shotLen, Statement, TopTag } from "./common";
 import { JointSection, MarginBars } from "./diagrams";
 import { ChapterOpen, Dark } from "./kit";
 
 const C = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const OUT = "#14161c";
 
-/** 93: chapter card; the findings cover. */
+const SitePhoto: React.FC = () => (
+  <PhotoPrint src="surfside/photos/site-2021-10.jpg" x={620} y={500} w={900} h={465} rot={-1.5} credit="THE SITE, OCT 2021 · PHOTO: STEVE JURVETSON · CC BY 2.0" />
+);
+
+/** 93: chapter card over the cleared site; then the findings cover beside the photo. */
 const Shot93: React.FC = () => {
   const f = useCurrentFrame();
   const until = 46;
   return (
-    <ChapterOpen title="THE INVESTIGATION" sub="NIST · 5 YEARS" until={until}>
+    <ChapterOpen
+      title="THE INVESTIGATION"
+      sub="NIST · 5 YEARS"
+      until={until}
+      bg={
+        <Blueprint>
+          <AbsoluteFill style={{ opacity: 0.55 }}>
+            <SitePhoto />
+          </AbsoluteFill>
+        </Blueprint>
+      }
+    >
       <Blueprint>
-        <Doc title="Collapse of Champlain Towers South" sub="TECHNICAL FINDINGS · NIST · JUNE 22, 2026" p={ramp(f, until, until + 12)} w={1300} size={34} rows={[{ text: "Investigation: 2021–2026", at: until + 10 }]} />
+        <SitePhoto />
+        <Doc title="NIST Technical Findings" sub="CHAMPLAIN TOWERS SOUTH · JUNE 2026" x={1460} y={440} p={ramp(f, until, until + 12)} w={720} size={30} rot={1.5} rows={[{ text: "Investigation: 2021–2026", at: until + 10 }]} />
       </Blueprint>
     </ChapterOpen>
   );

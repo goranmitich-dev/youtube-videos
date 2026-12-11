@@ -4,7 +4,7 @@ import { ParchmentCard, useEnter } from "../../grid/ui";
 import { BeachScene, camAt, orbit } from "../three/Beach";
 import { colors, fonts } from "../theme";
 import { Doc, TimelineBar } from "./cards";
-import { at, beatAt, Blueprint, ramp, shotLen, Statement, TopTag, Typewriter } from "./common";
+import { at, beatAt, Blueprint, PhotoPrint, ramp, shotLen, Statement, TopTag, Typewriter } from "./common";
 import { MarginBars, PlanView } from "./diagrams";
 import { Dark } from "./kit";
 
@@ -116,6 +116,7 @@ const Shot6: React.FC = () => {
   return (
     <AbsoluteFill>
       <BeachScene camera={cam} />
+      <PhotoPrint src="surfside/photos/tower-2015.jpg" x={1520} y={540} w={680} h={449} rot={2} opacity={ramp(f, 8, 20)} credit="PHOTO 2015: MICROSOFT STREETSIDE VIA MAPILLARY · CC BY-SA 4.0" />
       <TopTag from={8} size={50}>
         CHAMPLAIN TOWERS SOUTH
       </TopTag>
