@@ -6,10 +6,13 @@ import { SurfCaptions } from "./Captions";
 import { FPS, timeline, voToVideo } from "./data";
 import { REMIND_FROM, REMIND_VO_DELAY } from "./remind";
 import { SurfSfx } from "./Sfx";
+import { CH1 } from "./shots/Chapter1";
+import { CH2 } from "./shots/Chapter2";
+import { CH3 } from "./shots/Chapter3";
 import { colors, fonts } from "./theme";
 
 /** Shots built so far, by storyboard number. Others show a placeholder card. */
-const SHOTS: Record<number, React.FC> = {};
+const SHOTS: Record<number, React.FC> = { ...CH1, ...CH2, ...CH3 };
 
 const Placeholder: React.FC<{ n: number }> = ({ n }) => {
   const s = timeline.shots[n - 1];
@@ -43,7 +46,7 @@ const MUSIC_FRAMES = Math.floor(276.4 * FPS);
 const MUSIC_XFADE = 90;
 const pauseShots = timeline.shots.filter((s) => s.kind === "pause");
 const title = pauseShots[0];
-const outline = pauseShots.find((s) => Math.abs(s.durationInFrames / FPS - 2.5) < 0.6) ?? pauseShots[pauseShots.length - 1];
+const outline = timeline.shots.find((s) => s.n === 86)!;
 
 /** Music level: lower under narration, up for the title card and the outline pause after the night. */
 const musicVolume = (f: number, end: number) => {

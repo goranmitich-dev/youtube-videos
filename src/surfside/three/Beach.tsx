@@ -36,12 +36,31 @@ export const TOWER = { x0: -45, x1: 45, z0: -11, z1: 11 };
 /** West, middle and east parts of the tower (x ranges). */
 export const PARTS = { west: [-45, -12], middle: [-12, 16], east: [16, 45] } as const;
 export const DECK = { x0: -45, x1: 38, z0: 11, z1: 46 };
-const SEA_X = 120;
+const SEA_X = 105;
 
 // ---------- Ground, beach and sea ----------
 
-const Ground: React.FC<{ deck?: boolean }> = () => {
-  const grass = useToon("#6f9a52");
+const LAND_X = 42; // the beach starts east of here
+
+const Ground: React.FC<{ hole: boolean }> = ({ hole }) => {
+  const groundGeo = useMemo(() => {
+    const shape = new THREE.Shape();
+    shape.moveTo(-430, -1000);
+    shape.lineTo(LAND_X, -1000);
+    shape.lineTo(LAND_X, 1000);
+    shape.lineTo(-430, 1000);
+    shape.closePath();
+    // plane rotated -90° about x: shape y = -world z
+    const path = new THREE.Path();
+    path.moveTo(DECK.x0, -DECK.z0);
+    path.lineTo(DECK.x0, -DECK.z1);
+    path.lineTo(DECK.x1, -DECK.z1);
+    path.lineTo(DECK.x1, -DECK.z0);
+    path.closePath();
+    if (hole) shape.holes.push(path);
+    return new THREE.ShapeGeometry(shape);
+  }, [hole]);
+  const grass = useToon("#8fae6a");
   const sand = useToon(colors.sand);
   const sea = useToon(colors.sea);
   const deep = useToon(colors.seaDeep);
@@ -49,11 +68,10 @@ const Ground: React.FC<{ deck?: boolean }> = () => {
   const walk = useToon("#d9d2c2");
   return (
     <group>
-      <mesh rotation={[-Math.PI / 2, 0, 0]} position={[-200, -0.05, 0]} material={grass}>
-        <planeGeometry args={[460, 2000]} />
-      </mesh>
-      <mesh rotation={[-Math.PI / 2, 0, 0]} position={[(30 + SEA_X) / 2, -0.04, 0]} material={sand}>
-        <planeGeometry args={[SEA_X - 30, 2000]} />
+      {/* grass with a hole over the garage, so the cutaway can see into it */}
+      <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.05, 0]} material={grass} geometry={groundGeo} />
+      <mesh rotation={[-Math.PI / 2, 0, 0]} position={[(LAND_X + SEA_X) / 2, -0.04, 0]} material={sand}>
+        <planeGeometry args={[SEA_X - LAND_X, 2000]} />
       </mesh>
       <mesh rotation={[-Math.PI / 2, 0, 0]} position={[SEA_X + 60, -0.2, 0]} material={sea}>
         <planeGeometry args={[120, 2000]} />
@@ -317,12 +335,24 @@ export const PoolDeck: React.FC<DeckProps> = ({ deck = 1, glow = 0, planters = 1
       <mesh position={[DECK.x0 + 0.2, -1.5, cz]} material={wall}>
         <boxGeometry args={[0.4, 3, d]} />
       </mesh>
+      <mesh position={[DECK.x1 - 0.2, -1.5, cz]} material={wall}>
+        <boxGeometry args={[0.4, 3, d]} />
+      </mesh>
+      <mesh position={[cx, -1.5, DECK.z0 + 0.2]} material={wall}>
+        <boxGeometry args={[w, 3, 0.4]} />
+      </mesh>
       <Boxes list={DECK_COLS} size={[0.8, 3, 0.8]} material={glow > 0.05 ? colGlow : col} />
       {/* the deck slab */}
       <mesh position={[cx, -0.2, cz]} material={pave}>
         <boxGeometry args={[w, 0.4, d]} />
         {deck > 0.9 ? <Outlines thickness={1} color={OUT} /> : null}
       </mesh>
+      {deck < 0.9 ? (
+        <lineSegments position={[cx, -0.2, cz]}>
+          <edgesGeometry args={[new THREE.BoxGeometry(w, 0.4, d)]} />
+          <lineBasicMaterial color="#3a3226" />
+        </lineSegments>
+      ) : null}
       {glow > 0.01 ? (
         <mesh position={[cx, 0.02, cz]} material={glowM}>
           <boxGeometry args={[w, 0.06, d]} />
@@ -424,7 +454,7 @@ export const BeachScene: React.FC<{
   const M = MOODS[mood];
   return (
     <Scene3D camera={{ far: 5000, ...camera }} sky={M.sky} fog={M.fog} fogRange={[260, 1600]} sun={M.sun}>
-      <Ground />
+      <Ground hole={deck !== false} />
       <Surf />
       {neighbors ? <Neighbors /> : null}
       {tower ? <Tower {...tower} /> : null}
@@ -442,3 +472,18 @@ export const BeachScene: React.FC<{
 };
 
 export const moodOf = (m: Mood) => MOODS[m];
+
+const mix3 = (a: V3, b: V3, t: number): V3 => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t];
+
+/** Camera move from one spec to another over d frames (eased start, steady drift). */
+export const camAt = (from: CameraSpec, to: CameraSpec, d: number, f: number): CameraSpec => {
+  const t = Math.min(1, Math.max(0, f / d));
+  const e = t * t * (3 - 2 * t) * 0.6 + t * 0.4;
+  return { position: mix3(from.position, to.position, e), target: mix3(from.target, to.target, e), fov: (from.fov ?? 40) + ((to.fov ?? 40) - (from.fov ?? 40)) * e };
+};
+
+/** Camera on a slow orbit around a target: radius r, height h, angle from a0 to a1 (radians) over d frames. */
+export const orbit = (target: V3, r: number, h: number, a0: number, a1: number, d: number, f: number, fov = 40): CameraSpec => {
+  const a = a0 + (a1 - a0) * Math.min(1, Math.max(0, f / d));
+  return { position: [target[0] + Math.cos(a) * r, h, target[2] + Math.sin(a) * r], target, fov };
+};
