@@ -310,3 +310,12 @@ The full guide is `narration/vasa/style-guide.md`. In short:
 - **Shorts:** cut from the finished video at sentence boundaries, **vertical only** (1080×1920; the owner doesn't use horizontal versions), and send them for review before any upload.
 - **3D scenes in a vertical Short:** wrap the 1920×1080 video in `<CanvasSize.Provider value={{ width: 1920, height: 1080 }}>` (from `src/gimli/three/World.tsx`). Without it the 3D canvas takes the composition's 1080×1920 size and the right part of the picture stays blank.
 - **Shorts audio:** after rendering a Short, replace its soundtrack with the same span of the finished full video (ffmpeg `-map 0:v -map 1:a`, `-c:v copy`, `afade` in 0.3 s and out 0.8 s). Rendered inside a Sequence shifted by minutes, the voiceover went missing from some clips. Check each Short's mean loudness (`volumedetect`): they should all be within a few dB.
+
+## 18. Lessons from video 7 (Surfside condo collapse, 11:29)
+
+- **Sweep the full render, not just the per-shot stills.** Per-shot contact sheets sample a few points and missed a camera passing through a garage wall (shot 18: dark frames, then a pop). The flicker check caught it as the only hit not on a cut. After every full render, match the flicker hits against `timeline.json` cuts and beats and inspect any hit that isn't on one, then make 4-second sweep sheets (`ffmpeg -vf "fps=1/4,scale=384:-1,tile=5x6"`) and look at all of them.
+- **Camera moves near geometry:** a straight `camAt` path into an enclosed space (a garage under a deck) can cross walls. End the move outside, or check every frame of the push-in (render just that range and run the flicker check on it).
+- **Reuse sounds:** 22 of 24 effects came from earlier videos (`public/*/sfx`); only two new ones were generated (17 credits).
+- **Shorts spans without bundling the video:** compute them with `npx -y tsx` on a script that imports only `data.ts` (importing the Shorts file pulls in three.js and fails under tsx). Run ffmpeg with `-nostdin` inside `while read` loops.
+- **Commons:** pre-collapse street views from Mapillary (CC BY-SA 4.0) and a cleared-site photo with exposed rebar (CC BY 2.0) worked; rescue photos were left out by the sensitivity rule.
+
