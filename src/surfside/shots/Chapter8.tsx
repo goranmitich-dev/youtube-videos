@@ -254,7 +254,7 @@ const Shot105: React.FC = () => {
   const yr = Math.round(interpolate(f, [0, shotLen(105) - 20], [1981, 2021], C));
   return (
     <Blueprint>
-      <MarginBars demand={demand} capacity={cap} base={860} height={620} gapLabel="MARGIN" gapP={1 - ramp(f, c + 10, c + 30)} />
+      <MarginBars demand={demand} capacity={cap} base={790} height={560} gapLabel="MARGIN" gapP={1 - ramp(f, c + 10, c + 30)} />
       <div style={{ position: "absolute", top: 70, right: 80, background: "rgba(0,0,0,0.75)", border: "2px solid rgba(255,255,255,0.3)", padding: "8px 24px", fontFamily: fonts.mono, fontWeight: 600, fontSize: 52, color: colors.gold }}>{yr}</div>
       <div style={{ position: "absolute", left: 140, top: 300, fontFamily: fonts.mono, fontWeight: 600, fontSize: 36, lineHeight: 1.8, color: colors.white }}>
         <div style={{ opacity: ramp(f, 4, 14) }}>THIN MARGIN</div>
