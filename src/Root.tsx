@@ -20,6 +20,7 @@ import { AtriumPreviews, DiagramPreviews } from "./hyatt/three/Preview";
 import { Ariane5Compositions } from "./ariane5/Ariane5Video";
 import { A5Previews } from "./ariane5/three/Preview";
 import { A5ShortCompositions } from "./ariane5/Shorts";
+import { SurfPreviews } from "./surfside/three/Preview";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -47,6 +48,7 @@ export const RemotionRoot: React.FC = () => {
       <Ariane5Compositions />
       <A5ShortCompositions />
       <A5Previews />
+      <SurfPreviews />
     </>
   );
 };

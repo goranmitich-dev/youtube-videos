@@ -14,3 +14,9 @@
   - part4: sections 10–14, search, investigation, diagnosis, the law and the end card with the closing like-and-subscribe line (566 words) — 1,693 credits
   - `remind.mp3`: the mid-video line "If you're finding this video useful, please hit like and subscribe. It's a free way to support this channel.", reused from the Hyatt video (no cost), played in a hold after section 5.
 - **Cost:** 5,407 credits (≈ $0.98 at ElevenLabs' quoted price; ≈ $1.08 at the playbook's $0.20 per 1,000).
+
+## Durations and timing
+- part1 193.65 s, part2 109.71 s, part3 144.20 s, part4 207.39 s; joined with 0.65 s gaps: voiceover 656.75 s (10:57).
+- whisperX medium transcript matches the script (181 sentences). One spoken change: "It built full-size copies" for "They built" (same meaning; caption follows the audio).
+- Numbers re-aligned with `numbers.json`; "One." and "Three." placed from silencedetect (`caption-fixes.py`).
+- Storyboard: 126 shots + 29 beats, running time 11:29.5.

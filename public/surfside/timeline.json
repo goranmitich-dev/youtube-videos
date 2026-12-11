@@ -1,0 +1,1590 @@
+{
+ "fps": 30,
+ "durationInFrames": 20685,
+ "pauses": [
+  {
+   "voiceoverAt": 42.431,
+   "seconds": 2,
+   "videoFrame": 1273
+  },
+  {
+   "voiceoverAt": 261.226,
+   "seconds": 0.5,
+   "videoFrame": 8077
+  },
+  {
+   "voiceoverAt": 261.226,
+   "seconds": 6.0,
+   "videoFrame": 7912
+  },
+  {
+   "voiceoverAt": 448.732,
+   "seconds": 2.5,
+   "videoFrame": 13717
+  },
+  {
+   "voiceoverAt": 656.761,
+   "seconds": 22,
+   "videoFrame": 20033
+  }
+ ],
+ "shots": [
+  {
+   "n": 1,
+   "kind": "shot",
+   "chapter": "Hook",
+   "type": "3D",
+   "visual": "Fade up: the Atlantic at dawn, slow drift along a beach of low-poly condo towers. Date tag types on top-left.",
+   "text": "JUNE 24, 2021",
+   "from": 0,
+   "durationInFrames": 137,
+   "beats": [
+    {
+     "at": 80,
+     "visual": "Camera settles on one 12-story tower behind its pool deck, in soft early light.",
+     "text": "SURFSIDE, FLORIDA"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "kind": "shot",
+   "chapter": "Hook",
+   "type": "2D",
+   "visual": "The tower becomes a plan-view outline on a navy card; the middle and east parts gray out slowly. Nothing falls.",
+   "text": "PARTIAL COLLAPSE · 1:22 A.M.",
+   "from": 137,
+   "durationInFrames": 234,
+   "beats": []
+  },
+  {
+   "n": 3,
+   "kind": "shot",
+   "chapter": "Hook",
+   "type": "2D",
+   "visual": "The number alone, white on navy, held.",
+   "text": "98 LIVES LOST",
+   "from": 371,
+   "durationInFrames": 59,
+   "beats": []
+  },
+  {
+   "n": 4,
+   "kind": "shot",
+   "chapter": "Hook",
+   "type": "2D kinetic",
+   "visual": "Word card: SUDDEN? — the question mark appears on 'It wasn't'.",
+   "text": "SUDDEN?",
+   "from": 430,
+   "durationInFrames": 72,
+   "beats": []
+  },
+  {
+   "n": 5,
+   "kind": "shot",
+   "chapter": "Hook",
+   "type": "2D",
+   "visual": "A timeline bar runs back from June 24 to early June; a marker drops: 3 WEEKS EARLIER.",
+   "text": "IT STARTED 3 WEEKS EARLIER",
+   "from": 502,
+   "durationInFrames": 225,
+   "beats": [
+    {
+     "at": 109,
+     "visual": "Demand vs. capacity bars: the gap between them is a thin sliver from day one.",
+     "text": "VERY LITTLE TO SPARE · FROM DAY ONE"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "shot",
+   "chapter": "What we're doing",
+   "type": "3D",
+   "visual": "The tower in daylight, slow orbit.",
+   "text": "CHAMPLAIN TOWERS SOUTH",
+   "from": 728,
+   "durationInFrames": 111,
+   "beats": []
+  },
+  {
+   "n": 7,
+   "kind": "shot",
+   "chapter": "What we're doing",
+   "type": "2D",
+   "visual": "Plain-text report cover slides in (no logos): NIST technical findings, June 22, 2026.",
+   "text": "NIST · TECHNICAL FINDINGS · JUNE 2026",
+   "from": 838,
+   "durationInFrames": 261,
+   "beats": []
+  },
+  {
+   "n": 8,
+   "kind": "shot",
+   "chapter": "What we're doing",
+   "type": "2D",
+   "visual": "Parchment post-mortem form with blank fields (PROJECT, CAUSE, LESSONS).",
+   "text": "PROJECT POST-MORTEM",
+   "from": 1099,
+   "durationInFrames": 174,
+   "beats": [
+    {
+     "at": 153,
+     "visual": "A pen writes CAREFULLY in the margin.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "kind": "pause",
+   "chapter": "What we're doing",
+   "type": "Title card",
+   "visual": "Title over the tower and the sea at dawn. Music rises.",
+   "text": "WHY THIS FLORIDA CONDO SUDDENLY COLLAPSED",
+   "from": 1273,
+   "durationInFrames": 83,
+   "beats": []
+  },
+  {
+   "n": 10,
+   "kind": "shot",
+   "chapter": "A building on columns",
+   "type": "Title card",
+   "visual": "Parchment chapter card; then the tower is built up floor by floor (stylized, fast).",
+   "text": "A BUILDING ON COLUMNS",
+   "from": 1356,
+   "durationInFrames": 101,
+   "beats": []
+  },
+  {
+   "n": 11,
+   "kind": "shot",
+   "chapter": "A building on columns",
+   "type": "3D",
+   "visual": "The finished tower: labels for 12 STORIES + PENTHOUSE and 136 UNITS; the ocean behind.",
+   "text": "12 STORIES + PENTHOUSE · 136 UNITS · 1981",
+   "from": 1457,
+   "durationInFrames": 148,
+   "beats": []
+  },
+  {
+   "n": 12,
+   "kind": "shot",
+   "chapter": "A building on columns",
+   "type": "3D",
+   "visual": "X-ray of the tower: the facade fades, revealing stacked flat slabs on a grid of columns.",
+   "text": "REINFORCED CONCRETE · FLAT PLATE",
+   "from": 1605,
+   "durationInFrames": 194,
+   "beats": [
+    {
+     "at": 120,
+     "visual": "Section: a floor with beams (crossed out) vs. a flat slab on columns.",
+     "text": "NO BEAMS"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "kind": "shot",
+   "chapter": "A building on columns",
+   "type": "3D",
+   "visual": "One floor isolated: a flat slab sitting on columns, camera low.",
+   "text": "SLAB ON COLUMNS",
+   "from": 1798,
+   "durationInFrames": 135,
+   "beats": []
+  },
+  {
+   "n": 14,
+   "kind": "shot",
+   "chapter": "A building on columns",
+   "type": "2D",
+   "visual": "Three silhouettes in a row with speech bubbles on the spoken words.",
+   "text": "ARCHITECTS: FLAT CEILINGS",
+   "from": 1934,
+   "durationInFrames": 241,
+   "beats": [
+    {
+     "at": 53,
+     "visual": "Second bubble.",
+     "text": "CONTRACTORS: FAST"
+    },
+    {
+     "at": 120,
+     "visual": "Third bubble; under the engineer, a small column with a question mark at the top.",
+     "text": "ENGINEERS: IF THE MATH AT THE COLUMNS IS RIGHT"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "kind": "shot",
+   "chapter": "A building on columns",
+   "type": "3D",
+   "visual": "Pull back to the pool deck south of the tower: pool, hot tub, planters, driveway.",
+   "text": "THE POOL DECK",
+   "from": 2175,
+   "durationInFrames": 194,
+   "beats": []
+  },
+  {
+   "n": 16,
+   "kind": "shot",
+   "chapter": "A building on columns",
+   "type": "3D",
+   "visual": "Cutaway: the deck becomes see-through, showing the garage and its columns below.",
+   "text": "PARKING GARAGE BELOW",
+   "from": 2368,
+   "durationInFrames": 68,
+   "beats": []
+  },
+  {
+   "n": 17,
+   "kind": "shot",
+   "chapter": "A building on columns",
+   "type": "3D",
+   "visual": "The deck slab highlights; columns underneath glow.",
+   "text": "SAME SYSTEM: SLAB ON COLUMNS",
+   "from": 2436,
+   "durationInFrames": 182,
+   "beats": []
+  },
+  {
+   "n": 18,
+   "kind": "shot",
+   "chapter": "A building on columns",
+   "type": "3D",
+   "visual": "Push in under the deck to one column top meeting the slab.",
+   "text": "",
+   "from": 2618,
+   "durationInFrames": 293,
+   "beats": [
+    {
+     "at": 41,
+     "visual": "Freeze into a clean section: one slab, one column. A gold ring marks the joint.",
+     "text": "WHERE THE SLAB MEETS THE COLUMN"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "kind": "shot",
+   "chapter": "The safety margin",
+   "type": "2D",
+   "visual": "Section: load arrows across the slab funnel toward the column top.",
+   "text": "LOAD FUNNELS INTO THE COLUMN",
+   "from": 2911,
+   "durationInFrames": 191,
+   "beats": []
+  },
+  {
+   "n": 20,
+   "kind": "shot",
+   "chapter": "The safety margin",
+   "type": "2D",
+   "visual": "Diagonal cracks open in a cone around the column; the slab breaks free.",
+   "text": "CRACKS IN A CONE",
+   "from": 3102,
+   "durationInFrames": 152,
+   "beats": []
+  },
+  {
+   "n": 21,
+   "kind": "shot",
+   "chapter": "The safety margin",
+   "type": "2D",
+   "visual": "The slab slides down the column; the column appears to punch through.",
+   "text": "",
+   "from": 3253,
+   "durationInFrames": 181,
+   "beats": [
+    {
+     "at": 91,
+     "visual": "Label pins to the failure cone.",
+     "text": "PUNCHING SHEAR FAILURE"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "kind": "shot",
+   "chapter": "The safety margin",
+   "type": "2D",
+   "visual": "Demand vs. capacity bars: capacity bar towers over demand; the gap labeled.",
+   "text": "SAFETY MARGIN",
+   "from": 3434,
+   "durationInFrames": 250,
+   "beats": []
+  },
+  {
+   "n": 23,
+   "kind": "shot",
+   "chapter": "The safety margin",
+   "type": "2D",
+   "visual": "A small +10% notch is crossed out; the capacity bar grows much taller.",
+   "text": "NOT +10%. MUCH MORE.",
+   "from": 3684,
+   "durationInFrames": 78,
+   "beats": []
+  },
+  {
+   "n": 24,
+   "kind": "shot",
+   "chapter": "The safety margin",
+   "type": "2D",
+   "visual": "Three icons drop into the gap: a weight, a hard hat with a question mark, salt spray.",
+   "text": "EXTRA WEIGHT · MISTAKES · SALT AIR",
+   "from": 3762,
+   "durationInFrames": 218,
+   "beats": []
+  },
+  {
+   "n": 25,
+   "kind": "shot",
+   "chapter": "The safety margin",
+   "type": "2D",
+   "visual": "Plan of the pool deck on a grid; an independent check stamp.",
+   "text": "INDEPENDENT DESIGN CHECK (FOR NIST)",
+   "from": 3980,
+   "durationInFrames": 148,
+   "beats": []
+  },
+  {
+   "n": 26,
+   "kind": "shot",
+   "chapter": "The safety margin",
+   "type": "2D",
+   "visual": "Dots appear at the deck's columns: yellow and red, almost everywhere.",
+   "text": "SHORTFALLS ALMOST EVERYWHERE",
+   "from": 4127,
+   "durationInFrames": 121,
+   "beats": []
+  },
+  {
+   "n": 27,
+   "kind": "shot",
+   "chapter": "The safety margin",
+   "type": "2D",
+   "visual": "One red dot enlarges: a half-filled strength gauge.",
+   "text": "< 50% OF CODE STRENGTH (SOME PLACES)",
+   "from": 4248,
+   "durationInFrames": 130,
+   "beats": []
+  },
+  {
+   "n": 28,
+   "kind": "shot",
+   "chapter": "The safety margin",
+   "type": "2D",
+   "visual": "Drawing vs. building: a blueprint sheet slides in beside the section.",
+   "text": "AS DRAWN vs. AS BUILT",
+   "from": 4378,
+   "durationInFrames": 79,
+   "beats": []
+  },
+  {
+   "n": 29,
+   "kind": "shot",
+   "chapter": "The safety margin",
+   "type": "2D",
+   "visual": "Section close-up: top rebar drawn at 3/4 in (gold dashed); the real bars sit ~2 in down (red).",
+   "text": "TOP STEEL: 3/4 IN → ~2 IN (2 CM → 5 CM)",
+   "from": 4457,
+   "durationInFrames": 277,
+   "beats": []
+  },
+  {
+   "n": 30,
+   "kind": "shot",
+   "chapter": "The safety margin",
+   "type": "3D",
+   "visual": "Daylight pool deck from above; a sunbather silhouette; nothing visible.",
+   "text": "",
+   "from": 4734,
+   "durationInFrames": 142,
+   "beats": [
+    {
+     "at": 73,
+     "visual": "Strength gauge drops on the section.",
+     "text": "MUCH WEAKER"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "kind": "shot",
+   "chapter": "The safety margin",
+   "type": "2D",
+   "visual": "Top view over one column: four bars drawn crossing it each way.",
+   "text": "DRAWINGS: 4 BARS OVER THE COLUMN",
+   "from": 4876,
+   "durationInFrames": 226,
+   "beats": [
+    {
+     "at": 158,
+     "visual": "Two of the four fade out.",
+     "text": "FOUND: 2"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "kind": "shot",
+   "chapter": "The safety margin",
+   "type": "2D",
+   "visual": "The remaining bars spread apart; a dimension line grows.",
+   "text": "SPACING +20–40% WIDER",
+   "from": 5102,
+   "durationInFrames": 142,
+   "beats": []
+  },
+  {
+   "n": 33,
+   "kind": "shot",
+   "chapter": "The safety margin",
+   "type": "2D",
+   "visual": "An approval form with the APPROVED box empty.",
+   "text": "APPROVED?",
+   "from": 5244,
+   "durationInFrames": 97,
+   "beats": [
+    {
+     "at": 48,
+     "visual": "Inspector's sign-off line, blank.",
+     "text": "INSPECTED?"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "kind": "shot",
+   "chapter": "The safety margin",
+   "type": "2D",
+   "visual": "A file drawer slides open: empty.",
+   "text": "NO RECORDS",
+   "from": 5341,
+   "durationInFrames": 57,
+   "beats": []
+  },
+  {
+   "n": 35,
+   "kind": "shot",
+   "chapter": "The safety margin",
+   "type": "2D",
+   "visual": "Parchment card: an engineering rule written by hand.",
+   "text": "IF IT ISN'T WRITTEN DOWN, IT DIDN'T HAPPEN",
+   "from": 5398,
+   "durationInFrames": 203,
+   "beats": [
+    {
+     "at": 104,
+     "visual": "Below it, the real line: HAPPENED ✓  WRITTEN DOWN ✗.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "kind": "shot",
+   "chapter": "The safety margin",
+   "type": "2D",
+   "visual": "Demand vs. capacity bars for the deck: the gap is a sliver.",
+   "text": "DAY ONE: VERY LITTLE TO SPARE",
+   "from": 5601,
+   "durationInFrames": 136,
+   "beats": []
+  },
+  {
+   "n": 37,
+   "kind": "shot",
+   "chapter": "The safety margin",
+   "type": "2D",
+   "visual": "Quote card, attributed.",
+   "text": "\"TOO NARROW FROM THE START\" — NIST",
+   "from": 5737,
+   "durationInFrames": 153,
+   "beats": []
+  },
+  {
+   "n": 38,
+   "kind": "shot",
+   "chapter": "Forty years of small additions",
+   "type": "Title card",
+   "visual": "Parchment chapter card; a calendar flips from 1981 onward.",
+   "text": "FORTY YEARS OF SMALL ADDITIONS",
+   "from": 5890,
+   "durationInFrames": 156,
+   "beats": [
+    {
+     "at": 67,
+     "visual": "A scale on the deck section starts to tip.",
+     "text": "WEIGHT ADDED OVER TIME"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "kind": "shot",
+   "chapter": "Forty years of small additions",
+   "type": "3D",
+   "visual": "Big boxlike planters with palm trees appear on the pool deck.",
+   "text": "PLANTERS + PALM TREES",
+   "from": 6046,
+   "durationInFrames": 126,
+   "beats": []
+  },
+  {
+   "n": 40,
+   "kind": "shot",
+   "chapter": "Forty years of small additions",
+   "type": "2D",
+   "visual": "The original drawing beside it: no planters there.",
+   "text": "NOT ON THE DRAWINGS",
+   "from": 6172,
+   "durationInFrames": 67,
+   "beats": []
+  },
+  {
+   "n": 41,
+   "kind": "shot",
+   "chapter": "Forty years of small additions",
+   "type": "2D",
+   "visual": "Calendar to ~1996: cracks and rust stains on the deck section.",
+   "text": "~15 YEARS IN: CRACKS, LEAKS, RUST",
+   "from": 6239,
+   "durationInFrames": 182,
+   "beats": []
+  },
+  {
+   "n": 42,
+   "kind": "shot",
+   "chapter": "Forty years of small additions",
+   "type": "2D",
+   "visual": "Layers stack on the slab: membrane, sand bed, pavers.",
+   "text": "NEW WATERPROOFING · SAND · PAVERS",
+   "from": 6421,
+   "durationInFrames": 108,
+   "beats": []
+  },
+  {
+   "n": 43,
+   "kind": "shot",
+   "chapter": "Forty years of small additions",
+   "type": "2D",
+   "visual": "Demand bar rises toward capacity.",
+   "text": "MORE WEIGHT · SAME STRENGTH",
+   "from": 6529,
+   "durationInFrames": 129,
+   "beats": []
+  },
+  {
+   "n": 44,
+   "kind": "shot",
+   "chapter": "Forty years of small additions",
+   "type": "2D",
+   "visual": "A drop of water falls onto the section.",
+   "text": "THE WATER",
+   "from": 6658,
+   "durationInFrames": 62,
+   "beats": []
+  },
+  {
+   "n": 45,
+   "kind": "shot",
+   "chapter": "Forty years of small additions",
+   "type": "2D",
+   "visual": "Cycle diagram, step 1: dry concrete protects the steel.",
+   "text": "DRY CONCRETE PROTECTS STEEL",
+   "from": 6721,
+   "durationInFrames": 115,
+   "beats": []
+  },
+  {
+   "n": 46,
+   "kind": "shot",
+   "chapter": "Forty years of small additions",
+   "type": "2D",
+   "visual": "Step 2: salty water soaks in; the bar turns rust-brown.",
+   "text": "SALT WATER → RUST",
+   "from": 6836,
+   "durationInFrames": 103,
+   "beats": []
+  },
+  {
+   "n": 47,
+   "kind": "shot",
+   "chapter": "Forty years of small additions",
+   "type": "2D",
+   "visual": "Step 3: rust swells, the concrete cracks, an arrow loops back to more water.",
+   "text": "RUST SWELLS → CRACKS → MORE WATER",
+   "from": 6938,
+   "durationInFrames": 164,
+   "beats": []
+  },
+  {
+   "n": 48,
+   "kind": "shot",
+   "chapter": "Forty years of small additions",
+   "type": "2D",
+   "visual": "The cycle keeps turning, slowly.",
+   "text": "WATER IS PATIENT",
+   "from": 7102,
+   "durationInFrames": 121,
+   "beats": []
+  },
+  {
+   "n": 49,
+   "kind": "shot",
+   "chapter": "Forty years of small additions",
+   "type": "2D",
+   "visual": "Report excerpt (plain text, no firm name): 2018 inspection.",
+   "text": "2018 INSPECTION",
+   "from": 7222,
+   "durationInFrames": 308,
+   "beats": [
+    {
+     "at": 191,
+     "visual": "Section: the waterproofing drawn flat; rain pools on it.",
+     "text": "WATERPROOFING: FLAT, NOT SLOPED"
+    }
+   ]
+  },
+  {
+   "n": 50,
+   "kind": "shot",
+   "chapter": "Forty years of small additions",
+   "type": "2D",
+   "visual": "Water sits in a puddle on the slab; a sun dries it slowly.",
+   "text": "",
+   "from": 7530,
+   "durationInFrames": 169,
+   "beats": []
+  },
+  {
+   "n": 51,
+   "kind": "shot",
+   "chapter": "Forty years of small additions",
+   "type": "2D",
+   "visual": "The excerpt highlights one word.",
+   "text": "\"EXPONENTIALLY\"",
+   "from": 7699,
+   "durationInFrames": 377,
+   "beats": []
+  },
+  {
+   "n": 52,
+   "kind": "pause",
+   "chapter": "Forty years of small additions",
+   "type": "2D",
+   "visual": "The like-and-subscribe reminder card: LIKE, SUBSCRIBE and the bell clicked on the spoken words (separate clip remind.mp3, reused from Hyatt).",
+   "text": "FINDING THIS USEFUL?",
+   "from": 8077,
+   "durationInFrames": 27,
+   "beats": []
+  },
+  {
+   "n": 53,
+   "kind": "shot",
+   "chapter": "The repair that was coming",
+   "type": "Title card",
+   "visual": "Parchment chapter card; a price tag swings in.",
+   "text": "THE REPAIR THAT WAS COMING",
+   "from": 8104,
+   "durationInFrames": 153,
+   "beats": []
+  },
+  {
+   "n": 54,
+   "kind": "shot",
+   "chapter": "The repair that was coming",
+   "type": "2D",
+   "visual": "Three steps on a checklist: PLAN, AGREE, RAISE FUNDS.",
+   "text": "PLAN · AGREE · RAISE FUNDS",
+   "from": 8257,
+   "durationInFrames": 113,
+   "beats": []
+  },
+  {
+   "n": 55,
+   "kind": "shot",
+   "chapter": "The repair that was coming",
+   "type": "2D",
+   "visual": "A budget-meeting agenda card.",
+   "text": "BUDGET MEETING",
+   "from": 8371,
+   "durationInFrames": 101,
+   "beats": []
+  },
+  {
+   "n": 56,
+   "kind": "shot",
+   "chapter": "The repair that was coming",
+   "type": "2D",
+   "visual": "An item card REPAIR is priced, discussed, then slides to a NEXT YEAR column.",
+   "text": "→ NEXT YEAR",
+   "from": 8472,
+   "durationInFrames": 121,
+   "beats": []
+  },
+  {
+   "n": 57,
+   "kind": "shot",
+   "chapter": "The repair that was coming",
+   "type": "2D",
+   "visual": "Two stamps: NO (crossed out), NOT YET (stamped).",
+   "text": "NOT YET",
+   "from": 8593,
+   "durationInFrames": 120,
+   "beats": []
+  },
+  {
+   "n": 58,
+   "kind": "shot",
+   "chapter": "The repair that was coming",
+   "type": "2D",
+   "visual": "Letter to residents, April 2021 (plain text).",
+   "text": "APRIL 2021",
+   "from": 8713,
+   "durationInFrames": 297,
+   "beats": [
+    {
+     "at": 87,
+     "visual": "The letter highlights the amount and 'accelerating'.",
+     "text": "~$15 MILLION · ACCELERATING"
+    }
+   ]
+  },
+  {
+   "n": 59,
+   "kind": "shot",
+   "chapter": "The repair that was coming",
+   "type": "2D",
+   "visual": "Highlight: \"much worse\" since 2018.",
+   "text": "\"MUCH WORSE\"",
+   "from": 9010,
+   "durationInFrames": 124,
+   "beats": []
+  },
+  {
+   "n": 60,
+   "kind": "shot",
+   "chapter": "The repair that was coming",
+   "type": "2D",
+   "visual": "Project board: ROOF REPAIRS — IN PROGRESS; 40-YEAR RECERTIFICATION — IN PROGRESS; CONCRETE WORK — NOT STARTED.",
+   "text": "ROOF: STARTED",
+   "from": 9134,
+   "durationInFrames": 260,
+   "beats": [
+    {
+     "at": 60,
+     "visual": "Second row lights.",
+     "text": "40-YEAR RECERTIFICATION: UNDER WAY"
+    },
+    {
+     "at": 169,
+     "visual": "Third row stays gray.",
+     "text": "CONCRETE REPAIRS: NOT STARTED"
+    }
+   ]
+  },
+  {
+   "n": 61,
+   "kind": "shot",
+   "chapter": "Three weeks",
+   "type": "Title card",
+   "visual": "Parchment chapter card; a calendar for June 2021.",
+   "text": "THREE WEEKS",
+   "from": 9394,
+   "durationInFrames": 106,
+   "beats": []
+  },
+  {
+   "n": 62,
+   "kind": "shot",
+   "chapter": "Three weeks",
+   "type": "2D",
+   "visual": "June calendar; days before the 24th get small icons as the chapter goes.",
+   "text": "SIGNS THAT DIDN'T LOOK LIKE SIGNS",
+   "from": 9500,
+   "durationInFrames": 174,
+   "beats": []
+  },
+  {
+   "n": 63,
+   "kind": "shot",
+   "chapter": "Three weeks",
+   "type": "3D",
+   "visual": "Daylight pool deck: a masonry planter with a long horizontal crack (toon line).",
+   "text": "EARLY JUNE · PLANTER CRACKED",
+   "from": 9674,
+   "durationInFrames": 132,
+   "beats": []
+  },
+  {
+   "n": 64,
+   "kind": "shot",
+   "chapter": "Three weeks",
+   "type": "3D",
+   "visual": "The gate between the deck and the parking area; it sticks.",
+   "text": "GATE JAMMED",
+   "from": 9806,
+   "durationInFrames": 238,
+   "beats": [
+    {
+     "at": 141,
+     "visual": "Close diagram of the gate: one side dropped; dimension.",
+     "text": "DROPPED < 1/2 IN (1 CM)"
+    }
+   ]
+  },
+  {
+   "n": 65,
+   "kind": "shot",
+   "chapter": "Three weeks",
+   "type": "2D",
+   "visual": "Section under the deck at that column: NIST's most likely first failure.",
+   "text": "FIRST FAILURE (NIST: MOST LIKELY)",
+   "from": 10044,
+   "durationInFrames": 97,
+   "beats": []
+  },
+  {
+   "n": 66,
+   "kind": "shot",
+   "chapter": "Three weeks",
+   "type": "2D",
+   "visual": "The slab cracks in a cone at one column and drops about an inch.",
+   "text": "ONE COLUMN PUNCHED THROUGH",
+   "from": 10141,
+   "durationInFrames": 100,
+   "beats": []
+  },
+  {
+   "n": 67,
+   "kind": "shot",
+   "chapter": "Three weeks",
+   "type": "2D",
+   "visual": "Neighboring columns hold the slab; arrows show the load moving to them.",
+   "text": "THE SLAB HELD",
+   "from": 10241,
+   "durationInFrames": 227,
+   "beats": [
+    {
+     "at": 113,
+     "visual": "Neighbors' demand bars rise.",
+     "text": "NEIGHBORS CARRY MORE"
+    }
+   ]
+  },
+  {
+   "n": 68,
+   "kind": "shot",
+   "chapter": "Three weeks",
+   "type": "2D",
+   "visual": "Gate diagram again: now about an inch.",
+   "text": "~1 WEEK BEFORE · GATE ~1 IN (2.5 CM)",
+   "from": 10469,
+   "durationInFrames": 157,
+   "beats": []
+  },
+  {
+   "n": 69,
+   "kind": "shot",
+   "chapter": "Three weeks",
+   "type": "3D",
+   "visual": "Garage under the deck (sodium light): water runs down all four sides of one column.",
+   "text": "WATER POURING DOWN ONE COLUMN",
+   "from": 10626,
+   "durationInFrames": 246,
+   "beats": []
+  },
+  {
+   "n": 70,
+   "kind": "shot",
+   "chapter": "Three weeks",
+   "type": "2D",
+   "visual": "Section: a second column punches.",
+   "text": "SECOND FAILURE (NIST)",
+   "from": 10872,
+   "durationInFrames": 92,
+   "beats": []
+  },
+  {
+   "n": 71,
+   "kind": "shot",
+   "chapter": "Three weeks",
+   "type": "2D",
+   "visual": "Planter pulled away from the deck: a gap line.",
+   "text": "DAY BEFORE · PLANTER SEPARATED",
+   "from": 10965,
+   "durationInFrames": 101,
+   "beats": []
+  },
+  {
+   "n": 72,
+   "kind": "shot",
+   "chapter": "Three weeks",
+   "type": "2D",
+   "visual": "Garage ceiling crack, a drip.",
+   "text": "9 HOURS BEFORE · NEW LEAK",
+   "from": 11066,
+   "durationInFrames": 235,
+   "beats": [
+    {
+     "at": 112,
+     "visual": "The drip becomes a stream.",
+     "text": "\"A FAUCET\""
+    }
+   ]
+  },
+  {
+   "n": 73,
+   "kind": "shot",
+   "chapter": "Three weeks",
+   "type": "2D",
+   "visual": "Maintenance ticket card 1.",
+   "text": "TICKET: GATE JAMMED",
+   "from": 11301,
+   "durationInFrames": 171,
+   "beats": [
+    {
+     "at": 34,
+     "visual": "Ticket 2 lands on top.",
+     "text": "TICKET: PLANTER CRACKED"
+    },
+    {
+     "at": 74,
+     "visual": "Ticket 3 lands on top.",
+     "text": "TICKET: LEAK"
+    }
+   ]
+  },
+  {
+   "n": 74,
+   "kind": "shot",
+   "chapter": "Three weeks",
+   "type": "2D",
+   "visual": "The three tickets slide into one line connected under a demand bar touching capacity.",
+   "text": "A STRUCTURE RUNNING OUT OF STRENGTH",
+   "from": 11472,
+   "durationInFrames": 106,
+   "beats": []
+  },
+  {
+   "n": 75,
+   "kind": "shot",
+   "chapter": "The night",
+   "type": "2D",
+   "visual": "Night plan view (deep navy, garage glow); clock top-left −9 MIN; a small car icon rolls into the garage.",
+   "text": "−9 MIN · LAST CAR IN",
+   "from": 11578,
+   "durationInFrames": 185,
+   "beats": [
+    {
+     "at": 136,
+     "visual": "The garage stays intact on the plan.",
+     "text": "NOTHING FALLEN YET"
+    }
+   ]
+  },
+  {
+   "n": 76,
+   "kind": "shot",
+   "chapter": "The night",
+   "type": "2D",
+   "visual": "Sound-wave icons near the deck.",
+   "text": "−8 MIN · CRACKLING SOUNDS",
+   "from": 11764,
+   "durationInFrames": 155,
+   "beats": []
+  },
+  {
+   "n": 77,
+   "kind": "shot",
+   "chapter": "The night",
+   "type": "2D",
+   "visual": "Plan: the street-level parking area next to the deck turns gray.",
+   "text": "−6 MIN · PARKING AREA DROPS INTO GARAGE",
+   "from": 11919,
+   "durationInFrames": 198,
+   "beats": []
+  },
+  {
+   "n": 78,
+   "kind": "shot",
+   "chapter": "The night",
+   "type": "2D",
+   "visual": "Clock: 1:16:27 A.M.; a phone icon.",
+   "text": "1:16:27 A.M. · FIRST 911 CALL",
+   "from": 12117,
+   "durationInFrames": 221,
+   "beats": [
+    {
+     "at": 155,
+     "visual": "The caller's words as text.",
+     "text": "\"AN EARTHQUAKE\""
+    }
+   ]
+  },
+  {
+   "n": 79,
+   "kind": "shot",
+   "chapter": "The night",
+   "type": "2D",
+   "visual": "Plan: the deck's bays gray out one after another, south to north.",
+   "text": "POOL DECK: SOUTH → NORTH",
+   "from": 12338,
+   "durationInFrames": 276,
+   "beats": [
+    {
+     "at": 197,
+     "visual": "Domino icons along the arrow.",
+     "text": "\"DOMINOES\""
+    }
+   ]
+  },
+  {
+   "n": 80,
+   "kind": "shot",
+   "chapter": "The night",
+   "type": "2D",
+   "visual": "Cross-section at the tower face: the deck slab and beam tear away from the joint.",
+   "text": "DECK TEARS FROM 2 JOINTS",
+   "from": 12615,
+   "durationInFrames": 236,
+   "beats": []
+  },
+  {
+   "n": 81,
+   "kind": "shot",
+   "chapter": "The night",
+   "type": "2D",
+   "visual": "Above the joint, 13 stories stack up in outline.",
+   "text": "CARRYING 13 STORIES",
+   "from": 12850,
+   "durationInFrames": 171,
+   "beats": []
+  },
+  {
+   "n": 82,
+   "kind": "shot",
+   "chapter": "The night",
+   "type": "2D",
+   "visual": "Joint close-up: floor concrete lighter (weaker) than the column; missing ties shown as dashed outlines.",
+   "text": "WEAKER FLOOR CONCRETE · NO TIES IN THE JOINT",
+   "from": 13021,
+   "durationInFrames": 208,
+   "beats": []
+  },
+  {
+   "n": 83,
+   "kind": "shot",
+   "chapter": "The night",
+   "type": "2D",
+   "visual": "The joint holds; a timer runs.",
+   "text": "HELD SEVERAL MINUTES",
+   "from": 13229,
+   "durationInFrames": 146,
+   "beats": [
+    {
+     "at": 92,
+     "visual": "The joint crushes: cracks spread, the column bars buckle.",
+     "text": "CRUSHED"
+    }
+   ]
+  },
+  {
+   "n": 84,
+   "kind": "shot",
+   "chapter": "The night",
+   "type": "2D",
+   "visual": "Tower plan: the middle part grays out. Clock 1:22 A.M.",
+   "text": "1:22 A.M. · MIDDLE PART",
+   "from": 13376,
+   "durationInFrames": 156,
+   "beats": []
+  },
+  {
+   "n": 85,
+   "kind": "shot",
+   "chapter": "The night",
+   "type": "2D",
+   "visual": "The east part sways (arrow), then grays out. The west part stays outlined.",
+   "text": "EAST PART · WEST PART STOOD",
+   "from": 13531,
+   "durationInFrames": 186,
+   "beats": []
+  },
+  {
+   "n": 86,
+   "kind": "pause",
+   "chapter": "The night",
+   "type": "2D",
+   "visual": "Music only: the plan's outline alone on navy, slow fade. No animation of falling.",
+   "text": "",
+   "from": 13717,
+   "durationInFrames": 98,
+   "beats": []
+  },
+  {
+   "n": 87,
+   "kind": "shot",
+   "chapter": "The search",
+   "type": "2D",
+   "visual": "Plan: the standing west part highlighted; a ladder icon.",
+   "text": "~35 RESCUED FROM THE STANDING PART",
+   "from": 13814,
+   "durationInFrames": 137,
+   "beats": []
+  },
+  {
+   "n": 88,
+   "kind": "shot",
+   "chapter": "The search",
+   "type": "2D",
+   "visual": "Map pins for search teams: across the US, Israel, Mexico.",
+   "text": "TEAMS FROM ACROSS THE US · ISRAEL · MEXICO",
+   "from": 13951,
+   "durationInFrames": 280,
+   "beats": []
+  },
+  {
+   "n": 89,
+   "kind": "shot",
+   "chapter": "The search",
+   "type": "2D",
+   "visual": "Calendar: day 10; a storm icon; the west outline fades.",
+   "text": "DAY 10 · DEMOLISHED AHEAD OF A STORM",
+   "from": 14231,
+   "durationInFrames": 158,
+   "beats": []
+  },
+  {
+   "n": 90,
+   "kind": "shot",
+   "chapter": "The search",
+   "type": "2D",
+   "visual": "Calendar runs to late July.",
+   "text": "~1 MONTH",
+   "from": 14389,
+   "durationInFrames": 80,
+   "beats": []
+  },
+  {
+   "n": 91,
+   "kind": "shot",
+   "chapter": "The search",
+   "type": "2D",
+   "visual": "The number alone, white on navy, held.",
+   "text": "98",
+   "from": 14469,
+   "durationInFrames": 42,
+   "beats": []
+  },
+  {
+   "n": 92,
+   "kind": "shot",
+   "chapter": "The search",
+   "type": "2D",
+   "visual": "Quiet text card.",
+   "text": "ONE OF THE DEADLIEST STRUCTURAL FAILURES IN U.S. HISTORY",
+   "from": 14511,
+   "durationInFrames": 119,
+   "beats": []
+  },
+  {
+   "n": 93,
+   "kind": "shot",
+   "chapter": "The investigation",
+   "type": "Title card",
+   "visual": "Parchment chapter card; NIST findings cover.",
+   "text": "THE INVESTIGATION",
+   "from": 14630,
+   "durationInFrames": 86,
+   "beats": []
+  },
+  {
+   "n": 94,
+   "kind": "shot",
+   "chapter": "The investigation",
+   "type": "2D",
+   "visual": "A grid of 24 scenario cards narrowing to one.",
+   "text": "24 POSSIBLE SCENARIOS",
+   "from": 14716,
+   "durationInFrames": 123,
+   "beats": []
+  },
+  {
+   "n": 95,
+   "kind": "shot",
+   "chapter": "The investigation",
+   "type": "2D",
+   "visual": "Lab: a full-size slab-column specimen with eight jacks around it.",
+   "text": "8 FULL-SIZE REPLICAS",
+   "from": 14840,
+   "durationInFrames": 248,
+   "beats": [
+    {
+     "at": 137,
+     "visual": "Aggregate from the same Miami-area source.",
+     "text": "SAME MIAMI-AREA STONE"
+    }
+   ]
+  },
+  {
+   "n": 96,
+   "kind": "shot",
+   "chapter": "The investigation",
+   "type": "2D",
+   "visual": "Salt-water bath and electrodes over a specimen; then loaded until it breaks.",
+   "text": "RUSTED ON PURPOSE · LOADED TO FAILURE",
+   "from": 15088,
+   "durationInFrames": 163,
+   "beats": []
+  },
+  {
+   "n": 97,
+   "kind": "shot",
+   "chapter": "The investigation",
+   "type": "2D",
+   "visual": "Joint replica under a big press: 650,000 lb; the deck section is pulled away.",
+   "text": "JOINT REPLICAS · 650,000 LB (295 T)",
+   "from": 15250,
+   "durationInFrames": 248,
+   "beats": []
+  },
+  {
+   "n": 98,
+   "kind": "shot",
+   "chapter": "The investigation",
+   "type": "2D",
+   "visual": "The column drops; bars buckle.",
+   "text": "JOINT LOST STRENGTH",
+   "from": 15498,
+   "durationInFrames": 109,
+   "beats": []
+  },
+  {
+   "n": 99,
+   "kind": "shot",
+   "chapter": "The investigation",
+   "type": "2D",
+   "visual": "Checklist card: RULED OUT.",
+   "text": "RULED OUT",
+   "from": 15607,
+   "durationInFrames": 58,
+   "beats": []
+  },
+  {
+   "n": 100,
+   "kind": "shot",
+   "chapter": "The investigation",
+   "type": "2D",
+   "visual": "Item 1 with a short note.",
+   "text": "✗ VIBRATIONS FROM CONSTRUCTION NEXT DOOR",
+   "from": 15665,
+   "durationInFrames": 202,
+   "beats": []
+  },
+  {
+   "n": 101,
+   "kind": "shot",
+   "chapter": "The investigation",
+   "type": "2D",
+   "visual": "Item 2.",
+   "text": "✗ FOUNDATION · SINKHOLES · SETTLING",
+   "from": 15867,
+   "durationInFrames": 106,
+   "beats": []
+  },
+  {
+   "n": 102,
+   "kind": "shot",
+   "chapter": "The investigation",
+   "type": "2D",
+   "visual": "Item 3.",
+   "text": "✗ HURRICANES · EXPLOSIONS · ROOF WORK",
+   "from": 15973,
+   "durationInFrames": 114,
+   "beats": []
+  },
+  {
+   "n": 103,
+   "kind": "shot",
+   "chapter": "The investigation",
+   "type": "2D",
+   "visual": "Timeline 1981 → 2021 with a question mark at the end.",
+   "text": "WHY 2021?",
+   "from": 16087,
+   "durationInFrames": 131,
+   "beats": []
+  },
+  {
+   "n": 104,
+   "kind": "shot",
+   "chapter": "The investigation",
+   "type": "2D",
+   "visual": "No trigger icon.",
+   "text": "NO SINGLE TRIGGER",
+   "from": 16218,
+   "durationInFrames": 83,
+   "beats": []
+  },
+  {
+   "n": 105,
+   "kind": "shot",
+   "chapter": "The investigation",
+   "type": "2D",
+   "visual": "Demand/capacity over 40 years: thin margin, shrinking with added weight, closed by corrosion.",
+   "text": "THIN MARGIN → ADDED WEIGHT → CORROSION",
+   "from": 16301,
+   "durationInFrames": 218,
+   "beats": []
+  },
+  {
+   "n": 106,
+   "kind": "shot",
+   "chapter": "The thin-margin syndrome",
+   "type": "Title card",
+   "visual": "Parchment chapter card; five empty diagnosis slots.",
+   "text": "THE THIN-MARGIN SYNDROME",
+   "from": 16520,
+   "durationInFrames": 98,
+   "beats": []
+  },
+  {
+   "n": 107,
+   "kind": "shot",
+   "chapter": "The thin-margin syndrome",
+   "type": "2D",
+   "visual": "Slot 1 fills.",
+   "text": "1 · A MARGIN SPENT BEFORE MOVE-IN",
+   "from": 16617,
+   "durationInFrames": 120,
+   "beats": []
+  },
+  {
+   "n": 108,
+   "kind": "shot",
+   "chapter": "The thin-margin syndrome",
+   "type": "2D",
+   "visual": "Bars: margin used up on the drawings and on site.",
+   "text": "SPENT ON THE DRAWINGS + THE SITE",
+   "from": 16738,
+   "durationInFrames": 220,
+   "beats": []
+  },
+  {
+   "n": 109,
+   "kind": "shot",
+   "chapter": "The thin-margin syndrome",
+   "type": "2D",
+   "visual": "Slot 2 fills.",
+   "text": "2 · BUILT ≠ DRAWN",
+   "from": 16957,
+   "durationInFrames": 125,
+   "beats": []
+  },
+  {
+   "n": 110,
+   "kind": "shot",
+   "chapter": "The thin-margin syndrome",
+   "type": "2D",
+   "visual": "Three quick icons: 2 IN, 2 BARS, NO RECORDS.",
+   "text": "2 IN · 2 BARS · NO RECORDS",
+   "from": 17083,
+   "durationInFrames": 208,
+   "beats": []
+  },
+  {
+   "n": 111,
+   "kind": "shot",
+   "chapter": "The thin-margin syndrome",
+   "type": "2D",
+   "visual": "Slot 3 fills.",
+   "text": "3 · WEIGHT, A LITTLE AT A TIME",
+   "from": 17291,
+   "durationInFrames": 99,
+   "beats": []
+  },
+  {
+   "n": 112,
+   "kind": "shot",
+   "chapter": "The thin-margin syndrome",
+   "type": "2D",
+   "visual": "Icons drop onto a scale: planter, palm tree, pavers and sand.",
+   "text": "PLANTERS · PALMS · PAVERS + SAND",
+   "from": 17390,
+   "durationInFrames": 99,
+   "beats": []
+  },
+  {
+   "n": 113,
+   "kind": "shot",
+   "chapter": "The thin-margin syndrome",
+   "type": "2D",
+   "visual": "The scale's total is blank.",
+   "text": "NOBODY ADDED IT UP",
+   "from": 17489,
+   "durationInFrames": 124,
+   "beats": []
+  },
+  {
+   "n": 114,
+   "kind": "shot",
+   "chapter": "The thin-margin syndrome",
+   "type": "2D",
+   "visual": "Slot 4 fills.",
+   "text": "4 · WATER AS A MAINTENANCE PROBLEM",
+   "from": 17613,
+   "durationInFrames": 100,
+   "beats": []
+  },
+  {
+   "n": 115,
+   "kind": "shot",
+   "chapter": "The thin-margin syndrome",
+   "type": "2D",
+   "visual": "A ceiling stain; x-ray reveals rusting rebar behind it.",
+   "text": "A STAIN = STEEL RUSTING",
+   "from": 17713,
+   "durationInFrames": 168,
+   "beats": []
+  },
+  {
+   "n": 116,
+   "kind": "shot",
+   "chapter": "The thin-margin syndrome",
+   "type": "2D",
+   "visual": "Slot 5 fills.",
+   "text": "5 · WARNINGS THAT LOOKED ORDINARY",
+   "from": 17881,
+   "durationInFrames": 110,
+   "beats": []
+  },
+  {
+   "n": 117,
+   "kind": "shot",
+   "chapter": "The thin-margin syndrome",
+   "type": "2D",
+   "visual": "Timeline: 2018 report, 2021 repairs planned, tickets.",
+   "text": "2018 · 2021 · GATE · PLANTER · LEAK",
+   "from": 17990,
+   "durationInFrames": 321,
+   "beats": []
+  },
+  {
+   "n": 118,
+   "kind": "shot",
+   "chapter": "The thin-margin syndrome",
+   "type": "2D",
+   "visual": "Everything fades; the single slab-column section returns center screen.",
+   "text": "WHERE THE SLAB MEETS THE COLUMN",
+   "from": 18312,
+   "durationInFrames": 197,
+   "beats": [
+    {
+     "at": 98,
+     "visual": "Its capacity bar starts below the code line.",
+     "text": "LESS THAN THE CODE REQUIRED"
+    }
+   ]
+  },
+  {
+   "n": 119,
+   "kind": "shot",
+   "chapter": "The thin-margin syndrome",
+   "type": "2D",
+   "visual": "Over a calendar of 40 years, the margin shrinks to nothing.",
+   "text": "40 YEARS",
+   "from": 18508,
+   "durationInFrames": 170,
+   "beats": []
+  },
+  {
+   "n": 120,
+   "kind": "shot",
+   "chapter": "What changed",
+   "type": "2D",
+   "visual": "Florida law card, 2022.",
+   "text": "FLORIDA · 2022",
+   "from": 18678,
+   "durationInFrames": 92,
+   "beats": []
+  },
+  {
+   "n": 121,
+   "kind": "shot",
+   "chapter": "What changed",
+   "type": "2D",
+   "visual": "Timeline of a building: inspection at 30 years, then every 10.",
+   "text": "INSPECTION AT 30 YEARS · THEN EVERY 10",
+   "from": 18770,
+   "durationInFrames": 232,
+   "beats": []
+  },
+  {
+   "n": 122,
+   "kind": "shot",
+   "chapter": "What changed",
+   "type": "2D",
+   "visual": "A reserve jar fills; an engineer's report arrives and is paid.",
+   "text": "RESERVES FOR STRUCTURAL REPAIRS",
+   "from": 19003,
+   "durationInFrames": 234,
+   "beats": []
+  },
+  {
+   "n": 123,
+   "kind": "shot",
+   "chapter": "What changed",
+   "type": "2D",
+   "visual": "NIST final report: a placeholder cover marked IN PROGRESS.",
+   "text": "NIST FINAL REPORT: IN PROGRESS",
+   "from": 19236,
+   "durationInFrames": 226,
+   "beats": []
+  },
+  {
+   "n": 124,
+   "kind": "shot",
+   "chapter": "What changed",
+   "type": "3D",
+   "visual": "The beach at dawn, empty, gentle surf.",
+   "text": "JUNE 24 · REMEMBERED EVERY YEAR",
+   "from": 19462,
+   "durationInFrames": 224,
+   "beats": []
+  },
+  {
+   "n": 125,
+   "kind": "shot",
+   "chapter": "End",
+   "type": "End card",
+   "visual": "Quiet beach at sunrise, no building; name and date on parchment.",
+   "text": "CHAMPLAIN TOWERS SOUTH · SURFSIDE, FLORIDA · JUNE 24, 2021",
+   "from": 19686,
+   "durationInFrames": 171,
+   "beats": []
+  },
+  {
+   "n": 126,
+   "kind": "shot",
+   "chapter": "End",
+   "type": "End card",
+   "visual": "Like-and-subscribe demo clicks LIKE, SUBSCRIBE and the bell on the spoken words.",
+   "text": "LIKE · SUBSCRIBE",
+   "from": 19856,
+   "durationInFrames": 829,
+   "beats": [
+    {
+     "at": 150,
+     "visual": "Thanks card; then 20 s of plain end-screen space with the music fading.",
+     "text": "THANKS FOR WATCHING"
+    }
+   ]
+  }
+ ]
+}
