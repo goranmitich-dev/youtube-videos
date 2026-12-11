@@ -119,7 +119,7 @@ const Shot44: React.FC = () => {
 };
 
 /** Close-up of one bar in concrete: water seeps in, the bar rusts and swells, the concrete cracks. */
-const Corrosion: React.FC<{ water: number; rust: number; crack: number }> = ({ water, rust, crack }) => {
+export const Corrosion: React.FC<{ water: number; rust: number; crack: number }> = ({ water, rust, crack }) => {
   const bx = 520;
   const by = 560;
   const r = 34 + rust * 14;
