@@ -37,8 +37,9 @@ In June 2026, NIST published its technical findings after a five-year investigat
 10:56 End
 
 ## Sources
-- NIST, "NIST's Technical Findings in the NCST Investigation of the June 24, 2021, Partial Collapse of Champlain Towers South" (presentation and transcript, June 22, 2026): https://www.nist.gov/
-- ENR, "NIST Report Details How Design, Construction Flaws Led to Surfside Condo Collapse" (June 23, 2026): https://www.enr.com/
+- NIST, "NIST's Technical Findings in the NCST Investigation of the June 24, 2021, Partial Collapse of Champlain Towers South" (presentation and transcript, June 22, 2026): https://www.nist.gov/disaster-and-failure-studies/video-transcript-nists-technical-findings-ncst-investigation-june-24
+- NIST news release, "NIST Releases Technical Findings on What Caused 2021 Partial Collapse" (June 2026): https://www.nist.gov/news-events/news/2026/06/nist-releases-technical-findings-what-caused-2021-partial-collapse
+- ENR, "NIST Report Details How Design, Construction Flaws Led to Surfside Condo Collapse" (June 23, 2026): https://www.enr.com/articles/63213-nist-report-details-how-design-construction-flaws-led-to-surfside-condo-collapse
 - Wikipedia, "Surfside condominium collapse" (background, the 2018 inspection report, the April 2021 letter, the search and the demolition): https://en.wikipedia.org/wiki/Surfside_condominium_collapse
 - Florida Senate Bill 4-D (2022): milestone inspections and structural reserve studies for condominiums
 
