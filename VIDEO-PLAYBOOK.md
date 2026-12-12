@@ -332,3 +332,13 @@ The full guide is `narration/vasa/style-guide.md`. In short:
 - **Audio-only fixes don't need a full re-render:** `npx remotion render <Comp> out/audio.wav --codec=wav` (about 6 minutes), then mux with `-c:v copy`. Shorts take their audio from the finished full video, so re-cut them after any audio change.
 - **Redesigns: mock-ups first, clearly labeled.** For a diagram the owner calls plain, build 2-3 options as compositions (`Shot2Options.tsx`), render full-size stills (`--scale=1`; the default 0.5 looked soft), put a gold banner with OPTION A / B / C on each, and show start and end frames. The owner picked A, the axonometric drawing (night, lit windows scattered at random, never in rows; nothing decorative on the deck).
 - **Release:** the owner schedules the release time manually in YouTube Studio. Leave the vidIQ draft private with no publish time.
+
+## 19. Lessons from video 8 (Boston Molasses Flood, 10:01)
+
+- **Ground layers need real gaps.** Lot, snow patches and street planes 0.01-0.02 m apart shimmered at a distance in every wide shot (zfight-check means of 700-15,000). Spacing them 0.2 m apart (lot -0.5, snow -0.3, street -0.1) brought every shot under 65. Run zfight-check on a 96-frame test render of the worst shots (`--frames=a-b`) before re-rendering the whole video.
+- **The flicker check can't see shimmer.** The first full render passed flicker-check (only cuts and beats) yet failed zfight-check. Run both on every full render.
+- **Disaster footage:** with the owner's OK, one archival aftermath panorama (a wide view, no identifiable victims or rescue) worked as a framed print held over the dimmed 2D map, after the wave chapter. The wave itself stays 2D (map, diagrams), with no SFX.
+- **Humor stays on the paperwork.** The punchlines ("you just make it the same color as the leak", the anarchists "in charge of the leaks") target the company's decisions, never the victims.
+- **4-second sweep sheets can miss short holds.** A photo on screen for 4 seconds fell between samples; spot-check every photo and title card at its own time.
+- **vidIQ uploads from the cloud:** run the resumable POST/PUT yourself (`curl` POST with `x-goog-resumable: start`, then PUT the file to the `location`); six files went up in under two minutes.
+- **Owner's standing OK for private uploads:** when the owner says "send them to YouTube as private when ready", upload the main video and Shorts as private after QA without asking again. Still never public or scheduled.

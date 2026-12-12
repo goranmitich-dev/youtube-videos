@@ -19,7 +19,7 @@ Grouped by angle, like the earlier videos.
 
 On January 15, 1919, a steel tank fifty feet tall broke open on Boston's waterfront. More than two million gallons of molasses came out in a single wave. Twenty-one people were killed and about 150 were hurt.
 
-It sounds like a joke. It wasn't a freak accident. It was a project, and this video walks through it the way an engineer would: who built the tank (a treasurer, with no engineer), how it was tested (six inches of water), what it said for three years (leaks and groaning) and how the company answered (brown paint), why the steel and the design left almost no margin, why molasses made it so deadly, and the rule Boston wrote afterwards.
+It sounds like a joke. It wasn't a freak accident. It was a project, and this video walks through it the way an engineer would: who built the tank (a treasurer, with no engineer), how it was tested (six inches of water), what it said for three years (leaks and groaning) and how the company answered (brown paint), why the steel and the design left almost no margin, why molasses made it so deadly, and the rule Boston wrote afterward.
 
 ## Chapters
 0:00 Hook
