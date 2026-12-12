@@ -145,9 +145,9 @@ To be fair, in 1919 that wasn't a crazy thing to say. Anarchist bombs were real 
 
 The court appointed an auditor, Hugh Ogden, to hear the evidence. It took him years. In 1925, he found no evidence of a bomb. He found a tank that was too weak for its load, and a company that had been warned and hadn't looked into it.
 
-The company paid about six hundred and twenty-eight thousand dollars. For each person who died, the family received about seven thousand.
+The company paid about six hundred and twenty-eight thousand dollars. That's about twelve million in today's money. For each person who died, the family received about seven thousand. About a hundred and thirty-five thousand today.
 
-*[Fact check: 119 plaintiffs, first class actions in Massachusetts, the anarchist claim, Ogden, $628,000, ~$7,000 per victim: Wikipedia. Report date April 1925: Mass Moments via search. The often-cited "reasonably competent management" wording could not be verified, so the narration paraphrases the finding instead of quoting it.]*
+*[Fact check: 119 plaintiffs, first class actions in Massachusetts, the anarchist claim, Ogden, $628,000, ~$7,000 per victim: Wikipedia. Report date April 1925: Mass Moments via search. The often-cited "reasonably competent management" wording could not be verified, so the narration paraphrases the finding instead of quoting it. Modern dollars (owner's request): CPI-U Nov 2026 336.04 / 1925 annual 17.5 = 19.2x; $628,000 -> about $12.1 million, $7,000 -> about $134,000 (BLS).]*
 
 ## 13. The no-engineer syndrome (9:00 – 9:50)
 
