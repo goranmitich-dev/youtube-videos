@@ -57,7 +57,7 @@ const Ground: React.FC = () => {
   return (
     <group>
       {/* land: dirty winter ground with snow patches */}
-      <mesh rotation={[-Math.PI / 2, 0, 0]} position={[-1500 + SHORE_X / 2, -0.05, 0]} material={lot}>
+      <mesh rotation={[-Math.PI / 2, 0, 0]} position={[-1500 + SHORE_X / 2, -0.5, 0]} material={lot}>
         <planeGeometry args={[3000 + SHORE_X, 4000]} />
       </mesh>
       {[
@@ -67,11 +67,11 @@ const Ground: React.FC = () => {
         [25, 52, 14, 8],
         [54, -40, 12, 9],
       ].map(([x, z, w, d], i) => (
-        <mesh key={i} rotation={[-Math.PI / 2, 0, 0]} position={[x, -0.03, z]} material={snow}>
+        <mesh key={i} rotation={[-Math.PI / 2, 0, 0]} position={[x, -0.3, z]} material={snow}>
           <planeGeometry args={[w, d]} />
         </mesh>
       ))}
-      <mesh rotation={[-Math.PI / 2, 0, 0]} position={[(STREET.x0 + STREET.x1) / 2, -0.02, 0]} material={street}>
+      <mesh rotation={[-Math.PI / 2, 0, 0]} position={[(STREET.x0 + STREET.x1) / 2, -0.1, 0]} material={street}>
         <planeGeometry args={[STREET.x1 - STREET.x0, 2000]} />
       </mesh>
       {/* the harbor */}
