@@ -1,0 +1,31 @@
+June twenty-fourth, twenty twenty-one. Surfside, Florida. Just after one in the morning, a twelve-story condominium on the beach partially collapses while most of its residents are asleep.
+
+Ninety-eight people are killed.
+
+It looked sudden. It wasn't. Federal investigators found that it started three weeks earlier. And that the building had very little to spare from the day it was finished.
+
+This is the collapse of Champlain Towers South. In June twenty twenty-six, five years later, the National Institute of Standards and Technology, Nist, released its technical findings on what happened.
+
+I'm an engineer, and to me this is a project post-mortem. So let's do one. Carefully.
+
+Champlain Towers South was finished in nineteen eighty-one. Twelve stories plus a penthouse, a hundred and thirty-six units, right on the Atlantic.
+
+It was built of reinforced concrete in a style called a flat plate. That means no beams under the floors. Each floor is a flat concrete slab, sitting directly on top of columns. Architects like the flat ceilings. Contractors like how fast it goes up. Engineers like it too, as long as the math at the columns is right.
+
+Next to the tower, at street level, was the pool deck: a pool, a hot tub, planters, and part of the driveway. Under the deck was the building's parking garage. And the pool deck was built the same way. A flat concrete slab, sitting on columns in the garage below.
+
+Hold on to that picture. A slab sitting on a column. Because almost everything in this story happens at that one spot, where the slab meets the column.
+
+When a slab sits on a column, all of its weight funnels down into a small area around the top of that column. Push hard enough, and the slab cracks in a cone around the column, and breaks free. It looks as if the column punched right through the floor. Engineers call it a punching shear failure.
+
+To stop that from happening, building codes require a big safety margin. A connection should be able to carry a lot more than it will ever be asked to. Not ten percent more. Much more. The margin is there for the things nobody planned: extra weight, a mistake on site, forty years of salt air.
+
+Nist had an independent engineering firm check the original design against the codes of the day. In the pool deck, that check found shortfalls almost everywhere. In some places, the design had less than half the strength the code required.
+
+And the building didn't even match its own drawings. The top layer of steel in the pool deck slab, the steel that matters most right over the columns, was set about two inches down instead of three quarters of an inch. A difference you could never see from the pool. But it makes the slab much weaker.
+
+The drawings called for four bars to cross over the top of each column in each direction. Nist found places with only two. And the bars near the columns were spaced twenty to forty percent wider than drawn.
+
+Were those changes approved? Did an inspector see them? The records don't exist. In engineering, if it isn't written down, it didn't happen. Here, it happened, and nobody wrote it down.
+
+So on the day it was finished, the pool deck already had very little to spare. In Nist's words, the margins against failure were too narrow from the start.

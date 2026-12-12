@@ -1,0 +1,1012 @@
+{
+ "title": "Why This Florida Condo Suddenly Collapsed",
+ "notes": "cue = sentence number (S#) from the voiceover, optionally with a word. Low-poly toon beachfront tower (west, middle, east parts) and pool deck over the garage, daylight only in 3D. Collapse shown only as 2D plan views and cross-sections; no victims, no people in distress, no falling tower in 3D. Labels never claim more than NIST says. Labels in the top two-thirds; captions bottom-center. American English; inches with cm.",
+ "end_tail_seconds": 0,
+ "shots": [
+  {
+   "chapter": "Hook"
+  },
+  {
+   "cue": "S1",
+   "type": "3D",
+   "visual": "Fade up: the Atlantic at dawn, slow drift along a beach of low-poly condo towers. Date tag types on top-left.",
+   "text": "JUNE 24, 2021"
+  },
+  {
+   "cue": "S2",
+   "type": "3D",
+   "visual": "Camera settles on one 12-story tower behind its pool deck, in soft early light.",
+   "text": "SURFSIDE, FLORIDA",
+   "beat": true
+  },
+  {
+   "cue": "S3",
+   "type": "2D",
+   "visual": "The tower becomes a plan-view outline on a navy card; the middle and east parts gray out slowly. Nothing falls.",
+   "text": "PARTIAL COLLAPSE · 1:22 A.M."
+  },
+  {
+   "cue": "S4",
+   "type": "2D",
+   "visual": "The number alone, white on navy, held.",
+   "text": "98 LIVES LOST"
+  },
+  {
+   "cue": "S5",
+   "type": "2D kinetic",
+   "visual": "Word card: SUDDEN? — the question mark appears on 'It wasn't'.",
+   "text": "SUDDEN?"
+  },
+  {
+   "cue": "S7",
+   "type": "2D",
+   "visual": "A timeline bar runs back from June 24 to early June; a marker drops: 3 WEEKS EARLIER.",
+   "text": "IT STARTED 3 WEEKS EARLIER"
+  },
+  {
+   "cue": "S8",
+   "type": "2D",
+   "visual": "Demand vs. capacity bars: the gap between them is a thin sliver from day one.",
+   "text": "VERY LITTLE TO SPARE · FROM DAY ONE",
+   "beat": true
+  },
+  {
+   "chapter": "What we're doing"
+  },
+  {
+   "cue": "S9",
+   "type": "3D",
+   "visual": "The tower in daylight, slow orbit.",
+   "text": "CHAMPLAIN TOWERS SOUTH"
+  },
+  {
+   "cue": "S10",
+   "type": "2D",
+   "visual": "Plain-text report cover slides in (no logos): NIST technical findings, June 22, 2026.",
+   "text": "NIST · TECHNICAL FINDINGS · JUNE 2026"
+  },
+  {
+   "cue": "S11",
+   "type": "2D",
+   "visual": "Parchment post-mortem form with blank fields (PROJECT, CAUSE, LESSONS).",
+   "text": "PROJECT POST-MORTEM"
+  },
+  {
+   "cue": "S13",
+   "type": "2D",
+   "visual": "A pen writes CAREFULLY in the margin.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "pause_after": "S13",
+   "seconds": 2,
+   "type": "Title card",
+   "visual": "Title over the tower and the sea at dawn. Music rises.",
+   "text": "WHY THIS FLORIDA CONDO SUDDENLY COLLAPSED"
+  },
+  {
+   "chapter": "A building on columns"
+  },
+  {
+   "cue": "S14",
+   "type": "Title card",
+   "visual": "Parchment chapter card; then the tower is built up floor by floor (stylized, fast).",
+   "text": "A BUILDING ON COLUMNS"
+  },
+  {
+   "cue": "S15",
+   "type": "3D",
+   "visual": "The finished tower: labels for 12 STORIES + PENTHOUSE and 136 UNITS; the ocean behind.",
+   "text": "12 STORIES + PENTHOUSE · 136 UNITS · 1981"
+  },
+  {
+   "cue": "S16",
+   "type": "3D",
+   "visual": "X-ray of the tower: the facade fades, revealing stacked flat slabs on a grid of columns.",
+   "text": "REINFORCED CONCRETE · FLAT PLATE"
+  },
+  {
+   "cue": "S17",
+   "type": "2D",
+   "visual": "Section: a floor with beams (crossed out) vs. a flat slab on columns.",
+   "text": "NO BEAMS",
+   "beat": true
+  },
+  {
+   "cue": "S18",
+   "type": "3D",
+   "visual": "One floor isolated: a flat slab sitting on columns, camera low.",
+   "text": "SLAB ON COLUMNS"
+  },
+  {
+   "cue": "S19",
+   "type": "2D",
+   "visual": "Three silhouettes in a row with speech bubbles on the spoken words.",
+   "text": "ARCHITECTS: FLAT CEILINGS"
+  },
+  {
+   "cue": "S20",
+   "type": "2D",
+   "visual": "Second bubble.",
+   "text": "CONTRACTORS: FAST",
+   "beat": true
+  },
+  {
+   "cue": "S21",
+   "type": "2D",
+   "visual": "Third bubble; under the engineer, a small column with a question mark at the top.",
+   "text": "ENGINEERS: IF THE MATH AT THE COLUMNS IS RIGHT",
+   "beat": true
+  },
+  {
+   "cue": "S22",
+   "type": "3D",
+   "visual": "Pull back to the pool deck south of the tower: pool, hot tub, planters, driveway.",
+   "text": "THE POOL DECK"
+  },
+  {
+   "cue": "S23",
+   "type": "3D",
+   "visual": "Cutaway: the deck becomes see-through, showing the garage and its columns below.",
+   "text": "PARKING GARAGE BELOW"
+  },
+  {
+   "cue": "S24",
+   "type": "3D",
+   "visual": "The deck slab highlights; columns underneath glow.",
+   "text": "SAME SYSTEM: SLAB ON COLUMNS"
+  },
+  {
+   "cue": "S26",
+   "type": "3D",
+   "visual": "Push in under the deck to one column top meeting the slab.",
+   "text": ""
+  },
+  {
+   "cue": "S27",
+   "type": "2D",
+   "visual": "Freeze into a clean section: one slab, one column. A gold ring marks the joint.",
+   "text": "WHERE THE SLAB MEETS THE COLUMN",
+   "beat": true
+  },
+  {
+   "chapter": "The safety margin"
+  },
+  {
+   "cue": "S29",
+   "type": "2D",
+   "visual": "Section: load arrows across the slab funnel toward the column top.",
+   "text": "LOAD FUNNELS INTO THE COLUMN"
+  },
+  {
+   "cue": "S30",
+   "type": "2D",
+   "visual": "Diagonal cracks open in a cone around the column; the slab breaks free.",
+   "text": "CRACKS IN A CONE"
+  },
+  {
+   "cue": "S31",
+   "type": "2D",
+   "visual": "The slab slides down the column; the column appears to punch through.",
+   "text": ""
+  },
+  {
+   "cue": "S32",
+   "type": "2D",
+   "visual": "Label pins to the failure cone.",
+   "text": "PUNCHING SHEAR FAILURE",
+   "beat": true
+  },
+  {
+   "cue": "S33",
+   "type": "2D",
+   "visual": "Demand vs. capacity bars: capacity bar towers over demand; the gap labeled.",
+   "text": "SAFETY MARGIN"
+  },
+  {
+   "cue": "S35",
+   "type": "2D",
+   "visual": "A small +10% notch is crossed out; the capacity bar grows much taller.",
+   "text": "NOT +10%. MUCH MORE."
+  },
+  {
+   "cue": "S37",
+   "type": "2D",
+   "visual": "Three icons drop into the gap: a weight, a hard hat with a question mark, salt spray.",
+   "text": "EXTRA WEIGHT · MISTAKES · SALT AIR"
+  },
+  {
+   "cue": "S38",
+   "type": "2D",
+   "visual": "Plan of the pool deck on a grid; an independent check stamp.",
+   "text": "INDEPENDENT DESIGN CHECK (FOR NIST)"
+  },
+  {
+   "cue": "S39",
+   "type": "2D",
+   "visual": "Dots appear at the deck's columns: yellow and red, almost everywhere.",
+   "text": "SHORTFALLS ALMOST EVERYWHERE"
+  },
+  {
+   "cue": "S40",
+   "type": "2D",
+   "visual": "One red dot enlarges: a half-filled strength gauge.",
+   "text": "< 50% OF CODE STRENGTH (SOME PLACES)"
+  },
+  {
+   "cue": "S41",
+   "type": "2D",
+   "visual": "Drawing vs. building: a blueprint sheet slides in beside the section.",
+   "text": "AS DRAWN vs. AS BUILT"
+  },
+  {
+   "cue": "S42",
+   "type": "2D",
+   "visual": "Section close-up: top rebar drawn at 3/4 in (gold dashed); the real bars sit ~2 in down (red).",
+   "text": "TOP STEEL: 3/4 IN → ~2 IN (2 CM → 5 CM)"
+  },
+  {
+   "cue": "S43",
+   "type": "3D",
+   "visual": "Daylight pool deck from above; a sunbather silhouette; nothing visible.",
+   "text": ""
+  },
+  {
+   "cue": "S44",
+   "type": "2D",
+   "visual": "Strength gauge drops on the section.",
+   "text": "MUCH WEAKER",
+   "beat": true
+  },
+  {
+   "cue": "S45",
+   "type": "2D",
+   "visual": "Top view over one column: four bars drawn crossing it each way.",
+   "text": "DRAWINGS: 4 BARS OVER THE COLUMN"
+  },
+  {
+   "cue": "S46",
+   "type": "2D",
+   "visual": "Two of the four fade out.",
+   "text": "FOUND: 2",
+   "beat": true
+  },
+  {
+   "cue": "S47",
+   "type": "2D",
+   "visual": "The remaining bars spread apart; a dimension line grows.",
+   "text": "SPACING +20–40% WIDER"
+  },
+  {
+   "cue": "S48",
+   "type": "2D",
+   "visual": "An approval form with the APPROVED box empty.",
+   "text": "APPROVED?"
+  },
+  {
+   "cue": "S49",
+   "type": "2D",
+   "visual": "Inspector's sign-off line, blank.",
+   "text": "INSPECTED?",
+   "beat": true
+  },
+  {
+   "cue": "S50",
+   "type": "2D",
+   "visual": "A file drawer slides open: empty.",
+   "text": "NO RECORDS"
+  },
+  {
+   "cue": "S51",
+   "type": "2D",
+   "visual": "Parchment card: an engineering rule written by hand.",
+   "text": "IF IT ISN'T WRITTEN DOWN, IT DIDN'T HAPPEN"
+  },
+  {
+   "cue": "S52",
+   "type": "2D",
+   "visual": "Below it, the real line: HAPPENED ✓  WRITTEN DOWN ✗.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S53",
+   "type": "2D",
+   "visual": "Demand vs. capacity bars for the deck: the gap is a sliver.",
+   "text": "DAY ONE: VERY LITTLE TO SPARE"
+  },
+  {
+   "cue": "S54",
+   "type": "2D",
+   "visual": "Quote card, attributed.",
+   "text": "\"TOO NARROW FROM THE START\" — NIST"
+  },
+  {
+   "chapter": "Forty years of small additions"
+  },
+  {
+   "cue": "S55",
+   "type": "Title card",
+   "visual": "Parchment chapter card; a calendar flips from 1981 onward.",
+   "text": "FORTY YEARS OF SMALL ADDITIONS"
+  },
+  {
+   "cue": "S56",
+   "type": "2D",
+   "visual": "A scale on the deck section starts to tip.",
+   "text": "WEIGHT ADDED OVER TIME",
+   "beat": true
+  },
+  {
+   "cue": "S57",
+   "type": "3D",
+   "visual": "Big boxlike planters with palm trees appear on the pool deck.",
+   "text": "PLANTERS + PALM TREES"
+  },
+  {
+   "cue": "S58",
+   "type": "2D",
+   "visual": "The original drawing beside it: no planters there.",
+   "text": "NOT ON THE DRAWINGS"
+  },
+  {
+   "cue": "S59",
+   "type": "2D",
+   "visual": "Calendar to ~1996: cracks and rust stains on the deck section.",
+   "text": "~15 YEARS IN: CRACKS, LEAKS, RUST"
+  },
+  {
+   "cue": "S60",
+   "type": "2D",
+   "visual": "Layers stack on the slab: membrane, sand bed, pavers.",
+   "text": "NEW WATERPROOFING · SAND · PAVERS"
+  },
+  {
+   "cue": "S61",
+   "type": "2D",
+   "visual": "Demand bar rises toward capacity.",
+   "text": "MORE WEIGHT · SAME STRENGTH"
+  },
+  {
+   "cue": "S62",
+   "type": "2D",
+   "visual": "A drop of water falls onto the section.",
+   "text": "THE WATER"
+  },
+  {
+   "cue": "S63",
+   "type": "2D",
+   "visual": "Cycle diagram, step 1: dry concrete protects the steel.",
+   "text": "DRY CONCRETE PROTECTS STEEL"
+  },
+  {
+   "cue": "S64",
+   "type": "2D",
+   "visual": "Step 2: salty water soaks in; the bar turns rust-brown.",
+   "text": "SALT WATER → RUST"
+  },
+  {
+   "cue": "S65",
+   "type": "2D",
+   "visual": "Step 3: rust swells, the concrete cracks, an arrow loops back to more water.",
+   "text": "RUST SWELLS → CRACKS → MORE WATER"
+  },
+  {
+   "cue": "S66",
+   "type": "2D",
+   "visual": "The cycle keeps turning, slowly.",
+   "text": "WATER IS PATIENT"
+  },
+  {
+   "cue": "S68",
+   "type": "2D",
+   "visual": "Report excerpt (plain text, no firm name): 2018 inspection.",
+   "text": "2018 INSPECTION"
+  },
+  {
+   "cue": "S68:waterproofing",
+   "type": "2D",
+   "visual": "Section: the waterproofing drawn flat; rain pools on it.",
+   "text": "WATERPROOFING: FLAT, NOT SLOPED",
+   "beat": true
+  },
+  {
+   "cue": "S69",
+   "type": "2D",
+   "visual": "Water sits in a puddle on the slab; a sun dries it slowly.",
+   "text": ""
+  },
+  {
+   "cue": "S71",
+   "type": "2D",
+   "visual": "The excerpt highlights one word.",
+   "text": "\"EXPONENTIALLY\""
+  },
+  {
+   "pause_after": "S71",
+   "seconds": 0.5,
+   "type": "2D",
+   "visual": "The like-and-subscribe reminder card: LIKE, SUBSCRIBE and the bell clicked on the spoken words (separate clip remind.mp3, reused from Hyatt).",
+   "text": "FINDING THIS USEFUL?",
+   "hold_after": "S71",
+   "hold_seconds": 6.0
+  },
+  {
+   "chapter": "The repair that was coming"
+  },
+  {
+   "cue": "S72",
+   "type": "Title card",
+   "visual": "Parchment chapter card; a price tag swings in.",
+   "text": "THE REPAIR THAT WAS COMING"
+  },
+  {
+   "cue": "S73",
+   "type": "2D",
+   "visual": "Three steps on a checklist: PLAN, AGREE, RAISE FUNDS.",
+   "text": "PLAN · AGREE · RAISE FUNDS"
+  },
+  {
+   "cue": "S74",
+   "type": "2D",
+   "visual": "A budget-meeting agenda card.",
+   "text": "BUDGET MEETING"
+  },
+  {
+   "cue": "S75",
+   "type": "2D",
+   "visual": "An item card REPAIR is priced, discussed, then slides to a NEXT YEAR column.",
+   "text": "→ NEXT YEAR"
+  },
+  {
+   "cue": "S76",
+   "type": "2D",
+   "visual": "Two stamps: NO (crossed out), NOT YET (stamped).",
+   "text": "NOT YET"
+  },
+  {
+   "cue": "S78",
+   "type": "2D",
+   "visual": "Letter to residents, April 2021 (plain text).",
+   "text": "APRIL 2021"
+  },
+  {
+   "cue": "S79",
+   "type": "2D",
+   "visual": "The letter highlights the amount and 'accelerating'.",
+   "text": "~$15 MILLION · ACCELERATING",
+   "beat": true
+  },
+  {
+   "cue": "S80",
+   "type": "2D",
+   "visual": "Highlight: \"much worse\" since 2018.",
+   "text": "\"MUCH WORSE\""
+  },
+  {
+   "cue": "S81",
+   "type": "2D",
+   "visual": "Project board: ROOF REPAIRS — IN PROGRESS; 40-YEAR RECERTIFICATION — IN PROGRESS; CONCRETE WORK — NOT STARTED.",
+   "text": "ROOF: STARTED"
+  },
+  {
+   "cue": "S82",
+   "type": "2D",
+   "visual": "Second row lights.",
+   "text": "40-YEAR RECERTIFICATION: UNDER WAY",
+   "beat": true
+  },
+  {
+   "cue": "S83",
+   "type": "2D",
+   "visual": "Third row stays gray.",
+   "text": "CONCRETE REPAIRS: NOT STARTED",
+   "beat": true
+  },
+  {
+   "chapter": "Three weeks"
+  },
+  {
+   "cue": "S84",
+   "type": "Title card",
+   "visual": "Parchment chapter card; a calendar for June 2021.",
+   "text": "THREE WEEKS"
+  },
+  {
+   "cue": "S85",
+   "type": "2D",
+   "visual": "June calendar; days before the 24th get small icons as the chapter goes.",
+   "text": "SIGNS THAT DIDN'T LOOK LIKE SIGNS"
+  },
+  {
+   "cue": "S87",
+   "type": "3D",
+   "visual": "Daylight pool deck: a masonry planter with a long horizontal crack (toon line).",
+   "text": "EARLY JUNE · PLANTER CRACKED"
+  },
+  {
+   "cue": "S88",
+   "type": "3D",
+   "visual": "The gate between the deck and the parking area; it sticks.",
+   "text": "GATE JAMMED"
+  },
+  {
+   "cue": "S89",
+   "type": "2D",
+   "visual": "Close diagram of the gate: one side dropped; dimension.",
+   "text": "DROPPED < 1/2 IN (1 CM)",
+   "beat": true
+  },
+  {
+   "cue": "S90",
+   "type": "2D",
+   "visual": "Section under the deck at that column: NIST's most likely first failure.",
+   "text": "FIRST FAILURE (NIST: MOST LIKELY)"
+  },
+  {
+   "cue": "S91",
+   "type": "2D",
+   "visual": "The slab cracks in a cone at one column and drops about an inch.",
+   "text": "ONE COLUMN PUNCHED THROUGH"
+  },
+  {
+   "cue": "S92",
+   "type": "2D",
+   "visual": "Neighboring columns hold the slab; arrows show the load moving to them.",
+   "text": "THE SLAB HELD"
+  },
+  {
+   "cue": "S94",
+   "type": "2D",
+   "visual": "Neighbors' demand bars rise.",
+   "text": "NEIGHBORS CARRY MORE",
+   "beat": true
+  },
+  {
+   "cue": "S95",
+   "type": "2D",
+   "visual": "Gate diagram again: now about an inch.",
+   "text": "~1 WEEK BEFORE · GATE ~1 IN (2.5 CM)"
+  },
+  {
+   "cue": "S96",
+   "type": "3D",
+   "visual": "Garage under the deck (sodium light): water runs down all four sides of one column.",
+   "text": "WATER POURING DOWN ONE COLUMN"
+  },
+  {
+   "cue": "S97",
+   "type": "2D",
+   "visual": "Section: a second column punches.",
+   "text": "SECOND FAILURE (NIST)"
+  },
+  {
+   "cue": "S98",
+   "type": "2D",
+   "visual": "Planter pulled away from the deck: a gap line.",
+   "text": "DAY BEFORE · PLANTER SEPARATED"
+  },
+  {
+   "cue": "S99",
+   "type": "2D",
+   "visual": "Garage ceiling crack, a drip.",
+   "text": "9 HOURS BEFORE · NEW LEAK"
+  },
+  {
+   "cue": "S100",
+   "type": "2D",
+   "visual": "The drip becomes a stream.",
+   "text": "\"A FAUCET\"",
+   "beat": true
+  },
+  {
+   "cue": "S101",
+   "type": "2D",
+   "visual": "Maintenance ticket card 1.",
+   "text": "TICKET: GATE JAMMED"
+  },
+  {
+   "cue": "S102",
+   "type": "2D",
+   "visual": "Ticket 2 lands on top.",
+   "text": "TICKET: PLANTER CRACKED",
+   "beat": true
+  },
+  {
+   "cue": "S103",
+   "type": "2D",
+   "visual": "Ticket 3 lands on top.",
+   "text": "TICKET: LEAK",
+   "beat": true
+  },
+  {
+   "cue": "S105",
+   "type": "2D",
+   "visual": "The three tickets slide into one line connected under a demand bar touching capacity.",
+   "text": "A STRUCTURE RUNNING OUT OF STRENGTH"
+  },
+  {
+   "chapter": "The night"
+  },
+  {
+   "cue": "S106",
+   "type": "2D",
+   "visual": "Night plan view (deep navy, garage glow); clock top-left −9 MIN; a small car icon rolls into the garage.",
+   "text": "−9 MIN · LAST CAR IN"
+  },
+  {
+   "cue": "S107",
+   "type": "2D",
+   "visual": "The garage stays intact on the plan.",
+   "text": "NOTHING FALLEN YET",
+   "beat": true
+  },
+  {
+   "cue": "S108",
+   "type": "2D",
+   "visual": "Sound-wave icons near the deck.",
+   "text": "−8 MIN · CRACKLING SOUNDS"
+  },
+  {
+   "cue": "S110",
+   "type": "2D",
+   "visual": "Plan: the street-level parking area next to the deck turns gray.",
+   "text": "−6 MIN · PARKING AREA DROPS INTO GARAGE"
+  },
+  {
+   "cue": "S111",
+   "type": "2D",
+   "visual": "Clock: 1:16:27 A.M.; a phone icon.",
+   "text": "1:16:27 A.M. · FIRST 911 CALL"
+  },
+  {
+   "cue": "S112",
+   "type": "2D",
+   "visual": "The caller's words as text.",
+   "text": "\"AN EARTHQUAKE\"",
+   "beat": true
+  },
+  {
+   "cue": "S113",
+   "type": "2D",
+   "visual": "Plan: the deck's bays gray out one after another, south to north.",
+   "text": "POOL DECK: SOUTH → NORTH"
+  },
+  {
+   "cue": "S114",
+   "type": "2D",
+   "visual": "Domino icons along the arrow.",
+   "text": "\"DOMINOES\"",
+   "beat": true
+  },
+  {
+   "cue": "S115",
+   "type": "2D",
+   "visual": "Cross-section at the tower face: the deck slab and beam tear away from the joint.",
+   "text": "DECK TEARS FROM 2 JOINTS"
+  },
+  {
+   "cue": "S116",
+   "type": "2D",
+   "visual": "Above the joint, 13 stories stack up in outline.",
+   "text": "CARRYING 13 STORIES"
+  },
+  {
+   "cue": "S118",
+   "type": "2D",
+   "visual": "Joint close-up: floor concrete lighter (weaker) than the column; missing ties shown as dashed outlines.",
+   "text": "WEAKER FLOOR CONCRETE · NO TIES IN THE JOINT"
+  },
+  {
+   "cue": "S119",
+   "type": "2D",
+   "visual": "The joint holds; a timer runs.",
+   "text": "HELD SEVERAL MINUTES"
+  },
+  {
+   "cue": "S120",
+   "type": "2D",
+   "visual": "The joint crushes: cracks spread, the column bars buckle.",
+   "text": "CRUSHED",
+   "beat": true
+  },
+  {
+   "cue": "S121",
+   "type": "2D",
+   "visual": "Tower plan: the middle part grays out. Clock 1:22 A.M.",
+   "text": "1:22 A.M. · MIDDLE PART"
+  },
+  {
+   "cue": "S122",
+   "type": "2D",
+   "visual": "The east part sways (arrow), then grays out. The west part stays outlined.",
+   "text": "EAST PART · WEST PART STOOD"
+  },
+  {
+   "pause_after": "S122",
+   "seconds": 2.5,
+   "type": "2D",
+   "visual": "Music only: the plan's outline alone on navy, slow fade. No animation of falling.",
+   "text": ""
+  },
+  {
+   "chapter": "The search"
+  },
+  {
+   "cue": "S123",
+   "type": "2D",
+   "visual": "Plan: the standing west part highlighted; a ladder icon.",
+   "text": "~35 RESCUED FROM THE STANDING PART"
+  },
+  {
+   "cue": "S124",
+   "type": "2D",
+   "visual": "Map pins for search teams: across the US, Israel, Mexico.",
+   "text": "TEAMS FROM ACROSS THE US · ISRAEL · MEXICO"
+  },
+  {
+   "cue": "S125",
+   "type": "2D",
+   "visual": "Calendar: day 10; a storm icon; the west outline fades.",
+   "text": "DAY 10 · DEMOLISHED AHEAD OF A STORM"
+  },
+  {
+   "cue": "S126",
+   "type": "2D",
+   "visual": "Calendar runs to late July.",
+   "text": "~1 MONTH"
+  },
+  {
+   "cue": "S127",
+   "type": "2D",
+   "visual": "The number alone, white on navy, held.",
+   "text": "98"
+  },
+  {
+   "cue": "S128",
+   "type": "2D",
+   "visual": "Quiet text card.",
+   "text": "ONE OF THE DEADLIEST STRUCTURAL FAILURES IN U.S. HISTORY"
+  },
+  {
+   "chapter": "The investigation"
+  },
+  {
+   "cue": "S129",
+   "type": "Title card",
+   "visual": "Parchment chapter card; NIST findings cover.",
+   "text": "THE INVESTIGATION"
+  },
+  {
+   "cue": "S130",
+   "type": "2D",
+   "visual": "A grid of 24 scenario cards narrowing to one.",
+   "text": "24 POSSIBLE SCENARIOS"
+  },
+  {
+   "cue": "S131",
+   "type": "2D",
+   "visual": "Lab: a full-size slab-column specimen with eight jacks around it.",
+   "text": "8 FULL-SIZE REPLICAS"
+  },
+  {
+   "cue": "S131:concrete",
+   "type": "2D",
+   "visual": "Aggregate from the same Miami-area source.",
+   "text": "SAME MIAMI-AREA STONE",
+   "beat": true
+  },
+  {
+   "cue": "S132",
+   "type": "2D",
+   "visual": "Salt-water bath and electrodes over a specimen; then loaded until it breaks.",
+   "text": "RUSTED ON PURPOSE · LOADED TO FAILURE"
+  },
+  {
+   "cue": "S133",
+   "type": "2D",
+   "visual": "Joint replica under a big press: 650,000 lb; the deck section is pulled away.",
+   "text": "JOINT REPLICAS · 650,000 LB (295 T)"
+  },
+  {
+   "cue": "S134",
+   "type": "2D",
+   "visual": "The column drops; bars buckle.",
+   "text": "JOINT LOST STRENGTH"
+  },
+  {
+   "cue": "S135",
+   "type": "2D",
+   "visual": "Checklist card: RULED OUT.",
+   "text": "RULED OUT"
+  },
+  {
+   "cue": "S136",
+   "type": "2D",
+   "visual": "Item 1 with a short note.",
+   "text": "✗ VIBRATIONS FROM CONSTRUCTION NEXT DOOR"
+  },
+  {
+   "cue": "S137",
+   "type": "2D",
+   "visual": "Item 2.",
+   "text": "✗ FOUNDATION · SINKHOLES · SETTLING"
+  },
+  {
+   "cue": "S138",
+   "type": "2D",
+   "visual": "Item 3.",
+   "text": "✗ HURRICANES · EXPLOSIONS · ROOF WORK"
+  },
+  {
+   "cue": "S139",
+   "type": "2D",
+   "visual": "Timeline 1981 → 2021 with a question mark at the end.",
+   "text": "WHY 2021?"
+  },
+  {
+   "cue": "S140",
+   "type": "2D",
+   "visual": "No trigger icon.",
+   "text": "NO SINGLE TRIGGER"
+  },
+  {
+   "cue": "S141",
+   "type": "2D",
+   "visual": "Demand/capacity over 40 years: thin margin, shrinking with added weight, closed by corrosion.",
+   "text": "THIN MARGIN → ADDED WEIGHT → CORROSION"
+  },
+  {
+   "chapter": "The thin-margin syndrome"
+  },
+  {
+   "cue": "S142",
+   "type": "Title card",
+   "visual": "Parchment chapter card; five empty diagnosis slots.",
+   "text": "THE THIN-MARGIN SYNDROME"
+  },
+  {
+   "cue": "S144",
+   "type": "2D",
+   "visual": "Slot 1 fills.",
+   "text": "1 · A MARGIN SPENT BEFORE MOVE-IN"
+  },
+  {
+   "cue": "S146",
+   "type": "2D",
+   "visual": "Bars: margin used up on the drawings and on site.",
+   "text": "SPENT ON THE DRAWINGS + THE SITE"
+  },
+  {
+   "cue": "S148",
+   "type": "2D",
+   "visual": "Slot 2 fills.",
+   "text": "2 · BUILT ≠ DRAWN"
+  },
+  {
+   "cue": "S150",
+   "type": "2D",
+   "visual": "Three quick icons: 2 IN, 2 BARS, NO RECORDS.",
+   "text": "2 IN · 2 BARS · NO RECORDS"
+  },
+  {
+   "cue": "S153",
+   "type": "2D",
+   "visual": "Slot 3 fills.",
+   "text": "3 · WEIGHT, A LITTLE AT A TIME"
+  },
+  {
+   "cue": "S155",
+   "type": "2D",
+   "visual": "Icons drop onto a scale: planter, palm tree, pavers and sand.",
+   "text": "PLANTERS · PALMS · PAVERS + SAND"
+  },
+  {
+   "cue": "S158",
+   "type": "2D",
+   "visual": "The scale's total is blank.",
+   "text": "NOBODY ADDED IT UP"
+  },
+  {
+   "cue": "S160",
+   "type": "2D",
+   "visual": "Slot 4 fills.",
+   "text": "4 · WATER AS A MAINTENANCE PROBLEM"
+  },
+  {
+   "cue": "S162",
+   "type": "2D",
+   "visual": "A ceiling stain; x-ray reveals rusting rebar behind it.",
+   "text": "A STAIN = STEEL RUSTING"
+  },
+  {
+   "cue": "S164",
+   "type": "2D",
+   "visual": "Slot 5 fills.",
+   "text": "5 · WARNINGS THAT LOOKED ORDINARY"
+  },
+  {
+   "cue": "S166",
+   "type": "2D",
+   "visual": "Timeline: 2018 report, 2021 repairs planned, tickets.",
+   "text": "2018 · 2021 · GATE · PLANTER · LEAK"
+  },
+  {
+   "cue": "S169",
+   "type": "2D",
+   "visual": "Everything fades; the single slab-column section returns center screen.",
+   "text": "WHERE THE SLAB MEETS THE COLUMN"
+  },
+  {
+   "cue": "S170",
+   "type": "2D",
+   "visual": "Its capacity bar starts below the code line.",
+   "text": "LESS THAN THE CODE REQUIRED",
+   "beat": true
+  },
+  {
+   "cue": "S171",
+   "type": "2D",
+   "visual": "Over a calendar of 40 years, the margin shrinks to nothing.",
+   "text": "40 YEARS"
+  },
+  {
+   "chapter": "What changed"
+  },
+  {
+   "cue": "S172",
+   "type": "2D",
+   "visual": "Florida law card, 2022.",
+   "text": "FLORIDA · 2022"
+  },
+  {
+   "cue": "S173",
+   "type": "2D",
+   "visual": "Timeline of a building: inspection at 30 years, then every 10.",
+   "text": "INSPECTION AT 30 YEARS · THEN EVERY 10"
+  },
+  {
+   "cue": "S174",
+   "type": "2D",
+   "visual": "A reserve jar fills; an engineer's report arrives and is paid.",
+   "text": "RESERVES FOR STRUCTURAL REPAIRS"
+  },
+  {
+   "cue": "S175",
+   "type": "2D",
+   "visual": "NIST final report: a placeholder cover marked IN PROGRESS.",
+   "text": "NIST FINAL REPORT: IN PROGRESS"
+  },
+  {
+   "cue": "S176",
+   "type": "3D",
+   "visual": "The beach at dawn, empty, gentle surf.",
+   "text": "JUNE 24 · REMEMBERED EVERY YEAR"
+  },
+  {
+   "chapter": "End"
+  },
+  {
+   "cue": "S177",
+   "type": "End card",
+   "visual": "Quiet beach at sunrise, no building; name and date on parchment.",
+   "text": "CHAMPLAIN TOWERS SOUTH · SURFSIDE, FLORIDA · JUNE 24, 2021"
+  },
+  {
+   "cue": "S179",
+   "type": "End card",
+   "visual": "Like-and-subscribe demo clicks LIKE, SUBSCRIBE and the bell on the spoken words.",
+   "text": "LIKE · SUBSCRIBE"
+  },
+  {
+   "cue": "S181",
+   "type": "End card",
+   "visual": "Thanks card; then 20 s of plain end-screen space with the music fading.",
+   "text": "THANKS FOR WATCHING",
+   "beat": true,
+   "hold_after": "S181",
+   "hold_seconds": 22
+  }
+ ]
+}

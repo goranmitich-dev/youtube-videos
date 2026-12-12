@@ -244,7 +244,7 @@ The full guide is `narration/vasa/style-guide.md`. In short:
 6. Build chapter by chapter: stills → fixes → chapter render → flicker check → send → **approval** → commit and push.
 7. Propose sound effects per chapter → **approval** → generate, level, cue.
 8. Find archival photos (§9), check licenses, add them with credits.
-9. Full render → `finish-audio.sh` → verify → send.
+9. Full render → `finish-audio.sh` → verify → send. Verify includes `scripts/zfight-check.py` on every 3D shot (with `--heat`) and a short-term loudness scan for steps over 1.5 dB at chapter changes (§18).
 10. Description (§11) → title options → thumbnail concepts → generate and lay out thumbnails → check them at phone size.
 
 ## 14. Lessons from video 3 (power grid, "what if" scenario, 14:23)
@@ -310,3 +310,23 @@ The full guide is `narration/vasa/style-guide.md`. In short:
 - **Shorts:** cut from the finished video at sentence boundaries, **vertical only** (1080×1920; the owner doesn't use horizontal versions), and send them for review before any upload.
 - **3D scenes in a vertical Short:** wrap the 1920×1080 video in `<CanvasSize.Provider value={{ width: 1920, height: 1080 }}>` (from `src/gimli/three/World.tsx`). Without it the 3D canvas takes the composition's 1080×1920 size and the right part of the picture stays blank.
 - **Shorts audio:** after rendering a Short, replace its soundtrack with the same span of the finished full video (ffmpeg `-map 0:v -map 1:a`, `-c:v copy`, `afade` in 0.3 s and out 0.8 s). Rendered inside a Sequence shifted by minutes, the voiceover went missing from some clips. Check each Short's mean loudness (`volumedetect`): they should all be within a few dB.
+
+## 18. Lessons from video 7 (Surfside condo collapse, 11:29)
+
+- **Sweep the full render, not just the per-shot stills.** Per-shot contact sheets sample a few points and missed a camera passing through a garage wall (shot 18: dark frames, then a pop). The flicker check caught it as the only hit not on a cut. After every full render, match the flicker hits against `timeline.json` cuts and beats and inspect any hit that isn't on one, then make 4-second sweep sheets (`ffmpeg -vf "fps=1/4,scale=384:-1,tile=5x6"`) and look at all of them.
+- **Camera moves near geometry:** a straight `camAt` path into an enclosed space (a garage under a deck) can cross walls. End the move outside, or check every frame of the push-in (render just that range and run the flicker check on it).
+- **Reuse sounds:** 22 of 24 effects came from earlier videos (`public/*/sfx`); only two new ones were generated (17 credits).
+- **Shorts spans without bundling the video:** compute them with `npx -y tsx` on a script that imports only `data.ts` (importing the Shorts file pulls in three.js and fails under tsx). Run ffmpeg with `-nostdin` inside `while read` loops.
+- **Commons:** pre-collapse street views from Mapillary (CC BY-SA 4.0) and a cleared-site photo with exposed rebar (CC BY 2.0) worked; rescue photos were left out by the sensitivity rule.
+
+
+### Owner review of video 7 (round 1) and what fixed it
+
+- **Z-fighting is invisible to the flicker check.** The owner saw shimmer on the pool deck in six 3D shots; `flicker-check.py` (whole-frame jumps) never flagged it. Cause: garage column and wall tops sat exactly at the deck surface (y = 0). Rule: in 3D scenes, never let two faces share a plane; end hidden parts at least 0.3 units below the surface they sit under. To check, run `python3 scripts/zfight-check.py out/<video>.mp4 <shot start frames> --heat <dir>` (flip pixels: A→B→A over three frames, on 90-frame clips) and look at where the red is. Remaining hits on swaying palms and window grids under a moving camera are normal motion.
+- **Don't leave an empty hole.** A see-through cutaway of an empty garage read as a blank pit. Put something in it (parked cars) and make the thing the narration names (columns) appear on its word.
+- **Icons must read at a glance.** A rotating three-arc "storm" symbol looked like a fan. Use a labeled card (cloud, rain, wind lines, plus the storm's name and date).
+- **Music swells:** "Echoes of Time v2" varies by up to 10 dB inside the track. `SurfsideVideo.tsx` now levels music from a per-second ebur128 profile (`music-loudness.json`; pull down to about -17 LUFS, at most -8 dB, never boost).
+- **Narration drift:** ElevenLabs delivery can step up 3-4 dB between sentences (Surfside 10:16, "And for forty years"). Level the voiceover over a 7-second window toward its median (`vo-level.json`, -3 to +2 dB). A 12-second window was too slow. Check: short-term loudness of the mix around each chapter change; flag any step over 1.5 dB.
+- **Audio-only fixes don't need a full re-render:** `npx remotion render <Comp> out/audio.wav --codec=wav` (about 6 minutes), then mux with `-c:v copy`. Shorts take their audio from the finished full video, so re-cut them after any audio change.
+- **Redesigns: mock-ups first, clearly labeled.** For a diagram the owner calls plain, build 2-3 options as compositions (`Shot2Options.tsx`), render full-size stills (`--scale=1`; the default 0.5 looked soft), put a gold banner with OPTION A / B / C on each, and show start and end frames. The owner picked A, the axonometric drawing (night, lit windows scattered at random, never in rows; nothing decorative on the deck).
+- **Release:** the owner schedules the release time manually in YouTube Studio. Leave the vidIQ draft private with no publish time.
