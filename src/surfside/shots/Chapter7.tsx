@@ -594,18 +594,45 @@ const Shot89: React.FC = () => {
         height={1080}
         style={{ position: "absolute", opacity: ramp(f, 10, 26) }}
       >
-        <g transform={`translate(1640 180) rotate(${f * 3})`}>
-          {[0, 1, 2].map((k) => (
-            <path
-              key={k}
-              d="M 0 0 Q 40 -60 90 -30"
-              stroke={colors.white}
-              strokeWidth={10}
-              fill="none"
-              strokeLinecap="round"
-              transform={`rotate(${k * 120})`}
-            />
-          ))}
+        {/* weather card: Tropical Storm Elsa approaching from the southeast */}
+        <g transform="translate(1562 150)">
+          <defs>
+            <clipPath id="stormCard">
+              <rect x={0} y={0} width={330} height={250} rx={18} />
+            </clipPath>
+          </defs>
+          <rect x={0} y={0} width={330} height={250} rx={18} fill="#0e1a2e" stroke={colors.white} strokeOpacity={0.35} strokeWidth={2} />
+          <g clipPath="url(#stormCard)">
+          <g transform="translate(165 92)">
+            {/* rain streaks, falling at a slant */}
+            {Array.from({ length: 9 }, (_, k) => {
+              const ph = ((f * 2.2 + k * 23) % 60) / 60;
+              const x = -78 + k * 19 - ph * 14;
+              const y = 18 + ph * 70;
+              return <line key={k} x1={x} y1={y} x2={x - 8} y2={y + 18} stroke="#8fc3ef" strokeWidth={4} strokeLinecap="round" opacity={Math.sin(ph * Math.PI)} />;
+            })}
+            {/* the cloud */}
+            <g fill="#e9eef5" transform={`translate(${Math.sin(f / 18) * 4} 0)`}>
+              <circle cx={-48} cy={4} r={30} />
+              <circle cx={-8} cy={-18} r={42} />
+              <circle cx={40} cy={-2} r={32} />
+              <rect x={-78} y={0} width={150} height={34} rx={17} />
+            </g>
+            {/* wind lines */}
+            {[0, 1].map((k) => {
+              const dx = ((f * 3 + k * 40) % 80) - 40;
+              return (
+                <path key={`w${k}`} d={`M ${-140 + dx} ${-34 + k * 26} q 22 -8 44 0`} stroke={colors.white} strokeWidth={5} strokeLinecap="round" fill="none" opacity={0.7 - Math.abs(dx) / 80} />
+              );
+            })}
+          </g>
+          </g>
+          <text x={165} y={200} textAnchor="middle" fill={colors.white} fontFamily={fonts.sans} fontWeight={800} fontSize={26} letterSpacing={1}>
+            TROPICAL STORM ELSA
+          </text>
+          <text x={165} y={232} textAnchor="middle" fill="#8fc3ef" fontFamily={fonts.sans} fontWeight={600} fontSize={20} letterSpacing={2}>
+            APPROACHING · JULY 2021
+          </text>
         </g>
       </svg>
       <TopTag from={10} size={44} top={40}>

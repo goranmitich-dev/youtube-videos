@@ -185,17 +185,20 @@ const COL_X = Array.from({ length: 13 }, (_, i) => TOWER.x0 + 3 + i * 7);
 const COL_Z = [-8.5, 0, 8.5];
 
 /** Instanced boxes from a list of positions. */
-const Boxes: React.FC<{ list: V3[]; size: V3; material: THREE.Material }> = ({ list, size, material }) => {
+const Boxes: React.FC<{ list: V3[]; size: V3; material: THREE.Material; scaleY?: number[] }> = ({ list, size, material, scaleY }) => {
   const ref = useRef<THREE.InstancedMesh>(null);
   const geo = useMemo(() => new THREE.BoxGeometry(...size), [size[0], size[1], size[2]]); // eslint-disable-line react-hooks/exhaustive-deps
+  const sKey = scaleY ? scaleY.join(",") : "";
   useLayoutEffect(() => {
     const m = new THREE.Matrix4();
     list.forEach((p, i) => {
-      m.makeTranslation(p[0], p[1], p[2]);
+      const sy = scaleY ? Math.max(0.0001, scaleY[i]) : 1;
+      // scaled boxes grow up from their base (p[1] - size/2)
+      m.makeScale(1, sy, 1).setPosition(p[0], p[1] - (size[1] * (1 - sy)) / 2, p[2]);
       ref.current?.setMatrixAt(i, m);
     });
     if (ref.current) ref.current.instanceMatrix.needsUpdate = true;
-  }, [list]);
+  }, [list, sKey]); // eslint-disable-line react-hooks/exhaustive-deps
   if (!list.length) return null;
   return <instancedMesh key={list.length} ref={ref} args={[geo, material, list.length]} frustumCulled={false} />;
 };
@@ -277,11 +280,44 @@ export const Tower: React.FC<TowerProps> = ({ built = FLOORS, facade = 1, floorH
 
 const DECK_COLS: V3[] = (() => {
   const list: V3[] = [];
-  for (let x = DECK.x0 + 4; x <= DECK.x1 - 2; x += 8) for (let z = DECK.z0 + 4; z <= DECK.z1 - 2; z += 8) list.push([x, -1.5, z]);
+  for (let x = DECK.x0 + 4; x <= DECK.x1 - 2; x += 8) for (let z = DECK.z0 + 4; z <= DECK.z1 - 2; z += 8) list.push([x, -1.7, z]);
   return list;
 })();
 /** The column under the deck that NIST found failed first (most likely), as a deck-column position. */
 export const FIRST_COLUMN: V3 = [DECK_COLS[Math.floor(DECK_COLS.length / 2)][0], 0, DECK_COLS[Math.floor(DECK_COLS.length / 2)][2]];
+
+const CAR_COLORS = ["#c44d3f", "#3f6fa8", "#e8e4da", "#4b4f57", "#d9a441", "#7c8a92", "#2f5d50"];
+const CARS: { p: V3; c: string }[] = (() => {
+  const out: { p: V3; c: string }[] = [];
+  let i = 0;
+  for (let x = DECK.x0 + 8; x <= DECK.x1 - 6; x += 8)
+    for (const z of [DECK.z0 + 7.8, DECK.z1 - 7.8]) {
+      i++;
+      if ((i * 7) % 5 === 0) continue; // a few empty bays
+      out.push({ p: [x, -3, z], c: CAR_COLORS[(i * 3) % CAR_COLORS.length] });
+    }
+  return out;
+})();
+
+/** Simple parked cars on the garage floor. */
+const ParkedCars: React.FC = () => {
+  const mats = useMemo(() => CAR_COLORS.map((c) => new THREE.MeshToonMaterial({ color: c, gradientMap: toonGradient() })), []);
+  const glass = useToon("#2b3440");
+  return (
+    <group>
+      {CARS.map(({ p, c }, i) => (
+        <group key={i} position={p}>
+          <mesh position={[0, 0.5, 0]} material={mats[CAR_COLORS.indexOf(c)]}>
+            <boxGeometry args={[1.9, 0.7, 4.2]} />
+          </mesh>
+          <mesh position={[0, 1.1, -0.2]} material={glass}>
+            <boxGeometry args={[1.6, 0.55, 2.2]} />
+          </mesh>
+        </group>
+      ))}
+    </group>
+  );
+};
 
 export type DeckProps = {
   /** 1 = solid deck; lower = see-through, showing the garage below. */
@@ -294,11 +330,13 @@ export type DeckProps = {
   crack?: number;
   /** A sunbather on a lounger. */
   sunbather?: boolean;
+  /** Garage columns rising from the floor, one after another (0..1). */
+  cols?: number;
 };
 
-export const PoolDeck: React.FC<DeckProps> = ({ deck = 1, glow = 0, planters = 1, crack = 0, sunbather = false }) => {
+export const PoolDeck: React.FC<DeckProps> = ({ deck = 1, glow = 0, planters = 1, crack = 0, sunbather = false, cols = 1 }) => {
   const pave = useMemo(() => new THREE.MeshToonMaterial({ color: "#e4d9c1", gradientMap: toonGradient(), transparent: deck < 1, opacity: deck }), [deck]);
-  const glowM = useMemo(() => new THREE.MeshToonMaterial({ color: colors.gold, gradientMap: toonGradient(), transparent: true, opacity: Math.max(0.35, deck) * glow }), [deck, glow]);
+  const glowM = useMemo(() => new THREE.MeshToonMaterial({ color: colors.gold, gradientMap: toonGradient(), transparent: true, opacity: Math.max(0.45, deck) * glow }), [deck, glow]);
   const water = useToon(colors.pool);
   const tile = useToon("#f2efe6");
   const col = useToon(colors.concreteShade);
@@ -316,6 +354,12 @@ export const PoolDeck: React.FC<DeckProps> = ({ deck = 1, glow = 0, planters = 1
   const cx = (DECK.x0 + DECK.x1) / 2;
   const cz = (DECK.z0 + DECK.z1) / 2;
   const plant = Math.min(1, planters);
+  const colScale = cols >= 1 ? undefined : DECK_COLS.map((p) => {
+    // rise from the street side (west) toward the beach
+    const k = (p[0] - DECK.x0) / (DECK.x1 - DECK.x0);
+    const t = Math.min(1, Math.max(0, (cols - k * 0.6) / 0.4));
+    return 1 - Math.pow(1 - t, 3);
+  });
   const PL: { p: V3; s: V3 }[] = [
     { p: [DECK.x0 + 6, 0, DECK.z1 - 3], s: [9, 1.4, 3] },
     { p: [DECK.x0 + 22, 0, DECK.z1 - 3], s: [9, 1.4, 3] },
@@ -329,19 +373,20 @@ export const PoolDeck: React.FC<DeckProps> = ({ deck = 1, glow = 0, planters = 1
       <mesh position={[cx, -3.1, cz]} material={garageFloor}>
         <boxGeometry args={[w, 0.2, d]} />
       </mesh>
-      <mesh position={[cx, -1.5, DECK.z1 - 0.2]} material={wall}>
-        <boxGeometry args={[w, 3, 0.4]} />
+      <mesh position={[cx, -1.7, DECK.z1 - 0.2]} material={wall}>
+        <boxGeometry args={[w, 2.6, 0.4]} />
       </mesh>
-      <mesh position={[DECK.x0 + 0.2, -1.5, cz]} material={wall}>
-        <boxGeometry args={[0.4, 3, d]} />
+      <mesh position={[DECK.x0 + 0.2, -1.7, cz]} material={wall}>
+        <boxGeometry args={[0.4, 2.6, d]} />
       </mesh>
-      <mesh position={[DECK.x1 - 0.2, -1.5, cz]} material={wall}>
-        <boxGeometry args={[0.4, 3, d]} />
+      <mesh position={[DECK.x1 - 0.2, -1.7, cz]} material={wall}>
+        <boxGeometry args={[0.4, 2.6, d]} />
       </mesh>
-      <mesh position={[cx, -1.5, DECK.z0 + 0.2]} material={wall}>
-        <boxGeometry args={[w, 3, 0.4]} />
+      <mesh position={[cx, -1.7, DECK.z0 + 0.2]} material={wall}>
+        <boxGeometry args={[w, 2.6, 0.4]} />
       </mesh>
-      <Boxes list={DECK_COLS} size={[0.8, 3, 0.8]} material={glow > 0.05 ? colGlow : col} />
+      {deck < 0.95 ? <ParkedCars /> : null}
+      <Boxes list={DECK_COLS} size={[0.8, 2.6, 0.8]} material={glow > 0.05 ? colGlow : col} scaleY={colScale} />
       {/* the deck slab */}
       <mesh position={[cx, -0.2, cz]} material={pave}>
         <boxGeometry args={[w, 0.4, d]} />

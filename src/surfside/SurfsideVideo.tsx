@@ -1,4 +1,5 @@
 import { Audio } from "@remotion/media";
+import musicLoudness from "./music-loudness.json";
 import React from "react";
 import { AbsoluteFill, Composition, interpolate, Sequence, staticFile } from "remotion";
 import { Finish, GridBackground } from "../grid/ui";
@@ -51,6 +52,28 @@ const voiceoverSegments = (() => {
 // echoes-of-time-v2.mp3 is 285.15 s, but the last 8.5 s (from 276.6 s) are silence: loop before it.
 const MUSIC_FRAMES = Math.floor(276.4 * FPS);
 const MUSIC_XFADE = 90;
+
+/**
+ * The track's own swells (e.g. 60-90 s and 205-250 s in) are up to 10 dB louder than its quiet parts.
+ * Level them: per-second short-term loudness (ebur128, music-loudness.json), smoothed over ±4 s,
+ * pulled down to about -17 LUFS (never boosted, at most -8 dB).
+ */
+const MUSIC_GAIN: number[] = (() => {
+  const L = musicLoudness as number[];
+  return L.map((_, i) => {
+    const win = L.slice(Math.max(0, i - 4), i + 5).filter((v) => v > -60);
+    const avg = win.length ? win.reduce((a, b) => a + b, 0) / win.length : -70;
+    const db = Math.max(-8, Math.min(0, -17 - avg));
+    return Math.pow(10, db / 20);
+  });
+})();
+const musicGain = (trackFrame: number) => {
+  const t = trackFrame / FPS;
+  const i = Math.floor(t);
+  const a = MUSIC_GAIN[Math.min(i, MUSIC_GAIN.length - 1)] ?? 1;
+  const b = MUSIC_GAIN[Math.min(i + 1, MUSIC_GAIN.length - 1)] ?? 1;
+  return a + (b - a) * (t - i);
+};
 const pauseShots = timeline.shots.filter((s) => s.kind === "pause");
 const title = pauseShots[0];
 const outline = timeline.shots.find((s) => s.n === 86)!;
@@ -108,7 +131,7 @@ export const SurfsideVideo: React.FC<{ endFrame: number; noCaptions?: boolean }>
             volume={(f) => {
               const fadeIn = k === 0 ? 1 : Math.min(1, f / MUSIC_XFADE);
               const fadeOut = Math.min(1, Math.max(0, (MUSIC_FRAMES - f) / MUSIC_XFADE));
-              return musicVolume(start + f, endFrame) * fadeIn * fadeOut;
+              return musicVolume(start + f, endFrame) * musicGain(f) * fadeIn * fadeOut;
             }}
           />
         </Sequence>

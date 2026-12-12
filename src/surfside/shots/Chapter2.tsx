@@ -193,7 +193,7 @@ const Shot16: React.FC = () => {
   const cam = camAt({ position: [38, 30, 100], target: [-4, -0.5, 27], fov: 42 }, DECK_CAM, shotLen(16), f);
   return (
     <AbsoluteFill>
-      <BeachScene camera={cam} deck={{ deck: ramp(f, 4, 40, 1, 0.3) }} />
+      <BeachScene camera={cam} deck={{ deck: ramp(f, 4, 40, 1, 0.3), cols: 0 }} />
       <TopTag from={6} size={50}>
         PARKING GARAGE BELOW
       </TopTag>
@@ -207,7 +207,7 @@ const Shot17: React.FC = () => {
   const cam = camAt(DECK_CAM, { position: [28, 14, 80], target: [-4, -1.5, 29], fov: 42 }, shotLen(17), f);
   return (
     <AbsoluteFill>
-      <BeachScene camera={cam} deck={{ deck: 0.3, glow: ramp(f, 10, 40) }} />
+      <BeachScene camera={cam} deck={{ deck: 0.3, glow: ramp(f, at(17, "S25:slab") - 6, at(17, "S25:slab") + 10), cols: ramp(f, at(17, "S25:columns") - 4, at(17, "S25:columns") + 26) }} />
       <TopTag from={8} size={46}>
         SAME SYSTEM: SLAB ON COLUMNS
       </TopTag>
