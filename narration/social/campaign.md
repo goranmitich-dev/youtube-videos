@@ -16,9 +16,9 @@
 | Public long videos | 7: Vasa, Gimli, Grid, Hyatt, Orbit, AI team, Ariane 5 (Surfside is a private draft) |
 | Long-video views | ~780 in total; Hyatt leads (294) |
 | Best performers | **AI Shorts**: "Microsoft Warns: AI Agents…" 913 views, 18 likes; "AI Agents Invented a Secret Code…" 259 |
-| Private Shorts not yet used | ~19, including 5 Ariane 5 and 5 Surfside. Eight have placeholder titles ("Gimli Short 1", "Hyatt Short 2"…) |
+| Private Shorts not yet used | ~19, including 5 Ariane 5 and 5 Surfside. (Seven placeholder titles fixed Dec 11) |
 | Already scheduled | 6 Shorts, Dec 12–17 |
-| Problem | Tag **"Engineered to Fall"** (typo) on 15 videos, 4 of them public long videos |
+| Fixed Dec 11 | Tag typo "Engineered to Fall" on 15 videos |
 
 **What this tells us:** AI and software failures get the most reach right now. Lead with them (AI team, Ariane 5) and bring the history stories in between.
 
@@ -55,7 +55,7 @@ You create the accounts and type the passwords; I can't do either for you. Use t
 1. YouTube Studio → **Customization → Basic info**: add links to Instagram and TikTok once they exist (they show on the channel banner).
 2. **Customization → Layout**: set the Ariane 5 or Vasa video as the **trailer for non-subscribers**.
 3. Create three **playlists** (or I give you the list): "Engineering disasters" (Vasa, Gimli, Hyatt, Ariane 5, Surfside), "What if? Scenarios" (Grid, Orbit, AI team), "Shorts".
-4. **Me, with your approval:** fix the "Engineered to Fall" tag on the 15 videos, and give the eight placeholder Shorts proper titles before they go public.
+4. **Me, with your approval:** ~~fix the tag typo and the placeholder titles~~ Done Dec 11.
 
 ### Step 2: Instagram (15 min)
 1. Install Instagram on your phone → **Sign up** with the channel email → handle **@engineeredtofail**.
@@ -105,6 +105,22 @@ Create @engineeredtofail on both, then leave them. That stops anyone else taking
 | Ariane 5 | 5 | Files in `out/` (a5-short-*.mp4), private on YouTube |
 | First 11 clips | Vasa ×2, Gimli ×2, Grid ×2, Hyatt ×2, Orbit ×3 | Compositions in `src/social/`; I re-render; captions in `posts.md` |
 | Surfside | 5 | Uploaded private; go out once you release Surfside |
+
+### The first 11 clips on YouTube (private, titled Dec 11)
+
+| Clip | YouTube ID | Title | Schedule |
+|---|---|---|---|
+| ClipVasaFailedTest | -uSLjBd0UE0 | The Failed Safety Test That Predicted a Disaster | Dec 14, 15:00 UTC |
+| ClipVasaColdOpen | 9kj4WxtXNX0 | It Took Years to Build. It Sank in 20 Minutes. | Dec 15, 00:30 UTC |
+| ClipOrbitChainReaction | 9hlGgw3JmcQ | What If a Satellite Attack Was Only the Beginning? | Dec 16, 15:00 UTC |
+| ClipOrbitFingernail | OPCRb_FyU0c | Why Even a Tiny Piece of Space Debris Can Destroy a Satellite | Dec 17, 00:30 UTC |
+| ClipOrbitColdOpen | 8xWTahK5VIE | What If Someone Broke Earth's Orbit on Purpose? #Shorts | — |
+| ClipGimliBadMath | SjzyyUHqPNE | The Math Was Perfect. The Units Were Wrong. #Shorts | — |
+| ClipGimliLanding | v49w3X8rIVY | A Boeing 767 With No Engines, and a Glider Pilot's Trick #Shorts | — |
+| ClipGridColdOpen | WkXw5q9KKzI | What If Half of America Lost Power on the Coldest Night? #Shorts | — |
+| ClipGridCascade | EoawHkUROZs | How a Power Grid Collapses in Seconds #Shorts | — |
+| ClipHyattOneChange | 96izq3PNvMo | How One Small Design Change Doubled the Load on a Walkway #Shorts | — |
+| ClipHyattNobodyOwned | RnZE4ccWX98 | When Everyone Assumes Someone Else Did the Math #Shorts | — |
 
 ## 4. Calendar (one clip a day, 6 p.m. US Eastern to start)
 
