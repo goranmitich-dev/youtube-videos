@@ -194,8 +194,10 @@ const Shot116: React.FC = () => {
   return (
     <AbsoluteFill>
       <Park camera={cam} />
-      <Label text="BALL FIELDS" x={fx - 260} y={fy - 200} pinX={fx} pinY={fy} from={at(116, "S166:ball") - 4} fontSize={32} />
+      <AbsoluteFill style={{ opacity: 1 - ramp(f, b - 10, b + 2) }}>
+        <Label text="BALL FIELDS" x={fx - 260} y={fy - 200} pinX={fx} pinY={fy} from={at(116, "S166:ball") - 4} fontSize={32} />
       <Label text="PLAYGROUND" x={px + 220} y={py - 120} pinX={px} pinY={py} from={at(116, "S166:playground") - 4} fontSize={32} />
+      </AbsoluteFill>
       {f >= b - 4 ? <PlaquePhoto g={f - b + 4} /> : null}
     </AbsoluteFill>
   );

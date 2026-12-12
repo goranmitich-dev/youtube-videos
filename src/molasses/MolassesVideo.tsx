@@ -129,7 +129,7 @@ export const MolassesVideo: React.FC<{ endFrame: number; noCaptions?: boolean }>
     <MolSfx endFrame={endFrame} />
     {REMIND_FROM < endFrame ? (
       <Sequence name="Voiceover: like and subscribe" from={REMIND_FROM + REMIND_VO_DELAY} layout="none">
-        <Audio src={staticFile("molasses/remind.mp3")} />
+        <Audio src={staticFile("molasses/remind.mp3")} volume={0.78} />
       </Sequence>
     ) : null}
     {Array.from({ length: Math.ceil(endFrame / (MUSIC_FRAMES - MUSIC_XFADE)) }, (_, k) => {
