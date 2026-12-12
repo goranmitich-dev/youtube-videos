@@ -2,7 +2,10 @@
 
 - Topic chosen 2026-12-11: "let's do a lighter one... the boston molasses flood". Lighter tone, not a lighter subject (21 died).
 - Script approved 2026-12-12: "the molasses script is approved, go ahead with the voiceover". The unverifiable Ogden quote was paraphrased before recording.
-- Voiceover recorded 2026-12-12; **owner reviewing the audio** (2026-12-13) before the storyboard.
+- Voiceover approved 2026-12-13 after two notes (corner line kept as the re-take; brown-paint comedy "gold"); modern-dollar lines added.
+- Storyboard approved 2026-12-13: "The storyboard is okay."
+- Photos: "North End molasses tank" (PD-US) approved. The aftermath photo (rescuers in frame) was not approved: not used.
+- Sound effects approved: generate within the 2,000-credit music and SFX cap.
 
 ## Caps
 - **Voiceover:** cap 12,000 credits (≈ $2.40). Spent 5,201.
