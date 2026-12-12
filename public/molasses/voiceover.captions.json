@@ -3900,44 +3900,44 @@
  },
  {
   "text": " Not",
-  "startMs": 184485,
-  "endMs": 184647,
-  "timestampMs": 184566,
+  "startMs": 184258,
+  "endMs": 184410,
+  "timestampMs": 184334,
   "confidence": null
  },
  {
   "text": " a",
-  "startMs": 184688,
-  "endMs": 184749,
-  "timestampMs": 184718,
+  "startMs": 184487,
+  "endMs": 184563,
+  "timestampMs": 184525,
   "confidence": null
  },
  {
   "text": " drip",
-  "startMs": 184870,
-  "endMs": 185174,
-  "timestampMs": 185022,
+  "startMs": 184639,
+  "endMs": 184944,
+  "timestampMs": 184791,
   "confidence": null
  },
  {
   "text": " in",
-  "startMs": 185215,
-  "endMs": 185296,
-  "timestampMs": 185255,
+  "startMs": 185058,
+  "endMs": 185172,
+  "timestampMs": 185115,
   "confidence": null
  },
  {
   "text": " one",
-  "startMs": 185479,
-  "endMs": 185600,
-  "timestampMs": 185540,
+  "startMs": 185287,
+  "endMs": 185401,
+  "timestampMs": 185344,
   "confidence": null
  },
  {
-  "text": " corner?",
-  "startMs": 185702,
-  "endMs": 185985,
-  "timestampMs": 185844,
+  "text": " corner.",
+  "startMs": 185477,
+  "endMs": 186239,
+  "timestampMs": 185858,
   "confidence": null,
   "pageBreakAfter": true
  },

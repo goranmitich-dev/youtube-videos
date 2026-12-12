@@ -18,7 +18,7 @@ export const sfxCues = (): Cue[] => {
   const q = cueFrame;
 
   // Hook
-  add("Harbor", "harbor", 0, sh(2).from + 10, 0.2, { fadeIn: 30, fadeOut: 20, loop: true });
+  add("Harbor", "harbor-long", 0, sh(2).from + 10, 0.2, { fadeIn: 30, fadeOut: 20, loop: true });
   add("Date typed", "typewriter", 6, 2 * S, 0.12, { fadeOut: 10 });
   add("Street under the el", "eltrain", sh(3).from, sh(3).durationInFrames, 0.08, { fadeIn: 15, fadeOut: 20 });
   add("Clock", "click", sh(4).from + 36, S, 0.3);
@@ -52,13 +52,13 @@ export const sfxCues = (): Cue[] => {
   add("Rivet drops", "ping", beat(25, 0), 2 * S, 0.25);
   add("Calendar", "pages", q("S41") - 10, 2 * S, 0.3);
   add("DEADLINE", "stamp", q("S42:finished"), S, 0.4);
-  add("Harbor", "harbor", sh(27).from, sh(27).durationInFrames, 0.12, { fadeIn: 15, fadeOut: 20, loop: true });
+  add("Harbor", "harbor-long", sh(27).from, sh(27).durationInFrames, 0.12, { fadeIn: 15, fadeOut: 20, loop: true });
 
   // Six inches of water
   add("Chapter card", "flap", sh(30).from + 2, S, 0.4);
   add("Fill with water", "pump", sh(31).from + 4, 2 * S, 0.12, { fadeOut: 15 });
-  add("Leak?", "drip", beat(31, 0), 3 * S, 0.25, { fadeOut: 15 });
-  add("Six inches", "drip", sh(32).from + 6, S, 0.2, { fadeOut: 10 });
+  add("Leak?", "drip-long", beat(31, 0), 3 * S, 0.25, { fadeOut: 15 });
+  add("Six inches", "drip-long", sh(32).from + 6, S, 0.2, { fadeOut: 10 });
   add("1%", "click", beat(33, 0), S, 0.3);
   add("Scale tips", "creak-slow", sh(35).from + 30, S, 0.15, { fadeOut: 10 });
   add("PASSED?", "stamp", sh(36).from + 24, S, 0.4);
@@ -66,9 +66,9 @@ export const sfxCues = (): Cue[] => {
 
   // Leaks, groans, and brown paint
   add("Chapter card", "flap", sh(37).from + 2, S, 0.4);
-  add("Leaks", "drip", sh(37).from + 50, sh(37).durationInFrames - 50, 0.18, { fadeIn: 20, fadeOut: 20, loop: true });
-  add("Seam", "drip", sh(38).from + 20, 4 * S, 0.15, { fadeOut: 20 });
-  add("Buckets", "drip", sh(39).from, sh(39).durationInFrames, 0.15, { fadeIn: 10, fadeOut: 15, loop: true });
+  add("Leaks", "drip-long", sh(37).from + 50, sh(37).durationInFrames - 50, 0.18, { fadeIn: 20, fadeOut: 20, loop: true });
+  add("Seam", "drip-long", sh(38).from + 20, 4 * S, 0.15, { fadeOut: 20 });
+  add("Buckets", "drip-long", sh(39).from, sh(39).durationInFrames, 0.15, { fadeIn: 10, fadeOut: 15, loop: true });
   add("Pump", "pump", sh(40).from + 10, 3 * S, 0.12, { fadeIn: 10, fadeOut: 15 });
   add("Groan", "groan", q("S70:groan") - 8, 4 * S, 0.3, { fadeOut: 20 });
   add("Memo", "pages", sh(41).from + 40, S, 0.3);
@@ -95,7 +95,7 @@ export const sfxCues = (): Cue[] => {
 
   // The warm day
   add("Chapter card", "flap", sh(59).from + 2, S, 0.4);
-  add("Harbor and ship", "harbor", sh(60).from, sh(60).durationInFrames, 0.15, { fadeIn: 15, fadeOut: 20, loop: true });
+  add("Harbor and ship", "harbor-long", sh(60).from, sh(60).durationInFrames, 0.15, { fadeIn: 15, fadeOut: 20, loop: true });
   add("Ship horn", "shiphorn", sh(60).from + 20, 4 * S, 0.1, { fadeOut: 30 });
   add("Pumping", "pump", sh(61).from, sh(61).durationInFrames, 0.1, { fadeIn: 10, fadeOut: 20 });
 
@@ -142,7 +142,7 @@ export const sfxCues = (): Cue[] => {
   add("Permit", "stamp", q("S168:permit"), S, 0.35);
   add("P.E. stamp", "stamp", q("S170:stamps"), S, 0.4);
   add("Folder", "folder", beat(97, 0), 2 * S, 0.3);
-  add("Harbor", "harbor", sh(98).from, sh(98).durationInFrames + sh(99).durationInFrames, 0.12, { fadeIn: 20, fadeOut: 20, loop: true });
+  add("Harbor", "harbor-long", sh(98).from, sh(98).durationInFrames + sh(99).durationInFrames, 0.12, { fadeIn: 20, fadeOut: 20, loop: true });
   add("Recap 1", "click", beat(99, 0), S, 0.22);
   add("Recap 2", "click", beat(99, 1), S, 0.22);
 
@@ -151,7 +151,7 @@ export const sfxCues = (): Cue[] => {
   add("Subscribe", "click", q("S176:subscribe"), S, 0.35);
   add("Bell", "click", q("S177:helps"), S, 0.35);
   add("End card", "chime", sh(101).from + 4, 2 * S, 0.22);
-  add("Harbor", "harbor", sh(101).from, sh(101).durationInFrames, 0.1, { fadeIn: 30, fadeOut: 120, loop: true });
+  add("Harbor", "harbor-long", sh(101).from, sh(101).durationInFrames, 0.1, { fadeIn: 30, fadeOut: 120, loop: true });
 
   return c.sort((a, b) => a.from - b.from);
 };

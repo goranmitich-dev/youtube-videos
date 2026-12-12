@@ -8,6 +8,7 @@
 - Sound effects approved: generate within the 2,000-credit music and SFX cap.
 
 - Upload (owner, 2026-12-12): "yes, send them to YouTube as private when ready": the main video and the five Shorts go to YouTube as private once they pass QA, without another ask. Still private only; the owner schedules releases.
+- Review notes (owner, 2026-12-12): corner line as a statement, real US map at 1:02, diagnosis list filled in as each item is named, a better ribbon at 8:24, no static in the end-screen harbor loop. All five fixed; the main video and the Brown Paint and Diagnosis Shorts re-rendered and re-sent as private.
 - Voiceover (owner, 2026-12-12): "I did not hear a problem with streaks versus streets": the 3:13 line ("Brown streaks ran down the outside") stays as recorded.
 
 ## Caps
@@ -33,4 +34,5 @@
 | Corner line, takes A and B (owner: "too much"; not used) | 60 |
 | Payout paragraph with modern-dollar lines (owner approved) | 115 |
 | Sound effects: pump, groan, paint roller, el train, gavel, pen (6 × ≈ 8 credits; the rest reused from earlier videos) | ≈ 50 |
-| **Total** | **≈ 5,251** (≈ $1.05) |
+| Corner line as a statement, takes C and D (owner's review; C used) | 62 |
+| **Total** | **≈ 5,313** (≈ $1.06) |

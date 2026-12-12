@@ -6,6 +6,7 @@ import { colors, fonts } from "../theme";
 import { at, Blueprint, ramp, shotLen, Statement, TopTag } from "./common";
 import { Arrow, ShipIcon, TankSection } from "./diagrams";
 import { ChapterOpen, Dark, PinLabel } from "./kit";
+import { BOSTON, ROUTE_PATH, SEA_LAND, seaProject } from "./seaMap";
 
 const OUT = "#14161c";
 
@@ -111,32 +112,34 @@ const Shot13: React.FC = () => {
   );
 };
 
-/** 14: a dotted shipping line from the Caribbean to Boston Harbor (schematic, not to scale). */
+/** 14: a dotted shipping line from the Caribbean to Boston Harbor, on real coastlines. */
 const Shot14: React.FC = () => {
   const f = useCurrentFrame();
   const line = ramp(f, 14, 100);
+  const sea = "#5f8ea3";
+  const lab = (x: number, y: number, t: string, p = 1, size = 30) => (
+    <div style={{ position: "absolute", left: x, top: y, translate: "-50% -50%", opacity: p, fontFamily: fonts.mono, fontWeight: 600, fontSize: size, letterSpacing: 3, color: OUT, background: "rgba(240,232,210,0.92)", padding: "2px 10px", whiteSpace: "nowrap" }}>{t}</div>
+  );
+  const [bx, by] = BOSTON;
+  const us = seaProject(-89, 38.5);
+  const car = seaProject(-65.5, 17.2);
+  const atl = seaProject(-61, 31);
   return (
-    <AbsoluteFill style={{ background: "#5f8ea3" }}>
+    <AbsoluteFill style={{ background: sea }}>
       <svg width={1920} height={1080} style={{ position: "absolute" }}>
-        {/* schematic US east coast */}
-        <path d="M 0 0 L 1060 0 L 1110 90 L 1170 120 L 1120 200 L 1040 260 L 990 330 L 960 420 L 900 470 L 880 560 L 820 640 L 760 700 L 740 800 L 780 900 L 760 960 L 700 900 L 640 840 L 560 860 L 0 860 Z" fill="#d9cfb3" stroke={OUT} strokeWidth={5} />
-        {/* Caribbean islands */}
-        {[
-          [980, 980, 160, 26],
-          [1180, 1000, 90, 20],
-          [1320, 1010, 60, 16],
-          [860, 940, 70, 16],
-        ].map(([x, y, w, h], i) => (
-          <ellipse key={i} cx={x} cy={y} rx={w / 2} ry={h} fill="#d9cfb3" stroke={OUT} strokeWidth={4} />
+        {SEA_LAND.map((c) => (
+          <path key={c.name} d={c.d} fill={c.name === "United States of America" ? "#e3d7b8" : "#d3c6a4"} stroke={OUT} strokeWidth={2.5} strokeLinejoin="round" />
         ))}
-        <path d="M 1120 990 C 1400 800 1350 300 1150 130" fill="none" stroke={colors.molasses} strokeWidth={9} strokeDasharray="4 22" strokeLinecap="round" pathLength={1} style={{ strokeDasharray: `${line * 1} 1` }} />
-        <path d="M 1120 990 C 1400 800 1350 300 1150 130" fill="none" stroke="#5f8ea3" strokeWidth={12} strokeDasharray="10 18" />
-        <circle cx={1150} cy={130} r={16} fill={colors.redBright} stroke={OUT} strokeWidth={4} opacity={ramp(f, 90, 100)} />
+        <path d={ROUTE_PATH} fill="none" stroke={colors.molasses} strokeWidth={9} strokeLinecap="round" pathLength={1} strokeDasharray={`${line} 1`} />
+        <path d={ROUTE_PATH} fill="none" stroke={sea} strokeWidth={12} strokeDasharray="10 18" />
+        <circle cx={bx} cy={by} r={13} fill={colors.redBright} stroke={OUT} strokeWidth={4} opacity={ramp(f, 90, 100)} />
       </svg>
-      <div style={{ position: "absolute", left: 1190, top: 100, fontFamily: fonts.mono, fontWeight: 600, fontSize: 32, letterSpacing: 3, color: OUT, background: "rgba(240,232,210,0.9)", padding: "2px 10px" }}>BOSTON HARBOR</div>
-      <div style={{ position: "absolute", left: 1420, top: 930, translate: "0 0", fontFamily: fonts.mono, fontWeight: 600, fontSize: 30, letterSpacing: 3, color: OUT, background: "rgba(240,232,210,0.9)", padding: "2px 10px" }}>CARIBBEAN</div>
-      <div style={{ position: "absolute", left: 60, top: 1020, fontFamily: fonts.mono, fontSize: 20, color: OUT, opacity: 0.7 }}>SCHEMATIC · NOT TO SCALE</div>
-      <TopTag from={10} size={50} top={420}>
+      {lab(bx - 190, by - 34, "BOSTON HARBOR", ramp(f, 90, 102))}
+      {lab(car[0], car[1], "CARIBBEAN", ramp(f, 4, 16))}
+      {lab(us[0], us[1], "UNITED STATES", 0.85, 26)}
+      <div style={{ position: "absolute", left: atl[0], top: atl[1], translate: "-50% -50%", fontFamily: fonts.mono, fontWeight: 600, fontSize: 28, letterSpacing: 8, color: "rgba(255,255,255,0.55)" }}>ATLANTIC OCEAN</div>
+      <div style={{ position: "absolute", left: 60, top: 1030, fontFamily: fonts.mono, fontSize: 20, color: OUT, opacity: 0.7 }}>ROUTE SCHEMATIC</div>
+      <TopTag from={10} size={50}>
         PURITY DISTILLING CO.
       </TopTag>
     </AbsoluteFill>

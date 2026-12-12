@@ -33,6 +33,33 @@ const Symptom: React.FC<{ n: number; p?: number }> = ({ n, p = 1 }) => (
   </>
 );
 
+/** The diagnosis list, flashed at the start of each symptom: earlier items checked, item n checks in, the rest blank. */
+const LIST_HOLD = 50;
+const ListFlash: React.FC<{ n: number }> = ({ n }) => {
+  const f = useCurrentFrame();
+  const o = 1 - ramp(f, LIST_HOLD - 8, LIST_HOLD);
+  if (o <= 0) return null;
+  return (
+    <AbsoluteFill style={{ opacity: o }}>
+      <Dark>
+        <Checklist
+          title="DIAGNOSIS: NO-ENGINEER SYNDROME"
+          y={470}
+          w={1300}
+          size={42}
+          rows={SYMPTOMS.map((t, i) =>
+            i < n - 1
+              ? { text: `${i + 1}.  ${t}`, at: -20, mark: "check" as const }
+              : i === n - 1
+                ? { text: `${i + 1}.  ${t}`, at: 6, mark: "check" as const, color: colors.redBright }
+                : { text: `${i + 1}.  ______________________`, at: -20, mark: "none" as const, color: "#8a7f62" },
+          )}
+        />
+      </Dark>
+    </AbsoluteFill>
+  );
+};
+
 /** 88: chapter card; the diagnosis chart with five blank lines. */
 const Shot88: React.FC = () => {
   const f = useCurrentFrame();
@@ -65,7 +92,64 @@ const Shot89: React.FC = () => {
         TECHNICAL DECISIONS: <span style={{ color: colors.redBright }}>TREASURER</span>
       </div>
       <div style={{ position: "absolute", left: 960, top: 700, translate: "-50% 0", fontFamily: fonts.serif, fontStyle: "italic", fontWeight: 600, fontSize: 62, color: colors.gold, clipPath: `inset(0 ${(1 - w) * 100}% 0 0)`, whiteSpace: "nowrap" }}>didn’t know what he didn’t know</div>
+      <ListFlash n={1} />
     </Dark>
+  );
+};
+
+/** Ribbon-cutting across the tank drawing: satin ribbon with a bow; scissors slide in, snip, the halves drop. f = frames since the cue. */
+const RibbonCut: React.FC<{ f: number; p: number; cutAt: number }> = ({ f, p, cutAt }) => {
+  if (p <= 0) return null;
+  const Y = 600, XA = 640, XB = 1280, CUT = 1130;
+  const RED = "#c8202f", DARK = "#7d0f1a", HI = "#e8545f";
+  const k = cutAt - 27;
+  const slide = interpolate(f, [k + 4, k + 20], [1, 0], { ...C, easing: (t) => 1 - (1 - t) ** 3 });
+  const open = f < k + 22 ? 26 : interpolate(f, [k + 22, k + 27], [26, 0], C);
+  const cut = f >= cutAt;
+  const droop = interpolate(f, [cutAt, cutAt + 16], [0, 1], { ...C, easing: (t) => 1 - (1 - t) ** 2 });
+  const band = (x0: number, x1: number) => (
+    <g>
+      <rect x={x0} y={Y - 16} width={x1 - x0} height={32} fill={RED} stroke={DARK} strokeWidth={3} />
+      <rect x={x0} y={Y - 9} width={x1 - x0} height={5} fill={HI} opacity={0.7} />
+    </g>
+  );
+  const sx = CUT + 40 + slide * 520;
+  const blade = (sgn: number) => (
+    <g transform={`rotate(${sgn * open})`}>
+      <path d={`M 14 0 L 14 ${-16 * sgn} L -190 ${-2 * sgn} L -190 0 Z`} fill="#dfe3e8" stroke={OUT} strokeWidth={3} strokeLinejoin="round" />
+      <path d={`M 10 ${-6 * sgn} L 70 ${-34 * sgn}`} stroke={OUT} strokeWidth={14} strokeLinecap="round" />
+      <ellipse cx={104} cy={-46 * sgn} rx={40} ry={26} fill="none" stroke={colors.gold} strokeWidth={13} />
+    </g>
+  );
+  return (
+    <svg width={1920} height={1080} style={{ position: "absolute", opacity: p }}>
+      {/* brass posts the ribbon is tied to */}
+      {[XA, XB].map((x) => (
+        <g key={x}>
+          <rect x={x - 9} y={Y - 30} width={18} height={250} fill={colors.gold} stroke={OUT} strokeWidth={3} />
+          <rect x={x - 30} y={Y + 214} width={60} height={14} rx={4} fill={colors.gold} stroke={OUT} strokeWidth={3} />
+          <circle cx={x} cy={Y - 36} r={16} fill={colors.gold} stroke={OUT} strokeWidth={3} />
+        </g>
+      ))}
+      {/* left half, with the bow, pivots on its left end */}
+      <g transform={`rotate(${droop * 16} ${XA} ${Y})`}>
+        {band(XA, cut ? CUT - 4 : XB)}
+        {/* bow */}
+        <path d={`M 960 ${Y} C 890 ${Y - 80} 830 ${Y - 40} 860 ${Y} C 830 ${Y + 40} 890 ${Y + 80} 960 ${Y} Z`} fill={RED} stroke={DARK} strokeWidth={4} />
+        <path d={`M 960 ${Y} C 1030 ${Y - 80} 1090 ${Y - 40} 1060 ${Y} C 1090 ${Y + 40} 1030 ${Y + 80} 960 ${Y} Z`} fill={RED} stroke={DARK} strokeWidth={4} />
+        <path d={`M 950 ${Y + 8} L 910 ${Y + 110} L 932 ${Y + 98} L 946 ${Y + 122} L 968 ${Y + 12} Z`} fill={RED} stroke={DARK} strokeWidth={3} />
+        <path d={`M 970 ${Y + 8} L 1010 ${Y + 110} L 988 ${Y + 98} L 974 ${Y + 122} L 952 ${Y + 12} Z`} fill={RED} stroke={DARK} strokeWidth={3} />
+        <rect x={944} y={Y - 20} width={32} height={40} rx={6} fill={DARK} />
+      </g>
+      {/* right half pivots on its right end once cut */}
+      {cut ? <g transform={`rotate(${-droop * 55} ${XB} ${Y})`}>{band(CUT + 4, XB)}</g> : null}
+      {/* scissors, pivot just right of the cut point, blades pointing left */}
+      <g transform={`translate(${sx + 150} ${Y}) `} opacity={1 - ramp(f, cutAt + 18, cutAt + 30)}>
+        {blade(1)}
+        {blade(-1)}
+        <circle cx={0} cy={0} r={7} fill={OUT} />
+      </g>
+    </svg>
   );
 };
 
@@ -85,23 +169,14 @@ const Shot90: React.FC = () => {
           <rect x={760} y={420} width={400} height={400} fill="none" stroke={INK} strokeWidth={8} />
           <rect x={764} y={808} width={392} height={8} fill="#4aa3df" />
         </svg>
-        <div style={{ position: "absolute", left: 1200, top: 780, fontFamily: fonts.mono, fontWeight: 600, fontSize: 34, color: INK }}>6 IN. OF WATER</div>
+        <div style={{ position: "absolute", left: 1320, top: 790, fontFamily: fonts.mono, fontWeight: 600, fontSize: 34, color: INK }}>6 IN. OF WATER</div>
         <div style={{ position: "absolute", left: 600, top: 420, fontFamily: fonts.mono, fontWeight: 600, fontSize: 34, color: INK, translate: "-100% 0" }}>50 FT</div>
       </div>
-      {/* ribbon and scissors */}
-      <svg width={1920} height={1080} style={{ position: "absolute", opacity: cer }}>
-        <path d="M 640 600 Q 960 640 1280 600" fill="none" stroke={colors.redBright} strokeWidth={26} />
-        <path d="M 940 590 l -40 70 l 30 0 Z M 980 590 l 40 70 l -30 0 Z" fill={colors.redBright} />
-        <g transform="translate(1300 520) rotate(-30)">
-          <circle cx={-40} cy={40} r={24} fill="none" stroke={colors.gold} strokeWidth={10} />
-          <circle cx={40} cy={40} r={24} fill="none" stroke={colors.gold} strokeWidth={10} />
-          <line x1={-24} y1={22} x2={40} y2={-80} stroke="#c9ced4" strokeWidth={12} strokeLinecap="round" />
-          <line x1={24} y1={22} x2={-40} y2={-80} stroke="#c9ced4" strokeWidth={12} strokeLinecap="round" />
-        </g>
-      </svg>
+      <RibbonCut f={f - b2} p={cer} cutAt={at(90, "S156:ceremony") - b2} />
       <TopTag from={b2} size={48} top={900 - 40}>
         IT’S A CEREMONY
       </TopTag>
+      <ListFlash n={2} />
     </Dark>
   );
 };
@@ -129,6 +204,7 @@ const Shot91: React.FC = () => {
           );
         })}
       </div>
+      <ListFlash n={3} />
     </Dark>
   );
 };
@@ -164,6 +240,7 @@ const Shot92: React.FC = () => {
       <TopTag from={b1} size={40} top={860}>
         FOR YEARS, OUT LOUD
       </TopTag>
+      <ListFlash n={4} />
     </Dark>
   );
 };
@@ -178,6 +255,7 @@ const Shot93: React.FC = () => {
       <AbsoluteFill style={{ transform: `scale(${z})`, transformOrigin: "960px 600px" }}>
         <SignSheet sign={0} />
       </AbsoluteFill>
+      <ListFlash n={5} />
     </Dark>
   );
 };
