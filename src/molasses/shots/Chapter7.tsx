@@ -3,7 +3,7 @@ import { AbsoluteFill, useCurrentFrame } from "remotion";
 import { QuoteCard } from "../../surfside/shots/cards";
 import { camAt, SHORE_X, WaterfrontScene } from "../three/Waterfront";
 import { colors, fonts } from "../theme";
-import { at, beatAt, Blueprint, ramp, shotLen, TopTag } from "./common";
+import { at, beatAt, Blueprint, PhotoPrint, ramp, shotLen, TopTag } from "./common";
 import { Arrow, ClockFace, FactorBars, HarborMap, Rivet, TankSection, TS } from "./diagrams";
 import { ChapterOpen, Dark, StatBox } from "./kit";
 
@@ -242,23 +242,33 @@ const Shot68: React.FC = () => {
   );
 };
 
-/** 69: buildings hit, including the firehouse; several blocks flooded. */
+/** The site the same day, as a print (owner approved): from the end of the wave through the pause. */
+const AFTERMATH_FROM = 69;
+const Aftermath: React.FC<{ p: number }> = ({ p }) => (
+  <PhotoPrint src="molasses/photos/aftermath.jpg" x={960} y={470} w={930} h={740} rot={-1.5} opacity={p} credit="THE SITE, JANUARY 15, 1919 · GLOBE NEWSPAPER CO. / BOSTON PUBLIC LIBRARY · PUBLIC DOMAIN" />
+);
+
+/** 69: buildings hit, including the firehouse; several blocks flooded; then the photo of the site. */
 const Shot69: React.FC = () => {
   const f = useCurrentFrame();
+  const ph = at(AFTERMATH_FROM, "S119:flooded") + 24;
   return (
     <AbsoluteFill>
-      <HarborMap spread={ramp(f, 0, shotLen(69) - 30, 0.5, 0.65)} support={1} hit={ramp(f, 20, 80)} />
+      <HarborMap spread={ramp(f, 0, shotLen(69) - 30, 0.5, 0.65)} support={1} hit={ramp(f, 20, 80)} dim={ramp(f, ph, ph + 20, 0, 0.6)} />
       <TopTag from={at(69, "S119:flooded") - 6} size={48}>
         SEVERAL BLOCKS FLOODED
       </TopTag>
+      {f >= ph ? <Aftermath p={ramp(f, ph, ph + 20)} /> : null}
     </AbsoluteFill>
   );
 };
 
-/** 70: music only: the map holds, quiet. */
-const Shot70: React.FC = () => {
-  const f = useCurrentFrame();
-  return <HarborMap spread={0.65} support={1} hit={1} dim={ramp(f, 0, 40, 0, 0.5)} labels={0.6} />;
-};
+/** 70: music only: the photo of the site holds, quiet. */
+const Shot70: React.FC = () => (
+  <AbsoluteFill>
+    <HarborMap spread={0.65} support={1} hit={1} dim={0.6} labels={0} />
+    <Aftermath p={1} />
+  </AbsoluteFill>
+);
 
 export const CH7: Record<number, React.FC> = { 59: Shot59, 60: Shot60, 61: Shot61, 62: Shot62, 63: Shot63, 64: Shot64, 65: Shot65, 66: Shot66, 67: Shot67, 68: Shot68, 69: Shot69, 70: Shot70 };

@@ -4,7 +4,7 @@
 - Script approved 2026-12-12: "the molasses script is approved, go ahead with the voiceover". The unverifiable Ogden quote was paraphrased before recording.
 - Voiceover approved 2026-12-13 after two notes (corner line kept as the re-take; brown-paint comedy "gold"); modern-dollar lines added.
 - Storyboard approved 2026-12-13: "The storyboard is okay."
-- Photos: "North End molasses tank" (PD-US) approved. The aftermath photo (rescuers in frame) was not approved: not used.
+- Photos: "North End molasses tank" (PD-US) approved. The aftermath photo ("Panorama of the Molasses Disaster site", Globe Newspaper Co., Jan 15, 1919, Boston Public Library, PD-US-expired) was approved later by the owner ("include that too"): used as a print right after the wave (end of S119 and the music-only pause).
 - Sound effects approved: generate within the 2,000-credit music and SFX cap.
 
 ## Caps

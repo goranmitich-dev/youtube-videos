@@ -49,8 +49,9 @@ It sounds like a joke. It wasn't a freak accident. It was a project, and this vi
 
 Today's-money figures use the US consumer price index (1925 to late 2026, about 19×) and are rounded. Testimony, eyewitness accounts and the auditor's findings on screen are summaries, not facsimiles. Maps and diagrams are simplified and not to scale.
 
-## Photo
+## Photos
 - 2:08 "North End molasses tank" (the tank before the flood): The Bostonian Society, public domain in the US, from Wikimedia Commons (https://commons.wikimedia.org/wiki/File:North_End_molasses_tank.jpg). Framed as a print.
+- 6:14 "Panorama of the Molasses Disaster site," January 15, 1919: Globe Newspaper Co., Boston Public Library, public domain in the US, from Wikimedia Commons (https://commons.wikimedia.org/wiki/File:BostonMolassesDisaster.jpg). Framed as a print.
 
 All other visuals are original diagrams and 3D illustrations, not footage of the flood.
 
