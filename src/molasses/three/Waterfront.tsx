@@ -24,7 +24,7 @@ const MOODS: Record<Mood, { sky: string; fog: string; sun: { position: V3; color
 };
 export const moodOf = (m: Mood) => MOODS[m];
 
-const useToon = (color: string, extra: Partial<THREE.MeshToonMaterialParameters> = {}) => {
+export const useToon = (color: string, extra: Partial<THREE.MeshToonMaterialParameters> = {}) => {
   const g = toonGradient();
   return useMemo(() => new THREE.MeshToonMaterial({ color, gradientMap: g, ...extra }), [color, g]); // eslint-disable-line react-hooks/exhaustive-deps
 };
@@ -42,11 +42,11 @@ const HARBOR_Z = 52;
 
 // ---------- Ground, street, harbor ----------
 
-const Ground: React.FC<{ park: boolean }> = ({ park }) => {
+const Ground: React.FC<{ park: boolean; brown?: boolean }> = ({ park, brown = false }) => {
   const yard = useToon(park ? "#7fae5a" : "#8d877c");
   const street = useToon("#6b6a66");
   const walk = useToon("#a8a297");
-  const sea = useToon(colors.harbor);
+  const sea = useToon(brown ? "#5e4a30" : colors.harbor);
   const wharf = useToon("#7a6a55");
   const infield = useToon("#c89a68");
   const line = useToon("#f4f1e6");
@@ -592,15 +592,17 @@ export type SceneProps = {
   firehouse?: { crush?: number };
   yard?: { flatten?: number };
   park?: boolean;
+  /** The harbor tinted brown (after the flood). */
+  brownHarbor?: boolean;
   steamer?: boolean;
   children?: React.ReactNode;
 };
 
-export const Waterfront: React.FC<SceneProps> = ({ camera, mood = "winter", tank = {}, el = {}, firehouse = {}, yard = {}, park = false, steamer = true, children }) => {
+export const Waterfront: React.FC<SceneProps> = ({ camera, mood = "winter", tank = {}, el = {}, firehouse = {}, yard = {}, park = false, brownHarbor = false, steamer = true, children }) => {
   const M = MOODS[mood];
   return (
     <Scene3D camera={{ far: 3000, ...camera }} sky={M.sky} fog={M.fog} fogRange={[180, 900]} sun={M.sun}>
-      <Ground park={park} />
+      <Ground park={park} brown={brownHarbor} />
       <CitySide />
       {el ? <ElevatedRailway {...el} /> : null}
       {park ? null : <YardBuildings {...yard} />}
