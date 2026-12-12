@@ -1,10 +1,10 @@
 {
- "id": "9IJmWvA3A1c",
+ "id": "e-QkskiTxcU",
  "title": "The Tank Nobody Engineered: Boston's Molasses Flood",
  "privacy": "private",
  "category": 28,
- "vidiqUploadId": "760455f1-6312-4801-819c-18700662e3aa",
- "vidiqPostId": "49da0cae-248f-4e3d-b4fe-6f01bc73ba1d",
+ "vidiqUploadId": "f29675fa-c5f4-497e-acc3-67df7d55ed9d",
+ "vidiqPostId": "e589f8b0-3ade-45a0-8c8a-88a8579703fe",
  "status": "on YouTube as private (sent via vidIQ); owner schedules the release in YouTube Studio",
  "shorts": [
   {
@@ -28,13 +28,13 @@
    "status": "on YouTube as private; owner schedules in YouTube Studio"
   },
   {
-   "id": "O6k6hTtmZXY",
+   "id": "x4XYqRbv2vY",
    "title": "The Leak Repair: Paint the Tank Brown #Shorts",
    "privacy": "private",
    "file": "out/shorts/molasses-BrownPaint.mp4",
-   "vidiqUploadId": "d8d134e9-7a26-4d47-a0a1-869def52bda2",
-   "vidiqPostId": "b8327ec5-9c3a-4673-87b6-837dd0bb68a8",
-   "draftRevision": "3f43be96",
+   "vidiqUploadId": "1162b3af-cf9f-4a5f-8dea-c2165ee91605",
+   "vidiqPostId": "39955ff3-f575-453f-acf9-bfecb0ce68ff",
+   "draftRevision": "56bfcdf8",
    "status": "on YouTube as private; owner schedules in YouTube Studio"
   },
   {
@@ -73,6 +73,16 @@
    "id": "cqiZrPCsamo",
    "title": "Why Boston's Molasses Tank Failed, in 5 Symptoms #Shorts",
    "why": "v1 Short, replaced (list and ribbon)"
+  },
+  {
+   "id": "9IJmWvA3A1c",
+   "title": "The Tank Nobody Engineered: Boston's Molasses Flood",
+   "why": "v2, replaced by v3 (corner line take B, owner's pick); owner deletes in YouTube Studio"
+  },
+  {
+   "id": "O6k6hTtmZXY",
+   "title": "The Leak Repair: Paint the Tank Brown #Shorts",
+   "why": "v2 Short, replaced by v3 (corner line take B)"
   }
  ]
 }
