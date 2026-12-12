@@ -24,6 +24,7 @@ import { SurfPreviews } from "./surfside/three/Preview";
 import { MolPreviews } from "./molasses/three/Preview";
 import { Shot2OptionCompositions } from "./surfside/shots/Shot2Options";
 import { SurfShortCompositions } from "./surfside/Shorts";
+import { MolShortCompositions } from "./molasses/Shorts";
 import { SurfsideCompositions } from "./surfside/SurfsideVideo";
 import { MolassesCompositions } from "./molasses/MolassesVideo";
 
@@ -59,6 +60,7 @@ export const RemotionRoot: React.FC = () => {
       <MolPreviews />
       <Shot2OptionCompositions />
       <SurfShortCompositions />
+      <MolShortCompositions />
     </>
   );
 };
