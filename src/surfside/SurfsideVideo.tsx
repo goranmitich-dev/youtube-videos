@@ -1,5 +1,6 @@
 import { Audio } from "@remotion/media";
 import musicLoudness from "./music-loudness.json";
+import voLevel from "./vo-level.json";
 import React from "react";
 import { AbsoluteFill, Composition, interpolate, Sequence, staticFile } from "remotion";
 import { Finish, GridBackground } from "../grid/ui";
@@ -67,6 +68,19 @@ const MUSIC_GAIN: number[] = (() => {
     return Math.pow(10, db / 20);
   });
 })();
+/**
+ * Voiceover leveler: the narration's 12 s average loudness drifts by up to ~2 dB between takes
+ * (e.g. quieter around 9:30-10:10, then louder from 10:16). Pull each second toward the median.
+ */
+const VO_GAIN = (voLevel.gainDb as number[]).map((db) => Math.pow(10, Math.max(-3, Math.min(2, db)) / 20));
+const voGain = (voFrame: number) => {
+  const t = voFrame / FPS;
+  const i = Math.floor(t);
+  const a = VO_GAIN[Math.min(i, VO_GAIN.length - 1)] ?? 1;
+  const b = VO_GAIN[Math.min(i + 1, VO_GAIN.length - 1)] ?? 1;
+  return a + (b - a) * (t - i);
+};
+
 const musicGain = (trackFrame: number) => {
   const t = trackFrame / FPS;
   const i = Math.floor(t);
@@ -113,7 +127,7 @@ export const SurfsideVideo: React.FC<{ endFrame: number; noCaptions?: boolean }>
       .filter((s) => s.from < endFrame)
       .map((s, i) => (
         <Sequence key={i} name={`Voiceover ${i + 1}`} from={s.from} layout="none">
-          <Audio src={staticFile("surfside/voiceover.mp3")} trimBefore={s.trimBefore} trimAfter={s.trimAfter} />
+          <Audio src={staticFile("surfside/voiceover.mp3")} trimBefore={s.trimBefore} trimAfter={s.trimAfter} volume={(f) => voGain(s.trimBefore + f)} />
         </Sequence>
       ))}
     <SurfSfx endFrame={endFrame} />
