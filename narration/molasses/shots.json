@@ -1,0 +1,860 @@
+{
+ "title": "The Tank Nobody Engineered: Boston's Molasses Flood",
+ "notes": "cue = sentence number (S#) from the voiceover, optionally with a word. Low-poly toon 1919 Boston waterfront in winter daylight: the tank, elevated railway, firehouse, freight sheds, piers, tenements. The break and the wave only as 2D side diagrams and plan-view maps; no people in close-up, no victims, no rescue scenes. Humor only about the engineering and paperwork. Labels never claim more than the sources say. American English; feet with meters. Archival: 'North End molasses tank' (PD-US, Bostonian Society) as a framed print in the tank chapter, if the owner OKs it.",
+ "end_tail_seconds": 0,
+ "shots": [
+  {
+   "chapter": "Hook"
+  },
+  {
+   "cue": "S1",
+   "type": "3D",
+   "visual": "Fade up on a low-poly 1919 Boston waterfront in pale winter sun: harbor, piers, freight sheds, the elevated railway along Commercial Street, and the big round tank. Slow drift. Date tag types on.",
+   "text": "JANUARY 15, 1919"
+  },
+  {
+   "cue": "S2",
+   "type": "3D",
+   "visual": "Camera eases in over brick North End tenements toward the waterfront.",
+   "text": "BOSTON · NORTH END",
+   "beat": true
+  },
+  {
+   "cue": "S3",
+   "type": "2D",
+   "visual": "Thermometer card: the mercury rises to just over 40 °F; a small sun icon.",
+   "text": "41 °F · WARM FOR JANUARY"
+  },
+  {
+   "cue": "S4",
+   "type": "3D",
+   "visual": "Street level beside the elevated railway: carts, a parked truck, the firehouse; no figures in close-up.",
+   "text": "LUNCH HOUR"
+  },
+  {
+   "cue": "S5",
+   "type": "2D",
+   "visual": "Clock face sweeps to 12:30, then a clean side-view diagram of the tank: a crack line runs up from the base. Nothing bursts in 3D.",
+   "text": "12:30 P.M."
+  },
+  {
+   "cue": "S6",
+   "type": "2D",
+   "visual": "Plan-view map of the waterfront; a brown shape spreads out from the tank's circle.",
+   "text": "2.3 MILLION GALLONS"
+  },
+  {
+   "cue": "S7",
+   "type": "2D",
+   "visual": "The number alone, white on navy, held.",
+   "text": "21 KILLED"
+  },
+  {
+   "cue": "S8",
+   "type": "2D",
+   "visual": "Second line fades in under it.",
+   "text": "ABOUT 150 HURT",
+   "beat": true
+  },
+  {
+   "chapter": "What we're doing"
+  },
+  {
+   "cue": "S9",
+   "type": "2D kinetic",
+   "visual": "Old-style newspaper cartoon frame of a jar of molasses (no people), slightly comic.",
+   "text": "A FLOOD OF MOLASSES?"
+  },
+  {
+   "cue": "S12",
+   "type": "2D kinetic",
+   "visual": "The word ACCIDENT is crossed out in red ink; PROJECT is stamped beside it.",
+   "text": "NOT AN ACCIDENT · A PROJECT"
+  },
+  {
+   "cue": "S14",
+   "type": "2D",
+   "visual": "Parchment project sheet: three blank roles fill in one by one: BUILT BY, SIGNED OFF BY, TESTED BY, each with a blank line.",
+   "text": "WHO BUILT IT? WHO SIGNED? WHO TESTED?"
+  },
+  {
+   "cue": "S15",
+   "type": "2D",
+   "visual": "Post-mortem form with blank fields (PROJECT, CAUSE, LESSONS); a pen writes PROJECT: MOLASSES TANK.",
+   "text": "PROJECT POST-MORTEM"
+  },
+  {
+   "cue": "S16",
+   "type": "Title card",
+   "visual": "Parchment title card.",
+   "text": "THE TANK NOBODY ENGINEERED",
+   "pause_after": "S16",
+   "seconds": 2
+  },
+  {
+   "chapter": "Why Boston needed a tank"
+  },
+  {
+   "cue": "S17",
+   "type": "2D",
+   "visual": "Kitchen-shelf molasses jar slides aside for an industrial drum.",
+   "text": "1915"
+  },
+  {
+   "cue": "S19",
+   "type": "2D",
+   "visual": "Flow diagram: MOLASSES → FERMENT → ALCOHOL.",
+   "text": "MOLASSES → ALCOHOL"
+  },
+  {
+   "cue": "S21",
+   "type": "2D",
+   "visual": "Three icons pop in on the words: FUEL, CHEMICALS, MUNITIONS (a shell casing).",
+   "text": "FUEL · CHEMICALS · MUNITIONS",
+   "beat": true
+  },
+  {
+   "cue": "S24",
+   "type": "2D",
+   "visual": "Map: a dotted shipping line from the Caribbean up to Boston Harbor.",
+   "text": "PURITY DISTILLING CO."
+  },
+  {
+   "cue": "S25",
+   "type": "3D",
+   "visual": "The waterfront lot on Commercial Street from above; an outline of the tank's footprint draws on.",
+   "text": "COMMERCIAL STREET"
+  },
+  {
+   "cue": "S26",
+   "type": "2D",
+   "visual": "Map: ship → tank → pipeline across the river to Cambridge (dashed line).",
+   "text": "PIPELINE TO CAMBRIDGE"
+  },
+  {
+   "cue": "S27",
+   "type": "3D",
+   "visual": "The tank rises into place; dimension lines draw on: height and diameter.",
+   "text": "50 FT TALL · 90 FT ACROSS (15 m × 27 m)"
+  },
+  {
+   "cue": "S28",
+   "type": "2D",
+   "visual": "Tank cross-section fills brown to the top; a counter runs up.",
+   "text": "2.3 MILLION GALLONS (8.7 MILLION L)"
+  },
+  {
+   "cue": "S29",
+   "type": "2D",
+   "visual": "Data box.",
+   "text": "≈ 13,000 TONS"
+  },
+  {
+   "cue": "S30",
+   "type": "3D",
+   "visual": "Wide shot: the tank next to the elevated railway, the firehouse and tenements; small parchment labels pin to each.",
+   "text": "ELEVATED RAILWAY · FIREHOUSE · HOMES"
+  },
+  {
+   "chapter": "The treasurer builds a tank"
+  },
+  {
+   "cue": "S31",
+   "type": "2D",
+   "visual": "Org chart on parchment, one box highlighted.",
+   "text": "WHO WAS IN CHARGE?"
+  },
+  {
+   "cue": "S32",
+   "type": "2D",
+   "visual": "Name card: ARTHUR JELL.",
+   "text": "ARTHUR JELL"
+  },
+  {
+   "cue": "S33",
+   "type": "2D",
+   "visual": "Under the name, the title stamps on: TREASURER. A ledger and adding machine icon.",
+   "text": "TREASURER",
+   "beat": true
+  },
+  {
+   "cue": "S34",
+   "type": "2D",
+   "visual": "Checklist: ENGINEER ✗, ARCHITECT ✗.",
+   "text": "ENGINEER? ✗ · ARCHITECT? ✗"
+  },
+  {
+   "cue": "S36",
+   "type": "2D",
+   "visual": "Transcript card with typed testimony lines (summary, not a facsimile).",
+   "text": "NEVER ASKED ONE"
+  },
+  {
+   "cue": "S37",
+   "type": "2D",
+   "visual": "Ledger page: columns of money neatly added up (comic).",
+   "text": ""
+  },
+  {
+   "cue": "S39",
+   "type": "2D",
+   "visual": "A rivet icon drops onto the ledger; a red question mark.",
+   "text": "LESS SO THE RIVETS",
+   "beat": true
+  },
+  {
+   "cue": "S40",
+   "type": "2D",
+   "visual": "Calendar pages flip from mid-1915 to December; a DEADLINE stamp.",
+   "text": "BUILT IN A FEW MONTHS · DEC 1915"
+  },
+  {
+   "cue": "S43",
+   "type": "3D",
+   "visual": "Slow orbit around the finished tank: simple steel cylinder, rivet lines, a manhole at the base.",
+   "text": "A STEEL CAN"
+  },
+  {
+   "cue": "S46",
+   "type": "2D",
+   "visual": "Tank outline filled with a lake (waves, a little sailboat), comic.",
+   "text": "A STEEL CAN HOLDING A LAKE"
+  },
+  {
+   "cue": "S47",
+   "type": "2D",
+   "visual": "The org chart again: an empty box marked ENGINEER, with a phone off the hook.",
+   "text": "THE PEOPLE NOBODY CALLED"
+  },
+  {
+   "chapter": "Six inches of water"
+  },
+  {
+   "cue": "S48",
+   "type": "2D",
+   "visual": "Test procedure card: 1. FILL WITH WATER 2. CHECK FOR LEAKS 3. THEN FILL WITH PRODUCT.",
+   "text": "THE STANDARD TEST"
+  },
+  {
+   "cue": "S50",
+   "type": "2D",
+   "visual": "Cross-section fills with blue water to the brim.",
+   "text": "FILL TO THE TOP"
+  },
+  {
+   "cue": "S52",
+   "type": "2D",
+   "visual": "A drop appears at a seam: a small LEAK? tag; water is cheap, product is not.",
+   "text": "FIND LEAKS WITH WATER",
+   "beat": true
+  },
+  {
+   "cue": "S53",
+   "type": "2D",
+   "visual": "Same cross-section, but a thin blue line at the very bottom.",
+   "text": "TESTED WITH 6 INCHES (15 cm)"
+  },
+  {
+   "cue": "S55",
+   "type": "2D",
+   "visual": "Zoom out: the 6-inch strip against the full 50-ft height; ruler on the side.",
+   "text": "6 IN. vs. 50 FT"
+  },
+  {
+   "cue": "S56",
+   "type": "2D",
+   "visual": "Data box.",
+   "text": "≈ 1% OF THE HEIGHT",
+   "beat": true
+  },
+  {
+   "cue": "S57",
+   "type": "2D",
+   "visual": "Pressure triangle on the wall: grows with depth; the tested sliver at the bottom barely registers.",
+   "text": "PRESSURE GROWS WITH DEPTH"
+  },
+  {
+   "cue": "S59",
+   "type": "2D",
+   "visual": "Two beakers on a scale: molasses tips it against water.",
+   "text": "MOLASSES ≈ 40% HEAVIER THAN WATER"
+  },
+  {
+   "cue": "S61",
+   "type": "2D",
+   "visual": "A rubber stamp comes down on the test report: PASSED? Then a small note in pen: (it has a floor).",
+   "text": "IT HAD A FLOOR"
+  },
+  {
+   "chapter": "Leaks, groans, and brown paint"
+  },
+  {
+   "cue": "S63",
+   "type": "3D",
+   "visual": "The tank close up; brown streaks run down the seams.",
+   "text": "FIRST FILL: IT LEAKED"
+  },
+  {
+   "cue": "S66",
+   "type": "2D",
+   "visual": "Riveted seam diagram: two lapped plates, rivets; drops seep from between them.",
+   "text": "LEAKING SEAMS"
+  },
+  {
+   "cue": "S68",
+   "type": "2D",
+   "visual": "Simple illustration: buckets and pans lined up under the dripping tank (no faces).",
+   "text": "NEIGHBORS COLLECTED IT"
+  },
+  {
+   "cue": "S69",
+   "type": "2D",
+   "visual": "Sound-wave lines pulse off the tank outline as a ship icon pumps in.",
+   "text": "THE TANK GROANED"
+  },
+  {
+   "cue": "S71",
+   "type": "2D",
+   "visual": "Two name cards: ISAAC GONZALES → ARTHUR JELL, with a memo arrow.",
+   "text": "A WARNING"
+  },
+  {
+   "cue": "S74",
+   "type": "2D",
+   "visual": "Memo card: REPORTED: LEAKING, GROANING. RESPONSE: …",
+   "text": "THE RESPONSE"
+  },
+  {
+   "cue": "S75",
+   "type": "3D",
+   "visual": "The tank gets painted brown, band by band (paint roller sweep). The streaks disappear.",
+   "text": "PAINTED IT BROWN",
+   "beat": true
+  },
+  {
+   "cue": "S76",
+   "type": "2D",
+   "visual": "Before/after: streaky gray tank vs. uniform brown tank.",
+   "text": "A CERTAIN EFFICIENCY"
+  },
+  {
+   "cue": "S77",
+   "type": "2D",
+   "visual": "Checkboxes tick on the words: LEAK FIXED? ✗ · LEAK HIDDEN? ✓",
+   "text": "SAME COLOR AS THE LEAK",
+   "beat": true
+  },
+  {
+   "cue": "S78",
+   "type": "2D",
+   "visual": "Like-and-subscribe card (separate clip remind.mp3).",
+   "text": "LIKING THIS VIDEO?",
+   "pause_after": "S78",
+   "seconds": 0.5,
+   "hold_after": "S78",
+   "hold_seconds": 6.0
+  },
+  {
+   "chapter": "Steel, rivets, and a hole"
+  },
+  {
+   "cue": "S79",
+   "type": "2D",
+   "visual": "Engineering drawing sheet slides in (title block, grid).",
+   "text": "WHAT WAS WRONG?"
+  },
+  {
+   "cue": "S81",
+   "type": "2D",
+   "visual": "A wooden barrel with iron hoops morphs into the tank's plan view.",
+   "text": "HOOPS ON A BARREL"
+  },
+  {
+   "cue": "S82",
+   "type": "2D",
+   "visual": "Plan view: arrows push outward; the steel ring pulls around the circle (hoop tension).",
+   "text": "HOOP TENSION"
+  },
+  {
+   "cue": "S83",
+   "type": "2D",
+   "visual": "Elevation: tension arrows grow longer toward the bottom.",
+   "text": "STRONGEST AT THE BOTTOM"
+  },
+  {
+   "cue": "S85",
+   "type": "2D",
+   "visual": "The bottom ring highlighted; a 20-inch manhole appears in it.",
+   "text": "MANHOLE · 20 IN. (51 cm)"
+  },
+  {
+   "cue": "S87",
+   "type": "2D",
+   "visual": "Stress lines bunch up around the hole's edges (heat-map color).",
+   "text": "STRESS PILES UP AT HOLES"
+  },
+  {
+   "cue": "S88",
+   "type": "2D",
+   "visual": "Zoom on the rivet holes around the manhole, glowing red.",
+   "text": "RIVET HOLES AT THE MANHOLE"
+  },
+  {
+   "cue": "S90",
+   "type": "2D",
+   "visual": "Two bars: LOAD and STRENGTH; the gap between them is the margin.",
+   "text": "FACTOR OF SAFETY"
+  },
+  {
+   "cue": "S92",
+   "type": "2D",
+   "visual": "Strength bar stretches to 3–4× the load.",
+   "text": "USUAL PRACTICE: 3 TO 4"
+  },
+  {
+   "cue": "S94",
+   "type": "2D",
+   "visual": "Strength bar shrinks to 1.8×; the margin turns red.",
+   "text": "THIS TANK: ≈ 1.8"
+  },
+  {
+   "cue": "S95",
+   "type": "2D",
+   "visual": "Report card (summary): MAYVILLE, 2014.",
+   "text": "MODERN ANALYSIS · 2014"
+  },
+  {
+   "cue": "S96",
+   "type": "2D",
+   "visual": "Wall cross-section: the actual plate next to a ghost plate twice as thick.",
+   "text": "WALLS ≈ HALF AS THICK AS NEEDED"
+  },
+  {
+   "cue": "S97",
+   "type": "2D",
+   "visual": "Chemistry tag: Mn, low; steel icon with a crack symbol and a snowflake.",
+   "text": "LOW MANGANESE · BRITTLE IN COLD"
+  },
+  {
+   "cue": "S98",
+   "type": "2D",
+   "visual": "Checklist builds, one line per word.",
+   "text": "THIN WALLS · BRITTLE STEEL · HOLE IN THE WORST PLACE · NO REAL TEST"
+  },
+  {
+   "chapter": "The warm day"
+  },
+  {
+   "cue": "S102",
+   "type": "2D",
+   "visual": "Temperature chart: days in mid-January, the line low near 2 °F.",
+   "text": "BITTERLY COLD"
+  },
+  {
+   "cue": "S103",
+   "type": "2D",
+   "visual": "The line jumps up to 41 °F over a couple of days.",
+   "text": "2 °F → 41 °F IN DAYS",
+   "beat": true
+  },
+  {
+   "cue": "S104",
+   "type": "3D",
+   "visual": "A tanker ship at the pier, a pump line to the tank.",
+   "text": "A FRESH, WARM LOAD"
+  },
+  {
+   "cue": "S106",
+   "type": "2D",
+   "visual": "Tank cross-section: warm (orange) layer on top of cold (dark brown); nearly full.",
+   "text": "NEARLY FULL"
+  },
+  {
+   "cue": "S107",
+   "type": "2D",
+   "visual": "Small arrows: expansion; a few gas bubbles rise.",
+   "text": "EXPANSION · FERMENTATION?"
+  },
+  {
+   "cue": "S109",
+   "type": "2D",
+   "visual": "The factor-of-safety bar again, at 1.8; a small push tips it over the line.",
+   "text": "NO ROOM FOR A SMALL PUSH"
+  },
+  {
+   "chapter": "The wave"
+  },
+  {
+   "cue": "S111",
+   "type": "2D",
+   "visual": "Clock 12:30; side-view diagram: the base seam opens (line break), no 3D bursting.",
+   "text": "12:30 P.M."
+  },
+  {
+   "cue": "S112",
+   "type": "2D",
+   "visual": "Quotation card (summary of eyewitness accounts): LIKE A TRAIN ON THE ELEVATED.",
+   "text": "WHAT PEOPLE HEARD"
+  },
+  {
+   "cue": "S113",
+   "type": "2D",
+   "visual": "Second card: LIKE A MACHINE GUN.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S114",
+   "type": "2D",
+   "visual": "Rivet icons fly out of a seam diagram.",
+   "text": "RIVETS SHEARING",
+   "beat": true
+  },
+  {
+   "cue": "S115",
+   "type": "2D",
+   "visual": "Plan-view map of the waterfront: the brown shape spreads from the tank toward the streets.",
+   "text": "THE WAVE"
+  },
+  {
+   "cue": "S116",
+   "type": "2D",
+   "visual": "Side-view scale: wave height next to a 3-story building outline.",
+   "text": "UP TO ≈ 25 FT (7.6 m)"
+  },
+  {
+   "cue": "S117",
+   "type": "2D",
+   "visual": "Speed readout.",
+   "text": "≈ 35 MPH (56 km/h)",
+   "beat": true
+  },
+  {
+   "cue": "S118",
+   "type": "2D",
+   "visual": "Map: a piece of tank wall (gray shard) hits an elevated-railway support marker, which turns red.",
+   "text": "ELEVATED RAILWAY SUPPORT KNOCKED OUT"
+  },
+  {
+   "cue": "S119",
+   "type": "2D",
+   "visual": "Map: building footprints darken where hit, including the firehouse; the brown area covers several blocks.",
+   "text": "SEVERAL BLOCKS FLOODED"
+  },
+  {
+   "pause_after": "S119",
+   "seconds": 2,
+   "type": "2D",
+   "visual": "The map holds; music only.",
+   "text": ""
+  },
+  {
+   "chapter": "Why molasses"
+  },
+  {
+   "cue": "S120",
+   "type": "2D",
+   "visual": "Research paper card (summary): HARVARD, 2016.",
+   "text": "HARVARD · 2016"
+  },
+  {
+   "cue": "S121",
+   "type": "2D",
+   "visual": "Scale-model tabletop of the neighborhood, flooded with corn syrup (stylized).",
+   "text": "SCALE MODEL · CORN SYRUP"
+  },
+  {
+   "cue": "S123",
+   "type": "2D",
+   "visual": "Viscosity gauge: warm = runny.",
+   "text": "WARM = FAST"
+  },
+  {
+   "cue": "S124",
+   "type": "2D",
+   "visual": "Thermometers: molasses warmer than the winter air.",
+   "text": "WARMER THAN THE AIR"
+  },
+  {
+   "cue": "S126",
+   "type": "2D",
+   "visual": "Viscosity gauge needle swings to THICK as the color cools.",
+   "text": "COLD = VERY THICK"
+  },
+  {
+   "cue": "S127",
+   "type": "2D",
+   "visual": "Map: the brown area stops spreading and turns darker, matte.",
+   "text": "FROM WAVE TO TRAP"
+  },
+  {
+   "cue": "S128",
+   "type": "2D",
+   "visual": "The map dims; a small text line.",
+   "text": "RESCUE WAS SLOW AND HARD",
+   "beat": true
+  },
+  {
+   "cue": "S129",
+   "type": "3D",
+   "visual": "A training ship moored at the pier (no people shown).",
+   "text": "CADETS FROM A TRAINING SHIP"
+  },
+  {
+   "cue": "S130",
+   "type": "2D",
+   "visual": "Calendar: 4 days marked.",
+   "text": "4-DAY SEARCH",
+   "beat": true
+  },
+  {
+   "chapter": "The anarchist defense"
+  },
+  {
+   "cue": "S131",
+   "type": "2D",
+   "visual": "Court docket card: plaintiffs vs. UNITED STATES INDUSTRIAL ALCOHOL.",
+   "text": "THE LAWSUIT"
+  },
+  {
+   "cue": "S132",
+   "type": "2D",
+   "visual": "Many file folders slide together into one big binder.",
+   "text": "119 CLAIMS · ONE CASE"
+  },
+  {
+   "cue": "S133",
+   "type": "2D",
+   "visual": "Stamp.",
+   "text": "ONE OF THE FIRST CLASS ACTIONS IN MASSACHUSETTS",
+   "beat": true
+  },
+  {
+   "cue": "S134",
+   "type": "2D",
+   "visual": "The company's defense card: a cartoon bomb icon with a lit fuse.",
+   "text": "DEFENSE: ANARCHISTS DID IT"
+  },
+  {
+   "cue": "S136",
+   "type": "2D",
+   "visual": "Newspaper-style card: 1919 bombings (text only, no imagery of victims).",
+   "text": "1919: BOMBS WERE REAL"
+  },
+  {
+   "cue": "S138",
+   "type": "2D",
+   "visual": "Timeline 1916–1919: LEAKS, GROANING, BROWN PAINT checkmarks; the bomb icon looks out of place.",
+   "text": "ONE ENGINEERING PROBLEM"
+  },
+  {
+   "cue": "S139",
+   "type": "2D",
+   "visual": "The three checkmarks light up one by one: LEAKS (1916), GROANING, PAINT JOB.",
+   "text": "3 YEARS OF WARNINGS",
+   "beat": true
+  },
+  {
+   "cue": "S140",
+   "type": "2D",
+   "visual": "Name card: HUGH OGDEN, COURT-APPOINTED AUDITOR.",
+   "text": "HUGH OGDEN · AUDITOR"
+  },
+  {
+   "cue": "S142",
+   "type": "2D",
+   "visual": "Finding card: BOMB ✗.",
+   "text": "1925: NO EVIDENCE OF A BOMB"
+  },
+  {
+   "cue": "S143",
+   "type": "2D",
+   "visual": "Finding card lines: TANK TOO WEAK ✓ · WARNED ✓ · DIDN'T LOOK INTO IT ✓.",
+   "text": "TOO WEAK · WARNED"
+  },
+  {
+   "cue": "S144",
+   "type": "2D",
+   "visual": "Ledger line.",
+   "text": "$628,000 (≈ $12 MILLION TODAY)"
+  },
+  {
+   "cue": "S146",
+   "type": "2D",
+   "visual": "Ledger line.",
+   "text": "≈ $7,000 PER LIFE (≈ $135,000 TODAY)"
+  },
+  {
+   "chapter": "The no-engineer syndrome"
+  },
+  {
+   "cue": "S148",
+   "type": "2D",
+   "visual": "Diagnosis chart, like Surfside's, on parchment.",
+   "text": "DIAGNOSIS: NO-ENGINEER SYNDROME"
+  },
+  {
+   "cue": "S150",
+   "type": "2D",
+   "visual": "Symptom 1 appears.",
+   "text": "1. UNQUALIFIED DECISION-MAKER"
+  },
+  {
+   "cue": "S151:didn't",
+   "type": "2D",
+   "visual": "Small note under it: didn't know what he didn't know.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S152",
+   "type": "2D",
+   "visual": "Symptom 2.",
+   "text": "2. A TEST DESIGNED TO PASS"
+  },
+  {
+   "cue": "S154",
+   "type": "2D",
+   "visual": "The 6-inch strip against the 50-ft tank, small.",
+   "text": "6 IN. CAN'T FAIL A 50-FT TANK",
+   "beat": true
+  },
+  {
+   "cue": "S155",
+   "type": "2D",
+   "visual": "A ceremony ribbon-cutting icon over the test report.",
+   "text": "IT'S A CEREMONY",
+   "beat": true
+  },
+  {
+   "cue": "S157",
+   "type": "2D",
+   "visual": "Symptom 3 with the 1.8 bar.",
+   "text": "3. NO MARGIN FROM DAY ONE"
+  },
+  {
+   "cue": "S159",
+   "type": "2D",
+   "visual": "Four small icons line up and squeeze the thin margin: plate, crack, hole, sun.",
+   "text": "THIN PLATES · BRITTLE STEEL · HOLE · WARM DAY",
+   "beat": true
+  },
+  {
+   "cue": "S160",
+   "type": "2D",
+   "visual": "Symptom 4 with a paint can.",
+   "text": "4. WARNINGS TREATED AS COSMETIC"
+  },
+  {
+   "cue": "S162",
+   "type": "2D",
+   "visual": "Sound-wave lines and drips around the tank icon.",
+   "text": "FOR YEARS, OUT LOUD",
+   "beat": true
+  },
+  {
+   "cue": "S163",
+   "type": "2D",
+   "visual": "The paint can tips; a brown swipe covers the warnings.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S164",
+   "type": "2D",
+   "visual": "Symptom 5: an empty signature line.",
+   "text": "5. NOBODY SIGNED"
+  },
+  {
+   "cue": "S166",
+   "type": "2D",
+   "visual": "The signature line stays empty; a slow push-in.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "chapter": "What changed"
+  },
+  {
+   "cue": "S167",
+   "type": "2D",
+   "visual": "The empty signature line gets a signature and a seal.",
+   "text": "WHAT CHANGED"
+  },
+  {
+   "cue": "S168",
+   "type": "2D",
+   "visual": "City permit form appears.",
+   "text": "BOSTON: A NEW RULE"
+  },
+  {
+   "cue": "S168:calculations",
+   "type": "2D",
+   "visual": "Ticks on the words: CALCULATIONS ✓ · SIGNED ✓ · FILED WITH THE CITY ✓",
+   "text": "SIGNED CALCULATIONS BEFORE A PERMIT",
+   "beat": true
+  },
+  {
+   "cue": "S169",
+   "type": "2D",
+   "visual": "US map lights up gradually (no exact dates).",
+   "text": "RULES SPREAD"
+  },
+  {
+   "cue": "S170",
+   "type": "2D",
+   "visual": "A professional engineer's stamp presses onto a drawing.",
+   "text": "THE ENGINEER'S STAMP"
+  },
+  {
+   "cue": "S171",
+   "type": "2D",
+   "visual": "The stamped drawing in a file folder.",
+   "text": "IT'S PAPERWORK",
+   "beat": true
+  },
+  {
+   "cue": "S172",
+   "type": "3D",
+   "visual": "The 3D tank, a drawing with a fresh stamp pinned beside it.",
+   "text": "SOMEONE TRAINED LOOKS FIRST"
+  },
+  {
+   "cue": "S173",
+   "type": "3D",
+   "visual": "Recap: the tank in the sun, slow orbit; three small labels pin to it in turn.",
+   "text": "A STEEL CAN HOLDING A LAKE"
+  },
+  {
+   "cue": "S174",
+   "type": "2D",
+   "visual": "The 6-inch water strip.",
+   "text": "SIX INCHES OF WATER",
+   "beat": true
+  },
+  {
+   "cue": "S175",
+   "type": "2D",
+   "visual": "The brown paint can.",
+   "text": "A CAN OF BROWN PAINT",
+   "beat": true
+  },
+  {
+   "chapter": "End"
+  },
+  {
+   "cue": "S176",
+   "type": "2D",
+   "visual": "Like and subscribe card.",
+   "text": "LIKE · SUBSCRIBE"
+  },
+  {
+   "cue": "S178",
+   "type": "End card",
+   "visual": "Title over the 3D waterfront, then 20 s of plain end-screen space with the music fading.",
+   "text": "THE GREAT MOLASSES FLOOD · BOSTON, 1919",
+   "hold_after": "S180",
+   "hold_seconds": 22
+  }
+ ]
+}
