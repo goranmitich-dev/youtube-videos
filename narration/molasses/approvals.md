@@ -8,6 +8,7 @@
 - Sound effects approved: generate within the 2,000-credit music and SFX cap.
 
 - Upload (owner, 2026-12-12): "yes, send them to YouTube as private when ready": the main video and the five Shorts go to YouTube as private once they pass QA, without another ask. Still private only; the owner schedules releases.
+- Voiceover (owner, 2026-12-12): "I did not hear a problem with streaks versus streets": the 3:13 line ("Brown streaks ran down the outside") stays as recorded.
 
 ## Caps
 - **Voiceover:** cap 12,000 credits (≈ $2.40). Spent 5,201.
