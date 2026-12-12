@@ -5,7 +5,8 @@ import { BeachScene, camAt, orbit } from "../three/Beach";
 import { colors, fonts } from "../theme";
 import { Doc, TimelineBar } from "./cards";
 import { at, beatAt, Blueprint, PhotoPrint, ramp, shotLen, Statement, TopTag, Typewriter } from "./common";
-import { MarginBars, PlanView } from "./diagrams";
+import { MarginBars } from "./diagrams";
+import { Shot2Axon } from "./Shot2Options";
 import { Dark } from "./kit";
 
 /** Place and date, typed top-left. */
@@ -35,18 +36,8 @@ const Shot1: React.FC = () => {
   );
 };
 
-/** 2: the plan; the middle and east parts gray out slowly. Nothing falls. */
-const Shot2: React.FC = () => {
-  const f = useCurrentFrame();
-  return (
-    <Blueprint>
-      <PlanView middle={ramp(f, 60, 130)} east={ramp(f, 120, 190)} labels={ramp(f, 0, 20)} oy={50} />
-      <TopTag from={10} size={46} top={50}>
-        PARTIAL COLLAPSE · 1:22 A.M.
-      </TopTag>
-    </Blueprint>
-  );
-};
+/** 2: axonometric drawing; the middle and east parts turn to dashed outlines. Nothing falls. */
+const Shot2 = Shot2Axon;
 
 /** 3: the number. */
 const Shot3: React.FC = () => (
