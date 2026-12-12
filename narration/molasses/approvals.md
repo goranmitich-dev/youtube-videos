@@ -1,0 +1,25 @@
+# Owner approvals (Boston Molasses Flood)
+
+- Topic chosen 2026-12-11: "let's do a lighter one... the boston molasses flood". Lighter tone, not a lighter subject (21 died).
+- Script approved 2026-12-12: "the molasses script is approved, go ahead with the voiceover". The unverifiable Ogden quote was paraphrased before recording.
+- Voiceover recorded 2026-12-12; **owner reviewing the audio** (2026-12-13) before the storyboard.
+
+## Caps
+- **Voiceover:** cap 12,000 credits (≈ $2.40). Spent 4,662.
+- **Music and sound effects:** cap **2,000 credits** (≈ $0.40) per video (owner, 2026-12-13: "double the music and sound effect credit cap to 2,000 per video"). No droning beds; no crash or siren sounds.
+- **Total spend cap:** 15,000 ElevenLabs credits (≈ $3). Ask before going over.
+
+## Standing rules
+- YouTube: private only; the owner schedules releases in YouTube Studio. Nothing public without explicit approval.
+- Thumbnails: none (the owner makes them).
+- Sensitivity: no victims or rescue scenes on screen; the wave only as a 2D map; humor only about the engineering and the paperwork; labels never claim more than the sources say.
+- **Evening check-in (owner, 2026-12-13):** each evening, say clearly what is still waiting on the owner before work can go on.
+
+## Spend log
+| Item | Credits |
+|---|---|
+| Voiceover part1 | 1,821 |
+| Reminder clip | 50 |
+| Voiceover part2 | 1,523 |
+| Voiceover part3 | 1,268 |
+| **Total** | **4,662** (≈ $0.93) |
