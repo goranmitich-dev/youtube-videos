@@ -456,7 +456,7 @@ export const ClockFace: React.FC<{ x: number; y: number; r?: number; minutes: nu
 };
 
 /** Factor-of-safety bars: LOAD (fixed) and STRENGTH (factor × load). */
-export const FactorBars: React.FC<{ factor: number; p?: number; x?: number; y?: number; unit?: number; red?: number; label?: boolean; scale?: number }> = ({ factor, p = 1, x = 360, y = 560, unit = 300, red = 0, label = true, scale = 1 }) => {
+export const FactorBars: React.FC<{ factor: number; p?: number; x?: number; y?: number; unit?: number; red?: number; label?: boolean; scale?: number; text?: string }> = ({ factor, p = 1, x = 360, y = 560, unit = 300, red = 0, label = true, scale = 1, text }) => {
   const sw = unit * factor;
   const marginColor = interpolateColor(colors.margin, colors.redBright, red);
   return (
@@ -471,7 +471,7 @@ export const FactorBars: React.FC<{ factor: number; p?: number; x?: number; y?: 
         ) : null}
       </div>
       {label ? (
-        <div style={{ position: "absolute", left: 270 + sw + 30, top: 140, fontFamily: fonts.mono, fontWeight: 600, fontSize: 64, color: red > 0.5 ? "#ff8a7a" : colors.white, whiteSpace: "nowrap" }}>× {factor.toFixed(1)}</div>
+        <div style={{ position: "absolute", left: 270 + sw + 30, top: 140, fontFamily: fonts.mono, fontWeight: 600, fontSize: 64, color: red > 0.5 ? "#ff8a7a" : colors.white, whiteSpace: "nowrap" }}>{text ?? `× ${factor.toFixed(1)}`}</div>
       ) : null}
     </div>
   );
