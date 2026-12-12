@@ -22,7 +22,6 @@ And it made noise. Every time a ship pumped in a new load, people heard the tank
 The man in charge of the tank, Isaac Gonzales, took his worries to Arthur Jell. The tank was leaking and groaning. Something was wrong.
 The company did respond. They painted the tank brown.
 As a leak repair, it has a certain efficiency. You don't fix the leak. You just make it the same color as the leak.
-If you're liking this video, please hit like and subscribe. It's a free way to support this channel.
 So what was actually wrong? Let's look at it the way an engineer would.
 A round tank holds its liquid the way hoops hold a barrel. The liquid pushes outward on the walls, and the steel holds it in by pulling around the circle. That pull is strongest at the bottom, where the liquid is deepest.
 So the bottom ring of steel does the most work. And this tank had a hole in it. A manhole, about twenty inches across, near the base, for workers to get inside. Every hole in a stressed plate makes the stress pile up around its edges. Here, it piled up right at the rivet holes around that manhole.
