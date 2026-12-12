@@ -1,0 +1,14 @@
+# Voice
+
+- **Voice:** Davith, "Conversational, Engaging, Bold" (ElevenLabs library), voice_id `A1hM8FCa7IxovjG1sySr`. Same as the earlier videos.
+- **Model:** eleven_v4, one take per part.
+- **Flow:** `ZgH96QnCnTMMT7szWvGc` (ElevenLabs, "Molasses voiceover").
+- **Speech text:** `tts/part1.txt`–`part3.txt`, `tts/remind.txt`. Captions keep the script's wording (`narration-full.txt`). Changes for speech only: years spelled as said ("nineteen nineteen", "nineteen fifteen", "twenty fourteen", "twenty sixteen", "nineteen twenty-five").
+- **Script change before recording:** the Ogden "reasonably competent management" quote could not be verified, so section 12 paraphrases the finding instead of quoting it.
+- **Parts** (split at section boundaries):
+  - part1: sections 1–6, hook to the brown paint (664 words), 220.1 s — 1,821 credits
+  - remind: section 7, "If you're liking this video, please hit like and subscribe. It's a free way to support this channel." (18 words), 5.1 s — 50 credits; played in a hold after section 6
+  - part2: sections 8–11, steel, the warm day, the wave, why molasses (562 words), 184.1 s — 1,523 credits
+  - part3: sections 12–15, the lawsuit, the diagnosis, what changed, the end with the closing like-and-subscribe line (445 words), 154.3 s — 1,268 credits
+- **Cost:** 4,662 credits (about $0.84 at ElevenLabs' quoted price; about $0.93 at the playbook's $0.20 per 1,000).
+- **Voiceover:** part1–part3 joined with 0.65 s gaps: `public/molasses/voiceover.wav`, 559.7 s (9:20). The reminder clip is placed separately.

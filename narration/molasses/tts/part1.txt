@@ -1,0 +1,47 @@
+January fifteenth, nineteen nineteen. Boston's North End. A warm day for January, just over forty degrees. People are out on their lunch break along the waterfront.
+
+At about half past twelve, a steel tank fifty feet tall breaks open. More than two million gallons of molasses come out in a single wave.
+
+Twenty-one people are killed. About a hundred and fifty are hurt.
+
+It sounds like a joke. A flood of molasses. People still make jokes about it.
+
+But it wasn't a freak accident. It was a project. Somebody built that tank, somebody signed off on it, and somebody decided how much testing was enough.
+
+I'm an engineer, and to me this is a project post-mortem. So let's do one.
+
+In nineteen fifteen, molasses wasn't just for baking. It was an industrial raw material. You can ferment it into alcohol. And alcohol, in those years, went into a lot of things. Fuel. Chemicals. And munitions.
+
+A company called Purity Distilling shipped molasses into Boston Harbor from the Caribbean. They wanted a big storage tank right on the water, on Commercial Street. Ships would pump molasses into it, and a pipeline would carry it to their plant in Cambridge to be turned into alcohol.
+
+The tank they built was fifty feet tall and ninety feet across. Full, it held about two point three million gallons. That's about thirteen thousand tons of molasses. Heavier than the steel of a small warship, in a tank on a city street, next to an elevated railway, a firehouse, and people's homes.
+
+Here's the first thing that should make any engineer sit up. The man in charge of building the tank was Arthur Jell. He was the company's treasurer.
+
+He wasn't an engineer. He wasn't an architect. By his own later testimony, he never asked one.
+
+Now, I've worked with good finance people. A treasurer is exactly who you want counting the money. Less so the rivets.
+
+And the project had a schedule. The company wanted the tank working, and fast. It was built in a few months, and finished at the very end of nineteen fifteen.
+
+There's a reason we have engineers check things like this. A tank like this one is a simple-looking object. It's a steel can. But it's a steel can holding a lake. And the people who know how thick the steel has to be are the people nobody called.
+
+Before you put a liquid into a new tank, you test it. The standard way is simple. Fill it with water, all the way to the top. Water is cheap. If the tank leaks or bulges, you find out with water instead of with your product.
+
+This tank was tested with six inches of water.
+
+Six inches. In a tank fifty feet tall. That's about one percent of the height. And because the pressure on the walls grows with depth, the bottom of the tank was tested to well under one percent of the load it would carry.
+
+And remember what was going in. Molasses is about forty percent heavier than water. So even a full water test would have been a little easy on it. Six inches was barely a test at all. It mostly proved the tank had a floor.
+
+The first time they filled it with molasses, it leaked.
+
+Not a drip in one corner. It leaked from the seams, where the steel plates were riveted together. Brown streaks ran down the outside. Neighbors came with buckets and pans to collect the molasses that dripped off it.
+
+And it made noise. Every time a ship pumped in a new load, people heard the tank groan.
+
+The man in charge of the tank, Isaac Gonzales, took his worries to Arthur Jell. The tank was leaking and groaning. Something was wrong.
+
+The company did respond. They painted the tank brown.
+
+As a leak repair, it has a certain efficiency. You don't fix the leak. You just make it the same color as the leak.

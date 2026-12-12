@@ -143,11 +143,11 @@ The company's defense was that anarchists had blown up the tank. Its alcohol wen
 
 To be fair, in 1919 that wasn't a crazy thing to say. Anarchist bombs were real that year. But the theory had one engineering problem. It needed the anarchists to have also been in charge of the leaks, the groaning, and the paint job for the previous three years.
 
-The court appointed an auditor, Hugh Ogden, to hear the evidence. It took him years. In 1925, he found no evidence of a bomb. He found a tank with too little margin, and a company that had plenty of warning. In his words, there was enough evidence of trouble for "a reasonably competent management" to investigate.
+The court appointed an auditor, Hugh Ogden, to hear the evidence. It took him years. In 1925, he found no evidence of a bomb. He found a tank that was too weak for its load, and a company that had been warned and hadn't looked into it.
 
 The company paid about six hundred and twenty-eight thousand dollars. For each person who died, the family received about seven thousand.
 
-*[Fact check: 119 plaintiffs, first class actions in Massachusetts, the anarchist claim, Ogden, $628,000, ~$7,000 per victim: Wikipedia. Report date April 1925 and the quote: Mass Moments via search; verify the exact wording before recording.]*
+*[Fact check: 119 plaintiffs, first class actions in Massachusetts, the anarchist claim, Ogden, $628,000, ~$7,000 per victim: Wikipedia. Report date April 1925: Mass Moments via search. The often-cited "reasonably competent management" wording could not be verified, so the narration paraphrases the finding instead of quoting it.]*
 
 ## 13. The no-engineer syndrome (9:00 – 9:50)
 

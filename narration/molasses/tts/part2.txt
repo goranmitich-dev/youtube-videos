@@ -1,0 +1,35 @@
+So what was actually wrong? Let's look at it the way an engineer would.
+
+A round tank holds its liquid the way hoops hold a barrel. The liquid pushes outward on the walls, and the steel holds it in by pulling around the circle. That pull is strongest at the bottom, where the liquid is deepest.
+
+So the bottom ring of steel does the most work. And this tank had a hole in it. A manhole, about twenty inches across, near the base, for workers to get inside. Every hole in a stressed plate makes the stress pile up around its edges. Here, it piled up right at the rivet holes around that manhole.
+
+Now the steel itself. Engineers don't design right up to the limit. We build in a margin, called the factor of safety. For a tank like this, ordinary practice at the time called for three to four. The plate should be three or four times stronger than the load.
+
+At the trial, the figure for this tank came out at about one point eight.
+
+A modern analysis in twenty fourteen went further. It found the walls were about half as thick as they should have been, even by the standards of nineteen fifteen. And the steel was low in manganese, which made it brittle, especially in the cold.
+
+Thin walls. Brittle steel. A hole in the most stressed ring. And no test that could have shown any of it.
+
+In mid-January nineteen nineteen, Boston had been bitterly cold. Then, over a couple of days, it warmed up fast, to just over forty degrees.
+
+Shortly before, a ship had delivered a fresh load of molasses. It had been warmed so it would pump more easily. Now the tank was nearly full, with warmer molasses on top of colder molasses.
+
+Warm molasses expands. Some of it may have been fermenting, making gas. Nobody can say exactly which push was the last one. But with a margin that thin, it didn't need to be a big one.
+
+At about twelve thirty, the tank opened up from the bottom.
+
+People nearby said it sounded like a train going over the elevated tracks. Others heard a sound like a machine gun. That was the rivets, shooting out of the seams.
+
+The molasses came out as a wave. At its highest, it was perhaps twenty-five feet tall. It moved at about thirty-five miles an hour.
+
+A piece of the tank wall was thrown into a support of the elevated railway and knocked it out. The wave crushed buildings, including part of a firehouse, and flooded several blocks of the neighborhood.
+
+Here's the part that surprised the scientists who studied it in twenty sixteen.
+
+A team at Harvard rebuilt the neighborhood as a scale model and flooded it with cold corn syrup. They found the old reports of the speed were believable. Warm molasses flows fast.
+
+But the molasses that came out of that tank was warmer than the winter air. As it spread, it cooled. And cold molasses gets very thick, very quickly. The wave that had been fast enough to knock down buildings became a heavy, sticky mass that held on to anyone caught in it.
+
+That's what made rescue so hard. Cadets from a training ship docked nearby were among the first to wade in. The search went on for four days.
