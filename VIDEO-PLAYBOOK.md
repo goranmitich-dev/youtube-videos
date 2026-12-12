@@ -244,7 +244,7 @@ The full guide is `narration/vasa/style-guide.md`. In short:
 6. Build chapter by chapter: stills → fixes → chapter render → flicker check → send → **approval** → commit and push.
 7. Propose sound effects per chapter → **approval** → generate, level, cue.
 8. Find archival photos (§9), check licenses, add them with credits.
-9. Full render → `finish-audio.sh` → verify → send.
+9. Full render → `finish-audio.sh` → verify → send. Verify includes `scripts/zfight-check.py` on every 3D shot (with `--heat`) and a short-term loudness scan for steps over 1.5 dB at chapter changes (§18).
 10. Description (§11) → title options → thumbnail concepts → generate and lay out thumbnails → check them at phone size.
 
 ## 14. Lessons from video 3 (power grid, "what if" scenario, 14:23)
@@ -322,7 +322,7 @@ The full guide is `narration/vasa/style-guide.md`. In short:
 
 ### Owner review of video 7 (round 1) and what fixed it
 
-- **Z-fighting is invisible to the flicker check.** The owner saw shimmer on the pool deck in six 3D shots; `flicker-check.py` (whole-frame jumps) never flagged it. Cause: garage column and wall tops sat exactly at the deck surface (y = 0). Rule: in 3D scenes, never let two faces share a plane; end hidden parts at least 0.3 units below the surface they sit under. To check, measure "flip" pixels (a pixel that goes A→B→A over three frames) on 90-frame clips of every 3D shot, and map where they are. Remaining hits on swaying palms and window grids under a moving camera are normal motion.
+- **Z-fighting is invisible to the flicker check.** The owner saw shimmer on the pool deck in six 3D shots; `flicker-check.py` (whole-frame jumps) never flagged it. Cause: garage column and wall tops sat exactly at the deck surface (y = 0). Rule: in 3D scenes, never let two faces share a plane; end hidden parts at least 0.3 units below the surface they sit under. To check, run `python3 scripts/zfight-check.py out/<video>.mp4 <shot start frames> --heat <dir>` (flip pixels: A→B→A over three frames, on 90-frame clips) and look at where the red is. Remaining hits on swaying palms and window grids under a moving camera are normal motion.
 - **Don't leave an empty hole.** A see-through cutaway of an empty garage read as a blank pit. Put something in it (parked cars) and make the thing the narration names (columns) appear on its word.
 - **Icons must read at a glance.** A rotating three-arc "storm" symbol looked like a fan. Use a labeled card (cloud, rain, wind lines, plus the storm's name and date).
 - **Music swells:** "Echoes of Time v2" varies by up to 10 dB inside the track. `SurfsideVideo.tsx` now levels music from a per-second ebur128 profile (`music-loudness.json`; pull down to about -17 LUFS, at most -8 dB, never boost).
