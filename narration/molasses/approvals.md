@@ -9,6 +9,7 @@
 
 ## Caps
 - **Voiceover:** cap 12,000 credits (≈ $2.40). Spent 5,201.
+- **Music and SFX spent:** ≈ 50 credits (music reused: Echoes of Time v2, Kevin MacLeod).
 - **Music and sound effects:** cap **2,000 credits** (≈ $0.40) per video (owner, 2026-12-13: "double the music and sound effect credit cap to 2,000 per video"). No droning beds; no crash or siren sounds.
 - **Total spend cap:** 15,000 ElevenLabs credits (≈ $3). Ask before going over.
 
@@ -28,4 +29,5 @@
 | Leak passage re-take (owner's notes: question on "corner", funnier "painted it brown") | 364 |
 | Corner line, takes A and B (owner: "too much"; not used) | 60 |
 | Payout paragraph with modern-dollar lines (owner approved) | 115 |
-| **Total** | **5,201** (≈ $1.04) |
+| Sound effects: pump, groan, paint roller, el train, gavel, pen (6 × ≈ 8 credits; the rest reused from earlier videos) | ≈ 50 |
+| **Total** | **≈ 5,251** (≈ $1.05) |
