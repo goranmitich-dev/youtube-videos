@@ -362,6 +362,14 @@ export const HarborMap: React.FC<MapProps> = ({ spread = 0, dark = 0, hit = 0, s
             <path d={spreadPath(spread)} fill={molColor} opacity={0.9} stroke={interpolateColor("#4a230c", "#24110a", dark)} strokeWidth={4} />
           </g>
         ) : null}
+        {/* buildings hit: darkened on top of the spread */}
+        {hit > 0
+          ? [...BLOCKS.map(([x, z, w, d]) => ({ x: x + w / 2, z: z + d / 2, w, d })), ...WATERFRONT].map((b, i) =>
+              inSpread(b.x, b.z) ? (
+                <rect key={`h${i}`} x={mapXY(b.x - b.w / 2, 0)[0]} y={mapXY(0, b.z - b.d / 2)[1]} width={b.w * K} height={b.d * K} fill="#2a1408" opacity={0.75 * hit} stroke={OUT} strokeWidth={2} />
+              ) : null,
+            )
+          : null}
         {/* route: ship → tank → pipeline */}
         {route > 0 ? (
           <path
