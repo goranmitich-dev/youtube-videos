@@ -484,11 +484,11 @@ const Row: React.FC<{ label: string; w: number; color: string }> = ({ label, w, 
 );
 
 /** Name card on parchment, with an optional title line stamped on. */
-export const NameCard: React.FC<{ name: string; role?: string; roleP?: number; x?: number; y?: number; p?: number; w?: number; size?: number }> = ({ name, role, roleP = 1, x = 960, y = 470, p = 1, w = 980, size = 96 }) => (
+export const NameCard: React.FC<{ name: string; role?: string; roleP?: number; x?: number; y?: number; p?: number; w?: number; size?: number; roleSize?: number }> = ({ name, role, roleP = 1, x = 960, y = 470, p = 1, w = 980, size = 96, roleSize = 44 }) => (
   <div style={{ position: "absolute", left: x, top: y, width: w, translate: "-50% -50%", opacity: p, scale: String(0.95 + 0.05 * p), background: colors.parchment, border: "2px solid #b8ab84", boxShadow: "16px 18px 0 rgba(0,0,0,0.45)", padding: "40px 60px", textAlign: "center" }}>
     <div style={{ fontFamily: fonts.serif, fontWeight: 700, fontSize: size, color: colors.ink, letterSpacing: 3 }}>{name}</div>
     {role ? (
-      <div style={{ display: "inline-block", marginTop: 18, border: `5px solid ${colors.redBright}`, color: colors.redBright, fontFamily: fonts.mono, fontWeight: 600, fontSize: 44, letterSpacing: 8, padding: "6px 24px", rotate: "-4deg", opacity: roleP, scale: String(1.5 - 0.5 * roleP) }}>{role}</div>
+      <div style={{ display: "inline-block", marginTop: 18, border: `5px solid ${colors.redBright}`, color: colors.redBright, fontFamily: fonts.mono, fontWeight: 600, fontSize: roleSize, letterSpacing: 8, padding: "6px 24px", rotate: "-4deg", whiteSpace: "nowrap", opacity: roleP, scale: String(1.5 - 0.5 * roleP) }}>{role}</div>
     ) : null}
   </div>
 );
