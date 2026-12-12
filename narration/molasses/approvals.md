@@ -7,6 +7,8 @@
 - Photos: "North End molasses tank" (PD-US) approved. The aftermath photo ("Panorama of the Molasses Disaster site", Globe Newspaper Co., Jan 15, 1919, Boston Public Library, PD-US-expired) was approved later by the owner ("include that too"): used as a print right after the wave (end of S119 and the music-only pause).
 - Sound effects approved: generate within the 2,000-credit music and SFX cap.
 
+- Upload (owner, 2026-12-12): "yes, send them to YouTube as private when ready": the main video and the five Shorts go to YouTube as private once they pass QA, without another ask. Still private only; the owner schedules releases.
+
 ## Caps
 - **Voiceover:** cap 12,000 credits (≈ $2.40). Spent 5,201.
 - **Music and SFX spent:** ≈ 50 credits (music reused: Echoes of Time v2, Kevin MacLeod).
