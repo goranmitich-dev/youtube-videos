@@ -22,6 +22,11 @@ const PARTS = [
 const LEVELS = 13; // 12 stories + penthouse
 
 const lab: React.CSSProperties = { fontFamily: fonts.mono, fontWeight: 700, letterSpacing: 3 };
+/** Deterministic pseudo-random 0..1 (scattered lit windows, no visible pattern). */
+const hash = (a: number, b: number, c: number) => {
+  const v = Math.sin(a * 127.1 + b * 311.7 + c * 74.7) * 43758.5453;
+  return v - Math.floor(v);
+};
 const pts = (p: P2[]) => p.map((q) => `${q[0].toFixed(1)},${q[1].toFixed(1)}`).join(" ");
 
 /** Collapse state over the shot: middle goes first, then east. */
@@ -120,7 +125,7 @@ const TowerPart: React.FC<{ x0: number; x1: number; y0: number; y1: number; lost
     const zb = k * lvl + lvl * 0.8;
     const step = 2;
     for (let x = x0 + 0.5; x < x1 - 0.4; x += step) {
-      const lit = (Math.floor(x * 7 + k * 13 + seed * 5) % 9) === 0;
+      const lit = hash(Math.round(x * 10), k, seed) < 0.09;
       const xb = Math.min(x1 - 0.4, x + step - 0.6);
       bands.push(<polygon key={`s${k}-${x}`} points={pts([iso(x, y1, za), iso(xb, y1, za), iso(xb, y1, zb), iso(x, y1, zb)])} fill={lit ? colors.window : "#2c3756"} opacity={solid} />);
     }
@@ -165,16 +170,6 @@ export const Shot2Axon: React.FC = () => {
         <polygon points={pts([iso(D.x1, D.y0, 0), iso(D.x1, D.y1, 0), iso(D.x1, D.y1, -2.4), iso(D.x1, D.y0, -2.4)])} fill="#0b1529" stroke={colors.white} strokeOpacity={0.45} strokeDasharray="8 6" strokeWidth={2} />
         <polygon points={ground(D.x0, D.x1, D.y0, D.y1)} fill="#8f8a80" stroke={colors.white} strokeOpacity={0.7} strokeWidth={2} />
         <polygon points={ground(16, 33, 17, 24)} fill={colors.pool} stroke={colors.white} strokeWidth={2} />
-        {[
-          [4, 26],
-          [12, 26],
-          [40, 26],
-          [50, 18],
-        ].map(([x, y], i) => (
-          <g key={i}>
-            <polygon points={ground(x, x + 4, y, y + 2)} fill="#4f8a4a" />
-          </g>
-        ))}
         {/* the tower: west, middle, east (drawn back to front) */}
         {PARTS.map((p, i) => (
           <TowerPart key={p.key} x0={p.x0} x1={p.x1} y0={T.y0} y1={T.y1} lost={lost[p.key]} draw={draw} seed={i} />
@@ -204,7 +199,7 @@ export const Shot2Axon: React.FC = () => {
         {PARTS.map((p) => {
           const c = iso((p.x0 + p.x1) / 2, 6, H * draw);
           return (
-            <text key={p.key} x={c[0]} y={c[1] + 8} textAnchor="middle" fill={p.key === "west" ? "#0b1329" : colors.white} fillOpacity={p.key === "west" ? 0.85 : 0.9} fontSize={24} style={lab} opacity={names}>
+            <text key={p.key} x={c[0]} y={c[1] + 8} textAnchor="middle" fill={lost[p.key] < 0.5 ? "#0b1329" : colors.white} fillOpacity={0.85} fontSize={24} style={lab} opacity={names}>
               {p.key.toUpperCase()}
             </text>
           );
