@@ -42,9 +42,9 @@ How much margin did that leave? At the trial, an engineering expert worked it ou
 
 A factor of safety is the part of a design you hope you never use. It covers bad steel, bad rivets, bad luck and bad days. This tank had used up most of it on a good day.
 
-And the steel was bad. It contained very little manganese, which made it brittle, especially in the cold. The plates were thinner than they should have been. A modern analysis found the walls were about half as thick as they needed to be, even by the standards of 1919. There were holes cut into the lowest ring for a manhole cover, and the steel around holes carries extra stress.
+And the steel was bad. It contained very little manganese, which made it brittle, especially in the cold. The plates were thinner than they should have been. A modern analysis found the walls were about half as thick as they needed to be, even by the standards of 1919. There was a manhole cut into the lowest ring, and the steel around a hole carries extra stress.
 
-Then there's fatigue. Every time you fill and empty a tank, the steel stretches and relaxes. Small cracks grow a little each time. This tank was filled to the top only eight times. On the eighth, it would not need to stretch very far.
+Then there's fatigue. Every time you fill and empty a tank, the steel stretches and relaxes. Small cracks grow a little each time. This tank had been filled to the top only eight times. But every one of those fills left its mark.
 
 
 
@@ -94,7 +94,7 @@ So here's my diagnosis. Five symptoms.
 
 One. The wrong person signing off. A treasurer in charge of a structure. It's not that finance people are the problem. It's that nobody with the right training was asked to say no.
 
-Two. Skipping the cheap test. A full water test would have cost a few days. It would have shown the leaks before anyone lived next to them.
+Two. Skipping the cheap test. A full water test would have cost a few days. It would have shown the leaks while there was only water behind them.
 
 Three. A deadline set by a ship. When the schedule is fixed by something outside the project, safety becomes the only thing left that can bend.
 

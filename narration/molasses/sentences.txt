@@ -1,0 +1,172 @@
+S1 0.1 January fifteenth, 1919.
+S2 3.0 Boston's North End.
+S3 4.8 A mild winter day, just after lunch.
+S4 7.5 A steel tank, five stories tall, splits open.
+S5 11.7 Two point three million gallons of molasses pour out as a wave up to twenty-five feet high.
+S6 17.1 It kills twenty-one people.
+S7 19.1 And the man in charge of building that tank wasn't an engineer.
+S8 22.3 He was the company's treasurer.
+S9 24.4 It sounds like a joke.
+S10 25.9 It was one of the deadliest engineering failures in Boston's history.
+S11 30.0 I'm an engineer, and to me it's a project post-mortem.
+S12 33.5 So let's do one.
+S13 35.0 Molasses is what's left over when you make sugar.
+S14 37.7 It's thick, it's cheap, and it ferments.
+S15 40.9 Ferment it, distill it, and you get alcohol.
+S16 43.9 Not only for drinking.
+S17 45.3 Industrial alcohol went into chemicals, fuel and, during the First World War, explosives.
+S18 51.5 The United States Industrial Alcohol Company ran a distillery across the river in Cambridge.
+S19 56.6 Its local arm, Purity Distilling, needed somewhere to store the molasses that arrived by ship from the Caribbean.
+S20 62.6 So in 1915, they built a tank right on the Boston waterfront, on Commercial Street.
+S21 68.1 It was a crowded neighborhood.
+S22 69.6 Mostly Italian immigrant families, tenements, a firehouse, a freight yard, and the elevated railway running along the street.
+S23 76.8 Kids played next to the tank.
+S24 78.9 The tank was fifty feet tall and ninety feet across.
+S25 82.1 It held about two point three million gallons.
+S26 85.0 Fill it up, and you're holding roughly thirteen thousand tons of molasses.
+S27 89.3 That's a serious structure.
+S28 91.4 So you'd expect a serious engineer in charge.
+S29 94.1 The man in charge was Arthur Jell.
+S30 96.4 He was the company's treasurer.
+S31 98.2 He had no engineering training, and later, in court, he admitted he couldn't read the plans.
+S32 103.9 He didn't hire an engineer to check the design.
+S33 106.5 He did have a deadline.
+S34 108.1 A ship full of molasses was on its way, and the tank had to be ready to receive it.
+S35 112.7 Before you fill a new tank, you test it.
+S36 115.2 You fill it with water, all the way, and watch for leaks.
+S37 118.4 Water is cheap.
+S38 119.6 Molasses isn't.
+S39 121.2 Jell's tank got a few inches of water.
+S40 123.5 Then it got molasses.
+S41 125.3 From a project manager's point of view, I understand the logic.
+S42 128.7 The schedule was met.
+S43 129.8 The budget was met.
+S44 131.0 Every box on his list was ticked.
+S45 133.3 It's just that none of the boxes said "will it hold?"
+S46 137.1 A tall tank full of liquid wants to burst sideways.
+S47 140.8 The deeper you go, the harder the liquid pushes, and molasses is about forty percent heavier than water.
+S48 147.1 At the bottom of a full tank, it pushed on every square inch of steel with about thirty pounds.
+S49 152.9 Thirty pounds doesn't sound like much.
+S50 155.1 But that tank was ninety feet across.
+S51 158.1 Take one horizontal band of wall, one foot tall, at the very bottom.
+S52 162.3 The force trying to pull it apart is close to two hundred tons.
+S53 166.5 That's called hoop stress.
+S54 168.2 It's why the walls of a tank get thicker toward the bottom.
+S55 171.2 This one went from about two-thirds of an inch at the base to about a third of an inch at the top.
+S56 176.3 How much margin did that leave?
+S57 178.3 At the trial, an engineering expert worked it out.
+S58 181.1 The factor of safety was about one point eight.
+S59 184.0 Normal practice at the time called for three to four.
+S60 187.2 A factor of safety is the part of a design you hope you never use.
+S61 191.3 It covers bad steel, bad rivets, bad luck and bad days.
+S62 195.8 This tank had used up most of it on a good day.
+S63 198.9 And the steel was bad.
+S64 200.5 It contained very little manganese, which made it brittle, especially in the cold.
+S65 204.8 The plates were thinner than they should have been.
+S66 207.0 A modern analysis found the walls were about half as thick as they needed to be, even by the standards of 1919.
+S67 213.3 There was a manhole cut into the lowest ring, and the steel around a hole carries extra stress.
+S68 218.6 Then there's fatigue.
+S69 220.3 Every time you fill and empty a tank, the steel stretches and relaxes.
+S70 224.8 Small cracks grow a little each time.
+S71 227.3 This tank had been filled to the top only eight times.
+S72 230.3 But every one of those fills left its mark.
+S73 233.5 The tank leaked from the day it was first filled.
+S74 236.3 Molasses ran down the seams in brown streaks.
+S75 239.5 Neighbors brought cans and buckets and collected it to take home.
+S76 243.0 The tank also made noise.
+S77 245.0 When it was filled, people heard groaning and creaking from the steel.
+S78 249.0 The company's response?
+S79 250.5 They painted the tank brown.
+S80 252.3 Same color as the leaks.
+S81 253.9 As fixes go, that one was cheap, fast and right on schedule.
+S82 258.1 It's also the moment the problem stopped being an accident waiting to happen and became a choice.
+S83 263.6 A worker who looked after the tank kept reporting the leaks and the noises.
+S84 267.5 He was told, in effect, that the tank was fine.
+S85 270.4 It had been fine yesterday.
+S86 272.2 In mid-January, Boston had been bitterly cold, with temperatures down near two degrees Fahrenheit.
+S87 278.0 Then the weather turned.
+S88 279.8 On the fifteenth, it climbed above forty.
+S89 282.8 Just days before, a ship had delivered a fresh load of molasses.
+S90 286.9 It was warmed so it would pump easily, and it went in on top of the cold molasses already in the tank.
+S91 292.5 The tank was nearly full.
+S92 294.6 At around twelve thirty, people nearby heard a deep rumble, and a sound like a machine gun.
+S93 300.1 Those were rivets, shearing off one after another.
+S94 303.6 The tank split from the bottom.
+S95 305.6 Its walls tore apart and the steel panels were flung outward.
+S96 309.6 One hit the elevated railway and buckled its supports.
+S97 312.7 The molasses came out as a wave, up to twenty-five feet high, moving at around thirty-five miles an hour.
+S98 319.0 It crossed Commercial Street in seconds.
+S99 321.5 It knocked buildings off their foundations.
+S100 323.7 It crushed part of the firehouse.
+S101 325.8 Across several blocks, it was two to three feet deep.
+S102 329.9 Twenty-one people died.
+S103 331.2 Two of them were ten years old.
+S104 333.3 About a hundred and fifty were injured.
+S105 335.9 And then came a second problem.
+S106 338.2 Molasses gets much thicker as it cools.
+S107 340.9 It came out warm, spread thin, and in the winter air it quickly thickened.
+S108 345.7 People who survived the wave were trapped in it.
+S109 348.7 Rescuers waded in up to their waists, and could barely move.
+S110 352.6 In 2016, a team at Harvard tested this with corn syrup and a scale model of the street.
+S111 358.0 Their conclusion: the cold made everything worse.
+S112 361.5 The wave was fast, and what it left behind was a trap.
+S113 365.5 The search for victims went on for four days.
+S114 368.2 The cleanup took weeks.
+S115 370.3 Crews washed the streets with salt water from a fireboat and covered them with sand.
+S116 374.7 The harbor stayed brown until summer.
+S117 377.4 The company had an answer ready: anarchists.
+S118 380.4 Someone must have blown up the tank.
+S119 382.5 Anarchists had set off bombs in other American cities, and the alcohol from the plant was used for munitions, so it wasn't a crazy story.
+S120 390.1 It just wasn't true.
+S121 392.4 A hundred and nineteen people sued.
+S122 394.7 It became one of the first class-action lawsuits in Massachusetts.
+S123 398.5 The court appointed an auditor, Hugh Ogden, to hear the evidence.
+S124 402.2 It took three years.
+S125 404.2 Thousands of pages of testimony, and engineers on both sides arguing about rivets and steel.
+S126 410.1 The company's experts said the tank was strong enough, so something else must have broken it.
+S127 414.7 The other side's experts said it wasn't, and nothing else had to.
+S128 418.8 Ogden sided with the tank's critics.
+S129 421.1 No bomb.
+S130 421.9 The tank was simply too weak for what it held.
+S131 425.0 The company paid six hundred and twenty-eight thousand dollars in damages.
+S132 429.1 Families of those who died received about seven thousand dollars each.
+S133 433.3 So here's my diagnosis.
+S134 435.3 Five symptoms.
+S135 436.7 One.
+S136 437.2 The wrong person signing off.
+S137 439.3 A treasurer in charge of a structure.
+S138 441.7 It's not that finance people are the problem.
+S139 443.9 It's that nobody with the right training was asked to say no.
+S140 447.7 Two.
+S141 448.4 Skipping the cheap test.
+S142 450.1 A full water test would have cost a few days.
+S143 452.8 It would have shown the leaks while there was only water behind them.
+S144 456.2 Three.
+S145 456.9 A deadline set by a ship.
+S146 458.9 When the schedule is fixed by something outside the project, safety becomes the only thing left that can bend.
+S147 465.2 Four.
+S148 466.0 Treating symptoms as cosmetics.
+S149 468.1 Leaks are data.
+S150 469.6 Groaning steel is data.
+S151 471.6 Painting over data doesn't make it go away.
+S152 474.2 It just makes it harder to see.
+S153 476.4 Five.
+S154 477.3 No margin.
+S155 478.4 A factor of safety of one point eight, on brittle steel, near a crowded street.
+S156 483.5 The tank didn't fail on a bad day.
+S157 485.7 It failed on a slightly warm one.
+S158 488.4 Back to that coat of paint.
+S159 489.8 Brown, so the leaks wouldn't show.
+S160 492.1 Probably the cheapest decision in this whole story.
+S161 495.1 And the most expensive.
+S162 497.2 The disaster changed the rules.
+S163 499.5 Boston and then other places began requiring that plans for structures like this be checked and signed by a qualified engineer, with the calculations filed with the city.
+S164 509.5 Today, that's so normal that it's hard to imagine building without it.
+S165 513.6 The tank was never rebuilt.
+S166 515.6 The site is now a park, with ball fields, a playground and a small plaque.
+S167 520.2 And some people in the North End still say that on a hot summer day, you can smell molasses.
+S168 526.0 The Great Molasses Flood.
+S169 527.8 Boston, January 15, 1919.
+S170 531.5 If this was worth your time, please like the video and subscribe.
+S171 534.7 It really does help the channel.
+S172 536.4 Thanks for watching.

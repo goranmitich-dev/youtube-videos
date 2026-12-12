@@ -1,0 +1,14 @@
+A tall tank full of liquid wants to burst sideways. The deeper you go, the harder the liquid pushes, and molasses is about forty percent heavier than water. At the bottom of a full tank, it pushed on every square inch of steel with about thirty pounds.
+
+Thirty pounds doesn't sound like much. But that tank was ninety feet across. Take one horizontal band of wall, one foot tall, at the very bottom. The force trying to pull it apart is close to two hundred tons.
+
+That's called hoop stress. It's why the walls of a tank get thicker toward the bottom. This one went from about two-thirds of an inch at the base to about a third of an inch at the top.
+
+How much margin did that leave? At the trial, an engineering expert worked it out. The factor of safety was about one point eight. Normal practice at the time called for three to four.
+
+A factor of safety is the part of a design you hope you never use. It covers bad steel, bad rivets, bad luck and bad days. This tank had used up most of it on a good day.
+
+And the steel was bad. It contained very little manganese, which made it brittle, especially in the cold. The plates were thinner than they should have been. A modern analysis found the walls were about half as thick as they needed to be, even by the standards of nineteen nineteen. There was a manhole cut into the lowest ring, and the steel around a hole carries extra stress.
+
+Then there's fatigue. Every time you fill and empty a tank, the steel stretches and relaxes. Small cracks grow a little each time. This tank had been filled to the top only eight times. But every one of those fills left its mark.
+

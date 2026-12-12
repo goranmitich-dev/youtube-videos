@@ -1,8 +1,8 @@
 # Owner approvals (Great Molasses Flood)
 
-- Script: draft 1 (2026-12-11), 1,553 words of narration (about 9:20 spoken, about 10:00 with pauses, reminder and end screen). **Waiting for approval.**
+- Script approved 2026-12-11 (owner: "Approved, go ahead"), with the proposed standing approvals below.
 
-## Proposed standing approvals (same as Surfside; to confirm with the script)
+## Standing approvals (approved 2026-12-11)
 - **Voiceover:** record without asking once the script is approved. Davith, eleven_v4, one take per part. Estimate ~4,400 credits (≈ $0.90); cap 8,000 credits (≈ $1.60).
 - **Storyboard:** don't wait for approval; send it for an optional look and keep going.
 - **Chapters:** build back to back; self-QA every chapter (stills of every shot, flicker and z-fight checks, freeze and silence checks, caption check), commit, push, send for an optional look. Fix owner notes in one batch.
@@ -21,6 +21,8 @@
 ## Spend log
 | Item | Credits |
 | --- | --- |
+| Voiceover: 4 parts (Davith, eleven_v4): 1,112 + 809 + 842 + 1,611 | 4,374 |
+| Like-and-subscribe clip reused from Surfside/Hyatt | 0 |
 
 ## Publishing rule
 Uploads go up private; public, unlisted or scheduled only on the owner's explicit approval per item.

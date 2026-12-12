@@ -1,0 +1,974 @@
+{
+ "title": "The Great Molasses Flood",
+ "notes": "cue = sentence number (S#) from the voiceover, optionally with a word. Low-poly toon North End waterfront, 1919: the tank, Commercial Street, the El, tenements, firehouse, yard, harbor. No people in any flood shot; people only as faceless silhouettes before. Archival photos show wreckage, rescuers and onlookers only. Labels in the top two-thirds; captions bottom-center. American English; inches with mm.",
+ "end_tail_seconds": 0,
+ "shots": [
+  {
+   "chapter": "Hook"
+  },
+  {
+   "cue": "S1",
+   "type": "3D",
+   "visual": "Fade up: slow high drift over the waterfront at midday; the tank by the harbor. Date tag types on top-left.",
+   "text": "JANUARY 15, 1919"
+  },
+  {
+   "cue": "S2",
+   "type": "3D",
+   "visual": "Second line of the tag.",
+   "text": "BOSTON'S NORTH END",
+   "beat": true
+  },
+  {
+   "cue": "S3",
+   "type": "3D",
+   "visual": "Street level under the El: a few faceless walkers, a wagon, the tank behind the buildings.",
+   "text": "A MILD WINTER DAY · 12:30 P.M."
+  },
+  {
+   "cue": "S4",
+   "type": "2D",
+   "visual": "Elevation drawing on blueprint: the tank beside a five-story tenement; a crack line runs up from the base.",
+   "text": "50 FT · FIVE STORIES"
+  },
+  {
+   "cue": "S5",
+   "type": "2D",
+   "visual": "The drawing: a brown wave outline rolls out from the tank, its crest marked.",
+   "text": "2.3 MILLION GALLONS · WAVE UP TO 25 FT"
+  },
+  {
+   "cue": "S6",
+   "type": "2D",
+   "visual": "The number alone, white on navy.",
+   "text": "21 LIVES LOST"
+  },
+  {
+   "cue": "S7",
+   "type": "2D",
+   "visual": "Plan sheet title block; the ENGINEER line is empty.",
+   "text": "ENGINEER: —"
+  },
+  {
+   "cue": "S8",
+   "type": "2D",
+   "visual": "A stamp lands in the field.",
+   "text": "TREASURER",
+   "beat": true
+  },
+  {
+   "chapter": "What we're doing"
+  },
+  {
+   "cue": "S9",
+   "type": "Photo",
+   "visual": "Archival panorama of the site, slow push-in.",
+   "text": "BOSTON, JANUARY 15, 1919"
+  },
+  {
+   "cue": "S11",
+   "type": "2D",
+   "visual": "Parchment post-mortem form, fields fill in.",
+   "text": "PROJECT POST-MORTEM"
+  },
+  {
+   "pause_after": "S12",
+   "seconds": 2,
+   "type": "Title card",
+   "visual": "Title over the waterfront and the tank. Music rises.",
+   "text": "THE GREAT MOLASSES FLOOD"
+  },
+  {
+   "chapter": "A sweet business"
+  },
+  {
+   "cue": "S13",
+   "type": "Title card",
+   "visual": "Parchment chapter card; then sugarcane splits into SUGAR and MOLASSES.",
+   "text": "A SWEET BUSINESS"
+  },
+  {
+   "cue": "S14",
+   "type": "2D",
+   "visual": "Three words drop in on the beats.",
+   "text": "THICK · CHEAP · FERMENTS"
+  },
+  {
+   "cue": "S15",
+   "type": "2D",
+   "visual": "A flow: molasses → ferment → distill → alcohol.",
+   "text": "FERMENT → DISTILL → ALCOHOL"
+  },
+  {
+   "cue": "S16",
+   "type": "2D",
+   "visual": "A glass icon crossed out.",
+   "text": "NOT ONLY FOR DRINKING"
+  },
+  {
+   "cue": "S17",
+   "type": "2D",
+   "visual": "Three icons branch out: chemicals, fuel, explosives (WWI).",
+   "text": "CHEMICALS · FUEL · EXPLOSIVES",
+   "beat": true
+  },
+  {
+   "cue": "S18",
+   "type": "2D",
+   "visual": "Schematic map of Boston harbor: North End, the Charles, Cambridge. A pin in Cambridge.",
+   "text": "USIA DISTILLERY · CAMBRIDGE"
+  },
+  {
+   "cue": "S19",
+   "type": "2D",
+   "visual": "Map: a ship arrow arrives from the south (Caribbean inset); a pin on the North End waterfront.",
+   "text": "PURITY DISTILLING"
+  },
+  {
+   "cue": "S20",
+   "type": "3D",
+   "visual": "The tank rises course by course on the waterfront; tag 1915.",
+   "text": "1915 · COMMERCIAL STREET"
+  },
+  {
+   "cue": "S21",
+   "type": "3D",
+   "visual": "Wide drift over the neighborhood: tenements, the El, the yard, the harbor.",
+   "text": "A CROWDED NEIGHBORHOOD"
+  },
+  {
+   "cue": "S22",
+   "type": "3D",
+   "visual": "Labels pin on as named: tenements, firehouse, freight yard, elevated railway.",
+   "text": "TENEMENTS · FIREHOUSE · FREIGHT YARD · ELEVATED RAILWAY"
+  },
+  {
+   "cue": "S23",
+   "type": "3D",
+   "visual": "Low camera: small silhouettes playing near the tank.",
+   "text": ""
+  },
+  {
+   "cue": "S24",
+   "type": "Photo",
+   "visual": "Archival photo of the tank from Commercial Street, the El at left; dimension tags.",
+   "text": "50 FT TALL · 90 FT ACROSS"
+  },
+  {
+   "cue": "S25",
+   "type": "2D",
+   "visual": "Cutaway drawing fills; a counter runs up.",
+   "text": "2,300,000 GALLONS"
+  },
+  {
+   "cue": "S26",
+   "type": "2D",
+   "visual": "Counter turns to weight; scale card.",
+   "text": "≈ 13,000 TONS"
+  },
+  {
+   "cue": "S27",
+   "type": "3D",
+   "visual": "Low angle up the tank wall.",
+   "text": "A SERIOUS STRUCTURE"
+  },
+  {
+   "cue": "S28",
+   "type": "2D",
+   "visual": "Title block again: ENGINEER IN CHARGE: ?",
+   "text": "ENGINEER IN CHARGE?",
+   "beat": true
+  },
+  {
+   "chapter": "The treasurer"
+  },
+  {
+   "cue": "S29",
+   "type": "Title card",
+   "visual": "Parchment chapter card; then a faceless silhouette with a name tag.",
+   "text": "THE TREASURER · ARTHUR JELL"
+  },
+  {
+   "cue": "S30",
+   "type": "2D",
+   "visual": "Tag under the name.",
+   "text": "TREASURER, USIA",
+   "beat": true
+  },
+  {
+   "cue": "S31",
+   "type": "2D",
+   "visual": "Checklist: engineering training ✗; a blueprint turns upside down.",
+   "text": "NO ENGINEERING TRAINING · COULDN'T READ THE PLANS"
+  },
+  {
+   "cue": "S32",
+   "type": "2D",
+   "visual": "Design-check box stamped SKIPPED.",
+   "text": "ENGINEER'S CHECK: SKIPPED"
+  },
+  {
+   "cue": "S33",
+   "type": "2D",
+   "visual": "A ship sails along a dotted line toward a DEADLINE flag.",
+   "text": "DEADLINE: A SHIP IS COMING"
+  },
+  {
+   "cue": "S35",
+   "type": "2D",
+   "visual": "Test procedure card: a tank outline fills with blue water to the top.",
+   "text": "STEP 1: FILL WITH WATER"
+  },
+  {
+   "cue": "S36",
+   "type": "2D",
+   "visual": "Drops appear at seams; magnifier.",
+   "text": "WATCH FOR LEAKS",
+   "beat": true
+  },
+  {
+   "cue": "S37",
+   "type": "2D",
+   "visual": "Two price tags: water, molasses.",
+   "text": "WATER: CHEAP · MOLASSES: NOT"
+  },
+  {
+   "cue": "S39",
+   "type": "2D",
+   "visual": "The tank outline gets a few inches of water at the bottom.",
+   "text": "A FEW INCHES"
+  },
+  {
+   "cue": "S40",
+   "type": "2D",
+   "visual": "Molasses floods up the outline.",
+   "text": "THEN: MOLASSES",
+   "beat": true
+  },
+  {
+   "cue": "S41",
+   "type": "2D",
+   "visual": "Project checklist ticks on the words; a last row WILL IT HOLD? appears unticked.",
+   "text": "SCHEDULE ✓ · BUDGET ✓ · WILL IT HOLD? ☐"
+  },
+  {
+   "chapter": "The physics of a tank"
+  },
+  {
+   "cue": "S46",
+   "type": "Title card",
+   "visual": "Parchment chapter card; then a tank cross-section with arrows pushing outward.",
+   "text": "THE PHYSICS OF A TANK"
+  },
+  {
+   "cue": "S47",
+   "type": "2D",
+   "visual": "Section: pressure arrows grow with depth; density tag.",
+   "text": "MOLASSES ≈ 1.4 × WATER"
+  },
+  {
+   "cue": "S48",
+   "type": "2D",
+   "visual": "Bottom arrow highlighted; readout.",
+   "text": "≈ 30 PSI AT THE BOTTOM"
+  },
+  {
+   "cue": "S50",
+   "type": "2D",
+   "visual": "Plan view circle with a 90 ft diameter line.",
+   "text": "90 FT ACROSS"
+  },
+  {
+   "cue": "S51",
+   "type": "3D",
+   "visual": "3D: see-through tank, molasses inside; the bottom band glows gold.",
+   "text": "ONE FOOT OF WALL · AT THE BOTTOM"
+  },
+  {
+   "cue": "S52",
+   "type": "2D",
+   "visual": "The band as a ring split in half, two arrows pulling apart.",
+   "text": "≈ 200 TONS"
+  },
+  {
+   "cue": "S53",
+   "type": "2D",
+   "visual": "Label.",
+   "text": "HOOP STRESS",
+   "beat": true
+  },
+  {
+   "cue": "S54",
+   "type": "2D",
+   "visual": "Wall profile: thick at the base, thin at the top.",
+   "text": "THICKER AT THE BOTTOM"
+  },
+  {
+   "cue": "S55",
+   "type": "2D",
+   "visual": "Dimension tags on the profile.",
+   "text": "0.67 IN (17 MM) → 0.31 IN (8 MM)",
+   "beat": true
+  },
+  {
+   "cue": "S56",
+   "type": "2D",
+   "visual": "Question.",
+   "text": "HOW MUCH MARGIN?"
+  },
+  {
+   "cue": "S57",
+   "type": "2D",
+   "visual": "Testimony document: expert analysis at the hearings.",
+   "text": "EXPERT TESTIMONY"
+  },
+  {
+   "cue": "S58",
+   "type": "2D",
+   "visual": "Factor-of-safety bars: this tank 1.8.",
+   "text": "FACTOR OF SAFETY: 1.8"
+  },
+  {
+   "cue": "S59",
+   "type": "2D",
+   "visual": "A taller bar: normal practice 3–4.",
+   "text": "NORMAL PRACTICE: 3–4",
+   "beat": true
+  },
+  {
+   "cue": "S60",
+   "type": "2D",
+   "visual": "Capacity bar split into LOAD and MARGIN.",
+   "text": "MARGIN: THE PART YOU HOPE YOU NEVER USE"
+  },
+  {
+   "cue": "S61",
+   "type": "2D",
+   "visual": "Four tags drop into the margin.",
+   "text": "BAD STEEL · BAD RIVETS · BAD LUCK · BAD DAYS",
+   "beat": true
+  },
+  {
+   "cue": "S62",
+   "type": "2D",
+   "visual": "The margin is mostly filled already.",
+   "text": "USED UP ON A GOOD DAY",
+   "beat": true
+  },
+  {
+   "cue": "S63",
+   "type": "2D",
+   "visual": "Steel plate close-up.",
+   "text": "BAD STEEL"
+  },
+  {
+   "cue": "S64",
+   "type": "2D",
+   "visual": "Element tag Mn, low; a snowflake; the plate cracks like glass.",
+   "text": "LOW MANGANESE · BRITTLE IN THE COLD"
+  },
+  {
+   "cue": "S65",
+   "type": "2D",
+   "visual": "Two plates side by side: specified vs. used.",
+   "text": "THINNER THAN THEY SHOULD HAVE BEEN"
+  },
+  {
+   "cue": "S66",
+   "type": "2D",
+   "visual": "A plate shrinks to half the needed thickness.",
+   "text": "HALF AS THICK AS NEEDED (2014 ANALYSIS)"
+  },
+  {
+   "cue": "S67",
+   "type": "3D",
+   "visual": "Close on the manhole at the base; a glow ring of stress around it.",
+   "text": "MANHOLE · EXTRA STRESS AT A HOLE"
+  },
+  {
+   "cue": "S68",
+   "type": "2D",
+   "visual": "Fill level cycling up and down over time.",
+   "text": "FATIGUE"
+  },
+  {
+   "cue": "S70",
+   "type": "2D",
+   "visual": "A small crack grows a little with each cycle.",
+   "text": "CRACKS GROW A LITTLE EACH TIME"
+  },
+  {
+   "cue": "S71",
+   "type": "2D",
+   "visual": "Tally marks.",
+   "text": "FILLED TO THE TOP: 8 TIMES"
+  },
+  {
+   "cue": "S72",
+   "type": "2D",
+   "visual": "Each tally leaves a crack mark.",
+   "text": "EVERY FILL LEFT ITS MARK",
+   "beat": true
+  },
+  {
+   "pause_after": "S72",
+   "seconds": 0.5,
+   "type": "2D",
+   "visual": "The like-and-subscribe reminder card: LIKE, SUBSCRIBE and the bell clicked on the spoken words (separate clip remind.mp3).",
+   "text": "FINDING THIS USEFUL?",
+   "hold_after": "S72",
+   "hold_seconds": 6.0
+  },
+  {
+   "chapter": "The tank that talked"
+  },
+  {
+   "cue": "S73",
+   "type": "Title card",
+   "visual": "Parchment chapter card; then the gray tank, streaks start down the seams.",
+   "text": "THE TANK THAT TALKED"
+  },
+  {
+   "cue": "S74",
+   "type": "3D",
+   "visual": "Close on the streaks.",
+   "text": "BROWN STREAKS DOWN THE SEAMS"
+  },
+  {
+   "cue": "S75",
+   "type": "3D",
+   "visual": "Silhouettes with buckets at the base.",
+   "text": "NEIGHBORS COLLECTED IT"
+  },
+  {
+   "cue": "S76",
+   "type": "2D",
+   "visual": "Sound waves come off a tank outline.",
+   "text": "GROANING · CREAKING"
+  },
+  {
+   "cue": "S78",
+   "type": "2D",
+   "visual": "Question card.",
+   "text": "THE COMPANY'S RESPONSE?"
+  },
+  {
+   "cue": "S79",
+   "type": "3D",
+   "visual": "Paint sweeps the tank from gray to brown.",
+   "text": "PAINTED BROWN"
+  },
+  {
+   "cue": "S80",
+   "type": "3D",
+   "visual": "The streaks disappear into the brown.",
+   "text": "SAME COLOR AS THE LEAKS",
+   "beat": true
+  },
+  {
+   "cue": "S81",
+   "type": "2D",
+   "visual": "Checklist: cheap ✓ fast ✓ on schedule ✓.",
+   "text": "CHEAP ✓ · FAST ✓ · ON SCHEDULE ✓"
+  },
+  {
+   "cue": "S82",
+   "type": "2D",
+   "visual": "ACCIDENT crossed out, CHOICE written.",
+   "text": "ACCIDENT → CHOICE"
+  },
+  {
+   "cue": "S83",
+   "type": "2D",
+   "visual": "Report slips pile up: LEAKS, NOISES.",
+   "text": "REPORTED: LEAKS · NOISES"
+  },
+  {
+   "cue": "S84",
+   "type": "2D",
+   "visual": "A stamp on the pile.",
+   "text": "TANK IS FINE"
+  },
+  {
+   "cue": "S85",
+   "type": "2D",
+   "visual": "Quote card.",
+   "text": "\"IT HAD BEEN FINE YESTERDAY\"",
+   "beat": true
+  },
+  {
+   "chapter": "January 15, 1919"
+  },
+  {
+   "cue": "S86",
+   "type": "Title card",
+   "visual": "Parchment chapter card; then a thermometer at 2°F.",
+   "text": "JANUARY 15, 1919 · 2°F"
+  },
+  {
+   "cue": "S87",
+   "type": "2D",
+   "visual": "The thermometer climbs to above 40°F.",
+   "text": "ABOVE 40°F"
+  },
+  {
+   "cue": "S89",
+   "type": "2D",
+   "visual": "A ship arrives at the pier on the map.",
+   "text": "FRESH LOAD · DAYS BEFORE"
+  },
+  {
+   "cue": "S90",
+   "type": "2D",
+   "visual": "Section: a warm orange layer goes in on top of cold dark molasses.",
+   "text": "WARM ON TOP OF COLD"
+  },
+  {
+   "cue": "S91",
+   "type": "2D",
+   "visual": "Fill gauge near the top.",
+   "text": "NEARLY FULL"
+  },
+  {
+   "cue": "S92",
+   "type": "3D",
+   "visual": "Street under the El at midday; walkers and a train; a clock tag.",
+   "text": "12:30 P.M."
+  },
+  {
+   "cue": "S93",
+   "type": "3D",
+   "visual": "Close on a seam near the base: rivets pop out one after another (no people).",
+   "text": "RIVETS SHEARING"
+  },
+  {
+   "cue": "S94",
+   "type": "3D",
+   "visual": "Wide from the street side, no people: the tank splits from the bottom.",
+   "text": ""
+  },
+  {
+   "cue": "S95",
+   "type": "3D",
+   "visual": "Panels swing outward and fly.",
+   "text": ""
+  },
+  {
+   "cue": "S96",
+   "type": "3D",
+   "visual": "Along the El: a panel strikes it; the girders sag.",
+   "text": "THE EL BUCKLES"
+  },
+  {
+   "pause_after": "S96",
+   "seconds": 2,
+   "type": "3D",
+   "visual": "Music only: the molasses rises out of the open tank.",
+   "text": ""
+  },
+  {
+   "cue": "S97",
+   "type": "3D",
+   "visual": "High wide: the wave spreads; tag.",
+   "text": "UP TO 25 FT · ~35 MPH"
+  },
+  {
+   "cue": "S98",
+   "type": "3D",
+   "visual": "Along Commercial Street: the wave crosses under the El.",
+   "text": ""
+  },
+  {
+   "cue": "S99",
+   "type": "3D",
+   "visual": "Yard buildings flatten as the front passes.",
+   "text": ""
+  },
+  {
+   "cue": "S100",
+   "type": "3D",
+   "visual": "The firehouse leans and gives way.",
+   "text": "FIREHOUSE"
+  },
+  {
+   "cue": "S101",
+   "type": "2D",
+   "visual": "Plan view: the flooded area shaded across several blocks.",
+   "text": "2–3 FT DEEP"
+  },
+  {
+   "cue": "S102",
+   "type": "2D",
+   "visual": "Memorial card on navy, held.",
+   "text": "21 LIVES LOST"
+  },
+  {
+   "cue": "S103",
+   "type": "2D",
+   "visual": "Second line.",
+   "text": "TWO OF THEM WERE 10 YEARS OLD",
+   "beat": true
+  },
+  {
+   "cue": "S104",
+   "type": "2D",
+   "visual": "Third line.",
+   "text": "ABOUT 150 INJURED",
+   "beat": true
+  },
+  {
+   "chapter": "Stuck"
+  },
+  {
+   "cue": "S105",
+   "type": "Title card",
+   "visual": "Parchment chapter card; then a chart: thickness vs. temperature.",
+   "text": "STUCK"
+  },
+  {
+   "cue": "S106",
+   "type": "2D",
+   "visual": "The curve rises steeply as the temperature falls.",
+   "text": "COLDER → THICKER"
+  },
+  {
+   "cue": "S107",
+   "type": "3D",
+   "visual": "High view after the wave, gray light: a thin brown sheet across the blocks, darkening.",
+   "text": ""
+  },
+  {
+   "cue": "S108",
+   "type": "Photo",
+   "visual": "Archival: rescuers wading under the elevated tracks.",
+   "text": "RESCUERS, JANUARY 1919"
+  },
+  {
+   "cue": "S110",
+   "type": "2D",
+   "visual": "Harvard 2016: a scale model of the street, syrup poured.",
+   "text": "HARVARD, 2016 · CORN SYRUP + SCALE MODEL"
+  },
+  {
+   "cue": "S111",
+   "type": "2D",
+   "visual": "Result tag.",
+   "text": "THE COLD MADE IT WORSE",
+   "beat": true
+  },
+  {
+   "cue": "S112",
+   "type": "2D",
+   "visual": "FAST arrow, then a TRAP outline.",
+   "text": "FAST, THEN A TRAP"
+  },
+  {
+   "cue": "S113",
+   "type": "Photo",
+   "visual": "Archival panorama: wreckage and crowds, slow pan.",
+   "text": "SEARCH: 4 DAYS"
+  },
+  {
+   "cue": "S114",
+   "type": "Photo",
+   "visual": "Tag changes.",
+   "text": "CLEANUP: WEEKS",
+   "beat": true
+  },
+  {
+   "cue": "S115",
+   "type": "2D",
+   "visual": "Icons: fireboat hose, sand.",
+   "text": "SALT WATER + SAND"
+  },
+  {
+   "cue": "S116",
+   "type": "3D",
+   "visual": "The harbor tinted brown, gray day.",
+   "text": "HARBOR: BROWN UNTIL SUMMER"
+  },
+  {
+   "chapter": "Who's to blame?"
+  },
+  {
+   "cue": "S117",
+   "type": "Title card",
+   "visual": "Parchment chapter card; then the company's claim on a plain card.",
+   "text": "WHO'S TO BLAME? · \"ANARCHISTS\""
+  },
+  {
+   "cue": "S118",
+   "type": "2D",
+   "visual": "A dashed bomb icon with a question mark.",
+   "text": "A BOMB?",
+   "beat": true
+  },
+  {
+   "cue": "S119",
+   "type": "2D",
+   "visual": "Link: plant → alcohol → munitions.",
+   "text": "ALCOHOL → MUNITIONS"
+  },
+  {
+   "cue": "S120",
+   "type": "2D",
+   "visual": "Stamp.",
+   "text": "NOT TRUE"
+  },
+  {
+   "cue": "S121",
+   "type": "2D",
+   "visual": "119 dots fill a grid.",
+   "text": "119 RESIDENTS SUED"
+  },
+  {
+   "cue": "S122",
+   "type": "2D",
+   "visual": "Court document header.",
+   "text": "CLASS ACTION · MASSACHUSETTS"
+  },
+  {
+   "cue": "S123",
+   "type": "2D",
+   "visual": "Appointment line.",
+   "text": "AUDITOR: HUGH W. OGDEN"
+  },
+  {
+   "cue": "S124",
+   "type": "2D",
+   "visual": "Timeline bar: three years.",
+   "text": "3 YEARS OF HEARINGS"
+  },
+  {
+   "cue": "S125",
+   "type": "2D",
+   "visual": "A stack of pages grows; two engineer silhouettes.",
+   "text": "THOUSANDS OF PAGES"
+  },
+  {
+   "cue": "S126",
+   "type": "2D",
+   "visual": "Split card, left: company experts.",
+   "text": "\"STRONG ENOUGH\""
+  },
+  {
+   "cue": "S127",
+   "type": "2D",
+   "visual": "Right: the other side.",
+   "text": "\"IT WASN'T\"",
+   "beat": true
+  },
+  {
+   "cue": "S128",
+   "type": "2D",
+   "visual": "Auditor's finding.",
+   "text": "FINDING"
+  },
+  {
+   "cue": "S129",
+   "type": "2D",
+   "visual": "Stamp.",
+   "text": "NO BOMB",
+   "beat": true
+  },
+  {
+   "cue": "S130",
+   "type": "2D",
+   "visual": "Line.",
+   "text": "TOO WEAK FOR WHAT IT HELD",
+   "beat": true
+  },
+  {
+   "cue": "S131",
+   "type": "2D",
+   "visual": "Damages tag.",
+   "text": "$628,000 IN DAMAGES"
+  },
+  {
+   "cue": "S132",
+   "type": "2D",
+   "visual": "Second tag.",
+   "text": "≈ $7,000 PER FAMILY",
+   "beat": true
+  },
+  {
+   "chapter": "The brown-paint syndrome"
+  },
+  {
+   "cue": "S133",
+   "type": "Title card",
+   "visual": "Parchment chapter card; then a diagnosis list with five empty rows.",
+   "text": "THE BROWN-PAINT SYNDROME"
+  },
+  {
+   "cue": "S135",
+   "type": "2D",
+   "visual": "Row 1.",
+   "text": "1 · THE WRONG PERSON SIGNING OFF"
+  },
+  {
+   "cue": "S137",
+   "type": "2D",
+   "visual": "Signature line: TREASURER signs a structure.",
+   "text": ""
+  },
+  {
+   "cue": "S139",
+   "type": "2D",
+   "visual": "A NO button nobody presses.",
+   "text": "NOBODY ASKED TO SAY NO",
+   "beat": true
+  },
+  {
+   "cue": "S140",
+   "type": "2D",
+   "visual": "Row 2.",
+   "text": "2 · SKIPPING THE CHEAP TEST"
+  },
+  {
+   "cue": "S142",
+   "type": "2D",
+   "visual": "Water test card: a few days on a calendar.",
+   "text": "A FEW DAYS"
+  },
+  {
+   "cue": "S144",
+   "type": "2D",
+   "visual": "Row 3.",
+   "text": "3 · A DEADLINE SET BY A SHIP"
+  },
+  {
+   "cue": "S146",
+   "type": "2D",
+   "visual": "Bars: schedule fixed, cost fixed, safety bends.",
+   "text": "SAFETY BENDS"
+  },
+  {
+   "cue": "S147",
+   "type": "2D",
+   "visual": "Row 4.",
+   "text": "4 · TREATING SYMPTOMS AS COSMETICS"
+  },
+  {
+   "cue": "S149",
+   "type": "2D",
+   "visual": "Data chips: leaks, groaning; a paint roller paints over them.",
+   "text": "LEAKS = DATA · GROANING = DATA"
+  },
+  {
+   "cue": "S151",
+   "type": "2D",
+   "visual": "The roller covers them.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S153",
+   "type": "2D",
+   "visual": "Row 5.",
+   "text": "5 · NO MARGIN"
+  },
+  {
+   "cue": "S155",
+   "type": "2D",
+   "visual": "Safety-factor bar 1.8 on brittle steel.",
+   "text": "1.8 · BRITTLE · CROWDED"
+  },
+  {
+   "cue": "S156",
+   "type": "2D",
+   "visual": "Thermometer: not a bad day, a slightly warm one.",
+   "text": "A SLIGHTLY WARM DAY"
+  },
+  {
+   "cue": "S158",
+   "type": "3D",
+   "visual": "The brown tank at midday, slow orbit.",
+   "text": "A COAT OF BROWN PAINT"
+  },
+  {
+   "cue": "S160",
+   "type": "3D",
+   "visual": "Tag.",
+   "text": "THE CHEAPEST DECISION",
+   "beat": true
+  },
+  {
+   "cue": "S161",
+   "type": "3D",
+   "visual": "Tag.",
+   "text": "AND THE MOST EXPENSIVE",
+   "beat": true
+  },
+  {
+   "chapter": "What happened next"
+  },
+  {
+   "cue": "S162",
+   "type": "Title card",
+   "visual": "Parchment chapter card; then plans with an engineer's seal stamped on.",
+   "text": "WHAT CHANGED"
+  },
+  {
+   "cue": "S163",
+   "type": "2D",
+   "visual": "Plan sheet: calculations attached; seal and signature; filed with the city.",
+   "text": "CHECKED AND SIGNED BY AN ENGINEER"
+  },
+  {
+   "cue": "S164",
+   "type": "2D",
+   "visual": "A modern permit card, rubber-stamped, routine.",
+   "text": "NORMAL TODAY"
+  },
+  {
+   "cue": "S165",
+   "type": "3D",
+   "visual": "Summer: the same waterfront today, no tank, no El; a park and ball field.",
+   "text": "NEVER REBUILT"
+  },
+  {
+   "cue": "S166",
+   "type": "3D",
+   "visual": "Labels on the park.",
+   "text": "BALL FIELDS · PLAYGROUND"
+  },
+  {
+   "cue": "S166:plaque",
+   "type": "Photo",
+   "visual": "The marker near the site (modern photo).",
+   "text": "THE PLAQUE",
+   "beat": true
+  },
+  {
+   "cue": "S167",
+   "type": "3D",
+   "visual": "Warm summer light over the park; slow drift.",
+   "text": "ON A HOT DAY…"
+  },
+  {
+   "chapter": "End"
+  },
+  {
+   "cue": "S168",
+   "type": "End card",
+   "visual": "The park at summer noon; name and date on parchment.",
+   "text": "THE GREAT MOLASSES FLOOD · BOSTON · JANUARY 15, 1919"
+  },
+  {
+   "cue": "S170",
+   "type": "End card",
+   "visual": "Like-and-subscribe demo clicks LIKE, SUBSCRIBE and the bell on the spoken words.",
+   "text": "LIKE · SUBSCRIBE"
+  },
+  {
+   "cue": "S172",
+   "type": "End card",
+   "visual": "Thanks card; then 20 s of plain end-screen space with the music fading.",
+   "text": "THANKS FOR WATCHING",
+   "beat": true,
+   "hold_after": "S172",
+   "hold_seconds": 22
+  }
+ ]
+}

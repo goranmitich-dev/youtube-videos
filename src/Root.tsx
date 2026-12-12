@@ -24,6 +24,7 @@ import { SurfPreviews } from "./surfside/three/Preview";
 import { Shot2OptionCompositions } from "./surfside/shots/Shot2Options";
 import { SurfShortCompositions } from "./surfside/Shorts";
 import { SurfsideCompositions } from "./surfside/SurfsideVideo";
+import { MolassesPreviews } from "./molasses/three/Preview";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -55,6 +56,7 @@ export const RemotionRoot: React.FC = () => {
       <SurfPreviews />
       <Shot2OptionCompositions />
       <SurfShortCompositions />
+      <MolassesPreviews />
     </>
   );
 };
