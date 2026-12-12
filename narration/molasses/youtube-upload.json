@@ -1,10 +1,10 @@
 {
- "id": "RaNv2_GtG-8",
+ "id": "9IJmWvA3A1c",
  "title": "The Tank Nobody Engineered: Boston's Molasses Flood",
  "privacy": "private",
  "category": 28,
- "vidiqUploadId": "9216e0fa-481e-4f1e-9479-e41fba4640d0",
- "vidiqPostId": "87e7c79b-4b19-4e50-9d9d-679d4d514d31",
+ "vidiqUploadId": "760455f1-6312-4801-819c-18700662e3aa",
+ "vidiqPostId": "49da0cae-248f-4e3d-b4fe-6f01bc73ba1d",
  "status": "on YouTube as private (sent via vidIQ); owner schedules the release in YouTube Studio",
  "shorts": [
   {
@@ -28,13 +28,13 @@
    "status": "on YouTube as private; owner schedules in YouTube Studio"
   },
   {
-   "id": "JLpBdJrQpBs",
+   "id": "PENDING",
    "title": "The Leak Repair: Paint the Tank Brown #Shorts",
    "privacy": "private",
    "file": "out/shorts/molasses-BrownPaint.mp4",
-   "vidiqUploadId": "8fa757e5-f995-42ad-b48b-d858b4486547",
-   "vidiqPostId": "3759738a-269a-4c3a-98bf-f76340ce2c76",
-   "draftRevision": "054bddb6",
+   "vidiqUploadId": "d8d134e9-7a26-4d47-a0a1-869def52bda2",
+   "vidiqPostId": "b8327ec5-9c3a-4673-87b6-837dd0bb68a8",
+   "draftRevision": "3f43be96",
    "status": "on YouTube as private; owner schedules in YouTube Studio"
   },
   {
@@ -48,14 +48,31 @@
    "status": "on YouTube as private; owner schedules in YouTube Studio"
   },
   {
-   "id": "cqiZrPCsamo",
+   "id": "PENDING",
    "title": "Why Boston's Molasses Tank Failed, in 5 Symptoms #Shorts",
    "privacy": "private",
    "file": "out/shorts/molasses-Diagnosis.mp4",
-   "vidiqUploadId": "88a87d42-7a4e-42a6-aadd-f071c473dc05",
-   "vidiqPostId": "552da6b1-b541-43ee-9cdb-02581e41c502",
-   "draftRevision": "85e57901",
+   "vidiqUploadId": "c7859dbf-2df3-4e63-ad24-9d20a7403c25",
+   "vidiqPostId": "47800c15-85da-4ce0-a5f1-de97ae19ad94",
+   "draftRevision": "5f652610",
    "status": "on YouTube as private; owner schedules in YouTube Studio"
+  }
+ ],
+ "replacedUploads": [
+  {
+   "id": "RaNv2_GtG-8",
+   "title": "The Tank Nobody Engineered: Boston's Molasses Flood",
+   "why": "v1, replaced after owner review (2026-12-12); owner deletes in YouTube Studio"
+  },
+  {
+   "id": "JLpBdJrQpBs",
+   "title": "The Leak Repair: Paint the Tank Brown #Shorts",
+   "why": "v1 Short, replaced (corner line)"
+  },
+  {
+   "id": "cqiZrPCsamo",
+   "title": "Why Boston's Molasses Tank Failed, in 5 Symptoms #Shorts",
+   "why": "v1 Short, replaced (list and ribbon)"
   }
  ]
 }
