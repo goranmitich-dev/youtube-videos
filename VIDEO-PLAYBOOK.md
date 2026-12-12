@@ -319,3 +319,14 @@ The full guide is `narration/vasa/style-guide.md`. In short:
 - **Shorts spans without bundling the video:** compute them with `npx -y tsx` on a script that imports only `data.ts` (importing the Shorts file pulls in three.js and fails under tsx). Run ffmpeg with `-nostdin` inside `while read` loops.
 - **Commons:** pre-collapse street views from Mapillary (CC BY-SA 4.0) and a cleared-site photo with exposed rebar (CC BY 2.0) worked; rescue photos were left out by the sensitivity rule.
 
+
+### Owner review of video 7 (round 1) and what fixed it
+
+- **Z-fighting is invisible to the flicker check.** The owner saw shimmer on the pool deck in six 3D shots; `flicker-check.py` (whole-frame jumps) never flagged it. Cause: garage column and wall tops sat exactly at the deck surface (y = 0). Rule: in 3D scenes, never let two faces share a plane; end hidden parts at least 0.3 units below the surface they sit under. To check, measure "flip" pixels (a pixel that goes A→B→A over three frames) on 90-frame clips of every 3D shot, and map where they are. Remaining hits on swaying palms and window grids under a moving camera are normal motion.
+- **Don't leave an empty hole.** A see-through cutaway of an empty garage read as a blank pit. Put something in it (parked cars) and make the thing the narration names (columns) appear on its word.
+- **Icons must read at a glance.** A rotating three-arc "storm" symbol looked like a fan. Use a labeled card (cloud, rain, wind lines, plus the storm's name and date).
+- **Music swells:** "Echoes of Time v2" varies by up to 10 dB inside the track. `SurfsideVideo.tsx` now levels music from a per-second ebur128 profile (`music-loudness.json`; pull down to about -17 LUFS, at most -8 dB, never boost).
+- **Narration drift:** ElevenLabs delivery can step up 3-4 dB between sentences (Surfside 10:16, "And for forty years"). Level the voiceover over a 7-second window toward its median (`vo-level.json`, -3 to +2 dB). A 12-second window was too slow. Check: short-term loudness of the mix around each chapter change; flag any step over 1.5 dB.
+- **Audio-only fixes don't need a full re-render:** `npx remotion render <Comp> out/audio.wav --codec=wav` (about 6 minutes), then mux with `-c:v copy`. Shorts take their audio from the finished full video, so re-cut them after any audio change.
+- **Redesigns: mock-ups first, clearly labeled.** For a diagram the owner calls plain, build 2-3 options as compositions (`Shot2Options.tsx`), render full-size stills (`--scale=1`; the default 0.5 looked soft), put a gold banner with OPTION A / B / C on each, and show start and end frames. The owner picked A, the axonometric drawing (night, lit windows scattered at random, never in rows; nothing decorative on the deck).
+- **Release:** the owner schedules the release time manually in YouTube Studio. Leave the vidIQ draft private with no publish time.

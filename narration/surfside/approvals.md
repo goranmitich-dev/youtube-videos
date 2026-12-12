@@ -26,3 +26,8 @@
 | Like-and-subscribe clip reused from the Hyatt video | 0 |
 | Sound effects: 2 new (surf, garage drip), eleven_text_to_sound_v3, 8.3 each; 22 reused from earlier videos | 17 |
 | **Total so far** | **5,424** |
+
+## Final status (owner review round 1, approved)
+- Fixes: shot 2 axonometric diagram (option A), deck z-fighting, columns rise on cue (shots 16-17), Elsa storm card (shot 89), music and voiceover levelers (10:16 step 2.5 dB -> 1 dB). No new credits spent: total stays 5,424.
+- Owner watched the new full video and all five Shorts: "all look great".
+- Private YouTube draft (vidIQ post 84821671-...) holds the approved render. The owner schedules the release manually in YouTube Studio. Shorts approved, not uploaded.
