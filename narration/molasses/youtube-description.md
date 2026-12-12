@@ -62,3 +62,22 @@ Narration voice is AI-generated.
 In memory of the 21 people who lost their lives.
 
 #MolassesFlood #EngineeringFailure #BostonHistory
+
+## Shorts (vertical, cut from the full video; private on upload)
+
+Each Short's description:
+
+> {one line below}
+>
+> Full video on the channel: "{main title}".
+> Music: "Echoes of Time v2" Kevin MacLeod (incompetech.com), CC BY 4.0. Narration voice is AI-generated.
+>
+> #Shorts #MolassesFlood #EngineeringFailure
+
+| Short | Sentences | Title | One line |
+|---|---|---|---|
+| Treasurer | S31–S47 | The 50-Foot Tank Built by the Company Treasurer #Shorts | In 1915 the man in charge of building Boston's molasses tank was the company's treasurer. He never asked an engineer. |
+| SixInches | S48–S62 | The Tank That Was Tested With Six Inches of Water #Shorts | A 50-foot tank, tested with six inches of water. Here's why that was barely a test at all. |
+| BrownPaint | S63–S78 | The Leak Repair: Paint the Tank Brown #Shorts | Boston's molasses tank leaked and groaned for years. The company's fix: brown paint. |
+| CornSyrup | S120–S130 | Why the Molasses Wave Got Thick So Fast #Shorts | In 2016 a Harvard team flooded a scale model of Boston's North End with cold corn syrup to find out why the 1919 molasses wave was so deadly. |
+| Diagnosis | S148–S166 | Why Boston's Molasses Tank Failed, in 5 Symptoms #Shorts | An engineer's diagnosis of the 1919 Boston molasses tank: the no-engineer syndrome. |
