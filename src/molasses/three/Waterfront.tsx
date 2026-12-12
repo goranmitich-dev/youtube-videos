@@ -371,7 +371,8 @@ export const Tank: React.FC<TankProps> = ({ built = 1, ...rest }) => {
   const ky = Math.max(0.02, (Math.floor(built * COURSES) + Math.min(1, sub * 1.3)) / COURSES);
   void k;
   return (
-    <group scale={[1, ky, 1]}>
+    // rises out of the ground (the yard hides the rest) instead of squashing, so the seams never bunch up and shimmer
+    <group position={[0, -(1 - ky) * TANK.h, 0]}>
       <TankBody {...rest} noTop />
     </group>
   );
