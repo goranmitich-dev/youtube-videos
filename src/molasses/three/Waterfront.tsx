@@ -168,7 +168,7 @@ const BRICKS = ["#8e4a36", "#9b5a3e", "#7d4433", "#a36a4a", "#86503c", "#b07a58"
 /** A brick tenement block: body, a cornice, and dark window bands per floor. */
 const Tenement: React.FC<{ p: V3; w: number; d: number; floors: number; seed: number; faceZ: 1 | -1 }> = ({ p, w, d, floors, seed, faceZ }) => {
   const body = useToon(BRICKS[seed % BRICKS.length]);
-  const trim = useToon("#d8cfbd");
+  const trim = useToon("#5b524a");
   const win = useToon("#2a2d36");
   const h = floors * 3.2 + 0.8;
   const cols = Math.max(2, Math.floor(w / 2.6));
@@ -357,12 +357,27 @@ export type TankProps = {
   cutaway?: number;
   /** Fill level for the cutaway, 0..1. */
   fill?: number;
+  /** Construction progress 0..1 (courses go up one by one; roof and railing at 1). */
+  built?: number;
 };
 
 const PANELS = 14;
 const COURSES = 7;
 
-export const Tank: React.FC<TankProps> = ({ paint = 1, leaks = 0, burst = 0, shake = 0, frame = 0, hoop = 0, cutaway = 0, fill = 0.95 }) => {
+export const Tank: React.FC<TankProps> = ({ built = 1, ...rest }) => {
+  if (built >= 1) return <TankBody {...rest} />;
+  const k = Math.max(0.02, Math.ceil(built * COURSES - 0.001) / COURSES);
+  const sub = built * COURSES - Math.floor(built * COURSES);
+  const ky = Math.max(0.02, (Math.floor(built * COURSES) + Math.min(1, sub * 1.3)) / COURSES);
+  void k;
+  return (
+    <group scale={[1, ky, 1]}>
+      <TankBody {...rest} noTop />
+    </group>
+  );
+};
+
+const TankBody: React.FC<TankProps & { noTop?: boolean }> = ({ paint = 1, leaks = 0, burst = 0, shake = 0, frame = 0, hoop = 0, cutaway = 0, fill = 0.95, noTop = false }) => {
   const g = toonGradient();
   const color = useMemo(() => new THREE.Color("#8d9397").lerp(new THREE.Color(colors.tankBrown), paint), [paint]);
   const shell = useMemo(() => new THREE.MeshToonMaterial({ color, gradientMap: g, side: THREE.DoubleSide, transparent: cutaway > 0, opacity: 1 - cutaway * 0.7 }), [color, g, cutaway]);
@@ -384,7 +399,7 @@ export const Tank: React.FC<TankProps> = ({ paint = 1, leaks = 0, burst = 0, sha
             {cutaway < 0.5 ? <Outlines thickness={1.2} color={OUT} /> : null}
           </mesh>
           {/* shallow conical roof */}
-          {cutaway < 0.5 ? (
+          {cutaway < 0.5 && !noTop ? (
             <mesh position={[0, TANK.h + 0.6, 0]} material={roof}>
               <coneGeometry args={[TANK.r + 0.1, 1.2, 48, 1, false]} />
             </mesh>
@@ -402,7 +417,7 @@ export const Tank: React.FC<TankProps> = ({ paint = 1, leaks = 0, burst = 0, sha
             </mesh>
           ))}
           {/* railing around the top */}
-          {cutaway < 0.5 ? (
+          {cutaway < 0.5 && !noTop ? (
             <mesh position={[0, TANK.h + 0.55, 0]} rotation={[Math.PI / 2, 0, 0]} material={rail}>
               <torusGeometry args={[TANK.r - 0.1, 0.05, 4, 64]} />
             </mesh>
@@ -450,7 +465,7 @@ export const Tank: React.FC<TankProps> = ({ paint = 1, leaks = 0, burst = 0, sha
               <group key={k} rotation={[0, -a + Math.PI / 2, 0]}>
                 <group position={[0, 0, TANK.r + out]} rotation={[tip, 0, 0]}>
                   <mesh position={[0, TANK.h / 2, -TANK.r]} material={shell}>
-                    <cylinderGeometry args={[TANK.r, TANK.r, TANK.h, 4, 1, true, Math.PI - th / 2, th]} />
+                    <cylinderGeometry args={[TANK.r, TANK.r, TANK.h, 4, 1, true, -th / 2, th]} />
                     <Outlines thickness={1} color={OUT} />
                   </mesh>
                 </group>
@@ -476,22 +491,23 @@ export const Tank: React.FC<TankProps> = ({ paint = 1, leaks = 0, burst = 0, sha
 export const Wave: React.FC<{ R: number; H: number; base?: number; center?: V3; opacity?: number }> = ({ R, H, base = 0.8, center = [TANK.x, 0, TANK.z], opacity = 1 }) => {
   const mat = useToon(colors.molasses, { transparent: opacity < 1, opacity });
   const geo = useMemo(() => {
+    // a mound that is highest at the front: height rises from the center to a rounded crest at R
     const pts: THREE.Vector2[] = [];
-    const n = 24;
-    const crest = Math.min(R * 0.35, 9);
-    pts.push(new THREE.Vector2(0.01, base));
+    const n = 28;
+    const crest = Math.min(R * 0.3, 8);
     for (let i = 0; i <= n; i++) {
-      const r = (R - crest) * (i / n);
-      pts.push(new THREE.Vector2(Math.max(0.01, r), base + (H - base) * Math.pow(i / n, 3) * 0.6));
+      const u = i / n;
+      const r = (R - crest) * u;
+      pts.push(new THREE.Vector2(Math.max(0.01, r), base + (H - base) * (0.55 + 0.4 * u * u)));
     }
-    // the rounded front
-    for (let i = 0; i <= 10; i++) {
-      const u = i / 10;
+    for (let i = 1; i <= 12; i++) {
+      const u = i / 12;
       const r = R - crest + crest * Math.sin((u * Math.PI) / 2);
-      const h = base + (H - base) * (0.6 + 0.4 * Math.cos(u * Math.PI * 0.5)) * (1 - u * u * 0.98);
+      const h = base + (H - base) * 0.95 * Math.cos((u * Math.PI) / 2);
       pts.push(new THREE.Vector2(r, Math.max(0.02, h)));
     }
-    pts.push(new THREE.Vector2(R + 0.3, 0.02));
+    pts.push(new THREE.Vector2(R + 0.4, 0.02));
+    pts.reverse();
     return new THREE.LatheGeometry(pts, 64);
   }, [R, H, base]);
   if (R <= 0.1) return null;

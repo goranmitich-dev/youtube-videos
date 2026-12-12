@@ -13,9 +13,11 @@ type Cue = { name: string; file: string; from: number; dur: number; vol: number;
 
 /** The sound-effects cue list, in video order. Only short sounds and ambiences, no droning beds. */
 export const sfxCues = (): Cue[] => {
+  const c: Cue[] = [];
   const add = (name: string, file: string, from: number, dur: number, vol: number, extra: Partial<Cue> = {}) =>
+    c.push({ name, file, from: Math.max(0, from), dur, vol, ...extra });
   const q = cueFrame;
-  void q; void beat;
+  void add; void q; void beat; void S; void REMIND_FROM; void REMIND_VO_DELAY; void REMIND_WORDS;
   return c.sort((a, b) => a.from - b.from);
 };
 

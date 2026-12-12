@@ -14,7 +14,7 @@ export const Clock: React.FC<{ text: string; sub?: string; from?: number; red?: 
   const p = useEnter(from);
   return (
     <div style={{ position: "absolute", top: 70, left: 80, opacity: p, translate: `${(1 - p) * -30}px 0px`, background: "rgba(0,0,0,0.75)", border: `2px solid ${red ? colors.redBright : "rgba(255,255,255,0.3)"}`, padding: "12px 26px" }}>
-      <div style={{ fontFamily: fonts.mono, fontWeight: 600, fontSize: 54, color: red ? "#ff8a7a" : colors.garage, letterSpacing: 3 }}>{text}</div>
+      <div style={{ fontFamily: fonts.mono, fontWeight: 600, fontSize: 54, color: red ? "#ff8a7a" : colors.amber, letterSpacing: 3 }}>{text}</div>
       {sub ? <div style={{ fontFamily: fonts.mono, fontWeight: 600, fontSize: 24, color: colors.white, letterSpacing: 3, opacity: 0.8 }}>{sub}</div> : null}
     </div>
   );
