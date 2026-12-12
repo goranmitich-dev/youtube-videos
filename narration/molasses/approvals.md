@@ -5,7 +5,7 @@
 - Voiceover recorded 2026-12-12; **owner reviewing the audio** (2026-12-13) before the storyboard.
 
 ## Caps
-- **Voiceover:** cap 12,000 credits (≈ $2.40). Spent 4,662.
+- **Voiceover:** cap 12,000 credits (≈ $2.40). Spent 5,026.
 - **Music and sound effects:** cap **2,000 credits** (≈ $0.40) per video (owner, 2026-12-13: "double the music and sound effect credit cap to 2,000 per video"). No droning beds; no crash or siren sounds.
 - **Total spend cap:** 15,000 ElevenLabs credits (≈ $3). Ask before going over.
 
@@ -22,4 +22,5 @@
 | Reminder clip | 50 |
 | Voiceover part2 | 1,523 |
 | Voiceover part3 | 1,268 |
-| **Total** | **4,662** (≈ $0.93) |
+| Leak passage re-take (owner's notes: question on "corner", funnier "painted it brown") | 364 |
+| **Total** | **5,026** (≈ $1.01) |

@@ -12,3 +12,4 @@
   - part3: sections 12–15, the lawsuit, the diagnosis, what changed, the end with the closing like-and-subscribe line (445 words), 154.3 s — 1,268 credits
 - **Cost:** 4,662 credits (about $0.84 at ElevenLabs' quoted price; about $0.93 at the playbook's $0.20 per 1,000).
 - **Voiceover:** part1–part3 joined with 0.65 s gaps: `public/molasses/voiceover.wav`, 559.7 s (9:20). The reminder clip is placed separately.
+- **Re-take (owner's notes, 2026-12-13):** the leak passage ("The first time they filled it…" to "…the same color as the leak.") re-recorded with direction tags: [incredulous] on "Not a drip in one corner? No." ("No." added), [dry, amused]/[deadpan] on "They painted the tank... brown.", [wry] on the joke. Spliced into part1 at 180.95 s (original kept as `tts/part1-orig.mp3`). 364 credits. Voiceover now 562.2 s.
