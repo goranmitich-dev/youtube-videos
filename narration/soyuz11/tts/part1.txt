@@ -1,0 +1,29 @@
+June thirtieth, nineteen seventy-one. The steppe of Kazakhstan, just after four in the morning. A Soviet space capsule comes down under its parachute, right where it was supposed to, and lands softly.
+
+The recovery team runs over and knocks on the side. Nobody knocks back.
+
+Inside are three cosmonauts. They have just spent more than three weeks on the world's first space station. All three are dead. And on the outside, the capsule doesn't have a scratch.
+
+They are still the only people who have ever died in space. Not on the launch pad. Not in the atmosphere. Above it.
+
+Nothing exploded. Nothing burned. What killed them was one small valve, and a decision made years earlier about what the crew would wear.
+
+I'm an engineer, and to me this is a project post-mortem. So let's do one.
+
+By the end of nineteen sixty-nine, the race to the Moon was over. Apollo eleven had landed, and the Soviet Moon rocket, the N-one, had blown up on both of its test flights.
+
+So the Soviet program changed the goal. If you can't be first on the Moon, be first to live in space. Build a station, keep people on it for weeks, and do it before the Americans launch theirs.
+
+The station was called Salyut one. It was supposed to launch on April twelfth, nineteen seventy-one, ten years to the day after Yuri Gagarin's flight. It went up a week late, on April nineteenth. In the space business, a week late counts as early.
+
+The first crew flew up a few days later, on Soyuz ten. They reached the station and touched the docking port, but the latches never locked. After hours of trying, they came home without ever opening the hatch.
+
+So the next crew would be the first people to actually live on a space station. That flight was Soyuz eleven.
+
+The crew picked for Soyuz eleven was Alexei Leonov, Valery Kubasov, and Pyotr Kolodin. Leonov was already famous. In nineteen sixty-five, he had made the first walk in space.
+
+A few days before launch, a medical X-ray showed a spot on Kubasov's lung. The doctors thought it might be tuberculosis. Under the mission rules, if one member of a crew was out, the whole crew was out.
+
+So the backup crew flew instead. Georgy Dobrovolsky, the commander, on his first flight. Vladislav Volkov, the flight engineer, the only one of the three who had been to space before. And Viktor Patsayev, a research engineer who had helped design the station they were about to move into.
+
+Swapping the whole team, not one person, is actually good practice. A crew trains together until they work like one machine. You don't swap out one part of that machine a few days before launch.
