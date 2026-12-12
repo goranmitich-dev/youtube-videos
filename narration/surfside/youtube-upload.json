@@ -4,61 +4,62 @@
  "category": 28,
  "vidiqUploadId": "8afcc9be-66b9-433c-b10a-fa1f3a88d9e9",
  "vidiqPostId": "84821671-d176-4549-b64f-c5a856dfb130",
- "status": "draft (private) with the v3 render (owner reviewed and approved the video and all five Shorts); waiting for the owner's 'post it'; no YouTube video ID yet",
+ "status": "on YouTube as private (sent via vidIQ); owner schedules the release in YouTube Studio",
  "shorts": [
   {
-   "id": null,
+   "id": "FcNof1gPYpQ",
    "title": "How a Concrete Slab Fails at a Column #Shorts",
    "privacy": "private",
    "file": "out/shorts/surfside-Punching.mp4",
    "vidiqUploadId": "c205c5bf-43ab-41b7-a405-bd553f051c65",
    "vidiqPostId": "64b4ec1b-efe2-4ea0-abfa-f27d3eae6b09",
    "draftRevision": "34b14b2e",
-   "status": "vidIQ draft (private), not published"
+   "status": "on YouTube as private; owner schedules in YouTube Studio"
   },
   {
-   "id": null,
+   "id": "BI6qr2SO8Sk",
    "title": "The Condo That Didn't Match Its Own Drawings #Shorts",
    "privacy": "private",
    "file": "out/shorts/surfside-Drawings.mp4",
    "vidiqUploadId": "4dfd037c-660b-4f51-85f7-3f0d92e18f78",
    "vidiqPostId": "8573185c-ea3d-4fd6-a11c-583450997e1d",
    "draftRevision": "fe5f7f1f",
-   "status": "vidIQ draft (private), not published"
+   "status": "on YouTube as private; owner schedules in YouTube Studio"
   },
   {
-   "id": null,
+   "id": "fZSqJwG162Q",
    "title": "The Repair That Kept Moving to Next Year #Shorts",
    "privacy": "private",
    "file": "out/shorts/surfside-Budget.mp4",
    "vidiqUploadId": "1f823e5f-6e6f-4b60-b27b-d066c8dbf9d0",
    "vidiqPostId": "e2aa0e52-2c81-43e4-b483-cf1de6b01b37",
    "draftRevision": "ae0a50a7",
-   "status": "vidIQ draft (private), not published"
+   "status": "on YouTube as private; owner schedules in YouTube Studio"
   },
   {
-   "id": null,
+   "id": "t0CMNskp554",
    "title": "Three Weeks of Warnings That Didn't Look Like Warnings #Shorts",
    "privacy": "private",
    "file": "out/shorts/surfside-Signs.mp4",
    "vidiqUploadId": "dd4b6230-3919-4274-90e8-346765963c21",
    "vidiqPostId": "5c22103f-7a4a-410f-b42d-d372304370c1",
    "draftRevision": "a2f3fab1",
-   "status": "vidIQ draft (private), not published"
+   "status": "on YouTube as private; owner schedules in YouTube Studio"
   },
   {
-   "id": null,
+   "id": "893VU_9Dn1k",
    "title": "Why the Surfside Condo Collapsed, in 5 Symptoms #Shorts",
    "privacy": "private",
    "file": "out/shorts/surfside-Diagnosis.mp4",
    "vidiqUploadId": "1c6f3a2c-a87f-4cce-ab9e-a3e8ba92976b",
    "vidiqPostId": "5f0877f0-be78-44cd-8b0f-d2dfe19de2e1",
    "draftRevision": "1da0eeb4",
-   "status": "vidIQ draft (private), not published"
+   "status": "on YouTube as private; owner schedules in YouTube Studio"
   }
  ],
  "previousUploadIds": [
   "68141eb7-a6a9-4031-9c1c-cb71f7209efa"
  ],
- "draftRevision": "acabad61"
+ "draftRevision": "acabad61",
+ "id": "tBEicTu6E-M"
 }
