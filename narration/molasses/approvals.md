@@ -23,6 +23,8 @@
 | --- | --- |
 | Voiceover: 4 parts (Davith, eleven_v4): 1,112 + 809 + 842 + 1,611 | 4,374 |
 | Like-and-subscribe clip reused from Surfside/Hyatt | 0 |
+| Sound effects: 22 reused from earlier videos; 2 new (rivets shearing, flood surge), 8.3 each | 17 |
+| **Total** | **4,391 (≈ $0.88)** |
 
 ## Publishing rule
 Uploads go up private; public, unlisted or scheduled only on the owner's explicit approval per item.
