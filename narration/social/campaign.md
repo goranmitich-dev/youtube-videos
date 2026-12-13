@@ -129,9 +129,9 @@ The YouTube Shorts you already scheduled for Dec 12–17 stay as they are. The c
 | Week | Theme | Daily clips | Weekly extras |
 |---|---|---|---|
 | **0** (Dec 12–13) | Setup | — | Steps 1–8; TikTok warm-up |
-| **1** (Dec 14–20) | **"When software fails"** | AI team ×3, Ariane 5 ×4 | LinkedIn post 1 (Ariane 5: "The test nobody ran") · Instagram/Threads intro post (pinned) |
+| **1** (Dec 14–20) | **"When software fails"** | AI team ×3, Ariane 5 ×4 | LinkedIn: **Hyatt post went up early, Sat Dec 12** (`linkedin-post-1-hyatt.md`); Ariane 5 post ("The test nobody ran") this week · Instagram/Threads intro post (pinned) |
 | **2** (Dec 21–27) | **"Ignored warnings"** | Vasa ×2, Hyatt ×2, Gimli ×2, AI team ×1 | LinkedIn post 2 (Vasa: "The red flag that became a footnote"). Lighter on Dec 24–25: holiday traffic is low |
-| **3** (Dec 28–Jan 3) | **"What if?"** | Orbit ×3, Grid ×2, Ariane 5 ×1, best-of repost ×1 | LinkedIn post 3 (Hyatt: "Checked or just seen?") · first Reddit post (Ariane 5 or Gimli) |
+| **3** (Dec 28–Jan 3) | **"What if?"** | Orbit ×3, Grid ×2, Ariane 5 ×1, best-of repost ×1 | LinkedIn post 3 (Gimli or Surfside; Hyatt already posted) · first Reddit post (Ariane 5 or Gimli) |
 | **4** (Jan 4–10) | **"Buildings"**, with the Surfside release | Surfside ×5 + 2 best performers | LinkedIn post 4 (Surfside: "The repair that kept moving to next year") · Reddit post 2 · optional $20–50 boost on the best clip |
 
 **Every clip on every platform:** hook in the first 2 s, burned-in captions, end card "Full story on YouTube", music credit in the caption, AI-voice label where the platform asks, a pinned comment pointing to the full video, and replies to comments in the first hour.
@@ -147,7 +147,7 @@ The YouTube Shorts you already scheduled for Dec 12–17 stay as they are. The c
 ### TikTok first-video caption (with the first AI clip)
 > New here: I break down engineering failures like a project post-mortem. Start with this one. Would you have shut it down? #AI #engineering #tech #aiagents
 
-### LinkedIn post 1 (Week 1, you post; add the Ariane 5 video link in the first comment, not the post, because LinkedIn shows posts with links to fewer people)
+### LinkedIn post 2 (Week 1; Hyatt was post 1, Dec 12; you post; add the Ariane 5 video link in the first comment, not the post, because LinkedIn shows posts with links to fewer people)
 > In 1996, Europe launched a brand-new rocket. It lasted 37 seconds.
 >
 > The cause wasn't a broken part. It was one number that didn't fit: a 64-bit value squeezed into 16 bits, in code reused from the previous rocket, where it had worked fine for years.
