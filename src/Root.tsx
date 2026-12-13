@@ -27,6 +27,8 @@ import { SurfShortCompositions } from "./surfside/Shorts";
 import { MolShortCompositions } from "./molasses/Shorts";
 import { SurfsideCompositions } from "./surfside/SurfsideVideo";
 import { MolassesCompositions } from "./molasses/MolassesVideo";
+import { SoyuzCompositions } from "./soyuz11/SoyuzVideo";
+import { SoyuzPreviews } from "./soyuz11/three/scenes";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -56,6 +58,8 @@ export const RemotionRoot: React.FC = () => {
       <A5Previews />
       <SurfsideCompositions />
       <MolassesCompositions />
+      <SoyuzCompositions />
+      <SoyuzPreviews />
       <SurfPreviews />
       <MolPreviews />
       <Shot2OptionCompositions />
