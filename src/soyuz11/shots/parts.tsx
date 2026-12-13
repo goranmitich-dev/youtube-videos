@@ -240,7 +240,7 @@ export const CapsuleCut: React.FC<CapsuleCutProps> = ({
 
 // ---------- Mission profile: orbit → burn → separation → entry → parachute ----------
 
-export const PROFILE = { x0: 180, x1: 1740, yOrbit: 300, yGround: 860 };
+export const PROFILE = { x0: 180, x1: 1690, yOrbit: 300, yGround: 860 };
 /** Path from orbit to the ground; t 0..1 → screen point. */
 export const profilePoint = (t: number): [number, number] => {
   const { x0, x1, yOrbit, yGround } = PROFILE;
@@ -295,11 +295,11 @@ export const Profile: React.FC<{
         <g opacity={radioCut}>
           {[0, 1, 2].map((i) => {
             const [x, y] = profilePoint(0.05 + i * 0.12);
-            return <path key={i} d={`M ${x} ${y - 30} q 20 -24 40 0 q 20 24 40 0`} fill="none" stroke={colors.ok} strokeWidth={5} />;
+            return <path key={i} d={`M ${x - 40} ${y + 50} q 20 -24 40 0 q 20 24 40 0`} fill="none" stroke={colors.ok} strokeWidth={5} />;
           })}
           {(() => {
             const [x, y] = profilePoint(STAGES.sep);
-            return <path d={`M ${x - 20} ${y - 60} L ${x + 20} ${y - 20} M ${x + 20} ${y - 60} L ${x - 20} ${y - 20}`} stroke={colors.redBright} strokeWidth={8} />;
+            return <path d={`M ${x - 20} ${y + 24} L ${x + 20} ${y + 64} M ${x + 20} ${y + 24} L ${x - 20} ${y + 64}`} stroke={colors.redBright} strokeWidth={8} />;
           })()}
         </g>
       ) : null}
@@ -308,10 +308,11 @@ export const Profile: React.FC<{
         if (q <= 0) return null;
         const [x, y] = profilePoint(STAGES[k]);
         const above = k === "burn" || k === "sep";
+        const side = k === "chute" || k === "land"; // beside the point: above it the steep line runs through the text
         return (
           <g key={k} opacity={q}>
             <circle cx={x} cy={y} r={14} fill={k === "sep" && bolts > 0 ? colors.gold : INK} stroke={OUT} strokeWidth={3} />
-            <text x={x} y={above ? y - 40 : y - 34} textAnchor={k === "land" ? "end" : "middle"} fontFamily={fonts.mono} fontWeight={600} fontSize={30} fill={INK} letterSpacing={2}>
+            <text x={side ? x + 28 : x} y={side ? y + 10 : above ? y - 40 : y - 34} textAnchor={side ? "start" : "middle"} fontFamily={fonts.mono} fontWeight={600} fontSize={30} fill={INK} letterSpacing={2}>
               {names[k]}
             </text>
           </g>
@@ -419,7 +420,7 @@ export const PressureGauge: React.FC<{ x: number; y: number; v: number; r?: numb
         return <line key={i} x1={x + Math.sin(b) * (r - 34)} y1={y - Math.cos(b) * (r - 34)} x2={x + Math.sin(b) * (r - 12)} y2={y - Math.cos(b) * (r - 12)} stroke={OUT} strokeWidth={i % 5 ? 4 : 8} />;
       })}
       <path d={`M ${x + Math.sin(a0) * (r - 50)} ${y - Math.cos(a0) * (r - 50)} A ${r - 50} ${r - 50} 0 0 1 ${x + Math.sin(a0 + 0.5) * (r - 50)} ${y - Math.cos(a0 + 0.5) * (r - 50)}`} fill="none" stroke={colors.redBright} strokeWidth={14} />
-      <text x={x} y={y + r * 0.55} textAnchor="middle" fontFamily={fonts.mono} fontWeight={600} fontSize={30} fill={OUT} letterSpacing={3}>
+      <text x={x} y={y + r + 60} textAnchor="middle" fontFamily={fonts.mono} fontWeight={600} fontSize={30} fill={INK} letterSpacing={3}>
         CABIN PRESSURE
       </text>
       <line x1={x} y1={y} x2={x + Math.sin(a) * (r - 40)} y2={y - Math.cos(a) * (r - 40)} stroke={colors.redBright} strokeWidth={10} strokeLinecap="round" />

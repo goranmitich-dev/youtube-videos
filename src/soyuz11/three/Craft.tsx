@@ -7,6 +7,8 @@ import { colors } from "../theme";
 
 export type V3 = [number, number, number];
 const OUT = "#14161c";
+/** Ink outline. The offset pushes the shell's depth back so it never ties with the hull it wraps (that tie shimmered on moving craft). */
+const Ol: React.FC = () => <Outlines thickness={1} color={OUT} polygonOffset polygonOffsetFactor={4} />;
 
 export const useToon = (color: string, extra: Partial<THREE.MeshToonMaterialParameters> = {}) => {
   const g = toonGradient();
@@ -49,7 +51,7 @@ const Panel: React.FC<{ side: 1 | -1 }> = ({ side }) => {
     <group position={[side * (1.15 + 1.85), -1.25, 0]}>
       <mesh material={cell}>
         <boxGeometry args={[3.5, 1.55, 0.05]} />
-        <Outlines thickness={1} color={OUT} />
+        <Ol />
       </mesh>
       {[-0.9, 0, 0.9].map((x) => (
         <mesh key={x} position={[x, 0, 0.04]} material={frame}>
@@ -81,11 +83,11 @@ export const Soyuz: React.FC<SoyuzProps> = ({ explode = 0, sepFront = 0, sepBack
         <group position={[0, -e - sepBack, 0]}>
           <mesh position={[0, -SM_LEN / 2, 0]} material={hull}>
             <cylinderGeometry args={[1.12, 1.12, SM_LEN - 0.6, 24]} />
-            <Outlines thickness={1} color={OUT} />
+            <Ol />
           </mesh>
           <mesh position={[0, -SM_LEN + 0.3, 0]} material={skirt}>
             <cylinderGeometry args={[1.12, 1.36, 0.6, 24]} />
-            <Outlines thickness={1} color={OUT} />
+            <Ol />
           </mesh>
           <mesh position={[0, -0.12, 0]} material={skirt}>
             <cylinderGeometry args={[1.0, 1.12, 0.24, 24]} />
@@ -103,15 +105,15 @@ export const Soyuz: React.FC<SoyuzProps> = ({ explode = 0, sepFront = 0, sepBack
       <group>
         <mesh position={[0, -0.07, 0]} material={shield}>
           <cylinderGeometry args={[1.08, 1.02, 0.12, 24]} />
-          <Outlines thickness={1} color={OUT} />
+          <Ol />
         </mesh>
         <mesh position={[0, DM_LEN * 0.42, 0]} material={dm}>
           <cylinderGeometry args={[0.82, 1.08, DM_LEN * 0.84, 24]} />
-          <Outlines thickness={1} color={OUT} />
+          <Ol />
         </mesh>
         <mesh position={[0, DM_LEN * 0.84, 0]} material={dm}>
           <sphereGeometry args={[0.82, 24, 10, 0, Math.PI * 2, 0, Math.PI / 2]} />
-          <Outlines thickness={1} color={OUT} />
+          <Ol />
         </mesh>
         <mesh position={[0.62, DM_LEN * 0.55, 0.6]} rotation={[0, Math.PI / 4, 0]} material={win}>
           <boxGeometry args={[0.04, 0.22, 0.22]} />
@@ -127,11 +129,11 @@ export const Soyuz: React.FC<SoyuzProps> = ({ explode = 0, sepFront = 0, sepBack
         <group position={[0, e + sepFront, 0]}>
           <mesh position={[0, DM_LEN + OM_R * 0.92, 0]} material={om}>
             <sphereGeometry args={[OM_R, 24, 16]} />
-            <Outlines thickness={1} color={OUT} />
+            <Ol />
           </mesh>
           <mesh position={[0, DM_LEN + OM_R * 1.92 + 0.3, 0]} material={probe}>
             <cylinderGeometry args={[0.08, 0.3, 0.6, 12]} />
-            <Outlines thickness={1} color={OUT} />
+            <Ol />
           </mesh>
           {[-1, 1].map((s) => (
             <mesh key={s} position={[s * 0.9, DM_LEN + OM_R * 1.5, 0.3]} rotation={[0, 0, s * 0.9]} material={probe}>
@@ -158,7 +160,7 @@ export const Salyut: React.FC<{ lights?: number; shake?: number; fire?: number }
   const seg = (r0: number, r1: number, y0: number, y1: number, m: THREE.Material, key: string) => (
     <mesh key={key} position={[0, (y0 + y1) / 2, 0]} material={m}>
       <cylinderGeometry args={[r1, r0, y1 - y0, 24]} />
-      <Outlines thickness={1} color={OUT} />
+      <Ol />
     </mesh>
   );
   const panels = (y: number, w: number, key: string) =>
@@ -166,7 +168,7 @@ export const Salyut: React.FC<{ lights?: number; shake?: number; fire?: number }
       <group key={key + s} position={[s * (1.2 + w / 2), y, 0]}>
         <mesh material={cell}>
           <boxGeometry args={[w, 1.7, 0.05]} />
-          <Outlines thickness={1} color={OUT} />
+          <Ol />
         </mesh>
       </group>
     ));
@@ -215,15 +217,15 @@ export const Rocket: React.FC<{ flame?: number; f?: number }> = ({ flame = 0, f 
     <group>
       <mesh position={[0, 14, 0]} material={body}>
         <cylinderGeometry args={[1.35, 1.35, 26, 20]} />
-        <Outlines thickness={1} color={OUT} />
+        <Ol />
       </mesh>
       <mesh position={[0, 29.5, 0]} material={body}>
         <cylinderGeometry args={[1.3, 1.3, 5, 20]} />
-        <Outlines thickness={1} color={OUT} />
+        <Ol />
       </mesh>
       <mesh position={[0, 34.5, 0]} material={body}>
         <cylinderGeometry args={[0.5, 1.4, 5, 20]} />
-        <Outlines thickness={1} color={OUT} />
+        <Ol />
       </mesh>
       <mesh position={[0, 38.5, 0]} material={dark}>
         <cylinderGeometry args={[0.08, 0.2, 3, 8]} />
@@ -234,7 +236,7 @@ export const Rocket: React.FC<{ flame?: number; f?: number }> = ({ flame = 0, f 
           <group key={i} position={[Math.cos(a) * 2.3, 0, Math.sin(a) * 2.3]} rotation={[Math.sin(a) * 0.07, 0, -Math.cos(a) * 0.07]}>
             <mesh position={[0, 9.5, 0]} material={body}>
               <cylinderGeometry args={[0.25, 1.3, 19, 16]} />
-              <Outlines thickness={1} color={OUT} />
+              <Ol />
             </mesh>
             {flame > 0 ? (
               <>
@@ -307,11 +309,11 @@ export const Helicopter: React.FC<{ rotor?: number }> = ({ rotor = 0 }) => {
     <group>
       <mesh position={[0, 1.5, 0]} rotation={[0, 0, Math.PI / 2]} material={body}>
         <capsuleGeometry args={[1.2, 6, 6, 12]} />
-        <Outlines thickness={1} color={OUT} />
+        <Ol />
       </mesh>
       <mesh position={[-6.5, 2.0, 0]} rotation={[0, 0, Math.PI / 2 - 0.08]} material={body}>
         <cylinderGeometry args={[0.25, 0.5, 6, 8]} />
-        <Outlines thickness={1} color={OUT} />
+        <Ol />
       </mesh>
       <mesh position={[0, 3.0, 0]} rotation={[0, rotor, 0]} material={dark}>
         <boxGeometry args={[16, 0.06, 0.35]} />
