@@ -355,7 +355,8 @@ export const Parachute: React.FC<{ open?: number; height?: number; collapse?: nu
 
 const Tufts: React.FC<{ seed?: number; n?: number; spread?: number }> = ({ seed = 3, n = 900, spread = 260 }) => {
   const ref = useRef<THREE.InstancedMesh>(null);
-  const mat = useToon("#6c6a42");
+  // Flat (unlit) color: toon bands on tiny cones flip from frame to frame under a moving camera.
+  const mat = useMemo(() => new THREE.MeshBasicMaterial({ color: "#665a2c" }), []);
   const geo = useMemo(() => new THREE.ConeGeometry(0.22, 0.45, 5), []);
   useLayoutEffect(() => {
     const r = rng(seed);

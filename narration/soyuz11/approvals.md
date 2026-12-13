@@ -3,6 +3,7 @@
 - Topic chosen 2026-12-12: "Soyuz 11: The Three Cosmonauts Who Died in Space".
 - Script approved 2026-12-12: "approved, go ahead and record the voiceover".
 - Voiceover approved 2026-12-13: "voiceover approved, go ahead with the storyboard".
+- Storyboard approved 2026-12-13: "storyboard approved, go ahead and build the chapters".
 
 ## Caps
 - **Voiceover:** cap 12,000 credits (≈ $2.40). Spent 5,021.
