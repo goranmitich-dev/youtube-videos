@@ -152,7 +152,7 @@ const Shot42: React.FC = () => {
           { k: "CABIN", v: "SHIRTSLEEVE ENVIRONMENT", hi: ramp(f, b2, b2 + 12) },
         ]}
       />
-      <StampBox text="AS DESIGNED" x={1290} y={330} p={ramp(f, b1 + 2, b1 + 10)} rot={-8} size={64} />
+      <StampBox text="AS DESIGNED" x={1320} y={760} p={ramp(f, b1 + 2, b1 + 10)} rot={-8} size={64} />
       <BeatTag
         items={[
           { at: 2, text: "NOT AN OVERSIGHT" },
@@ -277,8 +277,8 @@ const Shot47: React.FC = () => {
   const ex = ramp(f, 10, 40);
   const call = (cue: string) => ramp(f, at(47, cue) - 2, at(47, cue) + 8);
   const callouts: { t: string; x: number; y: number; lx: number; ly: number; q: number }[] = [
-    { t: "AIR SUPPLY", x: 1340, y: 300, lx: 1110, ly: 380, q: call("S67:air") },
-    { t: "HOSES", x: 1400, y: 520, lx: 1040, ly: 520, q: call("S67:hoses") },
+    { t: "AIR SUPPLY", x: 1480, y: 330, lx: 1250, ly: 440, q: call("S67:air") },
+    { t: "HOSES", x: 1470, y: 640, lx: 1090, ly: 560, q: call("S67:hoses") },
     { t: "ROOM TO MOVE", x: 440, y: 330, lx: 850, ly: 420, q: call("S67:room") },
     { t: "WEIGHT", x: 460, y: 700, lx: 880, ly: 760, q: call("S67:weight") },
   ];
@@ -342,15 +342,15 @@ const Shot49: React.FC = () => {
   const h = at(49, "S69:hull");
   const hp = ramp(f, h, h + 14);
   const green = ramp(f, b + 2, b + 20);
-  const lab = (t: string, x: number, y: number, q: number, color = INK) => (
-    <div style={{ position: "absolute", left: x, top: y, translate: "-50% -50%", opacity: q, ...mono, fontSize: 36, letterSpacing: 5, color, whiteSpace: "nowrap" }}>{t}</div>
+  const lab = (t: string, x: number, y: number, q: number, color = INK, size = 36) => (
+    <div style={{ position: "absolute", left: x, top: y, translate: "-50% -50%", opacity: q, ...mono, fontSize: size, letterSpacing: 5, color, whiteSpace: "nowrap" }}>{t}</div>
   );
   return (
     <Navy>
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 55%, rgba(0,0,0,0) 30%, rgba(0,0,0,0.5) 70%)", opacity: ramp(f, 30, 60) }} />
       <CapsuleCut y={30} suits={1} hull={green > 0 ? "green" : null} hullP={green > 0 ? green : hp} />
-      {lab("CREW", CAP.cx, 560, ramp(f, 10, 22))}
-      {lab("FLIGHT SUITS ONLY", CAP.cx, 610, ramp(f, 16, 28), "#b9c8e6")}
+      {lab("CREW", CAP.cx, 440, ramp(f, 10, 22))}
+      {lab("FLIGHT SUITS ONLY", CAP.cx, 492, ramp(f, 16, 28), "#b9c8e6", 26)}
       {lab("VACUUM", 300, 420, ramp(f, at(49, "S69:vacuum") - 2, at(49, "S69:vacuum") + 10), "#8a8f99")}
       {lab("VACUUM", 1620, 420, ramp(f, at(49, "S69:vacuum") + 2, at(49, "S69:vacuum") + 14), "#8a8f99")}
       <svg width={1920} height={1080} style={{ position: "absolute", opacity: hp }}>
