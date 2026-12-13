@@ -23,20 +23,21 @@ export const sfxCues = (): Cue[] => {
   add("Steppe wind (capsule)", "wind", sh(7).from, 5 * S, 0.1, { fadeIn: 15, fadeOut: 30 });
 
   // Second place, crew
-  add("FIRST TO LIVE IN SPACE", "stamp", beat(16, 0) + 4, S, 0.4);
-  add("LATE", "stamp", sh(20).from + 34, S, 0.4);
-  add("EARLY", "ink-stamp", beat(20, 0) + 20, S, 0.35);
+  // Stamp sounds hit 11 frames (stamp) or 14 frames (ink-stamp) into the file: each lands with its picture, in a pause in the narration.
+  add("FIRST TO LIVE IN SPACE", "stamp", beat(16, 0) + 1, S, 0.25); // no pause nearby: quieter
+  add("LATE", "stamp", sh(20).from + 25, S, 0.3);
+  add("EARLY", "ink-stamp", beat(20, 0) + 14, S, 0.3);
 
   // Three seats
-  add("AS DESIGNED", "stamp", beat(42, 0) + 2, S, 0.4);
-  add("TWICE = STANDARD", "ink-stamp", beat(46, 0) + 2, S, 0.35);
-  add("NO ROOM", "stamp", sh(48).from + 40, S, 0.4);
+  add("AS DESIGNED", "stamp", beat(42, 0) - 17, S, 0.3);
+  add("TWICE = STANDARD", "ink-stamp", beat(46, 0) - 1, S, 0.3);
+  add("NO ROOM", "stamp", sh(48).from + 35, S, 0.3);
 
   // Twenty-three days
   add("Night launch", "launch", sh(50).from, 5 * S, 0.22, { fadeIn: 10, fadeOut: 30 });
   add("Docking", "servo", beat(51, 0) - 40, 2 * S, 0.18, { fadeOut: 15 });
   add("Hard dock", "click", beat(51, 0), S, 0.3);
-  add("NO", "stamp", beat(60, 0) + 2, S, 0.4);
+  add("NO", "stamp", beat(60, 0) + 17, S, 0.3);
   remindClicks().forEach((k, i) => add(`Reminder click ${i + 1}`, "click", REMIND_FROM + k, S, 0.35));
 
   // The ride home (no sounds at the accident)
@@ -48,12 +49,12 @@ export const sfxCues = (): Cue[] => {
   // The investigation
   add("Cause typed", "typewriter", q("S122:loss") - 4, 2 * S, 0.14, { fadeOut: 10 });
   add("Paperwork", "pages", sh(98).from + 2, S, 0.3);
-  add("CLASSIFIED", "stamp", sh(98).from + 26, S, 0.4);
-  add("SECRET", "stamp", q("S138:secret") - 6, S, 0.4);
+  add("CLASSIFIED", "stamp", sh(98).from + 34, S, 0.3);
+  add("SECRET", "stamp", q("S138:secret") + 1, S, 0.3);
 
   // The missing-margin syndrome
   add("Symptom 1", "pen", beat(105, 0) + 4, S, 0.25);
-  add("1971: NOBODY ASKED", "ink-stamp", q("S145:1971"), S, 0.3);
+  add("1971: NOBODY ASKED", "ink-stamp", q("S145:1971") + 14, S, 0.3);
   [106, 107, 108, 109].forEach((n, i) => add(`Symptom ${i + 2}`, "pen", sh(n).from + 6, S, 0.25));
 
   // End

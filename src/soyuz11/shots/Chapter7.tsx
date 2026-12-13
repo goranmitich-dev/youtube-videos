@@ -88,7 +88,7 @@ const Shot105: React.FC = () => {
       <div style={{ position: "absolute", left: 960, top: 940, translate: "-50% 0", opacity: ramp(f, b1 + 10, b1 + 22), ...mono, fontSize: 32, letterSpacing: 4, color: "#9aa6ba" }}>
         SUITS LEFT ON THE GROUND · 1964
       </div>
-      <StampBox text="1971: NOBODY ASKED" x={1400} y={300} size={44} p={ramp(f, by71, by71 + 10)} rot={-5} color={colors.gold} />
+      <StampBox text="1971: NOBODY ASKED" x={1400} y={300} size={44} p={ramp(f, by71 + 18, by71 + 28)} rot={-5} color={colors.gold} />
       <BeatTag items={[{ at: 0, text: "5 SYMPTOMS" }, { at: b0, text: "1. MARGIN REMOVED FOR A DEADLINE", color: colors.redBright }]} />
     </ChartThenFlash>
   );

@@ -152,7 +152,7 @@ const Shot42: React.FC = () => {
           { k: "CABIN", v: "SHIRTSLEEVE ENVIRONMENT", hi: ramp(f, b2, b2 + 12) },
         ]}
       />
-      <StampBox text="AS DESIGNED" x={1320} y={760} p={ramp(f, b1 + 2, b1 + 10)} rot={-8} size={64} />
+      <StampBox text="AS DESIGNED" x={1320} y={760} p={ramp(f, b1 - 14, b1 - 6)} rot={-8} size={64} />
       <BeatTag
         items={[
           { at: 2, text: "NOT AN OVERSIGHT" },
@@ -265,7 +265,7 @@ const Shot46: React.FC = () => {
   return (
     <Navy>
       <div style={{ position: "absolute", left: 960, top: 380, translate: "-50% -50%", opacity: ramp(f, 0, 8), ...mono, fontSize: 100, letterSpacing: 8, color: INK, whiteSpace: "nowrap" }}>ONCE = STUNT</div>
-      <StampBox text="TWICE = STANDARD" x={960} y={600} p={ramp(f, b + 2, b + 10)} color={colors.gold} rot={-3} size={86} />
+      <StampBox text="TWICE = STANDARD" x={960} y={600} p={ramp(f, b + 5, b + 13)} color={colors.gold} rot={-3} size={86} />
     </Navy>
   );
 };
@@ -330,7 +330,7 @@ const Shot48: React.FC = () => {
   return (
     <Navy>
       <CapsuleCut y={30} pressure={press} hull={red > 0 ? "red" : null} hullP={red} />
-      <StampBox text="NO ROOM" x={960} y={420} p={ramp(f, 40, 48)} size={84} />
+      <StampBox text="NO ROOM" x={960} y={420} p={ramp(f, 38, 46)} size={84} />
     </Navy>
   );
 };

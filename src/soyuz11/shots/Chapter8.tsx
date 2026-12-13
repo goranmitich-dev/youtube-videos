@@ -6,7 +6,7 @@ import { colors, fonts } from "../theme";
 import { OrbitScene, SalyutFlying } from "../three/scenes";
 import { at, beatAt, ramp, shotLen, TopTag } from "./common";
 import { BeatTag } from "./Chapter3";
-import { CAP, CapsuleCut, CrewCard, INK, Navy, OUT } from "./parts";
+import { CAP, CapsuleCut, SEAT_DX3, CrewCard, INK, Navy, OUT } from "./parts";
 
 const mono = { fontFamily: fonts.mono, fontWeight: 600 } as const;
 const C = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
@@ -154,7 +154,7 @@ const Shot115: React.FC = () => {
   return (
     <Navy>
       <CapsuleCut seats={3} />
-      {[-170, 0, 170].map((dx, i) => (
+      {SEAT_DX3.map((dx, i) => (
         <SuitTag key={dx} x={CAP.cx + dx + 20} y={560} p={ramp(f, t + i * 4, t + i * 4 + 10)} />
       ))}
       <TopTag from={4}>3 SEATS RETURN, WITH SUITS</TopTag>

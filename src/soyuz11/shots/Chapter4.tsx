@@ -396,7 +396,7 @@ const Shot60: React.FC = () => {
         <div style={{ ...mono, fontSize: 26, letterSpacing: 4, color: "#5a4a30" }}>MISSION CONTROL · NOTE</div>
         <div style={{ fontFamily: fonts.serif, fontWeight: 700, fontSize: 84, color: colors.ink, marginTop: 8, whiteSpace: "nowrap" }}>ABANDON STATION?</div>
       </div>
-      <StampBox text="NO" x={1330} y={650} p={ramp(f, b + 2, b + 10)} size={100} rot={-10} />
+      <StampBox text="NO" x={1330} y={650} p={ramp(f, b + 20, b + 28)} size={100} rot={-10} />
       <BeatTag
         items={[
           { at: 2, text: "ABANDON?" },

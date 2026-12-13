@@ -176,7 +176,7 @@ const Shot20: React.FC = () => {
   return (
     <Navy>
       <Calendar {...APRIL} x={760} y={560} scale={0.82} ring={slide < 0.5 ? 12 : 19} ringP={slide < 0.5 ? 1 - slide * 2 : slide * 2 - 1} marks={{ 12: { text: "PLANNED", p: 1 - slide, color: colors.gold }, 19: { text: "LAUNCHED", p: slide, color: colors.gold } }} />
-      <StampBox text="LATE" x={1560} y={330} p={ramp(f, 34, 42)} strike={ramp(f, b + 6, b + 18)} />
+      <StampBox text="LATE" x={1560} y={330} p={ramp(f, 28, 36)} strike={ramp(f, b + 6, b + 18)} />
       <StampBox text="EARLY*" x={1560} y={500} p={ramp(f, b + 20, b + 28)} color={colors.gold} rot={-4} />
       <div style={{ position: "absolute", left: 1560, top: 590, translate: "-50% 0", opacity: ramp(f, b + 28, b + 38), ...mono, fontSize: 26, letterSpacing: 3, color: colors.gold, whiteSpace: "nowrap" }}>*BY SPACE STANDARDS</div>
       <TopTag from={4}>LAUNCHED: APRIL 19</TopTag>

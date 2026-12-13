@@ -63,9 +63,12 @@ export const Mark: React.FC<{ kind: "check" | "cross"; x: number; y: number; s?:
 
 /** Geometry of the cutaway (screen px). Bell: shield at the bottom, narrow at the top. */
 export const CAP = { cx: 960, base: 800, w: 640, top: 280 };
+/** Couch x offsets from CAP.cx. Shifted left: a couch's back rest leans right, and centered couches poked through the right wall. */
+export const SEAT_DX3 = [-200, -35, 130];
+export const SEAT_DX2 = [-140, 80];
 export const VALVES: [number, number][] = [
-  [CAP.cx - 150, 742],
-  [CAP.cx + 150, 742],
+  [CAP.cx - 210, 742],
+  [CAP.cx + 120, 742],
 ];
 
 export type CapsuleCutProps = {
@@ -161,7 +164,7 @@ export const CapsuleCut: React.FC<CapsuleCutProps> = ({
 }) => {
   const { cx, base, w, top } = CAP;
   const hullColor = hull === "green" ? colors.ok : hull === "red" ? colors.redBright : INK;
-  const seatXs = seats === 3 ? [cx - 170, cx, cx + 170] : [cx - 110, cx + 110];
+  const seatXs = (seats === 3 ? SEAT_DX3 : SEAT_DX2).map((d) => cx + d);
   const arrows = Array.from({ length: 4 }, (_, i) => i);
   return (
     <AbsoluteFill style={{ opacity: p, transform: `translate(${x}px, ${y}px) scale(${scale})`, transformOrigin: `${cx}px ${(base + top) / 2}px` }}>
@@ -227,7 +230,7 @@ export const CapsuleCut: React.FC<CapsuleCutProps> = ({
         ) : null}
         {/* marker by the valve */}
         {marker > 0 ? (
-          <g transform={`translate(${VALVES[0][0] - 60} ${VALVES[0][1] - 40})`} opacity={marker}>
+          <g transform={`translate(${VALVES[0][0] + 62} ${VALVES[0][1] - 6})`} opacity={marker}>
             <circle r={18 + 6 * marker} fill="none" stroke={colors.gold} strokeWidth={5} />
             <circle r={8} fill={colors.gold} />
           </g>

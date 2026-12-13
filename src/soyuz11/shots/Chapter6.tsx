@@ -219,7 +219,7 @@ const Shot98: React.FC = () => {
           {i === 3 ? <Lines n={6} /> : null}
         </Sheet>
       ))}
-      <StampBox text="CLASSIFIED" x={980} y={540} p={ramp(f, 26, 36)} />
+      <StampBox text="CLASSIFIED" x={980} y={540} p={ramp(f, 35, 45)} />
       <TopTag from={2}>THE PAPERWORK</TopTag>
     </Navy>
   );
@@ -343,7 +343,7 @@ const Shot102: React.FC = () => {
         </div>
         <Lines n={4} />
       </Sheet>
-      <StampBox text="SECRET" x={1000} y={560} p={ramp(f, s - 6, s + 4)} size={110} />
+      <StampBox text="SECRET" x={1000} y={560} p={ramp(f, s + 2, s + 12)} size={110} />
       <TopTag from={4}>A STATE SECRET</TopTag>
     </Navy>
   );
