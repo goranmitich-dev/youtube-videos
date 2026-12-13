@@ -5,6 +5,8 @@
  "vidiqUploadId": "308df2f3-738a-487b-b90a-c6548010da69",
  "vidiqPostId": "6a4be885-3e47-44bd-9fb3-867b05a99b69",
  "draftRevision": "fea6b32e",
- "status": "vidIQ draft (private, no publish time, not published); waiting for the owner's review and 'post it'; no YouTube video ID yet",
- "render": "out/molasses-full.mp4 (9:29.6, 17,087 frames, -14.1 LUFS, peak -1.2 dBFS)"
+ "status": "uploaded to YouTube as PRIVATE on 2026-12-12 (owner said upload private); not public; owner adds thumbnail and schedules release in Studio",
+ "render": "out/molasses-full.mp4 (9:29.6, 17,087 frames, -14.1 LUFS, peak -1.2 dBFS)",
+ "youtubeVideoId": "_w3Q_xxxUFc",
+ "url": "https://www.youtube.com/watch?v=_w3Q_xxxUFc"
 }
