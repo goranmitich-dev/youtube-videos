@@ -8,7 +8,7 @@ import { colors } from "../theme";
 export type V3 = [number, number, number];
 const OUT = "#14161c";
 /** Ink outline. The offset pushes the shell's depth back so it never ties with the hull it wraps (that tie shimmered on moving craft). */
-const Ol: React.FC = () => <Outlines thickness={1} color={OUT} polygonOffset polygonOffsetFactor={4} />;
+export const Ol: React.FC = () => <Outlines thickness={1} color={OUT} polygonOffset polygonOffsetFactor={4} />;
 
 export const useToon = (color: string, extra: Partial<THREE.MeshToonMaterialParameters> = {}) => {
   const g = toonGradient();

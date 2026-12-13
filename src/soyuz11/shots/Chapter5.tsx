@@ -74,7 +74,7 @@ const Shot66: React.FC = () => {
       <Profile marker={pos} labels={{ burn: 1, sep: ramp(f, 86, 96) }} bolts={b} />
       <div style={{ position: "absolute", left: mx, top: my - 110, translate: "-50% -50%", opacity: ramp(f, 10, 20), background: colors.gold, padding: "4px 14px", ...mono, fontSize: 30, letterSpacing: 2, color: colors.ink }}>+{Math.round(m * 12)} MIN</div>
       <ModuleStrip x={560} y={760} bolts={b} />
-      <div style={{ position: "absolute", left: 1400, top: 800, translate: "-50% 0", opacity: b, ...mono, fontSize: 28, letterSpacing: 3, color: colors.gold, whiteSpace: "nowrap" }}>EXPLOSIVE BOLTS</div>
+      <div style={{ position: "absolute", left: 560, top: 840, translate: "-50% 0", opacity: b, ...mono, fontSize: 28, letterSpacing: 3, color: colors.gold, whiteSpace: "nowrap" }}>EXPLOSIVE BOLTS</div>
       <TopTag from={4}>+12 MIN · EXPLOSIVE BOLTS</TopTag>
     </Navy>
   );
@@ -142,7 +142,7 @@ const AirArrows: React.FC<{ x: number; y: number; dir: 1 | -1; p: number; f: num
     {[0, 1, 2, 3].map((i) => {
       const t = ((f / 26 + i / 4) % 1 + 1) % 1;
       const a = -Math.PI / 2 - 0.9 + i * 0.6;
-      const r = dir > 0 ? 170 - t * 120 : 50 + t * 120;
+      const r = dir > 0 ? 130 - t * 90 : 40 + t * 90;
       const ax = x + Math.cos(a) * r;
       const ay = y + Math.sin(a) * r;
       const rot = (a * 180) / Math.PI + (dir > 0 ? 180 : 0);
