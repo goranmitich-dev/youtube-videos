@@ -25,3 +25,4 @@
 | Voiceover part3 | 1,498 |
 | Voiceover part4 | 974 |
 | **Total** | **5,021** (≈ $1.00) |
+- SFX list approved 2026-12-13 (library sounds only); drawn-only (no archival photos); full render approved: "sfx approved, keep it drawn-only, go ahead with the full render".
