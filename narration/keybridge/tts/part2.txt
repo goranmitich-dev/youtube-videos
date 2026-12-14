@@ -1,0 +1,37 @@
+Now the other half. On Monday, March twenty-fifth, Dali was in port in Baltimore, getting ready to leave.
+
+That day, it lost all power twice. The first time, a crew member working on the exhaust system closed a damper by mistake. The second time, a generator ran short of fuel pressure and shut down.
+
+The crew got the power back both times. To do it, they switched over to the ship's second transformer, the one that takes power from the generators down to the voltage most of the ship runs on. That second transformer hadn't been used for at least seven months. Ships are supposed to alternate between the two anyway, so nothing about the switch was strange.
+
+Two more details from that day matter later.
+
+The generators were being fed fuel by a flushing pump. That's a pump meant for maintenance jobs, like cleaning out fuel lines. The crew had been running the generators on it for at least seven months. Unlike the proper supply pumps, it doesn't restart by itself after a blackout. Someone has to go two decks down and start it by hand.
+
+And the main breakers were set to manual. In automatic, the ship would bring its power back in about ten seconds after a blackout. In manual, somebody has to close them by hand.
+
+None of that makes a ship lose power. It just makes it slow to get the power back.
+
+And inside the switchboard of that second transformer, there was one wire that had never been pushed all the way in. Nobody knew. Hold that thought.
+
+At about twenty to one on Tuesday morning, Dali leaves its berth. Two harbor pilots are on board, local experts who guide big ships through the channel. Two tugboats help it out, and then, as usual in Baltimore, the tugs let go.
+
+At twenty-five past one, the ship is about three ship lengths from the bridge, doing about nine knots, a little over ten miles an hour.
+
+Then the breaker on that second transformer trips open. The lights go out. The pumps that cool the main engine stop, and eight seconds later the engine shuts itself down. The steering pumps stop. The rudder stops answering.
+
+In the engine control room, the electrician closes the breakers by hand. The lights come back after fifty-eight seconds. The main engine doesn't. And the flushing pump, the one that doesn't restart by itself, hasn't.
+
+The senior pilot calls for tugs. Through the pilots' dispatcher, he asks for the bridge to be closed to traffic.
+
+At twenty-seven minutes past one, the generators run short of fuel. Second blackout. The pilot orders the anchor dropped, but its brake is stuck. He orders the bow thruster, a small sideways propeller in the bow, full to port. It doesn't respond. Its pumps lost power in the first blackout.
+
+And here's the part of this story that worked. Police officers at both ends of the bridge park their cars across the lanes. Forty-eight seconds before the ship arrives, the bridge is clear of traffic.
+
+But the road crew is out in the middle of the span, on a break in their trucks. Nobody has a quick way to reach them.
+
+At nine seconds past one twenty-nine, Dali hits the southwest pier at about seven miles an hour.
+
+The pier was never designed for that. The ship pushes on it with more than four times the sideways force it can hold. Thirteen seconds later, the pier collapses, and the spans it was holding up go with it. Part of the bridge comes down across the ship's bow.
+
+Two of the eight people on the bridge survive. One climbs out of his truck's window in the water. The inspector working with the crew runs to a part of the bridge that stays up. Six men from the road crew die. They came from Mexico and Central America, and they were working overnight so the morning traffic could get through.
