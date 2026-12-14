@@ -1,0 +1,1250 @@
+{
+ "title": "The Day a Cargo Ship Brought Down a Major American Bridge",
+ "notes": "cue = sentence number (S#) from the voiceover, optionally with a word. Low-poly toon 3D: the Key Bridge (approach spans, steel through-truss over the channel, two main piers with dolphins and fenders), Dali (container ship), tugs, the harbor at night, police cars at the bridge ends, the planned cable-stayed bridge. 2D navy-grid diagrams for the ship's electrical and fuel systems, the terminal block, thermal scan, force and risk charts, maps. Sensitivity: nobody shown on the bridge as it falls; the collapse only as a static line drawing (dashed outlines, no falling motion, no vehicles); the road crew only as parked work trucks before the impact; no names on screen except the end card's memorial line; nobody blamed by name; legal cases only as 'still in court'; no crash or collapse sound effects. Humor only about paperwork, rules and hardware. Archive photos: public-domain only (U.S. government), no identifiable people.",
+ "end_tail_seconds": 0,
+ "shots": [
+  {
+   "chapter": "Hook"
+  },
+  {
+   "cue": "S1",
+   "type": "3D",
+   "visual": "Night over the Patapsco River: dark water, the lit Key Bridge far off on the horizon (low-poly truss arch, a string of roadway lights). Slow push-in. Date tag types on.",
+   "text": "MARCH 26, 2024"
+  },
+  {
+   "cue": "S2",
+   "type": "2D",
+   "visual": "Inset map: Baltimore harbor, the river running out to Chesapeake Bay, the bridge marked across the mouth; clock tag.",
+   "text": "BALTIMORE · 01:25"
+  },
+  {
+   "cue": "S3",
+   "type": "3D",
+   "visual": "Dali, low-poly container ship (stacked colored boxes, white superstructure aft, lit), slides down the channel toward camera; the bridge glows in the distance ahead of it.",
+   "text": "~1,000 FT · TOWARD A 47-YEAR-OLD BRIDGE"
+  },
+  {
+   "cue": "S4",
+   "type": "3D",
+   "visual": "Same shot: every light on the ship snaps off at once; the hull goes to a dark silhouette against the bridge lights.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S4:out",
+   "type": "3D",
+   "visual": "Hold on the dark ship drifting; only the bridge lights remain.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S5",
+   "type": "2D",
+   "visual": "Clean line drawing of the bridge's truss on navy; a clock tag counts 01:25 → 01:29; the drawing stops at full, then the center spans fade to a dashed outline (no motion, no figures).",
+   "text": "4 MINUTES LATER"
+  },
+  {
+   "cue": "S6",
+   "type": "2D",
+   "visual": "Six small gold work lights in a row on navy, as on a road crew's trucks; they dim one by one. No people, no names.",
+   "text": "6 MEN OF THE ROAD CREW"
+  },
+  {
+   "chapter": "What we're doing"
+  },
+  {
+   "cue": "S7",
+   "type": "3D",
+   "visual": "Daylight-toon fly-past of Dali: the name DALI on the stern, Singapore flag shape, containers stacked high.",
+   "text": "DALI"
+  },
+  {
+   "cue": "S8",
+   "type": "Archive photo",
+   "visual": "Public-domain photo of the intact Francis Scott Key Bridge (before 2024), slow zoom; parchment tag.",
+   "text": "FRANCIS SCOTT KEY BRIDGE · 1977"
+  },
+  {
+   "cue": "S9",
+   "type": "2D",
+   "visual": "NTSB-style case folder on navy; a calendar strip runs 20 MONTHS; pages stack.",
+   "text": "20 MONTHS OF INVESTIGATION"
+  },
+  {
+   "cue": "S10",
+   "type": "2D",
+   "visual": "Macro line drawing: one thin control wire, gold, on navy.",
+   "text": "ONE WIRE"
+  },
+  {
+   "cue": "S11",
+   "type": "2D kinetic",
+   "visual": "The wire shrinks to one item on a three-line checklist.",
+   "text": "NEVER THE WHOLE STORY"
+  },
+  {
+   "cue": "S12",
+   "type": "2D kinetic",
+   "visual": "Checklist line 2: A BRIDGE ONE SHIP CAN KNOCK DOWN (pier icon).",
+   "text": ""
+  },
+  {
+   "cue": "S12:forty",
+   "type": "2D kinetic",
+   "visual": "Checklist line 3: ship silhouettes growing left to right with years 1977 → 2024.",
+   "text": "40 YEARS · NOBODY CHECKS",
+   "beat": true
+  },
+  {
+   "cue": "S13",
+   "type": "2D",
+   "visual": "Post-mortem form with blank fields (PROJECT, ROOT CAUSE, CONTRIBUTING FACTORS, LESSONS); a pen writes PROJECT: KEY BRIDGE.",
+   "text": "PROJECT POST-MORTEM"
+  },
+  {
+   "cue": "S14",
+   "type": "2D",
+   "visual": "The pen underlines the form's title.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S14:one",
+   "type": "Title card",
+   "visual": "Parchment title card.",
+   "text": "THE DAY A CARGO SHIP BROUGHT DOWN A MAJOR AMERICAN BRIDGE",
+   "pause_after": "S14",
+   "seconds": 2
+  },
+  {
+   "chapter": "A bridge for 1977"
+  },
+  {
+   "cue": "S15",
+   "type": "2D",
+   "visual": "Map of Baltimore harbor, 1960s style (sepia lines); the existing harbor tunnel drawn under the water.",
+   "text": "1960s · A SECOND CROSSING"
+  },
+  {
+   "cue": "S16",
+   "type": "2D",
+   "visual": "A dashed second tunnel draws across the outer harbor.",
+   "text": "PLAN: A TUNNEL",
+   "beat": true
+  },
+  {
+   "cue": "S17",
+   "type": "2D",
+   "visual": "Bid card: BUDGET bar, then BIDS bar overshooting off the card; the tunnel line is erased and a bridge line draws in its place.",
+   "text": "BIDS OVER BUDGET → A BRIDGE"
+  },
+  {
+   "cue": "S18",
+   "type": "2D kinetic",
+   "visual": "Pros card with one line.",
+   "text": "ONE ADVANTAGE"
+  },
+  {
+   "cue": "S19",
+   "type": "2D",
+   "visual": "Tunnel entrance sign with a hazmat diamond crossed out.",
+   "text": "NO HAZMAT IN THE HARBOR TUNNELS"
+  },
+  {
+   "cue": "S20",
+   "type": "2D",
+   "visual": "A small tanker-truck icon drives across the new bridge line.",
+   "text": "THE BRIDGE COULD TAKE THEM",
+   "beat": true
+  },
+  {
+   "cue": "S21",
+   "type": "3D",
+   "visual": "Daytime, the bridge whole: long approach spans on piers, then the steel through-truss arching over the channel. Slow aerial drift. Date box.",
+   "text": "OPENED 1977"
+  },
+  {
+   "cue": "S22",
+   "type": "3D",
+   "visual": "Camera tracks along the deck level beside the bridge; dimension callouts draw on.",
+   "text": "4 LANES · 1.6 MI · MAIN SPAN 1,200 FT"
+  },
+  {
+   "cue": "S23",
+   "type": "2D",
+   "visual": "Map: Fort McHenry and a small 1814 ship icon about 100 yards from the future bridge line; a line drawing of a flag over the fort.",
+   "text": "STAR-SPANGLED BANNER · 1814"
+  },
+  {
+   "cue": "S24",
+   "type": "2D kinetic",
+   "visual": "A commuter-traffic sign appears beside the flag.",
+   "text": ""
+  },
+  {
+   "cue": "S25",
+   "type": "3D",
+   "visual": "Close on the two main piers either side of the channel; the camera orbits the southwest pier at the waterline.",
+   "text": "2 MAIN PIERS"
+  },
+  {
+   "cue": "S26",
+   "type": "2D",
+   "visual": "Design code booklet, 1969 edition; a search for 'SHIP COLLISION' returns nothing.",
+   "text": "1969 CODE: NOTHING ON SHIP STRIKES"
+  },
+  {
+   "cue": "S27",
+   "type": "3D",
+   "visual": "Around each pier: four round concrete dolphins rise into place, then a fender of concrete and timber wraps the pier's base.",
+   "text": "4 DOLPHINS"
+  },
+  {
+   "cue": "S27:crushable",
+   "type": "3D",
+   "visual": "Labels pin to the fender.",
+   "text": "CRUSHABLE FENDER · CONCRETE + TIMBER",
+   "beat": true
+  },
+  {
+   "cue": "S28",
+   "type": "2D",
+   "visual": "Size card: a 1970s container ship silhouette against the pier protection.",
+   "text": "SIZED FOR 1970s SHIPS"
+  },
+  {
+   "cue": "S29",
+   "type": "2D",
+   "visual": "Counter: CONTAINERS 2,000–3,000.",
+   "text": "2,000–3,000 CONTAINERS"
+  },
+  {
+   "chapter": "The ships got bigger"
+  },
+  {
+   "cue": "S30",
+   "type": "2D",
+   "visual": "Ship silhouettes grow left to right across the card, decade by decade.",
+   "text": "THE SHIPS KEPT GROWING"
+  },
+  {
+   "cue": "S31",
+   "type": "2D",
+   "visual": "Panama Canal map inset: old locks vs. the new wider locks; a big ship passes through.",
+   "text": "2016 · NEW PANAMA LOCKS"
+  },
+  {
+   "cue": "S31:East",
+   "type": "2D",
+   "visual": "Arrow from Panama up to the U.S. East Coast.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S32",
+   "type": "2D",
+   "visual": "Baltimore pin lights up.",
+   "text": "BALTIMORE WANTED THEM",
+   "beat": true
+  },
+  {
+   "cue": "S33",
+   "type": "3D",
+   "visual": "Port terminal in toon style: a berth deepens (water color darkens), tall ship-to-shore cranes rise.",
+   "text": "DEEPER BERTHS · BIGGER CRANES"
+  },
+  {
+   "cue": "S34",
+   "type": "2D kinetic",
+   "visual": "Green check.",
+   "text": "IT WORKED",
+   "beat": true
+  },
+  {
+   "cue": "S35",
+   "type": "2D",
+   "visual": "Bar chart of U.S. ports by cars handled; Baltimore's bar on top.",
+   "text": "#1 U.S. PORT FOR CARS"
+  },
+  {
+   "cue": "S36",
+   "type": "3D",
+   "visual": "Dali side-on in open water.",
+   "text": "DALI"
+  },
+  {
+   "cue": "S37",
+   "type": "2D",
+   "visual": "Spec data box types out beside a side elevation of Dali.",
+   "text": "BUILT 2015 · ~980 FT · ~10,000 CONTAINERS"
+  },
+  {
+   "cue": "S38",
+   "type": "2D",
+   "visual": "Container count fills: 4,700 boxes; weight gauge to ~100,000 tons.",
+   "text": "4,700 CONTAINERS · ~100,000 TONS"
+  },
+  {
+   "cue": "S39",
+   "type": "2D",
+   "visual": "Map back on the bridge; a small marker on the southwest pier.",
+   "text": "HIT ONCE BEFORE"
+  },
+  {
+   "cue": "S40",
+   "type": "2D",
+   "visual": "Date box 1980; a small ship icon drifts into the southwest pier's fender.",
+   "text": "1980 · STEERING LOST"
+  },
+  {
+   "cue": "S41",
+   "type": "2D",
+   "visual": "Scale comparison: the 1980 ship's silhouette next to Dali's: about one tenth.",
+   "text": "~1/10 OF DALI"
+  },
+  {
+   "cue": "S42",
+   "type": "2D",
+   "visual": "Fender drawing crumples and the small ship stops against it.",
+   "text": "THE FENDER DID ITS JOB"
+  },
+  {
+   "cue": "S43",
+   "type": "2D",
+   "visual": "The fender redraws exactly as before; a 'REBUILT AS ORIGINAL' stamp.",
+   "text": "REBUILT · SAME DESIGN"
+  },
+  {
+   "cue": "S44",
+   "type": "2D",
+   "visual": "Florida map inset; Sunshine Skyway Bridge line drawing in a storm (rain lines); a freighter icon.",
+   "text": "1980 · SUNSHINE SKYWAY, FLORIDA"
+  },
+  {
+   "cue": "S45",
+   "type": "2D",
+   "visual": "The bridge line drawing breaks at one span (static dashed gap). Gray memorial number.",
+   "text": "35 DIED"
+  },
+  {
+   "cue": "S46",
+   "type": "2D",
+   "visual": "A national bridge design guide (thick binder) gets a new tab: VESSEL COLLISION.",
+   "text": "NEW RULES: SHIP COLLISIONS"
+  },
+  {
+   "cue": "S47",
+   "type": "2D",
+   "visual": "Date box 1991; a new bridge icon gets a shield.",
+   "text": "FROM 1991: NEW BRIDGES DESIGNED FOR IT"
+  },
+  {
+   "cue": "S48",
+   "type": "2D kinetic",
+   "visual": "Old bridge icon gets a 'GRANDFATHERED' stamp.",
+   "text": "GRANDFATHERED"
+  },
+  {
+   "cue": "S49",
+   "type": "2D kinetic",
+   "visual": "An inspection checklist for old bridges stays blank.",
+   "text": "NO RE-CHECK REQUIRED",
+   "beat": true
+  },
+  {
+   "cue": "S50",
+   "type": "2D",
+   "visual": "Guide page: VULNERABILITY ASSESSMENT heading.",
+   "text": "VULNERABILITY ASSESSMENT"
+  },
+  {
+   "cue": "S51",
+   "type": "2D",
+   "visual": "Channel diagram: ship tracks pass the piers; a formula box multiplies ships × chance × consequence.",
+   "text": "SHIPS × CHANCE → RISK"
+  },
+  {
+   "cue": "S52",
+   "type": "2D",
+   "visual": "Assessment form for the Key Bridge, fields empty; red 'NOT PERFORMED' stamp.",
+   "text": "NEVER DONE"
+  },
+  {
+   "cue": "S53",
+   "type": "2D",
+   "visual": "Risk bar chart: ACCEPTABLE (small bar), KEY BRIDGE (bar ~30× taller, runs off the card).",
+   "text": "~30× THE ACCEPTABLE RISK"
+  },
+  {
+   "cue": "S54",
+   "type": "2D",
+   "visual": "Post-mortem form: CONTRIBUTING FACTOR 1 fills in.",
+   "text": "HALF ONE: THE BRIDGE"
+  },
+  {
+   "cue": "S55",
+   "type": "2D",
+   "visual": "Split card: 1977 ship vs 2024 ship under the same bridge arch.",
+   "text": "DESIGNED FOR ONE WORLD · STANDING IN ANOTHER"
+  },
+  {
+   "pause_after": "S55",
+   "seconds": 6.1,
+   "type": "2D",
+   "visual": "Like-and-subscribe card (separate clip remind.mp3, 5.25 s, starts 0.4 s in) with the LIKE / SUBSCRIBE / bell click demo.",
+   "text": "LIKING THIS VIDEO?"
+  },
+  {
+   "chapter": "The day before"
+  },
+  {
+   "cue": "S56",
+   "type": "3D",
+   "visual": "Dali at its berth in daylight, cranes above; post-mortem tag CONTRIBUTING FACTOR 2: THE SHIP.",
+   "text": "HALF TWO: THE SHIP"
+  },
+  {
+   "cue": "S57",
+   "type": "3D",
+   "visual": "Date box types on over the berth shot.",
+   "text": "MONDAY, MARCH 25 · IN PORT",
+   "beat": true
+  },
+  {
+   "cue": "S58",
+   "type": "2D",
+   "visual": "Ship's electrical one-line diagram in gold on navy: 4 generators → high-voltage switchboard → TRANSFORMER 1 / TRANSFORMER 2 → low-voltage switchboard.",
+   "text": "2 BLACKOUTS IN PORT"
+  },
+  {
+   "cue": "S59",
+   "type": "2D",
+   "visual": "Exhaust damper icon closes; the diagram goes dark.",
+   "text": "#1 · DAMPER CLOSED BY MISTAKE"
+  },
+  {
+   "cue": "S60",
+   "type": "2D",
+   "visual": "Fuel pressure gauge falls; generator icon stops.",
+   "text": "#2 · LOW FUEL PRESSURE"
+  },
+  {
+   "cue": "S61",
+   "type": "2D",
+   "visual": "Diagram relights.",
+   "text": "POWER RESTORED"
+  },
+  {
+   "cue": "S62",
+   "type": "2D",
+   "visual": "The path swaps: TRANSFORMER 1 grays out, TRANSFORMER 2 lights.",
+   "text": "SWITCHED TO TRANSFORMER 2"
+  },
+  {
+   "cue": "S63",
+   "type": "2D",
+   "visual": "Calendar tag on TRANSFORMER 2.",
+   "text": "UNUSED FOR 7+ MONTHS"
+  },
+  {
+   "cue": "S64",
+   "type": "2D kinetic",
+   "visual": "A maintenance note: 'ALTERNATE TRANSFORMERS'; a check mark.",
+   "text": "NORMAL PRACTICE"
+  },
+  {
+   "cue": "S65",
+   "type": "2D kinetic",
+   "visual": "Two blank sticky notes appear on the form.",
+   "text": "2 MORE DETAILS"
+  },
+  {
+   "cue": "S66",
+   "type": "2D",
+   "visual": "Fuel system diagram: tank → FLUSHING PUMP → generators; the proper SUPPLY PUMPS sit unused beside it.",
+   "text": "GENERATORS ON THE FLUSHING PUMP"
+  },
+  {
+   "cue": "S67",
+   "type": "2D",
+   "visual": "Flushing pump label tag: 'FOR MAINTENANCE · CLEANING FUEL LINES'.",
+   "text": "A MAINTENANCE PUMP"
+  },
+  {
+   "cue": "S68",
+   "type": "2D",
+   "visual": "Calendar tag on the pump.",
+   "text": "7+ MONTHS LIKE THIS"
+  },
+  {
+   "cue": "S69",
+   "type": "2D",
+   "visual": "Side-by-side: SUPPLY PUMP with an AUTO-RESTART tag; FLUSHING PUMP with 'NO AUTO-RESTART'.",
+   "text": "NO AUTO-RESTART"
+  },
+  {
+   "cue": "S70",
+   "type": "2D",
+   "visual": "Ship cross-section: a dotted path goes two decks down to the pump; a hand icon at a start button.",
+   "text": "RESTART BY HAND · 2 DECKS DOWN"
+  },
+  {
+   "cue": "S71",
+   "type": "2D",
+   "visual": "Breaker panel: mode switch set to MANUAL.",
+   "text": "BREAKERS: MANUAL"
+  },
+  {
+   "cue": "S72",
+   "type": "2D",
+   "visual": "Timer: AUTO restores power in ~10 s.",
+   "text": "AUTO: ~10 S"
+  },
+  {
+   "cue": "S73",
+   "type": "2D",
+   "visual": "Timer: MANUAL: '?' with a hand icon.",
+   "text": "MANUAL: BY HAND"
+  },
+  {
+   "cue": "S74",
+   "type": "2D kinetic",
+   "visual": "Card: 'CAUSES BLACKOUTS: NO'.",
+   "text": ""
+  },
+  {
+   "cue": "S75",
+   "type": "2D kinetic",
+   "visual": "Second line: 'MAKES RECOVERY SLOW: YES'.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S76",
+   "type": "2D",
+   "visual": "Zoom into TRANSFORMER 2's switchboard: a row of terminal blocks; one wire glows faintly, not quite seated.",
+   "text": "ONE WIRE, NOT PUSHED ALL THE WAY IN"
+  },
+  {
+   "cue": "S77",
+   "type": "2D",
+   "visual": "Hold on the glowing wire.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S78",
+   "type": "2D kinetic",
+   "visual": "A pin marker on the wire; the drawing pulls back and dims.",
+   "text": "HOLD THAT THOUGHT",
+   "beat": true
+  },
+  {
+   "chapter": "Four minutes"
+  },
+  {
+   "cue": "S79",
+   "type": "3D",
+   "visual": "Night: Dali leaves the berth, lights on; date and clock tag.",
+   "text": "TUESDAY · ~00:40 · DEPARTS"
+  },
+  {
+   "cue": "S80",
+   "type": "3D",
+   "visual": "Bridge wing of the ship in toon style, lit windows; no faces (silhouettes far back).",
+   "text": "2 HARBOR PILOTS ABOARD"
+  },
+  {
+   "cue": "S81",
+   "type": "3D",
+   "visual": "Two tugboats ease Dali off the berth, then cast off and peel away.",
+   "text": "2 TUGS · THEN RELEASED"
+  },
+  {
+   "cue": "S82",
+   "type": "2D",
+   "visual": "Channel map: Dali's track runs from the harbor toward the bridge; distance markers to the bridge; speed gauge.",
+   "text": "01:25 · ~3 SHIP LENGTHS · 8.9 KN (~10 MPH)"
+  },
+  {
+   "cue": "S83",
+   "type": "2D",
+   "visual": "One-line diagram: TRANSFORMER 2's breaker symbol flips open.",
+   "text": "BREAKER TRIPS"
+  },
+  {
+   "cue": "S84",
+   "type": "2D",
+   "visual": "The whole diagram goes dark; ship silhouette icon goes black.",
+   "text": "BLACKOUT #1 · 01:25",
+   "beat": true
+  },
+  {
+   "cue": "S85",
+   "type": "2D",
+   "visual": "Engine cooling pump icons stop; an 8-second timer runs, then MAIN ENGINE: SHUTDOWN.",
+   "text": "ENGINE COOLING LOST → ENGINE STOPS"
+  },
+  {
+   "cue": "S86",
+   "type": "2D",
+   "visual": "Steering gear pumps stop.",
+   "text": "STEERING PUMPS STOP"
+  },
+  {
+   "cue": "S87",
+   "type": "2D",
+   "visual": "Rudder icon on the stern; a wheel turns but the rudder stays put.",
+   "text": "NO STEERING",
+   "beat": true
+  },
+  {
+   "cue": "S88",
+   "type": "2D",
+   "visual": "Breaker panel: hand icon closes breakers one by one.",
+   "text": "BREAKERS CLOSED BY HAND"
+  },
+  {
+   "cue": "S89",
+   "type": "3D",
+   "visual": "The ship's lights come back on, dimly.",
+   "text": "LIGHTS BACK AFTER 58 S"
+  },
+  {
+   "cue": "S90",
+   "type": "2D",
+   "visual": "Status panel: MAIN ENGINE indicator stays red.",
+   "text": "MAIN ENGINE: STILL DOWN"
+  },
+  {
+   "cue": "S91",
+   "type": "2D",
+   "visual": "Same panel: FLUSHING PUMP row stays gray.",
+   "text": "FLUSHING PUMP: STILL OFF",
+   "beat": true
+  },
+  {
+   "cue": "S92",
+   "type": "2D",
+   "visual": "Radio wave icon from the ship toward two tug icons.",
+   "text": "PILOT CALLS FOR TUGS"
+  },
+  {
+   "cue": "S93",
+   "type": "2D",
+   "visual": "Call chain: SHIP → PILOTS' DISPATCHER → MDTA POLICE → 'CLOSE THE BRIDGE'.",
+   "text": "REQUEST: CLOSE THE BRIDGE"
+  },
+  {
+   "cue": "S94",
+   "type": "3D",
+   "visual": "Night: Dali, dimly lit, drifting close to the bridge now; overlay: clock 01:27 and generator fuel gauges dropping.",
+   "text": "01:27 · GENERATORS STARVE"
+  },
+  {
+   "cue": "S95",
+   "type": "3D",
+   "visual": "The ship goes dark again.",
+   "text": "BLACKOUT #2",
+   "beat": true
+  },
+  {
+   "cue": "S96",
+   "type": "2D",
+   "visual": "Anchor windlass drawing; a red 'BRAKE STUCK' tag.",
+   "text": "ANCHOR ORDERED · BRAKE STUCK"
+  },
+  {
+   "cue": "S97",
+   "type": "2D",
+   "visual": "Bow section drawing with a small sideways propeller tunnel; arrow 'FULL TO PORT'.",
+   "text": "BOW THRUSTER: FULL TO PORT"
+  },
+  {
+   "cue": "S98",
+   "type": "2D",
+   "visual": "The thruster arrow stays gray.",
+   "text": "NO RESPONSE",
+   "beat": true
+  },
+  {
+   "cue": "S99",
+   "type": "2D",
+   "visual": "Wire from the thruster's pumps traces back to the first blackout.",
+   "text": "ITS PUMPS LOST POWER IN BLACKOUT #1"
+  },
+  {
+   "cue": "S100",
+   "type": "2D kinetic",
+   "visual": "Card in green.",
+   "text": "THE PART THAT WORKED"
+  },
+  {
+   "cue": "S101",
+   "type": "3D",
+   "visual": "Night, both ends of the bridge: two police cars with light bars park across the lanes; brake lights of cars stopping beyond.",
+   "text": "POLICE BLOCK BOTH ENDS"
+  },
+  {
+   "cue": "S102",
+   "type": "2D",
+   "visual": "Top-down bridge diagram: the deck empties of car icons; timer shows 48 S before arrival.",
+   "text": "BRIDGE CLEAR OF TRAFFIC · 48 S TO SPARE"
+  },
+  {
+   "cue": "S103",
+   "type": "3D",
+   "visual": "Distant shot of the middle of the span: a few parked work trucks with amber lights, nobody visible. Held, still.",
+   "text": "ROAD CREW ON A BREAK IN THEIR TRUCKS"
+  },
+  {
+   "cue": "S104",
+   "type": "2D",
+   "visual": "Same top-down diagram: the trucks are marked; no line reaches them.",
+   "text": "NO QUICK WAY TO REACH THEM",
+   "pause_after": "S104",
+   "seconds": 2
+  },
+  {
+   "cue": "S105",
+   "type": "2D",
+   "visual": "Line drawing, top-down: the ship's outline reaches the southwest pier; clock 01:29:09. No motion of the bridge yet.",
+   "text": "01:29:09 · ~6.4 KN (~7 MPH)"
+  },
+  {
+   "cue": "S106",
+   "type": "2D",
+   "visual": "Pier elevation drawing: design capacity arrow.",
+   "text": "NOT DESIGNED FOR THIS"
+  },
+  {
+   "cue": "S107",
+   "type": "2D",
+   "visual": "Force bars: PIER CAPACITY vs. IMPACT FORCE (4×+).",
+   "text": "IMPACT > 4× PIER CAPACITY"
+  },
+  {
+   "cue": "S108",
+   "type": "2D",
+   "visual": "Line drawing of the truss (no vehicles, no people): the southwest pier outline goes dashed, and the spans it held fade to dashed outlines in place. 13 S tag.",
+   "text": "13 S LATER · PIER FAILS"
+  },
+  {
+   "cue": "S109",
+   "type": "2D",
+   "visual": "Dashed span outline over the ship's bow outline.",
+   "text": "SPAN ACROSS THE BOW"
+  },
+  {
+   "cue": "S110",
+   "type": "2D",
+   "visual": "Navy card, eight small gold dots; two stay lit.",
+   "text": "8 ON THE BRIDGE · 2 SURVIVED"
+  },
+  {
+   "cue": "S111",
+   "type": "2D",
+   "visual": "Gold dot 1 caption only (no drawing of people or water).",
+   "text": "ONE CLIMBED OUT OF HIS TRUCK"
+  },
+  {
+   "cue": "S112",
+   "type": "2D",
+   "visual": "Gold dot 2 caption.",
+   "text": "THE INSPECTOR RAN TO A SPAN THAT STAYED UP"
+  },
+  {
+   "cue": "S113",
+   "type": "2D",
+   "visual": "The six other dots dim to gray. Music only beneath.",
+   "text": "6 MEN OF THE ROAD CREW"
+  },
+  {
+   "cue": "S114",
+   "type": "2D",
+   "visual": "Plain card, quiet: country names in small type; then a morning-traffic line.",
+   "text": "FROM MEXICO & CENTRAL AMERICA · WORKING OVERNIGHT"
+  },
+  {
+   "chapter": "The investigation"
+  },
+  {
+   "cue": "S115",
+   "type": "Archive photo",
+   "visual": "Public-domain aerial of the wreckage with Dali under the fallen truss (daylight, no people visible); slow zoom.",
+   "text": "NTSB · 20 MONTHS"
+  },
+  {
+   "cue": "S116",
+   "type": "2D",
+   "visual": "Exploded diagram of the ship's electrical system, parts separating.",
+   "text": "PIECE BY PIECE"
+  },
+  {
+   "cue": "S117",
+   "type": "2D",
+   "visual": "Back to the switchboard drawing; the pinned wire glows.",
+   "text": "BLACKOUT #1: ONE WIRE"
+  },
+  {
+   "cue": "S118",
+   "type": "2D",
+   "visual": "Macro drawing: terminal block, spring clamps, control wires entering.",
+   "text": "TERMINAL BLOCK"
+  },
+  {
+   "cue": "S119",
+   "type": "2D",
+   "visual": "Each wire gets a printed label sleeve (wire numbers).",
+   "text": "LABEL SLEEVES"
+  },
+  {
+   "cue": "S120",
+   "type": "2D",
+   "visual": "Cutaway of the bad wire: the label sleeve shrunk too close to the bare end.",
+   "text": "LABEL TOO CLOSE TO THE END"
+  },
+  {
+   "cue": "S121",
+   "type": "2D",
+   "visual": "The wire tip stops short inside the clamp; gap highlighted.",
+   "text": "NOT FULLY INSERTED"
+  },
+  {
+   "cue": "S122",
+   "type": "2D",
+   "visual": "Calendar tag: 2015 → 2024.",
+   "text": "SINCE THE SHIP WAS BUILT"
+  },
+  {
+   "cue": "S123",
+   "type": "2D",
+   "visual": "Contact spark icon; the connection opens.",
+   "text": "CONTACT LOST"
+  },
+  {
+   "cue": "S124",
+   "type": "2D",
+   "visual": "Signal trace drops to zero; the breaker symbol opens.",
+   "text": "SIGNAL DROPS → BREAKER OPENS"
+  },
+  {
+   "cue": "S125",
+   "type": "2D kinetic",
+   "visual": "Big single word over the label drawing.",
+   "text": "A LABEL."
+  },
+  {
+   "cue": "S126",
+   "type": "2D kinetic",
+   "visual": "Subline.",
+   "text": "THE THING THAT PREVENTS MISTAKES",
+   "beat": true
+  },
+  {
+   "cue": "S127",
+   "type": "2D",
+   "visual": "Magnifier sweeps the switchboard drawing.",
+   "text": "IT COULD HAVE BEEN FOUND"
+  },
+  {
+   "cue": "S128",
+   "type": "2D",
+   "visual": "The magnifier becomes a thermal camera view (iron palette): the switchboard is purple, one terminal glows orange.",
+   "text": "THERMAL SCAN: HOT SPOT",
+   "beat": true
+  },
+  {
+   "cue": "S129",
+   "type": "2D kinetic",
+   "visual": "Tag on the camera.",
+   "text": "STANDARD INSPECTION TOOL",
+   "beat": true
+  },
+  {
+   "cue": "S130",
+   "type": "2D",
+   "visual": "Maintenance schedule sheet: THERMAL SCAN row absent; red stamp.",
+   "text": "NOT IN THE MAINTENANCE PLAN"
+  },
+  {
+   "cue": "S131",
+   "type": "2D",
+   "visual": "Recovery timeline bar: what slowed it.",
+   "text": "WHY RECOVERY WAS SLOW"
+  },
+  {
+   "cue": "S132",
+   "type": "2D",
+   "visual": "Item 1 on the bar.",
+   "text": "FLUSHING PUMP: NO RESTART"
+  },
+  {
+   "cue": "S133",
+   "type": "2D",
+   "visual": "Item 2: two timers, 58 S vs 10 S.",
+   "text": "MANUAL BREAKERS: 58 S, NOT 10"
+  },
+  {
+   "cue": "S134",
+   "type": "2D",
+   "visual": "Item 3.",
+   "text": "ENGINE TRIPPED ON LOST COOLING"
+  },
+  {
+   "cue": "S135",
+   "type": "2D",
+   "visual": "Green check beside 'CREW & PILOTS'.",
+   "text": "THE CREW REACTED QUICKLY"
+  },
+  {
+   "cue": "S136",
+   "type": "2D",
+   "visual": "Distance bar from the ship to the bridge runs out.",
+   "text": "NOT ENOUGH DISTANCE"
+  },
+  {
+   "cue": "S137",
+   "type": "Archive photo",
+   "visual": "Public-domain photo of the truss lying across Dali's bow (no people visible).",
+   "text": "\"IT WAS THE TRUSS\"?"
+  },
+  {
+   "cue": "S138",
+   "type": "2D",
+   "visual": "NTSB check of the truss: calculation sheet.",
+   "text": "THE NTSB CHECKED"
+  },
+  {
+   "cue": "S139",
+   "type": "2D kinetic",
+   "visual": "Red X over 'TRUSS'.",
+   "text": "NOT THE TRUSS",
+   "beat": true
+  },
+  {
+   "cue": "S140",
+   "type": "2D",
+   "visual": "Force bars again: 4×+.",
+   "text": "PIER: > 4× ITS CAPACITY"
+  },
+  {
+   "cue": "S141",
+   "type": "2D",
+   "visual": "Row of generic pier icons; all fail the same check.",
+   "text": "ANY PIER LIKE IT WOULD FAIL"
+  },
+  {
+   "cue": "S142",
+   "type": "2D",
+   "visual": "Finding card.",
+   "text": "NTSB: THE PLANNING"
+  },
+  {
+   "cue": "S143",
+   "type": "2D",
+   "visual": "Vulnerability assessment form returns with NOT PERFORMED.",
+   "text": "NO VULNERABILITY ASSESSMENT"
+  },
+  {
+   "cue": "S144",
+   "type": "2D",
+   "visual": "Top-down diagram: police radios linked; the work trucks have no link.",
+   "text": "NO WAY TO WARN THE ROAD CREW"
+  },
+  {
+   "cue": "S145",
+   "type": "2D",
+   "visual": "Timeline: police alerted → a dashed 'if warned' arrow reaches the trucks and they drive off the main span.",
+   "text": "\"MIGHT HAVE HAD TIME\""
+  },
+  {
+   "cue": "S146",
+   "type": "2D kinetic",
+   "visual": "Green credit card.",
+   "text": "IT ALSO GAVE CREDIT"
+  },
+  {
+   "cue": "S147",
+   "type": "2D",
+   "visual": "Three gold icons: pilot cap, dispatcher headset, police badge.",
+   "text": "PILOTS · DISPATCHER · POLICE",
+   "beat": true
+  },
+  {
+   "cue": "S148",
+   "type": "2D",
+   "visual": "U.S. map, empty.",
+   "text": "OTHER BRIDGES LIKE THIS?"
+  },
+  {
+   "cue": "S149",
+   "type": "2D",
+   "visual": "68 dots appear across 19 states.",
+   "text": "68 BRIDGES · 19 STATES · PRE-1991"
+  },
+  {
+   "cue": "S150",
+   "type": "2D",
+   "visual": "Envelope icons fly to each dot.",
+   "text": "LETTERS TO EVERY OWNER"
+  },
+  {
+   "chapter": "The grandfather-clause syndrome"
+  },
+  {
+   "cue": "S151",
+   "type": "2D",
+   "visual": "Post-mortem form: DIAGNOSIS field.",
+   "text": "DIAGNOSIS"
+  },
+  {
+   "cue": "S152",
+   "type": "2D",
+   "visual": "Diagnosis title written in.",
+   "text": "GRANDFATHER-CLAUSE SYNDROME",
+   "beat": true
+  },
+  {
+   "cue": "S153",
+   "type": "2D",
+   "visual": "Five numbered blank lines.",
+   "text": "5 SYMPTOMS",
+   "beat": true
+  },
+  {
+   "cue": "S154",
+   "type": "2D",
+   "visual": "Symptom 1 tag.",
+   "text": "1"
+  },
+  {
+   "cue": "S155",
+   "type": "2D",
+   "visual": "Two lines diverge: LOAD rises, DESIGN flat.",
+   "text": "THE LOAD CHANGED, THE DESIGN DIDN'T",
+   "beat": true
+  },
+  {
+   "cue": "S156",
+   "type": "2D",
+   "visual": "Small 1970s ship icon labeled 2–3K.",
+   "text": "BUILT FOR 2–3K CONTAINERS"
+  },
+  {
+   "cue": "S157",
+   "type": "2D",
+   "visual": "Big ship icon labeled ~10K, with port-project money icons.",
+   "text": "PORT BROUGHT IN ~10K"
+  },
+  {
+   "cue": "S158",
+   "type": "2D",
+   "visual": "Two project folders, no line between them.",
+   "text": "NOBODY CONNECTED THEM"
+  },
+  {
+   "cue": "S159",
+   "type": "2D",
+   "visual": "Symptom 2 tag.",
+   "text": "2"
+  },
+  {
+   "cue": "S160",
+   "type": "2D",
+   "visual": "Arrow pointing only forward on a rule page.",
+   "text": "THE RULE ONLY LOOKS FORWARD",
+   "beat": true
+  },
+  {
+   "cue": "S161",
+   "type": "2D",
+   "visual": "New bridge with shield.",
+   "text": "NEW BRIDGES: DESIGNED FOR IT"
+  },
+  {
+   "cue": "S162",
+   "type": "2D",
+   "visual": "Old bridge with GRANDFATHERED stamp.",
+   "text": "OLD BRIDGES: GRANDFATHERED",
+   "beat": true
+  },
+  {
+   "cue": "S163",
+   "type": "2D",
+   "visual": "1980 fender rebuilt 'AS WAS'.",
+   "text": "1980 · REBUILT AS IT WAS"
+  },
+  {
+   "cue": "S164",
+   "type": "2D kinetic",
+   "visual": "Card.",
+   "text": "A SENSIBLE WAY TO WRITE A RULE"
+  },
+  {
+   "cue": "S165",
+   "type": "2D kinetic",
+   "visual": "Second line.",
+   "text": "NOT A WAY TO MAKE A BRIDGE STRONGER"
+  },
+  {
+   "cue": "S166",
+   "type": "2D",
+   "visual": "Symptom 3 tag.",
+   "text": "3"
+  },
+  {
+   "cue": "S167",
+   "type": "2D",
+   "visual": "A 'TEMPORARY' tag on the flushing pump turns into 'STANDARD SETUP'.",
+   "text": "THE TEMPORARY FIX BECAME THE SETUP",
+   "beat": true
+  },
+  {
+   "cue": "S168",
+   "type": "2D",
+   "visual": "Calendar flips past months; the pump keeps running.",
+   "text": "EVERY DAY, FOR MONTHS"
+  },
+  {
+   "cue": "S169",
+   "type": "2D",
+   "visual": "The pump icon stops on the one day; red.",
+   "text": "UNTIL IT HAD TO RESTART ITSELF"
+  },
+  {
+   "cue": "S170",
+   "type": "2D",
+   "visual": "Symptom 4 tag.",
+   "text": "4"
+  },
+  {
+   "cue": "S171",
+   "type": "2D",
+   "visual": "The terminal block macro returns.",
+   "text": "NOBODY CHECKS THE TINY STUFF",
+   "beat": true
+  },
+  {
+   "cue": "S172",
+   "type": "2D",
+   "visual": "Millimeter ruler next to the label; '9 YEARS' tag.",
+   "text": "A FEW MM · 9 YEARS"
+  },
+  {
+   "cue": "S173",
+   "type": "2D",
+   "visual": "Thermal view hot spot again.",
+   "text": "A THERMAL SCAN WOULD SHOW IT",
+   "beat": true
+  },
+  {
+   "cue": "S174",
+   "type": "2D",
+   "visual": "Symptom 5 tag.",
+   "text": "5"
+  },
+  {
+   "cue": "S175",
+   "type": "2D",
+   "visual": "Warning arrows reach car icons, not the work trucks.",
+   "text": "WARNING REACHED THE CARS, NOT THE PEOPLE",
+   "beat": true
+  },
+  {
+   "cue": "S176",
+   "type": "2D",
+   "visual": "48 S timer, green.",
+   "text": "EVERY CAR STOPPED · 48 S TO SPARE"
+  },
+  {
+   "cue": "S177",
+   "type": "2D",
+   "visual": "Truck icons in the middle: three crossed-out signals.",
+   "text": "NO ALARM · NO RADIO CALL"
+  },
+  {
+   "cue": "S178",
+   "type": "2D",
+   "visual": "Summary strip 1: bridge icon.",
+   "text": "47-YEAR-OLD BRIDGE"
+  },
+  {
+   "cue": "S179",
+   "type": "2D",
+   "visual": "Strip 2: ship icon.",
+   "text": "9-YEAR-OLD SHIP",
+   "beat": true
+  },
+  {
+   "cue": "S180",
+   "type": "2D",
+   "visual": "Strip 3: one wire, glowing.",
+   "text": "ONE WIRE, NEVER PUSHED IN",
+   "beat": true
+  },
+  {
+   "chapter": "What changed"
+  },
+  {
+   "cue": "S181",
+   "type": "Archive photo",
+   "visual": "Public-domain photo of salvage cranes cutting the wreckage / the cleared channel (no identifiable people).",
+   "text": "CHANNEL REOPENED · JUNE 10 · ~50,000 TONS REMOVED"
+  },
+  {
+   "cue": "S182",
+   "type": "2D",
+   "visual": "Two money cards.",
+   "text": "~$102 MILLION (U.S.) · $2.25 BILLION (MARYLAND)"
+  },
+  {
+   "cue": "S183",
+   "type": "2D",
+   "visual": "Court building line drawing.",
+   "text": "CRIMINAL CASE: STILL IN COURT"
+  },
+  {
+   "cue": "S184",
+   "type": "3D",
+   "visual": "The planned new bridge in toon style: cable-stayed, two tall towers, piers set back from the channel with protection islands; daytime.",
+   "text": "NEW KEY BRIDGE · CABLE-STAYED"
+  },
+  {
+   "cue": "S185",
+   "type": "2D",
+   "visual": "Date box 2030; cost tag.",
+   "text": "PLANNED 2030 · > $4 BILLION"
+  },
+  {
+   "cue": "S186",
+   "type": "2D",
+   "visual": "Bridge-approach warning sign and gate drawing; a work-crew alert icon.",
+   "text": "NTSB: BRIDGE WARNING SYSTEMS · CREW ALERTS"
+  },
+  {
+   "cue": "S187",
+   "type": "2D",
+   "visual": "The 68 dots return on the U.S. map, each with a calculator icon.",
+   "text": "68 BRIDGES: DO THE MATH"
+  },
+  {
+   "chapter": "End"
+  },
+  {
+   "cue": "S188",
+   "type": "2D",
+   "visual": "Like-and-subscribe card with the click demo.",
+   "text": "LIKE & SUBSCRIBE"
+  },
+  {
+   "cue": "S190",
+   "type": "End card",
+   "visual": "Dawn over the river, the empty channel and calm water (low-poly); text fades up, then 20 s of plain end-screen space with the music fading.",
+   "text": "FRANCIS SCOTT KEY BRIDGE · 1977–2024 · IN MEMORY OF THE SIX MEN OF THE ROAD CREW",
+   "hold_after": "S193",
+   "hold_seconds": 22
+  }
+ ]
+}
