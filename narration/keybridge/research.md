@@ -41,3 +41,19 @@ Main sources read (December 2026): Wikipedia articles "Francis Scott Key Bridge 
 - Whether stronger pier protection would have stopped a ship of Dali's size: engineers disagree. Script doesn't claim it would have.
 - Original construction cost: sources give $60 M (construction) and $141 M (whole project). Not used.
 - Dali's crew conditions and the racist conspiracy theories: left out.
+
+## Checked against the NTSB documents (December 14, 2026)
+The environment now allows ntsb.gov. Read: board summary, final report MIR-25-40 (November 2025), bridge report MIR-25-10 (March 2025). Corrections made to the script:
+- **Fracture-critical truss was NOT a factor** (finding 1). Dali's impact force was more than 4x Pier 17's lateral capacity (5,509 kips); the pier failed 13 s after impact (0129:22) and took its spans with it. The script no longer blames the truss; it says so explicitly.
+- **Impact 0129:09 at 6.4 knots (7.4 mph)**, not 1:28:45 at 8 knots. First blackout 0125:00 at 8.9 knots, 3.3 ship lengths out (−4:09).
+- **No "mayday" in the record:** the pilots' dispatcher called MDTA at 0126:44 to close the bridge; the pilot-in-training made a sécurité call after 0127:23.
+- **Traffic:** officers told 0127:53, lanes blocked 0128:21; bridge clear of traffic ~48 s before impact.
+- **Workers:** seven highway workers + one inspector. One worker escaped through his window (rescued 0155); the inspector ran to Span 23. Contributing to the loss of life: no effective, immediate way to warn the workers; finding 18: if warned with the police, they might have driven to a part that didn't collapse.
+- **Transformer switch:** after the in-port blackouts the crew moved from TR2 (used exclusively for at least 7 months) to TR1, whose breaker HR1 carried the loose Wire 1. Alternating about twice a year is industry practice. The in-port blackouts did not affect the ship's ability to get underway.
+- **Breakers in Manual:** 58 s blackout instead of ~10 s in Automatic.
+- **Flushing pump:** used exclusively for DG3/DG4 for at least 7 months; manual restart two decks below the engine control room.
+- **Anchor:** ordered 0127:02; bosun couldn't release the brake until 0128:42. Bow thruster unavailable (aux pumps lost in first blackout).
+- **1980 strike:** Blue Nagoya, 390 ft, about one-tenth Dali's displacement, lost steering, hit Pier 17 (the same pier); the fender stopped it and was rebuilt to the original design criteria.
+- **Design code:** the bridge was designed to AASHTO's 1969 Standard Specifications, which did not mention vessel strikes; protection was project-specific.
+- **AASHTO collision guide:** 1991 (and 2009), not 1994.
+- **68 bridges, 19 states, letters to 30 owners;** cut-off is bridges built before 1996.
