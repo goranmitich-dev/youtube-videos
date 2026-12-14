@@ -1,0 +1,19 @@
+The National Transportation Safety Board, the NTSB, spent twenty months on this. They took the ship's electrical system apart, piece by piece.
+
+The first blackout started with one wire. Inside the switchboard there's a terminal block: a small plastic block with spring clamps that hold control wires. Every wire wears a little printed label sleeve, so you know where it goes. On one wire, the label had been shrunk on too close to the end. It made the tip just a bit too fat to slide all the way into its clamp. It had sat there like that since the ship was built.
+
+That night, the wire lost contact. A control signal dropped out, and the breaker it controlled opened.
+
+A label. The thing you put on a wire so nobody makes a mistake with it.
+
+And it could have been found. A thermal camera shows a bad connection as a hot spot. It's a standard inspection tool. Scanning that switchboard with one wasn't part of the ship's maintenance.
+
+Then came everything that made the recovery slow. The flushing pump that didn't restart. The breakers in manual: fifty-eight seconds instead of ten. The engine that shut itself down when its cooling pumps lost power. The NTSB found the crew and the pilots reacted quickly. They just didn't have enough distance left.
+
+A lot of people blamed the bridge's design after the collapse, especially the truss. The NTSB checked that too. It wasn't the truss. The pier took more than four times the force it could carry. Any pier built like it would have failed.
+
+What the NTSB did blame was the planning. Nobody had done the vulnerability assessment. And nobody had a way to warn the road crew. If they had been told when the police were, the report says, they might have had time to drive off the part that fell.
+
+It also gave credit. The pilots, the dispatcher and the police, by stopping traffic in the time they had, prevented a much bigger loss of life.
+
+And it went looking for other bridges like this one. It found sixty-eight, in nineteen states, built before the nineteen ninety-one rules and never assessed for today's ships. It wrote to every one of their owners.

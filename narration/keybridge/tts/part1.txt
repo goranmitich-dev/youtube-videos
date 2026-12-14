@@ -1,0 +1,35 @@
+March twenty-sixth, twenty twenty-four. Baltimore, twenty-five past one in the morning. A container ship almost a thousand feet long is heading out of the harbor, toward a bridge that has stood there for forty-seven years.
+
+Then every light on the ship goes out.
+
+Four minutes later, the bridge is in the river. Six men from a road crew, who were filling potholes on it that night, don't come home.
+
+The ship was called Dali. The bridge was the Francis Scott Key Bridge. Investigators spent twenty months working out how one could bring down the other.
+
+The answer starts with a single wire. But a wire is never the whole story. You also need a bridge that one ship can knock down, and forty years of ships getting bigger while nobody checks.
+
+I'm an engineer, and to me this is a project post-mortem. So let's do one.
+
+In the nineteen sixties, Baltimore needed a second way across its harbor. The plan was a tunnel. When the bids came in, they were far over budget, so the state built a bridge instead.
+
+A bridge had one advantage. Trucks carrying hazardous cargo aren't allowed in Baltimore's harbor tunnels. A bridge could take them.
+
+It opened in nineteen seventy-seven. Four lanes, a mile and a half long, with a steel truss arching over the shipping channel, twelve hundred feet across. It was named after Francis Scott Key, who wrote the words of the Star-Spangled Banner while watching a battle from a ship anchored about a hundred yards from where the bridge would stand. That's a lot of history to put on a commuter route.
+
+The arch stood on two big concrete piers, one on each side of the channel. The design code the engineers used, from nineteen sixty-nine, said nothing about ships hitting piers. They added protection anyway: four dolphins, which are big round bumpers standing in the water, and a crushable fender of concrete and timber around the base of each pier.
+
+All of it was sized for the ships of the nineteen-seventies. The biggest container ships back then carried two or three thousand containers.
+
+Then the ships kept growing. In twenty sixteen, the Panama Canal opened new, wider locks, and much bigger ships could reach the East Coast. Baltimore wanted them. The state dredged deeper berths and installed bigger cranes. It worked. Baltimore became the busiest port for cars in the country.
+
+Dali was one of those new ships. Built in twenty fifteen, almost a thousand feet long, with room for about ten thousand containers. That night it was carrying forty-seven hundred big ones, and it weighed about a hundred thousand tons.
+
+The bridge had been hit once before. In nineteen eighty, a ship lost its steering and ran into the southwest pier. It weighed about a tenth as much as Dali. The fender crushed, the way it was designed to, and stopped it. Then the fender was rebuilt exactly the way it had been before.
+
+The same year, in Florida, a freighter hit the Sunshine Skyway Bridge in a storm. Part of the bridge fell, and thirty-five people died. After that, the engineers who write the national bridge guide added rules for ship collisions. From nineteen ninety-one, new bridges had to be designed to survive one.
+
+Old bridges were grandfathered in. Nobody had to go back and check them.
+
+The same guide describes a simple exercise called a vulnerability assessment. You take the ships that actually use the channel and work out the chance that one of them brings the bridge down. The agency that ran the Key Bridge never did one. When investigators did it afterward, the risk came out almost thirty times higher than the level the guide calls acceptable.
+
+So that's the first half of this accident. A bridge designed for one world, standing in another, and nobody re-running the numbers.

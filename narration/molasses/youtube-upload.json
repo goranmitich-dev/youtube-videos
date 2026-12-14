@@ -1,12 +1,73 @@
 {
- "title": "Boston Built a Giant Tank of Molasses in a Hurry. It Killed 21 People.",
+ "id": "_w3Q_xxxUFc",
+ "title": "The Engineering Mistake That Drowned Boston in Molasses",
+ "uploadedTitle": "Boston Built a Giant Tank of Molasses in a Hurry. It Killed 21 People.",
  "privacy": "private",
  "category": 28,
  "vidiqUploadId": "308df2f3-738a-487b-b90a-c6548010da69",
  "vidiqPostId": "6a4be885-3e47-44bd-9fb3-867b05a99b69",
  "draftRevision": "fea6b32e",
- "status": "uploaded to YouTube as PRIVATE on 2026-12-12 (owner said upload private); not public; owner adds thumbnail and schedules release in Studio",
+ "status": "private, scheduled 2026-12-15 20:00 UTC (owner, in Studio). This upload replaced the cloud session's earlier upload e-QkskiTxcU, which the owner removed. Source: src/molasses (desktop render).",
  "render": "out/molasses-full.mp4 (9:29.6, 17,087 frames, -14.1 LUFS, peak -1.2 dBFS)",
  "youtubeVideoId": "_w3Q_xxxUFc",
- "url": "https://www.youtube.com/watch?v=_w3Q_xxxUFc"
+ "url": "https://www.youtube.com/watch?v=_w3Q_xxxUFc",
+ "replacedId": "e-QkskiTxcU",
+ "shortsSource": "the Shorts were cut from the cloud session's version, now src/molasses-alt (compositions MolShort*Vertical)",
+ "shorts": [
+  {
+   "id": "AYNwnFze_h0",
+   "title": "The 50-Foot Tank Built by the Company Treasurer #Shorts",
+   "privacy": "private",
+   "file": "out/shorts/molasses-Treasurer.mp4",
+   "vidiqUploadId": "dd808050-1a30-4de0-806b-7ea5026a7f65",
+   "vidiqPostId": "7c40d84f-6123-4748-9436-a4b4552d0c5e",
+   "draftRevision": "0fbbf26e",
+   "status": "on YouTube as private; owner schedules in YouTube Studio"
+  },
+  {
+   "id": "Y1a4fB25qpA",
+   "title": "The Tank That Was Tested With Six Inches of Water #Shorts",
+   "privacy": "private",
+   "file": "out/shorts/molasses-SixInches.mp4",
+   "vidiqUploadId": "ca9d7c6d-f2f7-407c-b911-48ec5de1212e",
+   "vidiqPostId": "6f45ee82-8772-41df-aacd-7b7b95e14483",
+   "draftRevision": "6d9ec9c4",
+   "status": "on YouTube as private; owner schedules in YouTube Studio"
+  },
+  {
+   "id": "x4XYqRbv2vY",
+   "title": "The Leak Repair: Paint the Tank Brown #Shorts",
+   "privacy": "private",
+   "file": "out/shorts/molasses-BrownPaint.mp4",
+   "vidiqUploadId": "1162b3af-cf9f-4a5f-8dea-c2165ee91605",
+   "vidiqPostId": "39955ff3-f575-453f-acf9-bfecb0ce68ff",
+   "draftRevision": "56bfcdf8",
+   "status": "on YouTube as private; owner schedules in YouTube Studio"
+  },
+  {
+   "id": "EwW8ugtLL4k",
+   "title": "Why the Molasses Wave Got Thick So Fast #Shorts",
+   "privacy": "private",
+   "file": "out/shorts/molasses-CornSyrup.mp4",
+   "vidiqUploadId": "07916cc9-16fd-45ed-86d2-b47238c5609f",
+   "vidiqPostId": "d1436896-cf6a-4133-849a-43256ce65e3f",
+   "draftRevision": "6f17ee5b",
+   "status": "on YouTube as private; owner schedules in YouTube Studio"
+  },
+  {
+   "id": "FSDbLCj5qgs",
+   "title": "Why Boston's Molasses Tank Failed, in 5 Symptoms #Shorts",
+   "privacy": "private",
+   "file": "out/shorts/molasses-Diagnosis.mp4",
+   "vidiqUploadId": "c7859dbf-2df3-4e63-ad24-9d20a7403c25",
+   "vidiqPostId": "47800c15-85da-4ce0-a5f1-de97ae19ad94",
+   "draftRevision": "5f652610",
+   "status": "on YouTube as private; owner schedules in YouTube Studio"
+  }
+ ],
+ "duplicateShortsToDelete": [
+  "O6k6hTtmZXY",
+  "JLpBdJrQpBs",
+  "cqiZrPCsamo"
+ ]
 }

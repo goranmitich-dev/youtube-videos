@@ -1,0 +1,43 @@
+# Channel log: Engineered to Fail
+
+One line per video: where it is, its YouTube IDs and what it cost. **Update this file at every milestone** (script approved, voiceover, uploaded, released) and refresh the YouTube columns from vidIQ (`vidiq_user_videos`, channel `UCBRdq3VAbz4eSQIw-cxE1ZA`, once for `long`, once for `short`). Performance lives in `PERFORMANCE.md`; per-video detail in `narration/<video>/`.
+
+Last checked against YouTube: **2026-12-14**.
+
+## Main videos
+
+| # | Slug | Title on YouTube | Length | Main video ID | Status on YouTube (2026-12-14) | Credits (ElevenLabs) |
+|---|---|---|---|---|---|---|
+| 1 | vasa | Sweden Spent Years Building a Warship. It SANK in 20 Minutes | 8:23 | `owHWa0I0_Ok` | public, 2026-12-08 | not logged |
+| 2 | gimli | How One Small Mix-Up Made a Boeing 767 Run Out of Fuel Mid-Air | 9:30 | `_hPK_vYy4KU` | public, 2026-12-08 | 8,516 |
+| 3 | grid | What If America's Power Grid Failed on the Coldest Night of the Year? | 14:24 | `CxKvVUHmYQA` | public, 2026-12-08 | 13,726 |
+| 4 | hyatt | The Engineering Mistake That Brought Down a Hotel Walkway | 9:57 | `I_mMKYTJAdU` | public, 2026-12-08 | 9,398 |
+| 5 | orbit | What If Someone Deliberately Destroyed Earth's Satellites? | 11:33 | `ylHHjsZZRbs` | public, 2026-12-08 | 10,874 |
+| 6 | aiteam | What If AI Teamed Up Against Us? (It May Have Already Started) | 10:01 | `x16UrejKOXY` | public, 2026-12-09 | 9,196 |
+| 7 | ariane5 | How a Simple Coding Error Destroyed Europe's Most Advanced Rocket | 9:30 | `dP5TOJwD1Ok` | public, 2026-12-11 | 8,946 |
+| 8 | surfside | How a Luxury Florida Condo Became a Death Trap | 11:30 | `tBEicTu6E-M` | public, 2026-12-13 | 5,424 |
+| 9 | molasses | The Engineering Mistake That Drowned Boston in Molasses | 9:30 | `_w3Q_xxxUFc` | private, **scheduled 2026-12-15 20:00 UTC** | 4,662 (voiceover) |
+| 10 | soyuz11 | Soyuz 11: The Three Cosmonauts Who Died in Space | 10:29 | `lTnilyNY5jI` | private, not scheduled | 5,021 (voiceover) |
+| 11 | keybridge | (working) The Day a Cargo Ship Brought Down a Major American Bridge | ~12:08 | — | in production: voiceover approved, storyboard drafted | 5,964 (voiceover) |
+
+Order is by production; video numbers in the playbook follow this table. Owners' titles on YouTube often differ from the working title: the YouTube title is the one that counts.
+
+## Shorts
+
+| Video | Shorts on YouTube (ID: status) |
+|---|---|
+| vasa | `-uSLjBd0UE0` scheduled 2026-12-14 15:00 UTC · `9kj4WxtXNX0` scheduled 2026-12-15 00:30 UTC |
+| gimli | `SjzyyUHqPNE` private · `v49w3X8rIVY` private |
+| grid | `WkXw5q9KKzI` private · `EoawHkUROZs` private |
+| hyatt | `96izq3PNvMo` private · `RnZE4ccWX98` private |
+| orbit | `8xWTahK5VIE` private · `OPCRb_FyU0c` scheduled 2026-12-17 00:30 UTC · `9hlGgw3JmcQ` scheduled 2026-12-16 15:00 UTC |
+| aiteam | `LMFqc43WAbU` public · `rczUA6f86V8` public · `CPR3IZe7zw4` public · `Aes2LDjaykQ` public |
+| ariane5 | `ZLx9Wz6RMD4` · `mZvoKMyavnw` · `2dRovLiyCKA` · `h0qyDuLf6Do` · `pIw_VLXtUnQ` (all private) |
+| surfside | `FcNof1gPYpQ` · `BI6qr2SO8Sk` · `fZSqJwG162Q` · `t0CMNskp554` · `893VU_9Dn1k` (all private) |
+| molasses | `AYNwnFze_h0` · `Y1a4fB25qpA` · `x4XYqRbv2vY` · `EwW8ugtLL4k` · `FSDbLCj5qgs` (all private; see open questions) |
+| soyuz11 | `x_6QQjxWKYk` · `aN-Rk-lG0fs` · `SdfLUimms9I` · `DBse9sfDXDE` · `VFuRN4CD1vo` (all private) |
+
+## Open questions for the owner
+
+- **Molasses main video (resolved 2026-12-14):** the owner replaced our upload `e-QkskiTxcU` with `_w3Q_xxxUFc`. Record updated.
+- **Molasses duplicate Shorts (private):** three copies of "The Leak Repair: Paint the Tank Brown" (`x4XYqRbv2vY` is ours; `O6k6hTtmZXY`, `JLpBdJrQpBs` are extra) and two of "Why Boston's Molasses Tank Failed, in 5 Symptoms" (`FSDbLCj5qgs` is ours; `cqiZrPCsamo` is extra). **Owner asked to delete the extras (2026-12-14).** The vidIQ connection can't delete videos, so this is done by hand in YouTube Studio (Content → Shorts → ⋮ → Delete forever). Remove this item once they're gone.

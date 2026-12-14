@@ -1,0 +1,1110 @@
+{
+ "title": "Soyuz 11: The Three Cosmonauts Who Died in Space",
+ "notes": "cue = sentence number (S#) from the voiceover, optionally with a word. Low-poly toon 3D: the Soyuz 7K-OKS (orbital sphere, descent bell, service cylinder with panels), Salyut 1, a low-poly Earth and Moon, the dawn steppe. 2D navy-grid diagrams for everything about the accident (mission profile, bolt timing, valve cutaway, pressure gauge). Sensitivity: no crew on screen at or after the accident, no bodies, no autopsy details; the recovery team only as distant silhouettes; no explosion or alarm sounds. Humor only about the schedule, the treadmill and the paperwork. Labels never claim more than the sources say. American English; kilometers with miles where useful. Archival candidates (licenses to check): the 1971 Soviet commemorative stamp of the crew (PD in Russia as an official stamp) and a Salyut 1 photo.",
+ "end_tail_seconds": 0,
+ "shots": [
+  {
+   "chapter": "Hook"
+  },
+  {
+   "cue": "S1",
+   "type": "3D",
+   "visual": "Pre-dawn steppe of Kazakhstan: flat grassland to the horizon, a thin orange line of sunrise, a few stars. Slow drift. Date tag types on.",
+   "text": "JUNE 30, 1971"
+  },
+  {
+   "cue": "S2",
+   "type": "2D",
+   "visual": "Small inset map: Kazakhstan outline, a pin southwest of Karazhal; clock tag 04:16 LOCAL.",
+   "text": "KAZAKH STEPPE · 04:16"
+  },
+  {
+   "cue": "S3",
+   "type": "3D",
+   "visual": "Wide: the Soyuz descent module (bell shape, scorched heat shield) swings under a big orange-and-white parachute, drifts down and lands in a puff of dust. Parachute settles beside it.",
+   "text": ""
+  },
+  {
+   "cue": "S4",
+   "type": "3D",
+   "visual": "Distant wide shot: a recovery helicopter set down far off; tiny faceless figures (silhouettes only, far away) walk toward the capsule. No close-ups.",
+   "text": "RECOVERY TEAM"
+  },
+  {
+   "cue": "S5",
+   "type": "3D",
+   "visual": "Low, still shot of the capsule's hatch side in the dawn light. Nothing moves. Music thins.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S6",
+   "type": "2D",
+   "visual": "Navy card: a simple outline of the descent module with three small seats drawn inside, lit gold. No people.",
+   "text": "3 COSMONAUTS"
+  },
+  {
+   "cue": "S7",
+   "type": "2D",
+   "visual": "Counter card: DAYS IN SPACE ticks up 0 → 23; a small Salyut 1 silhouette above it.",
+   "text": "23 DAYS ON THE FIRST SPACE STATION"
+  },
+  {
+   "cue": "S8",
+   "type": "2D",
+   "visual": "The three gold seats dim, one by one, to gray. Held.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S9",
+   "type": "3D",
+   "visual": "Slow orbit around the intact capsule on the steppe in sunrise light: no scorching beyond the normal heat-shield char, no damage.",
+   "text": "NO VISIBLE DAMAGE"
+  },
+  {
+   "chapter": "What we're doing"
+  },
+  {
+   "cue": "S10",
+   "type": "3D",
+   "visual": "Earth from orbit (low-poly globe), thin blue atmosphere line; camera rises above it.",
+   "text": "THE ONLY DEATHS IN SPACE"
+  },
+  {
+   "cue": "S11",
+   "type": "2D",
+   "visual": "Altitude ladder diagram: GROUND · LAUNCH PAD crossed out.",
+   "text": "NOT ON THE LAUNCH PAD"
+  },
+  {
+   "cue": "S12",
+   "type": "2D",
+   "visual": "Same ladder: ATMOSPHERE band crossed out.",
+   "text": "NOT IN THE ATMOSPHERE",
+   "beat": true
+  },
+  {
+   "cue": "S13",
+   "type": "2D",
+   "visual": "A gold marker rises above the 100 km (Kármán) line.",
+   "text": "ABOVE IT · 168 KM",
+   "beat": true
+  },
+  {
+   "cue": "S14",
+   "type": "2D kinetic",
+   "visual": "Checklist: EXPLOSION — crossed out.",
+   "text": "NO EXPLOSION"
+  },
+  {
+   "cue": "S15",
+   "type": "2D kinetic",
+   "visual": "FIRE — crossed out.",
+   "text": "NO FIRE",
+   "beat": true
+  },
+  {
+   "cue": "S16",
+   "type": "2D",
+   "visual": "Clean technical drawing of a small valve (cross-section), then a hanger with a plain flight suit beside it.",
+   "text": "ONE VALVE · ONE DECISION"
+  },
+  {
+   "cue": "S17",
+   "type": "2D",
+   "visual": "Post-mortem form with blank fields (PROJECT, CAUSE, LESSONS); a pen writes PROJECT: SOYUZ 11.",
+   "text": "PROJECT POST-MORTEM"
+  },
+  {
+   "cue": "S18",
+   "type": "Title card",
+   "visual": "Parchment title card.",
+   "text": "SOYUZ 11: THE THREE WHO DIED IN SPACE",
+   "pause_after": "S18",
+   "seconds": 2
+  },
+  {
+   "chapter": "Second place"
+  },
+  {
+   "cue": "S19",
+   "type": "3D",
+   "visual": "The Moon, low-poly, gray, slowly turning; a date tag.",
+   "text": "1969"
+  },
+  {
+   "cue": "S20",
+   "type": "2D",
+   "visual": "Split card: left, a tiny lunar lander flag icon 'APOLLO 11 · JULY 1969'; right, an N1 rocket silhouette with two red Xs 'N1 · 2 FAILURES'.",
+   "text": "APOLLO 11 LANDS · N1 FAILS TWICE"
+  },
+  {
+   "cue": "S21",
+   "type": "2D kinetic",
+   "visual": "A goal card: 'FIRST ON THE MOON' is crossed out.",
+   "text": "NEW GOAL"
+  },
+  {
+   "cue": "S22",
+   "type": "2D kinetic",
+   "visual": "'FIRST TO LIVE IN SPACE' is stamped beside it.",
+   "text": "FIRST TO LIVE IN SPACE",
+   "beat": true
+  },
+  {
+   "cue": "S23",
+   "type": "2D",
+   "visual": "Race card: a Soviet station icon versus a U.S. station icon labeled SKYLAB (planned 1973), a race line between them.",
+   "text": "BEAT SKYLAB"
+  },
+  {
+   "cue": "S24",
+   "type": "3D",
+   "visual": "Salyut 1 in orbit: stepped cylinders, four solar panels, docking cone at the front; slow fly-around over Earth.",
+   "text": "SALYUT 1"
+  },
+  {
+   "cue": "S25",
+   "type": "2D",
+   "visual": "Calendar: APRIL 12, 1971 circled in gold; a small Vostok/Gagarin anniversary note.",
+   "text": "PLANNED: APRIL 12 · GAGARIN + 10 YEARS"
+  },
+  {
+   "cue": "S26",
+   "type": "2D",
+   "visual": "The circle slides a week to APRIL 19; a red 'LATE' stamp.",
+   "text": "LAUNCHED: APRIL 19"
+  },
+  {
+   "cue": "S27",
+   "type": "2D kinetic",
+   "visual": "The LATE stamp is crossed out and replaced by a gold 'EARLY (BY SPACE STANDARDS)'.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S28",
+   "type": "3D",
+   "visual": "Soyuz 10 (same Soyuz model) approaches Salyut 1 nose to nose.",
+   "text": "SOYUZ 10 · APRIL 1971"
+  },
+  {
+   "cue": "S29",
+   "type": "2D",
+   "visual": "Docking diagram: probe touches the cone (SOFT DOCK ✓); latches stay open (HARD DOCK ✗).",
+   "text": "SOFT DOCK ✓ · HARD DOCK ✗"
+  },
+  {
+   "cue": "S30",
+   "type": "3D",
+   "visual": "Soyuz 10 backs away from the station.",
+   "text": "HATCH NEVER OPENED"
+  },
+  {
+   "cue": "S31",
+   "type": "2D",
+   "visual": "Salyut 1 silhouette with an empty crew counter: 'CREW ABOARD: 0'.",
+   "text": "STILL EMPTY"
+  },
+  {
+   "cue": "S32",
+   "type": "Title card",
+   "visual": "Mission patch-style card: SOYUZ 11.",
+   "text": "SOYUZ 11"
+  },
+  {
+   "chapter": "The crew that wasn't"
+  },
+  {
+   "cue": "S33",
+   "type": "2D",
+   "visual": "Three crew cards slide in (name plates, no portraits): LEONOV · KUBASOV · KOLODIN, labeled PRIME CREW.",
+   "text": "PRIME CREW"
+  },
+  {
+   "cue": "S34",
+   "type": "2D",
+   "visual": "Leonov's card lifts forward; a small star.",
+   "text": "ALEXEI LEONOV"
+  },
+  {
+   "cue": "S35",
+   "type": "2D",
+   "visual": "Small diagram icon: Voskhod 2 capsule with a figure on a tether, date 1965.",
+   "text": "FIRST SPACEWALK · 1965",
+   "beat": true
+  },
+  {
+   "cue": "S36",
+   "type": "2D",
+   "visual": "Stylized chest X-ray (simple line drawing, lung outline) with a small circle on one lung.",
+   "text": "MEDICAL CHECK · DAYS BEFORE LAUNCH"
+  },
+  {
+   "cue": "S37",
+   "type": "2D",
+   "visual": "Label beside the circle.",
+   "text": "SUSPECTED TUBERCULOSIS",
+   "beat": true
+  },
+  {
+   "cue": "S38",
+   "type": "2D kinetic",
+   "visual": "Rule card: 'ONE OUT = ALL OUT'; all three prime cards flip to gray.",
+   "text": "MISSION RULES"
+  },
+  {
+   "cue": "S39",
+   "type": "2D",
+   "visual": "Three new cards slide in, labeled BACKUP CREW → FLIGHT CREW.",
+   "text": "THE BACKUP CREW FLIES"
+  },
+  {
+   "cue": "S40",
+   "type": "2D",
+   "visual": "Card 1: Dobrovolsky, portrait from the 1971 Soviet commemorative stamp (if cleared), else a name plate.",
+   "text": "GEORGY DOBROVOLSKY · COMMANDER · FIRST FLIGHT"
+  },
+  {
+   "cue": "S41",
+   "type": "2D",
+   "visual": "Card 2: Volkov, same style; a small '2nd FLIGHT' tag.",
+   "text": "VLADISLAV VOLKOV · FLIGHT ENGINEER · SECOND FLIGHT"
+  },
+  {
+   "cue": "S42",
+   "type": "2D",
+   "visual": "Card 3: Patsayev, same style; a small Salyut blueprint behind his card.",
+   "text": "VIKTOR PATSAYEV · RESEARCH ENGINEER · HELPED DESIGN SALYUT 1"
+  },
+  {
+   "cue": "S43",
+   "type": "2D",
+   "visual": "The three cards lock together into one row; a check mark.",
+   "text": "WHOLE-CREW SWAP"
+  },
+  {
+   "cue": "S44",
+   "type": "2D",
+   "visual": "Three gears mesh and turn together.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S45",
+   "type": "2D",
+   "visual": "One gear is swapped out; the others jam. Then back to the three new cards.",
+   "text": ""
+  },
+  {
+   "chapter": "Three seats, no suits"
+  },
+  {
+   "cue": "S46",
+   "type": "3D",
+   "visual": "Hero shot of the Soyuz 7K-OKS model in orbit, sunlit, Earth below. Slow orbit.",
+   "text": "SOYUZ 7K-OKS"
+  },
+  {
+   "cue": "S47",
+   "type": "3D",
+   "visual": "Exploded view: the three modules pull apart slightly along the axis.",
+   "text": "3 MODULES",
+   "beat": true
+  },
+  {
+   "cue": "S48",
+   "type": "3D",
+   "visual": "The front sphere highlights gold.",
+   "text": "ORBITAL MODULE · LIVING ROOM IN ORBIT",
+   "beat": true
+  },
+  {
+   "cue": "S49",
+   "type": "3D",
+   "visual": "The middle bell highlights; a cutaway shows three couches, heat shield, parachute container.",
+   "text": "DESCENT MODULE · 3 SEATS"
+  },
+  {
+   "cue": "S50",
+   "type": "3D",
+   "visual": "Tag on the descent module.",
+   "text": "THE ONLY PART THAT COMES HOME",
+   "beat": true
+  },
+  {
+   "cue": "S51",
+   "type": "3D",
+   "visual": "The rear cylinder with solar panels highlights.",
+   "text": "SERVICE MODULE · ENGINE, FUEL, POWER"
+  },
+  {
+   "cue": "S52",
+   "type": "3D",
+   "visual": "The front and back modules drift away; only the bell remains.",
+   "text": ""
+  },
+  {
+   "cue": "S53",
+   "type": "2D",
+   "visual": "Close-up cutaway of the descent module, three couches.",
+   "text": "THE DETAIL THAT MATTERS"
+  },
+  {
+   "cue": "S54",
+   "type": "2D",
+   "visual": "A plain flight suit (wool-and-cotton coverall) hung on each couch.",
+   "text": "FLIGHT SUITS",
+   "beat": true
+  },
+  {
+   "cue": "S55",
+   "type": "2D kinetic",
+   "visual": "Checklist: PRESSURE SUIT ✗.",
+   "text": "NO PRESSURE SUITS"
+  },
+  {
+   "cue": "S56",
+   "type": "2D kinetic",
+   "visual": "HELMET ✗.",
+   "text": "NO HELMETS",
+   "beat": true
+  },
+  {
+   "cue": "S57",
+   "type": "2D",
+   "visual": "Design spec sheet: CREW: 3 · SUITS: NONE, with an engineering stamp 'AS DESIGNED'.",
+   "text": "NOT AN OVERSIGHT"
+  },
+  {
+   "cue": "S58",
+   "type": "2D",
+   "visual": "Stamp lands.",
+   "text": "AS DESIGNED",
+   "beat": true
+  },
+  {
+   "cue": "S59",
+   "type": "2D",
+   "visual": "Spec line highlights: 'CABIN: SHIRTSLEEVE ENVIRONMENT'.",
+   "text": "BUILT FOR SHIRTSLEEVES",
+   "beat": true
+  },
+  {
+   "cue": "S60",
+   "type": "2D",
+   "visual": "Flashback card, sepia: Voskhod 1, October 1964, a ball-shaped capsule.",
+   "text": "VOSKHOD 1 · 1964"
+  },
+  {
+   "cue": "S61",
+   "type": "2D",
+   "visual": "Cutaway of the Voskhod ball: two seats drawn, a third squeezed in sideways.",
+   "text": "BUILT FOR 2"
+  },
+  {
+   "cue": "S62",
+   "type": "2D",
+   "visual": "Three suits drawn on the launch pad beside the rocket, left behind.",
+   "text": "SUITS LEFT ON THE GROUND"
+  },
+  {
+   "cue": "S63",
+   "type": "2D",
+   "visual": "Green check: VOSKHOD 1 RETURNED SAFELY.",
+   "text": "IT WORKED",
+   "beat": true
+  },
+  {
+   "cue": "S64",
+   "type": "2D kinetic",
+   "visual": "Card: ONCE = STUNT.",
+   "text": "ONCE IS A STUNT"
+  },
+  {
+   "cue": "S65",
+   "type": "2D kinetic",
+   "visual": "Second line: TWICE = STANDARD (stamped).",
+   "text": "TWICE IS A STANDARD",
+   "beat": true
+  },
+  {
+   "cue": "S66",
+   "type": "2D",
+   "visual": "Exploded diagram of a pressure suit: helmet, gloves, hoses.",
+   "text": "A PRESSURE SUIT"
+  },
+  {
+   "cue": "S67",
+   "type": "2D",
+   "visual": "Callouts pop on the words: AIR SUPPLY · HOSES · ROOM · MASS.",
+   "text": "AIR · HOSES · ROOM · WEIGHT",
+   "beat": true
+  },
+  {
+   "cue": "S68",
+   "type": "2D",
+   "visual": "Descent module cutaway with three couches; a suit tries to fit and a red 'NO ROOM' outline.",
+   "text": "NO ROOM"
+  },
+  {
+   "cue": "S69",
+   "type": "2D",
+   "visual": "Cross-section: crew → thin hull wall → vacuum. One layer.",
+   "text": "ONE BARRIER: THE HULL"
+  },
+  {
+   "cue": "S70",
+   "type": "2D",
+   "visual": "The hull line glows green: SEALED.",
+   "text": "AS LONG AS IT STAYS SEALED",
+   "beat": true
+  },
+  {
+   "chapter": "Twenty-three days"
+  },
+  {
+   "cue": "S71",
+   "type": "3D",
+   "visual": "Night launch silhouette at Baikonur: low-poly R-7/Soyuz rocket rising, exhaust glow (no crowd). Date tag.",
+   "text": "JUNE 6, 1971 · BAIKONUR"
+  },
+  {
+   "cue": "S72",
+   "type": "3D",
+   "visual": "Soyuz 11 closes on Salyut 1 and docks; small bump of contact.",
+   "text": "JUNE 7 · DOCKED"
+  },
+  {
+   "cue": "S73",
+   "type": "2D",
+   "visual": "Docking diagram again: HARD DOCK ✓, the hatch symbol swings open.",
+   "text": "HATCH OPEN",
+   "beat": true
+  },
+  {
+   "cue": "S74",
+   "type": "2D",
+   "visual": "Station interior cutaway (empty), a gray haze in the air.",
+   "text": "FIRST: THE AIR"
+  },
+  {
+   "cue": "S75",
+   "type": "2D",
+   "visual": "Haze thickens; label.",
+   "text": "SMOKY AND STALE",
+   "beat": true
+  },
+  {
+   "cue": "S76",
+   "type": "2D",
+   "visual": "Ventilation fan icon swapped; arrow back to the Soyuz; a 'DAY 1' tag.",
+   "text": "NEW FAN · ONE NIGHT IN THE SOYUZ"
+  },
+  {
+   "cue": "S77",
+   "type": "3D",
+   "visual": "Salyut 1 in sunlight, lights on, Earth turning below.",
+   "text": "DAY 2: WORK"
+  },
+  {
+   "cue": "S78",
+   "type": "2D",
+   "visual": "Over the station: an inset Orion 1 telescope diagram slides in; a star spectrum (Vega) draws across.",
+   "text": "FIRST TELESCOPE RUN ABOVE THE ATMOSPHERE",
+   "beat": true
+  },
+  {
+   "cue": "S79",
+   "type": "2D",
+   "visual": "Three icons: a medical chart, a sprouting plant, a TV screen with 'LIVE'.",
+   "text": "MEDICINE · PLANTS · LIVE TV"
+  },
+  {
+   "cue": "S80",
+   "type": "2D",
+   "visual": "Calendar: JUNE 19; a small cake icon with 38.",
+   "text": "PATSAYEV TURNS 38 · IN ORBIT"
+  },
+  {
+   "cue": "S81",
+   "type": "2D",
+   "visual": "Treadmill diagram inside the station; a 2×/DAY tag.",
+   "text": "TREADMILL · TWICE A DAY"
+  },
+  {
+   "cue": "S82",
+   "type": "2D",
+   "visual": "The whole station outline shakes; vibration lines.",
+   "text": "THE STATION SHOOK",
+   "beat": true
+  },
+  {
+   "cue": "S83",
+   "type": "2D kinetic",
+   "visual": "Card: SPACE STATION: HARD.",
+   "text": ""
+  },
+  {
+   "cue": "S84",
+   "type": "2D kinetic",
+   "visual": "Second line: TREADMILL: ALSO HARD.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S85",
+   "type": "2D",
+   "visual": "Station plan view; a small red flame icon in one panel; DAY 11.",
+   "text": "DAY 11 · ELECTRICAL FIRE"
+  },
+  {
+   "cue": "S86",
+   "type": "2D",
+   "visual": "Flame out; a mission-control note card: 'ABANDON STATION?'.",
+   "text": "ABANDON?"
+  },
+  {
+   "cue": "S87",
+   "type": "2D",
+   "visual": "Note card stamped NO.",
+   "text": "THE CREW STAYED",
+   "beat": true
+  },
+  {
+   "cue": "S88",
+   "type": "2D",
+   "visual": "Bar chart of longest spaceflights to date; the Soyuz 11 bar passes the earlier record.",
+   "text": "LONGEST SPACEFLIGHT YET"
+  },
+  {
+   "cue": "S89",
+   "type": "3D",
+   "visual": "Soyuz 11 undocks and drifts back from Salyut 1; the station shrinks into the distance (callback to the 'Salyut from the departing Soyuz' photo).",
+   "text": "JUNE 29 · UNDOCKED"
+  },
+  {
+   "pause_after": "S89",
+   "seconds": 6.3,
+   "type": "2D",
+   "visual": "Like-and-subscribe card (separate clip remind.mp3, 5.4 s, starts 0.4 s in) with the LIKE / SUBSCRIBE / bell click demo.",
+   "text": "FINDING THIS USEFUL?"
+  },
+  {
+   "chapter": "The ride home"
+  },
+  {
+   "cue": "S90",
+   "type": "2D",
+   "visual": "Clean side-on mission profile: orbit curve, deorbit burn, separation, entry, parachute.",
+   "text": "THE PLAN"
+  },
+  {
+   "cue": "S91",
+   "type": "3D",
+   "visual": "Soyuz turned tail-first; engine glow.",
+   "text": "DEORBIT BURN"
+  },
+  {
+   "cue": "S92",
+   "type": "2D",
+   "visual": "Profile: a marker moves along the curve; '+12 MIN' tag; three pyro-bolt icons along the joints.",
+   "text": "+12 MIN · EXPLOSIVE BOLTS"
+  },
+  {
+   "cue": "S93",
+   "type": "3D",
+   "visual": "The orbital and service modules separate and drift away.",
+   "text": ""
+  },
+  {
+   "cue": "S94",
+   "type": "3D",
+   "visual": "The descent module turns heat shield forward and heads for the atmosphere alone.",
+   "text": "DESCENT MODULE ALONE"
+  },
+  {
+   "cue": "S95",
+   "type": "2D",
+   "visual": "Cutaway of the descent module; two small valves marked under the couches.",
+   "text": "2 BREATHING VALVES"
+  },
+  {
+   "cue": "S96",
+   "type": "2D",
+   "visual": "Profile again: a small valve icon placed at the very end of the curve.",
+   "text": "THEIR JOB: AT THE END",
+   "beat": true
+  },
+  {
+   "cue": "S97",
+   "type": "2D",
+   "visual": "Parachute stage on the profile; the valve opens and blue air arrows flow IN.",
+   "text": "OPEN LOW, UNDER THE PARACHUTE"
+  },
+  {
+   "cue": "S98",
+   "type": "2D",
+   "visual": "Back up the curve: the valve shown CLOSED (green lock) for everything above.",
+   "text": "UNTIL THEN: SHUT"
+  },
+  {
+   "cue": "S99",
+   "type": "2D",
+   "visual": "Mission clock 22:35 GMT, burn icon.",
+   "text": "22:35 GMT · ENGINE FIRES"
+  },
+  {
+   "cue": "S100",
+   "type": "2D",
+   "visual": "A row of green checks.",
+   "text": "ON SCHEDULE",
+   "beat": true
+  },
+  {
+   "cue": "S101",
+   "type": "2D",
+   "visual": "Clock to 22:47; altitude readout 168 KM.",
+   "text": "22:47 · 168 KM · BOLTS FIRE"
+  },
+  {
+   "cue": "S102",
+   "type": "2D",
+   "visual": "Bolt timing chart: three bolts fire one, two, three (staggered).",
+   "text": "PLANNED: ONE AFTER ANOTHER"
+  },
+  {
+   "cue": "S103",
+   "type": "2D",
+   "visual": "The three spikes collapse into one at the same instant (red).",
+   "text": "ACTUAL: ALL AT ONCE",
+   "beat": true
+  },
+  {
+   "cue": "S104",
+   "type": "2D",
+   "visual": "Shock ring travels through the capsule cutaway to the valve; inset: the seal inside the valve shifts and the valve opens.",
+   "text": "SEAL KNOCKED LOOSE · VALVE OPEN"
+  },
+  {
+   "cue": "S105",
+   "type": "2D",
+   "visual": "Outside the capsule: altitude 168 KM, outside pressure 0.",
+   "text": "OUTSIDE: NO AIR"
+  },
+  {
+   "cue": "S106",
+   "type": "2D",
+   "visual": "Arrows reverse: air flows OUT through the valve. Music only after the line; held.",
+   "text": "",
+   "pause_after": "S106",
+   "seconds": 2
+  },
+  {
+   "chapter": "Under a minute"
+  },
+  {
+   "cue": "S107",
+   "type": "2D",
+   "visual": "Cutaway: the valve under the couches, hidden; a dashed sightline blocked.",
+   "text": "UNDER THE SEATS · OUT OF SIGHT"
+  },
+  {
+   "cue": "S108",
+   "type": "2D",
+   "visual": "Scale card: a small hole vs. a small cabin volume (simple shapes).",
+   "text": "SMALL HOLE · SMALL CABIN"
+  },
+  {
+   "cue": "S109",
+   "type": "2D",
+   "visual": "Countdown dial: 20 s of useful consciousness, sweeping.",
+   "text": "< 20 SECONDS"
+  },
+  {
+   "cue": "S110",
+   "type": "2D",
+   "visual": "Second dial: 40 s, gray; a heart-rate trace stops (simple line, no body).",
+   "text": "~40 SECONDS"
+  },
+  {
+   "cue": "S111",
+   "type": "2D",
+   "visual": "Cabin pressure gauge needle falls to 0.",
+   "text": "CABIN PRESSURE: 0"
+  },
+  {
+   "cue": "S112",
+   "type": "2D",
+   "visual": "Cutaway: a small gold marker placed by the valve (no figure).",
+   "text": "FOUND NEAR THE VALVE"
+  },
+  {
+   "cue": "S113",
+   "type": "2D",
+   "visual": "The marker pulses once.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S114",
+   "type": "2D",
+   "visual": "Mission-control console icon; telemetry lines flat.",
+   "text": "THE GROUND DIDN'T KNOW"
+  },
+  {
+   "cue": "S115",
+   "type": "2D",
+   "visual": "Radio waveform cuts off at SEPARATION, before the normal BLACKOUT band.",
+   "text": "RADIO SILENT · EARLY",
+   "beat": true
+  },
+  {
+   "cue": "S116",
+   "type": "3D",
+   "visual": "The descent module enters the atmosphere: a soft orange plasma glow around the heat shield.",
+   "text": ""
+  },
+  {
+   "cue": "S117",
+   "type": "3D",
+   "visual": "Glow fades; capsule intact.",
+   "text": "HEAT SHIELD ✓",
+   "beat": true
+  },
+  {
+   "cue": "S118",
+   "type": "3D",
+   "visual": "Main parachute blooms open over the steppe at dawn.",
+   "text": "PARACHUTE ✓",
+   "beat": true
+  },
+  {
+   "cue": "S119",
+   "type": "3D",
+   "visual": "Capsule touches down softly (callback to the opening shot).",
+   "text": "ON TARGET ✓"
+  },
+  {
+   "cue": "S120",
+   "type": "2D",
+   "visual": "Mission timeline with every step green.",
+   "text": "EVERYTHING ELSE: PERFECT"
+  },
+  {
+   "cue": "S121",
+   "type": "2D",
+   "visual": "One red segment highlights: the 12 minutes after the burn.",
+   "text": "EXCEPT 12 MINUTES",
+   "pause_after": "S121",
+   "seconds": 2
+  },
+  {
+   "chapter": "The investigation"
+  },
+  {
+   "cue": "S122",
+   "type": "2D",
+   "visual": "Commission report cover (typed, no seal of a real body): CAUSE: DEPRESSURIZATION.",
+   "text": "CAUSE: LOSS OF CABIN PRESSURE"
+  },
+  {
+   "cue": "S123",
+   "type": "2D",
+   "visual": "Big question mark over the capsule cutaway.",
+   "text": "HOW?"
+  },
+  {
+   "cue": "S124",
+   "type": "2D",
+   "visual": "Parts laid out on a table diagram, tagged one by one; two tags light red: VALVE, BOLTS.",
+   "text": "VALVE · BOLTS"
+  },
+  {
+   "cue": "S125",
+   "type": "2D",
+   "visual": "Leonov's gray card from earlier slides back in.",
+   "text": "THE COMMANDER WHO NEVER FLEW"
+  },
+  {
+   "cue": "S126",
+   "type": "2D",
+   "visual": "Simulator drawing: a Soyuz trainer cabin.",
+   "text": "IN THE SIMULATOR"
+  },
+  {
+   "cue": "S127",
+   "type": "2D",
+   "visual": "Valve icon with a question mark.",
+   "text": "\"I DON'T TRUST THEM\" (PARAPHRASED)"
+  },
+  {
+   "cue": "S128",
+   "type": "2D",
+   "visual": "A hand-crank icon turns the valve shut.",
+   "text": "CLOSE THEM BY HAND"
+  },
+  {
+   "cue": "S129",
+   "type": "2D",
+   "visual": "Stopwatch starts beside the valve crank.",
+   "text": "LEONOV'S TEST"
+  },
+  {
+   "cue": "S130",
+   "type": "2D",
+   "visual": "Stopwatch reaches about 60 s.",
+   "text": "NEARLY A MINUTE",
+   "beat": true
+  },
+  {
+   "cue": "S131",
+   "type": "2D",
+   "visual": "Two bars: FIX ~60 s vs. FAILURE ~20 s.",
+   "text": "60 S FIX · 20 S FAILURE"
+  },
+  {
+   "cue": "S132",
+   "type": "2D kinetic",
+   "visual": "BACKUP PLAN crossed out; HOPE written in.",
+   "text": "A HOPE",
+   "beat": true
+  },
+  {
+   "cue": "S133",
+   "type": "2D",
+   "visual": "Stack of paperwork, a red CLASSIFIED stamp.",
+   "text": "THE PAPERWORK"
+  },
+  {
+   "cue": "S134",
+   "type": "2D",
+   "visual": "Calendar flips through ~2 years: 1971 → 1973.",
+   "text": "CAUSE NOT MADE PUBLIC FOR ~2 YEARS"
+  },
+  {
+   "cue": "S135",
+   "type": "3D",
+   "visual": "Skylab-style station silhouette (generic) over Earth, with a question mark tag.",
+   "text": "NASA: IS WEIGHTLESSNESS FATAL?"
+  },
+  {
+   "cue": "S136",
+   "type": "2D",
+   "visual": "Card: NASA doctor Charles Berry.",
+   "text": "CHARLES BERRY · NASA: \"NO\""
+  },
+  {
+   "cue": "S137",
+   "type": "2D",
+   "visual": "Green check.",
+   "text": "HE WAS RIGHT",
+   "beat": true
+  },
+  {
+   "cue": "S138",
+   "type": "2D",
+   "visual": "CLASSIFIED stamp over a single sheet titled SAFETY FINDING.",
+   "text": "A STATE SECRET"
+  },
+  {
+   "chapter": "The missing-margin syndrome"
+  },
+  {
+   "cue": "S139",
+   "type": "2D",
+   "visual": "Clipboard: DIAGNOSIS.",
+   "text": "DIAGNOSIS"
+  },
+  {
+   "cue": "S140",
+   "type": "Title card",
+   "visual": "Parchment card.",
+   "text": "THE MISSING-MARGIN SYNDROME"
+  },
+  {
+   "cue": "S141",
+   "type": "2D",
+   "visual": "Checklist of five blank symptoms; it stays up through S163 and fills in item by item.",
+   "text": "5 SYMPTOMS"
+  },
+  {
+   "cue": "S142",
+   "type": "2D",
+   "visual": "Item 1 checks (red) as it's named.",
+   "text": "1. MARGIN REMOVED FOR A DEADLINE",
+   "beat": true
+  },
+  {
+   "cue": "S144",
+   "type": "2D",
+   "visual": "Flash: 1964 suits left on the ground.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S146",
+   "type": "2D",
+   "visual": "Checklist, item 2.",
+   "text": "2. ONE BARRIER"
+  },
+  {
+   "cue": "S148",
+   "type": "2D",
+   "visual": "Flash: the one-layer cross-section; a dashed second layer (SUIT) appears, missing.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S151",
+   "type": "2D",
+   "visual": "Checklist, item 3.",
+   "text": "3. A LOAD NOBODY DESIGNED FOR"
+  },
+  {
+   "cue": "S153",
+   "type": "2D",
+   "visual": "Flash: staggered vs. simultaneous bolt spikes.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S155",
+   "type": "2D",
+   "visual": "Checklist, item 4.",
+   "text": "4. A FIX SLOWER THAN THE FAILURE"
+  },
+  {
+   "cue": "S157",
+   "type": "2D",
+   "visual": "Flash: 60 s vs. 20 s bars.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S159",
+   "type": "2D",
+   "visual": "Checklist, item 5.",
+   "text": "5. KNOWLEDGE IN ONE HEAD"
+  },
+  {
+   "cue": "S161",
+   "type": "2D",
+   "visual": "Flash: Leonov's advice as a speech bubble, not a page in a manual.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S163",
+   "type": "2D",
+   "visual": "Callback: three seat icons, a crossed-out suit, one valve, each on its word.",
+   "text": "3 SEATS · NO SUITS · ONE VALVE"
+  },
+  {
+   "chapter": "What changed"
+  },
+  {
+   "cue": "S166",
+   "type": "2D",
+   "visual": "Calendar: 1971 → 1973, no crewed Soviet flights; gray bar.",
+   "text": "NO CREWED FLIGHTS FOR 2+ YEARS"
+  },
+  {
+   "cue": "S167",
+   "type": "2D",
+   "visual": "Descent module cutaway redrawn: three couches become two.",
+   "text": "3 SEATS → 2"
+  },
+  {
+   "cue": "S168",
+   "type": "2D",
+   "visual": "The freed space fills with a suit and an oxygen bottle.",
+   "text": "ROOM FOR SUITS + OXYGEN"
+  },
+  {
+   "cue": "S169",
+   "type": "2D",
+   "visual": "Clean drawing of the Sokol suit (white, blue fittings).",
+   "text": "SOKOL"
+  },
+  {
+   "cue": "S170",
+   "type": "2D",
+   "visual": "Spec tags: ~10 KG · FIRST FLOWN SOYUZ 12 · SEPT 1973.",
+   "text": "~10 KG · SOYUZ 12 · 1973",
+   "beat": true
+  },
+  {
+   "cue": "S171",
+   "type": "2D",
+   "visual": "Later Soyuz cutaway: three couches again, each with a suit.",
+   "text": "3 SEATS RETURN, WITH SUITS"
+  },
+  {
+   "cue": "S172",
+   "type": "2D",
+   "visual": "Row of Sokol suit silhouettes stretching to 'TODAY'.",
+   "text": "EVERY SOYUZ CREW SINCE"
+  },
+  {
+   "cue": "S173",
+   "type": "3D",
+   "visual": "Salyut 1 alone in orbit, docking port empty.",
+   "text": "SALYUT 1 · NO OTHER CREW"
+  },
+  {
+   "cue": "S174",
+   "type": "3D",
+   "visual": "Salyut 1 descends toward the Pacific as a faint streak (from far away).",
+   "text": "OCTOBER 11, 1971 · DEORBITED"
+  },
+  {
+   "cue": "S175",
+   "type": "2D",
+   "visual": "Simple line drawing of the Kremlin Wall (no figures).",
+   "text": "KREMLIN WALL NECROPOLIS"
+  },
+  {
+   "cue": "S176",
+   "type": "2D",
+   "visual": "Name card.",
+   "text": "PALLBEARER: TOM STAFFORD, NASA"
+  },
+  {
+   "cue": "S177",
+   "type": "2D",
+   "visual": "Plaque on the lunar surface (line drawing of a small plaque on gray regolith).",
+   "text": "APOLLO 15 · AUGUST 1971 · NAMES ON THE MOON"
+  },
+  {
+   "cue": "S178",
+   "type": "2D",
+   "visual": "The Sokol suit drawing returns with a 10 KG tag.",
+   "text": "10 KG OF CANVAS AND RUBBER"
+  },
+  {
+   "cue": "S179",
+   "type": "2D",
+   "visual": "Margin bar: 1971 = 0.",
+   "text": "THE MISSING MARGIN"
+  },
+  {
+   "chapter": "End"
+  },
+  {
+   "cue": "S180",
+   "type": "2D",
+   "visual": "Like-and-subscribe card with the click demo.",
+   "text": "LIKE & SUBSCRIBE"
+  },
+  {
+   "cue": "S182",
+   "type": "End card",
+   "visual": "Earth from orbit at dawn, three small stars; names fade up one by one, then 20 s of plain end-screen space with the music fading.",
+   "text": "SOYUZ 11 · DOBROVOLSKY · VOLKOV · PATSAYEV · 1971",
+   "hold_after": "S185",
+   "hold_seconds": 22
+  }
+ ]
+}

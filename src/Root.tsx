@@ -21,11 +21,18 @@ import { Ariane5Compositions } from "./ariane5/Ariane5Video";
 import { A5Previews } from "./ariane5/three/Preview";
 import { A5ShortCompositions } from "./ariane5/Shorts";
 import { SurfPreviews } from "./surfside/three/Preview";
+import { MolassesPreviews } from "./molasses/three/Preview";
+import { MolPreviews } from "./molasses-alt/three/Preview";
 import { Shot2OptionCompositions } from "./surfside/shots/Shot2Options";
 import { SurfShortCompositions } from "./surfside/Shorts";
+import { MolShortCompositions } from "./molasses-alt/Shorts";
 import { SurfsideCompositions } from "./surfside/SurfsideVideo";
-import { MolassesPreviews } from "./molasses/three/Preview";
 import { MolassesCompositions } from "./molasses/MolassesVideo";
+import { MolassesCompositions as MolassesAltCompositions } from "./molasses-alt/MolassesVideo";
+import { SoyuzCompositions } from "./soyuz11/SoyuzVideo";
+import { SoyShortCompositions } from "./soyuz11/Shorts";
+import { SoyuzPreviews } from "./soyuz11/three/scenes";
+import { KeyBridgeCompositions } from "./keybridge/KeyBridgeVideo";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -54,11 +61,18 @@ export const RemotionRoot: React.FC = () => {
       <A5ShortCompositions />
       <A5Previews />
       <SurfsideCompositions />
+      <MolassesCompositions />
+      <SoyuzCompositions />
+      <SoyShortCompositions />
+      <SoyuzPreviews />
+      <KeyBridgeCompositions />
       <SurfPreviews />
+      <MolassesPreviews />
+      <MolassesAltCompositions />
+      <MolPreviews />
       <Shot2OptionCompositions />
       <SurfShortCompositions />
-      <MolassesCompositions />
-      <MolassesPreviews />
+      <MolShortCompositions />
     </>
   );
 };
