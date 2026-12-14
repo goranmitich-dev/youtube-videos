@@ -11,7 +11,7 @@ export const colors = {
   steel: "#6f8a9c", // bridge truss (weathered steel, painted)
   steelDark: "#3e5160",
   concrete: "#b8b2a4",
-  hull: "#1f2a36", // Dali's dark hull
+  hull: "#203f73", // Dali's blue hull
   hullRed: "#8b2a22", // antifouling below the waterline
   deckhouse: "#e9e6de",
   amber: "#f2a531", // work-truck beacons
