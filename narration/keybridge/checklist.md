@@ -37,19 +37,19 @@ Copied from `VIDEO-CHECKLIST.md`. Section numbers point to `VIDEO-PLAYBOOK.md`. 
 ## 6. Sound (§8)
 - [x] SFX proposal (reuse first, `ASSETS.md`); no `stamp.mp3`; stamps in narration pauses
 - [x] **SFX approved** before spending credits (library sounds only, nothing spent; the two optional new sounds not made)
-- [ ] Music leveled; voiceover leveled
+- [x] Music leveled; voiceover leveled (music gain curve from ebur128; voiceover leveled per segment)
 
 ## 7. Full render and QA (§10)
 - [x] Full render (one job at a time) (desktop, 37 fps, 9.8 min)
 - [x] flicker-check (hits only on cuts/beats), zfight-check, 4 s sweep sheets, photos and title cards spot-checked (flicker: all 100 hits on cuts or beats; zfight: only thin truss and railings in motion; bow outline fixed)
 - [x] Loudness steps ≤ 1.5 dB at chapter changes; `finish-audio.sh` → about -14 LUFS, peak ≤ -1 dBFS (steps ≤ 0.8 dB; -14.2 LUFS, peak -1.8 dBFS)
-- [ ] **Full video approved**
+- [x] **Full video approved** (2026-12-14: "Approved, go ahead with the description and upload")
 
 ## 8. Publish (§11)
-- [ ] Description (chapters, sources, photo credits, music credit), titles, tags
+- [x] Description (chapters, sources, photo credits, music credit), titles, tags (`youtube-description.md`; memorial line without names)
 - [ ] Shorts cut (vertical), audio from the full video; **Shorts approved** (unless the owner said to skip review)
-- [ ] Uploaded **private** via vidIQ; IDs in `youtube-upload.json` and `CHANNEL-LOG.md`
-- [ ] Owner told it's ready to schedule in YouTube Studio
+- [x] Uploaded **private** via vidIQ; IDs in `youtube-upload.json` and `CHANNEL-LOG.md` (Kj7V6YCKoj0, 2026-12-14)
+- [x] Owner told it's ready to schedule in YouTube Studio
 
 ## 9. Wrap-up (§15)
 - [ ] "Lessons from video N" in `PLAYBOOK-HISTORY.md`; each rule folded into its playbook topic
