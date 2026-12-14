@@ -26,7 +26,7 @@ Copied from `VIDEO-CHECKLIST.md`. Section numbers point to `VIDEO-PLAYBOOK.md`. 
 - [x] Title pause, reminder hold, any key pauses, 20 s end screen
 - [x] On-screen numbers checked against `research.md`
 - [ ] Archival photos found (§9): licenses checked, `photos/CREDITS.md`, no identifiable victims
-- [ ] **Storyboard approved**
+- [x] **Storyboard approved**
 
 ## 5. Build (§7, §13)
 - [ ] Scaffold `src/<video>/` from the newest video (see `ASSETS.md`); register in `src/Root.tsx`

@@ -3,6 +3,10 @@
 - Topic chosen 2026-12-14: "The Day a Cargo Ship Brought Down a Major American Bridge" (Francis Scott Key Bridge).
 - Script approved 2026-12-14 (after the NTSB check): "approved, use the public domain photos, go ahead with the voiceover".
 - Archival photos: public-domain only (U.S. Coast Guard, U.S. Army Corps of Engineers, NTSB and similar federal sources), credited in the description. Wreckage, the ship and the site only; no people.
+- Voiceover approved 2026-12-14: "voiceover approved, go ahead with the storyboard".
+- Storyboard approved 2026-12-14: "storyboard approved, go ahead and build the chapters".
+
+- 2026-12-14: "go ahead and render the entire video...we'll use that for the final proofing i do" — build all chapters without per-chapter review; self-QA; send the full render for proofing.
 
 ## Caps
 - **Voiceover:** cap 12,000 credits (≈ $2.40). Spent 5,964.
