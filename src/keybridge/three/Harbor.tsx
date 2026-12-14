@@ -444,13 +444,13 @@ export const Dali: React.FC<DaliProps> = ({ position = [0, 0, 0], heading = -Mat
   const funnelM = useMat("#c7c3ba");
   const deckM = useMat("#5d6168");
   const hullGeo = useMemo(() => {
-    const g = new THREE.ExtrudeGeometry(hullShape(), { depth: DALI.draft + DALI.freeboard, bevelEnabled: false });
+    const g = new THREE.ExtrudeGeometry(hullShape(), { depth: DALI.draft + DALI.freeboard, bevelEnabled: false, curveSegments: 24 });
     g.rotateX(-Math.PI / 2);
     g.translate(0, -DALI.draft, 0);
     return g;
   }, []);
   const bootGeo = useMemo(() => {
-    const g = new THREE.ExtrudeGeometry(hullShape(), { depth: 2.2, bevelEnabled: false });
+    const g = new THREE.ExtrudeGeometry(hullShape(), { depth: 2.2, bevelEnabled: false, curveSegments: 24 });
     g.rotateX(-Math.PI / 2);
     g.scale(1.004, 1, 1.01);
     g.translate(0, -1.4, 0);
@@ -482,7 +482,7 @@ export const Dali: React.FC<DaliProps> = ({ position = [0, 0, 0], heading = -Mat
   return (
     <group position={position} rotation={[0, heading, 0]}>
       <mesh geometry={hullGeo} material={hull}>
-        <Outlines thickness={1.5} color={OUT} />
+        <Outlines thickness={1.5} color={OUT} angle={0} />
       </mesh>
       <mesh geometry={bootGeo} material={red} />
       <mesh position={[0, DALI.freeboard + 0.05, 0]} material={deckM}>
