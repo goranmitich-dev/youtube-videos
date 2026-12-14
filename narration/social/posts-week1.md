@@ -19,7 +19,7 @@ After each Instagram Reel: share it to your **Story** with a **link sticker** to
 
 Held for later: A5ShortSymptoms (week 3 or a LinkedIn post), AiShortProtectVertical (week 2).
 
-Full-video links for Story stickers: AI team https://youtu.be/x16UrejKOXY · Ariane 5: the public long video on the channel.
+Full-video links for Story stickers: AI team https://youtu.be/x16UrejKOXY · Ariane 5 https://youtu.be/dP5TOJwD1Ok
 
 ---
 
