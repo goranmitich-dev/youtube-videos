@@ -33,6 +33,7 @@ import { SoyuzCompositions } from "./soyuz11/SoyuzVideo";
 import { SoyShortCompositions } from "./soyuz11/Shorts";
 import { SoyuzPreviews } from "./soyuz11/three/scenes";
 import { KeyBridgeCompositions } from "./keybridge/KeyBridgeVideo";
+import { KbPreviews } from "./keybridge/three/Preview";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -66,6 +67,7 @@ export const RemotionRoot: React.FC = () => {
       <SoyShortCompositions />
       <SoyuzPreviews />
       <KeyBridgeCompositions />
+      <KbPreviews />
       <SurfPreviews />
       <MolassesPreviews />
       <MolassesAltCompositions />
