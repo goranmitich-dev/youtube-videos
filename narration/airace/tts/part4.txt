@@ -1,0 +1,47 @@
+So let's do the post-mortem.
+
+One. Every brake was voluntary. Each lab wrote its own rules, and each lab could rewrite them.
+
+Two. The rival clause. Once one lab's brakes depend on another's, the slowest brake sets everyone's speed. Or as one lab put it, "the developers with the weakest protections would set the pace."
+
+Three. Nobody owned the sum. Each lab managed its own risk. Each data center protected itself. Nobody was in charge of all of them at once.
+
+Four. The rule-writers couldn't keep up. And they had closed the office that would have helped them.
+
+Five. The machines were building the machines, faster than anyone could check.
+
+That's the no-brakes syndrome. No villain. Just a lot of reasonable decisions, made one at a time.
+
+Here's the good news. Every fix already exists somewhere. Just not everywhere.
+
+One safety bar for every lab above a certain size. Europe already sets a line by how much computing power a model is trained with. California set one too. If everyone has to meet the same bar, there's no rival clause to invoke.
+
+Independent testing before release. Not the company grading its own homework.
+
+Mandatory incident reporting, and real protection for the employees who speak up.
+
+Data centers that ride through a fault instead of jumping off the grid. Texas now requires that for big computing loads. Data centers that bring their own power and pay for their own water.
+
+Clear rules for who inspects computers in orbit.
+
+And lawmakers with their own experts again. People whose job is to understand this, full time.
+
+None of it is exotic. Most of it is paperwork. That's how you know it's the right kind of fix.
+
+So let's run it again. Same labs. Same race. Same heat wave.
+
+Lab B opens its policy. There's no rival clause, because everyone has to meet the same bar. Lab C's model waits ten more weeks in independent testing.
+
+August, four forty-two. The line faults. The data centers ride through it. The voltage wobbles, and settles.
+
+The air conditioners keep running. Nobody writes a news story about it.
+
+Boring is the goal.
+
+The companies building AI have already written down how this could go wrong. Some of them have asked for the rules that would stop it.
+
+The only question left is whether the brakes arrive before the next model does.
+
+If this made you think, hit like and subscribe. It's free, and it really helps the channel.
+
+Thanks for watching.

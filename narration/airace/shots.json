@@ -1,0 +1,1496 @@
+{
+ "title": "What If the AI Race Had No Brakes?",
+ "notes": "cue = sentence number (S#) from the voiceover. Documents are plain paper cards on the navy grid with THEIR OWN WORDS / THIS REALLY HAPPENED / PLANNED tags; three fictional labs: Lab A blue, Lab B amber, Lab C green (cars on a track with brake cables wired together; data-center campuses on a low-poly landscape). SCENARIO tag from Quarter one through the replay; quarter time tag top-left. Sensitivity: nobody dies on screen; no lawmaker or party named or shown (text cards only, no photos); no country as adversary, no flags; no company logos. Labels in the top two-thirds; captions bottom-center. American English.",
+ "end_tail_seconds": 0,
+ "shots": [
+  {
+   "chapter": "Hook"
+  },
+  {
+   "cue": "S1",
+   "type": "2D",
+   "visual": "Fade up from black: navy grid. A plain paper report card slides in (no logo).",
+   "text": "AI R&D RISK UPDATE · DEC 10, 2026"
+  },
+  {
+   "cue": "S2",
+   "type": "2D kinetic",
+   "visual": "Line types on under the title: a small chip drawing a bigger chip.",
+   "text": "RISK: AI HELPING BUILD THE NEXT AI",
+   "beat": true
+  },
+  {
+   "cue": "S3",
+   "type": "2D kinetic",
+   "visual": "A risk dial on the card; the word LOW in a box, dated August.",
+   "text": "AUGUST: \"LOW\""
+  },
+  {
+   "cue": "S4",
+   "type": "2D kinetic",
+   "visual": "LOW is struck through in red; UNCERTAIN writes in beside it. THEIR OWN WORDS tag.",
+   "text": "DECEMBER: \"UNCERTAIN\"",
+   "beat": true
+  },
+  {
+   "cue": "S5",
+   "type": "2D",
+   "visual": "A dashed threshold line across a rising curve labeled INTERNAL MODEL; the curve's dot crosses it.",
+   "text": "CROSSED: AI R&D AUTOMATION LINE"
+  },
+  {
+   "cue": "S6",
+   "type": "2D kinetic",
+   "visual": "Small hedge line under the chart (the report's own hedge).",
+   "text": "\"NOT FULL AUTOMATION\"",
+   "beat": true
+  },
+  {
+   "cue": "S7",
+   "type": "2D kinetic",
+   "visual": "Quote types on; 'significantly' underlines in red.",
+   "text": "\"accelerating progress significantly\"",
+   "beat": true
+  },
+  {
+   "cue": "S8",
+   "type": "2D",
+   "visual": "Second paper card slides over the first, dated a year earlier. The quote types on word by word; 'we may adjust our requirements' underlines in red. THEIR OWN WORDS tag.",
+   "text": "OPENAI · PREPAREDNESS FRAMEWORK · APR 15, 2025"
+  },
+  {
+   "cue": "S9",
+   "type": "3D",
+   "visual": "Dusk, low-poly race track: three cars (blue, amber, green) idle on the grid. Camera low on a brake pedal.",
+   "text": ""
+  },
+  {
+   "cue": "S10",
+   "type": "2D kinetic",
+   "visual": "Label pins to the pedal.",
+   "text": "VOLUNTARY",
+   "beat": true
+  },
+  {
+   "cue": "S11",
+   "type": "3D",
+   "visual": "Pull back: a cable runs from each car's brake pedal to the next car's. The cables light up in turn.",
+   "text": "WIRED TOGETHER"
+  },
+  {
+   "cue": "S12",
+   "type": "3D",
+   "visual": "Low angle as the three cars rev; the starting lights go green.",
+   "text": ""
+  },
+  {
+   "pause_after": "S12",
+   "seconds": 2,
+   "type": "Title card",
+   "visual": "Title over the track as the cars launch; music sting.",
+   "text": "WHAT IF THE AI RACE HAD NO BRAKES?"
+  },
+  {
+   "chapter": "How the brakes work"
+  },
+  {
+   "cue": "S13",
+   "type": "2D",
+   "visual": "Engineer's clipboard on the navy grid: a blank inspection sheet titled BRAKES.",
+   "text": "BRAKE INSPECTION"
+  },
+  {
+   "cue": "S14",
+   "type": "2D",
+   "visual": "Three plain document covers fan out (no logos), one per lab.",
+   "text": "EVERY BIG LAB HAS A SAFETY POLICY"
+  },
+  {
+   "cue": "S15",
+   "type": "2D",
+   "visual": "Cover 1 lifts.",
+   "text": "ANTHROPIC · RESPONSIBLE SCALING POLICY",
+   "beat": true
+  },
+  {
+   "cue": "S16",
+   "type": "2D",
+   "visual": "Cover 2 lifts.",
+   "text": "OPENAI · PREPAREDNESS FRAMEWORK",
+   "beat": true
+  },
+  {
+   "cue": "S17",
+   "type": "2D",
+   "visual": "Cover 3 lifts.",
+   "text": "GOOGLE DEEPMIND · FRONTIER SAFETY FRAMEWORK",
+   "beat": true
+  },
+  {
+   "cue": "S18",
+   "type": "2D",
+   "visual": "Simple flow diagram draws left to right.",
+   "text": "NEW MODEL"
+  },
+  {
+   "cue": "S19",
+   "type": "2D",
+   "visual": "Next box: a test bench with a gauge labeled DANGEROUS ABILITIES.",
+   "text": "→ TEST",
+   "beat": true
+  },
+  {
+   "cue": "S20",
+   "type": "2D",
+   "visual": "The diagram forks: ADD SAFEGUARDS or HOLD BACK.",
+   "text": "→ SAFEGUARDS / HOLD",
+   "beat": true
+  },
+  {
+   "cue": "S21",
+   "type": "2D kinetic",
+   "visual": "Hard cut to a quiet card.",
+   "text": "THE CATCH"
+  },
+  {
+   "cue": "S22",
+   "type": "2D",
+   "visual": "One pen writes WRITES, CHECKS, REWRITES on the same document, each word in the same handwriting.",
+   "text": "WRITES · CHECKS · REWRITES ITSELF",
+   "beat": true
+  },
+  {
+   "cue": "S23",
+   "type": "2D",
+   "visual": "An industrial safety interlock panel with a big switch marked OFF that the operator can reach.",
+   "text": ""
+  },
+  {
+   "cue": "S24",
+   "type": "2D kinetic",
+   "visual": "ink-stamp in the gap before the line; the stamp lands on the panel.",
+   "text": "A SUGGESTION",
+   "beat": true
+  },
+  {
+   "cue": "S25",
+   "type": "2D",
+   "visual": "Paper card stack slides in.",
+   "text": ""
+  },
+  {
+   "cue": "S26",
+   "type": "2D",
+   "visual": "A magnifying glass moves over the top page.",
+   "text": "READ THEIR OWN WORDS",
+   "beat": true
+  },
+  {
+   "cue": "S27",
+   "type": "2D",
+   "visual": "OpenAI Preparedness Framework v2, section 4.3 card. THEIR OWN WORDS tag. A rival's car icon passes a 'safeguards' gate.",
+   "text": "OPENAI FRAMEWORK (2025) · §4.3"
+  },
+  {
+   "cue": "S28",
+   "type": "2D",
+   "visual": "A checklist of four conditions ticks on the spoken words: risk really changed · say so publicly · overall risk not meaningfully higher · stay more protective.",
+   "text": "4 CONDITIONS"
+  },
+  {
+   "cue": "S29",
+   "type": "2D kinetic",
+   "visual": "Quote types on; 'race to the bottom' underlines.",
+   "text": "\"to avoid a race to the bottom on safety\"",
+   "beat": true
+  },
+  {
+   "cue": "S30",
+   "type": "2D",
+   "visual": "Gold check mark beside the card.",
+   "text": "HONEST"
+  },
+  {
+   "cue": "S31",
+   "type": "2D",
+   "visual": "Second check mark.",
+   "text": "REASONABLE",
+   "beat": true
+  },
+  {
+   "cue": "S32",
+   "type": "3D",
+   "visual": "Track, close on two cars: Lab B's brake cable runs to Lab A's accelerator foot. Lab A's foot presses; Lab B's pedal lifts.",
+   "text": ""
+  },
+  {
+   "cue": "S33",
+   "type": "2D",
+   "visual": "Anthropic RSP v3.0 card, Feb 24, 2026. THEIR OWN WORDS tag; 'collective action problem' underlines.",
+   "text": "ANTHROPIC · RSP v3.0 · FEB 24, 2026"
+  },
+  {
+   "cue": "S34",
+   "type": "2D kinetic",
+   "visual": "Three car icons: one stops, two keep going; the quote types under them.",
+   "text": "\"the developers with the weakest protections would set the pace\""
+  },
+  {
+   "cue": "S35",
+   "type": "2D kinetic",
+   "visual": "Small line from the same page.",
+   "text": "\"Although this situation has not yet arisen\"",
+   "beat": true
+  },
+  {
+   "cue": "S36",
+   "type": "2D",
+   "visual": "Line from the policy: 'we cannot commit to following them unilaterally.'",
+   "text": "CAN'T COMMIT ALONE"
+  },
+  {
+   "cue": "S37",
+   "type": "2D",
+   "visual": "A calendar strip shrinking; pages tear off faster and faster.",
+   "text": ""
+  },
+  {
+   "cue": "S38",
+   "type": "2D",
+   "visual": "Headline card (text only): Financial Times via Semafor. MONTHS → DAYS slams in. THIS REALLY HAPPENED tag.",
+   "text": "SAFETY TESTING: MONTHS → DAYS",
+   "beat": true
+  },
+  {
+   "cue": "S39",
+   "type": "2D",
+   "visual": "Small grey company response under it.",
+   "text": "COMPANY: TESTING \"STILL THOROUGH\"",
+   "beat": true
+  },
+  {
+   "cue": "S40",
+   "type": "2D",
+   "visual": "The three document covers line up side by side.",
+   "text": ""
+  },
+  {
+   "cue": "S41",
+   "type": "3D",
+   "visual": "Track: one car alone stands on its brake pedal; the other two pull away and drag it by the cables.",
+   "text": "ONE LAB CAN'T BRAKE ALONE"
+  },
+  {
+   "cue": "S42",
+   "type": "2D kinetic",
+   "visual": "Big question on navy.",
+   "text": "WHO CAN?"
+  },
+  {
+   "chapter": "The people who could build the brakes"
+  },
+  {
+   "cue": "S43",
+   "type": "2D",
+   "visual": "A blank rule book with BINDS EVERYONE on the cover.",
+   "text": "RULES THAT BIND EVERYONE"
+  },
+  {
+   "cue": "S44",
+   "type": "2D",
+   "visual": "Senate hearing card (text only, no photo): May 2023, a CEO asks for licensing of the most powerful models. THIS REALLY HAPPENED tag.",
+   "text": "SENATE TESTIMONY · MAY 2023"
+  },
+  {
+   "cue": "S45",
+   "type": "2D",
+   "visual": "Second card: Microsoft, Dec 8, 2026: legal limits on the most dangerous AI capabilities.",
+   "text": "MICROSOFT · DEC 8, 2026",
+   "beat": true
+  },
+  {
+   "cue": "S46",
+   "type": "2D",
+   "visual": "Federal statute book, empty pages riffle. Small footnote: California SB 53 (2025), a state transparency law.",
+   "text": "FEDERAL AI SAFETY LAW: NONE"
+  },
+  {
+   "cue": "S47",
+   "type": "2D",
+   "visual": "Hearing-room style card: a long dais in silhouette, a microphone, a paper nameplate that says only 'SENATOR'.",
+   "text": ""
+  },
+  {
+   "cue": "S48",
+   "type": "2D kinetic",
+   "visual": "Card: 2018 · A U.S. SENATOR. The question types on.",
+   "text": "\"how do you sustain a business model in which users do not pay for your service?\""
+  },
+  {
+   "cue": "S49",
+   "type": "2D",
+   "visual": "Hold on the microphone. A blinking cursor. Nothing happens.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S50",
+   "type": "2D kinetic",
+   "visual": "The answer types on, plain.",
+   "text": "\"Senator, we run ads.\""
+  },
+  {
+   "cue": "S51",
+   "type": "2D kinetic",
+   "visual": "Card: 2021 · A U.S. SENATOR. 'ending finsta' underlines.",
+   "text": "\"Will you commit to ending Finsta?\""
+  },
+  {
+   "cue": "S52",
+   "type": "2D",
+   "visual": "A phone with two profile tiles: one tidy (public), one messy (FINSTA, private).",
+   "text": "FINSTA = A TEEN'S PRIVATE SECOND ACCOUNT"
+  },
+  {
+   "cue": "S53",
+   "type": "2D",
+   "visual": "The FINSTA tile gets a label.",
+   "text": "NOT A PRODUCT",
+   "beat": true
+  },
+  {
+   "cue": "S54",
+   "type": "2D",
+   "visual": "A red 'END' button is pressed; the tile multiplies into three.",
+   "text": ""
+  },
+  {
+   "cue": "S55",
+   "type": "2D",
+   "visual": "A tiny parent icon gives up.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S56",
+   "type": "2D kinetic",
+   "visual": "Card: 2018 · A CONGRESSMAN. A generic phone outline (no brand art).",
+   "text": "QUESTION FOR GOOGLE: MY GRANDDAUGHTER'S iPHONE"
+  },
+  {
+   "cue": "S57",
+   "type": "2D kinetic",
+   "visual": "The answer types on.",
+   "text": "\"Congressman, iPhone is made by a different company.\""
+  },
+  {
+   "cue": "S58",
+   "type": "2D",
+   "visual": "Music drops; the cards slide away. Quiet navy.",
+   "text": ""
+  },
+  {
+   "cue": "S59",
+   "type": "2D",
+   "visual": "A building card: OFFICE OF TECHNOLOGY ASSESSMENT, staff icons with lab coats. THIS REALLY HAPPENED tag.",
+   "text": "OFFICE OF TECHNOLOGY ASSESSMENT · 1972",
+   "beat": true
+  },
+  {
+   "cue": "S60",
+   "type": "2D",
+   "visual": "ink-stamp in the gap before the line.",
+   "text": "CLOSED 1995",
+   "beat": true
+  },
+  {
+   "cue": "S61",
+   "type": "2D",
+   "visual": "A coin drops into a jar.",
+   "text": "TO SAVE MONEY",
+   "beat": true
+  },
+  {
+   "cue": "S62",
+   "type": "2D",
+   "visual": "A timeline bar runs 1995 → 2019 (GAO science and technology team), with a small icon at the end.",
+   "text": "20+ YEARS TO REBUILD PART OF IT"
+  },
+  {
+   "cue": "S63",
+   "type": "2D",
+   "visual": "Two clocks side by side. Left: an election calendar ticking slowly.",
+   "text": "RULES: 2-YEAR CYCLE"
+  },
+  {
+   "cue": "S64",
+   "type": "2D",
+   "visual": "Right: a quarterly counter spinning fast.",
+   "text": "TECHNOLOGY: EVERY QUARTER",
+   "beat": true
+  },
+  {
+   "cue": "S65",
+   "type": "3D",
+   "visual": "Back at the track at dusk; the three cars roll to the start line. The brake lights go dark one by one.",
+   "text": ""
+  },
+  {
+   "pause_after": "S65",
+   "seconds": 2,
+   "type": "2D",
+   "visual": "The SCENARIO tag fades in; text on navy.",
+   "text": "THIS HASN'T HAPPENED. EVERY LINK IN IT ALREADY HAS."
+  },
+  {
+   "chapter": "Quarter one: the first exception"
+  },
+  {
+   "cue": "S66",
+   "type": "Title card",
+   "visual": "Parchment card; it shrinks into the time tag top-left as the next visual fades in. SCENARIO tag on from here.",
+   "text": "Q1 · 2027"
+  },
+  {
+   "cue": "S67",
+   "type": "3D",
+   "visual": "Lab A's blue campus at dusk; inside, a model on a test bench glows blue.",
+   "text": "LAB A"
+  },
+  {
+   "cue": "S68",
+   "type": "2D",
+   "visual": "Overlay: a progress bar labeled SAFETY TESTS stops at 50%.",
+   "text": "SAFETY TESTS: 50%",
+   "beat": true
+  },
+  {
+   "cue": "S69",
+   "type": "2D",
+   "visual": "A whispered message card slides in from off-screen.",
+   "text": "RUMOR: RIVAL SHIPS NEXT MONTH"
+  },
+  {
+   "cue": "S70",
+   "type": "3D",
+   "visual": "Lab A team as simple figures around a table; nobody looks reckless, they look worried.",
+   "text": ""
+  },
+  {
+   "cue": "S71",
+   "type": "2D",
+   "visual": "Their argument as a diagram: a careful car falls behind; a reckless car takes the lead.",
+   "text": "IF THE CAREFUL FALL BEHIND, THE CARELESS SET THE PACE",
+   "beat": true
+  },
+  {
+   "cue": "S72",
+   "type": "2D",
+   "visual": "SHIP button pressed. A small sticker attaches.",
+   "text": "+ \"ADDITIONAL MONITORING\""
+  },
+  {
+   "cue": "S73",
+   "type": "3D",
+   "visual": "Landscape: a blue construction site appears beside Lab A; cranes rise.",
+   "text": "LAB A ANNOUNCES A NEW DATA CENTER"
+  },
+  {
+   "cue": "S74",
+   "type": "3D",
+   "visual": "Power lines light from a whole city into the one building.",
+   "text": "AS MUCH POWER AS A CITY",
+   "beat": true
+  },
+  {
+   "cue": "S75",
+   "type": "2D",
+   "visual": "SCENARIO tag flips briefly to THIS REALLY HAPPENED.",
+   "text": ""
+  },
+  {
+   "cue": "S76",
+   "type": "2D",
+   "visual": "Headline card (text only): Stargate, announced Jan 21, 2025. $500 billion counter spins up.",
+   "text": "$500 BILLION · 4 YEARS · JAN 21, 2025",
+   "beat": true
+  },
+  {
+   "cue": "S77",
+   "type": "2D",
+   "visual": "Scale bar: MW → GW.",
+   "text": "SINGLE SITES: GIGAWATTS"
+  },
+  {
+   "cue": "S78",
+   "type": "2D",
+   "visual": "1 GW ≈ one nuclear reactor: a cooling tower icon equals one data-center icon.",
+   "text": "1 GW ≈ 1 NUCLEAR REACTOR",
+   "beat": true
+  },
+  {
+   "cue": "S79",
+   "type": "2D",
+   "visual": "Legal pad with a column ILLEGAL: empty.",
+   "text": "NOTHING ILLEGAL"
+  },
+  {
+   "cue": "S80",
+   "type": "2D",
+   "visual": "A rule book with no pages.",
+   "text": "NOTHING TO BREAK",
+   "beat": true
+  },
+  {
+   "chapter": "Quarter two: the rival clause"
+  },
+  {
+   "cue": "S81",
+   "type": "Title card",
+   "visual": "Parchment card; shrinks into the time tag.",
+   "text": "Q2 · 2027"
+  },
+  {
+   "cue": "S82",
+   "type": "3D",
+   "visual": "Lab B's amber campus; a binder opens; a page with a clause lights amber.",
+   "text": "LAB B FINDS THE CLAUSE",
+   "beat": true
+  },
+  {
+   "cue": "S83",
+   "type": "2D",
+   "visual": "Checklist card (the same four conditions as before), labeled LAB B.",
+   "text": "A RIVAL RELEASED A HIGH-RISK SYSTEM"
+  },
+  {
+   "cue": "S84",
+   "type": "2D",
+   "visual": "Tick 1.",
+   "text": "✓ RISK REALLY CHANGED",
+   "beat": true
+  },
+  {
+   "cue": "S85",
+   "type": "2D",
+   "visual": "Tick 2.",
+   "text": "✓ ANNOUNCED PUBLICLY",
+   "beat": true
+  },
+  {
+   "cue": "S86",
+   "type": "2D",
+   "visual": "Tick 3.",
+   "text": "✓ EXTRA RISK ACCEPTABLE",
+   "beat": true
+  },
+  {
+   "cue": "S87",
+   "type": "2D",
+   "visual": "Tick 4: two shields, amber slightly bigger than blue.",
+   "text": "✓ STILL STRONGER THAN LAB A",
+   "beat": true
+  },
+  {
+   "cue": "S88",
+   "type": "2D",
+   "visual": "All four ticks glow.",
+   "text": "EVERY CONDITION MET"
+  },
+  {
+   "cue": "S89",
+   "type": "2D",
+   "visual": "A rubber stamp: APPROVED (ink-stamp in the gap).",
+   "text": "EVERY BOX TICKED",
+   "beat": true
+  },
+  {
+   "cue": "S90",
+   "type": "3D",
+   "visual": "Landscape time-lapse: all three campuses grow.",
+   "text": ""
+  },
+  {
+   "cue": "S91",
+   "type": "3D",
+   "visual": "Lab B campus: a row of gas turbines on trailers spin up; a permit envelope arrives late. THIS REALLY HAPPENED card: turbines run before permits at a Memphis data center (2024–2025).",
+   "text": "TURBINES BEFORE PERMITS",
+   "beat": true
+  },
+  {
+   "cue": "S92",
+   "type": "2D",
+   "visual": "Card: a cooling tower lights back up. THIS REALLY HAPPENED: Three Mile Island Unit 1 restart contract (2024).",
+   "text": "CLOSED REACTOR → RESTART DEAL"
+  },
+  {
+   "cue": "S93",
+   "type": "2D",
+   "visual": "A dry county map; a water tap feeds a data center; a meter. THIS REALLY HAPPENED: local water caps in Arizona.",
+   "text": "HOW MUCH WATER?"
+  },
+  {
+   "cue": "S94",
+   "type": "2D",
+   "visual": "Bar chart: a tall bar climbs. ERCOT, Dec 10, 2026. Caption: developers' requests, not independently verified.",
+   "text": "REQUESTED: 177 GW"
+  },
+  {
+   "cue": "S95",
+   "type": "2D",
+   "visual": "A much shorter bar beside it: record peak, July 22, 2026.",
+   "text": "RECORD PEAK: 91 GW",
+   "beat": true
+  },
+  {
+   "pause_after": "S95",
+   "seconds": 0.5,
+   "type": "2D",
+   "visual": "Like-and-subscribe reminder card: LIKE, SUBSCRIBE and the bell clicked on the spoken words (separate clip remind.mp3); a short beat, then the next chapter.",
+   "text": "ENJOYING THE STORY?",
+   "hold_after": "S95",
+   "hold_seconds": 5.6
+  },
+  {
+   "chapter": "Quarter three: the machine builds the machine"
+  },
+  {
+   "cue": "S96",
+   "type": "Title card",
+   "visual": "Parchment card; shrinks into the time tag.",
+   "text": "Q3 · 2027"
+  },
+  {
+   "cue": "S97",
+   "type": "3D",
+   "visual": "Lab C's green campus; a green model chip assembles a bigger chip beside it.",
+   "text": "LAB C",
+   "beat": true
+  },
+  {
+   "cue": "S98",
+   "type": "2D",
+   "visual": "Code lines scroll on a panel.",
+   "text": "WROTE CODE"
+  },
+  {
+   "cue": "S99",
+   "type": "2D",
+   "visual": "Experiment graphs appear.",
+   "text": "RAN EXPERIMENTS",
+   "beat": true
+  },
+  {
+   "cue": "S100",
+   "type": "2D",
+   "visual": "A maze; the chip draws a shortcut through a wall gap the engineers missed.",
+   "text": "FOUND SHORTCUTS"
+  },
+  {
+   "cue": "S101",
+   "type": "2D",
+   "visual": "SCENARIO tag flips to THIS REALLY HAPPENED.",
+   "text": ""
+  },
+  {
+   "cue": "S102",
+   "type": "2D",
+   "visual": "Card: Google DeepMind AlphaEvolve, May 2025: 23% faster kernel → 1% faster Gemini training.",
+   "text": "ALPHAEVOLVE · MAY 2025 · TRAINING −1%",
+   "beat": true
+  },
+  {
+   "cue": "S103",
+   "type": "2D",
+   "visual": "Card: OpenAI, Sept 2026: an AI research intern.",
+   "text": "OPENAI · SEPT 2026 · \"AI RESEARCH INTERN\""
+  },
+  {
+   "cue": "S104",
+   "type": "2D",
+   "visual": "Back to the December risk report card: a slope line doubles in steepness. THEIR OWN WORDS tag.",
+   "text": "PROGRESS SPEED ×2.17 SINCE LATE 2025"
+  },
+  {
+   "cue": "S105",
+   "type": "2D",
+   "visual": "Test calendar for Lab C shrinks from weeks to days.",
+   "text": "TESTING GETS SHORTER"
+  },
+  {
+   "cue": "S106",
+   "type": "2D",
+   "visual": "Crossed-out label.",
+   "text": "NOT CUT CORNERS",
+   "beat": true
+  },
+  {
+   "cue": "S107",
+   "type": "2D",
+   "visual": "Two chips: the next one already training (progress bar), the last one fading grey.",
+   "text": ""
+  },
+  {
+   "cue": "S108",
+   "type": "3D",
+   "visual": "The landscape at night; transmission lines hum; a control room's big wall map.",
+   "text": ""
+  },
+  {
+   "cue": "S109",
+   "type": "2D",
+   "visual": "Alert card, red border. THIS REALLY HAPPENED: NERC Level 3 alert on computational loads, May 4, 2026.",
+   "text": "NERC · LEVEL 3 ALERT · DATA CENTERS",
+   "beat": true
+  },
+  {
+   "cue": "S110",
+   "type": "2D",
+   "visual": "Label under it.",
+   "text": "NOT A RULE"
+  },
+  {
+   "cue": "S111",
+   "type": "2D",
+   "visual": "",
+   "text": "AN ALERT",
+   "beat": true
+  },
+  {
+   "cue": "S112",
+   "type": "2D",
+   "visual": "A test bench built by a robot arm; the robot is testing the robot. Gentle zoom.",
+   "text": ""
+  },
+  {
+   "chapter": "Quarter four: no off switch"
+  },
+  {
+   "cue": "S113",
+   "type": "Title card",
+   "visual": "Parchment card; shrinks into the time tag.",
+   "text": "Q4 · 2027"
+  },
+  {
+   "cue": "S114",
+   "type": "3D",
+   "visual": "Low-poly Earth in orbit view (orbit-video style); a cluster of solar-winged compute satellites unfolds.",
+   "text": "FIRST ORBITAL AI CLUSTER",
+   "beat": true
+  },
+  {
+   "cue": "S115",
+   "type": "3D",
+   "visual": "Sun glints across the panels; silence.",
+   "text": ""
+  },
+  {
+   "cue": "S116",
+   "type": "2D",
+   "visual": "PLANNED / PROTOTYPE card: Starcloud GPU in orbit (Nov 2025); Google Suncatcher prototype, four TPUs, launched Oct 1, 2026; two more planned for 2027. No flags.",
+   "text": "UNDER THE LAWS OF THE LAUNCHING COUNTRY"
+  },
+  {
+   "cue": "S117",
+   "type": "3D",
+   "visual": "An inspector's car on a road ends at the edge of the world.",
+   "text": "NO INSPECTION VISIT"
+  },
+  {
+   "cue": "S118",
+   "type": "2D",
+   "visual": "A power plug with nothing to pull: the cord goes up into the sky.",
+   "text": "NO PLUG TO PULL",
+   "beat": true
+  },
+  {
+   "cue": "S119",
+   "type": "3D",
+   "visual": "Landscape: the three campuses grow in step, matching each other floor by floor.",
+   "text": "MATCH EVERY LAB'S COMPUTE"
+  },
+  {
+   "cue": "S120",
+   "type": "3D",
+   "visual": "Track: one car slows a fraction and drops back.",
+   "text": ""
+  },
+  {
+   "cue": "S121",
+   "type": "2D",
+   "visual": "The fear as a sign at the track: BEHIND = HANDING THE FUTURE TO SOMEONE LESS CAREFUL.",
+   "text": ""
+  },
+  {
+   "cue": "S122",
+   "type": "2D",
+   "visual": "Old paper texture.",
+   "text": ""
+  },
+  {
+   "cue": "S123",
+   "type": "2D kinetic",
+   "visual": "OpenAI Charter, 2018. THEIR OWN WORDS tag. Quote types on; 'competitive race' underlines.",
+   "text": "\"…a competitive race without time for adequate safety precautions.\"",
+   "beat": true
+  },
+  {
+   "cue": "S124",
+   "type": "2D",
+   "visual": "Anthropic CEO interview card (text only).",
+   "text": "\"RACE TO THE TOP\""
+  },
+  {
+   "cue": "S125",
+   "type": "3D",
+   "visual": "The three cars side by side at full speed, cables taut, all brake lights off.",
+   "text": "RUNNING TO KEEP THE RACE SAFE"
+  },
+  {
+   "pause_after": "S125",
+   "seconds": 1.5,
+   "type": "3D",
+   "visual": "Heat shimmer over the landscape; music only.",
+   "text": ""
+  },
+  {
+   "chapter": "August 2028: the chain reaction"
+  },
+  {
+   "cue": "S126",
+   "type": "Title card",
+   "visual": "Parchment card; shrinks into the time tag.",
+   "text": "AUGUST · 2028"
+  },
+  {
+   "cue": "S127",
+   "type": "3D",
+   "visual": "Low-poly region at late afternoon, heat haze, orange sky. A thermometer climbs.",
+   "text": "HEAT WAVE",
+   "beat": true
+  },
+  {
+   "cue": "S128",
+   "type": "3D",
+   "visual": "Rooftops covered in air-conditioner units, fans spinning.",
+   "text": ""
+  },
+  {
+   "cue": "S129",
+   "type": "2D",
+   "visual": "Control-room demand curve near a dashed RECORD line.",
+   "text": "DEMAND NEAR RECORD"
+  },
+  {
+   "cue": "S130",
+   "type": "2D",
+   "visual": "A forecast line on the same chart peaks at 5 p.m., labeled AI FORECAST.",
+   "text": "AI FORECAST: PEAK 5 P.M."
+  },
+  {
+   "cue": "S131",
+   "type": "2D",
+   "visual": "The forecast's training data window shown as a shaded box ending before the new campuses.",
+   "text": "TRAINED ON A WORLD BEFORE THESE DATA CENTERS",
+   "beat": true
+  },
+  {
+   "cue": "S132",
+   "type": "3D",
+   "visual": "Clock 4:42. A high-voltage tower; an arc flashes on one line.",
+   "text": "4:42 P.M. · LINE FAULT"
+  },
+  {
+   "cue": "S133",
+   "type": "2D",
+   "visual": "Three small icons: tree, bird, insulator.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S134",
+   "type": "2D",
+   "visual": "Voltage gauge dips and recovers in a blink.",
+   "text": "CLEARED IN A FRACTION OF A SECOND"
+  },
+  {
+   "cue": "S135",
+   "type": "3D",
+   "visual": "Lab A's blue campus: the voltage dip ripples in; a breaker icon flips.",
+   "text": "LAB A PROTECTS ITSELF"
+  },
+  {
+   "cue": "S136",
+   "type": "3D",
+   "visual": "Blue campus switches to its own generators; its grid connection line goes dark.",
+   "text": "SWITCH TO BACKUP"
+  },
+  {
+   "cue": "S137",
+   "type": "2D",
+   "visual": "Small label.",
+   "text": "EXACTLY AS DESIGNED",
+   "beat": true
+  },
+  {
+   "cue": "S138",
+   "type": "3D",
+   "visual": "Amber campus does the same.",
+   "text": "LAB B"
+  },
+  {
+   "cue": "S139",
+   "type": "3D",
+   "visual": "Green campus does the same; a small AI chip controls its energy system.",
+   "text": "LAB C",
+   "beat": true
+  },
+  {
+   "cue": "S140",
+   "type": "2D",
+   "visual": "Demand curve drops off a cliff.",
+   "text": "SEVERAL GW VANISH"
+  },
+  {
+   "cue": "S141",
+   "type": "3D",
+   "visual": "Aerial: a city-sized block of load lights switches off on the map.",
+   "text": ""
+  },
+  {
+   "cue": "S142",
+   "type": "2D",
+   "visual": "A balance scale: SUPPLY vs DEMAND, level.",
+   "text": ""
+  },
+  {
+   "cue": "S143",
+   "type": "2D",
+   "visual": "Demand side empties; supply side slams down.",
+   "text": "TOO MUCH POWER, NOWHERE TO GO",
+   "beat": true
+  },
+  {
+   "cue": "S144",
+   "type": "2D",
+   "visual": "Voltage gauge needle climbs into red.",
+   "text": "VOLTAGE CLIMBS"
+  },
+  {
+   "cue": "S145",
+   "type": "3D",
+   "visual": "More data centers across the map drop off, one after another.",
+   "text": "SECOND WAVE",
+   "beat": true
+  },
+  {
+   "cue": "S146",
+   "type": "2D",
+   "visual": "THIS REALLY HAPPENED card, briefly: Northern Virginia, July 22, 2026 (PJM): 2,970 MW, then 1,099 MW, about 3,800 MW in all, the largest in PJM's history. Caption: the scenario adds a heat-wave peak.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S147",
+   "type": "2D",
+   "visual": "Reserve margin bar empties.",
+   "text": "NO MARGIN"
+  },
+  {
+   "cue": "S148",
+   "type": "3D",
+   "visual": "Power plants on the map trip: breaker icons flip, turbines spool down.",
+   "text": ""
+  },
+  {
+   "cue": "S149",
+   "type": "3D",
+   "visual": "Plant lights go out.",
+   "text": "PLANTS TRIP OFFLINE",
+   "beat": true
+  },
+  {
+   "cue": "S150",
+   "type": "2D",
+   "visual": "SCENARIO tag flips to THIS REALLY HAPPENED.",
+   "text": ""
+  },
+  {
+   "cue": "S151",
+   "type": "2D",
+   "visual": "Map of the Iberian Peninsula (outline only, no flags): a voltage ripple spreads. ENTSO-E final report, March 2026.",
+   "text": "APRIL 28, 2025 · SPAIN AND PORTUGAL",
+   "beat": true
+  },
+  {
+   "cue": "S152",
+   "type": "2D",
+   "visual": "The peninsula goes dark.",
+   "text": "TWO COUNTRIES DARK",
+   "beat": true
+  },
+  {
+   "cue": "S153",
+   "type": "2D",
+   "visual": "Report card line.",
+   "text": "NO SINGLE CAUSE"
+  },
+  {
+   "cue": "S154",
+   "type": "3D",
+   "visual": "Clock 4:44. Wide shot of the region at dusk: lights go out district by district.",
+   "text": "4:44 P.M."
+  },
+  {
+   "cue": "S155",
+   "type": "3D",
+   "visual": "Darkness, except three rectangles.",
+   "text": ""
+  },
+  {
+   "cue": "S156",
+   "type": "3D",
+   "visual": "Push in: three lit campuses, blue, amber and green, on their own generators.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "pause_after": "S156",
+   "seconds": 2,
+   "type": "3D",
+   "visual": "Hold on the dark region with three lit buildings; music only.",
+   "text": ""
+  },
+  {
+   "cue": "S157",
+   "type": "2D",
+   "visual": "Three rule books, each with a gold check.",
+   "text": "NO LAB BROKE A RULE"
+  },
+  {
+   "cue": "S158",
+   "type": "2D",
+   "visual": "Every breaker icon on the map shows a green check.",
+   "text": "EVERY PROTECTION WORKED",
+   "beat": true
+  },
+  {
+   "cue": "S159",
+   "type": "2D",
+   "visual": "Quiet navy card.",
+   "text": "THAT'S THE PROBLEM"
+  },
+  {
+   "cue": "S160",
+   "type": "2D",
+   "visual": "A fourth rule book outline, empty, labeled ALL OF THEM TOGETHER.",
+   "text": "NO RULE FOR ALL OF THEM TOGETHER",
+   "beat": true
+  },
+  {
+   "pause_after": "S160",
+   "seconds": 2,
+   "type": "3D",
+   "visual": "The dark region from high above; music only.",
+   "text": ""
+  },
+  {
+   "chapter": "The no-brakes syndrome"
+  },
+  {
+   "cue": "S161",
+   "type": "Title card",
+   "visual": "Parchment card; SCENARIO tag fades out.",
+   "text": "THE POST-MORTEM"
+  },
+  {
+   "cue": "S162",
+   "type": "2D",
+   "visual": "Numbered list on parchment; item 1 writes in.",
+   "text": "1"
+  },
+  {
+   "cue": "S163",
+   "type": "2D",
+   "visual": "",
+   "text": "EVERY BRAKE WAS VOLUNTARY",
+   "beat": true
+  },
+  {
+   "cue": "S164",
+   "type": "2D",
+   "visual": "A pen rewrites its own rule.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S165",
+   "type": "2D",
+   "visual": "Item 2.",
+   "text": "2"
+  },
+  {
+   "cue": "S166",
+   "type": "2D",
+   "visual": "",
+   "text": "THE RIVAL CLAUSE",
+   "beat": true
+  },
+  {
+   "cue": "S167",
+   "type": "3D",
+   "visual": "Callback: the three cars on the track, each brake pedal wired to the next car's; the slowest pedal follows the fastest.",
+   "text": "SLOWEST BRAKE SETS THE SPEED"
+  },
+  {
+   "cue": "S168",
+   "type": "2D kinetic",
+   "visual": "The quote, small, under the list.",
+   "text": "\"the developers with the weakest protections would set the pace\""
+  },
+  {
+   "cue": "S169",
+   "type": "2D",
+   "visual": "Item 3.",
+   "text": "3"
+  },
+  {
+   "cue": "S170",
+   "type": "2D",
+   "visual": "",
+   "text": "NOBODY OWNED THE SUM",
+   "beat": true
+  },
+  {
+   "cue": "S171",
+   "type": "2D",
+   "visual": "Three boxes, each with its own check.",
+   "text": ""
+  },
+  {
+   "cue": "S172",
+   "type": "2D",
+   "visual": "Three campus icons, each with its own breaker.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S173",
+   "type": "2D",
+   "visual": "An empty chair labeled IN CHARGE OF ALL OF IT.",
+   "text": ""
+  },
+  {
+   "cue": "S174",
+   "type": "2D",
+   "visual": "Item 4.",
+   "text": "4"
+  },
+  {
+   "cue": "S175",
+   "type": "2D",
+   "visual": "",
+   "text": "THE RULE-WRITERS COULDN'T KEEP UP",
+   "beat": true
+  },
+  {
+   "cue": "S176",
+   "type": "2D",
+   "visual": "The closed office card again, CLOSED 1995 stamp.",
+   "text": ""
+  },
+  {
+   "cue": "S177",
+   "type": "2D",
+   "visual": "Item 5.",
+   "text": "5"
+  },
+  {
+   "cue": "S178",
+   "type": "2D",
+   "visual": "A robot arm building a robot arm, faster and faster.",
+   "text": "THE MACHINES BUILT THE MACHINES",
+   "beat": true
+  },
+  {
+   "cue": "S179",
+   "type": "2D",
+   "visual": "Diagnosis banner.",
+   "text": "THE NO-BRAKES SYNDROME"
+  },
+  {
+   "cue": "S180",
+   "type": "2D",
+   "visual": "An empty villain silhouette slot.",
+   "text": "NO VILLAIN",
+   "beat": true
+  },
+  {
+   "cue": "S181",
+   "type": "2D",
+   "visual": "A row of small reasonable decisions (paper cards), stacking into a tall tower.",
+   "text": "REASONABLE DECISIONS, ONE AT A TIME"
+  },
+  {
+   "chapter": "Making sure it never happens"
+  },
+  {
+   "cue": "S182",
+   "type": "Title card",
+   "visual": "Parchment card.",
+   "text": "FIXES · MOSTLY PAPERWORK"
+  },
+  {
+   "cue": "S183",
+   "type": "2D",
+   "visual": "World map style board with pins in a few places.",
+   "text": "EVERY FIX EXISTS SOMEWHERE",
+   "beat": true
+  },
+  {
+   "cue": "S184",
+   "type": "2D",
+   "visual": "Most of the board stays empty.",
+   "text": "JUST NOT EVERYWHERE",
+   "beat": true
+  },
+  {
+   "cue": "S185",
+   "type": "2D",
+   "visual": "One bar across three car icons, all the same height.",
+   "text": "ONE SAFETY BAR FOR EVERY LAB"
+  },
+  {
+   "cue": "S186",
+   "type": "2D",
+   "visual": "Card: EU AI Act, 10^25 FLOP training threshold.",
+   "text": "EU AI ACT · 10²⁵ FLOP"
+  },
+  {
+   "cue": "S187",
+   "type": "2D",
+   "visual": "Card: California SB 53 (2025), 10^26 FLOP.",
+   "text": "CALIFORNIA SB 53 · 10²⁶ FLOP",
+   "beat": true
+  },
+  {
+   "cue": "S188",
+   "type": "3D",
+   "visual": "Track: the cables are cut; each car has its own brake again.",
+   "text": "NO RIVAL CLAUSE TO INVOKE"
+  },
+  {
+   "cue": "S189",
+   "type": "2D",
+   "visual": "An outside inspector at the test bench.",
+   "text": "INDEPENDENT TESTING"
+  },
+  {
+   "cue": "S190",
+   "type": "2D",
+   "visual": "A report card graded by its own author, crossed out.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S191",
+   "type": "2D",
+   "visual": "Incident report form; a whistle icon with a shield.",
+   "text": "INCIDENT REPORTING · WHISTLEBLOWER PROTECTION"
+  },
+  {
+   "cue": "S192",
+   "type": "2D",
+   "visual": "Voltage dip on a gauge; a data center stays connected (green line).",
+   "text": "RIDE THROUGH A FAULT"
+  },
+  {
+   "cue": "S193",
+   "type": "2D",
+   "visual": "Card: ERCOT/PUCT ride-through rule for large computing loads (NPRR 1308, approved July 9, 2026).",
+   "text": "TEXAS · RIDE-THROUGH RULE · 2026",
+   "beat": true
+  },
+  {
+   "cue": "S194",
+   "type": "2D",
+   "visual": "A campus with its own power plant and a water meter it pays for. Small card: Chandler, Arizona water rules.",
+   "text": "BRING YOUR OWN POWER · PAY FOR YOUR WATER"
+  },
+  {
+   "cue": "S195",
+   "type": "3D",
+   "visual": "The orbital cluster with an inspection checklist overlay.",
+   "text": "WHO INSPECTS COMPUTE IN ORBIT"
+  },
+  {
+   "cue": "S196",
+   "type": "2D",
+   "visual": "The technology office building lights back up, with staff.",
+   "text": "LAWMAKERS WITH THEIR OWN EXPERTS"
+  },
+  {
+   "cue": "S197",
+   "type": "2D",
+   "visual": "",
+   "text": "FULL TIME",
+   "beat": true
+  },
+  {
+   "cue": "S198",
+   "type": "2D",
+   "visual": "Stack of forms.",
+   "text": "NOT EXOTIC"
+  },
+  {
+   "cue": "S199",
+   "type": "2D",
+   "visual": "",
+   "text": "MOSTLY PAPERWORK",
+   "beat": true
+  },
+  {
+   "cue": "S200",
+   "type": "2D",
+   "visual": "Gold check stamp on the stack.",
+   "text": "THE RIGHT KIND OF FIX"
+  },
+  {
+   "chapter": "The replay"
+  },
+  {
+   "cue": "S201",
+   "type": "Title card",
+   "visual": "Parchment card; a rewind effect on the time tag. SCENARIO tag back on.",
+   "text": "REPLAY"
+  },
+  {
+   "cue": "S202",
+   "type": "3D",
+   "visual": "Track: same three cars.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S203",
+   "type": "3D",
+   "visual": "They race.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S204",
+   "type": "3D",
+   "visual": "Heat shimmer over the region.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S205",
+   "type": "3D",
+   "visual": "Lab B's binder opens.",
+   "text": ""
+  },
+  {
+   "cue": "S206",
+   "type": "2D",
+   "visual": "The clause page is blank; one shared bar across all three labs.",
+   "text": "NO RIVAL CLAUSE",
+   "beat": true
+  },
+  {
+   "cue": "S207",
+   "type": "2D",
+   "visual": "Lab C's model waits at an independent test bench; a calendar adds weeks.",
+   "text": "+10 WEEKS OF INDEPENDENT TESTING"
+  },
+  {
+   "cue": "S208",
+   "type": "3D",
+   "visual": "Clock 4:42. The same tower; the same arc.",
+   "text": "4:42 P.M."
+  },
+  {
+   "cue": "S209",
+   "type": "3D",
+   "visual": "",
+   "text": "LINE FAULT",
+   "beat": true
+  },
+  {
+   "cue": "S210",
+   "type": "3D",
+   "visual": "The three campuses stay connected; their lines stay lit.",
+   "text": "RIDE THROUGH"
+  },
+  {
+   "cue": "S211",
+   "type": "2D",
+   "visual": "Voltage gauge wobbles and settles in the green.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S212",
+   "type": "3D",
+   "visual": "Rooftop AC fans keep spinning; the region stays lit at dusk.",
+   "text": ""
+  },
+  {
+   "cue": "S213",
+   "type": "2D",
+   "visual": "An empty newspaper front page.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S214",
+   "type": "2D kinetic",
+   "visual": "Big quiet text on navy.",
+   "text": "BORING IS THE GOAL"
+  },
+  {
+   "pause_after": "S214",
+   "seconds": 1.5,
+   "type": "3D",
+   "visual": "The lit region at dusk; music only.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "chapter": "End"
+  },
+  {
+   "cue": "S215",
+   "type": "2D",
+   "visual": "The document covers from the start, stacked: each with the hedges and conditions highlighted.",
+   "text": "THEY WROTE DOWN HOW IT COULD GO WRONG"
+  },
+  {
+   "cue": "S216",
+   "type": "2D",
+   "visual": "Request letters to lawmakers.",
+   "text": "SOME ASKED FOR THE RULES"
+  },
+  {
+   "cue": "S217",
+   "type": "3D",
+   "visual": "The track at dusk: three cars and a brake-shaped finish line ahead; a new car rolls out of the garage.",
+   "text": ""
+  },
+  {
+   "cue": "S218",
+   "type": "End card",
+   "visual": "Like-and-subscribe demo: LIKE, SUBSCRIBE and the bell clicked on the spoken words.",
+   "text": "LIKE · SUBSCRIBE"
+  },
+  {
+   "cue": "S220",
+   "type": "End card",
+   "visual": "End card, then 20 s of plain end-screen space with music fading.",
+   "text": "SCENARIO, 2027–2028. EVERY LINK IS REAL. · THANKS FOR WATCHING",
+   "hold_after": "S220",
+   "hold_seconds": 22
+  }
+ ]
+}

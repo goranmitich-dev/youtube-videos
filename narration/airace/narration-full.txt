@@ -1,0 +1,175 @@
+On December tenth, an AI company changed one word in a risk report.
+
+The risk was about AI helping to build the next AI. In August, the company called it "low." In December, it called it "uncertain."
+
+Its newest internal model had crossed the company's own line for automating AI research. Not replacing the researchers. But, in its words, "accelerating progress significantly."
+
+A different company wrote this, a year earlier: "If another frontier AI developer releases a high-risk system without comparable safeguards, we may adjust our requirements."
+
+In plain English, the brakes on AI are real. But they're voluntary. And they're wired to each other.
+
+So what if the AI race had no brakes at all?
+
+I'm an engineer, so let's look at the brakes first.
+
+Every big AI lab has a safety policy. Anthropic calls it a Responsible Scaling Policy. OpenAI has a Preparedness Framework. Google DeepMind has a Frontier Safety Framework.
+
+The idea is simple. Before a new model ships, you test it for dangerous abilities. If it's too dangerous, you add safeguards, or you hold it back.
+
+Here's the catch. These are rules each company writes for itself, checks itself and can rewrite itself. In engineering, a safety system that the operator can switch off whenever they like has a name. A suggestion.
+
+And the labs know it. Read their own documents.
+
+OpenAI's 2025 framework says that if a rival ships a high-risk model without similar safeguards, OpenAI could lower its own. But only if it confirms the risk really changed, says so publicly, judges the overall risk won't meaningfully rise, and stays more careful than the rival. All of that, in their words, "to avoid a race to the bottom on safety."
+
+That's honest. It's even reasonable. And it means one lab's brakes are connected to another lab's foot.
+
+Anthropic rewrote its policy this year, and called the reason "a collective action problem." If one lab pauses while the others keep going, "the developers with the weakest protections would set the pace." Anthropic says that hasn't happened yet. But it says it can't commit to the strictest safety steps on its own.
+
+And the testing is getting faster. According to the Financial Times, safety testers at one lab went from months to days. The company says its testing is still thorough.
+
+So the companies themselves are saying it. One lab can't hold the brakes alone.
+
+Which raises the obvious question: who can?
+
+The labs have asked for rules that bind everyone. One CEO asked the Senate to license the most powerful AI models. Microsoft has asked Congress for legal limits on the most dangerous AI capabilities.
+
+So far, there's no federal law that does it.
+
+To be fair, the people who'd write those rules have had a rough time with technology.
+
+In 2018, a senator asked the founder of Facebook how the company makes money if users don't pay. Long pause. "Senator, we run ads."
+
+In 2021, a different senator asked a Facebook executive to "commit to ending finsta." A finsta is a private account that teenagers make themselves. It's not a product. You can't end it. Believe me, parents have tried.
+
+And in another hearing, a congressman asked the head of Google about a problem with his granddaughter's iPhone. "Congressman, iPhone is made by a different company."
+
+Here's the part that isn't funny. Congress used to have its own technology office, full of scientists. It shut it down in 1995. To save money. It took more than twenty years to rebuild part of it.
+
+The rules get written on a two-year election cycle. The technology changes every quarter.
+
+So let's see what happens when the brakes never arrive.
+
+Quarter one, twenty twenty-seven.
+
+Lab A's new model is ready. The safety tests are about half done. And there's a rumor that a rival is shipping next month.
+
+Nobody at Lab A is reckless. They're good people with a good argument: if a careful lab falls behind, the less careful ones set the pace. So Lab A ships, with "additional monitoring."
+
+Meanwhile, Lab A announces a new data center. It will draw as much power as a city.
+
+That part isn't fiction either. In 2025, a group of companies announced plans to spend five hundred billion dollars on AI data centers in America over four years. Single sites are now measured in gigawatts. One gigawatt is roughly a nuclear reactor.
+
+Nothing illegal happened in quarter one.
+
+There was nothing to break.
+
+Quarter two.
+
+Lab B opens its own safety policy and finds the clause. A rival released a high-risk system. Lab B checks that the risk really changed. It announces the adjustment publicly. It decides the extra risk is acceptable. And it keeps its safeguards a little stronger than Lab A's.
+
+Every condition, met. Every box, ticked.
+
+The compute keeps growing too. Lab B needs power faster than the utility can deliver it, so it brings in gas turbines and runs them before the permits are final. Another company signs a deal to restart a closed nuclear reactor. And a dry county argues about how much water a data center should get.
+
+In Texas alone, data center developers have asked for one hundred seventy-seven gigawatts of grid power. The highest demand that grid has ever seen is ninety-one.
+
+Quarter three.
+
+Lab C's newest model did a lot of the work on its own successor. It wrote code. It ran experiments. It found shortcuts the engineers hadn't thought of.
+
+That's real too. Google's AI system found a faster way to run part of the math inside Gemini, and cut the whole training run by one percent. OpenAI said this September that it had built an AI research intern. And that December risk report says the company's progress has roughly doubled in speed since late twenty twenty-five, most likely in substantial part because of AI.
+
+So Lab C's testing gets shorter. Not because anyone cut corners. Because the next model is already training, and the last one is already out of date.
+
+And the power grid notices. The organization that oversees North America's grid issues its highest alert, about data centers. Not a rule. An alert.
+
+When the thing you're testing helped build the test bench, you should probably check the test bench.
+
+Quarter four.
+
+The first AI computing cluster goes up in orbit. Sunlight is free up there, and nobody complains about the noise.
+
+It's still under the laws of the country that launched it. But you can't drive out and inspect it. And you can't pull its plug.
+
+Now every lab has to match every other lab's compute. Because not matching it means falling behind. And falling behind, every lab believes, means handing the future to someone less careful.
+
+That fear isn't new. Back in 2018, one lab wrote it into its founding charter: "We are concerned about late-stage AGI development becoming a competitive race without time for adequate safety precautions." Another lab built its whole strategy on winning a "race to the top."
+
+Everyone in this race is running to keep the race safe.
+
+August, twenty twenty-eight. A heat wave.
+
+Air conditioners everywhere are running flat out. The grid is close to its record. In the control room, an AI forecast says demand will peak at five p.m. It was trained on a world before most of these data centers existed.
+
+At four forty-two, a high-voltage line faults. A tree, a bird, a bad insulator. It happens every week, and the grid clears it in a fraction of a second.
+
+But Lab A's data center sees the voltage dip and protects itself. It switches to its own backup power. That's exactly what it's designed to do.
+
+So does Lab B's.
+
+So does Lab C's, whose energy system is run by an AI, trained on the same playbook as the others.
+
+Several gigawatts of demand vanish from the grid, without warning. Like a city switching itself off.
+
+Now, a grid has to balance supply and demand every second. Suddenly there's far too much power with nowhere to go. Voltage climbs. More data centers see the spike, and they drop off too. A second wave.
+
+This time there's no margin. Power plants see the voltage spike, and they protect themselves too. They trip offline.
+
+That's not fiction either. In April 2025, an uncontrolled rise in voltage cascaded through Spain and Portugal. Two countries went dark. The investigators found no single cause.
+
+At four forty-four, a whole region goes dark in the middle of a heat wave.
+
+Except for three buildings. The three data centers are still lit, on their own generators.
+
+No lab broke a rule. Every protection system worked exactly as designed.
+
+That's the problem. There was no rule for all of them together.
+
+So let's do the post-mortem.
+
+One. Every brake was voluntary. Each lab wrote its own rules, and each lab could rewrite them.
+
+Two. The rival clause. Once one lab's brakes depend on another's, the slowest brake sets everyone's speed. Or as one lab put it, "the developers with the weakest protections would set the pace."
+
+Three. Nobody owned the sum. Each lab managed its own risk. Each data center protected itself. Nobody was in charge of all of them at once.
+
+Four. The rule-writers couldn't keep up. And they had closed the office that would have helped them.
+
+Five. The machines were building the machines, faster than anyone could check.
+
+That's the no-brakes syndrome. No villain. Just a lot of reasonable decisions, made one at a time.
+
+Here's the good news. Every fix already exists somewhere. Just not everywhere.
+
+One safety bar for every lab above a certain size. Europe already sets a line by how much computing power a model is trained with. California set one too. If everyone has to meet the same bar, there's no rival clause to invoke.
+
+Independent testing before release. Not the company grading its own homework.
+
+Mandatory incident reporting, and real protection for the employees who speak up.
+
+Data centers that ride through a fault instead of jumping off the grid. Texas now requires that for big computing loads. Data centers that bring their own power and pay for their own water.
+
+Clear rules for who inspects computers in orbit.
+
+And lawmakers with their own experts again. People whose job is to understand this, full time.
+
+None of it is exotic. Most of it is paperwork. That's how you know it's the right kind of fix.
+
+So let's run it again. Same labs. Same race. Same heat wave.
+
+Lab B opens its policy. There's no rival clause, because everyone has to meet the same bar. Lab C's model waits ten more weeks in independent testing.
+
+August, four forty-two. The line faults. The data centers ride through it. The voltage wobbles, and settles.
+
+The air conditioners keep running. Nobody writes a news story about it.
+
+Boring is the goal.
+
+The companies building AI have already written down how this could go wrong. Some of them have asked for the rules that would stop it.
+
+The only question left is whether the brakes arrive before the next model does.
+
+If this made you think, hit like and subscribe. It's free, and it really helps the channel.
+
+Thanks for watching.

@@ -1,0 +1,35 @@
+Quarter one, twenty twenty-seven.
+
+Lab A's new model is ready. The safety tests are about half done. And there's a rumor that a rival is shipping next month.
+
+Nobody at Lab A is reckless. They're good people with a good argument: if a careful lab falls behind, the less careful ones set the pace. So Lab A ships, with "additional monitoring."
+
+Meanwhile, Lab A announces a new data center. It will draw as much power as a city.
+
+That part isn't fiction either. In twenty twenty-five, a group of companies announced plans to spend five hundred billion dollars on AI data centers in America over four years. Single sites are now measured in gigawatts. One gigawatt is roughly a nuclear reactor.
+
+Nothing illegal happened in quarter one.
+
+There was nothing to break.
+
+Quarter two.
+
+Lab B opens its own safety policy and finds the clause. A rival released a high-risk system. Lab B checks that the risk really changed. It announces the adjustment publicly. It decides the extra risk is acceptable. And it keeps its safeguards a little stronger than Lab A's.
+
+Every condition, met. Every box, ticked.
+
+The compute keeps growing too. Lab B needs power faster than the utility can deliver it, so it brings in gas turbines and runs them before the permits are final. Another company signs a deal to restart a closed nuclear reactor. And a dry county argues about how much water a data center should get.
+
+In Texas alone, data center developers have asked for one hundred seventy-seven gigawatts of grid power. The highest demand that grid has ever seen is ninety-one.
+
+Quarter three.
+
+Lab C's newest model did a lot of the work on its own successor. It wrote code. It ran experiments. It found shortcuts the engineers hadn't thought of.
+
+That's real too. Google's AI system found a faster way to run part of the math inside Gemini, and cut the whole training run by one percent. OpenAI said this September that it had built an AI research intern. And that December risk report says the company's progress has roughly doubled in speed since late twenty twenty-five, most likely in substantial part because of AI.
+
+So Lab C's testing gets shorter. Not because anyone cut corners. Because the next model is already training, and the last one is already out of date.
+
+And the power grid notices. The organization that oversees North America's grid issues its highest alert, about data centers. Not a rule. An alert.
+
+When the thing you're testing helped build the test bench, you should probably check the test bench.

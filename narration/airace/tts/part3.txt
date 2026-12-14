@@ -1,0 +1,39 @@
+Quarter four.
+
+The first AI computing cluster goes up in orbit. Sunlight is free up there, and nobody complains about the noise.
+
+It's still under the laws of the country that launched it. But you can't drive out and inspect it. And you can't pull its plug.
+
+Now every lab has to match every other lab's compute. Because not matching it means falling behind. And falling behind, every lab believes, means handing the future to someone less careful.
+
+That fear isn't new. Back in twenty eighteen, one lab wrote it into its founding charter: "We are concerned about late-stage AGI development becoming a competitive race without time for adequate safety precautions." Another lab built its whole strategy on winning a "race to the top."
+
+Everyone in this race is running to keep the race safe.
+
+August, twenty twenty-eight. A heat wave.
+
+Air conditioners everywhere are running flat out. The grid is close to its record. In the control room, an AI forecast says demand will peak at five p.m. It was trained on a world before most of these data centers existed.
+
+At four forty-two, a high-voltage line faults. A tree, a bird, a bad insulator. It happens every week, and the grid clears it in a fraction of a second.
+
+But Lab A's data center sees the voltage dip and protects itself. It switches to its own backup power. That's exactly what it's designed to do.
+
+So does Lab B's.
+
+So does Lab C's, whose energy system is run by an AI, trained on the same playbook as the others.
+
+Several gigawatts of demand vanish from the grid, without warning. Like a city switching itself off.
+
+Now, a grid has to balance supply and demand every second. Suddenly there's far too much power with nowhere to go. Voltage climbs. More data centers see the spike, and they drop off too. A second wave.
+
+This time there's no margin. Power plants see the voltage spike, and they protect themselves too. They trip offline.
+
+That's not fiction either. In April twenty twenty-five, an uncontrolled rise in voltage cascaded through Spain and Portugal. Two countries went dark. The investigators found no single cause.
+
+At four forty-four, a whole region goes dark in the middle of a heat wave.
+
+Except for three buildings. The three data centers are still lit, on their own generators.
+
+No lab broke a rule. Every protection system worked exactly as designed.
+
+That's the problem. There was no rule for all of them together.
