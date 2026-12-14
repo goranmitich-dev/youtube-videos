@@ -1,2 +1,4 @@
 started,machine,host,cores,step,concurrency,seconds,units,unit,rate,status,command
 2026-12-14 00:12,desktop,Mitich_Home,20,review-stills,,68.6,19,stills,3.6 s/still,ok,"node scripts/stills.mjs out/kb/review KeyBridge:39 KeyBridge:572 KeyBridge:2238 KeyBridge:7711 KeyBridge:9344 KeyBridge:10111 KeyBridge:10581 KeyBridge:11673 KeyBridge:11958 KeyBridge:12631 KeyBridge:12703 KeyBridge:12800 KeyBridge:13075 KeyBridge:13237 KeyBridge:13637 KeyBridge:14817 KeyBridge:16926 KeyBridge:20094 KeyBridge:21212"
+2026-12-14 00:16,desktop,Mitich_Home,20,full-render,12,591.3,21842,frames,36.9 fps,ok,"npx remotion render KeyBridge out/keybridge-full.mp4 --concurrency=12"
+2026-12-14 00:29,desktop,Mitich_Home,20,full-render,12,590.0,21842,frames,37.0 fps,ok,"npx remotion render KeyBridge out/keybridge-full.mp4 --concurrency=12"

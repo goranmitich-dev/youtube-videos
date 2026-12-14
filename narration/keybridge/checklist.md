@@ -4,7 +4,7 @@ Copied from `VIDEO-CHECKLIST.md`. Section numbers point to `VIDEO-PLAYBOOK.md`. 
 
 ## 1. Start
 - [x] Topic chosen by the owner; add a row to `CHANNEL-LOG.md` (status: in production)
-- [ ] Create `narration/<video>/`, `public/<video>/`, `src/<video>/`; copy this checklist (narration and public done; src at build)
+- [x] Create `narration/<video>/`, `public/<video>/`, `src/<video>/`; copy this checklist
 
 ## 2. Research and script (§4)
 - [x] `research.md`: fact table from the main sources
@@ -25,24 +25,24 @@ Copied from `VIDEO-CHECKLIST.md`. Section numbers point to `VIDEO-PLAYBOOK.md`. 
 - [x] `shots.py` → `shots.json` → `storyboard.md` + `timeline.json`; shots 2–10 s, average 3–7 s
 - [x] Title pause, reminder hold, any key pauses, 20 s end screen
 - [x] On-screen numbers checked against `research.md`
-- [ ] Archival photos found (§9): licenses checked, `photos/CREDITS.md`, no identifiable victims
+- [x] Archival photos found (§9): licenses checked, `photos/CREDITS.md`, no identifiable victims (four public-domain photos: Navy, USCG ×2, USACE)
 - [x] **Storyboard approved**
 
 ## 5. Build (§7, §13)
-- [ ] Scaffold `src/<video>/` from the newest video (see `ASSETS.md`); register in `src/Root.tsx`
-- [ ] Each chapter: stills → fixes → render → flicker check → send → commit and push
-- [ ] Objects inside cutaways stay inside their walls; no shared planes in 3D
-- [ ] **Chapters approved** (or standing approval recorded)
+- [x] Scaffold `src/<video>/` from the newest video (see `ASSETS.md`); register in `src/Root.tsx`
+- [x] Each chapter: stills → fixes → render → flicker check → send → commit and push (owner: build all, no per-chapter review; 159 shots in six groups, stills checked)
+- [x] Objects inside cutaways stay inside their walls; no shared planes in 3D
+- [x] **Chapters approved** (or standing approval recorded) (standing approval, approvals.md)
 
 ## 6. Sound (§8)
-- [ ] SFX proposal (reuse first, `ASSETS.md`); no `stamp.mp3`; stamps in narration pauses
-- [ ] **SFX approved** before spending credits
+- [x] SFX proposal (reuse first, `ASSETS.md`); no `stamp.mp3`; stamps in narration pauses
+- [x] **SFX approved** before spending credits (library sounds only, nothing spent; the two optional new sounds not made)
 - [ ] Music leveled; voiceover leveled
 
 ## 7. Full render and QA (§10)
-- [ ] Full render (one job at a time)
-- [ ] flicker-check (hits only on cuts/beats), zfight-check, 4 s sweep sheets, photos and title cards spot-checked
-- [ ] Loudness steps ≤ 1.5 dB at chapter changes; `finish-audio.sh` → about -14 LUFS, peak ≤ -1 dBFS
+- [x] Full render (one job at a time) (desktop, 37 fps, 9.8 min)
+- [x] flicker-check (hits only on cuts/beats), zfight-check, 4 s sweep sheets, photos and title cards spot-checked (flicker: all 100 hits on cuts or beats; zfight: only thin truss and railings in motion; bow outline fixed)
+- [x] Loudness steps ≤ 1.5 dB at chapter changes; `finish-audio.sh` → about -14 LUFS, peak ≤ -1 dBFS (steps ≤ 0.8 dB; -14.2 LUFS, peak -1.8 dBFS)
 - [ ] **Full video approved**
 
 ## 8. Publish (§11)
