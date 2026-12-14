@@ -52,3 +52,33 @@ export const KbPreviews: React.FC = () => (
   </>
 );
 export const BRIDGE_INFO = BRIDGE;
+
+// ---------- 2D kit sheet ----------
+import { AbsoluteFill } from "remotion";
+import { ALL, BridgeElevation, ForceArrow, FuelDiagram, HarborMap, HBars, MAP, MapPin, Navy, OneLine, PostMortem, ShipBow, ShipSide, ShipTop, TerminalBlock, TopDown, PoliceIcon, TruckIcon, CarIcon, tx, laneY, USBridges, WorkLights, Svg } from "../shots/kb";
+
+const Kit: React.FC = () => {
+  const f = useCurrentFrame();
+  const panels: React.ReactNode[] = [
+    <HarborMap key="m" bridge={1} tunnel1={1} tunnel2={1} tunnel2Dashed fort={1} channel={1}><MapPin at={MAP.berth} text="DALI" p={1} /></HarborMap>,
+    <Navy key="e"><BridgeElevation spans={{ main: "dashed", ne: "dashed" }} swPier="dashed" /><Svg><ShipBow x={-150} /><ForceArrow len={300} label="> 4×" /></Svg></Navy>,
+    <TopDown key="t"><CarIcon x={tx(-300)} y={laneY(0)} /><PoliceIcon x={tx(-440)} y={laneY(1)} frame={f} /><PoliceIcon x={tx(440)} y={laneY(2)} frame={f} />{[-40, 0, 40].map((x) => <TruckIcon key={x} x={tx(x)} y={laneY(x === 0 ? 1 : 2)} frame={f} mark={1} />)}<ShipTop bowY={640} /></TopDown>,
+    <Navy key="o"><OneLine t1="off" t2="on" gens={ALL("on")} t2Ring={1} /></Navy>,
+    <Navy key="fu"><FuelDiagram tags={1} flushTag="NO AUTO-RESTART" frame={f} /></Navy>,
+    <Navy key="tb"><TerminalBlock gap={1} glow={1} pin={1} ruler={1} /></Navy>,
+    <Navy key="th"><TerminalBlock thermal={1} /></Navy>,
+    <Navy key="b"><HBars max={5} rows={[{ label: "PIER CAPACITY", value: 1, text: "1×" }, { label: "IMPACT FORCE", value: 4.4, color: "#c0392b", text: "> 4×" }]} /><Svg><ShipSide x={600} y={900} len={260} kind="1970s" label="1980" /><ShipSide x={1300} y={900} len={800} label="DALI" /></Svg></Navy>,
+    <Navy key="pm"><PostMortem underline={1} fields={[{ label: "PROJECT", value: "KEY BRIDGE" }, { label: "ROOT CAUSE" }, { label: "CONTRIBUTING FACTORS", value: "1. THE BRIDGE" }, { label: "LESSONS" }]} /></Navy>,
+    <Navy key="w"><WorkLights lit={[1, 1, 0.5, 0, 1, 1]} frame={f} /><USBridges p={0.4} dots={1} calc={1} /></Navy>,
+  ];
+  return (
+    <AbsoluteFill style={{ background: "#000", flexDirection: "row", flexWrap: "wrap" }}>
+      {panels.map((p, i) => (
+        <div key={i} style={{ position: "absolute", left: (i % 4) * 480, top: Math.floor(i / 4) * 270, width: 1920, height: 1080, transform: "scale(0.25)", transformOrigin: "0 0", overflow: "hidden" }}>
+          {p}
+        </div>
+      ))}
+    </AbsoluteFill>
+  );
+};
+export const KbKitPreview: React.FC = () => <Composition id="KbPreview-Kit" component={Kit} durationInFrames={30} fps={30} width={1920} height={1080} />;
