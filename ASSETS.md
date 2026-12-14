@@ -1,0 +1,246 @@
+# Reusable assets
+
+An index of parts already built for the channel's videos (vasa, gimli, grid, hyatt, orbit, ariane5, aiteam, surfside, molasses, soyuz11). Check here before building a new component or paying for a new sound effect. Paths are relative to the repo root; `file:line` points at the definition.
+
+**Copy-from rule:** for anything that exists in several videos, copy from (or import) the newest version: soyuz11, then molasses. Newer videos already import shared parts across folders (for example `gimli/three/World`, `grid/ui`, `surfside/shots/cards`), so importing is fine.
+
+## 1. Sound effects
+
+All files are in `public/<video>/sfx/`. Many are byte-identical copies, so each sound is listed once with its newest copy. To reuse one, copy it into the new video's `sfx/` folder, or point `staticFile()` at the existing path. Cue lists live in `src/<video>/Sfx.tsx` (`sfxCues.ts` in molasses and soyuz11; vasa's list is inside `src/vasa/VasaVideo.tsx`).
+
+**Known-bad and suspect files**
+
+- **`stamp.mp3` (1.03 s; same file in gimli, grid, hyatt, orbit, ariane5, aiteam, surfside, molasses and soyuz11): don't use it.** It's a single ~10 ms spike in a second of silence, and it sounds like a digital click. Use `ink-stamp.mp3` for every stamp. Soyuz 11 switched all its stamps to ink-stamp (commit 0e39940). The eight earlier videos still cue `stamp`.
+- `public/vasa/sfx/stamp.mp3` has the same name but is a different file (a 2 s wax-seal press) and sounds fine.
+- No file is shorter than 50 ms by ffprobe: the shortest container is 1.03 s (`breaker`, `click`, `stamp`). Measured by audible energy, `stamp` is the only file whose whole hit is under ~50 ms. `breaker` (~90 ms) and `click` (~200 ms) are short on purpose and sound fine.
+- `alarm.mp3` comes in two different files: grid's 4.05 s trip alarm, and the 3.02 s alert beeps in orbit, ariane5 and aiteam.
+
+| File (newest copy) | Dur (s) | Sounds like | Cued in | Copies in public/<video>/sfx/ |
+|---|---|---|---|---|
+| `public/aiteam/sfx/alarm.mp3` | 3.02 | Electronic alarm beeps (station / control-room alert) | orbit, ariane5, aiteam | orbit, ariane5, aiteam |
+| `public/grid/sfx/alarm.mp3` | 4.05 | Grid control-room trip alarm (different file from the other alarm.mp3) | grid | grid |
+| `public/grid/sfx/arc.mp3` | 3.03 | Electric arc crackle and buzz | grid | grid |
+| `public/surfside/sfx/blips.mp3` | 3.02 | Computer data blips (counters, tracking screens) | orbit, ariane5, aiteam, surfside | orbit, ariane5, aiteam, surfside |
+| `public/aiteam/sfx/boom.mp3` | 5.04 | Distant, muffled explosion / cannon boom | hyatt, orbit, ariane5 (copy unused in aiteam) | hyatt, orbit, ariane5, aiteam |
+| `public/aiteam/sfx/breaker.mp3` | 1.03 | Heavy circuit-breaker clunk | gimli, grid, ariane5, aiteam | gimli, grid, ariane5, aiteam |
+| `public/soyuz11/sfx/burnup.mp3` | 5.04 | Re-entry roar / burn-up rumble | orbit, soyuz11 (copy unused in aiteam) | orbit, aiteam, soyuz11 |
+| `public/grid/sfx/burst.mp3` | 3.03 | Pipe bursting (bang plus spray) | grid | grid |
+| `public/molasses/sfx/chime.mp3` | 2.04 | Soft notification / caution chime | gimli, grid, hyatt, orbit, ariane5, aiteam, surfside, molasses | gimli, grid, hyatt, orbit, ariane5, aiteam, surfside, molasses |
+| `public/soyuz11/sfx/click.mp3` | 1.03 | Short mechanical click (switches, cursor clicks in like/subscribe) | gimli, grid, hyatt, orbit, ariane5, aiteam, surfside, molasses, soyuz11 | gimli, grid, hyatt, orbit, ariane5, aiteam, surfside, molasses, soyuz11 |
+| `public/molasses/sfx/coins.mp3` | 2.04 | Coins clinking (money, cost, price) | grid, hyatt, orbit, ariane5, aiteam, surfside, molasses | grid, hyatt, orbit, ariane5, aiteam, surfside, molasses |
+| `public/surfside/sfx/construction.mp3` | 8.05 | Construction-site ambience (steel shop, floors going up) | hyatt, surfside | hyatt, surfside |
+| `public/soyuz11/sfx/controlroom.mp3` | 10.03 | Control-room hum / murmur bed | grid, soyuz11 | grid, soyuz11 |
+| `public/molasses/sfx/creak-slow.mp3` | 5.93 | Slow wood/steel creak under strain (mono) | vasa, molasses | vasa, molasses |
+| `public/gimli/sfx/cruise.mp3` | 10.03 | Jet cabin cruise hum | gimli | gimli |
+| `public/surfside/sfx/dawn.mp3` | 6.03 | Dawn ambience (birds, quiet) | hyatt (copy unused in surfside) | hyatt, surfside |
+| `public/aiteam/sfx/dominoes.mp3` | 6.03 | Dominoes tapping and falling in a chain | grid (copy unused in aiteam) | grid, aiteam |
+| `public/surfside/sfx/drawer.mp3` | 2.04 | Drawer sliding open | vasa, surfside | vasa, surfside |
+| `public/molasses/sfx/drip.mp3` | 5.04 | Water drips | surfside (copy unused in molasses) | surfside, molasses |
+| `public/molasses/sfx/drip-long.mp3` | 36.55 | Long drip / leak loop (36 s) | molasses | molasses |
+| `public/molasses/sfx/eltrain.mp3` | 6.03 | Elevated train rumbling over a street | molasses | molasses |
+| `public/gimli/sfx/extinguisher.mp3` | 3.02 | Fire-extinguisher spray | gimli | gimli |
+| `public/soyuz11/sfx/flap.mp3` | 3.02 | Card / split-flap flip; also used for a parachute opening | orbit, ariane5, aiteam, surfside, molasses, soyuz11 | orbit, ariane5, aiteam, surfside, molasses, soyuz11 |
+| `public/molasses/sfx/folder.mp3` | 2.04 | Folder or report sliding onto a desk | gimli, grid, hyatt, orbit, ariane5, aiteam, molasses (copy unused in surfside) | gimli, grid, hyatt, orbit, ariane5, aiteam, surfside, molasses |
+| `public/aiteam/sfx/footsteps.mp3` | 6.03 | Running footsteps / wading | vasa, hyatt, ariane5, aiteam (copy unused in grid, orbit) | vasa, grid, hyatt, orbit, ariane5, aiteam |
+| `public/grid/sfx/frost.mp3` | 3.03 | Icy crackle (frost creeping, ice forming) | vasa, grid | vasa, grid |
+| `public/molasses/sfx/gavel.mp3` | 2.04 | Gavel strike | molasses | molasses |
+| `public/gimli/sfx/gear.mp3` | 3.02 | Landing gear dropping, clunk | gimli | gimli |
+| `public/aiteam/sfx/generator.mp3` | 8.05 | Diesel generator running (loopable) | grid (copy unused in aiteam) | grid, aiteam |
+| `public/molasses/sfx/groan.mp3` | 5.04 | Deep metal groan | molasses | molasses |
+| `public/surfside/sfx/gush.mp3` | 5.04 | Water gushing in | vasa, grid, surfside | vasa, grid, surfside |
+| `public/molasses/sfx/harbor.mp3` | 12.04 | Harbor ambience: water, gulls (12 s) | vasa (copy unused in molasses) | vasa, molasses |
+| `public/molasses/sfx/harbor-long.mp3` | 42.03 | Same harbor bed, 42 s (loops cleanly) | molasses | molasses |
+| `public/surfside/sfx/impact.mp3` | 3.02 | Heavy impact / crack hit | orbit, ariane5, aiteam, surfside | orbit, ariane5, aiteam, surfside |
+| `public/soyuz11/sfx/ink-stamp.mp3` | 1.52 | Rubber ink-stamp thump; hit is about 14 frames in (cue 14 frames early). **Use this for every stamp.** | vasa, soyuz11 | vasa, soyuz11 |
+| `public/aiteam/sfx/knock.mp3` | 2.04 | Door knock | grid (copy unused in aiteam) | grid, aiteam |
+| `public/soyuz11/sfx/launch.mp3` | 6.02 | Rocket launch / engine roar | orbit, ariane5, soyuz11 (copy unused in aiteam) | orbit, ariane5, aiteam, soyuz11 |
+| `public/surfside/sfx/nightstreet.mp3` | 10.03 | Night city street, distant sirens | hyatt, orbit, surfside (copy unused in aiteam) | hyatt, orbit, aiteam, surfside |
+| `public/soyuz11/sfx/pages.mp3` | 3.02 | Paper pages flipping / rustle | gimli, grid, hyatt, orbit, ariane5, aiteam, surfside, molasses, soyuz11 | gimli, grid, hyatt, orbit, ariane5, aiteam, surfside, molasses, soyuz11 |
+| `public/hyatt/sfx/party.mp3` | 10.03 | Distant crowd and dance band (tea dance) | hyatt | hyatt |
+| `public/soyuz11/sfx/pen.mp3` | 2.04 | Pen writing a mark / cross | molasses, soyuz11 | molasses, soyuz11 |
+| `public/aiteam/sfx/phone.mp3` | 3.02 | Old telephone ringing | gimli, grid, hyatt, aiteam (copy unused in orbit, ariane5) | gimli, grid, hyatt, orbit, ariane5, aiteam |
+| `public/molasses/sfx/ping.mp3` | 3.02 | Sonar / radar ping | orbit, ariane5, aiteam, surfside, molasses | orbit, ariane5, aiteam, surfside, molasses |
+| `public/hyatt/sfx/pops.mp3` | 3.03 | Sharp structural pops and cracks | hyatt | hyatt |
+| `public/hyatt/sfx/projector.mp3` | 6.03 | Film-projector whir | hyatt | hyatt |
+| `public/molasses/sfx/pump.mp3` | 6.03 | Mechanical pump, filling | molasses | molasses |
+| `public/gimli/sfx/race.mp3` | 10.03 | Drag-race engines and crowd | gimli | gimli |
+| `public/aiteam/sfx/rain.mp3` | 6.02 | Rain | orbit (copy unused in aiteam) | orbit, aiteam |
+| `public/gimli/sfx/rat.mp3` | 4.03 | Ram-air-turbine propeller whine | gimli | gimli |
+| `public/molasses/sfx/roller.mp3` | 4.05 | Paint roller swipe | molasses | molasses |
+| `public/gimli/sfx/scrape.mp3` | 7.03 | Metal scraping along a runway | gimli | gimli |
+| `public/soyuz11/sfx/servo.mp3` | 4.03 | Servo / mechanism whir (hatch, arm, gauge needle) | orbit, ariane5, aiteam, surfside, soyuz11 | orbit, ariane5, aiteam, surfside, soyuz11 |
+| `public/molasses/sfx/shiphorn.mp3` | 5.04 | Ship horn | orbit, molasses (copy unused in aiteam) | orbit, aiteam, molasses |
+| `public/vasa/sfx/shipyard.mp3` | 12.04 | 17th-century shipyard: hammers, saws (12 s) | vasa | vasa |
+| `public/vasa/sfx/sink.mp3` | 9.04 | Ship sinking: water rush, bubbles, creaks | vasa | vasa |
+| `public/gimli/sfx/slide.mp3` | 3.02 | Evacuation slides inflating (hiss) | gimli | gimli |
+| `public/aiteam/sfx/spooldown.mp3` | 5.04 | Turbine / engine spool-down whine | gimli, grid, ariane5, aiteam | gimli, grid, ariane5, aiteam |
+| `public/grid/sfx/sputter.mp3` | 5.04 | Generator sputtering out | grid | grid |
+| `public/soyuz11/sfx/stamp.mp3` | 1.03 | **BAD:** a single ~10 ms spike (about 40 ms of energy) inside 1 s of silence; reads as a digital click. Use ink-stamp. | gimli, grid, hyatt, orbit, ariane5, aiteam, surfside, molasses (copy unused in soyuz11) | gimli, grid, hyatt, orbit, ariane5, aiteam, surfside, molasses, soyuz11 |
+| `public/vasa/sfx/stamp.mp3` | 2.04 | Wax-seal stamp press (different file from the other stamp.mp3; fine) | vasa | vasa |
+| `public/aiteam/sfx/static.mp3` | 2.04 | Radio static / signal dropout | orbit, aiteam (copy unused in ariane5) | orbit, ariane5, aiteam |
+| `public/surfside/sfx/stones.mp3` | 8.05 | Stones / rubble clattering | vasa, surfside | vasa, surfside |
+| `public/surfside/sfx/storm.mp3` | 7.03 | Storm: wind and rain bed | vasa, grid (copy unused in surfside) | vasa, grid, surfside |
+| `public/surfside/sfx/surf.mp3` | 8.05 | Ocean surf | surfside | surfside |
+| `public/vasa/sfx/surface.mp3` | 6.03 | Breaking the water surface, splash and drain | vasa | vasa |
+| `public/surfside/sfx/tear.mp3` | 3.03 | Tearing / cracking (nut pulling through, concrete crack) | hyatt, surfside | hyatt, surfside |
+| `public/gimli/sfx/tires.mp3` | 4.03 | Tire screech and blowout | gimli | gimli |
+| `public/surfside/sfx/tone.mp3` | 4.03 | Long sustained warning tone | gimli, grid, ariane5 (copy unused in hyatt, orbit, aiteam, surfside) | gimli, grid, hyatt, orbit, ariane5, aiteam, surfside |
+| `public/soyuz11/sfx/typewriter.mp3` | 3.03 | Typewriter typing | grid, hyatt, orbit, ariane5, aiteam, surfside, molasses, soyuz11 | grid, hyatt, orbit, ariane5, aiteam, surfside, molasses, soyuz11 |
+| `public/vasa/sfx/underwater.mp3` | 15.05 | Underwater ambience loop (15 s) | vasa | vasa |
+| `public/hyatt/sfx/weld.mp3` | 3.03 | Welding crackle | hyatt | hyatt |
+| `public/molasses/sfx/whoosh.mp3` | 2.04 | Whoosh transition | orbit, ariane5, aiteam, surfside, molasses | orbit, ariane5, aiteam, surfside, molasses |
+| `public/vasa/sfx/winch.mp3` | 8.05 | Winch / chain cranking | vasa | vasa |
+| `public/soyuz11/sfx/wind.mp3` | 10.03 | Wind bed (10 s) | gimli, grid, hyatt, orbit, ariane5, soyuz11 (copy unused in aiteam) | gimli, grid, hyatt, orbit, ariane5, aiteam, soyuz11 |
+
+Leveling and cue format: see VIDEO-PLAYBOOK.md section 8. Files are pre-leveled with `loudnorm` so they sit under the narration. In `soyuz11/sfxCues.ts`, stamps sit at about vol 0.3 and beds at 0.1–0.2.
+
+## 2. Music
+
+| File | Dur (s) | Track / license | Notes |
+|---|---|---|---|
+| `public/music/echoes-of-time-v2.mp3` | 285.15 | Kevin MacLeod, "Echoes of Time v2" (incompetech.com), CC BY 4.0. Credit it in the description in his exact format. | The file ends in 8.5 s of silence (276.6–285.15 s), so loop it at **276.4 s** (`MUSIC_FRAMES` with a 90-frame crossfade in `src/soyuz11/SoyuzVideo.tsx:43`). The track swings up to 10 dB, so level it with a per-second profile (`src/<video>/music-loudness.json`, used in surfside, molasses and soyuz11). |
+
+It's the only music file in the repo. VIDEO-PLAYBOOK.md section 8 notes that Scott Buckley (also CC BY 4.0) fits the style but was never used.
+
+## 3. 3D models and scene parts
+
+The shared base is `src/gimli/three/World.tsx` (Scene3D, CameraSpec, toScreen) and `src/gimli/three/toon.ts`. Every later 3D video imports them. `vasa/three/World.tsx` and `vasa/three/toon.ts` are older copies: toon.ts is identical, but vasa's Scene3D lacks fogRange, sun, logDepth and supersample.
+
+| Component | File:line | What it draws | Notable props |
+|---|---|---|---|
+| `Scene3D` | src/gimli/three/World.tsx:48 | R3F canvas with a gradient sky, fog, sun and a golden or studio light rig; frame-synced rendering | camera, sky, fog, fogRange, sun, studio, logDepth (no z-fight in huge scenes), supersample |
+| `CanvasSize` | src/gimli/three/World.tsx:46 | Context that sets the canvas size when a 1920×1080 scene sits in another frame shape (Shorts) | {width, height} |
+| `toScreen` | src/gimli/three/World.tsx:129 | Projects a world point to 1920×1080 pixels, for 2D labels pinned to 3D | (cam, [x,y,z]) |
+| `useT` | src/gimli/three/World.tsx:126 | Seconds from the frame (frame / 30) | — |
+| `toonGradient`, `rand` | src/gimli/three/toon.ts:6, :19 | Three-tone cel-shading ramp for meshToonMaterial; seeded random | — |
+| `camAt`, `orbit` | src/molasses/three/Waterfront.tsx:415, :422 | Eased camera move from→to, and an orbiting camera (re-exported by soyuz11/three/scenes.tsx) | from, to, d, f / target, r, h, a0, a1 |
+| `Ol`, `useToon` | src/soyuz11/three/Craft.tsx:11, :13 | Ink outline with a polygon offset (no shimmer on moving craft); memoized toon material | color, extra |
+| `Ship` | src/vasa/three/Ship.tsx:446 | Vasa: 17th-century warship with gunports, guns, sails, carvings | sailsSet, gunportsOpen, gunsOut, build (time-lapse), ensign, highlight, wave |
+| `HullSection` | src/vasa/three/Section.tsx:231 | Cutaway hull cross-section with decks and ballast | see HullSectionProps :74 |
+| `Water`, `waveHeight` | src/vasa/three/World.tsx:17, :11 | Frame-driven swell surface; ships bob on the same function | t, amp, color |
+| `Harbor` | src/vasa/three/World.tsx:48 | Low-poly 1620s Stockholm skyline (spires, Tre Kronor, hills) | — |
+| `Shipyard`, `Quay`, `Person`, `Crown3D` | src/vasa/three/Props.tsx:152, :220, :93, :10 | Naval yard with slipway and scaffold; stone quay; faceless 1620s figure; crown on a cushion | scaffold; coat, hat, rotY; spin |
+| `GunportWall`, `WardrobeOnSkateboard`, `ChoppyWater` | src/vasa/three/Closeups.tsx:15, :70, :134 | Close-up hull side with a gunport; stability analogy; fine chop | lidOpen; tilt, roll; level, surge |
+| `Jet767` | src/gimli/three/Jet767.tsx:334 | Boeing 767 airliner | fanLeft/Right, gear, noseGear, noseCollapse, rat, ratSpin, lit; `fanAngleAt()` :395 |
+| `Cockpit` | src/gimli/three/Cockpit.tsx:280 | Glass or classic cockpit with screens and seats | classic, screens[], fuelGauges, engineerSeat, pilots, warn |
+| `Sailplane` | src/gimli/three/Sailplane.tsx:10 | Glider | — |
+| `Airfield`, `RaceDay`, `PersonFig` | src/gimli/three/Airfield.tsx:281, :212, :137 | Prairie airfield with runways and drag strip; race-day crowd; standing person / cyclist | frame, crowd; shirt, h, bike |
+| `CloudLayer`, `Contrail`, sky consts | src/gimli/three/Sky.tsx:18, :57, :6 | Cloud deck; engine contrail; SKY_/FOG_ cruise and dusk colors | — |
+| `Plume`, `Sparks` | src/gimli/three/Effects.tsx:13, :60 | Smoke plume; spark spray | origin, dir, age, strength |
+| `Atrium` / `AtriumShot` | src/hyatt/three/Atrium.tsx:110, AtriumScene.tsx:17 | Hotel atrium with stacked skywalks, crowd silhouettes | mood, dancers, walkers, glow2/3/4, rebuilt, rodsBright |
+| `SpaceCanvas` | src/orbit/three/Space.tsx:68 | Dark space canvas, one sun, no fog | camera, sun, bg |
+| `Earth`, `Stars` | src/orbit/three/Space.tsx:254, :303 | Low-poly globe with an atmosphere rim and night-side city lights; star field | spin, lights, sun |
+| `Satellites`, `Dots`, `Haze`, `DebrisCloud`, `Flash`, `OrbitLine`, `Trail` | src/orbit/three/Space.tsx:353, :151, :373, :417, :443, :457, :472 | Satellite swarm (working/dead), point clouds, debris haze and clouds, impact flash, orbit ring, missile trail | t, fill, dead, lost; r, inc, color |
+| `SatModel`, `DataCenterSat`, `Station`, `Shard` | src/orbit/three/Space.tsx:506, :539, :573, :632 | Small satellite; orbital data center; generic space station with docked capsule; debris chunk | dead, wing, lit; alert, capsuleLight |
+| `OrbitView` | src/orbit/three/OrbitView.tsx:24 | Earth + satellites with a smooth camera move | from, to, sats, haze, lights |
+| `CloseUp`, `ShardField`, `AttackLayer` | src/orbit/three/scenes.tsx:35, :65; attack.tsx:31 | Local close-up frame; flying shards; ASAT trails and flashes | — |
+| `Ariane5`, `Ariane4`, `FlyingA5` | src/ariane5/three/Kourou.tsx:200, :296, :569 | Low-poly rockets; A5 placed on its flight path | main, t, extraPitch |
+| `Pad`, `KourouScene`, `Swamp` | src/ariane5/three/Kourou.tsx:124, :552, :499 | Launch pad with towers; launch-site scene with moods; mangrove swamp with debris | mood, ground, pad, fog |
+| `Puffs`, `trailPuffs`, `blastPuffs`, `Fragments`, `ClusterSat` | src/ariane5/three/Kourou.tsx:369, :413, :457, :474, :342 | Instanced toon smoke, exhaust trail, explosion cloud, burning debris; Cluster satellite | puffs, color; center, k |
+| `City`, `CityShot`, `Chip` | src/aiteam/three/City.tsx:282, :323, :195 | Night city of block buildings with glowing links and rooftop "agent" chips | mood, link, chip; from, to, overlay |
+| `Tower`, `PoolDeck`, `BeachScene` | src/surfside/three/Beach.tsx:217, :337, :491 | 12-story condo tower (x-ray mode), pool deck and garage, beachfront scene | built, facade, floorHighlight, onlyFloor; crack, planters; mood |
+| `WaterfrontScene` (+ private Tank, Elevated, Firehouse, Tenements, Ship) | src/molasses/three/Waterfront.tsx:387 (Tank :110) | 1919 Boston waterfront: molasses tank, elevated railway, brick blocks, firehouse, tanker | mood (winter/warm), tank {built, streaks, paint, bottomRing}, ship |
+| `Soyuz` | src/soyuz11/three/Craft.tsx:68 | Soyuz spacecraft (orbital, descent, service modules) | explode, sepFront, sepBack, hiOrbital/Descent/Service, descentOnly, char, glow, burn |
+| `Salyut`, `Rocket`, `Moon`, `Helicopter`, `Parachute`, `Steppe`, `Figure` | src/soyuz11/three/Craft.tsx:153, :210, :265, :305, :331, :378, :402 | Space station; launcher; Moon; recovery helicopter; canopy with shroud lines; steppe ground; tiny far figure | lights, shake, fire; flame; rotor; open, collapse |
+| `OrbitScene`, `SoyuzFlying`, `SalyutFlying`, `SteppeScene`, `LandedCapsule` | src/soyuz11/three/scenes.tsx:17, :30, :39, :54, :62 | Low-orbit backdrop with Earth curving below; craft posed for flight; dawn steppe; capsule on the ground with chute | spin, earth, sun; yaw, pitch, roll; light |
+| `*Previews` | src/<video>/three/Preview.tsx | Test-still compositions of each video's 3D scenes (not in the video) | — |
+
+2D "scene" art (SVG, not 3D) in grid: `Street`, `Car`, `ControlRoom`, `Kitchen`, `WallClock`, `Snow` (src/grid/scenes.tsx:57, :172, :208, :297, :280, :17); `Room`, `Thermostat`, `LightSwitch`, appliances (src/grid/interiors.tsx:15, :219, :242); `DominoRow`, `DominoField` (src/grid/dominoes.tsx:13, :94). Hyatt: `HotelExterior`, `CityMap`, `Memorial` (src/hyatt/scenes.tsx:32, :174, :218).
+
+## 4. 2D components
+
+Newest and best to copy: `grid/ui.tsx` (superset of vasa/gimli ui.tsx and the one later videos import), `soyuz11/shots/common.tsx` and `kit.tsx` (identical in molasses), `soyuz11/shots/parts.tsx`, `surfside/shots/cards.tsx`.
+
+**Core UI and helpers**
+
+| Name | File:line | What it does |
+|---|---|---|
+| `useEnter`, `useProgress` | src/grid/ui.tsx:13, :25 | Spring 0→1 entrance from a local frame; eased linear progress |
+| `GridBackground` | src/grid/ui.tsx:34 | Dark navy grid backdrop |
+| `Finish` | src/grid/ui.tsx:49 | Vignette and thin letterbox over everything except captions |
+| `DateBox` | src/grid/ui.tsx:71 | Parchment date stamp, top-left |
+| `DataBox` | src/grid/ui.tsx:97 | Black monospace data box, top-right |
+| `Label` | src/grid/ui.tsx:134 | Parchment callout with a red pin and a draw-on leader line |
+| `ParchmentCard` | src/grid/ui.tsx:196 | Centered parchment card for titles, quotes, kinetic text |
+| `Fade`, `SlowZoom`, `lerp`, `clamp` | src/grid/ui.tsx:218, :236, :233, :232 | Fade a shot in/out; slow push-in (no static holds); math helpers |
+| `ClockBox`, `ScenarioTag`, `HappenedTag` | src/grid/ui.tsx:259, :292, :314 | Clock/temperature/frequency box; "SCENARIO" tag; red "THIS HAPPENED" tag |
+| `shotLen`, `at`, `beatAt`, `ramp` | src/soyuz11/shots/common.tsx:11, :13, :15, :18 | Shot length; cue (S#:word) or beat as a local frame; clamped ramp |
+| `TopTag`, `PlaceTag`, `SideTag` | src/soyuz11/shots/common.tsx:22, :31, :82 | Top-center label; place/date tag top-left; right-half label |
+| `Blueprint`, `Statement` | src/soyuz11/shots/common.tsx:57, :72 | Blueprint paper with a grid; big serif statement |
+| `PhotoPrint` | src/soyuz11/shots/common.tsx:91 | Real photo as a white-bordered print with a credit line |
+| `Tag`, `Typewriter`, `Center` | src/grid/shots/common.tsx:28, :14, :278 | Bold mono label; type-on text; centering wrapper (re-exported by every later common.tsx) |
+| `PlaceDate` | src/soyuz11/shots/Chapter1.tsx:17 | Date types on top-left, then the place in gold (molasses copy: Chapter1.tsx:12) |
+| `BeatTag` | src/soyuz11/shots/Chapter3.tsx:13 | Top tag that swaps text at beats |
+| `Navy`, `Struck`, `Big`, `Mark`, `Caption2`, `usePop` | src/soyuz11/shots/parts.tsx:15, :32, :40, :47, :489, :486 | Navy grid card backdrop; red strike-through line; big mono headline; draw-on check/cross; two-line label; pop-in |
+| `Captions` (`SoyCaptions`) | src/soyuz11/Captions.tsx:33 | Sentence captions split into ≤7-word pages, with the remind line; each video has its own copy (`<Video>Captions`). Base element: src/basic-captions.element.tsx (don't edit) |
+
+**Chapter cards, stamps, photos, end cards**
+
+| Name | File:line | What it does |
+|---|---|---|
+| `ChapterOpen` | src/soyuz11/shots/kit.tsx:8 | Newest chapter card: parchment title over a dark backdrop, fades into the shot's content at `until` |
+| `ChapterCard` | src/gimli/shots/common.tsx:10; src/vasa/shots/Chapter1_3D.tsx:26 | Older chapter card over a chapter's first frames (number + title) |
+| `Dark`, `PinLabel`, `StatBox` | src/soyuz11/shots/kit.tsx:29, :34, :48 | Dark backdrop; parchment label pinned to a `toScreen` point; dark data box with a big value |
+| `StampBox` | src/soyuz11/shots/Chapter2.tsx:79 | Newest rubber stamp: slams in, optional red strike-through (pair with `ink-stamp.mp3`) |
+| `Stamp` | src/orbit/ui.tsx:166 (= aiteam/ui.tsx:166; re-exported by surfside/shots/cards.tsx, soyuz11/shots/parts.tsx) | Red rotated stamp box that slams in at `at` |
+| `Stamp` (vasa) / `ReviewStamp` | src/vasa/shots/Chapter2.tsx:21; src/hyatt/diagrams.tsx:436 | Original red stamp; stamp with uneven ink and a sub-line |
+| `ArchivePhoto` | src/vasa/shots/Chapter7.tsx:712; src/gimli/shots/Chapter7.tsx:652 | Full-frame archival photo with a Ken Burns move, vignette, optional date tag, credit (gimli version takes f, dur, zoom, pan, tag) |
+| `LikeSubscribe` | src/gimli/shots/Chapter4.tsx:964 | Like / subscribe / bell demo with cursor clicks on the spoken words. Still the current one: soyuz11 imports it. Click frames come from `src/soyuz11/remind.ts` (`remindClicks`) |
+| End card | src/soyuz11/shots/Chapter8.tsx:351 (Shot125); src/molasses/shots/Chapter9.tsx:427 (Shot101) | Closing card (names, thanks), then 20 s of quiet end-screen space |
+| `VerticalClip` (+ `Hook`, `EndCard`) | src/social/VerticalClip.tsx:263 (:199, :239) | 1080×1920 Shorts/Reels wrapper: hook title, big word captions, end card. Per-video lists in `src/<video>/Shorts.tsx` |
+| `Crown` | src/vasa/shots/Opening2D.tsx:213 | 2D royal crown icon |
+
+**Documents, post-mortem forms, cards**
+
+| Name | File:line | What it does |
+|---|---|---|
+| `Doc` | src/ariane5/parts.tsx:168 (re-exported by surfside/shots/cards.tsx:6) | Parchment document with a title and ruled lines; rows can highlight or strike |
+| `Checklist` | src/surfside/shots/cards.tsx:101 | Checklist card whose rows tick or cross in at frames (used for the post-mortem diagnosis in molasses and soyuz11) |
+| Diagnosis chart (`Chart`, `ChartThenFlash`) | src/soyuz11/shots/Chapter7.tsx:19, :37 | "DIAGNOSIS: ... SYNDROME" five-symptom list; each symptom checks in, then a flash visual |
+| `Symptom`, `SignSheet` | src/molasses/shots/Chapter9.tsx:23, :264 | Symptom header strip with progress dots; design sheet with a signature line and seal |
+| `Sheet` | src/soyuz11/shots/Chapter6.tsx:18 | Typed parchment sheet (investigation report, no real letterhead) |
+| `SpecSheet`, `CrewCard` | src/soyuz11/shots/parts.tsx:454, :438 | Design spec sheet; crew name card with an optional portrait |
+| `Ticket`, `Calendar`, `QuoteCard`, `TimelineBar`, `Board`, `Clock` | src/surfside/shots/cards.tsx:24, :56, :125, :135, :157, :13 | Work order; month calendar with marks; parchment quote card; labeled timeline; status board; night clock |
+| `NameCard`, `Ledger` | src/molasses/shots/diagrams.tsx:495, :505 | Name card with a stamped title; ledger page with amounts |
+| `HeadlineCard`, `EvidenceCard`, `CheckRow`, `BigStat`, `CountUp`, `IconTile`, `SectionCard`, `TimeTag`, `SpaceBg` | src/aiteam/ui.tsx:24, :53, :134, :108, :98, :120, :153, :74, :11 | News headline (no logos); "THIS REALLY HAPPENED" card; tick row; big stat; counting number; icon tile; section card; "DAY 3" tag; space backdrop |
+| `Report` / `ReportCover` | src/vasa/shots/Chapter4.tsx:372; src/gimli/shots/Chapter8.tsx:173; src/hyatt/shots/Chapter8.tsx:139; src/ariane5/shots/Chapter6.tsx:188 | Inquiry report forms and covers (file-private; copy them out) |
+| `Panel`, `Toggle`, `LineChart`, `Gavel` | src/aiteam/shots/kit.tsx:31, :44, :51, :76 | Made-up dashboard panel; toggle switch; simple line chart; gavel icon |
+| `Term`, `NumberBox`, `Plot`, `Person`, `Bubble`, `PriceTag`, `HexDump`, `FlightClock` | src/ariane5/parts.tsx:148, :56, :245, :225, :234, :357, :370, :305 | Typing terminal; number box; plot frame; faceless bust; speech bubble; price tag; noise digits; T+ clock |
+
+**Gauges, diagrams, maps**
+
+| Name | File:line | What it does |
+|---|---|---|
+| `PressureGauge`, `Dial` | src/soyuz11/shots/parts.tsx:414, :390 | Cabin-pressure gauge (v 0..1); countdown dial |
+| `CapsuleCut`, `Profile`, `BoltChart`, `Gear` | src/soyuz11/shots/parts.tsx:142, :258, :355, :467 | Capsule cutaway with couches and valves; orbit-to-ground profile; bolt-timing chart; gear |
+| `HeelGauge` | src/vasa/shots/Chapter4.tsx:176 | Half dial with green/amber/red zones and a needle |
+| `Gauge` | src/molasses/shots/diagrams.tsx:592; src/ariane5/parts.tsx:201 | Needle gauge (RUNNY→THICK); 0–100% load gauge with a red line |
+| `Thermometer`, `ClockFace`, `FactorBars`, `TankSection`, `Arrow` | src/molasses/shots/diagrams.tsx:430, :449, :467, :58, :227 | °F thermometer; analog clock; factor-of-safety bars; tank wall cross-section; arrow |
+| Icons: `PaintCan`, `Bucket`, `Bomb`, `Rivet`, `ShipIcon`, `TankIcon` | src/molasses/shots/diagrams.tsx:537–611 | Small SVG icons |
+| `SlabSection`, `MarginBars`, `PlanView`, `JointSection`, `GateDiagram` | src/surfside/shots/diagrams.tsx:55, :251, :345, :498, :548 | Structural sections, margin bars, floor plan |
+| `RodDiagram`, `BoxBeam`, `LoadArrow`, `CapacityBars`, `Rope` | src/hyatt/diagrams.tsx:133, :262, :14, :472, :388 | Hanger-rod connection, box beam, load arrows, capacity bars, rope analogy |
+| `CannonDiagram`, `ChainDiagram`, `RadarScreen`, `DecayChart`, `TimelineBar`, `Skyline` | src/orbit/diagrams.tsx:14, :73, :116, :321, :229, :288 | Orbit explainer diagrams, radar screen, decay chart |
+| `TrackMap`, `WarningList`, `OpsRoom` | src/orbit/ops.tsx:10, :36, :63 | Ground-track map, warning list, operations room |
+| `BalanceScale`, `PowerLine`, Plant/House/Battery icons | src/grid/shots/common.tsx:227, :193, :154–184 | Supply/demand scale; wire with flowing dashes; icons |
+| `HarborMap` (+ `seaProject`, `BOSTON`) | src/molasses/shots/diagrams.tsx:312; src/molasses/shots/seaMap.tsx:20, :49 | Neighborhood map with spreading flood; sea-route projection |
+| `GenericMap` | src/orbit/diagrams.tsx:242 | Unnamed land/ocean map (no real borders) |
+| `USMap`, `NightLights`, `Pin`, `MapLabel` (+ `project`, paths) | src/grid/shots/common.tsx:62, :95, :116, :131; src/grid/map.tsx:25 | US map (d3-geo), city lights, pulsing pin, label box |
+| `CanadaMap` / `useCanadaMap` | src/gimli/map.tsx:77, :36 | Canada map with places |
+| `BalticMap`, `City`, `ShipIcon` | src/vasa/map.tsx:89, :145, :162 | Baltic map (d3-geo + world-atlas) |
+| `CityMap` | src/hyatt/scenes.tsx:174 | Stylized city map with a pin |
+
+## 5. Scripts (`scripts/`)
+
+| Script | What it does |
+|---|---|
+| align-script.py | Script-accurate captions: approved script wording with whisperX timings; lists differences |
+| clip-audio-from-master.sh | Gives a vertical clip the finished video's sound for its frames, fades into the end card, levels it |
+| finish-audio.sh | Brings a full render to about -14 LUFS with true peak ≤ -1 dBFS, without re-encoding video |
+| finish-clip.sh | Finishes a vertical clip: fades the sound before the 2.5 s end card, then runs finish-audio |
+| flicker-check.py | Finds single-frame jumps in a render (hits should be shot cuts only) |
+| nosk-run.py | Runs whisperX scripts without loading scikit-learn (Windows Smart App Control workaround) |
+| realign-words.py | Re-runs whisperX forced alignment with numbers spelled as words |
+| stills.mjs | Renders many stills from one bundle (`<Comp>:<frame>` list) |
+| storyboard.py | shots.json + captions → timed storyboard.md and frame-accurate timeline.json |
+| whisperx-to-captions.mjs | whisperX JSON → Remotion `Caption[]` (page break per sentence) |
+| zfight-check.py | Detects shimmer on flat 3D surfaces (z-fighting) that flicker-check misses |
