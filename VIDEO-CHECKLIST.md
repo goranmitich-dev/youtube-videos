@@ -5,6 +5,7 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 ## 1. Start
 - [ ] Topic chosen by the owner; add a row to `CHANNEL-LOG.md` (status: in production)
 - [ ] Create `narration/<video>/`, `public/<video>/`, `src/<video>/`; copy this checklist
+- [ ] Machine checked at each session start (`hostname`, cores): desktop, laptop or cloud (§10a)
 
 ## 2. Research and script (§4)
 - [ ] `research.md`: fact table from the main sources
@@ -17,7 +18,7 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 - [ ] `narration-full.txt`, `tts/part*.txt` and `tts/remind.txt` (numbers spelled as said)
 - [ ] Cost estimate given in credits and dollars (~0.5 credit per character)
 - [ ] Recorded (Davith, eleven_v4, one flow), downloaded, joined with 0.65 s gaps
-- [ ] Transcribed, numbers realigned, aligned to the script; differences checked
+- [ ] Transcribed (desktop if available, through `timed.mjs`), numbers realigned, aligned to the script; differences checked
 - [ ] `voice.md`, spend log in `approvals.md`, `CHANNEL-LOG.md` updated
 - [ ] **Voiceover approved**
 
@@ -27,10 +28,11 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 - [ ] On-screen numbers checked against `research.md`
 - [ ] Archival photos found (§9): licenses checked, `photos/CREDITS.md`, no identifiable victims
 - [ ] **Storyboard approved**
+- [ ] In a cloud session: committed and pushed, `build-plan.md` written, owner asked to start a desktop session for the build (unless the desktop is off) (§10a)
 
 ## 5. Build (§7, §13)
 - [ ] Scaffold `src/<video>/` from the newest video (see `ASSETS.md`); register in `src/Root.tsx`
-- [ ] Each chapter: stills → fixes → render → flicker check → send → commit and push
+- [ ] Each chapter: batch stills (`stills.mjs`) → fixes → render → flicker check → send → commit and push
 - [ ] Objects inside cutaways stay inside their walls; no shared planes in 3D
 - [ ] **Chapters approved** (or standing approval recorded)
 
@@ -40,7 +42,7 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 - [ ] Music leveled; voiceover leveled
 
 ## 7. Full render and QA (§10)
-- [ ] Full render (one job at a time)
+- [ ] Full render (one job at a time), run through `scripts/timed.mjs`; fixes re-render only the changed frames or the audio
 - [ ] flicker-check (hits only on cuts/beats), zfight-check, 4 s sweep sheets, photos and title cards spot-checked
 - [ ] Loudness steps ≤ 1.5 dB at chapter changes; `finish-audio.sh` → about -14 LUFS, peak ≤ -1 dBFS
 - [ ] **Full video approved**
@@ -54,4 +56,5 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 ## 9. Wrap-up (§15)
 - [ ] "Lessons from video N" in `PLAYBOOK-HISTORY.md`; each rule folded into its playbook topic
 - [ ] New reusable parts and sounds added to `ASSETS.md`
+- [ ] `timings.csv` compared with the speed table (§10a); table updated if a rate moved
 - [ ] At release, +7 and +28 days: `PERFORMANCE.md` refreshed with one line on what we learned

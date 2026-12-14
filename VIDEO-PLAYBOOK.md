@@ -26,7 +26,8 @@ The ones that cost us a redo when forgotten. Details are in the sections below.
 9. **American English** everywhere.
 10. **QA every full render** with flicker-check, zfight-check, sweep sheets, a loudness scan and `finish-audio.sh` (§10). Render one job at a time.
 11. **Sound files:** never use `stamp.mp3` (a 10 ms click); stamps use `ink-stamp`, placed in a narration pause (§8).
-12. **Keep the notes current:** update `CHANNEL-LOG.md` at each milestone, and fold each video's lessons into this playbook when it wraps (§15).
+12. **Run each step where it's fastest:** renders, stills, whisperX and audio renders go on the desktop; in a cloud session, push and hand off at the build unless the owner says the desktop is off. Wrap every slow step in `scripts/timed.mjs` (§10a).
+13. **Keep the notes current:** update `CHANNEL-LOG.md` at each milestone, and fold each video's lessons into this playbook when it wraps (§15).
 
 ## 1. The channel: what we make
 
@@ -228,13 +229,14 @@ The full guide is `narration/vasa/style-guide.md`. In short:
 
 - **Studio:** `npm run dev` (port 3000).
 - **Typecheck:** `npx tsc --noEmit -p .`
-- **Stills:** `npx remotion still <Comp> <out.png> --frame=N --gl=angle --scale=0.5 --log=error`.
-  - Run stills **one at a time**.
+- **Stills:** batch them with `node scripts/stills.mjs <outDir> <Comp>:<frame> ...` (one bundle, one browser, ≈ 2.4 s per still on the desktop). A single `npx remotion still <Comp> <out.png> --frame=N --gl=angle --scale=0.5 --log=error` re-bundles every time (≈ 13 s each): use it only for one-off frames.
+  - Run stills **one at a time** (never two stills jobs at once).
   - Look at them before rendering: put a few frames in a grid with PIL.
   - Check label overlaps, text clipping, and objects hidden by props or the camera.
-- **Chapter render:** `npx remotion render <Comp> out/<video>-chapterN.mp4 --frames=A-B --gl=angle --log=error --concurrency=4`. A 2,600-frame chapter takes about 8–10 min.
-- **Full render:** `npx remotion render <Comp> out/<video>-full.mp4 --gl=angle --log=error --concurrency=4`.
-  - Expect about 5 fps: Vasa's 15,074 frames took about 52 min.
+- **Concurrency:** `--concurrency=12` on the desktop, `--concurrency=4` in the cloud; on the laptop, measure first (§10a).
+- **Chapter render:** `npx remotion render <Comp> out/<video>-chapterN.mp4 --frames=A-B --gl=angle --log=error --concurrency=<n>`. A 2,600-frame chapter takes about 70 s on the desktop, 8–10 min in the cloud.
+- **Full render:** `npx remotion render <Comp> out/<video>-full.mp4 --gl=angle --log=error --concurrency=<n>`.
+  - Expect about 40 fps on the desktop (Molasses: 17,087 frames in 7 min) and about 5–12 fps in the cloud (Vasa: 15,074 frames in about 52 min).
   - Run it in the background with a long timeout.
   - Estimate progress from the size of `/tmp/react-motion-render*/pre-encode.mp4` at about 12.7 KB per frame.
 - **Audio-only fixes:** render with `--codec=wav`, then remux with ffmpeg `-map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k`.
@@ -245,7 +247,7 @@ The full guide is `narration/vasa/style-guide.md`. In short:
   - Run `scripts/finish-audio.sh`.
 - **Remotion downloads:** CLI commands that download need `NODE_USE_ENV_PROXY=1`. Rendering uses the preinstalled headless Chrome (set in `remotion.config.ts`).
 - **One render at a time.** Two `remotion render` jobs at once crash the rspack cache ("Transaction already in progress"). Same for stills.
-- **Render times:** about 5 fps in the cloud (a 10-minute video takes about 26–50 min, plus 5–8 min for audio and QA); about 20 fps on the owner's desktop with `--concurrency=12`.
+- **Render times:** see the table in §10a. A 10-minute video takes about 7–9 min on the desktop and 26–60 min in the cloud, plus audio and QA.
 - **Full-render QA, every time:**
   - `flicker-check.py`: match every hit against the cuts and beats in `timeline.json`; inspect any hit that isn't on one.
   - `zfight-check.py out/<video>.mp4 <shot start frames> --heat <dir>`: shimmer on flat 3D surfaces, which the flicker check can't see. Test the worst shots on a 96-frame render (`--frames=a-b`) before re-rendering everything.
@@ -254,6 +256,42 @@ The full guide is `narration/vasa/style-guide.md`. In short:
 - **Audio-only fixes:** `npx remotion render <Comp> out/audio.wav --codec=wav` (about 6 minutes), then mux with `-c:v copy`. Re-cut the Shorts after any audio change (they take their audio from the full video).
 - **Shorts spans without bundling the video:** compute them with `npx -y tsx` on a script that imports only `data.ts`. Run ffmpeg with `-nostdin` inside `while read` loops.
 - **Waiting:** foreground `sleep` is blocked; use background commands with `until` loops and a long `timeout`.
+
+## 10a. Where each step runs, and the fastest way to run it
+
+A Claude session runs every step on the machine it was started on: a cloud session can't use the desktop's CPU, and a desktop session can't use the cloud's. So "where it runs" is decided by **which session does the step**, and the hand-off between them is git (commit and push, then `git pull` on the other side; `public/*/voiceover.wav` is remade from the `.mp3`, see `WINDOWS-SETUP.md`).
+
+**At the start of every session, check the machine** (`hostname`, and the core count: `nproc` in Git Bash or Linux). `Mitich_Home` with 20 cores is the desktop; another Windows name is the laptop; Linux is a cloud session. Say which one it is when the session starts.
+
+**Where each step goes:**
+
+| Step | Best place | Fastest method | Measured |
+|---|---|---|---|
+| Research, script, fact check | Anywhere (the cloud is fine, and works while the desktop is off) | Read the primary report first (§4) | — |
+| Voiceover | Anywhere: ElevenLabs does the work | ElevenLabs MCP, one flow, all parts at once | parts arrive in seconds |
+| Transcription and alignment | Desktop | whisperX medium through `scripts/nosk-run.py` (`transcribe.ps1`) | 9.5 min of voice in 4.9 min (≈ 1.9× realtime) |
+| Storyboard and timeline | Anywhere | `storyboard.py` | seconds |
+| 3D/2D build | Desktop | Batch stills after each chapter (`stills.mjs`) | ≈ 2.4 s per still |
+| Chapter and full renders | **Desktop** | `--concurrency=12`, one job at a time | 36–41 fps (cloud: 4.8–11.5 fps) |
+| Fixes after review | Desktop | Re-render only the changed `--frames` range; audio-only changes as `--codec=wav` + mux | wav for a whole video: 3 min 49 s (cloud: 5–6 min) |
+| QA scripts | Where the render is | flicker-check and zfight-check on the render; zfight test on 96 frames before a full re-render | 19 heat maps in ≈ 40 s |
+| Audio finishing | Where the render is | `finish-audio.sh` (Git Bash on Windows) | seconds |
+| Shorts | Desktop | Render all clips in one session; sound from the finished video | 20–28 fps (3D: 11–18) |
+| Upload | Anywhere: vidIQ does the work | vidIQ MCP from the desktop; from the cloud, the resumable `curl` POST/PUT (§11) | 6 files in under 2 min |
+
+**The rule:** thinking steps (research, script, voiceover, storyboard, description, upload) run wherever the session is. **CPU steps (whisperX, stills, every render, the QA on a render) run on the desktop.** When a cloud session reaches the build (storyboard approved), it commits and pushes, writes `narration/<video>/build-plan.md` for the hand-off, and tells the owner to start a desktop session. It keeps going in the cloud only if the owner says the desktop is off or busy. Then it plans for about 5 fps: tell the owner the expected time first (frames ÷ 5).
+
+**The laptop (8 cores):** no timing yet. Before the first real render on it, run `npx remotion benchmark` (or a 300-frame `--frames` render at concurrency 4 and 6) through `timed.mjs`, and add the result to this table. Until then, use it for thinking steps only.
+
+**Measure every slow step.** Run it through the timer, which works out the machine and the rate and appends a line to `narration/<video>/timings.csv`:
+
+```
+node scripts/timed.mjs <video> full-render -- npx remotion render <Comp> out/<video>-full.mp4 --gl=angle --log=error --concurrency=12
+node scripts/timed.mjs <video> stills -- node scripts/stills.mjs out/<video>/stills <Comp>:120 <Comp>:480
+node scripts/timed.mjs <video> transcribe -- powershell -File transcribe.ps1 public/<video>/voiceover.wav --model medium
+```
+
+Steps: `transcribe`, `stills`, `chapter-render`, `full-render`, `audio-render`, `shorts`, `qa`, `finish-audio`, `upload`. When a video wraps (§15), compare its `timings.csv` with the table above and update the table if a rate moved by more than about 20%, or if a faster method turned up.
 
 ## 11. Publishing
 
@@ -333,5 +371,6 @@ The step-by-step list lives in **`VIDEO-CHECKLIST.md`**. Copy it to `narration/<
   1. Add a "Lessons from video N" section to `PLAYBOOK-HISTORY.md`.
   2. Fold each new rule into its topic in this playbook (not at the end); add it to "Rules at a glance" if forgetting it cost a redo.
   3. Add any new reusable part or sound to `ASSETS.md`.
+  4. Compare `narration/<video>/timings.csv` with the speed table in §10a; update the table and the method if something got faster or slower.
 - **At each release and about 7 and 28 days later:** refresh `PERFORMANCE.md` and write one line on what it suggests.
 - Keep this playbook short: rules and how-tos only. Stories go to the history file.

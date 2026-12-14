@@ -243,6 +243,7 @@ Newest and best to copy: `grid/ui.tsx` (superset of vasa/gimli ui.tsx and the on
 | nosk-run.py | Runs whisperX scripts without loading scikit-learn (Windows Smart App Control workaround) |
 | realign-words.py | Re-runs whisperX forced alignment with numbers spelled as words |
 | stills.mjs | Renders many stills from one bundle (`<Comp>:<frame>` list) |
+| timed.mjs | Runs a slow step and logs machine, cores and rate (fps, s/still, × realtime) to `narration/<video>/timings.csv` |
 | storyboard.py | shots.json + captions → timed storyboard.md and frame-accurate timeline.json |
 | whisperx-to-captions.mjs | whisperX JSON → Remotion `Caption[]` (page break per sentence) |
 | zfight-check.py | Detects shimmer on flat 3D surfaces (z-fighting) that flicker-check misses |
