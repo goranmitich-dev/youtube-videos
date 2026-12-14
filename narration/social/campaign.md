@@ -138,11 +138,24 @@ The YouTube Shorts you already scheduled for Dec 12–17 stay as they are. The c
 
 ## 5. Ready-to-post launch copy
 
-### Pinned intro post (Instagram, Threads, Facebook; same text)
-> I'm an engineer, and I make videos about the things that failed: ships, planes, rockets, buildings, and the meetings behind them.
-> Every video is a post-mortem: what went wrong, who saw it coming, and what we'd do differently.
-> Full stories on YouTube, link in bio. New clips every day.
-> #engineering #history #disasters #lessonslearned
+### Pinned intro post (Instagram; reuse on Threads and the Facebook Page)
+Picture: `brand/profile-1080.png` (or a carousel, if made). Pin it to the profile grid after posting.
+> I've been a controls engineer for more than 30 years, and the projects I learned the most from weren't the ones that went right.
+>
+> Engineered to Fail is where I take famous engineering failures (sinking ships, falling walkways, exploding rockets, failing power grids) and break them down the way we'd run a project post-mortem:
+>
+> 🔩 What was designed
+> ⚠️ What was assumed
+> 🚩 Where the warning signs were
+> ✅ What we'd do differently
+>
+> Some are history. Some are "what if" scenarios about the technology we rely on today.
+>
+> New clips here every day. The full stories are on YouTube, link in bio.
+>
+> Which disaster should I break down next? Tell me in the comments 👇
+>
+> #engineering #engineeringdisasters #history #lessonslearned #howthingsfail
 
 ### TikTok first-video caption (with the first AI clip)
 > New here: I break down engineering failures like a project post-mortem. Start with this one. Would you have shut it down? #AI #engineering #tech #aiagents
