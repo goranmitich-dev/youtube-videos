@@ -1,11 +1,11 @@
 {
- "id": "e-QkskiTxcU",
- "title": "The Tank Nobody Engineered: Boston's Molasses Flood",
+ "id": "_w3Q_xxxUFc",
+ "title": "The Engineering Mistake That Drowned Boston in Molasses",
  "privacy": "private",
  "category": 28,
  "vidiqUploadId": "f29675fa-c5f4-497e-acc3-67df7d55ed9d",
  "vidiqPostId": "e589f8b0-3ade-45a0-8c8a-88a8579703fe",
- "status": "on YouTube as private (sent via vidIQ); owner schedules the release in YouTube Studio",
+ "status": "owner replaced our upload (e-QkskiTxcU, removed) with _w3Q_xxxUFc; private, scheduled 2026-12-15 20:00 UTC",
  "shorts": [
   {
    "id": "AYNwnFze_h0",
@@ -84,5 +84,11 @@
    "title": "The Leak Repair: Paint the Tank Brown #Shorts",
    "why": "v2 Short, replaced by v3 (corner line take B)"
   }
+ ],
+ "replacedId": "e-QkskiTxcU",
+ "duplicateShortsToDelete": [
+  "O6k6hTtmZXY",
+  "JLpBdJrQpBs",
+  "cqiZrPCsamo"
  ]
 }

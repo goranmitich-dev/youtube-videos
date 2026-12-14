@@ -39,5 +39,5 @@ Order is by production; video numbers in the playbook follow this table. Owners'
 
 ## Open questions for the owner
 
-- **Molasses main video:** our record (`narration/molasses/youtube-upload.json`) says `e-QkskiTxcU`, but that ID is no longer on the channel. The channel has `_w3Q_xxxUFc` ("The Engineering Mistake That Drowned Boston in Molasses"), scheduled for 2026-12-15. It looks like the owner replaced the upload; confirm, then update the record.
-- **Molasses duplicate Shorts (private):** three copies of "The Leak Repair: Paint the Tank Brown" (`x4XYqRbv2vY` is ours; `O6k6hTtmZXY`, `JLpBdJrQpBs` are extra) and two of "Why Boston's Molasses Tank Failed, in 5 Symptoms" (`FSDbLCj5qgs` is ours; `cqiZrPCsamo` is extra). The extras can be deleted in YouTube Studio if they aren't needed.
+- **Molasses main video (resolved 2026-12-14):** the owner replaced our upload `e-QkskiTxcU` with `_w3Q_xxxUFc`. Record updated.
+- **Molasses duplicate Shorts (private):** three copies of "The Leak Repair: Paint the Tank Brown" (`x4XYqRbv2vY` is ours; `O6k6hTtmZXY`, `JLpBdJrQpBs` are extra) and two of "Why Boston's Molasses Tank Failed, in 5 Symptoms" (`FSDbLCj5qgs` is ours; `cqiZrPCsamo` is extra). **Owner asked to delete the extras (2026-12-14).** The vidIQ connection can't delete videos, so this is done by hand in YouTube Studio (Content → Shorts → ⋮ → Delete forever). Remove this item once they're gone.
