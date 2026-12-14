@@ -1,7 +1,7 @@
 # The Day a Cargo Ship Brought Down a Major American Bridge
 
 **Story:** the container ship Dali loses power leaving Baltimore and hits the Francis Scott Key Bridge, March 26, 2024. The bridge falls in about thirty seconds; six men of a road crew die.
-**Target length:** ~12:35 plus the 20 s end screen, at a calm ~150 words per minute (about 1,850 words of narration), plus short music-only pauses, the two like-and-subscribe reminders and the 20 s end screen.
+**Target length:** about 12:35 of narration at a calm ~150 words per minute (about 1,850 words), including short music-only pauses and the two like-and-subscribe reminders, then the 20 s end screen.
 **Narrator:** first person, 38-year-old engineer with practical engineering, business and management experience. Calm, dry humor, never preachy. Same voice (Davith).
 **Tone note (proposed, like Soyuz):** six men died, and it happened recently; their families are alive and in court. The dry humor stays on the paperwork, the rules and the hardware (the grandfather clause, the label, the pump), never on the workers, the crew or the collapse. Nobody is shown on the bridge as it falls: the collapse is a line drawing of the truss, and the road crew appears only as a row of parked work trucks before the impact, never in the water. Names of the six only in the description's memorial line. The ship's crew are not blamed by name; legal cases are mentioned only as "still in court".
 **Visuals (owner to decide):** drawn-only like Soyuz, or with public-domain U.S. government photos of the wreckage afterward (Coast Guard, Army Corps of Engineers, NTSB; no people in them).
