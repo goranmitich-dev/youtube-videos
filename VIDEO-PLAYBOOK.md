@@ -281,7 +281,14 @@ A Claude session runs every step on the machine it was started on: a cloud sessi
 
 **The rule:** thinking steps (research, script, voiceover, storyboard, description, upload) run wherever the session is. **CPU steps (whisperX, stills, every render, the QA on a render) run on the desktop.** When a cloud session reaches the build (storyboard approved), it commits and pushes, writes `narration/<video>/build-plan.md` for the hand-off, and tells the owner to start a desktop session. It keeps going in the cloud only if the owner says the desktop is off or busy. Then it plans for about 5 fps: tell the owner the expected time first (frames ÷ 5).
 
-**The laptop (8 cores):** no timing yet. Before the first real render on it, run `npx remotion benchmark` (or a 300-frame `--frames` render at concurrency 4 and 6) through `timed.mjs`, and add the result to this table. Until then, use it for thinking steps only.
+**The laptop (8 cores):** no timing yet; the owner asked for a benchmark the next time a session runs on it. Plug it in and close other apps, then run (about 10–20 min):
+
+```
+node scripts/timed.mjs molasses benchmark -- npx remotion benchmark Molasses --frames=0-899 --concurrencies=2,4,6,8 --runs=1 --gl=angle --log=error
+node scripts/timed.mjs molasses chapter-render -- npx remotion render Molasses out/bench-laptop.mp4 --frames=0-899 --gl=angle --log=error --concurrency=<best from the benchmark>
+```
+
+The second line gives the fps in `narration/molasses/timings.csv`. For a like-for-like desktop number, run the same two lines on the desktop with concurrencies `8,12,16` when no other render is running. Then add a laptop row to the table (best concurrency and fps) and decide what the laptop does: renders, if it reaches about 15 fps or more; thinking steps only, if it's nearer the cloud's 5. Until then, use it for thinking steps only.
 
 **Measure every slow step.** Run it through the timer, which works out the machine and the rate and appends a line to `narration/<video>/timings.csv`:
 
