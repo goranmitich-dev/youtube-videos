@@ -1,6 +1,7 @@
 # YouTube video workspace
 
-- **Starting or continuing a video? Read `VIDEO-PLAYBOOK.md` first.** It records how the channel's videos are made (format, narrator voice and ElevenLabs settings, visual style, sound, archival photos, rendering/QA, description, titles and thumbnails, the owner's preferences and lessons learned), with the Vasa video as the template.
+- **Starting or continuing a video? Read `VIDEO-PLAYBOOK.md` first** (start with its "Rules at a glance"). It records how the channel's videos are made, by topic, with the owner's preferences and the rules we've learned.
+- Other channel notes: `VIDEO-CHECKLIST.md` (copy to `narration/<video>/checklist.md` and tick it off), `CHANNEL-LOG.md` (every video's status, YouTube IDs, credits; update at each milestone), `PERFORMANCE.md` (YouTube results and what we learn from them), `ASSETS.md` (reusable sounds, models, components), `PLAYBOOK-HISTORY.md` (lessons by video). When a video wraps, fold its lessons into the playbook's topics (playbook §15).
 
 - Write scripts, narration, captions and on-screen text in **American English** (math, center, meter, color, harbor).
 

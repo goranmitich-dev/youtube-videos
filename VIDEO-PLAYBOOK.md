@@ -1,8 +1,32 @@
 # Video playbook
 
-How this channel's videos are made, written after the first one, **"Sweden Spent Years Building a Warship. It Sank in 20 Minutes"** (Vasa, 8:22, December 2026). Read this before starting a new video. The Vasa files are the working template for every step: copy their structure, not their content.
+How this channel's videos are made, written after the first one, **"Sweden Spent Years Building a Warship. It Sank in 20 Minutes"** (Vasa, 8:22, December 2026). Read this before starting a new video. The Vasa files are the working template for every step: copy their structure, not their content; for code, copy from the newest video (see `ASSETS.md`).
+
+**The other notes:**
+- `VIDEO-CHECKLIST.md`: every step from idea to release. Copy it to `narration/<video>/checklist.md` and tick it off.
+- `CHANNEL-LOG.md`: every video with its status, YouTube IDs and credits.
+- `PERFORMANCE.md`: how the videos do on YouTube, and what we're learning from it.
+- `ASSETS.md`: reusable sound effects, music, 3D models, 2D components and scripts.
+- `PLAYBOOK-HISTORY.md`: the lessons video by video, with the background behind each rule.
 
 ---
+
+## Rules at a glance
+
+The ones that cost us a redo when forgotten. Details are in the sections below.
+
+1. **Never make anything public.** Every upload goes up private; the owner schedules releases in YouTube Studio (§11).
+2. **Ask before spending:** give ElevenLabs costs in credits and dollars (about $0.20 per 1,000); stay under the per-video caps (voiceover 12,000, music and SFX 2,000, total 15,000); ask before any sound effects (§2).
+3. **Get approvals in order:** script → voiceover → storyboard → chapters → full render; record each in `narration/<video>/approvals.md` with the owner's words (§2).
+4. **Check facts against the primary source** (the official investigation report) before the script goes for approval (§4).
+5. **Every video stands alone:** never refer to earlier videos (§1).
+6. **Disasters with deaths:** follow the sensitivity rules (§12).
+7. **Two like-and-subscribe reminders** (each its own clip) and **20 s of end-screen space** in every video (§1).
+8. **No thumbnails unless asked**; the owner makes them (§11).
+9. **American English** everywhere.
+10. **QA every full render** with flicker-check, zfight-check, sweep sheets, a loudness scan and `finish-audio.sh` (§10). Render one job at a time.
+11. **Sound files:** never use `stamp.mp3` (a 10 ms click); stamps use `ink-stamp`, placed in a narration pause (§8).
+12. **Keep the notes current:** update `CHANNEL-LOG.md` at each milestone, and fold each video's lessons into this playbook when it wraps (§15).
 
 ## 1. The channel: what we make
 
@@ -26,6 +50,7 @@ How this channel's videos are made, written after the first one, **"Sweden Spent
   - **Audio:** record the line as its own clip (`public/<video>/remind.mp3`, same voice and model; about 100 credits) and play it in a `hold_after` gap in shots.json (`hold_seconds` ≈ clip length + 0.4 s), so the main narration doesn't need re-recording. Caption it by adding its word timings as extra caption pages (see `REMIND_WORDS` in Chapter4.tsx and `src/gimli/Captions.tsx`).
   - Plan both reminders in the script and storyboard from the start.
 - **End screen space (owner's request, every video):** finish each video with **20 seconds of blank space** after the narration and end card, so YouTube can place its end-screen elements (links to other videos, subscribe button). Keep it visually quiet: a plain background, with the music fading out. No text, captions or graphics where the end-screen elements go. Add it as the last shot in shots.json (a `pause_after` of 20 s on the final sentence) so the timeline and the full render include it.
+- **Format variant: the "what if" scenario** (grid, orbit, AI): a hypothetical night or event told hour by hour ("this night hasn't happened, but every link in it already has"), then the fixes, then the same events replayed with the fixes ("boring is the goal"). Mark it SCENARIO on screen; back every link with a real event in the script notes. Keep any adversary fictional and unnamed (no flags or country shapes), no strikes on cities; list real precedents by country in the evidence and blame none of them for the scenario.
 
 ## 2. Working with the channel owner
 
@@ -38,18 +63,21 @@ How this channel's videos are made, written after the first one, **"Sweden Spent
   6. Full render.
   7. Description.
   8. Titles.
-  9. Thumbnails.
+  9. Shorts, upload (private) and the wrap-up notes. Thumbnails only if the owner asks. Full list: `VIDEO-CHECKLIST.md`.
 - **Costs: always give ElevenLabs costs in both credits and dollars** (owner's request). Rate on this account: about **$0.20 per 1,000 credits** (a 190-credit image was billed at 3.8 cents). Example: "about 1,200 credits (≈ $0.24)".
 - **Credit caps per video (owner, 2026-12-13):** voiceover 12,000; **music and sound effects 2,000** (was 1,000); total 15,000. Ask before going over.
 - **Evening check-in (owner's request):** each evening, tell the owner clearly what is still waiting on them before video work can continue, so no time is lost.
 - **Ask before spending ElevenLabs credits on sound effects.** Propose the list with where each one goes; generate only after a yes. Voiceover and thumbnail images were requested directly; still give the cost.
 - **Sources:** the owner likes real archival photos where they exist. Check licenses and credit every one.
 - **Git:**
-  - Commit and push to `main` after each approved step.
+  - Commit and push to the session's working branch after each approved step.
   - Use `git -c user.name="Claude" -c user.email="noreply@anthropic.com"`.
   - End messages with the session's attribution lines.
   - The stop hook requires a clean, pushed tree.
 - **Out folder:** `out/` is gitignored. Rendered videos and thumbnails live only there (and in what was sent to the owner).
+- **Unattended mode:** after the storyboard, the owner often gives standing approvals (build all chapters without waiting, self-QA, send each for an optional look, fix notes in one batch). Write them in `narration/<video>/approvals.md` with caps per item and a spend log; `narration/hyatt/approvals.md` is the template.
+- **Standing OK for private uploads:** when the owner says "send them to YouTube as private when ready", upload the main video and Shorts as private after QA without asking again. Shorts normally go for review first, unless the owner says otherwise for that video ("cut the Shorts then upload").
+- **Network:** if a primary source's host is blocked, propose adding the exact hosts to the environment (`update_environment`); don't settle for secondary sources.
 
 ## 3. Project layout (per video)
 
@@ -76,11 +104,12 @@ For a new video, create `narration/<video>/`, `public/<video>/` and `src/<video>
 ## 4. Script
 
 - **Length:** the owner is fine with longer videos when the story needs it (the grid video runs about 14 minutes; "A longer video is fine. Don't trim."). Mention the length, but don't push to cut.
-- Aim for **~1,200–1,350 words** at ~150 wpm for 8:00–9:00 of narration. With pauses that lands at 8:15–9:30.
+- **Pace:** Davith on eleven_v4 reads about **175–180 words per minute** (Soyuz 1,749 words → 9:55; Key Bridge 2,092 → 11:36). For 8:00–9:00 of narration, aim for about **1,450–1,600 words**; pauses, reminders and the end screen add about 30–50 s. (The first videos assumed 150 wpm; their time estimates ran long.)
 - Short sentences, one idea each. Numbers written as words in the narration ("sixty-four cannons"), digits on screen.
 - Keep to what the main sources agree on; word uncertain points carefully ("at least thirty", "nobody can prove"); leave a fact-check note.
 - Add an engineering aside or joke per chapter. For example: "the most expensive press release of the seventeenth century", "that might be the best engineering in this whole story".
 - Get the script approved **before** recording.
+- **Fact-check against the primary source before approval.** Use the official final report (NTSB, NIST, the inquiry) and record every correction in `narration/<video>/research.md`. The Key Bridge draft built from Wikipedia had six errors the NTSB report fixed.
 
 ## 5. Voiceover (ElevenLabs)
 
@@ -98,6 +127,11 @@ For a new video, create `narration/<video>/`, `public/<video>/` and `src/<video>
   - **Numbers break the timings.** whisperX writes spoken numbers as digits ("7,682", "1.77"), and its aligner can't place digits, so the words around them get squeezed into a fraction of a second. Whisper's segment windows can also end too early in number-heavy passages. Fix (Gimli video): spell the numbers back as words with `scripts/realign-words.py <wav> public/<video>/voiceover.json narration/<video>/numbers.json`, and where a sentence's timing is still too short, set its window from the real pauses (`ffmpeg -af silencedetect=n=-40dB:d=0.25`) in `narration/<video>/segment-fixes.json`. Then check words per second per sentence: anything over ~5 w/s or a gap over 2 s is suspect.
   - **Speech text:** write numbers in the ElevenLabs prompt the way they should be said ("seven-sixty-seven", "Flight one forty-three", "nineteen eighty-three", "C, G, A, U, N"); captions keep the script's wording.
   - Narration text from the script: `awk '/^## 1\. Hook/{f=1} /^## Notes for proofing/{f=0} f' narration/<video>/script.md | grep -v -E '^(##|\*\[|---)' | sed 's/\*//g' > narration/<video>/narration-full.txt`
+- **Cost:** about **0.5 credit per character** on eleven_v4 (Soyuz 10,048 characters → 5,021 credits; Key Bridge 11,934 → 5,964).
+- **Downloads:** use the generation's full `content_url` (with its `response-content-disposition` query) or the full media URL; a shortened URL returns 403 or an HTML error page.
+- **A pause inside a sentence:** re-record the line with the pause spoken (e.g. "3:04 a.m. … And then ice"), about 0.7 s; an inserted silent gap sounds like a cut.
+- **Numbers with suffixes in `numbers.json`:** the regex splits "1960s" into "1960" + "s", so map "1960" to "nineteen sixtie"; "25th" maps as its own key.
+- **Narration drift:** ElevenLabs delivery can step up 3–4 dB between sentences. Level the voiceover over a 7-second window toward its median (`vo-level.json`, -3 to +2 dB); 12 s was too slow.
 
 ## 6. Storyboard and timeline
 
@@ -141,6 +175,11 @@ The full guide is `narration/vasa/style-guide.md`. In short:
   - `three/Ship.tsx`: the Vasa model. A new subject needs its own model, but keep the same toon materials and outline approach.
 - **Shot code pattern:** one React component per shot (`Shot42`), registered in a `SHOTS` map. `VasaVideo.tsx` places each in a `<Sequence>` from the timeline, then adds the captions, the SFX cue list and the music.
 - **Underwater and depth looks:** fog colors and gradient skies (`UNDERWATER_SKY`, `Silt`). Clip tall geometry at the water surface with a clipping plane (`CutShip`).
+- **3D space scenes** (three.js via @remotion/three, `src/orbit/three/`): `IcosahedronGeometry` detail is a linear subdivision count in three r187 (about 22 for a smooth low-poly Earth). Draw debris and satellites as `Points` with `sizeAttenuation` off, a round dot texture and additive blending. For a close-up in orbit, use the local frame (east, up, north) and set the camera's `up`. When one camera move spans two shots, pass a frame offset (`f0`). Pick highlighted objects by position at that time, not by index. A trail pointing at the camera is invisible: send it across the frame.
+- **Headlines:** show headline cards with the outlet name and date as text (no logos); put the links in the description.
+- **Icons must read at a glance.** A rotating three-arc "storm" symbol looked like a fan; use a labeled card instead.
+- **Don't leave an empty hole.** A see-through cutaway of an empty space reads as a blank pit; put something in it, and make the thing the narration names appear on its word.
+- **Redesigns: mock-ups first.** For a diagram the owner calls plain, build 2–3 labeled options (OPTION A/B/C banners) as full-size stills (`--scale=1`), with start and end frames.
 
 ## 8. Sound
 
@@ -159,6 +198,11 @@ The full guide is `narration/vasa/style-guide.md`. In short:
   - Vasa used: harbor ambience, storm, wax-seal stamp, shipyard, frost, ballast stones, running crew, hull creak, drawer, water gushing, sinking, ink stamp (three times), underwater loop, winch, breaking the surface.
 - **Final loudness:** about -14 LUFS, true peak no higher than -1 dBFS. Full renders come out off target (Vasa +0.4 dBFS peak; Gimli -16.9 LUFS), so always finish with `scripts/finish-audio.sh out/<video>-full.mp4`: it adds the gain to reach -14 LUFS and limits peaks at 4x oversampling (a plain 48 kHz limiter let peaks through to +0.9 dBFS).
 - **Flicker check on a full render:** `flicker-check.py` streams frames, so it works on the whole video; every hit should be at a shot start or beat in `timeline.json`.
+- **Reuse sounds first:** most effects already exist in `public/*/sfx` (see `ASSETS.md`); Surfside reused 22 of 24.
+- **Known-bad file:** `stamp.mp3` is a single 10 ms spike that sounds like a digital click. Stamps use **`ink-stamp`** (the hit is 14 frames into the file), placed in a narration pause, not on a word.
+- **No droning beds** (a looping projector hum) that don't add to the story. A short effect is fine. No crash, collapse, explosion or alarm sounds at a deadly accident.
+- **Music swells:** the track varies by up to 10 dB inside itself. Level music from a per-second ebur128 profile (`music-loudness.json`; pull down to about -17 LUFS, at most -8 dB, never boost), as in `SurfsideVideo.tsx`.
+- **Finding a sound glitch:** render narration, effects and music separately (`--codec=wav`, the other layers muted) and inspect each; the fault may be in the asset itself.
 
 ## 9. Archival photos (Wikimedia Commons)
 
@@ -175,6 +219,10 @@ The full guide is `narration/vasa/style-guide.md`. In short:
   - **CC BY / CC BY-SA:** credit the author, name and link the license, link the source, and say if it was edited. BY-SA is share-alike; mention that to the owner.
   - Record every file in `public/<video>/photos/CREDITS.md`, show a small credit line on screen, and list them in the description with timestamps.
 - **Placement that worked:** music-only beats (a three-photo montage at the raising), a dissolve from a historical photo to a modern one on "Today…", and a photo under the end card.
+- **Public-domain U.S. government photos** (Coast Guard, Army Corps of Engineers, NTSB, NASA) are the safest choice for modern American subjects.
+- **Prefer daylight shots:** a night photo was too dark on screen.
+- **Hold each photo at least ~3 s;** if the shot ends sooner, carry the photo across the cut.
+- **Disaster photos:** with the owner's OK, a wide aftermath view with no identifiable victims or rescuers works as a framed print over a dimmed 2D map after the event. Rescue photos stay out.
 
 ## 10. Building, rendering and QA
 
@@ -196,6 +244,16 @@ The full guide is `narration/vasa/style-guide.md`. In short:
   - Decode it end to end (`ffmpeg -v error -i … -f null -`).
   - Run `scripts/finish-audio.sh`.
 - **Remotion downloads:** CLI commands that download need `NODE_USE_ENV_PROXY=1`. Rendering uses the preinstalled headless Chrome (set in `remotion.config.ts`).
+- **One render at a time.** Two `remotion render` jobs at once crash the rspack cache ("Transaction already in progress"). Same for stills.
+- **Render times:** about 5 fps in the cloud (a 10-minute video takes about 26–50 min, plus 5–8 min for audio and QA); about 20 fps on the owner's desktop with `--concurrency=12`.
+- **Full-render QA, every time:**
+  - `flicker-check.py`: match every hit against the cuts and beats in `timeline.json`; inspect any hit that isn't on one.
+  - `zfight-check.py out/<video>.mp4 <shot start frames> --heat <dir>`: shimmer on flat 3D surfaces, which the flicker check can't see. Test the worst shots on a 96-frame render (`--frames=a-b`) before re-rendering everything.
+  - Sweep sheets every 4 s (`ffmpeg -vf "fps=1/4,scale=384:-1,tile=5x6"`) and look at all of them; also spot-check every photo and title card at its own time (short holds fall between samples).
+  - Loudness: short-term loudness around each chapter change; flag any step over 1.5 dB.
+- **Audio-only fixes:** `npx remotion render <Comp> out/audio.wav --codec=wav` (about 6 minutes), then mux with `-c:v copy`. Re-cut the Shorts after any audio change (they take their audio from the full video).
+- **Shorts spans without bundling the video:** compute them with `npx -y tsx` on a script that imports only `data.ts`. Run ffmpeg with `-nostdin` inside `while read` loops.
+- **Waiting:** foreground `sleep` is blocked; use background commands with `until` loops and a long `timeout`.
 
 ## 11. Publishing
 
@@ -219,7 +277,29 @@ The full guide is `narration/vasa/style-guide.md`. In short:
   - **Final Vasa set:** WHAT HAPPENED? (before/after split), SANK ON DAY ONE (mid-capsize; the owner's favorite), FATAL MISTAKE? (gunports circled).
 - **AI voice label:** YouTube's "altered or synthetic content" label targets realistic depictions of real people or events. An AI voiceover over animation usually doesn't need it; the owner decides at upload. Realistic AI thumbnails are dramatized, so don't present them as historical images.
 
-## 12. Lessons learned (avoid repeating these)
+### Publishing to the channel (owner's rules)
+
+- **Never make anything public without the owner's approval.** Every upload (videos, Shorts, anything) goes up as **private** first. Switch it to public, unlisted or scheduled only after the owner says so for that item.
+- Uploads go through the vidIQ connector, which is linked to the Engineered to Fail channel (@engineeredtofailucs): `vidiq_video_upload` (localFile) → `vidiq_social_post_draft_create` (YouTube, `privacyStatus: "private"`) → show the draft → `vidiq_social_post_publish` only after the owner says "post it". Record the YouTube video ID in `narration/<video>/youtube-upload.json`.
+- **Thumbnails:** from video 6 on, the owner makes thumbnails elsewhere. Don't generate or lay out thumbnails unless asked.
+- **Shorts:** cut from the finished video at sentence boundaries, **vertical only** (1080×1920; the owner doesn't use horizontal versions), and send them for review before any upload.
+- **3D scenes in a vertical Short:** wrap the 1920×1080 video in `<CanvasSize.Provider value={{ width: 1920, height: 1080 }}>` (from `src/gimli/three/World.tsx`). Without it the 3D canvas takes the composition's 1080×1920 size and the right part of the picture stays blank.
+- **Shorts audio:** after rendering a Short, replace its soundtrack with the same span of the finished full video (ffmpeg `-map 0:v -map 1:a`, `-c:v copy`, `afade` in 0.3 s and out 0.8 s). Rendered inside a Sequence shifted by minutes, the voiceover went missing from some clips. Check each Short's mean loudness (`volumedetect`): they should all be within a few dB.
+- **vidIQ uploads from the cloud:** `vidiq_video_upload` (localFile) returns the resumable POST/PUT; run it yourself (six files in under two minutes). Then `vidiq_social_post_draft_create` (YouTube, private, `categoryId 28`) → `vidiq_social_post_publish` → `vidiq_social_post_status`. Leave the release time empty; the owner schedules it in YouTube Studio.
+- **Record every ID** in `narration/<video>/youtube-upload.json` **and** `CHANNEL-LOG.md`.
+- **Titles (owner's notes):** make clear what kind of place or thing it was and that an engineering error caused it. Brainstorm grouped title lists, give picks, and let the owner choose. Thumbnail prompts: words like "struck" can trip the content filter; describe the result instead.
+
+## 12. Disasters with deaths: sensitivity rules
+
+- Humor only about the engineering, the rules and the paperwork; never the victims, the crew or the moment of the disaster.
+- No victims on screen. The failure itself is a diagram or line drawing; people appear only as faceless silhouettes or parked vehicles, and only before the event. Rescue is seen from outside, if at all.
+- Labels never claim more than the sources say (no invented dates or numbers); paraphrased defenses are marked "paraphrased".
+- Names of the dead only where the owner agrees (usually the description's memorial line or the end card).
+- Nobody blamed by name beyond what the official report says; open legal cases only as "still in court".
+- No crash, collapse or alarm sound effects at the event.
+- Write the video's own rules in its script header and its `approvals.md`.
+
+## 13. Visual pitfalls (check stills for these)
 
 - **3D staging:**
   - From a side view, a heel is invisible. Use a **bow-quarter chase camera** to show rolling.
@@ -235,110 +315,22 @@ The full guide is `narration/vasa/style-guide.md`. In short:
 - **Flicker:** flags and the build time-lapse strobed (z-fighting, materials changing between frames); see the commits from 5a38e97 to 96ca9cf. Run the flicker check on every chapter.
 - **Shell:** `rm` with an unguarded variable glob is blocked by a safety check; use `"${D:?}"` or don't delete.
 - **Waiting:** foreground `sleep` is blocked. For long jobs use background commands with `until` loops, and give background jobs a long `timeout` (the default kills them at about 20–30 min).
+- **3D surfaces never share a plane:** keep hidden parts at least 0.3 units below the surface they sit under, and ground layers (lots, snow, streets) about 0.2 m apart; layers 0.01–0.02 m apart shimmer at a distance.
+- **Objects inside cutaways stay inside their walls** (seats in a capsule, columns in a garage); check their extents in every shot that reuses the part.
+- **Camera moves near geometry:** a straight path into an enclosed space can cross walls; end the move outside, or flicker-check that range.
+- **3D flips** (`rotateY`) past 90° show a mirrored back face: use `backfaceVisibility: "hidden"` and hide the element before it turns edge-on. The flicker check misses this; look at stills of every flip.
+- **Cue gotcha:** hyphenated words are single caption tokens (cue `S93:walkway#2`, not `second`).
 
-## 13. Checklist for the next video
+## 14. Checklist
 
-1. Pick the subject; research the main sources; write `narration/<video>/script.md` (§4) → **approval**.
-2. Write `voice.md` (Davith unless told otherwise) and `style-guide.md` (copy Vasa's, adapt the palette accents and subject models).
-3. Record the voiceover in parts (§5) → splice → transcribe → align → check the differences. Narration length plus pauses should be over 8:00.
-4. Write `shots.json` → `storyboard.py` → review `storyboard.md` (shot lengths 3–7 s, chapters).
-5. Scaffold `src/<video>/` from Vasa's shell; register the composition; build placeholders for every shot.
-6. Build chapter by chapter: stills → fixes → chapter render → flicker check → send → **approval** → commit and push.
-7. Propose sound effects per chapter → **approval** → generate, level, cue.
-8. Find archival photos (§9), check licenses, add them with credits.
-9. Full render → `finish-audio.sh` → verify → send. Verify includes `scripts/zfight-check.py` on every 3D shot (with `--heat`) and a short-term loudness scan for steps over 1.5 dB at chapter changes (§18).
-10. Description (§11) → title options → thumbnail concepts → generate and lay out thumbnails → check them at phone size.
+The step-by-step list lives in **`VIDEO-CHECKLIST.md`**. Copy it to `narration/<video>/checklist.md` at the start of each video and tick each step as it's done.
 
-## 14. Lessons from video 3 (power grid, "what if" scenario, 14:23)
+## 15. Keeping these notes
 
-- **Format variant that worked:** a hypothetical scenario told hour by hour ("this night hasn't happened, but every link in it already has"), then the fixes, then the same night replayed with the fixes ("boring is the goal"). Mark it SCENARIO on screen; back every link with a real event in the script notes. Longer than 8–10 min is fine ("Don't trim").
-- **Voice fixes:** to add a pause inside a sentence, re-record the line with the pause spoken (e.g. "3:04 a.m. … And then ice"); an inserted silent gap sounds like a cut. Keep such pauses short (about 0.7 s).
-- **Music:** loop "Echoes of Time v2" at 276.4 s (see §8); the file ends in 8.5 s of silence.
-- **Soundtrack-only re-renders:** after an audio change, render `--codec=wav` for the whole composition (about 5 min) and mux it onto existing video instead of re-rendering the picture.
-- **Thumbnails (owner's notes):**
-  - Nothing may be pure black: a blacked-out city still needs a visible skyline outline (lift the sky behind it, `mix-blend-mode: lighten` with a dark navy on the silhouettes).
-  - Brighter, recognizable at phone size: a neighborhood must read as a winter neighborhood; dark night shots of a tree and line do not.
-  - AI ice looks fake when uniform; ask for uneven, chunky ice of mixed sizes.
-  - A spark drawn in SVG looks fake, however detailed; use a real-looking event in the photo (an exploding transformer, by AI edit) instead.
-  - AI image **edits** (a reference image wired in) cost about 433 credits (~$0.08), more than a new image (~190). Say so before starting one.
-- **Final grid set:** LIGHTS OUT (half-dark skyline), NO POWER. (dark frozen street), IT STARTS HERE (exploding transformer on an iced pole).
-
-## 15. Lessons from video 4 (Hyatt Regency walkway collapse, 9:56)
-
-- **Channel status:** first set of five before going live: Vasa, Gimli Glider, power grid (scenario), Hyatt. **One more to make.** The owner posts to YouTube.
-- **Unattended mode worked:** after the storyboard, the owner gave standing approvals in `narration/hyatt/approvals.md`: build all chapters without waiting, self-QA, send each for an optional look, fix notes in one batch, with credit caps per item and a spend log. Reuse that file as the template.
-- **Disasters with deaths (sensitivity rules):**
-  - Humor only about the engineering and paperwork.
-  - No victims on screen. In the video, the collapse is a diagram and the rescue is seen from outside; people appear only as faceless silhouettes, and only before the event.
-  - Labels must not claim more than the sources say (no invented dates or table numbers); paraphrased defenses are marked "paraphrased".
-- **Owner's review notes (fix these up front next time):**
-  - A 3D flip (`rotateY`) past 90° shows a mirrored back face for a few frames, which reads as a flicker. Use `backfaceVisibility: "hidden"`, hide the element before it turns edge-on, and don't apply a perspective transform while it is still flat. The flicker check does not catch this; look at stills of every flip.
-  - **Archival photos stay up at least ~3 s.** If the shot ends too soon, carry the photo across the cut into the next shot.
-  - **No droning sound beds** (a looping projector hum) that don't add to the story. A short effect is fine.
-- **Titles:** the owner wants it clear **what kind of place** it was (a hotel) and that **an engineering error** caused it. Chosen set for A/B testing: "The Engineering Mistake That Brought Down a Hotel Walkway", "114 Dead: The Engineering Error Behind the Hyatt Walkway Collapse", "The Engineering Error Nobody Checked: The Hyatt Regency Collapse". Brainstorm grouped title lists, give picks, and let the owner choose.
-- **Thumbnails (owner's notes):**
-  - **Photorealistic and true to the real place:** it must look like the actual site. Here: the two walkways stacked one directly above the other, **spanning the whole atrium between two buildings**, never cut off at the ends.
-  - A dramatized event should show **how it first failed** (as in the video): one connection letting go and the walkway starting to drop in a V. Not a rubble cloud.
-  - Dark or evening shots are rejected: "you can't see what's going on".
-  - **Workflow: backgrounds first, then a list of text suggestions; render text only when the owner says.** Use the owner's exact words (DEADLY SHORTCUT, not "A DEADLY SHORTCUT").
-  - Owner's text rule here: **3 words that make clear it was deadly**.
-  - Pure white letters: pass `color="#ffffff"` to `BigText` (its default is the theme's cream).
-  - Image edits from a reference: about 433 credits each; the first "subtle" edit needed a second pass. Budget for two.
-- **Final Hyatt set:** FATAL FLAW (first failure, break circled), DEADLY SHORTCUT (designed vs. built blueprint), DEADLY DESIGN CHANGE (looking up at the stacked walkways). All in `src/hyatt/Thumbnails.tsx`.
-- **Timing:** a full 10-minute render takes about 26 minutes, plus 5–8 minutes for audio finishing and QA; longer if other renders compete for the CPU.
-- **Cue gotcha:** hyphenated words are single caption tokens (cue "S93:walkway#2", not "second").
-
-## 16. Lessons from video 5 (orbit chain reaction, "what if" scenario, 11:32)
-
-- **Channel status:** the first set of five is done (Vasa, Gimli Glider, power grid, Hyatt, orbit). The owner posts to YouTube.
-- **3D space scenes (three.js via @remotion/three, `src/orbit/three/`):**
-  - three r187 treats `IcosahedronGeometry` detail as a **linear** subdivision count: use about 22 for a smooth low-poly Earth, not 5.
-  - Debris and satellites as `Points` with `sizeAttenuation` off, a round dot texture and additive blending; plain points vanish against the Earth.
-  - For a close-up "in orbit", put the camera in the local frame (east, up, north) at an anchor and set the camera's `up` vector, or the Earth appears sideways.
-  - When one camera move spans two shots, pass a frame offset (`f0`) so it doesn't restart at the cut.
-  - Pick highlighted objects by their position at that time (facing the camera), not by index: indexed satellites are often on the far side.
-  - A trail pointing at the camera is invisible: send it sideways across the frame.
-- **Sensitivity (scenario with an attacker):** keep the adversary fictional and unnamed (no flags, no country shapes), no strikes on cities, nobody dies on screen; list every real precedent country by name in the evidence, and blame none of them for the scenario.
-- **Headlines:** show headline cards with the outlet name and date as text (no logos), and put the links in the description.
-- **ElevenLabs downloads:** use the generation's full `content_url` (with its `response-content-disposition` query); a shortened URL returns an HTML error page.
-- **Thumbnail prompts:** words like "struck" or "hit by a missile" can trip the content filter (generation blocked). Describe the result (a satellite shattering, fragments flying) instead of the attack.
-- **Archival photos:** a night photo (Crew-5 splashdown) was too dark on screen; a daytime one (Crew-4) worked. Prefer daylight shots.
-
-## 17. Publishing to the channel (owner's rules, from video 6)
-
-- **Never make anything public without the owner's approval.** Every upload (videos, Shorts, anything) goes up as **private** first. Switch it to public, unlisted or scheduled only after the owner says so for that item.
-- Uploads go through the vidIQ connector, which is linked to the Engineered to Fail channel (@engineeredtofailucs): `vidiq_video_upload` (localFile) → `vidiq_social_post_draft_create` (YouTube, `privacyStatus: "private"`) → show the draft → `vidiq_social_post_publish` only after the owner says "post it". Record the YouTube video ID in `narration/<video>/youtube-upload.json`.
-- **Thumbnails:** from video 6 on, the owner makes thumbnails elsewhere. Don't generate or lay out thumbnails unless asked.
-- **Shorts:** cut from the finished video at sentence boundaries, **vertical only** (1080×1920; the owner doesn't use horizontal versions), and send them for review before any upload.
-- **3D scenes in a vertical Short:** wrap the 1920×1080 video in `<CanvasSize.Provider value={{ width: 1920, height: 1080 }}>` (from `src/gimli/three/World.tsx`). Without it the 3D canvas takes the composition's 1080×1920 size and the right part of the picture stays blank.
-- **Shorts audio:** after rendering a Short, replace its soundtrack with the same span of the finished full video (ffmpeg `-map 0:v -map 1:a`, `-c:v copy`, `afade` in 0.3 s and out 0.8 s). Rendered inside a Sequence shifted by minutes, the voiceover went missing from some clips. Check each Short's mean loudness (`volumedetect`): they should all be within a few dB.
-
-## 18. Lessons from video 7 (Surfside condo collapse, 11:29)
-
-- **Sweep the full render, not just the per-shot stills.** Per-shot contact sheets sample a few points and missed a camera passing through a garage wall (shot 18: dark frames, then a pop). The flicker check caught it as the only hit not on a cut. After every full render, match the flicker hits against `timeline.json` cuts and beats and inspect any hit that isn't on one, then make 4-second sweep sheets (`ffmpeg -vf "fps=1/4,scale=384:-1,tile=5x6"`) and look at all of them.
-- **Camera moves near geometry:** a straight `camAt` path into an enclosed space (a garage under a deck) can cross walls. End the move outside, or check every frame of the push-in (render just that range and run the flicker check on it).
-- **Reuse sounds:** 22 of 24 effects came from earlier videos (`public/*/sfx`); only two new ones were generated (17 credits).
-- **Shorts spans without bundling the video:** compute them with `npx -y tsx` on a script that imports only `data.ts` (importing the Shorts file pulls in three.js and fails under tsx). Run ffmpeg with `-nostdin` inside `while read` loops.
-- **Commons:** pre-collapse street views from Mapillary (CC BY-SA 4.0) and a cleared-site photo with exposed rebar (CC BY 2.0) worked; rescue photos were left out by the sensitivity rule.
-
-
-### Owner review of video 7 (round 1) and what fixed it
-
-- **Z-fighting is invisible to the flicker check.** The owner saw shimmer on the pool deck in six 3D shots; `flicker-check.py` (whole-frame jumps) never flagged it. Cause: garage column and wall tops sat exactly at the deck surface (y = 0). Rule: in 3D scenes, never let two faces share a plane; end hidden parts at least 0.3 units below the surface they sit under. To check, run `python3 scripts/zfight-check.py out/<video>.mp4 <shot start frames> --heat <dir>` (flip pixels: A→B→A over three frames, on 90-frame clips) and look at where the red is. Remaining hits on swaying palms and window grids under a moving camera are normal motion.
-- **Don't leave an empty hole.** A see-through cutaway of an empty garage read as a blank pit. Put something in it (parked cars) and make the thing the narration names (columns) appear on its word.
-- **Icons must read at a glance.** A rotating three-arc "storm" symbol looked like a fan. Use a labeled card (cloud, rain, wind lines, plus the storm's name and date).
-- **Music swells:** "Echoes of Time v2" varies by up to 10 dB inside the track. `SurfsideVideo.tsx` now levels music from a per-second ebur128 profile (`music-loudness.json`; pull down to about -17 LUFS, at most -8 dB, never boost).
-- **Narration drift:** ElevenLabs delivery can step up 3-4 dB between sentences (Surfside 10:16, "And for forty years"). Level the voiceover over a 7-second window toward its median (`vo-level.json`, -3 to +2 dB). A 12-second window was too slow. Check: short-term loudness of the mix around each chapter change; flag any step over 1.5 dB.
-- **Audio-only fixes don't need a full re-render:** `npx remotion render <Comp> out/audio.wav --codec=wav` (about 6 minutes), then mux with `-c:v copy`. Shorts take their audio from the finished full video, so re-cut them after any audio change.
-- **Redesigns: mock-ups first, clearly labeled.** For a diagram the owner calls plain, build 2-3 options as compositions (`Shot2Options.tsx`), render full-size stills (`--scale=1`; the default 0.5 looked soft), put a gold banner with OPTION A / B / C on each, and show start and end frames. The owner picked A, the axonometric drawing (night, lit windows scattered at random, never in rows; nothing decorative on the deck).
-- **Release:** the owner schedules the release time manually in YouTube Studio. Leave the vidIQ draft private with no publish time.
-
-## 19. Lessons from video 8 (Boston Molasses Flood, 10:01)
-
-- **Ground layers need real gaps.** Lot, snow patches and street planes 0.01-0.02 m apart shimmered at a distance in every wide shot (zfight-check means of 700-15,000). Spacing them 0.2 m apart (lot -0.5, snow -0.3, street -0.1) brought every shot under 65. Run zfight-check on a 96-frame test render of the worst shots (`--frames=a-b`) before re-rendering the whole video.
-- **The flicker check can't see shimmer.** The first full render passed flicker-check (only cuts and beats) yet failed zfight-check. Run both on every full render.
-- **Disaster footage:** with the owner's OK, one archival aftermath panorama (a wide view, no identifiable victims or rescue) worked as a framed print held over the dimmed 2D map, after the wave chapter. The wave itself stays 2D (map, diagrams), with no SFX.
-- **Humor stays on the paperwork.** The punchlines ("you just make it the same color as the leak", the anarchists "in charge of the leaks") target the company's decisions, never the victims.
-- **4-second sweep sheets can miss short holds.** A photo on screen for 4 seconds fell between samples; spot-check every photo and title card at its own time.
-- **vidIQ uploads from the cloud:** run the resumable POST/PUT yourself (`curl` POST with `x-goog-resumable: start`, then PUT the file to the `location`); six files went up in under two minutes.
-- **Owner's standing OK for private uploads:** when the owner says "send them to YouTube as private when ready", upload the main video and Shorts as private after QA without asking again. Still never public or scheduled.
+- **At each milestone** (script approved, voiceover, storyboard, uploaded, released): update `CHANNEL-LOG.md` and the video's `approvals.md` and `checklist.md`.
+- **When a video wraps** (after upload), as a fixed step:
+  1. Add a "Lessons from video N" section to `PLAYBOOK-HISTORY.md`.
+  2. Fold each new rule into its topic in this playbook (not at the end); add it to "Rules at a glance" if forgetting it cost a redo.
+  3. Add any new reusable part or sound to `ASSETS.md`.
+- **At each release and about 7 and 28 days later:** refresh `PERFORMANCE.md` and write one line on what it suggests.
+- Keep this playbook short: rules and how-tos only. Stories go to the history file.

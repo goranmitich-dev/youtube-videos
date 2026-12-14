@@ -1,0 +1,57 @@
+# Checklist: Key Bridge (video 11)
+
+Copied from `VIDEO-CHECKLIST.md`. Section numbers point to `VIDEO-PLAYBOOK.md`. Owner approvals are in **bold**: don't pass one without the owner's words in `approvals.md`.
+
+## 1. Start
+- [x] Topic chosen by the owner; add a row to `CHANNEL-LOG.md` (status: in production)
+- [ ] Create `narration/<video>/`, `public/<video>/`, `src/<video>/`; copy this checklist (narration and public done; src at build)
+
+## 2. Research and script (§4)
+- [x] `research.md`: fact table from the main sources
+- [x] Primary source read (the official final report); corrections recorded in `research.md`
+- [x] `script.md`: hook, framing, chapters, syndrome chapter, two like-and-subscribe lines, end line; length at ~175–180 wpm
+- [x] Sensitivity rules written in the script header, if people died (§12)
+- [x] **Script approved**
+
+## 3. Voiceover (§5)
+- [x] `narration-full.txt`, `tts/part*.txt` and `tts/remind.txt` (numbers spelled as said)
+- [x] Cost estimate given in credits and dollars (~0.5 credit per character)
+- [x] Recorded (Davith, eleven_v4, one flow), downloaded, joined with 0.65 s gaps
+- [x] Transcribed, numbers realigned, aligned to the script; differences checked
+- [x] `voice.md`, spend log in `approvals.md`, `CHANNEL-LOG.md` updated
+- [x] **Voiceover approved**
+
+## 4. Storyboard (§6)
+- [x] `shots.py` → `shots.json` → `storyboard.md` + `timeline.json`; shots 2–10 s, average 3–7 s
+- [x] Title pause, reminder hold, any key pauses, 20 s end screen
+- [x] On-screen numbers checked against `research.md`
+- [ ] Archival photos found (§9): licenses checked, `photos/CREDITS.md`, no identifiable victims
+- [ ] **Storyboard approved**
+
+## 5. Build (§7, §13)
+- [ ] Scaffold `src/<video>/` from the newest video (see `ASSETS.md`); register in `src/Root.tsx`
+- [ ] Each chapter: stills → fixes → render → flicker check → send → commit and push
+- [ ] Objects inside cutaways stay inside their walls; no shared planes in 3D
+- [ ] **Chapters approved** (or standing approval recorded)
+
+## 6. Sound (§8)
+- [ ] SFX proposal (reuse first, `ASSETS.md`); no `stamp.mp3`; stamps in narration pauses
+- [ ] **SFX approved** before spending credits
+- [ ] Music leveled; voiceover leveled
+
+## 7. Full render and QA (§10)
+- [ ] Full render (one job at a time)
+- [ ] flicker-check (hits only on cuts/beats), zfight-check, 4 s sweep sheets, photos and title cards spot-checked
+- [ ] Loudness steps ≤ 1.5 dB at chapter changes; `finish-audio.sh` → about -14 LUFS, peak ≤ -1 dBFS
+- [ ] **Full video approved**
+
+## 8. Publish (§11)
+- [ ] Description (chapters, sources, photo credits, music credit), titles, tags
+- [ ] Shorts cut (vertical), audio from the full video; **Shorts approved** (unless the owner said to skip review)
+- [ ] Uploaded **private** via vidIQ; IDs in `youtube-upload.json` and `CHANNEL-LOG.md`
+- [ ] Owner told it's ready to schedule in YouTube Studio
+
+## 9. Wrap-up (§15)
+- [ ] "Lessons from video N" in `PLAYBOOK-HISTORY.md`; each rule folded into its playbook topic
+- [ ] New reusable parts and sounds added to `ASSETS.md`
+- [ ] At release, +7 and +28 days: `PERFORMANCE.md` refreshed with one line on what we learned
