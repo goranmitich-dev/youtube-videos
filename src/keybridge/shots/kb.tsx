@@ -452,8 +452,8 @@ export const OneLine: React.FC<{
         </g>
       ))}
       <line x1={560} y1={OL.hvY} x2={1360} y2={OL.hvY} stroke={c(hv)} strokeWidth={12} strokeLinecap="round" />
-      {branch(OL.t1x, t1, t1Open, "TRANSFORMER 1")}
-      {branch(OL.t2x, t2, t2Open, "TRANSFORMER 2")}
+      {branch(OL.t1x, t1, t1Open, "USUAL TRANSFORMER")}
+      {branch(OL.t2x, t2, t2Open, "SECOND TRANSFORMER")}
       <line x1={430} y1={OL.lvY} x2={1490} y2={OL.lvY} stroke={c(lv)} strokeWidth={12} strokeLinecap="round" />
       {OL.loads.map((x, i) => (
         <g key={x}>

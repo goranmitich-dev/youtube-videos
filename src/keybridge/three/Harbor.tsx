@@ -204,9 +204,9 @@ const approachGeometry = () => {
     let x = BRIDGE.side;
     while (x < BRIDGE.approachEnd) {
       const nx = Math.min(BRIDGE.approachEnd, x + 50);
-      gs.push(beam([s * x, deckY(x) - 0.4, 0], [s * nx, deckY(nx) - 0.4, 0], BRIDGE.deckW, 2.2));
+      gs.push(beam([s * x, deckY(x) - 0.4, 0], [s * nx, deckY(nx) - 0.4, 0], 2.2, BRIDGE.deckW));
       // girder skirt under the deck
-      gs.push(beam([s * x, deckY(x) - 2.6, 0], [s * nx, deckY(nx) - 2.6, 0], BRIDGE.deckW - 4, 2.4));
+      gs.push(beam([s * x, deckY(x) - 2.6, 0], [s * nx, deckY(nx) - 2.6, 0], 2.4, BRIDGE.deckW - 4));
       if (nx < BRIDGE.approachEnd) {
         const top = deckY(nx) - 3.6;
         for (const z of [-7, 7]) gs.push(boxAt([s * nx, top / 2 - 0.3, z], [2.4, top + 0.6, 2.4]));
@@ -608,7 +608,7 @@ export const PoliceCar: React.FC<{ x: number; z: number; heading?: number; frame
             <boxGeometry args={[0.5, 0.3, 0.8]} />
           </mesh>
           <mesh position={[-0.2, 2.0, 0]} scale={1} material={glow(phase ? "#3d7dff" : "#ff3030", 0.25)}>
-            <sphereGeometry args={[3, 12, 8]} />
+            <sphereGeometry args={[1.6, 12, 8]} />
           </mesh>
         </>
       ) : null}
@@ -721,7 +721,7 @@ export const Terminal: React.FC<{ zEdge?: number; deep?: number; cranes?: number
 // ---------- Water, land, sky ----------
 
 const Ground: React.FC<{ mood: Mood }> = ({ mood }) => {
-  const water = useMat(mood === "night" ? "#3a5f88" : mood === "dawn" ? "#4f6f88" : colors.waterDay);
+  const water = useMat(mood === "night" ? "#3a5f88" : mood === "dawn" ? "#86a4c0" : colors.waterDay);
   const land = useMat("#6f7a5a");
   const shore = useMat("#8c8470");
   return (
