@@ -19,6 +19,7 @@ Last checked against YouTube: **2026-12-14**.
 | 9 | molasses | The Engineering Mistake That Drowned Boston in Molasses | 9:30 | `_w3Q_xxxUFc` | private, **scheduled 2026-12-15 20:00 UTC** | 4,662 (voiceover) |
 | 10 | soyuz11 | Soyuz 11: The Three Cosmonauts Who Died in Space | 10:29 | `lTnilyNY5jI` | private, not scheduled | 5,021 (voiceover) |
 | 11 | keybridge | The Day a Cargo Ship Brought Down a Major American Bridge | 12:08 | Kj7V6YCKoj0 | uploaded private 2026-12-14 (vidIQ); owner schedules in Studio; Shorts to do | 5,964 (voiceover) |
+| 12 | airace | What If the AI Race Had No Brakes? (working title, owner's pick) | 11:52 | | built and rendered (140 shots, sound reused, QA run), 4 vertical Shorts cut; owner approved; uploaded **private**, no release time: full HXDxkjMSW-U; Shorts CJLl2ypMepI (Rival clause), FVSIFSCIjGw (Finsta), uOg7b8HZ4eE (Blackout), QzIPKA3MjeI (Syndrome) (2026-12-16) | 5,480 (voiceover; sound and music reused, 0) |
 
 Order is by production; video numbers in the playbook follow this table. Owners' titles on YouTube often differ from the working title: the YouTube title is the one that counts.
 

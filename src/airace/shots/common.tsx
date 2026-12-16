@@ -19,7 +19,7 @@ export const ramp = (f: number, a: number, b: number, from = 0, to = 1, easing =
   interpolate(f, [a, b], [from, to], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing });
 
 /** Label centered near the top (stays in the top two-thirds). */
-export const TopTag: React.FC<{ children: React.ReactNode; from?: number; color?: string; size?: number; top?: number }> = ({ children, from = 4, color = colors.white, size = 50, top = 100 }) => (
+export const TopTag: React.FC<{ children: React.ReactNode; from?: number; color?: string; size?: number; top?: number }> = ({ children, from = 4, color = colors.white, size = 50, top = 160 }) => (
   <div style={{ position: "absolute", top, width: "100%", display: "flex", justifyContent: "center" }}>
     <Tag from={from} size={size} color={color}>
       {children}

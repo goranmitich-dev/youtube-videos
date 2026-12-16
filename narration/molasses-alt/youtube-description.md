@@ -22,8 +22,7 @@ On January 15, 1919, a steel tank fifty feet tall broke open on Boston's waterfr
 It sounds like a joke. It wasn't a freak accident. It was a project, and this video walks through it the way an engineer would: who built the tank (a treasurer, with no engineer), how it was tested (six inches of water), what it said for three years (leaks and groaning) and how the company answered (brown paint), why the steel and the design left almost no margin, why molasses made it so deadly, and the rule Boston wrote afterward.
 
 ## Chapters
-0:00 Hook
-0:24 What we're doing
+0:00 Boston, 1919: a wave of molasses
 0:46 Why Boston needed a tank
 1:34 The treasurer builds a tank
 2:20 Six inches of water
@@ -35,7 +34,6 @@ It sounds like a joke. It wasn't a freak accident. It was a project, and this vi
 6:58 The anarchist defense
 8:04 The no-engineer syndrome
 8:55 What changed
-9:29 End
 
 ## Sources
 - Stephen Puleo, *Dark Tide: The Great Boston Molasses Flood of 1919* (Beacon Press, 2004)

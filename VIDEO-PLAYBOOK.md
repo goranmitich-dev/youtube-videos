@@ -28,6 +28,7 @@ The ones that cost us a redo when forgotten. Details are in the sections below.
 11. **Sound files:** never use `stamp.mp3` (a 10 ms click); stamps use `ink-stamp`, placed in a narration pause (§8).
 12. **Run each step where it's fastest:** renders, stills, whisperX and audio renders go on the desktop; in a cloud session, push and hand off at the build unless the owner says the desktop is off. Wrap every slow step in `scripts/timed.mjs` (§10a).
 13. **Keep the notes current:** update `CHANNEL-LOG.md` at each milestone, and fold each video's lessons into this playbook when it wraps (§15).
+14. **Chapter titles are for viewers:** name what happens in each chapter; never production labels such as "Hook", "What we're doing" or "End" (§11).
 
 ## 1. The channel: what we make
 
@@ -306,6 +307,11 @@ Steps: `transcribe`, `stills`, `chapter-render`, `full-render`, `audio-render`, 
 - **Description:**
   - Template: `narration/vasa/youtube-description.md`.
   - Contents: a hook paragraph, the chapters (from the storyboard), sources and further reading, photo credits with timestamps and license links, the music credit in Kevin MacLeod's exact format, "All other visuals are original 3D animation", and three hashtags.
+  - **Chapter titles** (owner, 2026-12-16): viewers see them in the progress bar and in search ("key moments"), so each one names what happens there, never a production label.
+    - **0:00:** name the opening moment, e.g. "Boston, 1919: a wave of molasses", "37 seconds after liftoff". Not "Hook".
+    - **The intro line** ("I'm an engineer… let's do one"): fold it into the 0:00 chapter. If it gets its own chapter, name the promise ("An engineer's post-mortem"), not "What we're doing".
+    - **The outro** (like and subscribe, memorial line): no chapter of its own; let the last real chapter run to the end. If it carries real content, name that.
+    - YouTube's rules: the first chapter at 0:00, at least three chapters, each at least 10 s.
 - **Thumbnails:**
   - The owner chose **photorealistic AI backgrounds** over the video's 3D style.
   - **Generate:** `mcp__Elevenlabs_MCP__creative_generate_image` with `model_id: "gpt-image-2.5-sunburst"`, `generations_count: 1`. About 190 credits (about 4 cents) per image, 1280×720.

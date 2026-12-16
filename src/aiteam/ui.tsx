@@ -50,7 +50,7 @@ export const HeadlineCard: React.FC<{ outlet: string; date: string; headline: st
 };
 
 /** Evidence card for a real event: "THIS REALLY HAPPENED" stamp, year, title, a detail line. */
-export const EvidenceCard: React.FC<{ year: string; title: string; detail?: string; from?: number; detailFrom?: number; children?: React.ReactNode; x?: number; y?: number; w?: number }> = ({ year, title, detail, from = 0, detailFrom, children, x = 960, y = 470, w = 1180 }) => {
+export const EvidenceCard: React.FC<{ year: string; title: React.ReactNode; detail?: string; from?: number; detailFrom?: number; children?: React.ReactNode; x?: number; y?: number; w?: number }> = ({ year, title, detail, from = 0, detailFrom, children, x = 960, y = 470, w = 1180 }) => {
   const p = useEnter(from, 200, 16);
   const d = useEnter(detailFrom ?? from + 20, 200, 14);
   return (

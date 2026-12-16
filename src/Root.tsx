@@ -27,6 +27,7 @@ import { Shot2OptionCompositions } from "./surfside/shots/Shot2Options";
 import { SurfShortCompositions } from "./surfside/Shorts";
 import { MolShortCompositions } from "./molasses-alt/Shorts";
 import { KbShortCompositions } from "./keybridge/Shorts";
+import { RaceShortCompositions } from "./airace/Shorts";
 import { SurfsideCompositions } from "./surfside/SurfsideVideo";
 import { MolassesCompositions } from "./molasses/MolassesVideo";
 import { MolassesCompositions as MolassesAltCompositions } from "./molasses-alt/MolassesVideo";
@@ -82,6 +83,7 @@ export const RemotionRoot: React.FC = () => {
       <SurfShortCompositions />
       <MolShortCompositions />
       <KbShortCompositions />
+      <RaceShortCompositions />
     </>
   );
 };

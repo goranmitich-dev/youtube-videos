@@ -21,6 +21,7 @@
 | vidIQ: two title scores | 10 (vidIQ) |
 | Voiceover: 4 parts (Davith, eleven_v4, flow `lb41Ru8phIAU79BCwBBU`): 1,832 + 1,252 + 1,198 + 1,198 | 5,480 (≈ $1.10) |
 | Like-and-subscribe clip reused from an earlier video | 0 |
+| Sound effects: 27 library sounds reused (ASSETS.md), music reused (Kevin MacLeod, CC BY) | 0 |
 
 ## Standing approval (2026-12-14)
 
@@ -30,3 +31,5 @@
   - Spending stays inside the playbook caps: music and SFX 2,000 credits; 15,000 in total for the video (5,480 used so far). Every spend goes in the log below.
   - Nothing is uploaded or made public. The next owner decision is the **final approval of the full video and the Shorts**.
 - **Storyboard:** accepted under the standing approval, 2026-12-14 (11:52.5, 134 shots + 86 beats, average 5.1 s).
+
+- **Chapters and sound (2026-12-14):** all 140 shots built and checked in still batches per chapter; sound cues reuse library files only. Decided under the standing approval; no spend.

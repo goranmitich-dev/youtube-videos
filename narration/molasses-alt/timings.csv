@@ -1,0 +1,2 @@
+started,machine,host,cores,step,concurrency,seconds,units,unit,rate,status,command
+2026-12-16 11:52,desktop,Mitich_Home,20,full-render-correct,12,566.0,18017,frames,31.8 fps,ok,"npx remotion render MolassesAlt out/molasses-correct-full.mp4 --concurrency=12"

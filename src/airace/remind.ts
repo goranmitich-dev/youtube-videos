@@ -10,5 +10,6 @@ const hold = timeline.pauses.find((p) => Math.abs(p.seconds - 5.6) < 0.01)!;
 export const REMIND_FROM = Math.round(
   (hold.voiceoverAt + timeline.pauses.filter((p) => p.voiceoverAt < hold.voiceoverAt).reduce((s, p) => s + p.seconds, 0)) * FPS,
 );
-export const REMIND_VO_DELAY = 8;
+/** Starts after the end of "ninety-one" (about 0.65 s past the hold's start). */
+export const REMIND_VO_DELAY = 30;
 export const REMIND_WORDS = words as [string, number, number][];

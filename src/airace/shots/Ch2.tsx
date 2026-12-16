@@ -43,8 +43,8 @@ const Shot26: React.FC = () => (
   <Bg>
     <Pop x={960} y={420} from={2}>
       <div style={{ position: "relative" }}>
-        <Icon kind="book" size={360} color="#8b2a2a" />
-        <div style={{ position: "absolute", left: 90, right: 40, top: 150, textAlign: "center", fontFamily: fonts.serif, fontWeight: 700, fontSize: 38, color: "#f4e9c8", lineHeight: 1.1 }}>BINDS EVERYONE</div>
+        <Icon kind="book" size={460} color="#8b2a2a" />
+        <div style={{ position: "absolute", left: 140, width: 220, top: 170, textAlign: "center", fontFamily: fonts.serif, fontWeight: 700, fontSize: 40, color: "#f4e9c8", lineHeight: 1.15, borderTop: "3px solid #f4e9c8", borderBottom: "3px solid #f4e9c8", padding: "14px 0" }}>BINDS<br />EVERYONE</div>
       </div>
     </Pop>
     <Line1 text="THE LABS HAVE ASKED FOR IT" y={130} from={10} color={colors.frost} size={40} />

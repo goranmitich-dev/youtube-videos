@@ -33,14 +33,21 @@ const Placeholder: React.FC<{ n: number }> = ({ n }) => {
 };
 
 /** Voiceover split at the music-only pauses: each segment starts at its video time. */
+/**
+ * Speech that runs past a cut: whisperX ended "ninety-one" (sentence 95) at 322.95 s, but the word
+ * sounds until about 323.6 s. The segment before that cut runs on by the tail, and the next segment
+ * starts the same amount later in the recording, so later narration keeps its timing.
+ */
+const CUT_TAIL: Record<string, number> = { "322.952": 0.8 };
+const tailOf = (t: number) => CUT_TAIL[t.toFixed(3)] ?? 0;
 const voiceoverSegments = (() => {
   const cuts = [0, ...Array.from(new Set(timeline.pauses.map((p) => p.voiceoverAt))).sort((a, b) => a - b)];
   return cuts.map((a, i) => {
     const b = cuts[i + 1];
     return {
-      from: Math.round(voToVideo(a) * FPS),
-      trimBefore: Math.round(a * FPS),
-      trimAfter: b === undefined ? undefined : Math.round(b * FPS),
+      from: Math.round((voToVideo(a) + tailOf(a)) * FPS),
+      trimBefore: Math.round((a + tailOf(a)) * FPS),
+      trimAfter: b === undefined ? undefined : Math.round((b + tailOf(b)) * FPS),
     };
   });
 })();
@@ -49,19 +56,30 @@ const voiceoverSegments = (() => {
 const MUSIC_FRAMES = Math.floor(276.4 * FPS);
 const MUSIC_XFADE = 90;
 const title = timeline.shots.find((s) => s.kind === "pause")!;
+const PAUSES = timeline.shots.filter((s) => s.kind === "pause" && s !== title && s.from > REMIND_FROM + 200 || (s.kind === "pause" && s !== title && s.from < REMIND_FROM));
+const lastShot = timeline.shots[timeline.shots.length - 1];
+/** The end screen starts once "Thanks for watching" has been said. */
+const END_SCREEN = lastShot.from + 75;
 
 /** Music level: lower under narration, up for the title card. */
 const musicVolume = (f: number, end: number) => {
   const T = (s: { from: number; durationInFrames: number }) => [s.from - 15, s.from + 10, s.from + s.durationInFrames - 20, s.from + s.durationInFrames + 10];
   const base = interpolate(f, [0, 20, ...T(title)], [0, 0.22, 0.22, 0.5, 0.5, 0.12], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  // Music-only pauses after the title, and the end screen, lift the music.
+  const lift = Math.max(
+    0,
+    ...PAUSES.map((p) => interpolate(f, T(p), [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) * 0.26),
+    interpolate(f, [END_SCREEN, END_SCREEN + 45], [0, 0.2], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }),
+  );
   const fadeOut = interpolate(f, [end - 150, end], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-  return base * fadeOut;
+  return Math.max(base, f > title.from + title.durationInFrames ? 0.12 + lift : base) * fadeOut;
 };
 
 /** The SCENARIO tag shows from Quarter one to the diagnosis, and again in the replay. */
 const chapterFrom = (t: string) => timeline.shots.find((s) => s.chapter === t)!.from;
 const SCEN: [number, number][] = [
-  [chapterFrom("Quarter one: the first exception"), chapterFrom("The no-brakes syndrome")],
+  [chapterFrom("Quarter one: the first exception"), REMIND_FROM],
+  [chapterFrom("Quarter three: the machine builds the machine"), chapterFrom("The no-brakes syndrome")],
   [chapterFrom("The replay"), chapterFrom("End")],
 ];
 
@@ -81,7 +99,8 @@ const NEXT: Record<string, string> = {
 };
 const clockRanges = CLOCK.map(([ch, text], i) => {
   const first = timeline.shots.find((s) => s.chapter === ch)!;
-  const from = first.from + (first.beats[0]?.at ?? 40);
+  const second = timeline.shots[timeline.shots.indexOf(first) + 1];
+  const from = first.beats[0] ? first.from + first.beats[0].at : second.from;
   const end = chapterFrom(NEXT[ch] ?? CLOCK[i + 1][0]);
   return { text, from, to: Math.min(end, from < REMIND_FROM && end > REMIND_FROM ? REMIND_FROM : end) };
 });

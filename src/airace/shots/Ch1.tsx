@@ -391,7 +391,7 @@ const Shot16: React.FC = () => {
       </div>
       <div style={{ position: "absolute", inset: 0, translate: `0 ${-80 * up}px`, opacity: 1 - 0.35 * up }}>
         {rows.map(([t, cue], i) => (
-          <CheckRow key={t} text={t} from={Math.max(0, at(16, cue) - 14)} tick={at(16, cue)} y={250 + i * 105} x={340} size={46} />
+          <CheckRow key={t} text={t} from={Math.max(0, at(16, cue) - 14)} tick={at(16, cue)} y={330 + i * 100} x={340} size={46} />
         ))}
       </div>
       {f >= b - 4 ? (

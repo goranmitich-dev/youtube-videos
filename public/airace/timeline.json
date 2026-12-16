@@ -1,0 +1,2093 @@
+{
+ "fps": 30,
+ "durationInFrames": 21374,
+ "pauses": [
+  {
+   "voiceoverAt": 45.164,
+   "seconds": 2,
+   "videoFrame": 1355
+  },
+  {
+   "voiceoverAt": 225.061,
+   "seconds": 2,
+   "videoFrame": 6812
+  },
+  {
+   "voiceoverAt": 322.952,
+   "seconds": 0.5,
+   "videoFrame": 9977
+  },
+  {
+   "voiceoverAt": 322.952,
+   "seconds": 5.6,
+   "videoFrame": 9824
+  },
+  {
+   "voiceoverAt": 427.908,
+   "seconds": 1.5,
+   "videoFrame": 13140
+  },
+  {
+   "voiceoverAt": 519.54,
+   "seconds": 2,
+   "videoFrame": 15934
+  },
+  {
+   "voiceoverAt": 528.43,
+   "seconds": 2,
+   "videoFrame": 16261
+  },
+  {
+   "voiceoverAt": 656.492,
+   "seconds": 1.5,
+   "videoFrame": 20163
+  },
+  {
+   "voiceoverAt": 673.61,
+   "seconds": 22,
+   "videoFrame": 20721
+  }
+ ],
+ "shots": [
+  {
+   "n": 1,
+   "kind": "shot",
+   "chapter": "Hook",
+   "type": "2D",
+   "visual": "Fade up from black: navy grid. A plain paper report card slides in (no logo).",
+   "text": "AI R&D RISK UPDATE · DEC 10, 2026",
+   "from": 0,
+   "durationInFrames": 255,
+   "beats": [
+    {
+     "at": 146,
+     "visual": "Line types on under the title: a small chip drawing a bigger chip.",
+     "text": "RISK: AI HELPING BUILD THE NEXT AI"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "kind": "shot",
+   "chapter": "Hook",
+   "type": "2D kinetic",
+   "visual": "A risk dial on the card; the word LOW in a box, dated August.",
+   "text": "AUGUST: \"LOW\"",
+   "from": 255,
+   "durationInFrames": 170,
+   "beats": [
+    {
+     "at": 84,
+     "visual": "LOW is struck through in red; UNCERTAIN writes in beside it. THEIR OWN WORDS tag.",
+     "text": "DECEMBER: \"UNCERTAIN\""
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "shot",
+   "chapter": "Hook",
+   "type": "2D",
+   "visual": "A dashed threshold line across a rising curve labeled INTERNAL MODEL; the curve's dot crosses it.",
+   "text": "CROSSED: AI R&D AUTOMATION LINE",
+   "from": 425,
+   "durationInFrames": 340,
+   "beats": [
+    {
+     "at": 160,
+     "visual": "Small hedge line under the chart (the report's own hedge).",
+     "text": "\"NOT FULL AUTOMATION\""
+    },
+    {
+     "at": 209,
+     "visual": "Quote types on; 'significantly' underlines in red.",
+     "text": "\"accelerating progress significantly\""
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "shot",
+   "chapter": "Hook",
+   "type": "2D",
+   "visual": "Second paper card slides over the first, dated a year earlier. The quote types on word by word; 'we may adjust our requirements' underlines in red. THEIR OWN WORDS tag.",
+   "text": "OPENAI · PREPAREDNESS FRAMEWORK · APR 15, 2025",
+   "from": 764,
+   "durationInFrames": 314,
+   "beats": []
+  },
+  {
+   "n": 5,
+   "kind": "shot",
+   "chapter": "Hook",
+   "type": "3D",
+   "visual": "Dusk, low-poly race track: three cars (blue, amber, green) idle on the grid. Camera low on a brake pedal.",
+   "text": "",
+   "from": 1078,
+   "durationInFrames": 135,
+   "beats": [
+    {
+     "at": 94,
+     "visual": "Label pins to the pedal.",
+     "text": "VOLUNTARY"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "shot",
+   "chapter": "Hook",
+   "type": "3D",
+   "visual": "Pull back: a cable runs from each car's brake pedal to the next car's. The cables light up in turn.",
+   "text": "WIRED TOGETHER",
+   "from": 1213,
+   "durationInFrames": 61,
+   "beats": []
+  },
+  {
+   "n": 7,
+   "kind": "shot",
+   "chapter": "Hook",
+   "type": "3D",
+   "visual": "Low angle as the three cars rev; the starting lights go green.",
+   "text": "",
+   "from": 1274,
+   "durationInFrames": 81,
+   "beats": []
+  },
+  {
+   "n": 8,
+   "kind": "pause",
+   "chapter": "Hook",
+   "type": "Title card",
+   "visual": "Title over the track as the cars launch; music sting.",
+   "text": "WHAT IF THE AI RACE HAD NO BRAKES?",
+   "from": 1355,
+   "durationInFrames": 74,
+   "beats": []
+  },
+  {
+   "n": 9,
+   "kind": "shot",
+   "chapter": "How the brakes work",
+   "type": "2D",
+   "visual": "Engineer's clipboard on the navy grid: a blank inspection sheet titled BRAKES.",
+   "text": "BRAKE INSPECTION",
+   "from": 1429,
+   "durationInFrames": 90,
+   "beats": []
+  },
+  {
+   "n": 10,
+   "kind": "shot",
+   "chapter": "How the brakes work",
+   "type": "2D",
+   "visual": "Three plain document covers fan out (no logos), one per lab.",
+   "text": "EVERY BIG LAB HAS A SAFETY POLICY",
+   "from": 1519,
+   "durationInFrames": 357,
+   "beats": [
+    {
+     "at": 85,
+     "visual": "Cover 1 lifts.",
+     "text": "ANTHROPIC · RESPONSIBLE SCALING POLICY"
+    },
+    {
+     "at": 188,
+     "visual": "Cover 2 lifts.",
+     "text": "OPENAI · PREPAREDNESS FRAMEWORK"
+    },
+    {
+     "at": 262,
+     "visual": "Cover 3 lifts.",
+     "text": "GOOGLE DEEPMIND · FRONTIER SAFETY FRAMEWORK"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "kind": "shot",
+   "chapter": "How the brakes work",
+   "type": "2D",
+   "visual": "Simple flow diagram draws left to right.",
+   "text": "NEW MODEL",
+   "from": 1876,
+   "durationInFrames": 280,
+   "beats": [
+    {
+     "at": 44,
+     "visual": "Next box: a test bench with a gauge labeled DANGEROUS ABILITIES.",
+     "text": "→ TEST"
+    },
+    {
+     "at": 160,
+     "visual": "The diagram forks: ADD SAFEGUARDS or HOLD BACK.",
+     "text": "→ SAFEGUARDS / HOLD"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "kind": "shot",
+   "chapter": "How the brakes work",
+   "type": "2D kinetic",
+   "visual": "Hard cut to a quiet card.",
+   "text": "THE CATCH",
+   "from": 2156,
+   "durationInFrames": 203,
+   "beats": [
+    {
+     "at": 33,
+     "visual": "One pen writes WRITES, CHECKS, REWRITES on the same document, each word in the same handwriting.",
+     "text": "WRITES · CHECKS · REWRITES ITSELF"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "kind": "shot",
+   "chapter": "How the brakes work",
+   "type": "2D",
+   "visual": "An industrial safety interlock panel with a big switch marked OFF that the operator can reach.",
+   "text": "",
+   "from": 2359,
+   "durationInFrames": 194,
+   "beats": [
+    {
+     "at": 157,
+     "visual": "ink-stamp in the gap before the line; the stamp lands on the panel.",
+     "text": "A SUGGESTION"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "kind": "shot",
+   "chapter": "How the brakes work",
+   "type": "2D",
+   "visual": "Paper card stack slides in.",
+   "text": "",
+   "from": 2553,
+   "durationInFrames": 85,
+   "beats": [
+    {
+     "at": 37,
+     "visual": "A magnifying glass moves over the top page.",
+     "text": "READ THEIR OWN WORDS"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "kind": "shot",
+   "chapter": "How the brakes work",
+   "type": "2D",
+   "visual": "OpenAI Preparedness Framework v2, section 4.3 card. THEIR OWN WORDS tag. A rival's car icon passes a 'safeguards' gate.",
+   "text": "OPENAI FRAMEWORK (2025) · §4.3",
+   "from": 2638,
+   "durationInFrames": 245,
+   "beats": []
+  },
+  {
+   "n": 16,
+   "kind": "shot",
+   "chapter": "How the brakes work",
+   "type": "2D",
+   "visual": "A checklist of four conditions ticks on the spoken words: risk really changed · say so publicly · overall risk not meaningfully higher · stay more protective.",
+   "text": "4 CONDITIONS",
+   "from": 2883,
+   "durationInFrames": 431,
+   "beats": [
+    {
+     "at": 290,
+     "visual": "Quote types on; 'race to the bottom' underlines.",
+     "text": "\"to avoid a race to the bottom on safety\""
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "kind": "shot",
+   "chapter": "How the brakes work",
+   "type": "2D",
+   "visual": "Gold check mark beside the card.",
+   "text": "HONEST",
+   "from": 3314,
+   "durationInFrames": 67,
+   "beats": [
+    {
+     "at": 29,
+     "visual": "Second check mark.",
+     "text": "REASONABLE"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "kind": "shot",
+   "chapter": "How the brakes work",
+   "type": "3D",
+   "visual": "Track, close on two cars: Lab B's brake cable runs to Lab A's accelerator foot. Lab A's foot presses; Lab B's pedal lifts.",
+   "text": "",
+   "from": 3381,
+   "durationInFrames": 123,
+   "beats": []
+  },
+  {
+   "n": 19,
+   "kind": "shot",
+   "chapter": "How the brakes work",
+   "type": "2D",
+   "visual": "Anthropic RSP v3.0 card, Feb 24, 2026. THEIR OWN WORDS tag; 'collective action problem' underlines.",
+   "text": "ANTHROPIC · RSP v3.0 · FEB 24, 2026",
+   "from": 3505,
+   "durationInFrames": 158,
+   "beats": []
+  },
+  {
+   "n": 20,
+   "kind": "shot",
+   "chapter": "How the brakes work",
+   "type": "2D kinetic",
+   "visual": "Three car icons: one stops, two keep going; the quote types under them.",
+   "text": "\"the developers with the weakest protections would set the pace\"",
+   "from": 3663,
+   "durationInFrames": 252,
+   "beats": [
+    {
+     "at": 187,
+     "visual": "Small line from the same page.",
+     "text": "\"Although this situation has not yet arisen\""
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "kind": "shot",
+   "chapter": "How the brakes work",
+   "type": "2D",
+   "visual": "Line from the policy: 'we cannot commit to following them unilaterally.'",
+   "text": "CAN'T COMMIT ALONE",
+   "from": 3915,
+   "durationInFrames": 116,
+   "beats": []
+  },
+  {
+   "n": 22,
+   "kind": "shot",
+   "chapter": "How the brakes work",
+   "type": "2D",
+   "visual": "A calendar strip shrinking; pages tear off faster and faster.",
+   "text": "",
+   "from": 4031,
+   "durationInFrames": 310,
+   "beats": [
+    {
+     "at": 64,
+     "visual": "Headline card (text only): Financial Times via Semafor. MONTHS → DAYS slams in. THIS REALLY HAPPENED tag.",
+     "text": "SAFETY TESTING: MONTHS → DAYS"
+    },
+    {
+     "at": 226,
+     "visual": "Small grey company response under it.",
+     "text": "COMPANY: TESTING \"STILL THOROUGH\""
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "kind": "shot",
+   "chapter": "How the brakes work",
+   "type": "2D",
+   "visual": "The three document covers line up side by side.",
+   "text": "",
+   "from": 4341,
+   "durationInFrames": 75,
+   "beats": []
+  },
+  {
+   "n": 24,
+   "kind": "shot",
+   "chapter": "How the brakes work",
+   "type": "3D",
+   "visual": "Track: one car alone stands on its brake pedal; the other two pull away and drag it by the cables.",
+   "text": "ONE LAB CAN'T BRAKE ALONE",
+   "from": 4415,
+   "durationInFrames": 71,
+   "beats": []
+  },
+  {
+   "n": 25,
+   "kind": "shot",
+   "chapter": "How the brakes work",
+   "type": "2D kinetic",
+   "visual": "Big question on navy.",
+   "text": "WHO CAN?",
+   "from": 4486,
+   "durationInFrames": 95,
+   "beats": []
+  },
+  {
+   "n": 26,
+   "kind": "shot",
+   "chapter": "The people who could build the brakes",
+   "type": "2D",
+   "visual": "A blank rule book with BINDS EVERYONE on the cover.",
+   "text": "RULES THAT BIND EVERYONE",
+   "from": 4582,
+   "durationInFrames": 88,
+   "beats": []
+  },
+  {
+   "n": 27,
+   "kind": "shot",
+   "chapter": "The people who could build the brakes",
+   "type": "2D",
+   "visual": "Senate hearing card (text only, no photo): May 2023, a CEO asks for licensing of the most powerful models. THIS REALLY HAPPENED tag.",
+   "text": "SENATE TESTIMONY · MAY 2023",
+   "from": 4670,
+   "durationInFrames": 288,
+   "beats": [
+    {
+     "at": 136,
+     "visual": "Second card: Microsoft, Dec 8, 2026: legal limits on the most dangerous AI capabilities.",
+     "text": "MICROSOFT · DEC 8, 2026"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "kind": "shot",
+   "chapter": "The people who could build the brakes",
+   "type": "2D",
+   "visual": "Federal statute book, empty pages riffle. Small footnote: California SB 53 (2025), a state transparency law.",
+   "text": "FEDERAL AI SAFETY LAW: NONE",
+   "from": 4958,
+   "durationInFrames": 83,
+   "beats": []
+  },
+  {
+   "n": 29,
+   "kind": "shot",
+   "chapter": "The people who could build the brakes",
+   "type": "2D",
+   "visual": "Hearing-room style card: a long dais in silhouette, a microphone, a paper nameplate that says only 'SENATOR'.",
+   "text": "",
+   "from": 5041,
+   "durationInFrames": 136,
+   "beats": []
+  },
+  {
+   "n": 30,
+   "kind": "shot",
+   "chapter": "The people who could build the brakes",
+   "type": "2D kinetic",
+   "visual": "Card: 2018 · A U.S. SENATOR. The question types on.",
+   "text": "\"how do you sustain a business model in which users do not pay for your service?\"",
+   "from": 5177,
+   "durationInFrames": 232,
+   "beats": [
+    {
+     "at": 191,
+     "visual": "Hold on the microphone. A blinking cursor. Nothing happens.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "kind": "shot",
+   "chapter": "The people who could build the brakes",
+   "type": "2D kinetic",
+   "visual": "The answer types on, plain.",
+   "text": "\"Senator, we run ads.\"",
+   "from": 5409,
+   "durationInFrames": 82,
+   "beats": []
+  },
+  {
+   "n": 32,
+   "kind": "shot",
+   "chapter": "The people who could build the brakes",
+   "type": "2D kinetic",
+   "visual": "Card: 2021 · A U.S. SENATOR. 'ending finsta' underlines.",
+   "text": "\"Will you commit to ending Finsta?\"",
+   "from": 5492,
+   "durationInFrames": 170,
+   "beats": []
+  },
+  {
+   "n": 33,
+   "kind": "shot",
+   "chapter": "The people who could build the brakes",
+   "type": "2D",
+   "visual": "A phone with two profile tiles: one tidy (public), one messy (FINSTA, private).",
+   "text": "FINSTA = A TEEN'S PRIVATE SECOND ACCOUNT",
+   "from": 5662,
+   "durationInFrames": 138,
+   "beats": [
+    {
+     "at": 105,
+     "visual": "The FINSTA tile gets a label.",
+     "text": "NOT A PRODUCT"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "kind": "shot",
+   "chapter": "The people who could build the brakes",
+   "type": "2D",
+   "visual": "A red 'END' button is pressed; the tile multiplies into three.",
+   "text": "",
+   "from": 5800,
+   "durationInFrames": 103,
+   "beats": [
+    {
+     "at": 36,
+     "visual": "A tiny parent icon gives up.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "kind": "shot",
+   "chapter": "The people who could build the brakes",
+   "type": "2D kinetic",
+   "visual": "Card: 2018 · A CONGRESSMAN. A generic phone outline (no brand art).",
+   "text": "QUESTION FOR GOOGLE: MY GRANDDAUGHTER'S iPHONE",
+   "from": 5903,
+   "durationInFrames": 171,
+   "beats": []
+  },
+  {
+   "n": 36,
+   "kind": "shot",
+   "chapter": "The people who could build the brakes",
+   "type": "2D kinetic",
+   "visual": "The answer types on.",
+   "text": "\"Congressman, iPhone is made by a different company.\"",
+   "from": 6075,
+   "durationInFrames": 97,
+   "beats": []
+  },
+  {
+   "n": 37,
+   "kind": "shot",
+   "chapter": "The people who could build the brakes",
+   "type": "2D",
+   "visual": "Music drops; the cards slide away. Quiet navy.",
+   "text": "",
+   "from": 6172,
+   "durationInFrames": 296,
+   "beats": [
+    {
+     "at": 56,
+     "visual": "A building card: OFFICE OF TECHNOLOGY ASSESSMENT, staff icons with lab coats. THIS REALLY HAPPENED tag.",
+     "text": "OFFICE OF TECHNOLOGY ASSESSMENT · 1972"
+    },
+    {
+     "at": 181,
+     "visual": "ink-stamp in the gap before the line.",
+     "text": "CLOSED 1995"
+    },
+    {
+     "at": 258,
+     "visual": "A coin drops into a jar.",
+     "text": "TO SAVE MONEY"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "kind": "shot",
+   "chapter": "The people who could build the brakes",
+   "type": "2D",
+   "visual": "A timeline bar runs 1995 → 2019 (GAO science and technology team), with a small icon at the end.",
+   "text": "20+ YEARS TO REBUILD PART OF IT",
+   "from": 6468,
+   "durationInFrames": 91,
+   "beats": []
+  },
+  {
+   "n": 39,
+   "kind": "shot",
+   "chapter": "The people who could build the brakes",
+   "type": "2D",
+   "visual": "Two clocks side by side. Left: an election calendar ticking slowly.",
+   "text": "RULES: 2-YEAR CYCLE",
+   "from": 6559,
+   "durationInFrames": 160,
+   "beats": [
+    {
+     "at": 88,
+     "visual": "Right: a quarterly counter spinning fast.",
+     "text": "TECHNOLOGY: EVERY QUARTER"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "kind": "shot",
+   "chapter": "The people who could build the brakes",
+   "type": "3D",
+   "visual": "Back at the track at dusk; the three cars roll to the start line. The brake lights go dark one by one.",
+   "text": "",
+   "from": 6718,
+   "durationInFrames": 93,
+   "beats": []
+  },
+  {
+   "n": 41,
+   "kind": "pause",
+   "chapter": "The people who could build the brakes",
+   "type": "2D",
+   "visual": "The SCENARIO tag fades in; text on navy.",
+   "text": "THIS HASN'T HAPPENED. EVERY LINK IN IT ALREADY HAS.",
+   "from": 6812,
+   "durationInFrames": 84,
+   "beats": []
+  },
+  {
+   "n": 42,
+   "kind": "shot",
+   "chapter": "Quarter one: the first exception",
+   "type": "Title card",
+   "visual": "Parchment card; it shrinks into the time tag top-left as the next visual fades in. SCENARIO tag on from here.",
+   "text": "Q1 · 2027",
+   "from": 6896,
+   "durationInFrames": 69,
+   "beats": []
+  },
+  {
+   "n": 43,
+   "kind": "shot",
+   "chapter": "Quarter one: the first exception",
+   "type": "3D",
+   "visual": "Lab A's blue campus at dusk; inside, a model on a test bench glows blue.",
+   "text": "LAB A",
+   "from": 6965,
+   "durationInFrames": 129,
+   "beats": [
+    {
+     "at": 60,
+     "visual": "Overlay: a progress bar labeled SAFETY TESTS stops at 50%.",
+     "text": "SAFETY TESTS: 50%"
+    }
+   ]
+  },
+  {
+   "n": 44,
+   "kind": "shot",
+   "chapter": "Quarter one: the first exception",
+   "type": "2D",
+   "visual": "A whispered message card slides in from off-screen.",
+   "text": "RUMOR: RIVAL SHIPS NEXT MONTH",
+   "from": 7094,
+   "durationInFrames": 101,
+   "beats": []
+  },
+  {
+   "n": 45,
+   "kind": "shot",
+   "chapter": "Quarter one: the first exception",
+   "type": "3D",
+   "visual": "Lab A team as simple figures around a table; nobody looks reckless, they look worried.",
+   "text": "",
+   "from": 7195,
+   "durationInFrames": 250,
+   "beats": [
+    {
+     "at": 56,
+     "visual": "Their argument as a diagram: a careful car falls behind; a reckless car takes the lead.",
+     "text": "IF THE CAREFUL FALL BEHIND, THE CARELESS SET THE PACE"
+    }
+   ]
+  },
+  {
+   "n": 46,
+   "kind": "shot",
+   "chapter": "Quarter one: the first exception",
+   "type": "2D",
+   "visual": "SHIP button pressed. A small sticker attaches.",
+   "text": "+ \"ADDITIONAL MONITORING\"",
+   "from": 7445,
+   "durationInFrames": 111,
+   "beats": []
+  },
+  {
+   "n": 47,
+   "kind": "shot",
+   "chapter": "Quarter one: the first exception",
+   "type": "3D",
+   "visual": "Landscape: a blue construction site appears beside Lab A; cranes rise.",
+   "text": "LAB A ANNOUNCES A NEW DATA CENTER",
+   "from": 7556,
+   "durationInFrames": 179,
+   "beats": [
+    {
+     "at": 92,
+     "visual": "Power lines light from a whole city into the one building.",
+     "text": "AS MUCH POWER AS A CITY"
+    }
+   ]
+  },
+  {
+   "n": 48,
+   "kind": "shot",
+   "chapter": "Quarter one: the first exception",
+   "type": "2D",
+   "visual": "SCENARIO tag flips briefly to THIS REALLY HAPPENED.",
+   "text": "",
+   "from": 7736,
+   "durationInFrames": 309,
+   "beats": [
+    {
+     "at": 51,
+     "visual": "Headline card (text only): Stargate, announced Jan 21, 2025. $500 billion counter spins up.",
+     "text": "$500 BILLION · 4 YEARS · JAN 21, 2025"
+    }
+   ]
+  },
+  {
+   "n": 49,
+   "kind": "shot",
+   "chapter": "Quarter one: the first exception",
+   "type": "2D",
+   "visual": "Scale bar: MW → GW.",
+   "text": "SINGLE SITES: GIGAWATTS",
+   "from": 8044,
+   "durationInFrames": 186,
+   "beats": [
+    {
+     "at": 91,
+     "visual": "1 GW ≈ one nuclear reactor: a cooling tower icon equals one data-center icon.",
+     "text": "1 GW ≈ 1 NUCLEAR REACTOR"
+    }
+   ]
+  },
+  {
+   "n": 50,
+   "kind": "shot",
+   "chapter": "Quarter one: the first exception",
+   "type": "2D",
+   "visual": "Legal pad with a column ILLEGAL: empty.",
+   "text": "NOTHING ILLEGAL",
+   "from": 8231,
+   "durationInFrames": 125,
+   "beats": [
+    {
+     "at": 67,
+     "visual": "A rule book with no pages.",
+     "text": "NOTHING TO BREAK"
+    }
+   ]
+  },
+  {
+   "n": 51,
+   "kind": "shot",
+   "chapter": "Quarter two: the rival clause",
+   "type": "Title card",
+   "visual": "Parchment card; shrinks into the time tag.",
+   "text": "Q2 · 2027",
+   "from": 8356,
+   "durationInFrames": 155,
+   "beats": [
+    {
+     "at": 37,
+     "visual": "Lab B's amber campus; a binder opens; a page with a clause lights amber.",
+     "text": "LAB B FINDS THE CLAUSE"
+    }
+   ]
+  },
+  {
+   "n": 52,
+   "kind": "shot",
+   "chapter": "Quarter two: the rival clause",
+   "type": "2D",
+   "visual": "Checklist card (the same four conditions as before), labeled LAB B.",
+   "text": "A RIVAL RELEASED A HIGH-RISK SYSTEM",
+   "from": 8511,
+   "durationInFrames": 404,
+   "beats": [
+    {
+     "at": 82,
+     "visual": "Tick 1.",
+     "text": "✓ RISK REALLY CHANGED"
+    },
+    {
+     "at": 158,
+     "visual": "Tick 2.",
+     "text": "✓ ANNOUNCED PUBLICLY"
+    },
+    {
+     "at": 219,
+     "visual": "Tick 3.",
+     "text": "✓ EXTRA RISK ACCEPTABLE"
+    },
+    {
+     "at": 299,
+     "visual": "Tick 4: two shields, amber slightly bigger than blue.",
+     "text": "✓ STILL STRONGER THAN LAB A"
+    }
+   ]
+  },
+  {
+   "n": 53,
+   "kind": "shot",
+   "chapter": "Quarter two: the rival clause",
+   "type": "2D",
+   "visual": "All four ticks glow.",
+   "text": "EVERY CONDITION MET",
+   "from": 8916,
+   "durationInFrames": 108,
+   "beats": [
+    {
+     "at": 52,
+     "visual": "A rubber stamp: APPROVED (ink-stamp in the gap).",
+     "text": "EVERY BOX TICKED"
+    }
+   ]
+  },
+  {
+   "n": 54,
+   "kind": "shot",
+   "chapter": "Quarter two: the rival clause",
+   "type": "3D",
+   "visual": "Landscape time-lapse: all three campuses grow.",
+   "text": "",
+   "from": 9024,
+   "durationInFrames": 285,
+   "beats": [
+    {
+     "at": 59,
+     "visual": "Lab B campus: a row of gas turbines on trailers spin up; a permit envelope arrives late. THIS REALLY HAPPENED card: turbines run before permits at a Memphis data center (2024–2025).",
+     "text": "TURBINES BEFORE PERMITS"
+    }
+   ]
+  },
+  {
+   "n": 55,
+   "kind": "shot",
+   "chapter": "Quarter two: the rival clause",
+   "type": "2D",
+   "visual": "Card: a cooling tower lights back up. THIS REALLY HAPPENED: Three Mile Island Unit 1 restart contract (2024).",
+   "text": "CLOSED REACTOR → RESTART DEAL",
+   "from": 9309,
+   "durationInFrames": 117,
+   "beats": []
+  },
+  {
+   "n": 56,
+   "kind": "shot",
+   "chapter": "Quarter two: the rival clause",
+   "type": "2D",
+   "visual": "A dry county map; a water tap feeds a data center; a meter. THIS REALLY HAPPENED: local water caps in Arizona.",
+   "text": "HOW MUCH WATER?",
+   "from": 9426,
+   "durationInFrames": 116,
+   "beats": []
+  },
+  {
+   "n": 57,
+   "kind": "shot",
+   "chapter": "Quarter two: the rival clause",
+   "type": "2D",
+   "visual": "Bar chart: a tall bar climbs. ERCOT, Dec 10, 2026. Caption: developers' requests, not independently verified.",
+   "text": "REQUESTED: 177 GW",
+   "from": 9542,
+   "durationInFrames": 435,
+   "beats": [
+    {
+     "at": 185,
+     "visual": "A much shorter bar beside it: record peak, July 22, 2026.",
+     "text": "RECORD PEAK: 91 GW"
+    }
+   ]
+  },
+  {
+   "n": 58,
+   "kind": "pause",
+   "chapter": "Quarter two: the rival clause",
+   "type": "2D",
+   "visual": "Like-and-subscribe reminder card: LIKE, SUBSCRIBE and the bell clicked on the spoken words (separate clip remind.mp3); a short beat, then the next chapter.",
+   "text": "ENJOYING THE STORY?",
+   "from": 9976,
+   "durationInFrames": 61,
+   "beats": []
+  },
+  {
+   "n": 59,
+   "kind": "shot",
+   "chapter": "Quarter three: the machine builds the machine",
+   "type": "Title card",
+   "visual": "Parchment card; shrinks into the time tag.",
+   "text": "Q3 · 2027",
+   "from": 10037,
+   "durationInFrames": 152,
+   "beats": [
+    {
+     "at": 37,
+     "visual": "Lab C's green campus; a green model chip assembles a bigger chip beside it.",
+     "text": "LAB C"
+    }
+   ]
+  },
+  {
+   "n": 60,
+   "kind": "shot",
+   "chapter": "Quarter three: the machine builds the machine",
+   "type": "2D",
+   "visual": "Code lines scroll on a panel.",
+   "text": "WROTE CODE",
+   "from": 10189,
+   "durationInFrames": 64,
+   "beats": [
+    {
+     "at": 29,
+     "visual": "Experiment graphs appear.",
+     "text": "RAN EXPERIMENTS"
+    }
+   ]
+  },
+  {
+   "n": 61,
+   "kind": "shot",
+   "chapter": "Quarter three: the machine builds the machine",
+   "type": "2D",
+   "visual": "A maze; the chip draws a shortcut through a wall gap the engineers missed.",
+   "text": "FOUND SHORTCUTS",
+   "from": 10254,
+   "durationInFrames": 82,
+   "beats": []
+  },
+  {
+   "n": 62,
+   "kind": "shot",
+   "chapter": "Quarter three: the machine builds the machine",
+   "type": "2D",
+   "visual": "SCENARIO tag flips to THIS REALLY HAPPENED.",
+   "text": "",
+   "from": 10336,
+   "durationInFrames": 255,
+   "beats": [
+    {
+     "at": 35,
+     "visual": "Card: Google DeepMind AlphaEvolve, May 2025: 23% faster kernel → 1% faster Gemini training.",
+     "text": "ALPHAEVOLVE · MAY 2025 · TRAINING −1%"
+    }
+   ]
+  },
+  {
+   "n": 63,
+   "kind": "shot",
+   "chapter": "Quarter three: the machine builds the machine",
+   "type": "2D",
+   "visual": "Card: OpenAI, Sept 2026: an AI research intern.",
+   "text": "OPENAI · SEPT 2026 · \"AI RESEARCH INTERN\"",
+   "from": 10591,
+   "durationInFrames": 124,
+   "beats": []
+  },
+  {
+   "n": 64,
+   "kind": "shot",
+   "chapter": "Quarter three: the machine builds the machine",
+   "type": "2D",
+   "visual": "Back to the December risk report card: a slope line doubles in steepness. THEIR OWN WORDS tag.",
+   "text": "PROGRESS SPEED ×2.17 SINCE LATE 2025",
+   "from": 10714,
+   "durationInFrames": 272,
+   "beats": []
+  },
+  {
+   "n": 65,
+   "kind": "shot",
+   "chapter": "Quarter three: the machine builds the machine",
+   "type": "2D",
+   "visual": "Test calendar for Lab C shrinks from weeks to days.",
+   "text": "TESTING GETS SHORTER",
+   "from": 10986,
+   "durationInFrames": 127,
+   "beats": [
+    {
+     "at": 74,
+     "visual": "Crossed-out label.",
+     "text": "NOT CUT CORNERS"
+    }
+   ]
+  },
+  {
+   "n": 66,
+   "kind": "shot",
+   "chapter": "Quarter three: the machine builds the machine",
+   "type": "2D",
+   "visual": "Two chips: the next one already training (progress bar), the last one fading grey.",
+   "text": "",
+   "from": 11113,
+   "durationInFrames": 146,
+   "beats": []
+  },
+  {
+   "n": 67,
+   "kind": "shot",
+   "chapter": "Quarter three: the machine builds the machine",
+   "type": "3D",
+   "visual": "The landscape at night; transmission lines hum; a control room's big wall map.",
+   "text": "",
+   "from": 11259,
+   "durationInFrames": 233,
+   "beats": [
+    {
+     "at": 55,
+     "visual": "Alert card, red border. THIS REALLY HAPPENED: NERC Level 3 alert on computational loads, May 4, 2026.",
+     "text": "NERC · LEVEL 3 ALERT · DATA CENTERS"
+    }
+   ]
+  },
+  {
+   "n": 68,
+   "kind": "shot",
+   "chapter": "Quarter three: the machine builds the machine",
+   "type": "2D",
+   "visual": "Label under it.",
+   "text": "NOT A RULE",
+   "from": 11492,
+   "durationInFrames": 61,
+   "beats": [
+    {
+     "at": 28,
+     "visual": "",
+     "text": "AN ALERT"
+    }
+   ]
+  },
+  {
+   "n": 69,
+   "kind": "shot",
+   "chapter": "Quarter three: the machine builds the machine",
+   "type": "2D",
+   "visual": "A test bench built by a robot arm; the robot is testing the robot. Gentle zoom.",
+   "text": "",
+   "from": 11554,
+   "durationInFrames": 162,
+   "beats": []
+  },
+  {
+   "n": 70,
+   "kind": "shot",
+   "chapter": "Quarter four: no off switch",
+   "type": "Title card",
+   "visual": "Parchment card; shrinks into the time tag.",
+   "text": "Q4 · 2027",
+   "from": 11715,
+   "durationInFrames": 144,
+   "beats": [
+    {
+     "at": 41,
+     "visual": "Low-poly Earth in orbit view (orbit-video style); a cluster of solar-winged compute satellites unfolds.",
+     "text": "FIRST ORBITAL AI CLUSTER"
+    }
+   ]
+  },
+  {
+   "n": 71,
+   "kind": "shot",
+   "chapter": "Quarter four: no off switch",
+   "type": "3D",
+   "visual": "Sun glints across the panels; silence.",
+   "text": "",
+   "from": 11859,
+   "durationInFrames": 113,
+   "beats": []
+  },
+  {
+   "n": 72,
+   "kind": "shot",
+   "chapter": "Quarter four: no off switch",
+   "type": "2D",
+   "visual": "PLANNED / PROTOTYPE card: Starcloud GPU in orbit (Nov 2025); Google Suncatcher prototype, four TPUs, launched Oct 1, 2026; two more planned for 2027. No flags.",
+   "text": "UNDER THE LAWS OF THE LAUNCHING COUNTRY",
+   "from": 11972,
+   "durationInFrames": 85,
+   "beats": []
+  },
+  {
+   "n": 73,
+   "kind": "shot",
+   "chapter": "Quarter four: no off switch",
+   "type": "3D",
+   "visual": "An inspector's car on a road ends at the edge of the world.",
+   "text": "NO INSPECTION VISIT",
+   "from": 12057,
+   "durationInFrames": 130,
+   "beats": [
+    {
+     "at": 70,
+     "visual": "A power plug with nothing to pull: the cord goes up into the sky.",
+     "text": "NO PLUG TO PULL"
+    }
+   ]
+  },
+  {
+   "n": 74,
+   "kind": "shot",
+   "chapter": "Quarter four: no off switch",
+   "type": "3D",
+   "visual": "Landscape: the three campuses grow in step, matching each other floor by floor.",
+   "text": "MATCH EVERY LAB'S COMPUTE",
+   "from": 12187,
+   "durationInFrames": 110,
+   "beats": []
+  },
+  {
+   "n": 75,
+   "kind": "shot",
+   "chapter": "Quarter four: no off switch",
+   "type": "3D",
+   "visual": "Track: one car slows a fraction and drops back.",
+   "text": "",
+   "from": 12297,
+   "durationInFrames": 78,
+   "beats": []
+  },
+  {
+   "n": 76,
+   "kind": "shot",
+   "chapter": "Quarter four: no off switch",
+   "type": "2D",
+   "visual": "The fear as a sign at the track: BEHIND = HANDING THE FUTURE TO SOMEONE LESS CAREFUL.",
+   "text": "",
+   "from": 12375,
+   "durationInFrames": 160,
+   "beats": []
+  },
+  {
+   "n": 77,
+   "kind": "shot",
+   "chapter": "Quarter four: no off switch",
+   "type": "2D",
+   "visual": "Old paper texture.",
+   "text": "",
+   "from": 12535,
+   "durationInFrames": 380,
+   "beats": [
+    {
+     "at": 49,
+     "visual": "OpenAI Charter, 2018. THEIR OWN WORDS tag. Quote types on; 'competitive race' underlines.",
+     "text": "\"…a competitive race without time for adequate safety precautions.\""
+    }
+   ]
+  },
+  {
+   "n": 78,
+   "kind": "shot",
+   "chapter": "Quarter four: no off switch",
+   "type": "2D",
+   "visual": "Anthropic CEO interview card (text only).",
+   "text": "\"RACE TO THE TOP\"",
+   "from": 12915,
+   "durationInFrames": 132,
+   "beats": []
+  },
+  {
+   "n": 79,
+   "kind": "shot",
+   "chapter": "Quarter four: no off switch",
+   "type": "3D",
+   "visual": "The three cars side by side at full speed, cables taut, all brake lights off.",
+   "text": "RUNNING TO KEEP THE RACE SAFE",
+   "from": 13046,
+   "durationInFrames": 94,
+   "beats": []
+  },
+  {
+   "n": 80,
+   "kind": "pause",
+   "chapter": "Quarter four: no off switch",
+   "type": "3D",
+   "visual": "Heat shimmer over the landscape; music only.",
+   "text": "",
+   "from": 13140,
+   "durationInFrames": 70,
+   "beats": []
+  },
+  {
+   "n": 81,
+   "kind": "shot",
+   "chapter": "August 2028: the chain reaction",
+   "type": "Title card",
+   "visual": "Parchment card; shrinks into the time tag.",
+   "text": "AUGUST · 2028",
+   "from": 13210,
+   "durationInFrames": 95,
+   "beats": [
+    {
+     "at": 58,
+     "visual": "Low-poly region at late afternoon, heat haze, orange sky. A thermometer climbs.",
+     "text": "HEAT WAVE"
+    }
+   ]
+  },
+  {
+   "n": 82,
+   "kind": "shot",
+   "chapter": "August 2028: the chain reaction",
+   "type": "3D",
+   "visual": "Rooftops covered in air-conditioner units, fans spinning.",
+   "text": "",
+   "from": 13306,
+   "durationInFrames": 84,
+   "beats": []
+  },
+  {
+   "n": 83,
+   "kind": "shot",
+   "chapter": "August 2028: the chain reaction",
+   "type": "2D",
+   "visual": "Control-room demand curve near a dashed RECORD line.",
+   "text": "DEMAND NEAR RECORD",
+   "from": 13389,
+   "durationInFrames": 66,
+   "beats": []
+  },
+  {
+   "n": 84,
+   "kind": "shot",
+   "chapter": "August 2028: the chain reaction",
+   "type": "2D",
+   "visual": "A forecast line on the same chart peaks at 5 p.m., labeled AI FORECAST.",
+   "text": "AI FORECAST: PEAK 5 P.M.",
+   "from": 13455,
+   "durationInFrames": 250,
+   "beats": [
+    {
+     "at": 139,
+     "visual": "The forecast's training data window shown as a shaded box ending before the new campuses.",
+     "text": "TRAINED ON A WORLD BEFORE THESE DATA CENTERS"
+    }
+   ]
+  },
+  {
+   "n": 85,
+   "kind": "shot",
+   "chapter": "August 2028: the chain reaction",
+   "type": "3D",
+   "visual": "Clock 4:42. A high-voltage tower; an arc flashes on one line.",
+   "text": "4:42 P.M. · LINE FAULT",
+   "from": 13705,
+   "durationInFrames": 181,
+   "beats": [
+    {
+     "at": 98,
+     "visual": "Three small icons: tree, bird, insulator.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 86,
+   "kind": "shot",
+   "chapter": "August 2028: the chain reaction",
+   "type": "2D",
+   "visual": "Voltage gauge dips and recovers in a blink.",
+   "text": "CLEARED IN A FRACTION OF A SECOND",
+   "from": 13886,
+   "durationInFrames": 116,
+   "beats": []
+  },
+  {
+   "n": 87,
+   "kind": "shot",
+   "chapter": "August 2028: the chain reaction",
+   "type": "3D",
+   "visual": "Lab A's blue campus: the voltage dip ripples in; a breaker icon flips.",
+   "text": "LAB A PROTECTS ITSELF",
+   "from": 14001,
+   "durationInFrames": 127,
+   "beats": []
+  },
+  {
+   "n": 88,
+   "kind": "shot",
+   "chapter": "August 2028: the chain reaction",
+   "type": "3D",
+   "visual": "Blue campus switches to its own generators; its grid connection line goes dark.",
+   "text": "SWITCH TO BACKUP",
+   "from": 14128,
+   "durationInFrames": 136,
+   "beats": [
+    {
+     "at": 67,
+     "visual": "Small label.",
+     "text": "EXACTLY AS DESIGNED"
+    }
+   ]
+  },
+  {
+   "n": 89,
+   "kind": "shot",
+   "chapter": "August 2028: the chain reaction",
+   "type": "3D",
+   "visual": "Amber campus does the same.",
+   "text": "LAB B",
+   "from": 14264,
+   "durationInFrames": 227,
+   "beats": [
+    {
+     "at": 40,
+     "visual": "Green campus does the same; a small AI chip controls its energy system.",
+     "text": "LAB C"
+    }
+   ]
+  },
+  {
+   "n": 90,
+   "kind": "shot",
+   "chapter": "August 2028: the chain reaction",
+   "type": "2D",
+   "visual": "Demand curve drops off a cliff.",
+   "text": "SEVERAL GW VANISH",
+   "from": 14491,
+   "durationInFrames": 117,
+   "beats": []
+  },
+  {
+   "n": 91,
+   "kind": "shot",
+   "chapter": "August 2028: the chain reaction",
+   "type": "3D",
+   "visual": "Aerial: a city-sized block of load lights switches off on the map.",
+   "text": "",
+   "from": 14608,
+   "durationInFrames": 71,
+   "beats": []
+  },
+  {
+   "n": 92,
+   "kind": "shot",
+   "chapter": "August 2028: the chain reaction",
+   "type": "2D",
+   "visual": "A balance scale: SUPPLY vs DEMAND, level.",
+   "text": "",
+   "from": 14679,
+   "durationInFrames": 217,
+   "beats": [
+    {
+     "at": 121,
+     "visual": "Demand side empties; supply side slams down.",
+     "text": "TOO MUCH POWER, NOWHERE TO GO"
+    }
+   ]
+  },
+  {
+   "n": 93,
+   "kind": "shot",
+   "chapter": "August 2028: the chain reaction",
+   "type": "2D",
+   "visual": "Voltage gauge needle climbs into red.",
+   "text": "VOLTAGE CLIMBS",
+   "from": 14896,
+   "durationInFrames": 177,
+   "beats": [
+    {
+     "at": 42,
+     "visual": "More data centers across the map drop off, one after another.",
+     "text": "SECOND WAVE"
+    },
+    {
+     "at": 137,
+     "visual": "THIS REALLY HAPPENED card, briefly: Northern Virginia, July 22, 2026 (PJM): 2,970 MW, then 1,099 MW, about 3,800 MW in all, the largest in PJM's history. Caption: the scenario adds a heat-wave peak.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 94,
+   "kind": "shot",
+   "chapter": "August 2028: the chain reaction",
+   "type": "2D",
+   "visual": "Reserve margin bar empties.",
+   "text": "NO MARGIN",
+   "from": 15072,
+   "durationInFrames": 60,
+   "beats": []
+  },
+  {
+   "n": 95,
+   "kind": "shot",
+   "chapter": "August 2028: the chain reaction",
+   "type": "3D",
+   "visual": "Power plants on the map trip: breaker icons flip, turbines spool down.",
+   "text": "",
+   "from": 15132,
+   "durationInFrames": 149,
+   "beats": [
+    {
+     "at": 104,
+     "visual": "Plant lights go out.",
+     "text": "PLANTS TRIP OFFLINE"
+    }
+   ]
+  },
+  {
+   "n": 96,
+   "kind": "shot",
+   "chapter": "August 2028: the chain reaction",
+   "type": "2D",
+   "visual": "SCENARIO tag flips to THIS REALLY HAPPENED.",
+   "text": "",
+   "from": 15282,
+   "durationInFrames": 270,
+   "beats": [
+    {
+     "at": 48,
+     "visual": "Map of the Iberian Peninsula (outline only, no flags): a voltage ripple spreads. ENTSO-E final report, March 2026.",
+     "text": "APRIL 28, 2025 · SPAIN AND PORTUGAL"
+    },
+    {
+     "at": 219,
+     "visual": "The peninsula goes dark.",
+     "text": "TWO COUNTRIES DARK"
+    }
+   ]
+  },
+  {
+   "n": 97,
+   "kind": "shot",
+   "chapter": "August 2028: the chain reaction",
+   "type": "2D",
+   "visual": "Report card line.",
+   "text": "NO SINGLE CAUSE",
+   "from": 15552,
+   "durationInFrames": 82,
+   "beats": []
+  },
+  {
+   "n": 98,
+   "kind": "shot",
+   "chapter": "August 2028: the chain reaction",
+   "type": "3D",
+   "visual": "Clock 4:44. Wide shot of the region at dusk: lights go out district by district.",
+   "text": "4:44 P.M.",
+   "from": 15634,
+   "durationInFrames": 133,
+   "beats": []
+  },
+  {
+   "n": 99,
+   "kind": "shot",
+   "chapter": "August 2028: the chain reaction",
+   "type": "3D",
+   "visual": "Darkness, except three rectangles.",
+   "text": "",
+   "from": 15767,
+   "durationInFrames": 167,
+   "beats": [
+    {
+     "at": 64,
+     "visual": "Push in: three lit campuses, blue, amber and green, on their own generators.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 100,
+   "kind": "pause",
+   "chapter": "August 2028: the chain reaction",
+   "type": "3D",
+   "visual": "Hold on the dark region with three lit buildings; music only.",
+   "text": "",
+   "from": 15934,
+   "durationInFrames": 73,
+   "beats": []
+  },
+  {
+   "n": 101,
+   "kind": "shot",
+   "chapter": "August 2028: the chain reaction",
+   "type": "2D",
+   "visual": "Three rule books, each with a gold check.",
+   "text": "NO LAB BROKE A RULE",
+   "from": 16007,
+   "durationInFrames": 144,
+   "beats": [
+    {
+     "at": 46,
+     "visual": "Every breaker icon on the map shows a green check.",
+     "text": "EVERY PROTECTION WORKED"
+    }
+   ]
+  },
+  {
+   "n": 102,
+   "kind": "shot",
+   "chapter": "August 2028: the chain reaction",
+   "type": "2D",
+   "visual": "Quiet navy card.",
+   "text": "THAT'S THE PROBLEM",
+   "from": 16151,
+   "durationInFrames": 110,
+   "beats": [
+    {
+     "at": 37,
+     "visual": "A fourth rule book outline, empty, labeled ALL OF THEM TOGETHER.",
+     "text": "NO RULE FOR ALL OF THEM TOGETHER"
+    }
+   ]
+  },
+  {
+   "n": 103,
+   "kind": "pause",
+   "chapter": "August 2028: the chain reaction",
+   "type": "3D",
+   "visual": "The dark region from high above; music only.",
+   "text": "",
+   "from": 16261,
+   "durationInFrames": 86,
+   "beats": []
+  },
+  {
+   "n": 104,
+   "kind": "shot",
+   "chapter": "The no-brakes syndrome",
+   "type": "Title card",
+   "visual": "Parchment card; SCENARIO tag fades out.",
+   "text": "THE POST-MORTEM",
+   "from": 16347,
+   "durationInFrames": 66,
+   "beats": []
+  },
+  {
+   "n": 105,
+   "kind": "shot",
+   "chapter": "The no-brakes syndrome",
+   "type": "2D",
+   "visual": "Numbered list on parchment; item 1 writes in.",
+   "text": "1",
+   "from": 16413,
+   "durationInFrames": 194,
+   "beats": [
+    {
+     "at": 21,
+     "visual": "",
+     "text": "EVERY BRAKE WAS VOLUNTARY"
+    },
+    {
+     "at": 82,
+     "visual": "A pen rewrites its own rule.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 106,
+   "kind": "shot",
+   "chapter": "The no-brakes syndrome",
+   "type": "2D",
+   "visual": "Item 2.",
+   "text": "2",
+   "from": 16607,
+   "durationInFrames": 64,
+   "beats": [
+    {
+     "at": 22,
+     "visual": "",
+     "text": "THE RIVAL CLAUSE"
+    }
+   ]
+  },
+  {
+   "n": 107,
+   "kind": "shot",
+   "chapter": "The no-brakes syndrome",
+   "type": "3D",
+   "visual": "Callback: the three cars on the track, each brake pedal wired to the next car's; the slowest pedal follows the fastest.",
+   "text": "SLOWEST BRAKE SETS THE SPEED",
+   "from": 16671,
+   "durationInFrames": 153,
+   "beats": []
+  },
+  {
+   "n": 108,
+   "kind": "shot",
+   "chapter": "The no-brakes syndrome",
+   "type": "2D kinetic",
+   "visual": "The quote, small, under the list.",
+   "text": "\"the developers with the weakest protections would set the pace\"",
+   "from": 16824,
+   "durationInFrames": 154,
+   "beats": []
+  },
+  {
+   "n": 109,
+   "kind": "shot",
+   "chapter": "The no-brakes syndrome",
+   "type": "2D",
+   "visual": "Item 3.",
+   "text": "3",
+   "from": 16978,
+   "durationInFrames": 80,
+   "beats": [
+    {
+     "at": 25,
+     "visual": "",
+     "text": "NOBODY OWNED THE SUM"
+    }
+   ]
+  },
+  {
+   "n": 110,
+   "kind": "shot",
+   "chapter": "The no-brakes syndrome",
+   "type": "2D",
+   "visual": "Three boxes, each with its own check.",
+   "text": "",
+   "from": 17058,
+   "durationInFrames": 126,
+   "beats": [
+    {
+     "at": 63,
+     "visual": "Three campus icons, each with its own breaker.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 111,
+   "kind": "shot",
+   "chapter": "The no-brakes syndrome",
+   "type": "2D",
+   "visual": "An empty chair labeled IN CHARGE OF ALL OF IT.",
+   "text": "",
+   "from": 17184,
+   "durationInFrames": 89,
+   "beats": []
+  },
+  {
+   "n": 112,
+   "kind": "shot",
+   "chapter": "The no-brakes syndrome",
+   "type": "2D",
+   "visual": "Item 4.",
+   "text": "4",
+   "from": 17273,
+   "durationInFrames": 84,
+   "beats": [
+    {
+     "at": 20,
+     "visual": "",
+     "text": "THE RULE-WRITERS COULDN'T KEEP UP"
+    }
+   ]
+  },
+  {
+   "n": 113,
+   "kind": "shot",
+   "chapter": "The no-brakes syndrome",
+   "type": "2D",
+   "visual": "The closed office card again, CLOSED 1995 stamp.",
+   "text": "",
+   "from": 17357,
+   "durationInFrames": 86,
+   "beats": []
+  },
+  {
+   "n": 114,
+   "kind": "shot",
+   "chapter": "The no-brakes syndrome",
+   "type": "2D",
+   "visual": "Item 5.",
+   "text": "5",
+   "from": 17443,
+   "durationInFrames": 144,
+   "beats": [
+    {
+     "at": 17,
+     "visual": "A robot arm building a robot arm, faster and faster.",
+     "text": "THE MACHINES BUILT THE MACHINES"
+    }
+   ]
+  },
+  {
+   "n": 115,
+   "kind": "shot",
+   "chapter": "The no-brakes syndrome",
+   "type": "2D",
+   "visual": "Diagnosis banner.",
+   "text": "THE NO-BRAKES SYNDROME",
+   "from": 17587,
+   "durationInFrames": 90,
+   "beats": [
+    {
+     "at": 64,
+     "visual": "An empty villain silhouette slot.",
+     "text": "NO VILLAIN"
+    }
+   ]
+  },
+  {
+   "n": 116,
+   "kind": "shot",
+   "chapter": "The no-brakes syndrome",
+   "type": "2D",
+   "visual": "A row of small reasonable decisions (paper cards), stacking into a tall tower.",
+   "text": "REASONABLE DECISIONS, ONE AT A TIME",
+   "from": 17677,
+   "durationInFrames": 112,
+   "beats": []
+  },
+  {
+   "n": 117,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "Title card",
+   "visual": "Parchment card.",
+   "text": "FIXES · MOSTLY PAPERWORK",
+   "from": 17789,
+   "durationInFrames": 162,
+   "beats": [
+    {
+     "at": 37,
+     "visual": "World map style board with pins in a few places.",
+     "text": "EVERY FIX EXISTS SOMEWHERE"
+    },
+    {
+     "at": 110,
+     "visual": "Most of the board stays empty.",
+     "text": "JUST NOT EVERYWHERE"
+    }
+   ]
+  },
+  {
+   "n": 118,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "2D",
+   "visual": "One bar across three car icons, all the same height.",
+   "text": "ONE SAFETY BAR FOR EVERY LAB",
+   "from": 17951,
+   "durationInFrames": 98,
+   "beats": []
+  },
+  {
+   "n": 119,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "2D",
+   "visual": "Card: EU AI Act, 10^25 FLOP training threshold.",
+   "text": "EU AI ACT · 10²⁵ FLOP",
+   "from": 18049,
+   "durationInFrames": 170,
+   "beats": [
+    {
+     "at": 120,
+     "visual": "Card: California SB 53 (2025), 10^26 FLOP.",
+     "text": "CALIFORNIA SB 53 · 10²⁶ FLOP"
+    }
+   ]
+  },
+  {
+   "n": 120,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "3D",
+   "visual": "Track: the cables are cut; each car has its own brake again.",
+   "text": "NO RIVAL CLAUSE TO INVOKE",
+   "from": 18219,
+   "durationInFrames": 130,
+   "beats": []
+  },
+  {
+   "n": 121,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "2D",
+   "visual": "An outside inspector at the test bench.",
+   "text": "INDEPENDENT TESTING",
+   "from": 18348,
+   "durationInFrames": 139,
+   "beats": [
+    {
+     "at": 68,
+     "visual": "A report card graded by its own author, crossed out.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 122,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "2D",
+   "visual": "Incident report form; a whistle icon with a shield.",
+   "text": "INCIDENT REPORTING · WHISTLEBLOWER PROTECTION",
+   "from": 18487,
+   "durationInFrames": 136,
+   "beats": []
+  },
+  {
+   "n": 123,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "2D",
+   "visual": "Voltage dip on a gauge; a data center stays connected (green line).",
+   "text": "RIDE THROUGH A FAULT",
+   "from": 18623,
+   "durationInFrames": 196,
+   "beats": [
+    {
+     "at": 111,
+     "visual": "Card: ERCOT/PUCT ride-through rule for large computing loads (NPRR 1308, approved July 9, 2026).",
+     "text": "TEXAS · RIDE-THROUGH RULE · 2026"
+    }
+   ]
+  },
+  {
+   "n": 124,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "2D",
+   "visual": "A campus with its own power plant and a water meter it pays for. Small card: Chandler, Arizona water rules.",
+   "text": "BRING YOUR OWN POWER · PAY FOR YOUR WATER",
+   "from": 18820,
+   "durationInFrames": 115,
+   "beats": []
+  },
+  {
+   "n": 125,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "3D",
+   "visual": "The orbital cluster with an inspection checklist overlay.",
+   "text": "WHO INSPECTS COMPUTE IN ORBIT",
+   "from": 18934,
+   "durationInFrames": 90,
+   "beats": []
+  },
+  {
+   "n": 126,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "2D",
+   "visual": "The technology office building lights back up, with staff.",
+   "text": "LAWMAKERS WITH THEIR OWN EXPERTS",
+   "from": 19024,
+   "durationInFrames": 179,
+   "beats": [
+    {
+     "at": 73,
+     "visual": "",
+     "text": "FULL TIME"
+    }
+   ]
+  },
+  {
+   "n": 127,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "2D",
+   "visual": "Stack of forms.",
+   "text": "NOT EXOTIC",
+   "from": 19204,
+   "durationInFrames": 91,
+   "beats": [
+    {
+     "at": 40,
+     "visual": "",
+     "text": "MOSTLY PAPERWORK"
+    }
+   ]
+  },
+  {
+   "n": 128,
+   "kind": "shot",
+   "chapter": "Making sure it never happens",
+   "type": "2D",
+   "visual": "Gold check stamp on the stack.",
+   "text": "THE RIGHT KIND OF FIX",
+   "from": 19294,
+   "durationInFrames": 82,
+   "beats": []
+  },
+  {
+   "n": 129,
+   "kind": "shot",
+   "chapter": "The replay",
+   "type": "Title card",
+   "visual": "Parchment card; a rewind effect on the time tag. SCENARIO tag back on.",
+   "text": "REPLAY",
+   "from": 19376,
+   "durationInFrames": 136,
+   "beats": [
+    {
+     "at": 46,
+     "visual": "Track: same three cars.",
+     "text": ""
+    },
+    {
+     "at": 74,
+     "visual": "They race.",
+     "text": ""
+    },
+    {
+     "at": 100,
+     "visual": "Heat shimmer over the region.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 130,
+   "kind": "shot",
+   "chapter": "The replay",
+   "type": "3D",
+   "visual": "Lab B's binder opens.",
+   "text": "",
+   "from": 19512,
+   "durationInFrames": 170,
+   "beats": [
+    {
+     "at": 56,
+     "visual": "The clause page is blank; one shared bar across all three labs.",
+     "text": "NO RIVAL CLAUSE"
+    }
+   ]
+  },
+  {
+   "n": 131,
+   "kind": "shot",
+   "chapter": "The replay",
+   "type": "2D",
+   "visual": "Lab C's model waits at an independent test bench; a calendar adds weeks.",
+   "text": "+10 WEEKS OF INDEPENDENT TESTING",
+   "from": 19682,
+   "durationInFrames": 115,
+   "beats": []
+  },
+  {
+   "n": 132,
+   "kind": "shot",
+   "chapter": "The replay",
+   "type": "3D",
+   "visual": "Clock 4:42. The same tower; the same arc.",
+   "text": "4:42 P.M.",
+   "from": 19797,
+   "durationInFrames": 89,
+   "beats": [
+    {
+     "at": 56,
+     "visual": "",
+     "text": "LINE FAULT"
+    }
+   ]
+  },
+  {
+   "n": 133,
+   "kind": "shot",
+   "chapter": "The replay",
+   "type": "3D",
+   "visual": "The three campuses stay connected; their lines stay lit.",
+   "text": "RIDE THROUGH",
+   "from": 19886,
+   "durationInFrames": 118,
+   "beats": [
+    {
+     "at": 54,
+     "visual": "Voltage gauge wobbles and settles in the green.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 134,
+   "kind": "shot",
+   "chapter": "The replay",
+   "type": "3D",
+   "visual": "Rooftop AC fans keep spinning; the region stays lit at dusk.",
+   "text": "",
+   "from": 20004,
+   "durationInFrames": 117,
+   "beats": [
+    {
+     "at": 58,
+     "visual": "An empty newspaper front page.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 135,
+   "kind": "shot",
+   "chapter": "The replay",
+   "type": "2D kinetic",
+   "visual": "Big quiet text on navy.",
+   "text": "BORING IS THE GOAL",
+   "from": 20121,
+   "durationInFrames": 94,
+   "beats": [
+    {
+     "at": 42,
+     "visual": "The lit region at dusk; music only.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 136,
+   "kind": "shot",
+   "chapter": "End",
+   "type": "2D",
+   "visual": "The document covers from the start, stacked: each with the hedges and conditions highlighted.",
+   "text": "THEY WROTE DOWN HOW IT COULD GO WRONG",
+   "from": 20215,
+   "durationInFrames": 115,
+   "beats": []
+  },
+  {
+   "n": 137,
+   "kind": "shot",
+   "chapter": "End",
+   "type": "2D",
+   "visual": "Request letters to lawmakers.",
+   "text": "SOME ASKED FOR THE RULES",
+   "from": 20330,
+   "durationInFrames": 75,
+   "beats": []
+  },
+  {
+   "n": 138,
+   "kind": "shot",
+   "chapter": "End",
+   "type": "3D",
+   "visual": "The track at dusk: three cars and a brake-shaped finish line ahead; a new car rolls out of the garage.",
+   "text": "",
+   "from": 20405,
+   "durationInFrames": 145,
+   "beats": []
+  },
+  {
+   "n": 139,
+   "kind": "shot",
+   "chapter": "End",
+   "type": "End card",
+   "visual": "Like-and-subscribe demo: LIKE, SUBSCRIBE and the bell clicked on the spoken words.",
+   "text": "LIKE · SUBSCRIBE",
+   "from": 20550,
+   "durationInFrames": 145,
+   "beats": []
+  },
+  {
+   "n": 140,
+   "kind": "shot",
+   "chapter": "End",
+   "type": "End card",
+   "visual": "End card, then 20 s of plain end-screen space with music fading.",
+   "text": "SCENARIO, 2027–2028. EVERY LINK IS REAL. · THANKS FOR WATCHING",
+   "from": 20695,
+   "durationInFrames": 679,
+   "beats": []
+  }
+ ]
+}

@@ -183,7 +183,7 @@ export const LabPlate: React.FC<{ lab: LabKey; from?: number; size?: number; sty
   const p = useEnter(from, 14, 14);
   return (
     <div
-      style={{
+      style={{ whiteSpace: "nowrap",
         display: "inline-block",
         background: LAB[lab],
         color: "#0c0f18",

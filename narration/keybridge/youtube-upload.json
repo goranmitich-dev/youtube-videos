@@ -9,5 +9,51 @@
  "draftRevision": "39db11b9",
  "status": "on YouTube as private (sent via vidIQ 2026-12-14); owner schedules the release in YouTube Studio",
  "id": "Kj7V6YCKoj0",
- "shorts": []
+ "shorts": [
+  {
+   "title": "The Loose Wire That Brought Down a Bridge #Shorts",
+   "privacy": "private",
+   "file": "out/shorts/keybridge-Wire.mp4",
+   "vidiqUploadId": "f31ee964-adbb-4118-85f3-cdec2f9b3d28",
+   "vidiqPostId": "5b593c31-f521-459c-986c-dc82f571d9ea",
+   "draftRevision": "a2b8303a",
+   "status": "draft in vidIQ (private); waiting for the owner's OK to send"
+  },
+  {
+   "title": "Why Nobody Re-Checked the Key Bridge #Shorts",
+   "privacy": "private",
+   "file": "out/shorts/keybridge-Grandfathered.mp4",
+   "vidiqUploadId": "227e0cd4-8a4d-4be7-b4d6-2a63674955c2",
+   "vidiqPostId": "5f4166ee-c5c4-4c31-997e-0783c1eac8b6",
+   "draftRevision": "c02dace0",
+   "status": "draft in vidIQ (private); waiting for the owner's OK to send"
+  },
+  {
+   "title": "Two Small Settings That Made a Blackout Last #Shorts",
+   "privacy": "private",
+   "file": "out/shorts/keybridge-Settings.mp4",
+   "vidiqUploadId": "0bab9037-87fe-44fe-94c4-66e1a395ffda",
+   "vidiqPostId": "3ae262bf-8bab-42e3-a84d-394ba417e4a8",
+   "draftRevision": "d0d410ef",
+   "status": "draft in vidIQ (private); waiting for the owner's OK to send"
+  },
+  {
+   "title": "Four Minutes in Dali's Engine Room #Shorts",
+   "privacy": "private",
+   "file": "out/shorts/keybridge-Blackout.mp4",
+   "vidiqUploadId": "ab0ffccb-ef7c-4cef-987b-e6b53aee9b4a",
+   "vidiqPostId": "5726b5d7-47cb-4c8d-8388-41394e8e3c36",
+   "draftRevision": "79666903",
+   "status": "draft in vidIQ (private); waiting for the owner's OK to send"
+  },
+  {
+   "title": "What the NTSB Blamed for the Key Bridge Collapse #Shorts",
+   "privacy": "private",
+   "file": "out/shorts/keybridge-Verdict.mp4",
+   "vidiqUploadId": "aa07f0f6-5cfd-4e8b-bd84-58e08dfd125b",
+   "vidiqPostId": "0f534f9f-167e-4d49-b8e0-8571e1019c12",
+   "draftRevision": "a879e4cb",
+   "status": "draft in vidIQ (private); waiting for the owner's OK to send"
+  }
+ ]
 }

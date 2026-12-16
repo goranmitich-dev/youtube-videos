@@ -101,7 +101,7 @@ Search-level, consistent across many outlets. Before the script goes for approva
 - **"A series of tubes," June 2006** (Senate Commerce markup on net neutrality): Sen. Ted Stevens (R-AK): "It's not a truck. It's a series of tubes."
   - The date is June 28 or 30, depending on the source.
   - **Fairness:** the metaphor isn't as wrong as its fame suggests. **Optional;** it's the oldest of the four.
-- **Office of Technology Assessment:** Congress's own technology and science advisers. It closed Sep 29, 1995, defunded as a cost-cutting measure (FY1995 budget about $22M, 190 staff).
+- **Office of Technology Assessment:** Congress's own technology and science advisers, created by the Technology Assessment Act of 1972 (the "1972–1995" on screen). It closed Sep 29, 1995, defunded as a cost-cutting measure (FY1995 budget about $22M, 190 staff).
   - **Fairness:** GAO set up a technology-assessment team (STAA) in January 2019 to take on part of the mission. **Script wording:** "Congress had its own technology office. It shut it down in 1995 to save money. It took more than twenty years to rebuild part of it." Don't say Congress has *no* advisers.
 
 **Line to land (draft):** the people writing the rules work on two-year election cycles about technology that changes every quarter.
