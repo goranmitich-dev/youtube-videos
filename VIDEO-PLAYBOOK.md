@@ -15,7 +15,7 @@ How this channel's videos are made, written after the first one, **"Sweden Spent
 
 The ones that cost us a redo when forgotten. Details are in the sections below.
 
-1. **Never make anything public.** Every upload goes up private; the owner schedules releases in YouTube Studio (§11).
+1. **The owner releases everything by hand (2026-12-17).** YouTube gets **full videos only, no Shorts**; Shorts go on the other platforms as promos for the full video. We don't upload or post anything: we hand over each video's full MP4, its paste-ready description and its vertical Shorts on the desktop (§11).
 2. **Ask before spending:** give ElevenLabs costs in credits and dollars (about $0.20 per 1,000); stay under the per-video caps (voiceover 12,000, music and SFX 2,000, total 15,000); ask before any sound effects (§2).
 3. **Get approvals in order:** script → voiceover → storyboard → chapters → full render; record each in `narration/<video>/approvals.md` with the owner's words (§2).
 4. **Check facts against the primary source** (the official investigation report) before the script goes for approval (§4).
@@ -330,6 +330,8 @@ Steps: `transcribe`, `stills`, `chapter-render`, `full-render`, `audio-render`, 
 - **AI voice label:** YouTube's "altered or synthetic content" label targets realistic depictions of real people or events. An AI voiceover over animation usually doesn't need it; the owner decides at upload. Realistic AI thumbnails are dramatized, so don't present them as historical images.
 
 ### Publishing to the channel (owner's rules)
+
+- **Release strategy (owner, 2026-12-17):** the owner uploads and schedules every release by hand. **YouTube: full videos only. No Shorts on YouTube.** Shorts are made for the other platforms (Instagram, TikTok, LinkedIn and so on) as promotions of the full YouTube video. Our job ends with the files on the desktop: the finished full MP4 (after `finish-audio.sh`), `description.txt` (title, description, tags) and the approved vertical Shorts. Don't upload, draft or publish through vidIQ unless the owner asks for that item. The vidIQ notes below are kept for reference only.
 
 - **Never make anything public without the owner's approval.** Every upload (videos, Shorts, anything) goes up as **private** first. Switch it to public, unlisted or scheduled only after the owner says so for that item.
 - Uploads go through the vidIQ connector, which is linked to the Engineered to Fail channel (@engineeredtofailucs): `vidiq_video_upload` (localFile) → `vidiq_social_post_draft_create` (YouTube, `privacyStatus: "private"`) → show the draft → `vidiq_social_post_publish` only after the owner says "post it". Record the YouTube video ID in `narration/<video>/youtube-upload.json`.

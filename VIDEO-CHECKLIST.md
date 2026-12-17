@@ -51,8 +51,8 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 - [ ] Description (chapters named for viewers, no "Hook"/"End"; sources, photo credits, music credit), titles, tags
 - [ ] Shorts cut (vertical), audio from the full video; **Shorts approved** (unless the owner said to skip review)
 - [ ] Upload file rendered **after** the last approved change to `src/<video>` (compare with `git log -1`); one version per video (playbook rule 15)
-- [ ] Uploaded **private** via vidIQ; IDs in `youtube-upload.json` and `CHANNEL-LOG.md`
-- [ ] Owner told it's ready to schedule in YouTube Studio
+- [ ] Release files on the desktop: full MP4 (after `finish-audio.sh`), `description.txt` (title, description, tags), vertical Shorts (playbook §11). **No uploads: the owner releases by hand; YouTube gets the full video only, Shorts go to other platforms**
+- [ ] Owner told the files are ready; once they've uploaded, record the YouTube ID in `CHANNEL-LOG.md`
 
 ## 9. Wrap-up (§15)
 - [ ] "Lessons from video N" in `PLAYBOOK-HISTORY.md`; each rule folded into its playbook topic
