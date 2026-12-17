@@ -50,6 +50,7 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 ## 8. Publish (§11)
 - [ ] Description (chapters named for viewers, no "Hook"/"End"; sources, photo credits, music credit), titles, tags
 - [ ] Shorts cut (vertical), audio from the full video; **Shorts approved** (unless the owner said to skip review)
+- [ ] Upload file rendered **after** the last approved change to `src/<video>` (compare with `git log -1`); one version per video (playbook rule 15)
 - [ ] Uploaded **private** via vidIQ; IDs in `youtube-upload.json` and `CHANNEL-LOG.md`
 - [ ] Owner told it's ready to schedule in YouTube Studio
 

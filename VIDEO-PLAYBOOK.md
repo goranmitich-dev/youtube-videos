@@ -29,6 +29,7 @@ The ones that cost us a redo when forgotten. Details are in the sections below.
 12. **Run each step where it's fastest:** renders, stills, whisperX and audio renders go on the desktop; in a cloud session, push and hand off at the build unless the owner says the desktop is off. Wrap every slow step in `scripts/timed.mjs` (§10a).
 13. **Keep the notes current:** update `CHANNEL-LOG.md` at each milestone, and fold each video's lessons into this playbook when it wraps (§15).
 14. **Chapter titles are for viewers:** name what happens in each chapter; never production labels such as "Hook", "What we're doing" or "End" (§11).
+15. **One version per video, and upload only the latest:** one session builds a video. Before any upload, check that the file was rendered after the last approved change to `src/<video>`; never send a draft prepared before the owner's notes (§11).
 
 ## 1. The channel: what we make
 
@@ -339,6 +340,10 @@ Steps: `transcribe`, `stills`, `chapter-render`, `full-render`, `audio-render`, 
 - **Shorts audio:** after rendering a Short, replace its soundtrack with the same span of the finished full video (ffmpeg `-map 0:v -map 1:a`, `-c:v copy`, `afade` in 0.3 s and out 0.8 s). Rendered inside a Sequence shifted by minutes, the voiceover went missing from some clips. Check each Short's mean loudness (`volumedetect`): they should all be within a few dB. **No full render on this machine?** Render just the clip's span of the full video's audio: `npx remotion render <Video> out/social/audio/<Clip>.wav --codec=wav --frames=<start>-<end-1>` (a few seconds), then `scripts/clip-audio-from-master.sh <raw> <that.wav> 0 <end-start> <out>`. Used for the 11 social clips (Dec 2026): about 30 minutes for all 11 on the desktop.
 - **vidIQ uploads from the cloud:** `vidiq_video_upload` (localFile) returns the resumable POST/PUT; run it yourself (six files in under two minutes). Then `vidiq_social_post_draft_create` (YouTube, private, `categoryId 28`) → `vidiq_social_post_publish` → `vidiq_social_post_status`. Leave the release time empty; the owner schedules it in YouTube Studio.
 - **Record every ID** in `narration/<video>/youtube-upload.json` **and** `CHANNEL-LOG.md`.
+- **Upload the right version (molasses, Dec 2026):** two sessions built the molasses video at once. One sent its Dec 11 draft after the other had made all of the owner's Dec 12 fixes, so the older video was released. Before `vidiq_video_upload` or `vidiq_social_post_publish`, compare the render's time with `git log -1 -- src/<video> public/<video>` and the latest note in `approvals.md`; if the render is older, re-render first. Record which composition and commit the file came from in `youtube-upload.json`.
+- **Keep the final file on the desktop:** the owner may want to upload by hand. A video rendered in the cloud isn't on the desktop; re-render it there (`out/<video>-final/`, plus a paste-ready `description.txt`) and run `finish-audio.sh`.
+- **Description limit:** 5,000 bytes, counted in UTF-8 (en dashes and middle dots count 2–3 each). vidIQ refuses the draft above it; check with `wc -c` before drafting.
+- **vidIQ gotchas:** after a local upload, call `vidiq_video_upload` with the `uploadId` until it says ready before `vidiq_social_post_draft_create` (otherwise "video has not finished rendering"). `vidiq_social_post_draft_update` with partial settings emptied the destinations list; always resend the full YouTube destination.
 - **Titles (owner's notes):** make clear what kind of place or thing it was and that an engineering error caused it. Brainstorm grouped title lists, give picks, and let the owner choose. Thumbnail prompts: words like "struck" can trip the content filter; describe the result instead.
 
 ## 12. Disasters with deaths: sensitivity rules
@@ -372,6 +377,9 @@ Steps: `transcribe`, `stills`, `chapter-render`, `full-render`, `audio-render`, 
 - **Camera moves near geometry:** a straight path into an enclosed space can cross walls; end the move outside, or flicker-check that range.
 - **3D flips** (`rotateY`) past 90° show a mirrored back face: use `backfaceVisibility: "hidden"` and hide the element before it turns edge-on. The flicker check misses this; look at stills of every flip.
 - **Cue gotcha:** hyphenated words are single caption tokens (cue `S93:walkway#2`, not `second`).
+- **Pause cuts clip words:** whisperX can end a word early (AI race: "ninety-one" ended 0.65 s after its timestamp), so a voiceover split at a music pause cut it off. Listen to the last word before every pause; extend the cut with a per-cut tail (`CUT_TAIL` in `src/airace/AiRaceVideo.tsx`) and start any reminder clip after it.
+- **Exponents:** Unicode superscripts (10²⁵) are missing from our fonts and showed as "10²" plus a stray 5. Use `<sup>` in JSX (see Ch6 in `src/airace/shots`).
+- **Lists under header boxes:** checklist rows started under the top box (AI race 1:36). Check the first row clears any header in the stills.
 
 ## 14. Checklist
 
