@@ -1,0 +1,2 @@
+started,machine,host,cores,step,concurrency,seconds,units,unit,rate,status,command
+2026-12-17 09:48,desktop,Mitich_Home,20,shorts-rerender,,583.9,,,,ok,"bash C:/Users/goran/AppData/Local/Temp/claude/s/690099970548/scratchpad/render-shorts.sh"
