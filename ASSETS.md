@@ -145,6 +145,13 @@ The shared base is `src/gimli/three/World.tsx` (Scene3D, CameraSpec, toScreen) a
 | `Soyuz` | src/soyuz11/three/Craft.tsx:68 | Soyuz spacecraft (orbital, descent, service modules) | explode, sepFront, sepBack, hiOrbital/Descent/Service, descentOnly, char, glow, burn |
 | `Salyut`, `Rocket`, `Moon`, `Helicopter`, `Parachute`, `Steppe`, `Figure` | src/soyuz11/three/Craft.tsx:153, :210, :265, :305, :331, :378, :402 | Space station; launcher; Moon; recovery helicopter; canopy with shroud lines; steppe ground; tiny far figure | lights, shake, fire; flame; rotor; open, collapse |
 | `OrbitScene`, `SoyuzFlying`, `SalyutFlying`, `SteppeScene`, `LandedCapsule` | src/soyuz11/three/scenes.tsx:17, :30, :39, :54, :62 | Low-orbit backdrop with Earth curving below; craft posed for flight; dawn steppe; capsule on the ground with chute | spin, earth, sun; yaw, pitch, roll; light |
+| `HarborScene` | src/keybridge/three/Harbor.tsx:773 | Night or day Baltimore-style harbor: water, shores, terminal, optional Key Bridge; children go inside | camera, mood, bridge, bridgeProps |
+| `KeyBridge`, `NewBridge` | src/keybridge/three/Harbor.tsx:309, :332 | Continuous steel truss bridge with piers, dolphins, fenders and deck lights; planned cable-stayed replacement | spans (sw/main/ne), dolphins, fender, lights, approaches |
+| `Dali` | src/keybridge/three/Harbor.tsx:440 | Large container ship with deckhouse, container stacks, windows and deck lights | position, heading, lit, dim |
+| `Tug`, `PoliceCar`, `WorkTruck`, `Car` | src/keybridge/three/Harbor.tsx:545, :588, :620, :646 | Tugboat; police car with light bar; parked road-crew truck with turning amber beacon; plain car with head/taillights | position, heading, lit / x, z, frame, lights |
+| `Crane`, `Terminal` | src/keybridge/three/Harbor.tsx:671, :696 | Ship-to-shore container crane; container terminal along a quay with berth depth shading | position, h, boom / zEdge, deep, cranes |
+| `Track`, `Car`, `Cable` | src/airace/three/Track.tsx:177, :30, :106 | Endless scrolling race track with lanes and gantry; low-poly car in a lab color with brake lights; glowing cable between two cars that can snap | t, scroll, cars, cables / color, brake, spin / lit, draw, cut |
+| `Region` | src/airace/three/Region.tsx:241 | Dusk or night power region: data-center campuses, power plants, lines with flowing current, fault and blackout | mood, campus, dark, plants, lineFlow, fault, units |
 | `*Previews` | src/<video>/three/Preview.tsx | Test-still compositions of each video's 3D scenes (not in the video) | — |
 
 2D "scene" art (SVG, not 3D) in grid: `Street`, `Car`, `ControlRoom`, `Kitchen`, `WallClock`, `Snow` (src/grid/scenes.tsx:57, :172, :208, :297, :280, :17); `Room`, `Thermostat`, `LightSwitch`, appliances (src/grid/interiors.tsx:15, :219, :242); `DominoRow`, `DominoField` (src/grid/dominoes.tsx:13, :94). Hyatt: `HotelExterior`, `CityMap`, `Memorial` (src/hyatt/scenes.tsx:32, :174, :218).
@@ -230,6 +237,28 @@ Newest and best to copy: `grid/ui.tsx` (superset of vasa/gimli ui.tsx and the on
 | `CanadaMap` / `useCanadaMap` | src/gimli/map.tsx:77, :36 | Canada map with places |
 | `BalticMap`, `City`, `ShipIcon` | src/vasa/map.tsx:89, :145, :162 | Baltic map (d3-geo + world-atlas) |
 | `CityMap` | src/hyatt/scenes.tsx:174 | Stylized city map with a pin |
+
+**Key Bridge (`src/keybridge/shots/kb.tsx`)**
+
+| Name | File:line | What it does |
+|---|---|---|
+| `HarborMap`, `MapPin` | src/keybridge/shots/kb.tsx:94, :144 | Harbor map with the ship's track drawing on; pin |
+| `BridgeElevation` | src/keybridge/shots/kb.tsx:207 | Bridge in elevation (truss, piers, approaches); spans solid, dashed or hidden; no vehicles or motion |
+| `OneLine`, `FuelDiagram`, `TerminalBlock` | src/keybridge/shots/kb.tsx:409, :491, :562 | Ship electrical one-line diagram with breakers; fuel tank → pumps → generators; terminal block with one bad wire |
+| `Thermal`, `StatusPanel`, `Timer` | src/keybridge/shots/kb.tsx:651, :841, :833 | Thermal-camera view with one hot spot; green/red status rows; countdown timer |
+| `PostMortem` | src/keybridge/shots/kb.tsx:721 | Project post-mortem form whose fields fill in |
+| `USBridges` | src/keybridge/shots/kb.tsx:795 | US map of bridges as dots, with envelopes and a calculation overlay |
+| `ShipSide`, `ShipTop`, `TopDown`, vehicle icons | src/keybridge/shots/kb.tsx:693, :329, :343, :296–315 | Ship profile and plan; top-down bridge with cars, police and trucks |
+
+**AI race (`src/airace/shots/parts.tsx`, `kit.tsx`)**
+
+| Name | File:line | What it does |
+|---|---|---|
+| `Doc`, `SourceTag` | src/airace/shots/parts.tsx:56, :16 | Plain paper document (source · date header, no logos); source tag |
+| `Quote`, `BigQuote` | src/airace/shots/parts.tsx:108, :144 | Quote that types on word by word with red underlines on key words; big serif quote with its source |
+| `LabPlate`, `Gauge`, `VBar` | src/airace/shots/parts.tsx:182, :208, :242 | Name plate in a lab color; semicircle gauge with red zone; labeled vertical bar |
+| `Icon` | src/airace/shots/parts.tsx:251 | Flat icon set: tower, plant, reactor, data center, chip, clipboard, gavel, book, phone and more |
+| `ChapterOpen`, `Panel`, `Toggle`, `LineChart`, `Gavel` | src/airace/shots/kit.tsx:9, :31, :44, :51, :76 | Chapter card that fades into the shot; made-up dashboard panel; toggle switch; simple line chart; gavel |
 
 ## 5. Scripts (`scripts/`)
 

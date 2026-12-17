@@ -256,7 +256,7 @@ The full guide is `narration/vasa/style-guide.md`. In short:
   - Sweep sheets every 4 s (`ffmpeg -vf "fps=1/4,scale=384:-1,tile=5x6"`) and look at all of them; also spot-check every photo and title card at its own time (short holds fall between samples).
   - Loudness: short-term loudness around each chapter change; flag any step over 1.5 dB.
 - **Audio-only fixes:** `npx remotion render <Comp> out/audio.wav --codec=wav` (about 6 minutes), then mux with `-c:v copy`. Re-cut the Shorts after any audio change (they take their audio from the full video).
-- **Shorts spans without bundling the video:** compute them with `npx -y tsx` on a script that imports only `data.ts`. Run ffmpeg with `-nostdin` inside `while read` loops.
+- **Shorts spans without bundling the video:** compute them with `npx -y tsx` on a script that imports only `data.ts`. Run ffmpeg with `-nostdin`, and every other command (`finish-audio.sh`, `npx remotion`) with `</dev/null`, inside `while read` loops.
 - **Waiting:** foreground `sleep` is blocked; use background commands with `until` loops and a long `timeout`.
 
 ## 10a. Where each step runs, and the fastest way to run it
@@ -271,15 +271,15 @@ A Claude session runs every step on the machine it was started on: a cloud sessi
 |---|---|---|---|
 | Research, script, fact check | Anywhere (the cloud is fine, and works while the desktop is off) | Read the primary report first (§4) | — |
 | Voiceover | Anywhere: ElevenLabs does the work | ElevenLabs MCP, one flow, all parts at once | parts arrive in seconds |
-| Transcription and alignment | Desktop | whisperX medium through `scripts/nosk-run.py` (`transcribe.ps1`) | 9.5 min of voice in 4.9 min (≈ 1.9× realtime) |
+| Transcription and alignment | Desktop | whisperX medium through `scripts/nosk-run.py` (`transcribe.ps1`) | 9.5 min of voice in 4.9 min (≈ 1.9× realtime); AI race 11.2 min in 4.5 min (2.5×) |
 | Storyboard and timeline | Anywhere | `storyboard.py` | seconds |
-| 3D/2D build | Desktop | Batch stills after each chapter (`stills.mjs`) | ≈ 2.4 s per still |
-| Chapter and full renders | **Desktop** | `--concurrency=12`, one job at a time | 36–41 fps (cloud: 4.8–11.5 fps) |
+| 3D/2D build | Desktop | Batch stills after each chapter (`stills.mjs`) | ≈ 2.4 s per still (Key Bridge: 3.6 s) |
+| Chapter and full renders | **Desktop** | `--concurrency=12`, one job at a time | 36–41 fps; heavy 3D (AI race track and region) 26 fps (cloud: 4.8–11.5 fps) |
 | Fixes after review | Desktop | Re-render only the changed `--frames` range; audio-only changes as `--codec=wav` + mux | wav for a whole video: 3 min 49 s (cloud: 5–6 min) |
 | QA scripts | Where the render is | flicker-check and zfight-check on the render; zfight test on 96 frames before a full re-render | 19 heat maps in ≈ 40 s |
 | Audio finishing | Where the render is | `finish-audio.sh` (Git Bash on Windows) | seconds |
-| Shorts | Desktop | Render all clips in one session; sound from the finished video | 20–28 fps (3D: 11–18) |
-| Upload | Anywhere: vidIQ does the work | vidIQ MCP from the desktop; from the cloud, the resumable `curl` POST/PUT (§11) | 6 files in under 2 min |
+| Shorts | Desktop | Render all clips in one session; sound from the finished video | 20–28 fps (3D: 11–18); 5 Key Bridge Shorts in 4.5 min; 10 Shorts with audio and finishing in 9.7 min |
+| Release files | Desktop | Copy the full video, `description.txt` and Shorts into the release folder (§11); the owner uploads by hand (2026-12-17) | 961 MB for 12 videos in about a minute |
 
 **The rule:** thinking steps (research, script, voiceover, storyboard, description, upload) run wherever the session is. **CPU steps (whisperX, stills, every render, the QA on a render) run on the desktop.** When a cloud session reaches the build (storyboard approved), it commits and pushes, writes `narration/<video>/build-plan.md` for the hand-off, and tells the owner to start a desktop session. It keeps going in the cloud only if the owner says the desktop is off or busy. Then it plans for about 5 fps: tell the owner the expected time first (frames ÷ 5).
 
@@ -354,7 +354,7 @@ Steps: `transcribe`, `stills`, `chapter-render`, `full-render`, `audio-render`, 
 - Humor only about the engineering, the rules and the paperwork; never the victims, the crew or the moment of the disaster.
 - No victims on screen. The failure itself is a diagram or line drawing; people appear only as faceless silhouettes or parked vehicles, and only before the event. Rescue is seen from outside, if at all.
 - Labels never claim more than the sources say (no invented dates or numbers); paraphrased defenses are marked "paraphrased".
-- Names of the dead only where the owner agrees (usually the description's memorial line or the end card).
+- Names of the dead only where the owner agrees (usually the description's memorial line or the end card). If reliable sources don't name everyone, or a family asked for privacy, use a memorial line without names (Key Bridge).
 - Nobody blamed by name beyond what the official report says; open legal cases only as "still in court".
 - No crash, collapse or alarm sound effects at the event.
 - Write the video's own rules in its script header and its `approvals.md`.

@@ -27,3 +27,8 @@
 | Voiceover part3 | 1,051 |
 | Voiceover part4 | 1,164 |
 | **Total** | **5,964** (≈ $1.19) |
+
+## Final approval
+
+- **Full video:** owner, 2026-12-14: "Approved, go ahead with the description and upload"; after watching the upload: "it looks great...approved". Uploaded private (Kj7V6YCKoj0).
+- **Shorts:** owner, 2026-12-14: "Yes, upload them". Drafted in vidIQ but never sent: on 2026-12-17 the owner moved to releasing by hand, with full videos only on YouTube. The 5 Shorts go to the other platforms.

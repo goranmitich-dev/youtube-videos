@@ -18,12 +18,14 @@ Last checked against YouTube: **2026-12-14**.
 | 8 | surfside | How a Luxury Florida Condo Became a Death Trap | 11:30 | `tBEicTu6E-M` | public, 2026-12-13 | 5,424 |
 | 9 | molasses | The Engineering Mistake That Drowned Boston in Molasses | 9:30 | `_w3Q_xxxUFc` | private, **scheduled 2026-12-15 20:00 UTC** | 4,662 (voiceover) |
 | 10 | soyuz11 | Soyuz 11: The Three Cosmonauts Who Died in Space | 10:29 | `lTnilyNY5jI` | private, not scheduled | 5,021 (voiceover) |
-| 11 | keybridge | The Day a Cargo Ship Brought Down a Major American Bridge | 12:08 | Kj7V6YCKoj0 | uploaded private 2026-12-14 (vidIQ); owner schedules in Studio; Shorts to do | 5,964 (voiceover) |
-| 12 | airace | What If the AI Race Had No Brakes? (working title, owner's pick) | 11:52 | | built and rendered (140 shots, sound reused, QA run), 4 vertical Shorts cut; owner approved; uploaded **private**, no release time: full HXDxkjMSW-U; Shorts CJLl2ypMepI (Rival clause), FVSIFSCIjGw (Finsta), uOg7b8HZ4eE (Blackout), QzIPKA3MjeI (Syndrome) (2026-12-16) | 5,480 (voiceover; sound and music reused, 0) |
+| 11 | keybridge | The Day a Cargo Ship Brought Down a Major American Bridge | 12:08 | Kj7V6YCKoj0 | uploaded private 2026-12-14 (vidIQ); owner releases by hand; 5 Shorts for other platforms (not on YouTube); release files on the desktop | 5,964 (voiceover) |
+| 12 | airace | What If the AI Race Had No Brakes? | 11:52 | `HXDxkjMSW-U` | uploaded private 2026-12-16 (vidIQ), no release time; owner releases by hand; release files on the desktop | 5,480 (voiceover; sound and music reused, 0) |
 
 Order is by production; video numbers in the playbook follow this table. Owners' titles on YouTube often differ from the working title: the YouTube title is the one that counts.
 
 ## Shorts
+
+**From 2026-12-17 no new Shorts go on YouTube** (owner's rule): YouTube gets full videos only, and the owner posts the Shorts on the other platforms by hand. The table records what was uploaded before that.
 
 | Video | Shorts on YouTube (ID: status) |
 |---|---|
@@ -37,6 +39,8 @@ Order is by production; video numbers in the playbook follow this table. Owners'
 | surfside | `FcNof1gPYpQ` · `BI6qr2SO8Sk` · `fZSqJwG162Q` · `t0CMNskp554` · `893VU_9Dn1k` (all private) |
 | molasses | `AYNwnFze_h0` · `Y1a4fB25qpA` · `x4XYqRbv2vY` · `EwW8ugtLL4k` · `FSDbLCj5qgs` (all private; see open questions) |
 | soyuz11 | `x_6QQjxWKYk` · `aN-Rk-lG0fs` · `SdfLUimms9I` · `DBse9sfDXDE` · `VFuRN4CD1vo` (all private) |
+| keybridge | none: Shorts go to other platforms only (owner's rule, 2026-12-17) |
+| airace | `CJLl2ypMepI` (Rival clause) · `FVSIFSCIjGw` (Finsta) · `uOg7b8HZ4eE` (Blackout) · `QzIPKA3MjeI` (Syndrome) (all private, uploaded before the rule) |
 
 ## Open questions for the owner
 

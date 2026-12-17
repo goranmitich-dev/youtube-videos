@@ -33,3 +33,8 @@
 - **Storyboard:** accepted under the standing approval, 2026-12-14 (11:52.5, 134 shots + 86 beats, average 5.1 s).
 
 - **Chapters and sound (2026-12-14):** all 140 shots built and checked in still batches per chapter; sound cues reuse library files only. Decided under the standing approval; no spend.
+
+## Final approval
+
+- **Full video and Shorts:** owner, 2026-12-16: "upload the full video". Uploaded private (HXDxkjMSW-U) with the 4 Shorts.
+- **Release (2026-12-17):** the owner releases by hand; YouTube gets full videos only. The 4 Shorts already on YouTube stay private; the Shorts go to the other platforms.

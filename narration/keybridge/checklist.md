@@ -47,11 +47,11 @@ Copied from `VIDEO-CHECKLIST.md`. Section numbers point to `VIDEO-PLAYBOOK.md`. 
 
 ## 8. Publish (§11)
 - [x] Description (chapters, sources, photo credits, music credit), titles, tags (`youtube-description.md`; memorial line without names)
-- [ ] Shorts cut (vertical), audio from the full video; **Shorts approved** (unless the owner said to skip review)
+- [x] Shorts cut (vertical), audio from the full video (5 clips, within 0.5 dB); **Shorts approved** (owner: "Yes, upload them", 2026-12-14). Never sent to YouTube: owner's new rule (2026-12-17), YouTube gets full videos only. Files in `C:\Users\goran\Videos\Engineered to Fail\11 Key Bridge\shorts\`
 - [x] Uploaded **private** via vidIQ; IDs in `youtube-upload.json` and `CHANNEL-LOG.md` (Kj7V6YCKoj0, 2026-12-14)
 - [x] Owner told it's ready to schedule in YouTube Studio
 
 ## 9. Wrap-up (§15)
-- [ ] "Lessons from video N" in `PLAYBOOK-HISTORY.md`; each rule folded into its playbook topic
-- [ ] New reusable parts and sounds added to `ASSETS.md`
+- [x] "Lessons from video 11" in `PLAYBOOK-HISTORY.md`; rules folded into the playbook
+- [x] New reusable parts added to `ASSETS.md` (no new sounds: library only)
 - [ ] At release, +7 and +28 days: `PERFORMANCE.md` refreshed with one line on what we learned

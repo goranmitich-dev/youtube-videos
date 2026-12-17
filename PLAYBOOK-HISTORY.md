@@ -104,8 +104,25 @@ The record of what each video taught us, in order. **Every rule here has been fo
 - **Owner's wording sets the Shorts step.** Normally Shorts go for review first; for Soyuz the owner said "cut the Shorts then upload", so they were uploaded (private) after QA without a review round.
 - **Narration ran faster than planned.** Davith on eleven_v4 reads about 175–180 words per minute, not 150: the script's time estimates came out about 20% long.
 
-## Lessons from video 11 (Key Bridge, in production)
+## Lessons from video 11 (Key Bridge, 12:08)
 
 - **Check the script against the official final report before approval.** The first draft, built from Wikipedia and news, had six errors that the NTSB report corrected (what failed, impact time and speed, who called whom, whether the road crew could have been warned, a rule's year, the earlier ship's size). Read the primary report first; record corrections in `research.md`.
 - **Blocked source sites:** when a primary source's host is blocked (ntsb.gov), propose adding the exact hosts to the environment (`update_environment`) instead of working from secondary sources.
 - **Voiceover cost:** about 0.5 credit per character on eleven_v4 (11,934 characters → 5,964 credits).
+- **Build:** 159 shots, two full renders at 37 fps on the desktop (about 10 min each). Sound effects came from the library only (0 credits).
+- **Names of the dead:** reliable public sources named only 2 of the 6 road-crew members, and one family had asked for privacy. The description carries a memorial line without names. Use names only when all are published and the owner agrees.
+- **Check every comparison in the description against `research.md`.** A draft said the ships grew "ten times" bigger; the numbers (about 2–3k TEU then, about 10k TEU for Dali) support "several times bigger".
+- **Loops and stdin:** `finish-audio.sh` inside a `while read` loop swallowed the loop's input and garbled two clip names. Give every command in such a loop `</dev/null` (ffmpeg: `-nostdin`).
+- **Shorts audio with the full render on disk:** mux the span of `out/<video>-full.mp4` directly (ffmpeg `-ss`/`-t`, `-map 0:v -map 1:a`, fades). `clip-audio-from-master.sh` assumes an end card and doesn't fit.
+- **Release:** the main video went up private through vidIQ (Kj7V6YCKoj0). The five Shorts were drafted but never sent: on 2026-12-17 the owner moved to releasing everything by hand, full videos only on YouTube (playbook rule 1). The Shorts went to the release folder for the other platforms.
+
+## Lessons from video 12 (AI race, 11:52)
+
+- **Standing approval worked.** Mid-storyboard the owner said to "operate autonomously" until the final approval of the video and the Shorts. Storyboard, chapters, sound, render, QA and Shorts were decided and logged in `approvals.md` without review rounds; the owner's one review pass gave a short list of fixes.
+- **Pause cuts can clip the last word.** whisperX ended "ninety-one" 0.65 s early, so splitting the voiceover at a music pause cut it off. Listen to the last word before every pause and add a per-cut tail (`CUT_TAIL` in `src/airace/AiRaceVideo.tsx`).
+- **Exponents:** Unicode superscripts (10²⁵) aren't in our fonts and rendered as "10²" plus a stray 5. Use `<sup>` in JSX.
+- **Lists under header boxes:** checklist rows started under the top box at 1:36. Check the first row clears any header in the stills.
+- **Heavy 3D renders slower:** the race track and region scenes rendered at 26 fps on the desktop, against 37 for Key Bridge (14 min for the full video).
+- **One version per video.** During this video the molasses mix-up surfaced: two sessions built molasses, and the older render was uploaded after the owner's fixes landed in the other. Rule 15: one session per video, and check the render is newer than the last approved change before any upload.
+- **Chapter titles are for viewers** (owner, 2026-12-16): no "Hook", "What we're doing" or "End" (rule 14). Approved titles for six older videos are in `narration/chapter-title-drafts.md`; the owner edits them in YouTube Studio.
+- **Release:** full video and four Shorts went up private on 2026-12-16, a day before the owner's new rule (YouTube gets full videos only). The Shorts stay private there; the files are in the release folder for the other platforms.

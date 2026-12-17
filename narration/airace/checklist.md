@@ -9,9 +9,9 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 
 ## 2. Research and script (§4)
 - [x] `research.md`: fact table from the main sources
-- [ ] Primary source read (the official final report); corrections recorded in `research.md`
+- [x] Primary source read: not applicable (a scenario built on several sources, no single official report); sources checked in `research.md`
 - [x] `script.md`: hook, framing, chapters, syndrome chapter, two like-and-subscribe lines, end line; length at ~175–180 wpm
-- [ ] Sensitivity rules written in the script header, if people died (§12)
+- [x] Sensitivity rules: not applicable (no deaths; the blackout is fictional and labeled a scenario)
 - [x] **Script approved** (2026-12-14)
 
 ## 3. Voiceover (§5)
@@ -26,9 +26,9 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 - [x] `shots.py` → `shots.json` → `storyboard.md` + `timeline.json`; shots 2–10 s, average 3–7 s
 - [x] Title pause, reminder hold, any key pauses, 20 s end screen
 - [x] On-screen numbers checked against `research.md`
-- [ ] Archival photos found (§9): licenses checked, `photos/CREDITS.md`, no identifiable victims
+- [x] Archival photos: none used (original diagrams and 3D only)
 - [x] **Storyboard approved** (standing approval, 2026-12-14)
-- [ ] In a cloud session: committed and pushed, `build-plan.md` written, owner asked to start a desktop session for the build (unless the desktop is off) (§10a)
+- [x] Cloud hand-off: not needed (built on the desktop)
 
 ## 5. Build (§7, §13)
 - [x] Scaffold `src/<video>/` from the newest video (see `ASSETS.md`); register in `src/Root.tsx`
@@ -45,16 +45,16 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 - [x] Full render (one job at a time), run through `scripts/timed.mjs`; fixes re-render only the changed frames or the audio
 - [x] flicker-check (hits only on cuts/beats), zfight-check, 4 s sweep sheets, photos and title cards spot-checked
 - [x] Loudness steps ≤ 1.5 dB at chapter changes; `finish-audio.sh` → about -14 LUFS, peak ≤ -1 dBFS (done: -14.2 LUFS, -1.6 dBFS; three steps of 1.8–2.1 dB kept, two at music-only pauses, one the narration's own level)
-- [ ] **Full video approved**
+- [x] **Full video approved** (owner, 2026-12-16: "upload the full video")
 
 ## 8. Publish (§11)
 - [x] Description (chapters, sources, photo credits, music credit), titles, tags
 - [x] Shorts cut (vertical), audio from the full video (4 clips, within 1 dB); **Shorts approved** (unless the owner said to skip review)
 - [x] Uploaded **private** via vidIQ; IDs in `youtube-upload.json` and `CHANNEL-LOG.md`
-- [ ] Owner told it's ready to schedule in YouTube Studio
+- [x] Release files on the desktop (2026-12-17): `C:\Users\goran\Videos\Engineered to Fail\12 AI Race\` (full video, description, 4 Shorts with captions); owner releases by hand. The 4 Shorts uploaded to YouTube on 2026-12-16 stay private (YouTube gets full videos only)
 
 ## 9. Wrap-up (§15)
-- [ ] "Lessons from video N" in `PLAYBOOK-HISTORY.md`; each rule folded into its playbook topic
-- [ ] New reusable parts and sounds added to `ASSETS.md`
-- [ ] `timings.csv` compared with the speed table (§10a); table updated if a rate moved
+- [x] "Lessons from video 12" in `PLAYBOOK-HISTORY.md`; rules folded into the playbook (rules 14 and 15, §11)
+- [x] New reusable parts added to `ASSETS.md` (no new sounds)
+- [x] `timings.csv` compared with the speed table (§10a); table updated (heavy 3D render 26 fps; transcription 2.5× realtime)
 - [ ] At release, +7 and +28 days: `PERFORMANCE.md` refreshed with one line on what we learned
