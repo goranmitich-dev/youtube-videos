@@ -1,0 +1,2 @@
+started,machine,host,cores,step,concurrency,seconds,units,unit,rate,status,command
+2026-12-17 08:57,desktop,Mitich_Home,20,full-render-desktop,12,560.5,18864,frames,33.7 fps,ok,"npx remotion render Soyuz11 out/soyuz11-final/Soyuz11-full.mp4 --concurrency=12"
