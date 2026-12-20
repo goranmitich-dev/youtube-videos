@@ -1,0 +1,115 @@
+San Francisco, 2016. The tallest apartment tower in the city is a fifty-eight-story glass building on Mission Street. The apartments at the top sell for millions.
+
+That year, the people who live there learn that their building has sunk sixteen inches into the ground.
+
+And it's leaning.
+
+The Millennium Tower is still standing. Nobody has been hurt. The city's engineers say it's safe.
+
+But a building was promised to settle about six inches in its whole life, and it went down almost three times that. Then a hundred-million-dollar fix made it sink faster before it made it stop.
+
+I'm an engineer, and to me it's a project post-mortem. So let's do one.
+
+To understand this building, you first have to understand the ground under it. And the ground under downtown San Francisco is not really ground.
+
+A lot of it used to be the bay. In the eighteen hundreds, the city filled in the shoreline with sand, rubble, and the hulls of abandoned ships. Then it built on top.
+
+So picture a slice of the earth under Mission Street. At the top, that old fill. Below it, soft mud. Then a layer of dense sand, from about forty to ninety feet down. Then a thick layer of old clay, from about ninety feet all the way down to two hundred and twenty. And only then, bedrock.
+
+That clay is the villain of this story. Clay is mostly tiny flat particles with water between them. Press on it, and nothing happens at first. Then, very slowly, the water gets squeezed out, and the clay gets thinner. Engineers call that consolidation. It can take decades. Think of it as a sponge with a lot of patience.
+
+A tall building here has two choices. Drive its piles all the way to bedrock, two hundred feet and more. Or stop them in the sand, and let friction along the piles carry the load. The sand route is cheaper and quicker, and it has held up plenty of buildings in this city. It also means everything you build is sitting on the clay.
+
+The Millennium Tower was started in 2006. Fifty-eight stories, six hundred and forty-five feet to the top, and built almost entirely of concrete. When it opened, it was the tallest concrete building in the western United States.
+
+Concrete was a good choice for a home. It's stiff, it's quiet, and it doesn't sway much in the wind. It is also very heavy.
+
+Under all that weight, the engineers put a slab of concrete ten feet thick. And under the slab, about nine hundred and fifty precast concrete piles, each around eighty feet long, driven down into the sand. Not to bedrock.
+
+The geotechnical report did the math on the clay. About one inch of settlement while the tower went up, and about five more over the long term, spread evenly across the slab. Call it six inches, total, over the life of the building.
+
+Six inches on a six-hundred-foot tower is nothing. The pipes and the sidewalks are built to take it. Every building settles a little. The trick is to settle a little.
+
+In February 2008, the concrete frame reached the top. Surveyors measured the slab. The building had already settled six inches.
+
+That's the whole lifetime budget, spent before anyone had moved in. In most projects, finishing early is good news.
+
+By the time the tower was complete, in August 2009, it was down nine inches. By 2010, about ten. And it was going at roughly an inch a year.
+
+None of this was a secret to the people building it. In April 2009, the same month the first residents moved in, engineers glued a hundred and three crack gauges to the basement walls. The building's structural engineers wrote to the city about the settlement that year.
+
+The apartments sold. The tower became a landmark on the skyline. And the public didn't hear about any of it for seven years.
+
+In 2016, the story broke. Sixteen inches down. And because the slab wasn't sinking evenly, the whole tower was tipping, toward the northwest.
+
+Here's the thing about a lean. At the base, the slab had tilted by about two inches across its width. But a tower is a very long lever. Two inches at the bottom turns into more than a foot at the top. By 2017, the roof had moved fourteen inches to the west and six to the north.
+
+For comparison, the rule for building a concrete tower plumb allows about six inches of lean, total. This one was past that, and still going.
+
+Then came the question of whose fault it was. And there were two stories.
+
+The developer's story: right next door, the city's transit agency had dug an enormous hole for a new transit center. Pumping out groundwater, digging down, pulling up the old terminal's piles. The tower, they said, settled more than expected because of construction by others.
+
+The transit agency's story: the tower was already down ten inches before they put a shovel in the ground. Their excavation had a wall of a hundred and eighty-one concrete piles, each seven feet across, drilled to bedrock, to protect the neighbors. And the other new towers next to the transit center had piles to bedrock. The problem, they said, was a very heavy building on a foundation that didn't reach rock.
+
+Both stories went to court. The homeowners sued. The city sued. Before long, nearly everyone involved had been named in somebody's lawsuit, and the lawyers did very well.
+
+Meanwhile, the city had a more urgent question. Can a leaning tower survive a big earthquake?
+
+San Francisco brought in three outside experts to check the work. A structural engineering firm built a computer model of the whole tower, tilted and settled exactly as it was, and shook it with an earthquake the size of nineteen-oh-six.
+
+The answer, in 2017, was yes. The settlement hadn't hurt the building's ability to resist a strong earthquake. The tower even had a real test on file. It was full of motion sensors, thirty-two of them, and in the Napa earthquake of 2014, the roof moved less than an inch and a quarter.
+
+The experts also agreed on the cause. It wasn't the piles failing. It was the old clay, ninety to two hundred and twenty feet down. The piles had put the building's weight on top of it, and the clay was doing what clay does. Slowly squeezing out its water. About an inch a year.
+
+So the building was safe. It just wasn't going to stop.
+
+The fix took years to design. The idea was simple enough that one engineering magazine compared it to putting a bumper jack next to a flat tire.
+
+Along the two sinking sides, under the sidewalks of Mission Street and Fremont Street, drill fifty-two new piles. These go all the way. Three hundred feet down, more than thirty feet into the rock. Pour a new concrete collar around the edge of the old slab, tie it in, and jack the new piles up against it. The sinking corner gets a crutch that stands on bedrock.
+
+There was one clever detail. Each new pile, a steel pipe two feet across, ran inside a wider steel casing through the top hundred feet. That way it wouldn't grip the soil it passed through, and it would put its load straight onto the rock, not onto the clay.
+
+Work began in late 2020. And within months, the surveyors noticed something strange. The building was sinking faster. Before, it had been settling about an eighth of an inch a year. While the crews installed the casings along Fremont Street, it went at a pace closer to an inch a year.
+
+The fix was causing the problem it was meant to fix. Drilling right next to the slab was disturbing the soil the old piles were standing in.
+
+In August 2021, with thirty-nine of the fifty-two piles in, the engineer in charge of the fix paused the work himself. The city asked them not to start again until it had reviewed a new method. By then, the tower had gone down about another inch. That doesn't sound like much. But by the end, seven inches of the lean at the roof had come from the repair.
+
+Here's a lesson they don't put on the brochure. The worst moment for a foundation is when somebody is working on it.
+
+The team changed how they drilled, and the extra sinking stopped. But the delay had eaten time and money. So the engineers went back and asked: how few piles could do the job? They studied everything from six to fifty-two, and picked eighteen. Six along Mission Street, twelve along Fremont.
+
+The city approved the smaller plan in August 2022.
+
+Then came the jacking. In January 2023, the six piles along Mission were loaded to five hundred kips each. A kip is a thousand pounds, so that's five hundred thousand pounds per pile. In June, the twelve along Fremont did the same. Then all eighteen were raised together to a thousand kips, a hundred kips a day, with the engineer reading the survey data every morning before he allowed the next step.
+
+On June nineteenth, 2023, the last load went on.
+
+And it worked. The settlement stopped. The surveys even showed the building had risen, very slightly, out of the ground.
+
+The city still publishes the measurements. The latest report, from July 2026, shows a flat line. The settling that ran for fifteen years has been stopped for three.
+
+The tower is about seventeen and a half inches lower than when it was started, and about twenty inches at its worst corner.
+
+But it still leans. At the worst, the roof was about thirty inches off to the northwest. Since the fix, it has come back by about two. The engineers expect it to keep straightening, slowly, over many years.
+
+In 2025, the repair won a national award for structural engineering. Which may be the only time a building has won a prize for no longer sinking.
+
+So here's the diagnosis. I call it the six-inch syndrome. Four symptoms.
+
+One. The prediction became a promise. Six inches was the answer to a calculation full of assumptions about the clay. It was treated like a fact. When the first measurement came in at the full six, before anyone moved in, that was the moment to treat the calculation as wrong.
+
+Two. Heavy and cheap don't mix. A concrete tower is the heaviest way to build tall. Stopping the piles in the sand was the cheaper way to hold it up. Each choice was reasonable. Together, they put the most weight on the least certain ground.
+
+Three. The numbers were known before the story was. Crack gauges in 2009. A settlement letter to the city in 2009. The public finding out in 2016. Bad news doesn't get cheaper with age.
+
+Four. The fix has its own failure modes. The repair added seven inches of lean before it took any away. A fix is a construction project, with everything that comes with one.
+
+A six-inch promise. A thirty-inch lean. And a building that, today, has finally stopped going down.
+
+If this post-mortem was worth your time, please like and subscribe. It helps more than you'd think.
+
+The Millennium Tower. San Francisco. Settling since 2006.
+
+Thanks for watching.

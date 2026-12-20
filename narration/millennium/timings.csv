@@ -1,0 +1,2 @@
+started,machine,host,cores,step,concurrency,seconds,units,unit,rate,status,command
+2026-12-20 16:10,cloud,vm,4,transcribe,,330.6,662,audio-s,2.00x realtime,ok,"./transcribe.sh public/millennium/voiceover.wav --model medium --initial_prompt Millennium Tower, Mission Street, Fremont Street, San Francisco, Napa, kips, post-mortem, geotechnical"

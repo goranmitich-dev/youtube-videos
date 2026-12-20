@@ -1,0 +1,41 @@
+San Francisco, twenty sixteen. The tallest apartment tower in the city is a fifty-eight-story glass building on Mission Street. The apartments at the top sell for millions.
+
+That year, the people who live there learn that their building has sunk sixteen inches into the ground.
+
+And it's leaning.
+
+The Millennium Tower is still standing. Nobody has been hurt. The city's engineers say it's safe.
+
+But a building was promised to settle about six inches in its whole life, and it went down almost three times that. Then a hundred-million-dollar fix made it sink faster before it made it stop.
+
+I'm an engineer, and to me it's a project post-mortem. So let's do one.
+
+To understand this building, you first have to understand the ground under it. And the ground under downtown San Francisco is not really ground.
+
+A lot of it used to be the bay. In the eighteen hundreds, the city filled in the shoreline with sand, rubble, and the hulls of abandoned ships. Then it built on top.
+
+So picture a slice of the earth under Mission Street. At the top, that old fill. Below it, soft mud. Then a layer of dense sand, from about forty to ninety feet down. Then a thick layer of old clay, from about ninety feet all the way down to two hundred and twenty. And only then, bedrock.
+
+That clay is the villain of this story. Clay is mostly tiny flat particles with water between them. Press on it, and nothing happens at first. Then, very slowly, the water gets squeezed out, and the clay gets thinner. Engineers call that consolidation. It can take decades. Think of it as a sponge with a lot of patience.
+
+A tall building here has two choices. Drive its piles all the way to bedrock, two hundred feet and more. Or stop them in the sand, and let friction along the piles carry the load. The sand route is cheaper and quicker, and it has held up plenty of buildings in this city. It also means everything you build is sitting on the clay.
+
+The Millennium Tower was started in two thousand six. Fifty-eight stories, six hundred and forty-five feet to the top, and built almost entirely of concrete. When it opened, it was the tallest concrete building in the western United States.
+
+Concrete was a good choice for a home. It's stiff, it's quiet, and it doesn't sway much in the wind. It is also very heavy.
+
+Under all that weight, the engineers put a slab of concrete ten feet thick. And under the slab, about nine hundred and fifty precast concrete piles, each around eighty feet long, driven down into the sand. Not to bedrock.
+
+The geotechnical report did the math on the clay. About one inch of settlement while the tower went up, and about five more over the long term, spread evenly across the slab. Call it six inches, total, over the life of the building.
+
+Six inches on a six-hundred-foot tower is nothing. The pipes and the sidewalks are built to take it. Every building settles a little. The trick is to settle a little.
+
+In February two thousand eight, the concrete frame reached the top. Surveyors measured the slab. The building had already settled six inches.
+
+That's the whole lifetime budget, spent before anyone had moved in. In most projects, finishing early is good news.
+
+By the time the tower was complete, in August two thousand nine, it was down nine inches. By twenty ten, about ten. And it was going at roughly an inch a year.
+
+None of this was a secret to the people building it. In April two thousand nine, the same month the first residents moved in, engineers glued a hundred and three crack gauges to the basement walls. The building's structural engineers wrote to the city about the settlement that year.
+
+The apartments sold. The tower became a landmark on the skyline. And the public didn't hear about any of it for seven years.
