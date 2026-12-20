@@ -12,7 +12,7 @@ const scale = scaleArg ? Number(scaleArg.split("=")[1]) : 0.5;
 const [outDir, ...jobs] = args.filter((a) => !a.startsWith("--"));
 fs.mkdirSync(outDir, { recursive: true });
 
-const serveUrl = await bundle({ entryPoint: path.resolve("src/index.ts"), webpackOverride: (c) => c, enableCaching: true });
+const serveUrl = await bundle({ entryPoint: path.resolve("src/index.ts"), webpackOverride: (c) => c, enableCaching: !process.env.NO_BUNDLE_CACHE });
 // In Claude cloud sessions Remotion can't download its browser: use the preinstalled one (as remotion.config.ts does).
 const cloudShell = "/opt/pw-browsers/chromium_headless_shell";
 const browserExecutable = fs.existsSync(cloudShell) ? cloudShell : null;
