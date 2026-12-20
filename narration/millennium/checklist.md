@@ -27,7 +27,7 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 - [x] Title pause, reminder hold, any key pauses, 20 s end screen
 - [x] On-screen numbers checked against `research.md`
 - [ ] Archival photos found (§9): licenses checked, `photos/CREDITS.md`, no identifiable victims
-- [ ] **Storyboard approved**
+- [x] **Storyboard approved**
 - [ ] In a cloud session: committed and pushed, `build-plan.md` written, owner asked to start a desktop session for the build (unless the desktop is off) (§10a)
 
 ## 5. Build (§7, §13)
