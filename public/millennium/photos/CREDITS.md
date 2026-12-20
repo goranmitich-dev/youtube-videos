@@ -12,4 +12,4 @@ All from Wikimedia Commons. CC BY-SA photos need the credit line in the descript
 | transit-dig-2017.jpg | Millennium tower and construction in SF 10.jpg | Victorgrigas | CC BY-SA 4.0 | 2017-01-14 | S78 |
 | pile-2022.jpg | Millennium Tower adding pile section 1.agr.jpg | ArnoldReinhold | CC BY-SA 4.0 | 2022-02-22 | S115 |
 
-Status 2026-12-20: only tower-2019.jpg downloaded; Commons answered 429 (rate limit) for the rest from the cloud session. Fetch them on the desktop (or later here) by title.
+Status 2026-12-20 (desktop): all seven downloaded, scaled to at most 2400 px. People check: no identifiable people (construction-2006 shows distant workers in hard hats, too small to recognize). construction-2008-mar is cropped on the right to remove the camera date stamp.
