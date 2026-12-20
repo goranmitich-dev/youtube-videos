@@ -20,6 +20,7 @@ Last checked against YouTube: **2026-12-14**.
 | 10 | soyuz11 | Soyuz 11: The Three Cosmonauts Who Died in Space | 10:29 | `lTnilyNY5jI` | private, not scheduled | 5,021 (voiceover) |
 | 11 | keybridge | The Day a Cargo Ship Brought Down a Major American Bridge | 12:08 | Kj7V6YCKoj0 | uploaded private 2026-12-14 (vidIQ); owner releases by hand; 5 Shorts for other platforms (not on YouTube); release files on the desktop | 5,964 (voiceover) |
 | 12 | airace | What If the AI Race Had No Brakes? | 11:52 | `HXDxkjMSW-U` | uploaded private 2026-12-16 (vidIQ), no release time; owner releases by hand; release files on the desktop | 5,480 (voiceover; sound and music reused, 0) |
+| 13 | millennium | The Luxury Skyscraper That's Slowly Sinking (working) | ~11:40 (script) | | in production: script sent for approval 2026-12-19 | |
 
 Order is by production; video numbers in the playbook follow this table. Owners' titles on YouTube often differ from the working title: the YouTube title is the one that counts.
 
