@@ -1,0 +1,1822 @@
+{
+ "fps": 30,
+ "durationInFrames": 20759,
+ "pauses": [
+  {
+   "voiceoverAt": 40.385,
+   "seconds": 2,
+   "videoFrame": 1212
+  },
+  {
+   "voiceoverAt": 226.555,
+   "seconds": 5.8,
+   "videoFrame": 6857
+  },
+  {
+   "voiceoverAt": 662.423,
+   "seconds": 22,
+   "videoFrame": 20107
+  }
+ ],
+ "shots": [
+  {
+   "n": 1,
+   "kind": "shot",
+   "chapter": "A tower that sank sixteen inches",
+   "type": "3D",
+   "visual": "Dusk over downtown San Francisco, low-poly toon: the blue-gray glass tower (58 stories, crystal-cut crown) rising above Mission Street, the bay beyond. Slow push-in. Date tag types on.",
+   "text": "SAN FRANCISCO · 2016",
+   "from": 0,
+   "durationInFrames": 75,
+   "beats": []
+  },
+  {
+   "n": 2,
+   "kind": "shot",
+   "chapter": "A tower that sank sixteen inches",
+   "type": "Archive photo",
+   "visual": "Photo of the Millennium Tower from the street (2016, CC BY-SA), slow zoom up the facade; parchment tag.",
+   "text": "MILLENNIUM TOWER · 58 STORIES",
+   "from": 75,
+   "durationInFrames": 161,
+   "beats": []
+  },
+  {
+   "n": 3,
+   "kind": "shot",
+   "chapter": "A tower that sank sixteen inches",
+   "type": "3D",
+   "visual": "Camera rises up the facade to the top floors; warm lit windows; a price tag card pins to the crown.",
+   "text": "THE TOP FLOORS: $ MILLIONS",
+   "from": 237,
+   "durationInFrames": 86,
+   "beats": []
+  },
+  {
+   "n": 4,
+   "kind": "shot",
+   "chapter": "A tower that sank sixteen inches",
+   "type": "3D",
+   "visual": "Street-level 3D: a depth gauge overlay beside the tower base drops to 16 in as the ground line rises up the base.",
+   "text": "SUNK 16 INCHES",
+   "from": 323,
+   "durationInFrames": 224,
+   "beats": [
+    {
+     "at": 174,
+     "visual": "Same shot: the tower slowly tips a few degrees (northwest), a plumb line stays vertical beside it.",
+     "text": "AND LEANING · TILT EXAGGERATED"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "kind": "shot",
+   "chapter": "A tower that sank sixteen inches",
+   "type": "3D",
+   "visual": "Same tower back upright in daylight, people-free street; calm.",
+   "text": "STILL STANDING",
+   "from": 547,
+   "durationInFrames": 106,
+   "beats": [
+    {
+     "at": 68,
+     "visual": "Check mark.",
+     "text": "NOBODY HURT"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "shot",
+   "chapter": "A tower that sank sixteen inches",
+   "type": "2D",
+   "visual": "City seal-style card (generic, no real seal) with a SAFE stamp in ink.",
+   "text": "CITY ENGINEERS: SAFE",
+   "from": 653,
+   "durationInFrames": 66,
+   "beats": []
+  },
+  {
+   "n": 7,
+   "kind": "shot",
+   "chapter": "A tower that sank sixteen inches",
+   "type": "2D",
+   "visual": "Bar chart: PROMISED 6 IN vs ACTUAL ~17 IN; the second bar keeps growing past the card edge.",
+   "text": "PROMISED 6 IN · WENT ~17 IN",
+   "from": 719,
+   "durationInFrames": 201,
+   "beats": []
+  },
+  {
+   "n": 8,
+   "kind": "shot",
+   "chapter": "A tower that sank sixteen inches",
+   "type": "2D",
+   "visual": "A dollar tag $100 MILLION FIX; a down-arrow speeds up, then a STOP sign slams.",
+   "text": "$100M FIX: FASTER, THEN STOPPED",
+   "from": 920,
+   "durationInFrames": 160,
+   "beats": []
+  },
+  {
+   "n": 9,
+   "kind": "shot",
+   "chapter": "A tower that sank sixteen inches",
+   "type": "2D",
+   "visual": "Post-mortem form with blank fields (PROJECT, ROOT CAUSE, CONTRIBUTING FACTORS, LESSONS); a pen writes PROJECT: MILLENNIUM TOWER.",
+   "text": "PROJECT POST-MORTEM",
+   "from": 1080,
+   "durationInFrames": 132,
+   "beats": [
+    {
+     "at": 105,
+     "visual": "The pen underlines the form's title.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "kind": "pause",
+   "chapter": "A tower that sank sixteen inches",
+   "type": "Title card",
+   "visual": "Parchment title card.",
+   "text": "THE LUXURY SKYSCRAPER THAT'S SLOWLY SINKING",
+   "from": 1211,
+   "durationInFrames": 73,
+   "beats": []
+  },
+  {
+   "n": 11,
+   "kind": "shot",
+   "chapter": "The ground under San Francisco",
+   "type": "3D",
+   "visual": "Camera sinks from street level through the pavement into a cutaway of the ground under the tower (dark, unlit soil block).",
+   "text": "THE GROUND UNDER IT",
+   "from": 1284,
+   "durationInFrames": 243,
+   "beats": [
+    {
+     "at": 119,
+     "visual": "Word GROUND with quote marks that pop on.",
+     "text": "\"GROUND\""
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "kind": "shot",
+   "chapter": "The ground under San Francisco",
+   "type": "2D",
+   "visual": "Map of the San Francisco shoreline: the 1850s shoreline as a dashed line well inland of today's; the tower's site pinned in what was water.",
+   "text": "THIS WAS THE BAY",
+   "from": 1527,
+   "durationInFrames": 295,
+   "beats": [
+    {
+     "at": 58,
+     "visual": "Same map: the old cove fills in (sand, rubble), the outline of an old ship hull buried in the fill.",
+     "text": "1800s · FILLED IN"
+    },
+    {
+     "at": 239,
+     "visual": "City blocks draw on top of the fill.",
+     "text": "THEN THE CITY"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "kind": "shot",
+   "chapter": "The ground under San Francisco",
+   "type": "3D",
+   "visual": "Cutaway soil column under Mission Street, tower on top; layers start blank.",
+   "text": "A SLICE UNDER MISSION STREET",
+   "from": 1822,
+   "durationInFrames": 202,
+   "beats": [
+    {
+     "at": 87,
+     "visual": "Top layer fills in brown-gray with debris flecks; label.",
+     "text": "FILL"
+    },
+    {
+     "at": 146,
+     "visual": "Next layer: dark soft mud.",
+     "text": "BAY MUD"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "kind": "shot",
+   "chapter": "The ground under San Francisco",
+   "type": "3D",
+   "visual": "Tan sand layer; depth ruler on the side marks 40–90 FT.",
+   "text": "DENSE SAND · 40–90 FT",
+   "from": 2024,
+   "durationInFrames": 134,
+   "beats": []
+  },
+  {
+   "n": 15,
+   "kind": "shot",
+   "chapter": "The ground under San Francisco",
+   "type": "3D",
+   "visual": "Thick blue-gray clay layer; ruler 90–220 FT. The camera follows the ruler down.",
+   "text": "OLD CLAY · 90–220 FT",
+   "from": 2158,
+   "durationInFrames": 177,
+   "beats": []
+  },
+  {
+   "n": 16,
+   "kind": "shot",
+   "chapter": "The ground under San Francisco",
+   "type": "3D",
+   "visual": "Bedrock at the bottom, hard dark gray, cracked texture.",
+   "text": "BEDROCK · ~220 FT",
+   "from": 2335,
+   "durationInFrames": 74,
+   "beats": []
+  },
+  {
+   "n": 17,
+   "kind": "shot",
+   "chapter": "The ground under San Francisco",
+   "type": "2D",
+   "visual": "Clay layer highlighted in red outline; villain card.",
+   "text": "THE VILLAIN: THE CLAY",
+   "from": 2409,
+   "durationInFrames": 83,
+   "beats": []
+  },
+  {
+   "n": 18,
+   "kind": "shot",
+   "chapter": "The ground under San Francisco",
+   "type": "2D",
+   "visual": "Microscope view: flat plate-like clay particles stacked loosely with blue water between them.",
+   "text": "FLAT PARTICLES + WATER",
+   "from": 2492,
+   "durationInFrames": 108,
+   "beats": []
+  },
+  {
+   "n": 19,
+   "kind": "shot",
+   "chapter": "The ground under San Francisco",
+   "type": "2D",
+   "visual": "A weight arrow presses on the stack; nothing moves; a clock starts.",
+   "text": "PRESS: NOTHING HAPPENS",
+   "from": 2600,
+   "durationInFrames": 78,
+   "beats": []
+  },
+  {
+   "n": 20,
+   "kind": "shot",
+   "chapter": "The ground under San Francisco",
+   "type": "2D",
+   "visual": "Water droplets slowly escape sideways; the stack thins.",
+   "text": "WATER OUT · CLAY THINNER",
+   "from": 2678,
+   "durationInFrames": 154,
+   "beats": []
+  },
+  {
+   "n": 21,
+   "kind": "shot",
+   "chapter": "The ground under San Francisco",
+   "type": "2D kinetic",
+   "visual": "Term card.",
+   "text": "CONSOLIDATION",
+   "from": 2831,
+   "durationInFrames": 111,
+   "beats": [
+    {
+     "at": 69,
+     "visual": "Calendar pages flipping, years.",
+     "text": "DECADES"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "kind": "shot",
+   "chapter": "The ground under San Francisco",
+   "type": "2D",
+   "visual": "A kitchen sponge under a book, slowly flattening; a clock face beside it.",
+   "text": "A PATIENT SPONGE",
+   "from": 2942,
+   "durationInFrames": 97,
+   "beats": []
+  },
+  {
+   "n": 23,
+   "kind": "shot",
+   "chapter": "The ground under San Francisco",
+   "type": "3D",
+   "visual": "Soil cutaway with two ghost buildings on top, left and right.",
+   "text": "TWO CHOICES",
+   "from": 3039,
+   "durationInFrames": 71,
+   "beats": []
+  },
+  {
+   "n": 24,
+   "kind": "shot",
+   "chapter": "The ground under San Francisco",
+   "type": "3D",
+   "visual": "Left building: piles run all the way down to bedrock.",
+   "text": "A: PILES TO BEDROCK · 200+ FT",
+   "from": 3110,
+   "durationInFrames": 118,
+   "beats": []
+  },
+  {
+   "n": 25,
+   "kind": "shot",
+   "chapter": "The ground under San Francisco",
+   "type": "3D",
+   "visual": "Right building: shorter piles stop in the sand; small friction arrows along each pile.",
+   "text": "B: STOP IN THE SAND · FRICTION",
+   "from": 3229,
+   "durationInFrames": 130,
+   "beats": []
+  },
+  {
+   "n": 26,
+   "kind": "shot",
+   "chapter": "The ground under San Francisco",
+   "type": "2D",
+   "visual": "Ledger card: B cheaper, B quicker, plenty of buildings on it (small skyline icons).",
+   "text": "CHEAPER · QUICKER · COMMON",
+   "from": 3358,
+   "durationInFrames": 146,
+   "beats": []
+  },
+  {
+   "n": 27,
+   "kind": "shot",
+   "chapter": "The ground under San Francisco",
+   "type": "3D",
+   "visual": "Camera tilts down under the right building to the clay layer beneath the pile tips; the clay glows faintly.",
+   "text": "...ON TOP OF THE CLAY",
+   "from": 3505,
+   "durationInFrames": 117,
+   "beats": []
+  },
+  {
+   "n": 28,
+   "kind": "shot",
+   "chapter": "A six-inch promise",
+   "type": "Archive photo",
+   "visual": "Construction photo of the tower rising (2006–2008, Commons), slow zoom; date tag.",
+   "text": "STARTED 2006",
+   "from": 3622,
+   "durationInFrames": 78,
+   "beats": []
+  },
+  {
+   "n": 29,
+   "kind": "shot",
+   "chapter": "A six-inch promise",
+   "type": "3D",
+   "visual": "The low-poly tower builds floor by floor in fast time-lapse; dimension callouts draw on.",
+   "text": "58 STORIES · 645 FT · CONCRETE",
+   "from": 3700,
+   "durationInFrames": 202,
+   "beats": []
+  },
+  {
+   "n": 30,
+   "kind": "shot",
+   "chapter": "A six-inch promise",
+   "type": "2D",
+   "visual": "Map of the western U.S. with a small tower pin in San Francisco.",
+   "text": "TALLEST CONCRETE BUILDING IN THE WEST",
+   "from": 3901,
+   "durationInFrames": 133,
+   "beats": []
+  },
+  {
+   "n": 31,
+   "kind": "shot",
+   "chapter": "A six-inch promise",
+   "type": "3D",
+   "visual": "Interior cutaway of one floor: a living room, calm; the core walls shown thick.",
+   "text": "CONCRETE: GOOD FOR A HOME",
+   "from": 4034,
+   "durationInFrames": 61,
+   "beats": []
+  },
+  {
+   "n": 32,
+   "kind": "shot",
+   "chapter": "A six-inch promise",
+   "type": "2D",
+   "visual": "Three icons tick on: STIFF, QUIET, LITTLE SWAY (a tiny wind arrow bounces off).",
+   "text": "STIFF · QUIET · LITTLE SWAY",
+   "from": 4096,
+   "durationInFrames": 108,
+   "beats": []
+  },
+  {
+   "n": 33,
+   "kind": "shot",
+   "chapter": "A six-inch promise",
+   "type": "2D",
+   "visual": "A scale tips hard under a concrete block.",
+   "text": "ALSO VERY HEAVY",
+   "from": 4204,
+   "durationInFrames": 68,
+   "beats": []
+  },
+  {
+   "n": 34,
+   "kind": "shot",
+   "chapter": "A six-inch promise",
+   "type": "3D",
+   "visual": "Cutaway: under the tower, a 10-ft concrete slab (mat) appears with a thickness callout.",
+   "text": "10-FT CONCRETE SLAB",
+   "from": 4271,
+   "durationInFrames": 141,
+   "beats": []
+  },
+  {
+   "n": 35,
+   "kind": "shot",
+   "chapter": "A six-inch promise",
+   "type": "3D",
+   "visual": "Under the slab, a forest of piles drops in (instanced), down into the sand layer; counter runs to ~950; length callout ~80 FT.",
+   "text": "~950 PILES · ~80 FT",
+   "from": 4413,
+   "durationInFrames": 280,
+   "beats": [
+    {
+     "at": 248,
+     "visual": "Camera drops below the pile tips: a big empty gap of clay down to bedrock; red X at the rock.",
+     "text": "NOT TO BEDROCK"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "kind": "shot",
+   "chapter": "A six-inch promise",
+   "type": "2D",
+   "visual": "Geotechnical report cover (generic, 2005) opens to a calculation page.",
+   "text": "THE GEOTECH REPORT, 2005",
+   "from": 4692,
+   "durationInFrames": 87,
+   "beats": []
+  },
+  {
+   "n": 37,
+   "kind": "shot",
+   "chapter": "A six-inch promise",
+   "type": "2D",
+   "visual": "Calculation lines write themselves: ~1 IN DURING CONSTRUCTION + ~5 IN LONG TERM, UNIFORM.",
+   "text": "1 IN + 5 IN · EVENLY",
+   "from": 4779,
+   "durationInFrames": 215,
+   "beats": []
+  },
+  {
+   "n": 38,
+   "kind": "shot",
+   "chapter": "A six-inch promise",
+   "type": "2D",
+   "visual": "Sum line underlined; a stamp lands beside it.",
+   "text": "= ~6 INCHES, LIFETIME",
+   "from": 4994,
+   "durationInFrames": 106,
+   "beats": []
+  },
+  {
+   "n": 39,
+   "kind": "shot",
+   "chapter": "A six-inch promise",
+   "type": "2D",
+   "visual": "To-scale drawing: 600-ft tower, a 6-in mark at the base too small to see until a zoom bubble shows it.",
+   "text": "6 IN ON 600 FT = NOTHING",
+   "from": 5100,
+   "durationInFrames": 101,
+   "beats": []
+  },
+  {
+   "n": 40,
+   "kind": "shot",
+   "chapter": "A six-inch promise",
+   "type": "2D",
+   "visual": "Pipes and sidewalk at the building edge with flexible joints; green checks.",
+   "text": "BUILT TO TAKE IT",
+   "from": 5200,
+   "durationInFrames": 82,
+   "beats": []
+  },
+  {
+   "n": 41,
+   "kind": "shot",
+   "chapter": "A six-inch promise",
+   "type": "2D kinetic",
+   "visual": "Card text.",
+   "text": "EVERY BUILDING SETTLES",
+   "from": 5282,
+   "durationInFrames": 120,
+   "beats": [
+    {
+     "at": 48,
+     "visual": "Second line underlines A LITTLE.",
+     "text": "...A LITTLE"
+    }
+   ]
+  },
+  {
+   "n": 42,
+   "kind": "shot",
+   "chapter": "Six inches before move-in",
+   "type": "Archive photo",
+   "visual": "Construction photo, early 2008, frame near the top (public domain); date tag.",
+   "text": "FEB 2008 · FRAME TOPPED OUT",
+   "from": 5402,
+   "durationInFrames": 116,
+   "beats": []
+  },
+  {
+   "n": 43,
+   "kind": "shot",
+   "chapter": "Six inches before move-in",
+   "type": "3D",
+   "visual": "Survey crew icons with a level and tripod in the basement (no faces); a laser line across the slab.",
+   "text": "SURVEY",
+   "from": 5518,
+   "durationInFrames": 146,
+   "beats": [
+    {
+     "at": 54,
+     "visual": "Settlement gauge overlay: a needle drops to 6 IN; the 6-IN LIFETIME line flashes.",
+     "text": "ALREADY 6 IN"
+    }
+   ]
+  },
+  {
+   "n": 44,
+   "kind": "shot",
+   "chapter": "Six inches before move-in",
+   "type": "2D",
+   "visual": "Budget bar: LIFETIME SETTLEMENT BUDGET fills to 100% with a 'MOVE-IN' marker still ahead on the timeline.",
+   "text": "WHOLE BUDGET · BEFORE MOVE-IN",
+   "from": 5664,
+   "durationInFrames": 123,
+   "beats": []
+  },
+  {
+   "n": 45,
+   "kind": "shot",
+   "chapter": "Six inches before move-in",
+   "type": "2D kinetic",
+   "visual": "Card: AHEAD OF SCHEDULE with a party-horn icon that droops.",
+   "text": "AHEAD OF SCHEDULE",
+   "from": 5787,
+   "durationInFrames": 95,
+   "beats": []
+  },
+  {
+   "n": 46,
+   "kind": "shot",
+   "chapter": "Six inches before move-in",
+   "type": "2D",
+   "visual": "Settlement chart (redrawn from the city's monitoring data): the line from 2006 drops; a marker at AUG 2009, 9 IN.",
+   "text": "AUG 2009 · 9 IN",
+   "from": 5882,
+   "durationInFrames": 220,
+   "beats": [
+    {
+     "at": 160,
+     "visual": "Same chart: marker at 2010, ~10 IN.",
+     "text": "2010 · ~10 IN"
+    }
+   ]
+  },
+  {
+   "n": 47,
+   "kind": "shot",
+   "chapter": "Six inches before move-in",
+   "type": "2D",
+   "visual": "A slope tag on the line.",
+   "text": "~1 IN PER YEAR",
+   "from": 6102,
+   "durationInFrames": 88,
+   "beats": []
+  },
+  {
+   "n": 48,
+   "kind": "shot",
+   "chapter": "Six inches before move-in",
+   "type": "2D kinetic",
+   "visual": "Card.",
+   "text": "NOT A SECRET",
+   "from": 6190,
+   "durationInFrames": 74,
+   "beats": []
+  },
+  {
+   "n": 49,
+   "kind": "shot",
+   "chapter": "Six inches before move-in",
+   "type": "3D",
+   "visual": "Basement wall cutaway: small crack gauges (plastic plates with grids) pop onto the walls one after another; counter to 103; date tag.",
+   "text": "APRIL 2009 · 103 CRACK GAUGES",
+   "from": 6265,
+   "durationInFrames": 244,
+   "beats": []
+  },
+  {
+   "n": 50,
+   "kind": "shot",
+   "chapter": "Six inches before move-in",
+   "type": "2D",
+   "visual": "An envelope addressed to the city building department slides across the desk; 2009 postmark. No names.",
+   "text": "2009 · LETTER TO THE CITY",
+   "from": 6508,
+   "durationInFrames": 124,
+   "beats": []
+  },
+  {
+   "n": 51,
+   "kind": "shot",
+   "chapter": "Six inches before move-in",
+   "type": "Archive photo",
+   "visual": "The finished tower on the skyline (2019 photo), slow zoom; SOLD stickers land on its windows.",
+   "text": "SOLD",
+   "from": 6632,
+   "durationInFrames": 117,
+   "beats": [
+    {
+     "at": 39,
+     "visual": "Tag on the same photo.",
+     "text": "A LANDMARK"
+    }
+   ]
+  },
+  {
+   "n": 52,
+   "kind": "shot",
+   "chapter": "Six inches before move-in",
+   "type": "2D",
+   "visual": "Calendar strip 2009 → 2016 slides past; a closed curtain over the chart.",
+   "text": "7 YEARS OF QUIET",
+   "from": 6749,
+   "durationInFrames": 107,
+   "beats": []
+  },
+  {
+   "n": 53,
+   "kind": "pause",
+   "chapter": "Six inches before move-in",
+   "type": "2D",
+   "visual": "Like-and-subscribe card (separate clip remind.mp3, 5.33 s, starts 0.4 s in) with the LIKE / SUBSCRIBE / bell click demo.",
+   "text": "LIKING THIS VIDEO?",
+   "from": 6857,
+   "durationInFrames": 198,
+   "beats": []
+  },
+  {
+   "n": 54,
+   "kind": "shot",
+   "chapter": "Sinking and leaning",
+   "type": "2D",
+   "visual": "Generic headline cards stack up (no outlet logos), 2016.",
+   "text": "2016 · THE STORY BREAKS",
+   "from": 7055,
+   "durationInFrames": 139,
+   "beats": [
+    {
+     "at": 86,
+     "visual": "Depth gauge snaps to 16 IN.",
+     "text": "16 IN DOWN"
+    }
+   ]
+  },
+  {
+   "n": 55,
+   "kind": "shot",
+   "chapter": "Sinking and leaning",
+   "type": "3D",
+   "visual": "Top-down view of the slab with a heat map of settlement (deeper in the northwest corner); an arrow points northwest.",
+   "text": "UNEVEN · TIPPING NORTHWEST",
+   "from": 7193,
+   "durationInFrames": 230,
+   "beats": [
+    {
+     "at": 178,
+     "visual": "Card.",
+     "text": "ABOUT A LEAN"
+    }
+   ]
+  },
+  {
+   "n": 56,
+   "kind": "shot",
+   "chapter": "Sinking and leaning",
+   "type": "3D",
+   "visual": "Close on the slab edge: one side 2 in lower; a tiny level bubble off-center.",
+   "text": "BASE TILT ~2 IN",
+   "from": 7423,
+   "durationInFrames": 127,
+   "beats": []
+  },
+  {
+   "n": 57,
+   "kind": "shot",
+   "chapter": "Sinking and leaning",
+   "type": "3D",
+   "visual": "Pull back to the whole tower as a lever arm, pivot at the base (tilt exaggerated).",
+   "text": "A VERY LONG LEVER",
+   "from": 7550,
+   "durationInFrames": 79,
+   "beats": []
+  },
+  {
+   "n": 58,
+   "kind": "shot",
+   "chapter": "Sinking and leaning",
+   "type": "2D",
+   "visual": "Diagram: 2 IN at the base, a triangle grows up the height to > 1 FT at the roof.",
+   "text": "2 IN → 1 FT+ AT THE ROOF",
+   "from": 7628,
+   "durationInFrames": 110,
+   "beats": []
+  },
+  {
+   "n": 59,
+   "kind": "shot",
+   "chapter": "Sinking and leaning",
+   "type": "2D",
+   "visual": "Roof plan: arrows 14 IN WEST, 6 IN NORTH; date tag 2017.",
+   "text": "2017 · ROOF 14 IN W · 6 IN N",
+   "from": 7738,
+   "durationInFrames": 162,
+   "beats": []
+  },
+  {
+   "n": 60,
+   "kind": "shot",
+   "chapter": "Sinking and leaning",
+   "type": "2D",
+   "visual": "Tolerance gauge: green band up to 6 IN, the tower's needle beyond it.",
+   "text": "TOLERANCE: ~6 IN",
+   "from": 7900,
+   "durationInFrames": 285,
+   "beats": [
+    {
+     "at": 190,
+     "visual": "Needle keeps creeping.",
+     "text": "PAST IT · STILL GOING"
+    }
+   ]
+  },
+  {
+   "n": 61,
+   "kind": "shot",
+   "chapter": "Sinking and leaning",
+   "type": "2D kinetic",
+   "visual": "Card with a pointing-finger icon.",
+   "text": "WHOSE FAULT?",
+   "from": 8185,
+   "durationInFrames": 127,
+   "beats": [
+    {
+     "at": 79,
+     "visual": "Split screen: STORY 1 | STORY 2.",
+     "text": "TWO STORIES"
+    }
+   ]
+  },
+  {
+   "n": 62,
+   "kind": "shot",
+   "chapter": "Sinking and leaning",
+   "type": "Archive photo",
+   "visual": "Photo of the transit center construction right next to the tower (2017, CC BY-SA), slow pan; tag.",
+   "text": "THE DEVELOPER'S STORY",
+   "from": 8312,
+   "durationInFrames": 208,
+   "beats": []
+  },
+  {
+   "n": 63,
+   "kind": "shot",
+   "chapter": "Sinking and leaning",
+   "type": "3D",
+   "visual": "Toon excavation next door: pumps drawing groundwater, a deep pit, old timber piles pulled out.",
+   "text": "PUMPING · DIGGING · PULLING PILES",
+   "from": 8519,
+   "durationInFrames": 134,
+   "beats": []
+  },
+  {
+   "n": 64,
+   "kind": "shot",
+   "chapter": "Sinking and leaning",
+   "type": "2D",
+   "visual": "Speech card with quotes; arrow from the dig to the tower.",
+   "text": "\"CONSTRUCTION BY OTHERS\"",
+   "from": 8653,
+   "durationInFrames": 151,
+   "beats": []
+  },
+  {
+   "n": 65,
+   "kind": "shot",
+   "chapter": "Sinking and leaning",
+   "type": "2D",
+   "visual": "Settlement chart: the line already at ~10 IN before a 2010 DIG STARTS marker.",
+   "text": "THE TRANSIT AGENCY'S STORY · ~10 IN BEFORE THE DIG",
+   "from": 8804,
+   "durationInFrames": 182,
+   "beats": []
+  },
+  {
+   "n": 66,
+   "kind": "shot",
+   "chapter": "Sinking and leaning",
+   "type": "3D",
+   "visual": "A wall of 181 big round concrete piles (7 ft across) drills down to bedrock between the dig and the tower.",
+   "text": "181 PILES · 7 FT · TO BEDROCK",
+   "from": 8987,
+   "durationInFrames": 250,
+   "beats": []
+  },
+  {
+   "n": 67,
+   "kind": "shot",
+   "chapter": "Sinking and leaning",
+   "type": "3D",
+   "visual": "Neighboring towers (generic tall silhouettes) with piles all the way to rock; the Millennium Tower's piles stop short.",
+   "text": "NEIGHBORS: PILES TO BEDROCK",
+   "from": 9237,
+   "durationInFrames": 114,
+   "beats": []
+  },
+  {
+   "n": 68,
+   "kind": "shot",
+   "chapter": "Sinking and leaning",
+   "type": "2D",
+   "visual": "Speech card; arrow from the heavy tower to its short piles.",
+   "text": "\"HEAVY BUILDING · NO ROCK\"",
+   "from": 9350,
+   "durationInFrames": 167,
+   "beats": []
+  },
+  {
+   "n": 69,
+   "kind": "shot",
+   "chapter": "Sinking and leaning",
+   "type": "2D",
+   "visual": "Both cards slide into a courthouse icon.",
+   "text": "TO COURT",
+   "from": 9517,
+   "durationInFrames": 124,
+   "beats": [
+    {
+     "at": 50,
+     "visual": "Lawsuit card appears.",
+     "text": "HOMEOWNERS SUE"
+    },
+    {
+     "at": 88,
+     "visual": "Second lawsuit card.",
+     "text": "THE CITY SUES"
+    }
+   ]
+  },
+  {
+   "n": 70,
+   "kind": "shot",
+   "chapter": "Sinking and leaning",
+   "type": "2D",
+   "visual": "A web of arrows between many generic boxes (DEVELOPER, DESIGNERS, BUILDER, TRANSIT AGENCY, CITY, HOMEOWNERS); a lawyer's briefcase grows larger.",
+   "text": "EVERYONE NAMED SOMEONE",
+   "from": 9641,
+   "durationInFrames": 196,
+   "beats": []
+  },
+  {
+   "n": 71,
+   "kind": "shot",
+   "chapter": "Is it safe in an earthquake?",
+   "type": "2D kinetic",
+   "visual": "Card.",
+   "text": "A MORE URGENT QUESTION",
+   "from": 9838,
+   "durationInFrames": 85,
+   "beats": []
+  },
+  {
+   "n": 72,
+   "kind": "shot",
+   "chapter": "Is it safe in an earthquake?",
+   "type": "3D",
+   "visual": "The leaning tower with a seismograph trace running across the bottom of the frame.",
+   "text": "CAN IT SURVIVE A BIG ONE?",
+   "from": 9922,
+   "durationInFrames": 97,
+   "beats": []
+  },
+  {
+   "n": 73,
+   "kind": "shot",
+   "chapter": "Is it safe in an earthquake?",
+   "type": "2D",
+   "visual": "Three expert cards (silhouettes, no names) around a review table.",
+   "text": "3 OUTSIDE EXPERTS",
+   "from": 10019,
+   "durationInFrames": 109,
+   "beats": []
+  },
+  {
+   "n": 74,
+   "kind": "shot",
+   "chapter": "Is it safe in an earthquake?",
+   "type": "3D",
+   "visual": "Wireframe computer model of the tower, tilted, shaking with a 1906-sized ground motion trace.",
+   "text": "MODEL · TILTED + SETTLED · 1906-SIZE SHAKING",
+   "from": 10128,
+   "durationInFrames": 285,
+   "beats": []
+  },
+  {
+   "n": 75,
+   "kind": "shot",
+   "chapter": "Is it safe in an earthquake?",
+   "type": "2D",
+   "visual": "Report card, 2017, with a big YES.",
+   "text": "2017 · YES",
+   "from": 10412,
+   "durationInFrames": 89,
+   "beats": []
+  },
+  {
+   "n": 76,
+   "kind": "shot",
+   "chapter": "Is it safe in an earthquake?",
+   "type": "2D",
+   "visual": "Checklist: EARTHQUAKE RESISTANCE → OK.",
+   "text": "SETTLEMENT DIDN'T HURT IT",
+   "from": 10501,
+   "durationInFrames": 121,
+   "beats": []
+  },
+  {
+   "n": 77,
+   "kind": "shot",
+   "chapter": "Is it safe in an earthquake?",
+   "type": "2D kinetic",
+   "visual": "Card.",
+   "text": "A REAL TEST ON FILE",
+   "from": 10622,
+   "durationInFrames": 75,
+   "beats": []
+  },
+  {
+   "n": 78,
+   "kind": "shot",
+   "chapter": "Is it safe in an earthquake?",
+   "type": "3D",
+   "visual": "Tower cutaway with 32 small sensor dots on 10 floors; a seismograph trace for Napa 2014; roof motion readout under 1.2 IN.",
+   "text": "32 SENSORS · NAPA 2014 · ROOF < 1.2 IN",
+   "from": 10696,
+   "durationInFrames": 239,
+   "beats": []
+  },
+  {
+   "n": 79,
+   "kind": "shot",
+   "chapter": "Is it safe in an earthquake?",
+   "type": "2D kinetic",
+   "visual": "Card.",
+   "text": "THE CAUSE",
+   "from": 10935,
+   "durationInFrames": 127,
+   "beats": [
+    {
+     "at": 73,
+     "visual": "Pile close-up, intact, green check.",
+     "text": "NOT THE PILES"
+    }
+   ]
+  },
+  {
+   "n": 80,
+   "kind": "shot",
+   "chapter": "Is it safe in an earthquake?",
+   "type": "3D",
+   "visual": "Camera drops to the clay layer, which glows; ruler 90–220 FT.",
+   "text": "THE OLD CLAY · 90–220 FT",
+   "from": 11062,
+   "durationInFrames": 120,
+   "beats": []
+  },
+  {
+   "n": 81,
+   "kind": "shot",
+   "chapter": "Is it safe in an earthquake?",
+   "type": "3D",
+   "visual": "Load arrows from the tower through the piles into the clay below the tips; pressure bulb spreads in the clay.",
+   "text": "WEIGHT ONTO THE CLAY",
+   "from": 11182,
+   "durationInFrames": 150,
+   "beats": []
+  },
+  {
+   "n": 82,
+   "kind": "shot",
+   "chapter": "Is it safe in an earthquake?",
+   "type": "2D",
+   "visual": "Back to the particle diagram: water slowly escaping.",
+   "text": "SQUEEZING OUT WATER",
+   "from": 11332,
+   "durationInFrames": 106,
+   "beats": [
+    {
+     "at": 63,
+     "visual": "Rate tag.",
+     "text": "~1 IN PER YEAR"
+    }
+   ]
+  },
+  {
+   "n": 83,
+   "kind": "shot",
+   "chapter": "Is it safe in an earthquake?",
+   "type": "2D",
+   "visual": "Green check SAFE, then the settlement line beside it keeps heading down off the edge of the chart.",
+   "text": "SAFE",
+   "from": 11438,
+   "durationInFrames": 120,
+   "beats": [
+    {
+     "at": 46,
+     "visual": "Tag on the falling line.",
+     "text": "NOT GOING TO STOP"
+    }
+   ]
+  },
+  {
+   "n": 84,
+   "kind": "shot",
+   "chapter": "The fix that made it worse",
+   "type": "2D",
+   "visual": "Engineering drawings stack up; calendar years flip 2014 → 2019.",
+   "text": "YEARS OF DESIGN",
+   "from": 11558,
+   "durationInFrames": 71,
+   "beats": []
+  },
+  {
+   "n": 85,
+   "kind": "shot",
+   "chapter": "The fix that made it worse",
+   "type": "2D",
+   "visual": "Line drawing: a car with a flat tire, a bumper jack set beside the wheel.",
+   "text": "A BUMPER JACK BY A FLAT TIRE",
+   "from": 11629,
+   "durationInFrames": 196,
+   "beats": []
+  },
+  {
+   "n": 86,
+   "kind": "shot",
+   "chapter": "The fix that made it worse",
+   "type": "3D",
+   "visual": "Street plan from above: Mission Street (north) and Fremont Street (west) sidewalks along the tower; 52 dots drop in along both.",
+   "text": "52 NEW PILES · MISSION + FREMONT",
+   "from": 11825,
+   "durationInFrames": 258,
+   "beats": [
+    {
+     "at": 209,
+     "visual": "Side cutaway: the new piles run all the way down.",
+     "text": "ALL THE WAY"
+    }
+   ]
+  },
+  {
+   "n": 87,
+   "kind": "shot",
+   "chapter": "The fix that made it worse",
+   "type": "3D",
+   "visual": "Ruler: 300 FT; the pile tips socket 30+ FT into the rock.",
+   "text": "~300 FT · 30+ FT INTO ROCK",
+   "from": 12083,
+   "durationInFrames": 111,
+   "beats": []
+  },
+  {
+   "n": 88,
+   "kind": "shot",
+   "chapter": "The fix that made it worse",
+   "type": "3D",
+   "visual": "A new concrete collar pours around the edge of the old slab; jacks on top of the new piles push up under it.",
+   "text": "NEW COLLAR · TIED IN · JACKED",
+   "from": 12194,
+   "durationInFrames": 190,
+   "beats": []
+  },
+  {
+   "n": 89,
+   "kind": "shot",
+   "chapter": "The fix that made it worse",
+   "type": "3D",
+   "visual": "Close on the corner: the collar resting on the new piles like a crutch.",
+   "text": "A CRUTCH ON BEDROCK",
+   "from": 12383,
+   "durationInFrames": 107,
+   "beats": []
+  },
+  {
+   "n": 90,
+   "kind": "shot",
+   "chapter": "The fix that made it worse",
+   "type": "2D kinetic",
+   "visual": "Card with a light bulb.",
+   "text": "ONE CLEVER DETAIL",
+   "from": 12490,
+   "durationInFrames": 66,
+   "beats": []
+  },
+  {
+   "n": 91,
+   "kind": "shot",
+   "chapter": "The fix that made it worse",
+   "type": "2D",
+   "visual": "Section drawing: a 24-in steel pipe pile inside a 36-in casing through the top ~100 ft.",
+   "text": "2-FT PILE · WIDER CASING · TOP ~100 FT",
+   "from": 12556,
+   "durationInFrames": 210,
+   "beats": []
+  },
+  {
+   "n": 92,
+   "kind": "shot",
+   "chapter": "The fix that made it worse",
+   "type": "2D",
+   "visual": "Arrows: the soil slides past the casing (no grip); load arrow straight down to the rock, a crossed-out arrow into the clay.",
+   "text": "LOAD TO ROCK · NOT TO CLAY",
+   "from": 12766,
+   "durationInFrames": 206,
+   "beats": []
+  },
+  {
+   "n": 93,
+   "kind": "shot",
+   "chapter": "The fix that made it worse",
+   "type": "Archive photo",
+   "visual": "Photo of a new pile section being added at the tower (2022, CC BY-SA), slow zoom; tag. No identifiable people.",
+   "text": "LATE 2020 · WORK BEGINS",
+   "from": 12973,
+   "durationInFrames": 63,
+   "beats": []
+  },
+  {
+   "n": 94,
+   "kind": "shot",
+   "chapter": "The fix that made it worse",
+   "type": "2D",
+   "visual": "Survey readout screen; a red dot blinks.",
+   "text": "SOMETHING STRANGE",
+   "from": 13035,
+   "durationInFrames": 104,
+   "beats": []
+  },
+  {
+   "n": 95,
+   "kind": "shot",
+   "chapter": "The fix that made it worse",
+   "type": "2D",
+   "visual": "Settlement chart (monitoring data): the line bends down more steeply in 2021.",
+   "text": "SINKING FASTER",
+   "from": 13139,
+   "durationInFrames": 75,
+   "beats": []
+  },
+  {
+   "n": 96,
+   "kind": "shot",
+   "chapter": "The fix that made it worse",
+   "type": "2D",
+   "visual": "Rate dial at 1/8 IN PER YEAR.",
+   "text": "BEFORE: ~1/8 IN / YEAR",
+   "from": 13215,
+   "durationInFrames": 109,
+   "beats": []
+  },
+  {
+   "n": 97,
+   "kind": "shot",
+   "chapter": "The fix that made it worse",
+   "type": "2D",
+   "visual": "Dial swings to nearly 1 IN PER YEAR; Fremont Street label.",
+   "text": "DURING CASINGS: ~1 IN / YEAR PACE",
+   "from": 13323,
+   "durationInFrames": 176,
+   "beats": []
+  },
+  {
+   "n": 98,
+   "kind": "shot",
+   "chapter": "The fix that made it worse",
+   "type": "2D kinetic",
+   "visual": "Card: the word FIX with a loop arrow pointing back at itself.",
+   "text": "THE FIX CAUSED THE PROBLEM",
+   "from": 13499,
+   "durationInFrames": 101,
+   "beats": []
+  },
+  {
+   "n": 99,
+   "kind": "shot",
+   "chapter": "The fix that made it worse",
+   "type": "3D",
+   "visual": "Close on a drill beside the slab; ripples spread through the sand around the old pile tips.",
+   "text": "DISTURBING THE SOIL",
+   "from": 13600,
+   "durationInFrames": 152,
+   "beats": []
+  },
+  {
+   "n": 100,
+   "kind": "shot",
+   "chapter": "The fix that made it worse",
+   "type": "2D",
+   "visual": "Pile tally 39 / 52; a PAUSED stamp in ink lands.",
+   "text": "AUG 2021 · 39 OF 52 · PAUSED",
+   "from": 13752,
+   "durationInFrames": 223,
+   "beats": []
+  },
+  {
+   "n": 101,
+   "kind": "shot",
+   "chapter": "The fix that made it worse",
+   "type": "2D",
+   "visual": "Letter from the city building department (generic): WAIT FOR REVIEW.",
+   "text": "CITY: DON'T RESTART YET",
+   "from": 13975,
+   "durationInFrames": 125,
+   "beats": []
+  },
+  {
+   "n": 102,
+   "kind": "shot",
+   "chapter": "The fix that made it worse",
+   "type": "2D",
+   "visual": "Gauge ticks down one more inch.",
+   "text": "+~1 IN",
+   "from": 14100,
+   "durationInFrames": 157,
+   "beats": [
+    {
+     "at": 109,
+     "visual": "Small text.",
+     "text": "DOESN'T SOUND LIKE MUCH"
+    }
+   ]
+  },
+  {
+   "n": 103,
+   "kind": "shot",
+   "chapter": "The fix that made it worse",
+   "type": "2D",
+   "visual": "Roof lean bar: 7 IN of it colored differently and labeled FROM THE REPAIR.",
+   "text": "7 IN OF THE LEAN: FROM THE REPAIR",
+   "from": 14257,
+   "durationInFrames": 143,
+   "beats": []
+  },
+  {
+   "n": 104,
+   "kind": "shot",
+   "chapter": "The fix that made it worse",
+   "type": "2D",
+   "visual": "A glossy brochure page with a blank space.",
+   "text": "NOT IN THE BROCHURE",
+   "from": 14400,
+   "durationInFrames": 75,
+   "beats": []
+  },
+  {
+   "n": 105,
+   "kind": "shot",
+   "chapter": "The fix that made it worse",
+   "type": "2D kinetic",
+   "visual": "Card.",
+   "text": "WORST MOMENT: DURING THE WORK",
+   "from": 14475,
+   "durationInFrames": 135,
+   "beats": []
+  },
+  {
+   "n": 106,
+   "kind": "shot",
+   "chapter": "Eighteen piles",
+   "type": "2D",
+   "visual": "Drill method card: OLD crossed out, NEW checked; the steep part of the chart flattens.",
+   "text": "NEW DRILLING METHOD",
+   "from": 14610,
+   "durationInFrames": 108,
+   "beats": []
+  },
+  {
+   "n": 107,
+   "kind": "shot",
+   "chapter": "Eighteen piles",
+   "type": "2D",
+   "visual": "Clock and dollar icons drain.",
+   "text": "TIME + MONEY GONE",
+   "from": 14718,
+   "durationInFrames": 87,
+   "beats": []
+  },
+  {
+   "n": 108,
+   "kind": "shot",
+   "chapter": "Eighteen piles",
+   "type": "2D kinetic",
+   "visual": "Question card.",
+   "text": "HOW FEW PILES?",
+   "from": 14805,
+   "durationInFrames": 128,
+   "beats": []
+  },
+  {
+   "n": 109,
+   "kind": "shot",
+   "chapter": "Eighteen piles",
+   "type": "2D",
+   "visual": "Options row: 6 … 52 piles as dot rows; the 18 row is circled.",
+   "text": "STUDIED 6 TO 52 · PICKED 18",
+   "from": 14933,
+   "durationInFrames": 142,
+   "beats": []
+  },
+  {
+   "n": 110,
+   "kind": "shot",
+   "chapter": "Eighteen piles",
+   "type": "3D",
+   "visual": "Street plan: 6 pile dots on Mission, 12 on Fremont; the rest fade.",
+   "text": "6 ON MISSION · 12 ON FREMONT",
+   "from": 15075,
+   "durationInFrames": 96,
+   "beats": []
+  },
+  {
+   "n": 111,
+   "kind": "shot",
+   "chapter": "Eighteen piles",
+   "type": "2D",
+   "visual": "Permit card with APPROVED stamp.",
+   "text": "AUG 2022 · APPROVED",
+   "from": 15171,
+   "durationInFrames": 163,
+   "beats": [
+    {
+     "at": 112,
+     "visual": "Card.",
+     "text": "THE JACKING"
+    }
+   ]
+  },
+  {
+   "n": 112,
+   "kind": "shot",
+   "chapter": "Eighteen piles",
+   "type": "3D",
+   "visual": "Close on the six Mission piles: hydraulic jacks under the collar; load readout rises to 500 KIPS each.",
+   "text": "JAN 2023 · 6 PILES · 500 KIPS EACH",
+   "from": 15334,
+   "durationInFrames": 173,
+   "beats": []
+  },
+  {
+   "n": 113,
+   "kind": "shot",
+   "chapter": "Eighteen piles",
+   "type": "2D",
+   "visual": "Conversion card: 1 KIP = 1,000 LB → 500,000 LB per pile (a stack of car icons for scale).",
+   "text": "1 KIP = 1,000 LB · 500,000 LB PER PILE",
+   "from": 15506,
+   "durationInFrames": 156,
+   "beats": []
+  },
+  {
+   "n": 114,
+   "kind": "shot",
+   "chapter": "Eighteen piles",
+   "type": "3D",
+   "visual": "The twelve Fremont piles load up to 500 KIPS.",
+   "text": "JUNE 2023 · 12 PILES · 500 KIPS",
+   "from": 15663,
+   "durationInFrames": 88,
+   "beats": []
+  },
+  {
+   "n": 115,
+   "kind": "shot",
+   "chapter": "Eighteen piles",
+   "type": "2D",
+   "visual": "Load steps chart: all 18 piles climb 100 KIPS a day to 1,000; a survey sheet with a checkmark each morning.",
+   "text": "ALL 18 → 1,000 KIPS · 100 A DAY",
+   "from": 15751,
+   "durationInFrames": 286,
+   "beats": []
+  },
+  {
+   "n": 116,
+   "kind": "shot",
+   "chapter": "Eighteen piles",
+   "type": "2D",
+   "visual": "Date tag; the last step fills.",
+   "text": "JUNE 19, 2023 · LAST LOAD ON",
+   "from": 16037,
+   "durationInFrames": 122,
+   "beats": []
+  },
+  {
+   "n": 117,
+   "kind": "shot",
+   "chapter": "Eighteen piles",
+   "type": "2D",
+   "visual": "Settlement chart with a green check; the line goes flat.",
+   "text": "IT WORKED",
+   "from": 16159,
+   "durationInFrames": 73,
+   "beats": [
+    {
+     "at": 29,
+     "visual": "Tag on the flat line.",
+     "text": "SETTLEMENT STOPPED"
+    }
+   ]
+  },
+  {
+   "n": 118,
+   "kind": "shot",
+   "chapter": "Eighteen piles",
+   "type": "3D",
+   "visual": "The tower nudges up a hair; a tiny up-arrow at the base.",
+   "text": "RISEN · VERY SLIGHTLY",
+   "from": 16232,
+   "durationInFrames": 154,
+   "beats": []
+  },
+  {
+   "n": 119,
+   "kind": "shot",
+   "chapter": "Where it stands now",
+   "type": "2D",
+   "visual": "A stack of monitoring reports (generic covers), number 143 on top.",
+   "text": "THE CITY STILL PUBLISHES THE DATA",
+   "from": 16386,
+   "durationInFrames": 74,
+   "beats": []
+  },
+  {
+   "n": 120,
+   "kind": "shot",
+   "chapter": "Where it stands now",
+   "type": "2D",
+   "visual": "Full settlement chart 2006–2026 redrawn from the latest report: steep drop, kink in 2021, flat since 2023.",
+   "text": "JULY 2026 · A FLAT LINE",
+   "from": 16461,
+   "durationInFrames": 122,
+   "beats": []
+  },
+  {
+   "n": 121,
+   "kind": "shot",
+   "chapter": "Where it stands now",
+   "type": "2D",
+   "visual": "Bracket on the chart: 15 YEARS DOWN · 3 YEARS FLAT.",
+   "text": "15 YEARS SINKING · 3 STOPPED",
+   "from": 16582,
+   "durationInFrames": 130,
+   "beats": []
+  },
+  {
+   "n": 122,
+   "kind": "shot",
+   "chapter": "Where it stands now",
+   "type": "3D",
+   "visual": "The tower's base with a ruler: ~17.5 IN on average, ~20 IN at the northwest corner.",
+   "text": "~17.5 IN DOWN · ~20 IN AT THE WORST CORNER",
+   "from": 16713,
+   "durationInFrames": 201,
+   "beats": []
+  },
+  {
+   "n": 123,
+   "kind": "shot",
+   "chapter": "Where it stands now",
+   "type": "3D",
+   "visual": "Wide shot: the tower with its lean shown (exaggerated) beside a plumb line.",
+   "text": "STILL LEANS",
+   "from": 16914,
+   "durationInFrames": 64,
+   "beats": []
+  },
+  {
+   "n": 124,
+   "kind": "shot",
+   "chapter": "Where it stands now",
+   "type": "2D",
+   "visual": "Roof lean chart redrawn from the report: peak ~30 IN NW in 2023.",
+   "text": "PEAK ~30 IN NORTHWEST",
+   "from": 16977,
+   "durationInFrames": 119,
+   "beats": []
+  },
+  {
+   "n": 125,
+   "kind": "shot",
+   "chapter": "Where it stands now",
+   "type": "2D",
+   "visual": "The line ticks back up by about 2 IN after 2023.",
+   "text": "BACK ~2 IN",
+   "from": 17096,
+   "durationInFrames": 91,
+   "beats": []
+  },
+  {
+   "n": 126,
+   "kind": "shot",
+   "chapter": "Where it stands now",
+   "type": "3D",
+   "visual": "Slow time-lapse: the tower straightens by a hair; a calendar ticks years.",
+   "text": "STRAIGHTENING · SLOWLY",
+   "from": 17187,
+   "durationInFrames": 137,
+   "beats": []
+  },
+  {
+   "n": 127,
+   "kind": "shot",
+   "chapter": "Where it stands now",
+   "type": "2D",
+   "visual": "Award plaque (generic, no logo): STRUCTURE OF THE YEAR 2025 · RETROFIT.",
+   "text": "2025 · NATIONAL AWARD",
+   "from": 17324,
+   "durationInFrames": 137,
+   "beats": []
+  },
+  {
+   "n": 128,
+   "kind": "shot",
+   "chapter": "Where it stands now",
+   "type": "2D kinetic",
+   "visual": "A gold ribbon pins to the plaque: FOR NO LONGER SINKING.",
+   "text": "A PRIZE FOR NOT SINKING",
+   "from": 17461,
+   "durationInFrames": 151,
+   "beats": []
+  },
+  {
+   "n": 129,
+   "kind": "shot",
+   "chapter": "The six-inch syndrome",
+   "type": "2D",
+   "visual": "Post-mortem form returns; DIAGNOSIS section highlighted.",
+   "text": "THE DIAGNOSIS",
+   "from": 17612,
+   "durationInFrames": 170,
+   "beats": [
+    {
+     "at": 59,
+     "visual": "Form title writes in.",
+     "text": "THE SIX-INCH SYNDROME"
+    },
+    {
+     "at": 128,
+     "visual": "Four empty numbered lines.",
+     "text": "4 SYMPTOMS"
+    }
+   ]
+  },
+  {
+   "n": 130,
+   "kind": "shot",
+   "chapter": "The six-inch syndrome",
+   "type": "2D",
+   "visual": "Line 1 fills.",
+   "text": "1 · THE PREDICTION BECAME A PROMISE",
+   "from": 17782,
+   "durationInFrames": 92,
+   "beats": []
+  },
+  {
+   "n": 131,
+   "kind": "shot",
+   "chapter": "The six-inch syndrome",
+   "type": "2D",
+   "visual": "The 2005 calculation page with its assumptions listed in small print; a big 6 IN result.",
+   "text": "A CALCULATION, FULL OF ASSUMPTIONS",
+   "from": 17874,
+   "durationInFrames": 196,
+   "beats": [
+    {
+     "at": 139,
+     "visual": "The 6 IN gets a FACT stamp.",
+     "text": "TREATED LIKE A FACT"
+    }
+   ]
+  },
+  {
+   "n": 132,
+   "kind": "shot",
+   "chapter": "The six-inch syndrome",
+   "type": "2D",
+   "visual": "Settlement chart with the Feb 2008 6-IN point circled: STOP AND RECHECK.",
+   "text": "THE MOMENT TO RECHECK",
+   "from": 18070,
+   "durationInFrames": 236,
+   "beats": []
+  },
+  {
+   "n": 133,
+   "kind": "shot",
+   "chapter": "The six-inch syndrome",
+   "type": "2D",
+   "visual": "Line 2 fills.",
+   "text": "2 · HEAVY AND CHEAP DON'T MIX",
+   "from": 18306,
+   "durationInFrames": 94,
+   "beats": []
+  },
+  {
+   "n": 134,
+   "kind": "shot",
+   "chapter": "The six-inch syndrome",
+   "type": "2D",
+   "visual": "Scale: concrete tower vs steel tower; concrete heavier.",
+   "text": "CONCRETE: HEAVIEST WAY TO BUILD TALL",
+   "from": 18400,
+   "durationInFrames": 97,
+   "beats": []
+  },
+  {
+   "n": 135,
+   "kind": "shot",
+   "chapter": "The six-inch syndrome",
+   "type": "2D",
+   "visual": "Piles stopping in sand with a price tag.",
+   "text": "PILES IN SAND: CHEAPER",
+   "from": 18497,
+   "durationInFrames": 154,
+   "beats": [
+    {
+     "at": 101,
+     "visual": "Both cards get a check.",
+     "text": "EACH REASONABLE"
+    }
+   ]
+  },
+  {
+   "n": 136,
+   "kind": "shot",
+   "chapter": "The six-inch syndrome",
+   "type": "2D",
+   "visual": "The two cards slide together over the clay layer; warning outline.",
+   "text": "MOST WEIGHT · LEAST CERTAIN GROUND",
+   "from": 18650,
+   "durationInFrames": 125,
+   "beats": []
+  },
+  {
+   "n": 137,
+   "kind": "shot",
+   "chapter": "The six-inch syndrome",
+   "type": "2D",
+   "visual": "Line 3 fills.",
+   "text": "3 · KNOWN BEFORE THE STORY",
+   "from": 18775,
+   "durationInFrames": 113,
+   "beats": []
+  },
+  {
+   "n": 138,
+   "kind": "shot",
+   "chapter": "The six-inch syndrome",
+   "type": "2D",
+   "visual": "Timeline: 2009 crack gauges.",
+   "text": "2009 · CRACK GAUGES",
+   "from": 18888,
+   "durationInFrames": 231,
+   "beats": [
+    {
+     "at": 67,
+     "visual": "Timeline: 2009 letter.",
+     "text": "2009 · LETTER TO THE CITY"
+    },
+    {
+     "at": 148,
+     "visual": "Timeline: 2016 headline; the gap between is shaded.",
+     "text": "2016 · PUBLIC FINDS OUT"
+    }
+   ]
+  },
+  {
+   "n": 139,
+   "kind": "shot",
+   "chapter": "The six-inch syndrome",
+   "type": "2D kinetic",
+   "visual": "Card.",
+   "text": "BAD NEWS DOESN'T GET CHEAPER",
+   "from": 19119,
+   "durationInFrames": 91,
+   "beats": []
+  },
+  {
+   "n": 140,
+   "kind": "shot",
+   "chapter": "The six-inch syndrome",
+   "type": "2D",
+   "visual": "Line 4 fills.",
+   "text": "4 · THE FIX HAS ITS OWN FAILURE MODES",
+   "from": 19210,
+   "durationInFrames": 100,
+   "beats": []
+  },
+  {
+   "n": 141,
+   "kind": "shot",
+   "chapter": "The six-inch syndrome",
+   "type": "2D",
+   "visual": "Lean bar: +7 IN from the repair before the recovery.",
+   "text": "+7 IN BEFORE IT TOOK ANY AWAY",
+   "from": 19310,
+   "durationInFrames": 121,
+   "beats": []
+  },
+  {
+   "n": 142,
+   "kind": "shot",
+   "chapter": "The six-inch syndrome",
+   "type": "2D",
+   "visual": "A repair ticket turns into a full project schedule.",
+   "text": "A FIX IS A CONSTRUCTION PROJECT",
+   "from": 19430,
+   "durationInFrames": 119,
+   "beats": []
+  },
+  {
+   "n": 143,
+   "kind": "shot",
+   "chapter": "The six-inch syndrome",
+   "type": "3D",
+   "visual": "Dusk: the tower on the skyline; three tags appear one by one.",
+   "text": "6-IN PROMISE",
+   "from": 19549,
+   "durationInFrames": 224,
+   "beats": [
+    {
+     "at": 47,
+     "visual": "",
+     "text": "30-IN LEAN"
+    },
+    {
+     "at": 93,
+     "visual": "",
+     "text": "FINALLY STOPPED GOING DOWN"
+    }
+   ]
+  },
+  {
+   "n": 144,
+   "kind": "shot",
+   "chapter": "Thanks for watching",
+   "type": "2D",
+   "visual": "Like-and-subscribe card with the click demo.",
+   "text": "LIKE & SUBSCRIBE",
+   "from": 19773,
+   "durationInFrames": 159,
+   "beats": []
+  },
+  {
+   "n": 145,
+   "kind": "shot",
+   "chapter": "Thanks for watching",
+   "type": "End card",
+   "visual": "Night skyline with the lit tower (low-poly); text fades up, then 20 s of plain end-screen space with the music fading.",
+   "text": "THE MILLENNIUM TOWER · SAN FRANCISCO · SETTLING SINCE 2006",
+   "from": 19932,
+   "durationInFrames": 827,
+   "beats": []
+  }
+ ]
+}

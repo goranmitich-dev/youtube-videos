@@ -20,12 +20,12 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 - [x] Recorded (Davith, eleven_v4, one flow), downloaded, joined with 0.65 s gaps
 - [x] Transcribed (desktop if available, through `timed.mjs`), numbers realigned, aligned to the script; differences checked
 - [x] `voice.md`, spend log in `approvals.md`, `CHANNEL-LOG.md` updated
-- [ ] **Voiceover approved**
+- [x] **Voiceover approved**
 
 ## 4. Storyboard (§6)
-- [ ] `shots.py` → `shots.json` → `storyboard.md` + `timeline.json`; shots 2–10 s, average 3–7 s
-- [ ] Title pause, reminder hold, any key pauses, 20 s end screen
-- [ ] On-screen numbers checked against `research.md`
+- [x] `shots.py` → `shots.json` → `storyboard.md` + `timeline.json`; shots 2–10 s, average 3–7 s
+- [x] Title pause, reminder hold, any key pauses, 20 s end screen
+- [x] On-screen numbers checked against `research.md`
 - [ ] Archival photos found (§9): licenses checked, `photos/CREDITS.md`, no identifiable victims
 - [ ] **Storyboard approved**
 - [ ] In a cloud session: committed and pushed, `build-plan.md` written, owner asked to start a desktop session for the build (unless the desktop is off) (§10a)
