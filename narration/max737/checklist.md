@@ -34,12 +34,12 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 - [x] Scaffold `src/<video>/` from the newest video (see `ASSETS.md`); register in `src/Root.tsx`
 - [x] Each chapter: batch stills (`stills.mjs`) → fixes → render → flicker check → send → commit and push (all 8 chapters: stills checked and fixed per chapter; one preview render of the whole video instead of chapter renders)
 - [x] Objects inside cutaways stay inside their walls; no shared planes in 3D
-- [ ] **Chapters approved** (or standing approval recorded)
+- [x] **Chapters approved** (or standing approval recorded) (owner's standing instruction to work autonomously; full video approved 2026-12-21)
 
 ## 6. Sound (§8)
 - [x] SFX proposal (reuse first, `ASSETS.md`); no `stamp.mp3`; stamps in narration pauses (`sfx-plan.md`, sent 2026-12-20)
 - [x] **SFX approved** before spending credits (owner: "Add all sounds", 2026-12-21; 3 new sounds, 24 credits)
-- [ ] Music leveled; voiceover leveled
+- [x] Music leveled; voiceover leveled (`music-loudness.json`, `vo-level.json`)
 
 ## 7. Full render and QA (§10)
 - [x] Full render (one job at a time), run through `scripts/timed.mjs`; fixes re-render only the changed frames or the audio (2026-12-21, desktop, 7.1 min, 52 fps)
@@ -57,5 +57,5 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 ## 9. Wrap-up (§15)
 - [x] "Lessons from video N" in `PLAYBOOK-HISTORY.md`; each rule folded into its playbook topic
 - [x] New reusable parts and sounds added to `ASSETS.md`
-- [ ] `timings.csv` compared with the speed table (§10a); table updated if a rate moved
+- [x] `timings.csv` compared with the speed table (§10a); table updated if a rate moved (full render 52 fps added)
 - [ ] At release, +7 and +28 days: `PERFORMANCE.md` refreshed with one line on what we learned

@@ -274,7 +274,7 @@ A Claude session runs every step on the machine it was started on: a cloud sessi
 | Transcription and alignment | Desktop | whisperX medium through `scripts/nosk-run.py` (`transcribe.ps1`) | 9.5 min of voice in 4.9 min (≈ 1.9× realtime); AI race 11.2 min in 4.5 min (2.5×) |
 | Storyboard and timeline | Anywhere | `storyboard.py` | seconds |
 | 3D/2D build | Desktop | Batch stills after each chapter (`stills.mjs`) | ≈ 2.4 s per still (Key Bridge: 3.6 s) |
-| Chapter and full renders | **Desktop** | `--concurrency=12`, one job at a time | 36–41 fps; heavy 3D (AI race track and region) 26 fps (cloud: 4.8–11.5 fps) |
+| Chapter and full renders | **Desktop** | `--concurrency=12`, one job at a time | 36–41 fps; 737 MAX (light toon 3D, mostly 2D) 52 fps; heavy 3D (AI race track and region) 26 fps (cloud: 4.8–11.5 fps) |
 | Fixes after review | Desktop | Re-render only the changed `--frames` range; audio-only changes as `--codec=wav` + mux | wav for a whole video: 3 min 49 s (cloud: 5–6 min) |
 | QA scripts | Where the render is | flicker-check and zfight-check on the render; zfight test on 96 frames before a full re-render | 19 heat maps in ≈ 40 s |
 | Audio finishing | Where the render is | `finish-audio.sh` (Git Bash on Windows) | seconds |
