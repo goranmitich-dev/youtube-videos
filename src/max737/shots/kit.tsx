@@ -267,6 +267,25 @@ export const VaneDial: React.FC<{ x?: number; y?: number; r?: number; deg: numbe
 // Side view of the airplane (line drawing), for the 2D shots.
 // =====================================================================
 
+/**
+ * Turbofan nacelle seen from the side, intake to the right: a rounded front lip, a straight
+ * barrel, then a short taper to the exhaust. (cx, cy) is its center, L half its length, H half
+ * its height.
+ */
+const nacellePath = (cx: number, cy: number, L: number, H: number) => {
+  const f = cx + L;
+  const r = cx - L;
+  return [
+    `M ${f - H * 0.25} ${cy - H}`,
+    `C ${f + H * 0.12} ${cy - H}, ${f + H * 0.12} ${cy + H}, ${f - H * 0.25} ${cy + H}`,
+    `L ${cx - L * 0.3} ${cy + H}`,
+    `C ${cx - L * 0.6} ${cy + H}, ${r} ${cy + H * 0.75}, ${r} ${cy + H * 0.62}`,
+    `L ${r} ${cy - H * 0.62}`,
+    `C ${r} ${cy - H * 0.75}, ${cx - L * 0.6} ${cy - H}, ${cx - L * 0.3} ${cy - H}`,
+    "Z",
+  ].join(" ");
+};
+
 /** Generic narrowbody side view, nose right, centered at (x, y), length 1000 px at s = 1. */
 export const PlaneSide: React.FC<{ x?: number; y?: number; s?: number; old?: boolean; bigLow?: boolean; color?: string; fill?: string; stab?: number; vane?: boolean; vaneColor?: string; p?: number; ground?: boolean; airstairs?: boolean; engineColor?: string }> = ({
   x = 960,
@@ -287,7 +306,7 @@ export const PlaneSide: React.FC<{ x?: number; y?: number; s?: number; old?: boo
   // fuselage from x -500 (tail) to 500 (nose), radius 48
   const body = "M -500 -40 L -470 -60 L 380 -48 C 440 -46 480 -30 500 0 C 480 24 440 44 380 48 L -360 48 C -420 46 -470 20 -500 -10 Z";
   const fin = "M -330 -48 L -420 -210 L -470 -210 L -470 -55";
-  const eng = old ? { cx: 40, cy: 92, rx: 82, ry: 22 } : bigLow ? { cx: 40, cy: 118, rx: 100, ry: 50 } : { cx: 110, cy: 86, rx: 100, ry: 50 };
+  const eng = old ? { cx: 40, cy: 84, rx: 82, ry: 30 } : bigLow ? { cx: 40, cy: 118, rx: 100, ry: 50 } : { cx: 110, cy: 86, rx: 100, ry: 50 };
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`} opacity={p}>
       {ground ? <line x1={-640} y1={150} x2={640} y2={150} stroke={GRAY} strokeWidth={4} /> : null}
@@ -302,10 +321,13 @@ export const PlaneSide: React.FC<{ x?: number; y?: number; s?: number; old?: boo
       {Array.from({ length: 26 }, (_, i) => (
         <rect key={i} x={-330 + i * 25} y={-22} width={10} height={14} rx={3} fill={color} opacity={0.6} />
       ))}
-      <path d="M 428 -30 L 463 -24 L 461 -12 L 424 -15 Z" fill={color} opacity={0.8} />
+      {/* cockpit windows: a side pane and a front pane, set just under the nose's top line */}
+      <path d="M 424 -37 L 452 -30 L 452 -23.5 L 424 -26.5 Z" fill={color} opacity={0.6} />
+      <path d="M 456 -28 L 471 -20.5 L 469 -15 L 455 -22.5 Z" fill={color} opacity={0.6} />
       {/* engine + pylon */}
       <line x1={eng.cx - 30} y1={eng.cy - eng.ry} x2={eng.cx - 60} y2={40} stroke={color} strokeWidth={5} />
-      <ellipse cx={eng.cx} cy={eng.cy} rx={eng.rx} ry={eng.ry} fill={fill} stroke={engineColor ?? color} strokeWidth={5} />
+      <path d={nacellePath(eng.cx, eng.cy, eng.rx, eng.ry)} fill={fill} stroke={engineColor ?? color} strokeWidth={5} strokeLinejoin="round" />
+      <path d={`M ${eng.cx - eng.rx} ${eng.cy - eng.ry * 0.38} L ${eng.cx - eng.rx - eng.ry * 0.75} ${eng.cy} L ${eng.cx - eng.rx} ${eng.cy + eng.ry * 0.38}`} fill={fill} stroke={engineColor ?? color} strokeWidth={4} strokeLinejoin="round" />
       <line x1={eng.cx + eng.rx - 6} y1={eng.cy - eng.ry + 6} x2={eng.cx + eng.rx - 6} y2={eng.cy + eng.ry - 6} stroke={engineColor ?? color} strokeWidth={4} />
       {/* gear */}
       <line x1={-40} y1={48} x2={-40} y2={128} stroke={color} strokeWidth={6} />
@@ -758,15 +780,40 @@ export const TailCutaway: React.FC<{ p?: number; draw?: number; load?: number; f
 // Small icons.
 // =====================================================================
 
-/** Pilot represented by a cap only (no faces). */
-export const PilotCap: React.FC<{ x: number; y: number; s?: number; color?: string; p?: number; shadow?: number }> = ({ x, y, s = 1, color = INKC, p = 1, shadow = 0 }) => (
-  <g transform={`translate(${x} ${y}) scale(${s})`} opacity={p}>
-    <path d="M -60 0 C -60 -40 -30 -62 0 -62 C 30 -62 60 -40 60 0 Z" fill={shadow ? "#2a3044" : "#1b2440"} stroke={color} strokeWidth={5} />
-    <path d="M -64 0 L 64 0 L 80 16 L -40 16 Z" fill="#11151b" stroke={color} strokeWidth={5} strokeLinejoin="round" />
-    <rect x={-22} y={-38} width={44} height={20} rx={4} fill={shadow ? GRAY : colors.gold} />
-    <path d="M -50 -10 L 50 -10" stroke={shadow ? GRAY : colors.gold} strokeWidth={4} />
-  </g>
-);
+/**
+ * Pilot represented by a cap only (no faces): an airline captain's peaked cap, seen from the
+ * front and a little above. A wide crown over a braided band, a gold wings badge, a gold chin
+ * cord and a glossy black peak with gold leaf. Spans about x ±72, y -80..34 at s = 1, sitting on
+ * (x, y) at the band's lower edge. `shadow` grays it out.
+ */
+export const PilotCap: React.FC<{ x: number; y: number; s?: number; color?: string; p?: number; shadow?: number }> = ({ x, y, s = 1, color = INKC, p = 1, shadow = 0 }) => {
+  const gold = shadow ? GRAY : colors.gold;
+  const crown = shadow ? "#2a3044" : "#1b2440";
+  const top = shadow ? "#323a52" : "#25305a";
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`} opacity={p} strokeLinejoin="round">
+      {/* crown: flares out from the band to a wide, flat top */}
+      <path d="M -46 -16 C -54 -34 -74 -50 -70 -62 C -64 -78 64 -78 70 -62 C 74 -50 54 -34 46 -16 Z" fill={crown} stroke={color} strokeWidth={5} />
+      {/* top of the crown, seen a little from above */}
+      <path d="M -66 -62 C -60 -74 60 -74 66 -62 C 50 -56 -50 -56 -66 -62 Z" fill={top} stroke={color} strokeWidth={3} />
+      {/* band with gold piping */}
+      <path d="M -48 -18 C -20 -12 20 -12 48 -18 L 48 2 C 20 8 -20 8 -48 2 Z" fill="#0e1322" stroke={color} strokeWidth={5} />
+      <path d="M -46 -13 C -20 -7 20 -7 46 -13" stroke={gold} strokeWidth={2.5} fill="none" />
+      {/* wings badge */}
+      <path d="M 0 -40 L -10 -30 L 0 -20 L 10 -30 Z" fill={gold} />
+      <path d="M -8 -32 C -18 -40 -34 -40 -44 -36 C -34 -32 -20 -28 -8 -27 Z" fill={gold} />
+      <path d="M 8 -32 C 18 -40 34 -40 44 -36 C 34 -32 20 -28 8 -27 Z" fill={gold} />
+      {/* chin cord */}
+      <path d="M -46 -3 C -20 3 20 3 46 -3" stroke={gold} strokeWidth={5} fill="none" strokeLinecap="round" />
+      <circle cx={-46} cy={-3} r={4} fill={gold} />
+      <circle cx={46} cy={-3} r={4} fill={gold} />
+      {/* peak (visor), glossy black, with gold leaf along its edge */}
+      <path d="M -50 2 C -30 10 30 10 50 2 C 52 22 26 34 0 34 C -26 34 -52 22 -50 2 Z" fill="#0a0c10" stroke={color} strokeWidth={5} />
+      <path d="M -42 16 C -20 27 20 27 42 16" stroke={gold} strokeWidth={3} fill="none" strokeDasharray="7 5" />
+      <path d="M -24 9 C -10 12 10 12 24 9" stroke="#ffffff" strokeOpacity={0.25} strokeWidth={3} fill="none" strokeLinecap="round" />
+    </g>
+  );
+};
 
 export const Robot: React.FC<{ x: number; y: number; s?: number; p?: number }> = ({ x, y, s = 1, p = 1 }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`} opacity={p} stroke={INKC} strokeWidth={5} fill="#1b2440">

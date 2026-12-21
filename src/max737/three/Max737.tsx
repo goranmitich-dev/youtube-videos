@@ -157,6 +157,40 @@ const FIN: [number, number][] = [
   [-19.8, 0],
 ];
 
+/** Keep the part of polygon `poly` on the side of line (point o, normal n) where (p - o)·n >= 0. */
+const clipHalf = (poly: [number, number][], o: [number, number], n: [number, number]): [number, number][] => {
+  const d = (p: [number, number]) => (p[0] - o[0]) * n[0] + (p[1] - o[1]) * n[1];
+  const out: [number, number][] = [];
+  for (let i = 0; i < poly.length; i++) {
+    const a = poly[i];
+    const b = poly[(i + 1) % poly.length];
+    const da = d(a);
+    const db = d(b);
+    if (da >= 0) out.push(a);
+    if ((da >= 0) !== (db >= 0)) {
+      const k = da / (da - db);
+      out.push([a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k]);
+    }
+  }
+  return out;
+};
+
+/*
+ * Tail stripes (the "stripe" livery): three diagonal bands, each the fin outline clipped
+ * between two parallel lines, so they end exactly at the fin's edges. Slightly thicker than
+ * the fin so they show on both sides.
+ */
+const STRIPE_DIR: [number, number] = [Math.cos(0.88), Math.sin(0.88)];
+const STRIPE_N: [number, number] = [-STRIPE_DIR[1], STRIPE_DIR[0]];
+const STRIPES = (["#2e8b3e", "#f2c230", "#c8202c"] as const).map((color, i) => {
+  const c: [number, number] = [-15.6 - i * 0.75, 2.4 + i * 0.2];
+  const h = 0.27;
+  const lo: [number, number] = [c[0] - STRIPE_N[0] * h, c[1] - STRIPE_N[1] * h];
+  const hi: [number, number] = [c[0] + STRIPE_N[0] * h, c[1] + STRIPE_N[1] * h];
+  const pts = clipHalf(clipHalf(FIN, lo, STRIPE_N), hi, [-STRIPE_N[0], -STRIPE_N[1]]);
+  return { color, pts };
+});
+
 /** Point on the skin at station x and angle phi (0 = top, +90° = right side). */
 const skinPoint = (x: number, phi: number) => {
   const r = radiusAt(x);
@@ -278,11 +312,12 @@ const Engine: React.FC<{ z: number; old: boolean; slide: number; fanAngle: numbe
   const metal = useToon("#7d858c");
   const red = useToon("#b3261e");
   const blades = useMemo(() => Array.from({ length: 14 }, (_, i) => (i / 14) * Math.PI * 2), []);
-  const r = old ? 0.72 : 1.08;
+  const r = old ? 0.92 : 1.08;
   const len = old ? 3.8 : 4.3;
-  // Old: under the wing, further aft and lower. New: forward and high.
+  // Old: tucked right under the wing (the wing has dihedral, so its underside at z 4.9 is
+  // about y -0.75), further aft. New: forward and high.
   const x0 = old ? 1.7 : 1.7 + 1.6 * slide;
-  const y0 = old ? -2.35 : -2.75 + 0.9 * slide;
+  const y0 = old ? -1.72 : -2.75 + 0.9 * slide;
   return (
     <group position={[x0, y0, z]}>
       <mesh position={[-1.4, r + 0.25, 0]} material={body}>
@@ -473,14 +508,7 @@ export const Max737: React.FC<MaxProps> = ({
       {/* Fin */}
       <Surface pts={FIN} t={0.3} color={L.fin} outline={outline} plane="xy" position={[0, 1.4, 0]} />
       {stripes
-        ? (["#2e8b3e", "#f2c230", "#c8202c"] as const).map((c, i) => (
-            <group key={c} position={[-15.6 - i * 0.75, 3.8 + i * 0.2, 0]} rotation={[0, 0, 0.88]}>
-              <mesh>
-                <boxGeometry args={[6.0, 0.55, 0.36]} />
-                <meshToonMaterial color={c} gradientMap={toonGradient()} />
-              </mesh>
-            </group>
-          ))
+        ? STRIPES.map(({ color, pts }) => <Surface key={color} pts={pts} t={0.36} color={color} outline={false} plane="xy" position={[0, 1.4, 0]} />)
         : null}
       <Engine z={-4.9} old={oldEngines} slide={engineSlide} fanAngle={fan} outline={outline} cover={covers} nacelleColor={nacelleColor} />
       <Engine z={4.9} old={oldEngines} slide={engineSlide} fanAngle={fan} outline={outline} cover={covers} nacelleColor={nacelleColor} />
@@ -500,5 +528,5 @@ export const MAXPTS = {
   wingCenterOfLift: [-2.0, -0.8, 4.9] as [number, number, number],
   stab: [STAB_PIVOT_X + 1, 0.45, 3.5] as [number, number, number],
   tail: [-18.5, 4.5, 0] as [number, number, number],
-  engineBottomOld: [1.7, -3.07, 4.9] as [number, number, number],
+  engineBottomOld: [1.7, -2.64, 4.9] as [number, number, number],
 };

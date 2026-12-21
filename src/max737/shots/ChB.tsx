@@ -36,7 +36,7 @@ const Shot23: React.FC = () => {
   const f = useCurrentFrame();
   const cam = GROUND_CAM(f, shotLen(23));
   const b = beatAt(23, 0);
-  const top = toScreen(cam, add(P0, [1.7, -3.07, 4.9]));
+  const top = toScreen(cam, add(P0, MAXPTS.engineBottomOld));
   const bot = toScreen(cam, add(P0, [1.7, -3.35, 4.9]));
   return (
     <FadeIn n={8}>
