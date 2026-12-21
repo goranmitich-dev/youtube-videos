@@ -201,7 +201,7 @@ const Shot4: React.FC = () => {
   const plumb = ramp(f, lean + 10, lean + 40);
   return (
     <AbsoluteFill>
-      <MillenniumScene mood="dusk" camera={cam} streetProps={{ clearRadius: 700, contextOpacity: lerp(1, 0.85, out) }}>
+      <MillenniumScene mood="dusk" camera={cam} supersample streetProps={{ clearRadius: 700, contextOpacity: lerp(1, 0.85, out) }}>
         <Tower lit={0.55} sink={sink} tilt={tilt}>
           <mesh position={[-48 + 0.35, bandTop / 2, -20]}>
             <boxGeometry args={[0.6, bandTop, 70]} />

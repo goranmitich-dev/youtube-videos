@@ -164,6 +164,7 @@ export const GroundCutaway: React.FC<GroundCutawayProps> = (p) => {
   const reveal = (l: Layer) => p.layers?.[l] ?? 1;
   const decals = useDecals(span, z1);
   const lineM = useMat("#1e1f24", opacity, true);
+  const blankM = useMat(p.blank ?? "#2b2f36", opacity, true);
   const rulerM = useMat("#efe8d6");
   const tickM = useMat("#1a1a1a");
   const rulerTo = p.rulerTo ?? 300;
@@ -187,7 +188,12 @@ export const GroundCutaway: React.FC<GroundCutawayProps> = (p) => {
   const clayRevealed = reveal("clay") > 0.999;
   return (
     <group rotation={[0, faceRot(face), 0]}>
-      {LAYERS.map((l) => (
+      {LAYERS.every((l) => reveal(l) <= 0.001) ? (
+        // nothing revealed yet: one solid block, no seams between bands to flicker
+        <mesh position={[0, (-0.5 - bottom) / 2, (z0 + z1) / 2]} material={blankM}>
+          <boxGeometry args={[2 * span, bottom - 0.5, z1 - z0]} />
+        </mesh>
+      ) : LAYERS.map((l) => (
         <LayerBand key={l} layer={l} reveal={reveal(l)} span={span} z0={z0} z1={z1} bottom={bottom} blank={p.blank ?? "#2b2f36"} opacity={opacity} />
       ))}
       {LAYERS.map((l) => {

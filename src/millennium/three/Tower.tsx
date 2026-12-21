@@ -565,13 +565,13 @@ const blockRect = (i: number, j: number): Rect => ({ x0: -110 + 35 + PITCH_X * i
 const BAY_X = 2600;
 
 export type StreetsProps = {
-  /** Generic downtown buildings around (default on). */
+  /** Generic downtown buildings around (off by default: about 5x slower). */
   context?: boolean;
   /** 0..1 opacity of the context buildings (ghost them to focus on the tower). */
   contextOpacity?: number;
   /** Leave out context buildings within this many feet of the tower (clear sight lines). */
   clearRadius?: number;
-  /** Generic tall neighbor towers (default on). */
+  /** Generic tall neighbor towers (off by default: about 5x slower). */
   towers?: boolean;
   /** The transit center pit is dug (hole in the ground south of the tower). */
   pit?: boolean;
@@ -695,18 +695,20 @@ export type MillenniumProps = {
   mood?: Mood;
   /** Cutaway: remove the ground on the camera's side of a face (pair it with <GroundCutaway />). */
   cut?: Cut;
-  /** Street level and the city (default on). */
+  /** Street level and the city (off by default: about 5x slower). */
   streets?: boolean;
   streetProps?: StreetsProps;
   /** The transit pit is dug. */
   pit?: boolean;
+  /** Render at 2x and scale down: smooths thin edges that crawl as the camera moves (off by default: about 5x slower). */
+  supersample?: boolean;
   children?: React.ReactNode;
 };
 
-export const MillenniumScene: React.FC<MillenniumProps> = ({ camera, mood = "dusk", cut, streets = true, streetProps, pit = false, children }) => {
+export const MillenniumScene: React.FC<MillenniumProps> = ({ camera, mood = "dusk", cut, streets = true, streetProps, pit = false, supersample = false, children }) => {
   const M = MOODS[mood];
   return (
-    <Scene3D camera={{ far: 30000, ...camera }} sky={M.sky} fog={M.fog} fogRange={M.fogRange} sun={M.sun} logDepth>
+    <Scene3D camera={{ far: 30000, ...camera }} sky={M.sky} fog={M.fog} fogRange={M.fogRange} sun={M.sun} logDepth supersample={supersample}>
       <MoodCtx.Provider value={mood}>
         <CutCtx.Provider value={cut ?? null}>
           {streets ? <Streets pit={pit} {...streetProps} /> : null}
