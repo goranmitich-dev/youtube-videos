@@ -38,7 +38,7 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 
 ## 6. Sound (§8)
 - [x] SFX proposal (reuse first, `ASSETS.md`); no `stamp.mp3`; stamps in narration pauses (`sfx-plan.md`, sent 2026-12-20)
-- [ ] **SFX approved** before spending credits
+- [x] **SFX approved** before spending credits (owner: "Add all sounds", 2026-12-21; 3 new sounds, 24 credits)
 - [ ] Music leveled; voiceover leveled
 
 ## 7. Full render and QA (§10)

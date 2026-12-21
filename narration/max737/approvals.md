@@ -23,4 +23,5 @@
 | Voiceover part2 | 1,452 |
 | Voiceover part3 | 1,156 |
 | Voiceover part4 | 933 |
-| **Total** | **6,062** (≈ $1.21) |
+| SFX: jet-spool, trim-wheel, trim-stop (approved 2026-12-21) | 24 |
+| **Total** | **6,086** (≈ $1.22) |

@@ -1,4 +1,6 @@
-# 737 MAX: sound-effects proposal (awaiting owner approval)
+# 737 MAX: sound-effects plan (approved 2026-12-21: all sounds)
+
+Built in `src/max737/sfxCues.ts`. Changes from the proposal: the three new sounds cost 8 credits each (24, not 51); shot 53 uses an ink-stamp for the CAN WAIT stamp instead of the typewriter; shot 120's BREACHED? stamp got an ink-stamp; shot 103 uses only trim-stop (the wheel doesn't spin there).
 
 Reuse the library first (ASSETS.md). Nothing is generated until the owner says yes.
 Sensitivity: no crash, impact, alarm, siren or stick-shaker sounds anywhere. The two flight-end map lines (shots 4, 86, 107) and the "189 / 157 PEOPLE" cards (87, 108) stay music-only. The stick-shaker shots (73, 99) show the shake, but there is no sound for it.
