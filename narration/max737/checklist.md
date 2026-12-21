@@ -31,13 +31,13 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 - [x] In a cloud session: committed and pushed, `build-plan.md` written, owner asked to start a desktop session for the build (unless the desktop is off) (§10a)
 
 ## 5. Build (§7, §13)
-- [ ] Scaffold `src/<video>/` from the newest video (see `ASSETS.md`); register in `src/Root.tsx`
-- [ ] Each chapter: batch stills (`stills.mjs`) → fixes → render → flicker check → send → commit and push
-- [ ] Objects inside cutaways stay inside their walls; no shared planes in 3D
+- [x] Scaffold `src/<video>/` from the newest video (see `ASSETS.md`); register in `src/Root.tsx`
+- [x] Each chapter: batch stills (`stills.mjs`) → fixes → render → flicker check → send → commit and push (all 8 chapters: stills checked and fixed per chapter; one preview render of the whole video instead of chapter renders)
+- [x] Objects inside cutaways stay inside their walls; no shared planes in 3D
 - [ ] **Chapters approved** (or standing approval recorded)
 
 ## 6. Sound (§8)
-- [ ] SFX proposal (reuse first, `ASSETS.md`); no `stamp.mp3`; stamps in narration pauses
+- [x] SFX proposal (reuse first, `ASSETS.md`); no `stamp.mp3`; stamps in narration pauses (`sfx-plan.md`, sent 2026-12-20)
 - [ ] **SFX approved** before spending credits
 - [ ] Music leveled; voiceover leveled
 
