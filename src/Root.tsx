@@ -27,6 +27,7 @@ import { Shot2OptionCompositions } from "./surfside/shots/Shot2Options";
 import { SurfShortCompositions } from "./surfside/Shorts";
 import { MolShortCompositions } from "./molasses-alt/Shorts";
 import { KbShortCompositions } from "./keybridge/Shorts";
+import { MtShortCompositions } from "./millennium/Shorts";
 import { RaceShortCompositions } from "./airace/Shorts";
 import { SurfsideCompositions } from "./surfside/SurfsideVideo";
 import { MolassesCompositions } from "./molasses/MolassesVideo";
@@ -75,6 +76,7 @@ export const RemotionRoot: React.FC = () => {
       <SoyuzPreviews />
       <KeyBridgeCompositions />
       <MillenniumCompositions />
+      <MtShortCompositions />
       <AiRaceCompositions />
       <RacePreviews />
       <KbPreviews />
