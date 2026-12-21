@@ -1,7 +1,7 @@
 # Owner approvals (737 MAX / MCAS)
 
 - Topic chosen 2026-12-21: "ok...time to start the next video...Boeing 737 MAX MCAS".
-- Voiceover recorded 2026-12-21; waiting for the owner's listen (not yet approved).
+- Voiceover approved 2026-12-21: "Voiceover approved".
 - Script approved 2026-12-21: "Approve and record" (kept as drafted, including the congressional-report rebate line and the four comedic lines).
 
 ## Caps

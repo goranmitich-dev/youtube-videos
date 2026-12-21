@@ -1,0 +1,212 @@
+S1 October twenty-ninth, 2018.
+S2 Jakarta, twenty past six in the morning.
+S3 A brand-new Boeing 737 MAX takes off with a hundred and eighty-nine people on board.
+S4 Eleven minutes later, it's in the sea.
+S5 Four and a half months after that, in Ethiopia, another brand-new 737 MAX does almost exactly the same thing.
+S6 In six minutes.
+S7 Both planes were pushed into a dive by a piece of software the pilots had never been told about.
+S8 It was called MCAS.
+S9 And it was listening to one sensor, about the size of your hand.
+S10 But a bad sensor is never the whole story.
+S11 You also need a deadline, a promise to the customer, and a safety analysis that stopped matching the design.
+S12 I'm an engineer, and to me this is a project post-mortem.
+S13 So let's do one.
+S14 In 2011, Boeing had a problem.
+S15 Airbus had just launched a new version of its best seller, the A320, with new engines that burned about fifteen percent less fuel.
+S16 And American Airlines, one of Boeing's oldest customers, was about to buy hundreds of them.
+S17 Boeing had two choices.
+S18 Design a brand-new plane, which takes ten years.
+S19 Or put new engines on the 737, a plane that first flew in 1967.
+S20 It picked the 737.
+S21 There was a second reason.
+S22 Airlines love the 737 because thousands of their pilots already fly it.
+S23 If the new one counted as the same plane, those pilots could switch with a short course on a computer.
+S24 No time in a flight simulator.
+S25 For an airline, simulator training means pilots off the line for days, in machines that cost millions of dollars.
+S26 So that became the promise: same plane, same pilots, no simulator.
+S27 According to a congressional investigation, Boeing even agreed to give one airline a million dollars a plane if its pilots ended up needing simulator time.
+S28 That's a project requirement.
+S29 And as we'll see, it's the one that shaped everything else.
+S30 Here's the physics.
+S31 The 737 sits low to the ground.
+S32 It was designed in the sixties, for skinny engines and for airports without jet bridges.
+S33 The new engines were much bigger around.
+S34 There was no room under the wing.
+S35 So the engineers moved them forward and up.
+S36 That fixed the ground clearance.
+S37 But it changed how the plane handled.
+S38 In one corner of the flight envelope, with the flaps up, the nose high and a pilot flying by hand, the big engine housings started making lift of their own.
+S39 Out in front of the wing.
+S40 So the nose wanted to keep coming up.
+S41 The rules say that as you pull back, the control column has to get steadily heavier.
+S42 On the MAX, in that corner, it got lighter.
+S43 The aerodynamic fix would have meant changing the airframe.
+S44 The cheaper fix was software.
+S45 Boeing called it the Maneuvering Characteristics Augmentation System.
+S46 MCAS.
+S47 When the angle of attack got too high, MCAS moved the horizontal tail and pushed the nose down a little.
+S48 The pilot would just feel a normal 737.
+S49 How did MCAS know the angle of attack?
+S50 From a small vane on the side of the nose.
+S51 The plane has two of them, one on each side.
+S52 MCAS read only one.
+S53 In its first version, MCAS was a small thing.
+S54 It only worked at high speed, and each time it could move the tail by about half a degree.
+S55 Then, in March 2016, test flying showed a problem at low speed too.
+S56 So MCAS was changed.
+S57 Now it worked at low speed, and each time it could move the tail by two and a half degrees.
+S58 Four times as much.
+S59 And if it still thought the nose was too high, it could do it again.
+S60 And again.
+S61 Here's the part every engineer in this audience will wince at.
+S62 The safety analysis was never redone for the new version.
+S63 It still described the old, small MCAS.
+S64 A failure was rated "major", not "hazardous" or "catastrophic", so nobody was required to dig into what one bad sensor could do.
+S65 In the simulator, nobody tested a full two-and-a-half-degree push, or one that kept repeating.
+S66 The analysis also assumed that if MCAS misfired, the pilots would spot it and react in about three seconds.
+S67 That's not an assumption about pilots.
+S68 That's an assumption about robots.
+S69 And the pilots wouldn't spot it, because Boeing asked the regulator to leave MCAS out of the pilot manual.
+S70 The regulator agreed.
+S71 The system that could point the nose at the ground was mentioned once, in the glossary.
+S72 There was one more safety net.
+S73 If the two angle-of-attack vanes disagreed, the cockpit was supposed to show a message: AOA DISAGREE.
+S74 That would tell pilots, and later the mechanics, that one vane was lying.
+S75 On most MAXes, that message didn't work.
+S76 By mistake, it had been tied to an extra display that airlines had to pay for.
+S77 Most didn't buy it.
+S78 Boeing found the problem in 2017, after the planes were already flying, and decided it could wait for a software update.
+S79 It's a strange feeling, reading that.
+S80 The one alarm for the one sensor, sold as part of an option package.
+S81 The MAX entered service in 2017.
+S82 A year later, Lion Air in Indonesia was flying one that was two months old.
+S83 On October twenty-sixth, 2018, its pilots started seeing speed and altitude warnings.
+S84 Over two days, mechanics worked on it, and in Bali they replaced the left angle-of-attack vane.
+S85 The replacement had come from a repair shop.
+S86 It had been calibrated wrong.
+S87 It read about twenty-one degrees too high.
+S88 And the test after it was installed didn't catch it.
+S89 That evening, the plane flew from Bali to Jakarta.
+S90 MCAS kicked in, again and again.
+S91 The crew, with help from another pilot riding in the cockpit, worked out that the tail trim was running away, and flipped the two switches that cut its power.
+S92 They flew the rest of the way trimming by hand, and landed.
+S93 In the logbook, they wrote about the speed and altitude problems.
+S94 They didn't write that the stall warning had been shaking the control column the whole flight, or that they'd had to cut the trim.
+S95 And the AOA DISAGREE message, which would have pointed straight at the vane, never appeared.
+S96 It didn't work on this plane.
+S97 Overnight, the mechanics fixed what was written down.
+S98 The next morning, the same plane took off from Jakarta as Lion Air Flight 610.
+S99 At the moment the nose came up, the captain's stick shaker started.
+S100 Speed and altitude disagreement warnings came on.
+S101 The two pilots were reading different numbers.
+S102 The flaps went up.
+S103 And MCAS woke up.
+S104 Every few seconds, the nose went down.
+S105 Every time, the captain used the trim switch on his control wheel to bring it back up.
+S106 Which worked.
+S107 And which also reset MCAS.
+S108 Five seconds later, it pushed again.
+S109 This happened more than twenty times.
+S110 The captain kept the plane level through all of them, while the first officer looked for the right checklist.
+S111 Nobody in that cockpit had ever heard the word MCAS.
+S112 Then the captain handed the controls to the first officer, to look at the checklist himself.
+S113 The first officer pulled back hard.
+S114 But he trimmed in shorter bursts.
+S115 And each time MCAS took a little more than he gave back.
+S116 The pull needed on the column went past a hundred pounds.
+S117 The rules allow seventy-five.
+S118 At six thirty-one in the morning, eleven minutes after takeoff, Flight 610 went into the Java Sea.
+S119 All hundred and eighty-nine people on board died.
+S120 After the crash, Boeing and the regulator sent a bulletin to every MAX pilot in the world.
+S121 It finally named MCAS.
+S122 And it said: if the trim runs away, flip the two cutout switches, and trim by hand.
+S123 Boeing started working on a software fix.
+S124 The planes kept flying.
+S125 Now here's the hard truth about that procedure.
+S126 The manual trim wheel turns the tail through a long screw.
+S127 At high speed, with the tail pushed far nose-down and the pilots pulling hard against it, the air load on that screw is enormous.
+S128 The wheel can become almost impossible to turn by hand.
+S129 March tenth, 2019.
+S130 Addis Ababa.
+S131 Ethiopian Airlines Flight 302, a MAX four months old, takes off for Nairobi with a hundred and fifty-seven people on board.
+S132 Right after liftoff, the left angle-of-attack vane jumps to seventy-four degrees.
+S133 That's not an airplane.
+S134 That's a fridge falling off a truck.
+S135 The stick shaker starts.
+S136 The flaps come up.
+S137 MCAS pushes the nose down.
+S138 This crew knew about the bulletin.
+S139 After two pushes, they did what it said.
+S140 They cut the electric trim.
+S141 But they were going very fast, and the nose was already trimmed well down.
+S142 The first officer tried the trim wheel.
+S143 It wouldn't move.
+S144 Both pilots pulled on their columns, together, for more than two minutes.
+S145 Then they switched the electric trim back on, to try to use it.
+S146 Five seconds later, MCAS fired again.
+S147 Flight 302 went down about five minutes after it left the ground.
+S148 All hundred and fifty-seven people on board died.
+S149 Investigators still disagree about how much the crew's speed and handling mattered.
+S150 They don't disagree about what started it.
+S151 Within days, China grounded the MAX.
+S152 Then Europe, then almost everyone else.
+S153 The U.S.
+S154 regulator, the FAA, was one of the last, on March thirteenth.
+S155 Every one of the three hundred eighty-seven MAXes in service sat on the ground.
+S156 They stayed there for twenty months.
+S157 The investigations found what we've just walked through.
+S158 A hazard rated too low.
+S159 A design change the safety paperwork didn't follow.
+S160 A regulator that had handed much of the checking to Boeing itself.
+S161 And pilots kept in the dark to save on training.
+S162 Boeing's CEO was fired in December 2019.
+S163 In 2021, Boeing admitted that two of its employees had misled the regulator about MCAS, and paid two and a half billion dollars to settle a criminal fraud charge.
+S164 Most of it went to airlines.
+S165 Five hundred million went to the families.
+S166 Then, in 2024, a door plug blew out of a different MAX, over Oregon.
+S167 Prosecutors said Boeing had broken the settlement.
+S168 There was a guilty plea, which a judge threw out, and then a new deal.
+S169 In November 2025, the same judge dismissed the case.
+S170 He wrote that he didn't think it was in the public interest, but he couldn't stop it.
+S171 In 2026, an appeals court turned the families down.
+S172 The fixed MAX went back into service at the end of 2020.
+S173 Here's what changed.
+S174 MCAS now reads both vanes.
+S175 If they disagree, it does nothing.
+S176 It pushes once per event, not over and over.
+S177 It can never push harder than the pilot can pull.
+S178 The AOA DISAGREE message works on every plane, for free.
+S179 And pilots now train for it in a simulator.
+S180 Every one of those fixes was cheap.
+S181 Most of them were ideas that were on the table before the first plane flew.
+S182 So here's the diagnosis.
+S183 I call it the single-sensor syndrome.
+S184 Five symptoms.
+S185 One.
+S186 The requirement wrote the design.
+S187 "No simulator training" sounds like a sales line.
+S188 It became an engineering constraint.
+S189 Every choice after that, from hiding MCAS to skipping the alert, protected that promise.
+S190 Two.
+S191 The fix grew, and the paperwork didn't.
+S192 A small, high-speed patch turned into a powerful one that could repeat itself.
+S193 The safety analysis still described the small one.
+S194 If your design changes and your risk assessment doesn't, you no longer have a risk assessment.
+S195 You have a souvenir.
+S196 Three.
+S197 The human was the backup, on a three-second timer.
+S198 The design counted on pilots to catch a failure they'd never been told could happen.
+S199 Four.
+S200 You can't troubleshoot what you don't know exists.
+S201 Not the pilots, not the mechanics who fixed what was written in the logbook.
+S202 Five.
+S203 The checker trusted the checked.
+S204 The regulator relied on Boeing to review Boeing, and nobody upstream asked what happens when one vane lies.
+S205 Two new airplanes.
+S206 Three hundred and forty-six people.
+S207 And one sensor, about the size of your hand, that nobody double-checked.
+S208 If this post-mortem was worth your time, please like and subscribe.
+S209 It helps more than you'd think.
+S210 Lion Air Flight 610 and Ethiopian Airlines Flight 302.
+S211 In memory of the three hundred and forty-six people on board.
+S212 Thanks for watching.
