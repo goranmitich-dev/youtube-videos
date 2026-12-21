@@ -1,0 +1,33 @@
+The max entered service in twenty seventeen. A year later, Lion Air in Indonesia was flying one that was two months old.
+
+On October twenty-sixth, twenty eighteen, its pilots started seeing speed and altitude warnings. Over two days, mechanics worked on it, and in Bali they replaced the left angle-of-attack vane.
+
+The replacement had come from a repair shop. It had been calibrated wrong. It read about twenty-one degrees too high. And the test after it was installed didn't catch it.
+
+That evening, the plane flew from Bali to Jakarta. Em-cass kicked in, again and again. The crew, with help from another pilot riding in the cockpit, worked out that the tail trim was running away, and flipped the two switches that cut its power. They flew the rest of the way trimming by hand, and landed.
+
+In the logbook, they wrote about the speed and altitude problems. They didn't write that the stall warning had been shaking the control column the whole flight, or that they'd had to cut the trim. And the A-O-A disagree message, which would have pointed straight at the vane, never appeared. It didn't work on this plane.
+
+Overnight, the mechanics fixed what was written down.
+
+The next morning, the same plane took off from Jakarta as Lion Air Flight six-ten.
+
+At the moment the nose came up, the captain's stick shaker started. Speed and altitude disagreement warnings came on. The two pilots were reading different numbers.
+
+The flaps went up. And em-cass woke up.
+
+Every few seconds, the nose went down. Every time, the captain used the trim switch on his control wheel to bring it back up. Which worked. And which also reset em-cass. Five seconds later, it pushed again.
+
+This happened more than twenty times. The captain kept the plane level through all of them, while the first officer looked for the right checklist. Nobody in that cockpit had ever heard the word em-cass.
+
+Then the captain handed the controls to the first officer, to look at the checklist himself. The first officer pulled back hard. But he trimmed in shorter bursts. And each time em-cass took a little more than he gave back.
+
+The pull needed on the column went past a hundred pounds. The rules allow seventy-five.
+
+At six thirty-one in the morning, eleven minutes after takeoff, Flight six-ten went into the Java Sea. All hundred and eighty-nine people on board died.
+
+After the crash, Boeing and the regulator sent a bulletin to every max pilot in the world. It finally named em-cass. And it said: if the trim runs away, flip the two cutout switches, and trim by hand.
+
+Boeing started working on a software fix. The planes kept flying.
+
+Now here's the hard truth about that procedure. The manual trim wheel turns the tail through a long screw. At high speed, with the tail pushed far nose-down and the pilots pulling hard against it, the air load on that screw is enormous. The wheel can become almost impossible to turn by hand.

@@ -1,7 +1,8 @@
 # Owner approvals (737 MAX / MCAS)
 
 - Topic chosen 2026-12-21: "ok...time to start the next video...Boeing 737 MAX MCAS".
-- Script: draft sent for review 2026-12-21 (not yet approved).
+- Voiceover recorded 2026-12-21; waiting for the owner's listen (not yet approved).
+- Script approved 2026-12-21: "Approve and record" (kept as drafted, including the congressional-report rebate line and the four comedic lines).
 
 ## Caps
 - **Voiceover:** cap 12,000 credits (≈ $2.40). Estimate for this draft: about 11,800 characters → about 5,900 credits (≈ $1.18), plus about 100 for the reminder clip.
@@ -16,4 +17,9 @@
 ## Spend log
 | Item | Credits |
 |---|---|
-| (none yet) | 0 |
+| Voiceover part1 | 2,471 |
+| Reminder clip | 50 |
+| Voiceover part2 | 1,452 |
+| Voiceover part3 | 1,156 |
+| Voiceover part4 | 933 |
+| **Total** | **6,062** (≈ $1.21) |

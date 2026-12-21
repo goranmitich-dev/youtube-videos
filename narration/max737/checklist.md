@@ -12,12 +12,12 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 - [x] Primary source read (the official final report); corrections recorded in `research.md`
 - [x] `script.md`: hook, framing, chapters, syndrome chapter, two like-and-subscribe lines, end line; length at ~175–180 wpm
 - [x] Sensitivity rules written in the script header, if people died (§12)
-- [ ] **Script approved**
+- [x] **Script approved**
 
 ## 3. Voiceover (§5)
-- [ ] `narration-full.txt`, `tts/part*.txt` and `tts/remind.txt` (numbers spelled as said)
-- [ ] Cost estimate given in credits and dollars (~0.5 credit per character)
-- [ ] Recorded (Davith, eleven_v4, one flow), downloaded, joined with 0.65 s gaps
+- [x] `narration-full.txt`, `tts/part*.txt` and `tts/remind.txt` (numbers spelled as said)
+- [x] Cost estimate given in credits and dollars (~0.5 credit per character)
+- [x] Recorded (Davith, eleven_v4, one flow), downloaded, joined with 0.65 s gaps
 - [ ] Transcribed (desktop if available, through `timed.mjs`), numbers realigned, aligned to the script; differences checked
 - [ ] `voice.md`, spend log in `approvals.md`, `CHANNEL-LOG.md` updated
 - [ ] **Voiceover approved**

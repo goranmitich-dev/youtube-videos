@@ -1,0 +1,33 @@
+The fixed max went back into service at the end of twenty twenty. Here's what changed.
+
+Em-cass now reads both vanes. If they disagree, it does nothing.
+
+It pushes once per event, not over and over.
+
+It can never push harder than the pilot can pull.
+
+The A-O-A disagree message works on every plane, for free.
+
+And pilots now train for it in a simulator.
+
+Every one of those fixes was cheap. Most of them were ideas that were on the table before the first plane flew.
+
+So here's the diagnosis. I call it the single-sensor syndrome. Five symptoms.
+
+One. The requirement wrote the design. "No simulator training" sounds like a sales line. It became an engineering constraint. Every choice after that, from hiding em-cass to skipping the alert, protected that promise.
+
+Two. The fix grew, and the paperwork didn't. A small, high-speed patch turned into a powerful one that could repeat itself. The safety analysis still described the small one. If your design changes and your risk assessment doesn't, you no longer have a risk assessment. You have a souvenir.
+
+Three. The human was the backup, on a three-second timer. The design counted on pilots to catch a failure they'd never been told could happen.
+
+Four. You can't troubleshoot what you don't know exists. Not the pilots, not the mechanics who fixed what was written in the logbook.
+
+Five. The checker trusted the checked. The regulator relied on Boeing to review Boeing, and nobody upstream asked what happens when one vane lies.
+
+Two new airplanes. Three hundred and forty-six people. And one sensor, about the size of your hand, that nobody double-checked.
+
+If this post-mortem was worth your time, please like and subscribe. It helps more than you'd think.
+
+Lion Air Flight six-ten and Ethiopian Airlines Flight three-oh-two. In memory of the three hundred and forty-six people on board.
+
+Thanks for watching.
