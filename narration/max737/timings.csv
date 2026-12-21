@@ -1,0 +1,3 @@
+started,machine,host,cores,step,concurrency,seconds,units,unit,rate,status,command
+2026-12-20 21:29,desktop,Mitich_Home,20,transcribe,,355.3,707,audio-s,1.99x realtime,ok,"powershell -ExecutionPolicy Bypass -File transcribe.ps1 public/max737/voiceover.wav --model medium --initial_prompt Boeing 737 MAX, MCAS, Lion Air, Ethiopian Airlines, Jakarta, Bali, Addis Ababa, Nairobi, Airbus A320, FAA, AOA DISAGREE"
+2026-12-20 21:37,desktop,Mitich_Home,20,realign,,35.2,707,audio-s,20.10x realtime,ok,".venv-whisperx\Scripts\python.exe scripts/nosk-run.py scripts/realign-words.py public/max737/voiceover.wav public/max737/voiceover.json narration/max737/numbers.json"

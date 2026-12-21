@@ -35,3 +35,9 @@ No people on screen (pilots as cap icons only); no impacts, wreckage or crash-si
 
 ## Then
 SFX proposal (reuse first; ask before spending; never `stamp.mp3`) → full render on the desktop (`--concurrency=12`, through `timed.mjs`) → QA (playbook §10) → send.
+
+## Step 1 done (desktop, 2026-12-20)
+- whisperX medium: 5.9 min for 11:47 of voice (1.99× realtime), `timings.csv`.
+- `numbers.json` (note "60" → "sixtie" for "60s") and `segment-fixes.json`: whisperX had put "It picked the 737" 1.8 s early and squeezed "All 189 people on board died"; windows set from the real pauses.
+- align-script differences: only the expected ones (spelled numbers and years, hyphens, "seven thirty-seven", "vein" for vane, "MAXs", "A three twenty", "percent"/"dollars" not written) plus "need" heard as "meet" (S11; the TTS text says "need": a whisper misread).
+- Real storyboard: 12:20.8, same as the estimate; shot starts moved by at most 3.5 s (mean 1.1 s). Only #83 is under 2 s (1.9 s) besides the 30 s end card.
