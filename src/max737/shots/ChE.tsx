@@ -202,7 +202,7 @@ const Shot80: React.FC = () => {
         <Trace u={CAPT_END} pitch x={800} w={1240} />
         <g transform="translate(1660 600)" opacity={ramp(f, at(80, "S110:first") - 6, at(80, "S110:first") + 4)}>
           <rect x={-130} y={-170} width={260} height={340} rx={8} fill={colors.parchment} stroke={OUTC} strokeWidth={4} />
-          <g transform={`scale(${Math.cos(flip * Math.PI)} 1)`} style={{ transformOrigin: "-130px 0px" }}>
+          <g transform={`scale(${Math.abs(Math.cos(flip * Math.PI))} 1)`} style={{ transformOrigin: "-130px 0px" }}>
             <rect x={-130} y={-170} width={260} height={340} rx={8} fill="#f6f1e3" stroke="#b8ab84" strokeWidth={3} />
           </g>
           <text x={0} y={-110} textAnchor="middle" fontFamily="IBM Plex Mono" fontWeight={600} fontSize={26} fill={colors.ink}>CHECKLISTS</text>
