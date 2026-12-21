@@ -163,24 +163,99 @@ const skinPoint = (x: number, phi: number) => {
   return new THREE.Vector3(x, centerYAt(x) + Math.cos(phi) * r * 1.04, Math.sin(phi) * r);
 };
 
+/** Outward surface normal of the skin at (x, phi). */
+const skinNormal = (x: number, phi: number) => {
+  const e = 1e-3;
+  const dx = skinPoint(x + e, phi).sub(skinPoint(x - e, phi));
+  const dp = skinPoint(x, phi + e).sub(skinPoint(x, phi - e));
+  return new THREE.Vector3().crossVectors(dp, dx).normalize();
+};
+
+/*
+ * Cockpit windows: a band of dark panes lying on the nose skin. The band's center line runs
+ * from the front of the nose back along each side (62° from the top), at a near-constant
+ * height (see wsCenter), so from the side its sill sits level just above the cabin windows and
+ * from the front the panes form a gentle arc. Everything is built in the skin's own (x, angle) coordinates and then lifted a
+ * hair off the skin along its normal, so the panes can never stand out past the body outline.
+ * Gaps between the panes leave white window posts.
+ */
+const WS_FRONT_X = 18.95;
+const WS_SIDE_X = 15.7;
+const WS_PHI = 1.08;
+const WS_HALF = 0.3; // half the band's height, meters
+const WS_PANES: [number, number][] = [
+  [0.03, 0.3],
+  [0.35, 0.58],
+  [0.63, 0.81],
+  [0.86, 1.0],
+];
+/**
+ * Center line of the band at t in [-1, 1] (left side → front → right side). The angle runs
+ * evenly around the nose; x is solved so the line's height rises gently from the front
+ * (WS_FRONT_H) to the sides (WS_SIDE_H). A level line reads as a straight sill from the side
+ * and as a flat row of panes from the front, with no V at the center post.
+ */
+const WS_FRONT_H = 0.74;
+const WS_SIDE_H = 0.86;
+const wsCenter = (t: number): [number, number] => {
+  const phi = t * WS_PHI;
+  const target = WS_FRONT_H + (WS_SIDE_H - WS_FRONT_H) * t * t;
+  // height of the skin at (x, phi) falls as x moves forward on the nose: bisect
+  let lo = WS_SIDE_X - 0.6;
+  let hi = WS_FRONT_X + 0.3;
+  for (let i = 0; i < 40; i++) {
+    const mid = (lo + hi) / 2;
+    if (skinPoint(mid, phi).y > target) lo = mid;
+    else hi = mid;
+  }
+  return [(lo + hi) / 2, phi];
+};
+
 const Windshield: React.FC = () => {
   const geom = useMemo(() => {
-    // A dark band wrapping the nose at window height.
     const pos: number[] = [];
     const idx: number[] = [];
-    const N = 40;
-    const xs = (u: number) => 15.6 + u * 2.2;
-    for (let i = 0; i <= N; i++) {
-      const phi = -1.25 + (2.5 * i) / N;
-      const x = xs(1 - Math.pow(Math.abs(phi) / 1.25, 1.6) * 0.85);
-      for (const dy of [-0.22, 0.25]) {
-        const p = skinPoint(x, phi * (1 - dy * 0.2) + 0);
-        const k = 1.012;
-        pos.push(p.x, (p.y + dy * 0.6) * 1, p.z * k);
+    const LIFT = 0.025;
+    /** Edge point of the band at center-line parameter t, side s (-1 = sill, +1 = top). */
+    const edge = (t: number, s: number) => {
+      const [x, phi] = wsCenter(t);
+      const e = 1e-3;
+      const [x1, p1] = wsCenter(t + e);
+      const [x0, p0] = wsCenter(t - e);
+      // metric scale factors of the skin (meters per unit x and per radian)
+      const gx = skinPoint(x + e, phi).distanceTo(skinPoint(x - e, phi)) / (2 * e);
+      const gp = skinPoint(x, phi + e).distanceTo(skinPoint(x, phi - e)) / (2 * e);
+      // tangent in meters, then its perpendicular on the surface, back to (x, phi) steps
+      const tx = (x1 - x0) * gx;
+      const tp = (p1 - p0) * gp;
+      const len = Math.hypot(tx, tp) || 1;
+      // perpendicular pointing up the nose (toward the top / the rear)
+      let nx = -tp / len;
+      let np = tx / len;
+      const up = skinPoint(x + (nx / gx) * 0.01, phi + (np / gp) * 0.01).y - skinPoint(x, phi).y;
+      if (up < 0) {
+        nx = -nx;
+        np = -np;
       }
-      if (i < N) {
-        const k = i * 2;
-        idx.push(k, k + 2, k + 1, k + 1, k + 2, k + 3);
+      const ex = x + (s * WS_HALF * nx) / gx;
+      const ep = phi + (s * WS_HALF * np) / gp;
+      return skinPoint(ex, ep).add(skinNormal(ex, ep).multiplyScalar(LIFT));
+    };
+    const N = 10;
+    for (const side of [1, -1]) {
+      for (const [a, b] of WS_PANES) {
+        const base = pos.length / 3;
+        for (let i = 0; i <= N; i++) {
+          const t = side * (a + ((b - a) * i) / N);
+          for (const s of [-1, 1]) {
+            const p = edge(t, s);
+            pos.push(p.x, p.y, p.z);
+          }
+          if (i < N) {
+            const k = base + i * 2;
+            idx.push(k, k + 2, k + 1, k + 1, k + 2, k + 3);
+          }
+        }
       }
     }
     const g = new THREE.BufferGeometry();
@@ -190,8 +265,8 @@ const Windshield: React.FC = () => {
     return g;
   }, []);
   return (
-    <mesh geometry={geom} position={[0, 0.82, 0]}>
-      <meshToonMaterial color="#1b2636" side={THREE.DoubleSide} gradientMap={toonGradient()} polygonOffset polygonOffsetFactor={-2} />
+    <mesh geometry={geom}>
+      <meshBasicMaterial color="#1b2636" side={THREE.DoubleSide} polygonOffset polygonOffsetFactor={-2} polygonOffsetUnits={-2} />
     </mesh>
   );
 };

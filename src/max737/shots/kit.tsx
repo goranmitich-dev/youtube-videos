@@ -302,7 +302,7 @@ export const PlaneSide: React.FC<{ x?: number; y?: number; s?: number; old?: boo
       {Array.from({ length: 26 }, (_, i) => (
         <rect key={i} x={-330 + i * 25} y={-22} width={10} height={14} rx={3} fill={color} opacity={0.6} />
       ))}
-      <path d="M 430 -30 L 470 -22 L 466 -10 L 425 -14 Z" fill={color} opacity={0.8} />
+      <path d="M 428 -30 L 463 -24 L 461 -12 L 424 -15 Z" fill={color} opacity={0.8} />
       {/* engine + pylon */}
       <line x1={eng.cx - 30} y1={eng.cy - eng.ry} x2={eng.cx - 60} y2={40} stroke={color} strokeWidth={5} />
       <ellipse cx={eng.cx} cy={eng.cy} rx={eng.rx} ry={eng.ry} fill={fill} stroke={engineColor ?? color} strokeWidth={5} />
