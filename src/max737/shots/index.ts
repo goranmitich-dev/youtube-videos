@@ -4,6 +4,7 @@ import { CHB } from "./ChB";
 import { CHC } from "./ChC";
 import { CHD } from "./ChD";
 import { CHE } from "./ChE";
+import { CHF } from "./ChF";
 
 /** All shots by storyboard number; chapters register here as they are built. */
-export const SHOTS: Record<number, React.FC> = { ...CHA, ...CHB, ...CHC, ...CHD, ...CHE };
+export const SHOTS: Record<number, React.FC> = { ...CHA, ...CHB, ...CHC, ...CHD, ...CHE, ...CHF };
