@@ -1,0 +1,19 @@
+# Owner approvals (737 MAX / MCAS)
+
+- Topic chosen 2026-12-21: "ok...time to start the next video...Boeing 737 MAX MCAS".
+- Script: draft sent for review 2026-12-21 (not yet approved).
+
+## Caps
+- **Voiceover:** cap 12,000 credits (≈ $2.40). Estimate for this draft: about 11,800 characters → about 5,900 credits (≈ $1.18), plus about 100 for the reminder clip.
+- **Music and sound effects:** cap 2,000 credits (≈ $0.40). Ask before spending on SFX.
+- **Total spend cap:** 15,000 ElevenLabs credits (≈ $3). Ask before going over.
+
+## Standing rules
+- Owner releases by hand; YouTube gets the full video only, Shorts go to other platforms. No uploads.
+- Thumbnails: none (the owner makes them).
+- Sensitivity (proposed, see the script header): humor only about paperwork, sales promises and software logic; no people on screen, flights as diagrams; no crash images, wreckage or crash/alarm sounds; pilots never blamed or named; no Boeing or FAA employee named (CEO by title only); criminal case only as the record has it; memorial line with the number of people, names only if the owner decides.
+
+## Spend log
+| Item | Credits |
+|---|---|
+| (none yet) | 0 |
