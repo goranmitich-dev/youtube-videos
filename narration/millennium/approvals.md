@@ -13,6 +13,8 @@
 
 - **Full video approved 2026-12-20** (second proof, after fixing the curb strobing at 0:11 and the soil seam flicker at 0:42). Owner: "approved, write the description and build the release folder". Sound effects: library only, nothing spent.
 
+- **Shorts approved 2026-12-20** (five vertical Shorts). Owner: "Shorts approved".
+
 ## Spend log
 | Date | Item | Credits | ≈ $ |
 |---|---|---|---|
