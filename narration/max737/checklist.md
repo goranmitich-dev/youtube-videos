@@ -45,7 +45,7 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 - [x] Full render (one job at a time), run through `scripts/timed.mjs`; fixes re-render only the changed frames or the audio (2026-12-21, desktop, 7.1 min, 52 fps)
 - [x] flicker-check (hits only on cuts/beats), zfight-check, 4 s sweep sheets, photos and title cards spot-checked (preview render 2026-12-20: 22,225 frames; flicker hits only on cuts and beats, after fixing the shot 80 page flip; zfight high only in shot 35 from the fast push-in, surfaces clean; sweep sheets clean)
 - [x] Loudness steps ≤ 1.5 dB at chapter changes; `finish-audio.sh` → about -14 LUFS, peak ≤ -1 dBFS (steps ≤ 0.4 dB; -14.1 LUFS, peak -1.6 dBFS)
-- [ ] **Full video approved**
+- [x] **Full video approved** (2026-12-21)
 
 ## 8. Publish (§11)
 - [ ] Description (chapters named for viewers, no "Hook"/"End"; sources, photo credits, music credit), titles, tags
