@@ -7,6 +7,7 @@
 - Review fixes 2026-12-21: windshield on every 3D shot, 2D engines and cockpit windows, old engine under the wing, tail stripes inside the fin, captain's cap icon.
 - SFX approved 2026-12-21: "Add all sounds" (library sounds plus jet-spool, trim-wheel, trim-stop; 24 credits).
 - Full video approved 2026-12-21: "Approved" (out/max737-full.mp4, rendered 2026-12-21 16:52 from commit b187d34, finished to -14.1 LUFS).
+- Shorts approved 2026-12-21: "Approved" (five vertical Shorts, in the desktop release folder 14 737 MAX).
 
 ## Caps
 - **Voiceover:** cap 12,000 credits (≈ $2.40). Estimate for this draft: about 11,800 characters → about 5,900 credits (≈ $1.18), plus about 100 for the reminder clip.

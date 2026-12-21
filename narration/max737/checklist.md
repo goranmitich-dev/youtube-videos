@@ -49,13 +49,13 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 
 ## 8. Publish (§11)
 - [x] Description (chapters named for viewers, no "Hook"/"End"; sources, photo credits, music credit), titles, tags (`youtube-description.md`, 2026-12-21)
-- [ ] Shorts cut (vertical), audio from the full video; **Shorts approved** (unless the owner said to skip review) (5 cut and sent 2026-12-21; awaiting approval)
-- [ ] Upload file rendered **after** the last approved change to `src/<video>` (compare with `git log -1`); one version per video (playbook rule 15)
-- [ ] Release files on the desktop: full MP4 (after `finish-audio.sh`), `description.txt` (title, description, tags), vertical Shorts (playbook §11). **No uploads: the owner releases by hand; YouTube gets the full video only, Shorts go to other platforms**
-- [ ] Owner told the files are ready; once they've uploaded, record the YouTube ID in `CHANNEL-LOG.md`
+- [x] Shorts cut (vertical), audio from the full video; **Shorts approved** (unless the owner said to skip review) (5 approved 2026-12-21)
+- [x] Upload file rendered **after** the last approved change to `src/<video>` (compare with `git log -1`); one version per video (playbook rule 15)
+- [x] Release files on the desktop: full MP4 (after `finish-audio.sh`), `description.txt` (title, description, tags), vertical Shorts (playbook §11). **No uploads: the owner releases by hand; YouTube gets the full video only, Shorts go to other platforms**
+- [x] Owner told the files are ready (2026-12-21); once they've uploaded, record the YouTube ID in `CHANNEL-LOG.md`
 
 ## 9. Wrap-up (§15)
-- [ ] "Lessons from video N" in `PLAYBOOK-HISTORY.md`; each rule folded into its playbook topic
-- [ ] New reusable parts and sounds added to `ASSETS.md`
+- [x] "Lessons from video N" in `PLAYBOOK-HISTORY.md`; each rule folded into its playbook topic
+- [x] New reusable parts and sounds added to `ASSETS.md`
 - [ ] `timings.csv` compared with the speed table (§10a); table updated if a rate moved
 - [ ] At release, +7 and +28 days: `PERFORMANCE.md` refreshed with one line on what we learned
