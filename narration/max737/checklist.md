@@ -26,9 +26,9 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 - [ ] `shots.py` → `shots.json` → `storyboard.md` + `timeline.json`; shots 2–10 s, average 3–7 s
 - [x] Title pause, reminder hold, any key pauses, 20 s end screen
 - [x] On-screen numbers checked against `research.md`
-- [ ] Archival photos found (§9): licenses checked, `photos/CREDITS.md`, no identifiable victims
-- [ ] **Storyboard approved**
-- [ ] In a cloud session: committed and pushed, `build-plan.md` written, owner asked to start a desktop session for the build (unless the desktop is off) (§10a)
+- [x] Archival photos found (none: drawn only, approved with the storyboard) (§9): licenses checked, `photos/CREDITS.md`, no identifiable victims
+- [x] **Storyboard approved**
+- [x] In a cloud session: committed and pushed, `build-plan.md` written, owner asked to start a desktop session for the build (unless the desktop is off) (§10a)
 
 ## 5. Build (§7, §13)
 - [ ] Scaffold `src/<video>/` from the newest video (see `ASSETS.md`); register in `src/Root.tsx`

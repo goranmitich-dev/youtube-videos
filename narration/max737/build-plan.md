@@ -1,6 +1,6 @@
 # 737 MAX: build plan (hand-off to the desktop)
 
-Status 2026-12-21 (cloud session): script and voiceover approved; shot list written (`shots.py` → `shots.json`, 149 shots + 60 beats, about 12:21 with pauses and the end screen). The storyboard so far uses **estimated** times (`storyboard-estimate.md`). Waiting on: the owner's storyboard approval, then the desktop for transcription and the build.
+Status 2026-12-21 (cloud session): script and voiceover approved; shot list written (`shots.py` → `shots.json`, 149 shots + 60 beats, about 12:21 with pauses and the end screen). The storyboard so far uses **estimated** times (`storyboard-estimate.md`). **Storyboard approved 2026-12-21.** Next: the desktop session (transcription, real storyboard times, then the build).
 
 ## 1. On the desktop first (CPU steps, playbook §10a)
 ```

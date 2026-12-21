@@ -2,6 +2,7 @@
 
 - Topic chosen 2026-12-21: "ok...time to start the next video...Boeing 737 MAX MCAS".
 - Voiceover approved 2026-12-21: "Voiceover approved".
+- Storyboard approved 2026-12-21: "Storyboard approved" (on the estimated-time storyboard; drawn only, no archival photos). The desktop session regenerates the times from whisperX; shots and order stay as approved.
 - Script approved 2026-12-21: "Approve and record" (kept as drafted, including the congressional-report rebate line and the four comedic lines).
 
 ## Caps
