@@ -22,8 +22,7 @@ Just after 1 a.m. on June 24, 2021, most of Champlain Towers South, a 12-story c
 In June 2026, NIST published its technical findings after a five-year investigation. This video walks through them as an engineer: a pool deck built with very little safety margin from day one, steel that ended up in the wrong place, forty years of added weight and water, a repair that was coming, and three weeks of warning signs that didn't look like warning signs.
 
 ## Chapters
-0:00 Hook
-0:24 What we're doing
+0:00 Surfside, June 24, 2021: not as sudden as it looked
 0:45 A building on columns
 1:37 The safety margin
 3:16 Forty years of small additions
@@ -34,7 +33,6 @@ In June 2026, NIST published its technical findings after a five-year investigat
 8:07 The investigation
 9:10 The thin-margin syndrome
 10:22 What changed
-10:56 End
 
 ## Sources
 - NIST, "NIST's Technical Findings in the NCST Investigation of the June 24, 2021, Partial Collapse of Champlain Towers South" (presentation and transcript, June 22, 2026): https://www.nist.gov/disaster-and-failure-studies/video-transcript-nists-technical-findings-ncst-investigation-june-24
