@@ -42,6 +42,8 @@ import { RacePreviews } from "./airace/three/Preview";
 import { KbKitPreview, KbPreviews } from "./keybridge/three/Preview";
 import { MtKitPreviews } from "./millennium/shots/KitPreview";
 import { MtPreviews } from "./millennium/three/Preview";
+import { Max737Compositions } from "./max737/Max737Video";
+import { MaxShortCompositions } from "./max737/Shorts";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -77,6 +79,8 @@ export const RemotionRoot: React.FC = () => {
       <KeyBridgeCompositions />
       <MillenniumCompositions />
       <MtShortCompositions />
+      <Max737Compositions />
+      <MaxShortCompositions />
       <AiRaceCompositions />
       <RacePreviews />
       <KbPreviews />

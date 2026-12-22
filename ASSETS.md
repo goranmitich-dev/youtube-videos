@@ -37,8 +37,8 @@ All files are in `public/<video>/sfx/`. Many are byte-identical copies, so each 
 | `public/surfside/sfx/dawn.mp3` | 6.03 | Dawn ambience (birds, quiet) | hyatt (copy unused in surfside) | hyatt, surfside |
 | `public/aiteam/sfx/dominoes.mp3` | 6.03 | Dominoes tapping and falling in a chain | grid (copy unused in aiteam) | grid, aiteam |
 | `public/surfside/sfx/drawer.mp3` | 2.04 | Drawer sliding open | vasa, surfside | vasa, surfside |
-| `public/molasses-alt/sfx/drip.mp3` | 5.04 | Water drips | surfside (copy unused in molasses) | surfside, molasses |
 | `public/molasses-alt/sfx/drip-long.mp3` | 36.55 | Long drip / leak loop (36 s) | molasses | molasses |
+| `public/molasses-alt/sfx/drip.mp3` | 5.04 | Water drips | surfside (copy unused in molasses) | surfside, molasses |
 | `public/molasses-alt/sfx/eltrain.mp3` | 6.03 | Elevated train rumbling over a street | molasses | molasses |
 | `public/gimli/sfx/extinguisher.mp3` | 3.02 | Fire-extinguisher spray | gimli | gimli |
 | `public/soyuz11/sfx/flap.mp3` | 3.02 | Card / split-flap flip; also used for a parachute opening | orbit, ariane5, aiteam, surfside, molasses, soyuz11 | orbit, ariane5, aiteam, surfside, molasses, soyuz11 |
@@ -50,10 +50,11 @@ All files are in `public/<video>/sfx/`. Many are byte-identical copies, so each 
 | `public/aiteam/sfx/generator.mp3` | 8.05 | Diesel generator running (loopable) | grid (copy unused in aiteam) | grid, aiteam |
 | `public/molasses-alt/sfx/groan.mp3` | 5.04 | Deep metal groan | molasses | molasses |
 | `public/surfside/sfx/gush.mp3` | 5.04 | Water gushing in | vasa, grid, surfside | vasa, grid, surfside |
-| `public/molasses-alt/sfx/harbor.mp3` | 12.04 | Harbor ambience: water, gulls (12 s) | vasa (copy unused in molasses) | vasa, molasses |
 | `public/molasses-alt/sfx/harbor-long.mp3` | 42.03 | Same harbor bed, 42 s (loops cleanly) | molasses | molasses |
+| `public/molasses-alt/sfx/harbor.mp3` | 12.04 | Harbor ambience: water, gulls (12 s) | vasa (copy unused in molasses) | vasa, molasses |
 | `public/surfside/sfx/impact.mp3` | 3.02 | Heavy impact / crack hit | orbit, ariane5, aiteam, surfside | orbit, ariane5, aiteam, surfside |
 | `public/soyuz11/sfx/ink-stamp.mp3` | 1.52 | Rubber ink-stamp thump; hit is about 14 frames in (cue 14 frames early). **Use this for every stamp.** | vasa, soyuz11 | vasa, soyuz11 |
+| `public/max737/sfx/jet-spool.mp3` | 6.0 | Airliner engines spooling up for a takeoff roll, heard from a distance | max737 | max737 |
 | `public/aiteam/sfx/knock.mp3` | 2.04 | Door knock | grid (copy unused in aiteam) | grid, aiteam |
 | `public/soyuz11/sfx/launch.mp3` | 6.02 | Rocket launch / engine roar | orbit, ariane5, soyuz11 (copy unused in aiteam) | orbit, ariane5, aiteam, soyuz11 |
 | `public/surfside/sfx/nightstreet.mp3` | 10.03 | Night city street, distant sirens | hyatt, orbit, surfside (copy unused in aiteam) | hyatt, orbit, aiteam, surfside |
@@ -87,6 +88,8 @@ All files are in `public/<video>/sfx/`. Many are byte-identical copies, so each 
 | `public/surfside/sfx/tear.mp3` | 3.03 | Tearing / cracking (nut pulling through, concrete crack) | hyatt, surfside | hyatt, surfside |
 | `public/gimli/sfx/tires.mp3` | 4.03 | Tire screech and blowout | gimli | gimli |
 | `public/surfside/sfx/tone.mp3` | 4.03 | Long sustained warning tone | gimli, grid, ariane5 (copy unused in hyatt, orbit, aiteam, surfside) | gimli, grid, hyatt, orbit, ariane5, aiteam, surfside |
+| `public/max737/sfx/trim-stop.mp3` | 2.0 | Heavy metal wheel straining to a stop; the clunk is about 1.45 s (44 frames) in | max737 | max737 |
+| `public/max737/sfx/trim-wheel.mp3` | 4.0 | Mechanical trim wheel spinning, steady ratcheting clack | max737 | max737 |
 | `public/soyuz11/sfx/typewriter.mp3` | 3.03 | Typewriter typing | grid, hyatt, orbit, ariane5, aiteam, surfside, molasses, soyuz11 | grid, hyatt, orbit, ariane5, aiteam, surfside, molasses, soyuz11 |
 | `public/vasa/sfx/underwater.mp3` | 15.05 | Underwater ambience loop (15 s) | vasa | vasa |
 | `public/hyatt/sfx/weld.mp3` | 3.03 | Welding crackle | hyatt | hyatt |

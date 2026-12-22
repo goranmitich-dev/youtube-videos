@@ -1,0 +1,1363 @@
+{
+ "title": "One Sensor, Two Crashes: The Boeing 737 MAX (working title)",
+ "notes": "cue = sentence number (S#) from the voiceover (sentences.txt), optionally with a word. Note: 'The U.S.' splits S153/S154 (the caption regex ends a sentence at 'U.S.'); shot S153 covers both. Low-poly toon 3D: the 737 MAX and the older 737 (engines, wing, horizontal tail), flaps, the nose with its two AOA vanes, runways at dawn, a storage apron. 2D navy-grid diagrams: maps of Java and Ethiopia, the AOA vane readout, the stabilizer trim gauge, flight-data strip charts (MCAS nose-down vs. pilot nose-up) drawn from the KNKT and EAIB data, column-force gauges, the severity ladder, documents and stamps. Sensitivity: no people on screen (pilots as cap icons only, never faces or names); each flight ends as a map line that stops and turns dashed, never an aircraft hitting anything; no wreckage or crash-site photos; no crash, alarm or stick-shaker sounds; liveries generic, no airline or Boeing logos; no Boeing or FAA employee named; court case only as the record has it; humor only about paperwork, promises and software logic.",
+ "end_tail_seconds": 0,
+ "shots": [
+  {
+   "chapter": "Two new airplanes"
+  },
+  {
+   "cue": "S1",
+   "type": "3D",
+   "visual": "Dawn over a calm, flat toon sea; a white low-poly 737 MAX climbs out from the right, small in frame. Date tag types on.",
+   "text": "OCTOBER 29, 2018"
+  },
+  {
+   "cue": "S2",
+   "type": "2D",
+   "visual": "MAP: Java; a pin on Jakarta; clock tag.",
+   "text": "JAKARTA · 06:20"
+  },
+  {
+   "cue": "S3",
+   "type": "3D",
+   "visual": "MAX3D tracking shot, side-on, climbing. Data box.",
+   "text": "BRAND-NEW 737 MAX · 189 ON BOARD"
+  },
+  {
+   "cue": "S4",
+   "type": "2D",
+   "visual": "The flight-path line on the map stops over the Java Sea; it fades to a dashed line. No aircraft, no impact.",
+   "text": "11 MINUTES LATER"
+  },
+  {
+   "cue": "S5",
+   "type": "2D",
+   "visual": "MAP slides west to east: Ethiopia; a second dashed line near Addis Ababa.",
+   "text": "4½ MONTHS LATER · ETHIOPIA"
+  },
+  {
+   "cue": "S6",
+   "type": "2D kinetic",
+   "visual": "Timer tag beside the second line.",
+   "text": "6 MINUTES",
+   "beat": true
+  },
+  {
+   "cue": "S7",
+   "type": "2D",
+   "visual": "Line drawing of the MAX's nose; a code block glows inside the fuselage.",
+   "text": "A PIECE OF SOFTWARE"
+  },
+  {
+   "cue": "S8",
+   "type": "2D",
+   "visual": "The code block's label types on.",
+   "text": "MCAS",
+   "beat": true
+  },
+  {
+   "cue": "S9",
+   "type": "2D",
+   "visual": "VANE: the camera pushes in to the small vane on the nose skin; a hand outline beside it for scale.",
+   "text": "ONE SENSOR · HAND-SIZED"
+  },
+  {
+   "cue": "S10",
+   "type": "2D kinetic",
+   "visual": "The vane shrinks to the first line of a three-line checklist.",
+   "text": "NEVER THE WHOLE STORY"
+  },
+  {
+   "cue": "S11",
+   "type": "2D kinetic",
+   "visual": "Lines 2–4 tick in on their words: a deadline (calendar), a promise (handshake), a safety analysis (document that no longer matches a blueprint).",
+   "text": "A DEADLINE · A PROMISE · AN ANALYSIS THAT STOPPED MATCHING"
+  },
+  {
+   "cue": "S12",
+   "type": "2D",
+   "visual": "FORM with blank fields; a pen writes PROJECT: 737 MAX.",
+   "text": "PROJECT POST-MORTEM"
+  },
+  {
+   "cue": "S13:one",
+   "type": "Title card",
+   "visual": "Parchment title card.",
+   "text": "ONE SENSOR, TWO CRASHES: THE BOEING 737 MAX",
+   "pause_after": "S13",
+   "seconds": 2
+  },
+  {
+   "chapter": "The race with Airbus"
+  },
+  {
+   "cue": "S14",
+   "type": "2D",
+   "visual": "Date box 2011; a Boeing-style blue jet silhouette (generic, no logo) on navy.",
+   "text": "2011 · BOEING HAS A PROBLEM"
+  },
+  {
+   "cue": "S15",
+   "type": "2D",
+   "visual": "A rival narrowbody silhouette (generic) rolls in; a new-engine badge and a fuel gauge dropping.",
+   "text": "AIRBUS A320neo · ~15% LESS FUEL"
+  },
+  {
+   "cue": "S16",
+   "type": "2D",
+   "visual": "An order book flips open: AMERICAN AIRLINES, a stack of hundreds of jet icons sliding toward the rival.",
+   "text": "HUNDREDS OF JETS AT STAKE"
+  },
+  {
+   "cue": "S17",
+   "type": "2D",
+   "visual": "Two doors labeled A and B.",
+   "text": "TWO CHOICES"
+  },
+  {
+   "cue": "S18",
+   "type": "2D",
+   "visual": "Door A: a clean-sheet blueprint and a calendar spinning 10 years.",
+   "text": "A: NEW PLANE · ~10 YEARS",
+   "beat": true
+  },
+  {
+   "cue": "S19",
+   "type": "3D",
+   "visual": "NG3D, the old 737 shape, turning slowly on a turntable; date tag.",
+   "text": "B: RE-ENGINE THE 737 · FIRST FLEW 1967"
+  },
+  {
+   "cue": "S20",
+   "type": "2D kinetic",
+   "visual": "A stamp hits door B.",
+   "text": "CHOSEN",
+   "beat": true
+  },
+  {
+   "cue": "S21",
+   "type": "2D kinetic",
+   "visual": "Card.",
+   "text": "A SECOND REASON",
+   "beat": true
+  },
+  {
+   "cue": "S22",
+   "type": "2D",
+   "visual": "A grid of small pilot-cap icons, hundreds of them, all labeled 737.",
+   "text": "THOUSANDS OF 737 PILOTS"
+  },
+  {
+   "cue": "S23",
+   "type": "2D",
+   "visual": "A laptop with a short course progress bar filling quickly; 'SAME TYPE RATING' tag.",
+   "text": "SAME PLANE → A SHORT COMPUTER COURSE"
+  },
+  {
+   "cue": "S24",
+   "type": "2D",
+   "visual": "A full-motion simulator line drawing (box on six legs) with a crossing-out line.",
+   "text": "NO SIMULATOR",
+   "beat": true
+  },
+  {
+   "cue": "S25",
+   "type": "2D",
+   "visual": "The simulator box with a price tag and a calendar: pilots off the line for days.",
+   "text": "DAYS OFF THE LINE · $ MILLIONS PER SIMULATOR"
+  },
+  {
+   "cue": "S26",
+   "type": "2D kinetic",
+   "visual": "Three lines stamp on a promise card.",
+   "text": "SAME PLANE · SAME PILOTS · NO SIMULATOR"
+  },
+  {
+   "cue": "S27",
+   "type": "2D",
+   "visual": "Contract page; a clause highlights: $1 MILLION PER PLANE if simulator training is required; source line.",
+   "text": "$1M PER PLANE · per House committee report (2020)"
+  },
+  {
+   "cue": "S28",
+   "type": "2D",
+   "visual": "FORM: REQUIREMENT field fills with the promise card.",
+   "text": "A PROJECT REQUIREMENT"
+  },
+  {
+   "cue": "S29",
+   "type": "2D",
+   "visual": "Arrows fan out from the REQUIREMENT field to blank boxes below.",
+   "text": "IT SHAPED EVERYTHING ELSE",
+   "beat": true
+  },
+  {
+   "chapter": "Bigger engines, same short legs"
+  },
+  {
+   "cue": "S30",
+   "type": "3D",
+   "visual": "NG3D on the ground, side view, low camera; the gap under the engine to the tarmac is small.",
+   "text": "THE PHYSICS"
+  },
+  {
+   "cue": "S31",
+   "type": "3D",
+   "visual": "Dimension line under the engine pops on.",
+   "text": "LOW TO THE GROUND",
+   "beat": true
+  },
+  {
+   "cue": "S32",
+   "type": "2D",
+   "visual": "Archive-style line drawing: 1960s jet at a ramp with airstairs, skinny engines.",
+   "text": "DESIGNED IN THE 1960s · AIRSTAIRS, SKINNY ENGINES"
+  },
+  {
+   "cue": "S33",
+   "type": "2D",
+   "visual": "Engine fan circles compared: old (small) vs. LEAP-1B (much larger).",
+   "text": "NEW ENGINES: MUCH WIDER"
+  },
+  {
+   "cue": "S34",
+   "type": "3D",
+   "visual": "The big nacelle is placed under the old wing position and clips the ground (red outline).",
+   "text": "NO ROOM UNDER THE WING",
+   "beat": true
+  },
+  {
+   "cue": "S35",
+   "type": "3D",
+   "visual": "The nacelle slides forward and up ahead of the wing.",
+   "text": "MOVED FORWARD AND UP"
+  },
+  {
+   "cue": "S36",
+   "type": "3D",
+   "visual": "Ground-clearance dimension turns green.",
+   "text": "CLEARANCE: FIXED",
+   "beat": true
+  },
+  {
+   "cue": "S37",
+   "type": "3D",
+   "visual": "MAX3D in flight, side view; a small question mark over the tail.",
+   "text": "BUT THE HANDLING CHANGED"
+  },
+  {
+   "cue": "S38",
+   "type": "3D",
+   "visual": "MAX3D side view, flaps up, nose high (angle-of-attack arc drawn); small lift arrows appear on the nacelles, ahead of the wing.",
+   "text": "FLAPS UP · NOSE HIGH · HAND-FLOWN"
+  },
+  {
+   "cue": "S39",
+   "type": "3D",
+   "visual": "Callout on the nacelle lift arrows, ahead of the wing's center of lift.",
+   "text": "LIFT AHEAD OF THE WING"
+  },
+  {
+   "cue": "S40",
+   "type": "3D",
+   "visual": "A curved arrow at the nose: pitch-up tendency.",
+   "text": "THE NOSE KEEPS COMING UP",
+   "beat": true
+  },
+  {
+   "cue": "S41",
+   "type": "2D",
+   "visual": "Chart: column force vs. pull; the required line rises steadily.",
+   "text": "THE RULE: PULL MORE, FEEL MORE"
+  },
+  {
+   "cue": "S42",
+   "type": "2D",
+   "visual": "On the same chart, the MAX curve flattens and dips at the top (red).",
+   "text": "THE MAX, IN THAT CORNER: LIGHTER",
+   "beat": true
+  },
+  {
+   "cue": "S43",
+   "type": "2D",
+   "visual": "Fix card A: airframe blueprint with $$$ and calendar.",
+   "text": "FIX A: CHANGE THE AIRFRAME"
+  },
+  {
+   "cue": "S44",
+   "type": "2D",
+   "visual": "Fix card B: a small chip icon, $; B gets the check.",
+   "text": "FIX B: SOFTWARE",
+   "beat": true
+  },
+  {
+   "cue": "S45",
+   "type": "2D",
+   "visual": "Name types on letter by letter.",
+   "text": "MANEUVERING CHARACTERISTICS AUGMENTATION SYSTEM"
+  },
+  {
+   "cue": "S46",
+   "type": "2D",
+   "visual": "The long name collapses into four letters.",
+   "text": "MCAS",
+   "beat": true
+  },
+  {
+   "cue": "S47",
+   "type": "3D",
+   "visual": "MAX3D side view, nose high: the horizontal tail rotates leading-edge-up (nose-down trim), the nose eases down; TRIM gauge inset ticks nose-down.",
+   "text": "MCAS MOVES THE TAIL → NOSE DOWN"
+  },
+  {
+   "cue": "S48",
+   "type": "2D",
+   "visual": "Column-force chart: the MAX curve now matches the required line.",
+   "text": "FEELS LIKE A NORMAL 737"
+  },
+  {
+   "cue": "S49",
+   "type": "3D",
+   "visual": "Camera pushes in to the nose; two small vanes, one each side.",
+   "text": "HOW DID IT KNOW?"
+  },
+  {
+   "cue": "S50",
+   "type": "2D",
+   "visual": "VANE close-up with its needle readout.",
+   "text": "ANGLE-OF-ATTACK VANE",
+   "beat": true
+  },
+  {
+   "cue": "S51",
+   "type": "2D",
+   "visual": "Top view of the nose: LEFT VANE and RIGHT VANE labeled.",
+   "text": "TWO VANES"
+  },
+  {
+   "cue": "S52",
+   "type": "2D",
+   "visual": "A wire draws from the left vane only to the MCAS box; the right vane stays gray.",
+   "text": "MCAS READ ONLY ONE",
+   "beat": true
+  },
+  {
+   "chapter": "The fix that grew"
+  },
+  {
+   "cue": "S53",
+   "type": "2D",
+   "visual": "TRIM gauge with a small authority wedge.",
+   "text": "MCAS v1: A SMALL THING"
+  },
+  {
+   "cue": "S54",
+   "type": "2D",
+   "visual": "Wedge labeled; speed tag HIGH SPEED ONLY.",
+   "text": "HIGH SPEED ONLY · ~0.6° PER ACTIVATION",
+   "beat": true
+  },
+  {
+   "cue": "S55",
+   "type": "2D",
+   "visual": "Date box MARCH 2016; flight-test clipboard; LOW SPEED: PROBLEM.",
+   "text": "MARCH 2016 · LOW-SPEED PROBLEM"
+  },
+  {
+   "cue": "S56",
+   "type": "2D kinetic",
+   "visual": "Version tag flips v1 → v2.",
+   "text": "MCAS CHANGED"
+  },
+  {
+   "cue": "S57",
+   "type": "2D",
+   "visual": "The wedge grows to 2.5°; LOW SPEED tag added.",
+   "text": "LOW SPEED TOO · 2.5° PER ACTIVATION",
+   "beat": true
+  },
+  {
+   "cue": "S58",
+   "type": "2D",
+   "visual": "Side-by-side wedges, 0.6° vs 2.5°, ×4.",
+   "text": "~4× AS MUCH",
+   "beat": true
+  },
+  {
+   "cue": "S59",
+   "type": "2D",
+   "visual": "A repeat arrow loops around the wedge; a counter starts.",
+   "text": "AND IT COULD REPEAT"
+  },
+  {
+   "cue": "S60",
+   "type": "2D",
+   "visual": "The counter ticks up again.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S61",
+   "type": "2D",
+   "visual": "Two documents side by side: DESIGN (v2, big wedge) and SAFETY ANALYSIS.",
+   "text": "THE PART ENGINEERS WINCE AT"
+  },
+  {
+   "cue": "S62",
+   "type": "2D",
+   "visual": "The SAFETY ANALYSIS page stays stamped v1.",
+   "text": "THE ANALYSIS WAS NEVER REDONE",
+   "beat": true
+  },
+  {
+   "cue": "S63",
+   "type": "2D",
+   "visual": "Analysis page shows the small wedge; design shows the big one; a mismatch line in red.",
+   "text": "IT STILL DESCRIBED THE SMALL MCAS"
+  },
+  {
+   "cue": "S64",
+   "type": "2D",
+   "visual": "Severity ladder: MINOR · MAJOR · HAZARDOUS · CATASTROPHIC; the marker sits on MAJOR; a FAULT TREE box below grays out.",
+   "text": "RATED 'MAJOR' → NO DEEP ANALYSIS REQUIRED"
+  },
+  {
+   "cue": "S65",
+   "type": "2D",
+   "visual": "Simulator test list: '0.6° push' ticked; '2.5° push' and 'REPEATED' unticked.",
+   "text": "NEVER TESTED: FULL 2.5° · REPEATING"
+  },
+  {
+   "cue": "S66",
+   "type": "2D",
+   "visual": "A stopwatch: 3 SECONDS, with a pilot-cap icon.",
+   "text": "ASSUMED: PILOTS REACT IN ~3 S"
+  },
+  {
+   "cue": "S67",
+   "type": "2D kinetic",
+   "visual": "Card.",
+   "text": "NOT AN ASSUMPTION ABOUT PILOTS"
+  },
+  {
+   "cue": "S68",
+   "type": "2D kinetic",
+   "visual": "The pilot-cap icon flips to a small robot icon.",
+   "text": "AN ASSUMPTION ABOUT ROBOTS",
+   "beat": true
+  },
+  {
+   "cue": "S69",
+   "type": "2D",
+   "visual": "Pilot manual (thick binder); the MCAS page slides out.",
+   "text": "MCAS: LEFT OUT OF THE PILOT MANUAL"
+  },
+  {
+   "cue": "S70",
+   "type": "2D",
+   "visual": "Approval stamp, no names.",
+   "text": "THE REGULATOR AGREED",
+   "beat": true
+  },
+  {
+   "cue": "S71",
+   "type": "2D",
+   "visual": "The binder's glossary page; one line highlighted: MCAS.",
+   "text": "ONE MENTION · IN THE GLOSSARY"
+  },
+  {
+   "cue": "S72",
+   "type": "2D",
+   "visual": "Cockpit display line drawing (primary flight display), empty message area.",
+   "text": "ONE MORE SAFETY NET"
+  },
+  {
+   "cue": "S73",
+   "type": "2D",
+   "visual": "The amber message appears on the display.",
+   "text": "AOA DISAGREE",
+   "beat": true
+  },
+  {
+   "cue": "S74",
+   "type": "2D",
+   "visual": "Arrow from the message to the left vane: 'LYING' tag.",
+   "text": "TELLS PILOTS AND MECHANICS"
+  },
+  {
+   "cue": "S75",
+   "type": "2D",
+   "visual": "The message flickers off; a gray X.",
+   "text": "ON MOST MAXes: IT DIDN'T WORK"
+  },
+  {
+   "cue": "S76",
+   "type": "2D",
+   "visual": "Wiring line from the alert into an 'OPTIONAL AOA INDICATOR' box with a price tag.",
+   "text": "TIED TO A PAID OPTION"
+  },
+  {
+   "cue": "S77",
+   "type": "2D",
+   "visual": "Option checklist: AOA INDICATOR ☐ (unticked) for most airlines.",
+   "text": "MOST DIDN'T BUY IT",
+   "beat": true
+  },
+  {
+   "cue": "S78",
+   "type": "2D",
+   "visual": "Date box 2017; a ticket marked 'FIX IN A LATER SOFTWARE UPDATE'.",
+   "text": "FOUND IN 2017 · 'IT CAN WAIT'"
+  },
+  {
+   "cue": "S79",
+   "type": "2D",
+   "visual": "Slow push-in on the ticket.",
+   "text": ""
+  },
+  {
+   "cue": "S80",
+   "type": "2D",
+   "visual": "An option brochure: 'ALARM FOR THE SENSOR' as a line item with a price.",
+   "text": "THE ONE ALARM, SOLD AS AN OPTION"
+  },
+  {
+   "chapter": "The night before Flight 610"
+  },
+  {
+   "pause_after": "S80",
+   "seconds": 6.0,
+   "type": "2D",
+   "visual": "Like-and-subscribe card (separate clip remind.mp3, 5.2 s, starts 0.4 s in) with the LIKE / SUBSCRIBE / bell click demo.",
+   "text": "LIKING THIS VIDEO?"
+  },
+  {
+   "cue": "S81",
+   "type": "3D",
+   "visual": "MAX3D in a generic red-and-white livery (no logo) parked at a gate; date tag.",
+   "text": "IN SERVICE: 2017"
+  },
+  {
+   "cue": "S82",
+   "type": "2D",
+   "visual": "MAP: Indonesia; tag on the aircraft icon.",
+   "text": "LION AIR · 2 MONTHS OLD"
+  },
+  {
+   "cue": "S83",
+   "type": "2D",
+   "visual": "Display drawing: SPD and ALT flags; date box.",
+   "text": "OCT 26, 2018 · SPEED AND ALTITUDE FLAGS"
+  },
+  {
+   "cue": "S84",
+   "type": "2D",
+   "visual": "MAP pin on Bali (Denpasar); a wrench icon; the left vane swaps out.",
+   "text": "BALI · LEFT VANE REPLACED"
+  },
+  {
+   "cue": "S85",
+   "type": "2D",
+   "visual": "The replacement vane in a parts box with a repair tag.",
+   "text": "A REPAIRED SPARE"
+  },
+  {
+   "cue": "S86",
+   "type": "2D",
+   "visual": "Calibration dial set wrong.",
+   "text": "CALIBRATED WRONG",
+   "beat": true
+  },
+  {
+   "cue": "S87",
+   "type": "2D",
+   "visual": "VANE needle reads 21° high vs. the true value.",
+   "text": "+21° TOO HIGH"
+  },
+  {
+   "cue": "S88",
+   "type": "2D",
+   "visual": "Installation test checklist; the box is ticked but the values field is blank.",
+   "text": "THE TEST DIDN'T CATCH IT"
+  },
+  {
+   "cue": "S89",
+   "type": "2D",
+   "visual": "MAP: evening, flight line Bali → Jakarta.",
+   "text": "BALI → JAKARTA"
+  },
+  {
+   "cue": "S90",
+   "type": "2D",
+   "visual": "TRACE: red nose-down pulses start repeating.",
+   "text": "MCAS, AGAIN AND AGAIN"
+  },
+  {
+   "cue": "S91",
+   "type": "2D",
+   "visual": "Line drawing of the center console: two STAB TRIM CUTOUT switches flip to CUTOUT; a third pilot-cap icon in the jump seat.",
+   "text": "STAB TRIM: CUTOUT"
+  },
+  {
+   "cue": "S92",
+   "type": "2D",
+   "visual": "Trim wheel icon turning by hand; the flight line reaches Jakarta.",
+   "text": "HAND TRIM · LANDED"
+  },
+  {
+   "cue": "S93",
+   "type": "2D",
+   "visual": "Logbook page: 'IAS / ALT DISAGREE' written in.",
+   "text": "THE LOGBOOK"
+  },
+  {
+   "cue": "S94",
+   "type": "2D",
+   "visual": "Two missing lines appear as empty, dashed: STICK SHAKER ALL FLIGHT · TRIM CUT OUT.",
+   "text": "NOT WRITTEN DOWN"
+  },
+  {
+   "cue": "S95",
+   "type": "2D",
+   "visual": "The display's message area stays blank; dashed 'AOA DISAGREE' ghost text.",
+   "text": "AOA DISAGREE: NEVER APPEARED"
+  },
+  {
+   "cue": "S96",
+   "type": "2D",
+   "visual": "Gray X on the message area.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S97",
+   "type": "2D",
+   "visual": "Night hangar line drawing; wrenches work on the two written items only.",
+   "text": "FIXED WHAT WAS WRITTEN DOWN"
+  },
+  {
+   "chapter": "Flight 610"
+  },
+  {
+   "cue": "S98",
+   "type": "3D",
+   "visual": "Dawn, MAX3D on the runway at Jakarta, rolling. Tag.",
+   "text": "LION AIR FLIGHT 610 · JAKARTA"
+  },
+  {
+   "cue": "S99",
+   "type": "2D",
+   "visual": "Control column line drawing vibrating (the stick shaker); a shake icon.",
+   "text": "STICK SHAKER"
+  },
+  {
+   "cue": "S100",
+   "type": "2D",
+   "visual": "Two airspeed/altitude readouts side by side, different numbers.",
+   "text": "IAS DISAGREE · ALT DISAGREE"
+  },
+  {
+   "cue": "S101",
+   "type": "2D",
+   "visual": "Left and right numbers flicker apart.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S102",
+   "type": "3D",
+   "visual": "MAX3D climbing; the flaps retract (camera on the wing).",
+   "text": "FLAPS UP"
+  },
+  {
+   "cue": "S103",
+   "type": "2D",
+   "visual": "The MCAS box lights red; the TRACE begins.",
+   "text": "MCAS WAKES UP",
+   "beat": true
+  },
+  {
+   "cue": "S104",
+   "type": "2D",
+   "visual": "TRACE: first red nose-down pulse; TRIM gauge needle moves nose-down.",
+   "text": "NOSE DOWN"
+  },
+  {
+   "cue": "S105",
+   "type": "2D",
+   "visual": "TRACE: a gold nose-up pulse answers; a thumb-switch icon on the control wheel.",
+   "text": "CAPTAIN: TRIM BACK UP"
+  },
+  {
+   "cue": "S106",
+   "type": "2D kinetic",
+   "visual": "TRIM needle returns.",
+   "text": "IT WORKED",
+   "beat": true
+  },
+  {
+   "cue": "S107",
+   "type": "2D",
+   "visual": "The MCAS box shows a RESET icon.",
+   "text": "IT ALSO RESET MCAS",
+   "beat": true
+  },
+  {
+   "cue": "S108",
+   "type": "2D",
+   "visual": "5-second countdown; the next red pulse.",
+   "text": "5 S LATER: AGAIN"
+  },
+  {
+   "cue": "S109",
+   "type": "2D",
+   "visual": "TRACE scrolls: red and gold pulses alternate; counter climbs past 20.",
+   "text": "MORE THAN 20 TIMES"
+  },
+  {
+   "cue": "S110",
+   "type": "2D",
+   "visual": "The pitch-trim line holds level across the chart; a checklist icon flips pages beside it.",
+   "text": "THE CAPTAIN HELD IT LEVEL"
+  },
+  {
+   "cue": "S111",
+   "type": "2D",
+   "visual": "The word MCAS with a crossed-out speech bubble.",
+   "text": "NOBODY IN THE COCKPIT HAD HEARD OF IT"
+  },
+  {
+   "cue": "S112",
+   "type": "2D",
+   "visual": "Two pilot-cap icons, the control icon moves from left to right seat.",
+   "text": "CONTROLS HANDED OVER"
+  },
+  {
+   "cue": "S113",
+   "type": "2D",
+   "visual": "Column force bar grows.",
+   "text": "PULLING HARD",
+   "beat": true
+  },
+  {
+   "cue": "S114",
+   "type": "2D",
+   "visual": "TRACE: gold pulses get shorter.",
+   "text": "SHORTER TRIM BURSTS"
+  },
+  {
+   "cue": "S115",
+   "type": "2D",
+   "visual": "TRACE: the trim line steps down, each red pulse bigger than the gold one after it.",
+   "text": "MCAS TAKES A LITTLE MORE EACH TIME"
+  },
+  {
+   "cue": "S116",
+   "type": "2D",
+   "visual": "Column-force gauge passes 100 lb.",
+   "text": "> 100 LB ON THE COLUMN"
+  },
+  {
+   "cue": "S117",
+   "type": "2D",
+   "visual": "A limit line at 75 lb on the same gauge.",
+   "text": "RULE: 75 LB",
+   "beat": true
+  },
+  {
+   "cue": "S118",
+   "type": "2D",
+   "visual": "MAP: the flight line over the Java Sea stops and fades to a dashed line; clock tag. No aircraft, no impact.",
+   "text": "06:31 · 11 MINUTES AFTER TAKEOFF"
+  },
+  {
+   "cue": "S119",
+   "type": "2D",
+   "visual": "Plain navy; a single line of text fades up and holds.",
+   "text": "189 PEOPLE",
+   "pause_after": "S119",
+   "seconds": 2
+  },
+  {
+   "chapter": "The warning that came too late"
+  },
+  {
+   "cue": "S120",
+   "type": "2D",
+   "visual": "A bulletin document slides out to a world map with dots for every MAX operator.",
+   "text": "NOV 2018 · BULLETIN TO EVERY MAX PILOT"
+  },
+  {
+   "cue": "S121",
+   "type": "2D",
+   "visual": "The word MCAS highlighted in the bulletin.",
+   "text": "MCAS NAMED",
+   "beat": true
+  },
+  {
+   "cue": "S122",
+   "type": "2D",
+   "visual": "Procedure card: 1. CUTOUT SWITCHES → 2. TRIM BY HAND.",
+   "text": "RUNAWAY TRIM: CUT OUT, TRIM BY HAND"
+  },
+  {
+   "cue": "S123",
+   "type": "2D",
+   "visual": "A software-update progress bar, stuck at 'IN WORK'.",
+   "text": "SOFTWARE FIX: IN WORK"
+  },
+  {
+   "cue": "S124",
+   "type": "2D",
+   "visual": "MAX icons keep moving on the world map.",
+   "text": "THE PLANES KEPT FLYING",
+   "beat": true
+  },
+  {
+   "cue": "S125",
+   "type": "2D kinetic",
+   "visual": "Card.",
+   "text": "THE HARD TRUTH"
+  },
+  {
+   "cue": "S126",
+   "type": "2D",
+   "visual": "Cutaway of the tail: trim wheel in the cockpit → cable → jackscrew → stabilizer.",
+   "text": "TRIM WHEEL → LONG SCREW → TAIL"
+  },
+  {
+   "cue": "S127",
+   "type": "2D",
+   "visual": "Air-load arrows pile onto the stabilizer; force arrows on the jackscrew grow; speed tag rising.",
+   "text": "HIGH SPEED + NOSE-DOWN TRIM = HUGE LOAD"
+  },
+  {
+   "cue": "S128",
+   "type": "2D",
+   "visual": "The trim wheel icon strains and stops; lock icon.",
+   "text": "ALMOST IMPOSSIBLE BY HAND"
+  },
+  {
+   "chapter": "Flight 302"
+  },
+  {
+   "cue": "S129",
+   "type": "3D",
+   "visual": "Morning, high plateau airport, MAX3D in a generic green-yellow-red-striped livery (no logo) lining up; date tag.",
+   "text": "MARCH 10, 2019"
+  },
+  {
+   "cue": "S130",
+   "type": "2D",
+   "visual": "MAP: Ethiopia; pin on Addis Ababa.",
+   "text": "ADDIS ABABA",
+   "beat": true
+  },
+  {
+   "cue": "S131",
+   "type": "3D",
+   "visual": "MAX3D takeoff roll and liftoff. Data box.",
+   "text": "ETHIOPIAN 302 · 4 MONTHS OLD · 157 ON BOARD"
+  },
+  {
+   "cue": "S132",
+   "type": "2D",
+   "visual": "VANE needle spins up to 74.5°; red.",
+   "text": "LEFT VANE: 74.5°"
+  },
+  {
+   "cue": "S133",
+   "type": "2D kinetic",
+   "visual": "Card.",
+   "text": "THAT'S NOT AN AIRPLANE"
+  },
+  {
+   "cue": "S134",
+   "type": "2D",
+   "visual": "Tiny line-drawing fridge tumbling off a flatbed truck; small, deadpan.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S135",
+   "type": "2D",
+   "visual": "Column line drawing vibrating.",
+   "text": "STICK SHAKER"
+  },
+  {
+   "cue": "S136",
+   "type": "2D",
+   "visual": "Flap indicator to UP.",
+   "text": "FLAPS UP",
+   "beat": true
+  },
+  {
+   "cue": "S137",
+   "type": "2D",
+   "visual": "TRACE: red nose-down pulse.",
+   "text": "MCAS: NOSE DOWN",
+   "beat": true
+  },
+  {
+   "cue": "S138",
+   "type": "2D",
+   "visual": "The November bulletin card returns, in the cockpit.",
+   "text": "THEY KNEW THE BULLETIN"
+  },
+  {
+   "cue": "S139",
+   "type": "2D",
+   "visual": "TRACE: two red pulses, then a mark.",
+   "text": "AFTER TWO PUSHES"
+  },
+  {
+   "cue": "S140",
+   "type": "2D",
+   "visual": "Console drawing: CUTOUT switches flip.",
+   "text": "ELECTRIC TRIM: CUT OUT",
+   "beat": true
+  },
+  {
+   "cue": "S141",
+   "type": "2D",
+   "visual": "Speed tape climbing past the red overspeed band; TRIM gauge needle stuck well nose-down.",
+   "text": "VERY FAST · NOSE TRIMMED DOWN"
+  },
+  {
+   "cue": "S142",
+   "type": "2D",
+   "visual": "Trim wheel icon; arrow tries to turn it.",
+   "text": "THE TRIM WHEEL"
+  },
+  {
+   "cue": "S143",
+   "type": "2D",
+   "visual": "Lock icon on the wheel.",
+   "text": "IT WOULDN'T MOVE",
+   "beat": true
+  },
+  {
+   "cue": "S144",
+   "type": "2D",
+   "visual": "Two column-force bars, both high; a timer runs 2+ minutes.",
+   "text": "BOTH PILOTS PULLING · > 2 MINUTES"
+  },
+  {
+   "cue": "S145",
+   "type": "2D",
+   "visual": "CUTOUT switches flip back to NORMAL.",
+   "text": "ELECTRIC TRIM BACK ON"
+  },
+  {
+   "cue": "S146",
+   "type": "2D",
+   "visual": "5-second countdown; one more red pulse on the TRACE.",
+   "text": "5 S LATER: MCAS AGAIN"
+  },
+  {
+   "cue": "S147",
+   "type": "2D",
+   "visual": "MAP: the flight line near Addis Ababa stops and fades to dashed. No aircraft, no impact.",
+   "text": "~5 MINUTES AFTER LIFTOFF"
+  },
+  {
+   "cue": "S148",
+   "type": "2D",
+   "visual": "Plain navy; a single line of text fades up and holds.",
+   "text": "157 PEOPLE",
+   "pause_after": "S148",
+   "seconds": 2
+  },
+  {
+   "cue": "S149",
+   "type": "2D",
+   "visual": "Two report covers (EAIB, comments from NTSB/BEA) side by side; a balance scale tips slightly.",
+   "text": "INVESTIGATORS DISAGREE ON THE CREW'S HANDLING"
+  },
+  {
+   "cue": "S150",
+   "type": "2D",
+   "visual": "Both covers share one highlighted line: ERRONEOUS AOA → MCAS.",
+   "text": "NOT ON WHAT STARTED IT",
+   "beat": true
+  },
+  {
+   "chapter": "Grounded"
+  },
+  {
+   "cue": "S151",
+   "type": "2D",
+   "visual": "World map: China turns red first; MAX icons drop to the ground.",
+   "text": "MARCH 11, 2019 · CHINA GROUNDS THE MAX"
+  },
+  {
+   "cue": "S152",
+   "type": "2D",
+   "visual": "Europe and most countries turn red.",
+   "text": "THEN EUROPE · THEN ALMOST EVERYONE",
+   "beat": true
+  },
+  {
+   "cue": "S153",
+   "type": "2D",
+   "visual": "The U.S. turns red last; date tag.",
+   "text": "MARCH 13 · FAA, ONE OF THE LAST"
+  },
+  {
+   "cue": "S155",
+   "type": "3D",
+   "visual": "Rows of parked MAX3D on a desert storage apron, engine covers on; slow aerial drift.",
+   "text": "387 MAXes · ALL ON THE GROUND"
+  },
+  {
+   "cue": "S156",
+   "type": "3D",
+   "visual": "Same shot, calendar tag counts months.",
+   "text": "20 MONTHS",
+   "beat": true
+  },
+  {
+   "cue": "S157",
+   "type": "2D",
+   "visual": "FORM: FINDINGS field, four lines.",
+   "text": "WHAT THE INVESTIGATIONS FOUND"
+  },
+  {
+   "cue": "S158",
+   "type": "2D",
+   "visual": "Finding 1 with the severity ladder icon.",
+   "text": "A HAZARD RATED TOO LOW",
+   "beat": true
+  },
+  {
+   "cue": "S159",
+   "type": "2D",
+   "visual": "Finding 2 with the v1/v2 mismatch icon.",
+   "text": "PAPERWORK DIDN'T FOLLOW THE DESIGN"
+  },
+  {
+   "cue": "S160",
+   "type": "2D",
+   "visual": "Finding 3: a stamp passed from a regulator hand to a manufacturer hand (generic icons, no logos).",
+   "text": "A REGULATOR THAT LEFT CHECKING TO BOEING",
+   "beat": true
+  },
+  {
+   "cue": "S161",
+   "type": "2D",
+   "visual": "Finding 4: a pilot-cap icon in shadow.",
+   "text": "PILOTS KEPT IN THE DARK"
+  },
+  {
+   "cue": "S162",
+   "type": "2D",
+   "visual": "Org chart: the top box goes gray; date tag. No name, no face.",
+   "text": "DEC 2019 · CEO FIRED"
+  },
+  {
+   "cue": "S163",
+   "type": "2D",
+   "visual": "Court building line drawing; money card: $2.5 BILLION; 'TWO EMPLOYEES MISLED THE REGULATOR'.",
+   "text": "2021 · CRIMINAL FRAUD CHARGE SETTLED · $2.5B"
+  },
+  {
+   "cue": "S164",
+   "type": "2D",
+   "visual": "Pie of the $2.5B: big slice AIRLINES ($1.77B), fine, and FAMILIES.",
+   "text": "MOST → AIRLINES"
+  },
+  {
+   "cue": "S165",
+   "type": "2D",
+   "visual": "The FAMILIES slice highlights.",
+   "text": "$500M → THE FAMILIES",
+   "beat": true
+  },
+  {
+   "cue": "S166",
+   "type": "2D",
+   "visual": "Date box 2024; a small door-plug diagram on a different MAX (MAX 9) outline; map tag Oregon.",
+   "text": "2024 · DOOR PLUG · A DIFFERENT MAX"
+  },
+  {
+   "cue": "S167",
+   "type": "2D",
+   "visual": "The 2021 settlement page gets a red 'BREACHED?' tag.",
+   "text": "PROSECUTORS: SETTLEMENT BROKEN"
+  },
+  {
+   "cue": "S168",
+   "type": "2D",
+   "visual": "Timeline: GUILTY PLEA (2024) → REJECTED → NEW DEAL (2025).",
+   "text": "PLEA · REJECTED · NEW DEAL"
+  },
+  {
+   "cue": "S169",
+   "type": "2D",
+   "visual": "Timeline: NOV 2025 · CASE DISMISSED.",
+   "text": "NOV 2025 · DISMISSED"
+  },
+  {
+   "cue": "S170",
+   "type": "2D",
+   "visual": "Quote card (paraphrased) under the court drawing.",
+   "text": "JUDGE: NOT IN THE PUBLIC INTEREST, BUT NO POWER TO STOP IT (paraphrased)"
+  },
+  {
+   "cue": "S171",
+   "type": "2D",
+   "visual": "Timeline: 2026 · APPEAL DENIED.",
+   "text": "2026 · APPEALS COURT: FAMILIES' BID DENIED"
+  },
+  {
+   "chapter": "The fix"
+  },
+  {
+   "cue": "S172",
+   "type": "3D",
+   "visual": "MAX3D taxiing out in daylight, engine covers off; date tag.",
+   "text": "BACK IN SERVICE · END OF 2020"
+  },
+  {
+   "cue": "S173",
+   "type": "2D kinetic",
+   "visual": "Card: four-item fix list appears.",
+   "text": "WHAT CHANGED",
+   "beat": true
+  },
+  {
+   "cue": "S174",
+   "type": "2D",
+   "visual": "Both vanes wire into MCAS now; a comparator symbol between them.",
+   "text": "1 · READS BOTH VANES"
+  },
+  {
+   "cue": "S175",
+   "type": "2D",
+   "visual": "The vanes disagree → MCAS box grays out, OFF.",
+   "text": "DISAGREE → DOES NOTHING",
+   "beat": true
+  },
+  {
+   "cue": "S176",
+   "type": "2D",
+   "visual": "TRACE: one red pulse, then flat.",
+   "text": "2 · ONCE PER EVENT"
+  },
+  {
+   "cue": "S177",
+   "type": "2D",
+   "visual": "Column force bar vs. MCAS bar: the MCAS bar is capped below the pilot's.",
+   "text": "3 · NEVER STRONGER THAN THE PILOT"
+  },
+  {
+   "cue": "S178",
+   "type": "2D",
+   "visual": "The AOA DISAGREE message lights amber; price tag crossed out.",
+   "text": "4 · AOA DISAGREE: STANDARD, FREE"
+  },
+  {
+   "cue": "S179",
+   "type": "2D",
+   "visual": "Simulator box returns, now with a green check.",
+   "text": "SIMULATOR TRAINING: REQUIRED"
+  },
+  {
+   "cue": "S180",
+   "type": "2D",
+   "visual": "The four fixes with small $ tags.",
+   "text": "EVERY FIX WAS CHEAP"
+  },
+  {
+   "cue": "S181",
+   "type": "2D",
+   "visual": "Dates slide back to before 2017; the fix cards sit on the earlier side.",
+   "text": "ON THE TABLE BEFORE THE FIRST FLIGHT"
+  },
+  {
+   "chapter": "The single-sensor syndrome"
+  },
+  {
+   "cue": "S182",
+   "type": "2D",
+   "visual": "FORM: DIAGNOSIS field.",
+   "text": "DIAGNOSIS"
+  },
+  {
+   "cue": "S183",
+   "type": "2D",
+   "visual": "Diagnosis title written in.",
+   "text": "THE SINGLE-SENSOR SYNDROME",
+   "beat": true
+  },
+  {
+   "cue": "S184",
+   "type": "2D",
+   "visual": "Five numbered blank lines.",
+   "text": "5 SYMPTOMS",
+   "beat": true
+  },
+  {
+   "cue": "S185",
+   "type": "2D",
+   "visual": "Symptom 1 tag.",
+   "text": "1"
+  },
+  {
+   "cue": "S186",
+   "type": "2D",
+   "visual": "The promise card writes into a blueprint.",
+   "text": "THE REQUIREMENT WROTE THE DESIGN",
+   "beat": true
+  },
+  {
+   "cue": "S187",
+   "type": "2D",
+   "visual": "Sales brochure line 'NO SIMULATOR TRAINING'.",
+   "text": "'NO SIMULATOR' — A SALES LINE"
+  },
+  {
+   "cue": "S188",
+   "type": "2D",
+   "visual": "The line turns into an engineering spec stamp.",
+   "text": "→ AN ENGINEERING CONSTRAINT",
+   "beat": true
+  },
+  {
+   "cue": "S189",
+   "type": "2D",
+   "visual": "Arrows from the stamp to: MCAS hidden, alert skipped.",
+   "text": "EVERY CHOICE PROTECTED THE PROMISE"
+  },
+  {
+   "cue": "S190",
+   "type": "2D",
+   "visual": "Symptom 2 tag.",
+   "text": "2"
+  },
+  {
+   "cue": "S191",
+   "type": "2D",
+   "visual": "Wedge grows 0.6° → 2.5°; the analysis page stays small.",
+   "text": "THE FIX GREW, THE PAPERWORK DIDN'T",
+   "beat": true
+  },
+  {
+   "cue": "S192",
+   "type": "2D",
+   "visual": "Repeat loop arrow around the big wedge.",
+   "text": "SMALL PATCH → POWERFUL, REPEATING"
+  },
+  {
+   "cue": "S193",
+   "type": "2D",
+   "visual": "The analysis page, still v1.",
+   "text": "ANALYSIS: STILL THE SMALL ONE"
+  },
+  {
+   "cue": "S194",
+   "type": "2D",
+   "visual": "The analysis page slides into a frame.",
+   "text": "DESIGN CHANGES, RISK ASSESSMENT DOESN'T"
+  },
+  {
+   "cue": "S195",
+   "type": "2D",
+   "visual": "The framed page gets a souvenir-shop price tag.",
+   "text": "A SOUVENIR",
+   "beat": true
+  },
+  {
+   "cue": "S196",
+   "type": "2D",
+   "visual": "Symptom 3 tag.",
+   "text": "3"
+  },
+  {
+   "cue": "S197",
+   "type": "2D",
+   "visual": "The 3-second stopwatch and pilot cap.",
+   "text": "THE HUMAN AS BACKUP · 3-SECOND TIMER",
+   "beat": true
+  },
+  {
+   "cue": "S198",
+   "type": "2D",
+   "visual": "The pilot cap with a blank manual.",
+   "text": "A FAILURE THEY'D NEVER BEEN TOLD ABOUT"
+  },
+  {
+   "cue": "S199",
+   "type": "2D",
+   "visual": "Symptom 4 tag.",
+   "text": "4"
+  },
+  {
+   "cue": "S200",
+   "type": "2D",
+   "visual": "A troubleshooting flowchart with a missing box.",
+   "text": "YOU CAN'T TROUBLESHOOT WHAT YOU DON'T KNOW EXISTS",
+   "beat": true
+  },
+  {
+   "cue": "S201",
+   "type": "2D",
+   "visual": "Pilot cap and wrench icons, both beside the blank box; the logbook page.",
+   "text": "NOT THE PILOTS · NOT THE MECHANICS"
+  },
+  {
+   "cue": "S202",
+   "type": "2D",
+   "visual": "Symptom 5 tag.",
+   "text": "5"
+  },
+  {
+   "cue": "S203",
+   "type": "2D",
+   "visual": "A checklist signed by the same hand twice.",
+   "text": "THE CHECKER TRUSTED THE CHECKED",
+   "beat": true
+  },
+  {
+   "cue": "S204",
+   "type": "2D",
+   "visual": "Boeing reviews Boeing (two identical generic boxes); a question about the vane goes unasked.",
+   "text": "WHAT IF ONE VANE LIES?"
+  },
+  {
+   "cue": "S205",
+   "type": "2D",
+   "visual": "Summary strip 1: two airplane outlines.",
+   "text": "TWO NEW AIRPLANES"
+  },
+  {
+   "cue": "S206",
+   "type": "2D",
+   "visual": "Strip 2: the number.",
+   "text": "346 PEOPLE",
+   "beat": true
+  },
+  {
+   "cue": "S207",
+   "type": "2D",
+   "visual": "Strip 3: the vane, small, glowing, with the hand outline.",
+   "text": "ONE SENSOR, NEVER DOUBLE-CHECKED",
+   "beat": true
+  },
+  {
+   "cue": "S208",
+   "type": "2D",
+   "visual": "Like-and-subscribe card with the click demo.",
+   "text": "LIKE & SUBSCRIBE"
+  },
+  {
+   "cue": "S210",
+   "type": "End card",
+   "visual": "Calm toon sky at dawn, an empty horizon over still water; text fades up, then 20 s of plain end-screen space with the music fading.",
+   "text": "LION AIR 610 · ETHIOPIAN 302 · IN MEMORY OF THE 346 PEOPLE ON BOARD",
+   "hold_after": "S212",
+   "hold_seconds": 22
+  }
+ ]
+}

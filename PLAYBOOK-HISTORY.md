@@ -126,3 +126,12 @@ The record of what each video taught us, in order. **Every rule here has been fo
 - **One version per video.** During this video the molasses mix-up surfaced: two sessions built molasses, and the older render was uploaded after the owner's fixes landed in the other. Rule 15: one session per video, and check the render is newer than the last approved change before any upload.
 - **Chapter titles are for viewers** (owner, 2026-12-16): no "Hook", "What we're doing" or "End" (rule 14). Approved titles for six older videos are in `narration/chapter-title-drafts.md`; the owner edits them in YouTube Studio.
 - **Release:** full video and four Shorts went up private on 2026-12-16, a day before the owner's new rule (YouTube gets full videos only). The Shorts stay private there; the files are in the release folder for the other platforms.
+
+## Lessons from video 14 (737 MAX, 12:20.8)
+
+- **Owner review caught model flaws the stills hadn't:** a 3D windshield lifted 0.8 m off the nose (it floated past the outline in every plane shot), 2D engines drawn as plain ellipses, an old engine hanging far below a wing with dihedral, livery stripes that ran past the fin, and pilot-cap icons too plain to read as caps. Fixes: build decals in the skin's own (x, angle) coordinates and lift them along the normal; draw side-view nacelles as lip, barrel, taper and exhaust cone; clip livery shapes to the surface outline (`clipHalf` in `src/max737/three/Max737.tsx`); a captain's cap with crown, band, badge and peak (`PilotCap` in `src/max737/shots/kit.tsx`).
+- **Check details against the real thing at full size**, not only at sheet size: windshields, engines, liveries and icons need a close-up still in every shot that shows them.
+- **New ElevenLabs sound effects cost 8 credits each** on eleven_text_to_sound_v3 (not 17). The 3 new sounds cost 24 credits; 61 placements came from the library.
+- **Build:** 149 shots; full render 7.1 min at 52 fps on the desktop (concurrency 12); five Shorts rendered one at a time, audio muxed from the finished full video.
+- **Release:** full video, description and five Shorts in `Videos\Engineered to Fail\14 737 MAX`; the owner uploads by hand.
+

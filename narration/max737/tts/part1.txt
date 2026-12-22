@@ -1,0 +1,51 @@
+October twenty-ninth, twenty eighteen. Jakarta, twenty past six in the morning. A brand-new Boeing seven thirty-seven max takes off with a hundred and eighty-nine people on board.
+
+Eleven minutes later, it's in the sea.
+
+Four and a half months after that, in Ethiopia, another brand-new seven thirty-seven max does almost exactly the same thing. In six minutes.
+
+Both planes were pushed into a dive by a piece of software the pilots had never been told about. It was called em-cass. And it was listening to one sensor, about the size of your hand.
+
+But a bad sensor is never the whole story. You also need a deadline, a promise to the customer, and a safety analysis that stopped matching the design.
+
+I'm an engineer, and to me this is a project post-mortem. So let's do one.
+
+In twenty eleven, Boeing had a problem. Airbus had just launched a new version of its best seller, the A three-twenty, with new engines that burned about fifteen percent less fuel. And American Airlines, one of Boeing's oldest customers, was about to buy hundreds of them.
+
+Boeing had two choices. Design a brand-new plane, which takes ten years. Or put new engines on the seven thirty-seven, a plane that first flew in nineteen sixty-seven. It picked the seven thirty-seven.
+
+There was a second reason. Airlines love the seven thirty-seven because thousands of their pilots already fly it. If the new one counted as the same plane, those pilots could switch with a short course on a computer. No time in a flight simulator. For an airline, simulator training means pilots off the line for days, in machines that cost millions of dollars.
+
+So that became the promise: same plane, same pilots, no simulator. According to a congressional investigation, Boeing even agreed to give one airline a million dollars a plane if its pilots ended up needing simulator time.
+
+That's a project requirement. And as we'll see, it's the one that shaped everything else.
+
+Here's the physics. The seven thirty-seven sits low to the ground. It was designed in the sixties, for skinny engines and for airports without jet bridges. The new engines were much bigger around. There was no room under the wing.
+
+So the engineers moved them forward and up. That fixed the ground clearance. But it changed how the plane handled.
+
+In one corner of the flight envelope, with the flaps up, the nose high and a pilot flying by hand, the big engine housings started making lift of their own. Out in front of the wing. So the nose wanted to keep coming up.
+
+The rules say that as you pull back, the control column has to get steadily heavier. On the max, in that corner, it got lighter.
+
+The aerodynamic fix would have meant changing the airframe. The cheaper fix was software. Boeing called it the Maneuvering Characteristics Augmentation System. Em-cass.
+
+When the angle of attack got too high, em-cass moved the horizontal tail and pushed the nose down a little. The pilot would just feel a normal seven thirty-seven.
+
+How did em-cass know the angle of attack? From a small vane on the side of the nose. The plane has two of them, one on each side. Em-cass read only one.
+
+In its first version, em-cass was a small thing. It only worked at high speed, and each time it could move the tail by about half a degree.
+
+Then, in March twenty sixteen, test flying showed a problem at low speed too. So em-cass was changed. Now it worked at low speed, and each time it could move the tail by two and a half degrees. Four times as much. And if it still thought the nose was too high, it could do it again. And again.
+
+Here's the part every engineer in this audience will wince at. The safety analysis was never redone for the new version. It still described the old, small em-cass. A failure was rated "major", not "hazardous" or "catastrophic", so nobody was required to dig into what one bad sensor could do. In the simulator, nobody tested a full two-and-a-half-degree push, or one that kept repeating.
+
+The analysis also assumed that if em-cass misfired, the pilots would spot it and react in about three seconds. That's not an assumption about pilots. That's an assumption about robots.
+
+And the pilots wouldn't spot it, because Boeing asked the regulator to leave em-cass out of the pilot manual. The regulator agreed. The system that could point the nose at the ground was mentioned once, in the glossary.
+
+There was one more safety net. If the two angle-of-attack vanes disagreed, the cockpit was supposed to show a message: A-O-A disagree. That would tell pilots, and later the mechanics, that one vane was lying.
+
+On most maxes, that message didn't work. By mistake, it had been tied to an extra display that airlines had to pay for. Most didn't buy it. Boeing found the problem in twenty seventeen, after the planes were already flying, and decided it could wait for a software update.
+
+It's a strange feeling, reading that. The one alarm for the one sensor, sold as part of an option package.

@@ -192,7 +192,7 @@ The full guide is `narration/vasa/style-guide.md`. In short:
   - **Looping:** the track ends with 8.5 s of silence (276.6–285.15 s). Loop it at 276.4 s (`MUSIC_FRAMES` in `GridVideo.tsx`), not at the file length, or every loop boundary leaves a music gap. The Gimli video still loops at 285.1 s.
   - A second track was offered but never chosen. Scott Buckley (also CC BY 4.0) fits the style.
 - **Sound effects (ask first):**
-  - Tool: `mcp__Elevenlabs_MCP__creative_generate_in_flow` with `node_type: "sfx"`, `model_id: "eleven_text_to_sound_v3"`, `generations_count: 1`. About 17 credits each.
+  - Tool: `mcp__Elevenlabs_MCP__creative_generate_in_flow` with `node_type: "sfx"`, `model_id: "eleven_text_to_sound_v3"`, `generations_count: 1`. About 8 credits each (737 MAX, Dec 2026; earlier quotes said 17).
   - Prompt style: "…, no music, no voices, about 5 seconds".
   - Level each file with ffmpeg `loudnorm=I=-19..-25:TP=-2`, so beds sit about 10 dB under the narration.
 - **SFX cue list:**
@@ -274,7 +274,7 @@ A Claude session runs every step on the machine it was started on: a cloud sessi
 | Transcription and alignment | Desktop | whisperX medium through `scripts/nosk-run.py` (`transcribe.ps1`) | 9.5 min of voice in 4.9 min (≈ 1.9× realtime); AI race 11.2 min in 4.5 min (2.5×) |
 | Storyboard and timeline | Anywhere | `storyboard.py` | seconds |
 | 3D/2D build | Desktop | Batch stills after each chapter (`stills.mjs`) | ≈ 2.4 s per still (Key Bridge: 3.6 s) |
-| Chapter and full renders | **Desktop** | `--concurrency=12`, one job at a time | 36–41 fps; heavy 3D (AI race track and region) 26 fps (cloud: 4.8–11.5 fps) |
+| Chapter and full renders | **Desktop** | `--concurrency=12`, one job at a time | 36–41 fps; 737 MAX (light toon 3D, mostly 2D) 52 fps; heavy 3D (AI race track and region) 26 fps (cloud: 4.8–11.5 fps) |
 | Fixes after review | Desktop | Re-render only the changed `--frames` range; audio-only changes as `--codec=wav` + mux | wav for a whole video: 3 min 49 s (cloud: 5–6 min) |
 | QA scripts | Where the render is | flicker-check and zfight-check on the render; zfight test on 96 frames before a full re-render | 19 heat maps in ≈ 40 s |
 | Audio finishing | Where the render is | `finish-audio.sh` (Git Bash on Windows) | seconds |
@@ -383,6 +383,8 @@ Steps: `transcribe`, `stills`, `chapter-render`, `full-render`, `audio-render`, 
 - **Pause cuts clip words:** whisperX can end a word early (AI race: "ninety-one" ended 0.65 s after its timestamp), so a voiceover split at a music pause cut it off. Listen to the last word before every pause; extend the cut with a per-cut tail (`CUT_TAIL` in `src/airace/AiRaceVideo.tsx`) and start any reminder clip after it.
 - **Exponents:** Unicode superscripts (10²⁵) are missing from our fonts and showed as "10²" plus a stray 5. Use `<sup>` in JSX (see Ch6 in `src/airace/shots`).
 - **Lists under header boxes:** checklist rows started under the top box (AI race 1:36). Check the first row clears any header in the stills.
+- **Decals on curved 3D bodies** (windshields, stripes, logos-free liveries): build them in the body's own surface coordinates and lift them along the normal; never offset them in world space (the 737 MAX windshield floated past the nose outline). Clip livery bands to the outline of the surface they sit on. Check a full-size close-up of the nose, tail and engines in every shot that shows the vehicle.
+- **Side-view engines are not ellipses:** draw a nacelle (rounded lip, straight barrel, taper, exhaust cone), and keep engines tucked under the wing, allowing for dihedral.
 
 ## 14. Checklist
 
