@@ -18,7 +18,8 @@ const q = (cue: string, fb: number) => {
 };
 
 /**
- * The sound-effects cue list, in video order. Library sounds only (nothing new was generated).
+ * The sound-effects cue list, in video order (narration/titan/sfx-plan.md). Library sounds plus four made
+ * for this video (approved 2026-12-23): msg-tick, deep-hum (one 8 s swell, not a loop), grinder, tow.
  * Sensitivity: no implosion, alarm, cracking, bang or impact sounds anywhere. Shots 4 and 6 (the message
  * that got no reply), 91 (the 2021 dome incident), 95 (the bang on dive 80), 115–124 (the last dive from
  * the last message on), 134 (the wall diagram) and the end cards are music only.
@@ -35,6 +36,8 @@ export const sfxCues = (): SfxCue[] => {
   add("Sea wind (1)", "wind", 0, sh(2).from + 10, 0.07, { fadeIn: 30, fadeOut: 30, loop: true });
   add("Date types (1)", "typewriter", sh(1).from + 6, 40, 0.14, { fadeOut: 12 });
   add("Underwater (2-3)", "underwater", sh(2).from, sh(4).from - sh(2).from - 20, 0.09, { fadeIn: 30, fadeOut: 60, loop: true });
+  add("Deep hum (2)", "deep-hum", sh(2).from + 20, 8 * S, 0.14);
+  add("Message tick (3)", "msg-tick", q("S4:dropping", sh(3).from + 60), S, 0.3);
   card(7, "Two cards");
   paper(8, "Documents slide in");
   add("Pen: PROJECT (9)", "pen", sh(9).from + 14, 2 * S, 0.18, { fadeOut: 10 });
@@ -66,21 +69,27 @@ export const sfxCues = (): SfxCue[] => {
   card(85, "A subtler problem");
   add("Gray sea (89)", "wind", sh(89).from, len(89), 0.07, { fadeIn: 20, fadeOut: 30, loop: true });
   add("Underwater (93-94)", "underwater", sh(93).from, sh(95).from - sh(93).from - 10, 0.07, { fadeIn: 30, fadeOut: 60, loop: true });
+  add("Deep hum (93)", "deep-hum", sh(93).from + 10, 7 * S, 0.12, { fadeOut: 40 });
   paper(97, "Quote card", 10);
   add("Folder (103)", "folder", sh(103).from + 4, 2 * S, 0.16, { fadeOut: 10 });
 
   // A winter outside
   add("Winter wind (104)", "wind", sh(104).from, len(104), 0.1, { fadeIn: 20, fadeOut: 30, loop: true });
   add("Water freezes (105)", "frost", q("S132:freezes", sh(105).from + 60), 3 * S, 0.1, { fadeIn: 4, fadeOut: 30 });
-  add("Tow at sea (107)", "wind", sh(107).from, len(107), 0.08, { fadeIn: 20, fadeOut: 30, loop: true });
+  add("Tow at sea: wind (107)", "wind", sh(107).from, len(107), 0.05, { fadeIn: 20, fadeOut: 30, loop: true });
+  add("Tow rope and chop (107)", "tow", sh(107).from, Math.min(len(107), 8 * S - 4), 0.2, { fadeIn: 15, fadeOut: 30 });
   add("Empty folder (109)", "folder", sh(109).from + 2, 2 * S, 0.16, { fadeOut: 10 });
 
   // The last dive: a quiet morning, then music only from the last message on
   add("Morning sea (112)", "wind", sh(112).from, len(112), 0.05, { fadeIn: 30, fadeOut: 40, loop: true });
   add("Underwater (113-114)", "underwater", sh(113).from, sh(115).from - sh(113).from - 30, 0.06, { fadeIn: 30, fadeOut: 90, loop: true });
 
+  add("Deep hum (113)", "deep-hum", sh(113).from + 20, 8 * S, 0.1);
+  add("Message tick (114)", "msg-tick", q("S144:dropping", sh(114).from + 60), S, 0.25);
+
   // What the hull showed, the diagnosis
   paper(125, "Report opens", 6);
+  add("Grinder (129)", "grinder", q("S164:ground", sh(129).from + 60), 50, 0.16, { fadeIn: 3, fadeOut: 20 });
   paper(132, "Probable cause");
   add("Pen: diagnosis (135)", "pen", beat(135, 0), 2 * S, 0.16, { fadeOut: 10 });
   [136, 139, 141, 143].forEach((n, i) => card(n, `Symptom ${i + 1}`));

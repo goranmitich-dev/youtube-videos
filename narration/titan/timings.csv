@@ -2,3 +2,4 @@ started,machine,host,cores,step,concurrency,seconds,units,unit,rate,status,comma
 2026-12-23 05:08,cloud,vm,4,transcribe,,368.7,682,audio-s,1.85x realtime,ok,"./transcribe.sh public/titan/voiceover.wav --model medium --initial_prompt Titan, OceanGate, Titanic, submersible, carbon fiber, delamination, porosity, NTSB, Coast Guard, St. John's, Newfoundland, mission specialists"
 2026-12-23 00:19,desktop,Mitich_Home,20,full-render,12,421.9,21375,frames,50.7 fps,ok,"npx remotion render Titan out/titan-full.mp4 --gl=angle --log=error --concurrency=12"
 2026-12-23 00:28,desktop,Mitich_Home,20,full-render,12,412.0,21375,frames,51.9 fps,ok,"npx remotion render Titan out/titan-full.mp4 --gl=angle --log=error --concurrency=12"
+2026-12-23 00:40,desktop,Mitich_Home,20,full-render,12,423.4,21375,frames,50.5 fps,ok,"npx remotion render Titan out/titan-full.mp4 --gl=angle --log=error --concurrency=12"

@@ -1,6 +1,6 @@
 # Titan: sound-effects plan
 
-The proof render uses **library sounds only** (copied into `public/titan/sfx/`, no credits spent). The cue list is `src/titan/sfxCues.ts`.
+Library sounds (copied into `public/titan/sfx/`) plus four new ones made for this video. The cue list is `src/titan/sfxCues.ts`.
 
 ## Rules for this video
 - No implosion, alarm, cracking, bang or impact sounds anywhere.
@@ -22,12 +22,12 @@ The proof render uses **library sounds only** (copied into `public/titan/sfx/`, 
 | click | counter reset (82), like-and-subscribe clicks (64, 150) |
 | ink-stamp | NOT A TEST PLAN (147) |
 
-## Proposed new sounds (not made; waiting for the owner's OK)
-ElevenLabs sound effects cost about 8 credits each (about $0.002). Two takes of each would be about 64 credits (about $0.01).
+## New sounds made for this video (owner approved 2026-12-23)
+One take each, ElevenLabs `eleven_text_to_sound_v3`, 8 credits each: 32 credits (about $0.01).
 
-| Sound | Where | Why |
-|---|---|---|
-| Soft text-message tick | 3, 114 | the two messages currently arrive silently |
-| Deep-ocean low hum | 2–3, 93–94, 113–114 | the library underwater loop was made for a shallow harbor (Vasa) |
-| Hand grinder on composite, short | 129 | the grinder currently has no sound |
-| Tow rope and chop | 107 | the tow shot only has wind |
+| File | Length | Where | Notes |
+|---|---|---|---|
+| `msg-tick.mp3` | 1.0 s | 3, 114 | soft text-message tick on "dropping" |
+| `deep-hum.mp3` | 8.0 s | 2, 93, 113 | came out as one slow low swell, not a steady bed, so it plays once per descent over the library underwater loop (not looped) |
+| `grinder.mp3` | 3.0 s | 129 | short pass on "ground" |
+| `tow.mp3` | 8.0 s | 107 | tow rope and chop, over a quieter wind bed |
