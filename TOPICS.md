@@ -24,6 +24,7 @@ Every topic idea for the channel in one place, so it doesn't live only in old ch
 | 12 | airace | what-if | The AI race with no brakes |
 | 13 | millennium | real | Millennium Tower, San Francisco |
 | 14 | max737 | real | Boeing 737 MAX / MCAS |
+| 15 | titan | real | Titan submersible (OceanGate), 2023 |
 
 ## List A: Real failures (documentaries)
 
@@ -35,7 +36,6 @@ Every topic idea for the channel in one place, so it doesn't live only in old ch
 | **Tacoma Narrows Bridge, 1940** | Twisted itself apart four months after opening; famous public-domain film. | Federal Works Agency report (Ammann, von Kármán, Woodruff) | No people died. |
 | **Citicorp Center, 1978** (near miss) | A student's question; secret night welding with a hurricane coming. Comeback ending. | | No deaths. |
 | **St. Francis Dam, 1928** | Failed the day after its builder inspected it and called it safe. | | One of the deadliest U.S. civil-engineering failures: full sensitivity rules. |
-| **Titan submersible, 2023** | Highest search demand; newest source. | U.S. Coast Guard Marine Board report (2025) | Recent, well-known families: strictest sensitivity rules, careful on blame. |
 | **Knight Capital, 2012** | Old code on one server lost $440M in 45 minutes. News-style hook. | SEC order | No deaths. |
 | **Therac-25, 1985–87** | Software race condition overdosed radiation patients. Classic software-safety case. | | Deaths: sensitivity rules. |
 

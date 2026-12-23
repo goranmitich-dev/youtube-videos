@@ -1,0 +1,149 @@
+
+June eighteenth, 2023. The North Atlantic, about four hundred miles off Newfoundland. A small submersible called Titan is diving to the wreck of the Titanic, with five people on board.
+
+At 10:47 in the morning, it sends a routine text to the ship above: dropping two weights.
+
+The ship answers. Titan never does.
+
+Four days later, the search found the pieces on the sea floor. The hull had failed, about eleven thousand feet down.
+
+Here's the part that makes this a post-mortem and not a mystery. Almost every warning in this story was written down. In reports, in letters, in data files. Years before that dive.
+
+I'm an engineer, and to me this is a project post-mortem. So let's do one.
+
+Start with the physics. The Titanic lies about twelve and a half thousand feet down. Nearly two and a half miles.
+
+At that depth, the water presses on everything with about fifty-five hundred pounds per square inch. That's almost three tons on every square inch. Your thumbnail would be holding up a pickup truck.
+
+So a deep submersible is really one thing: a pressure vessel. A shell that keeps the people inside at normal air pressure while the ocean tries to crush it.
+
+The usual answer is a sphere of titanium or steel. A sphere spreads the load evenly, and metal gives you warning before it fails. It bends first.
+
+At the time, nine other crewed submersibles in the world could dive that deep. Every one was built to a classification society's rules or a military standard.
+
+And none of them carried paying passengers.
+
+OceanGate wanted something different. A sub for five people, light enough to launch from almost any ship, cheap enough to run as a business.
+
+So the company's CEO chose carbon fiber. According to a former director, he believed it was better in compression than in tension.
+
+Here's the engineering problem. Carbon fiber is famous for tension. Pull on it, and it's incredibly strong. That's why it's in race cars and fishing rods. Squeeze a thick carbon fiber tube from the outside, though, and the danger is that its layers separate and buckle.
+
+The design was a carbon fiber cylinder, five inches thick, with a titanium ring glued onto each end. Each ring carried a titanium dome, held on with eighteen bolts. The front dome had a window.
+
+The window's manufacturer certified it to one thousand meters. The Titanic is at nearly four thousand.
+
+The design goal was ambitious: six thousand meters, a safety factor of two and a quarter, and ten thousand dives.
+
+Hold on to that safety factor. We'll come back to it.
+
+The warnings start early. In 2016, a one-third scale model of the hull imploded in a pressure test at about forty-two hundred meters. The CEO said it had a delamination: a separation between the layers.
+
+Then, in January 2018, the company's director of marine operations inspected the first full-size hull. His written report described "very visible signs of delamination and porosity." Four days after a recorded meeting with the CEO, he was fired. He later told a federal investigator the cut-off ends of the cylinder looked "like Swiss cheese."
+
+A month after that, dozens of people from the submersible industry signed a letter, expressing "unanimous concern." It warned that OceanGate's "experimental" approach could lead to outcomes "from minor to catastrophic." Classing the sub, meaning having it checked against a rule book, was, according to one signer, "too expensive" and "not doable."
+
+The first hull went diving anyway. Forty-nine dives. In 2019, people on board started hearing cracking sounds. Then someone found a hairline crack.
+
+The director of engineering said the hull was done. He would not sign off on that year's Titanic trip. He was let go shortly after.
+
+The trip was canceled, and the first hull was scrapped. That part of the system worked. Once.
+
+In 2020, OceanGate tried again, with a new kind of carbon fiber that came with the resin already in it.
+
+They built two scale models to test it. The first wrinkled and imploded at twenty-eight hundred meters. The second was about to fail at twenty-five hundred, so they stopped the test.
+
+Both were well short of the Titanic. So the company picked a new way of building the cylinder, to stop the wrinkles. Five layers, each one cured separately, then glued to the next.
+
+And here's the key fact of this whole story. That method was never tried on a scale model. The first and only hull ever built that way was the one that carried people to the Titanic.
+
+It was pressure-tested once, in 2021, to forty-two hundred meters. That's about ten percent deeper than the wreck. Nobody ever pushed it to find out where it would actually fail. And nobody worked out how many dives it could take.
+
+Remember that design goal? A safety factor of two and a quarter. What they had demonstrated was about one point one.
+
+Now the paperwork.
+
+In the United States, a submersible that carries even one passenger for hire is a small passenger vessel. That means Coast Guard inspection and rules.
+
+Titan wasn't registered in any state. It wasn't documented by the Coast Guard, and it wasn't inspected by any country. On the website, it became an "experimental submersible." There is no such category. Neither the Coast Guard nor any classification society has an "experimental" stamp for vessels that carry passengers.
+
+And the paying guests weren't called passengers. They were "mission specialists." They helped with tasks like cleaning the sub and charging batteries.
+
+Years earlier, one of the company's own technicians had told the CEO: "you can't just change the title of a person when you're receiving compensation." The NTSB was less polite. It noted, quote, "OceanGate's intent to avoid safety oversight by assigning tasks to those paying to ride."
+
+To be fair, the rule book helped. The Coast Guard's guidance for passenger submersibles is from 1993. Congress changed the law that same year, and the guidance was never updated.
+
+OceanGate did have a safety system. It was real-time monitoring: eight microphones listening for cracking inside the hull, and sixteen strain gauges measuring how much it squeezed.
+
+A few cracking sounds in a dive meant a yellow warning. More meant red: abort.
+
+But the counter reset to zero every dive. And sounds at the surface weren't counted at all. In 2022, three of the eight microphones recorded nothing on any dive.
+
+The strain gauges had a subtler problem. The company plotted strain against time. The standard way is to plot it against depth, because depth is what's doing the squeezing. Plotted against time, two dives are hard to compare. Plotted against depth, a change jumps out.
+
+Meanwhile, the operation itself was rough. In 2021, to save time, the front dome was held on with four of its eighteen bolts. The launch platform hit the deck, the bolts sheared, and the dome slid down the ramp with people inside. Nobody was hurt. After that, they used all eighteen.
+
+Titan made it to the Titanic thirteen times in 2021 and 2022.
+
+On July fifteenth, 2022, on dive eighty, it was coming back up from the wreck when the people inside, and a crew in a small boat on the surface, heard a loud bang.
+
+Staff and guests were told the hull had shifted in its cradle. The CEO looked at the data and told the director of engineering, quote, "Let's dive again and see what happens."
+
+Titan dove three more times that summer. Nothing alarmed.
+
+But years later, the investigators took the same strain data and plotted it against depth. The dives before eighty traced a straight line. The dives after it bent near the surface, right at the start.
+
+That's the signature of layers starting to come apart inside the hull. It was in the files the whole time. It was just on the wrong graph.
+
+After the 2022 season, Titan was left outside, uncovered, in a parking lot in St. John's. For a Newfoundland winter.
+
+If water gets into a layered structure and freezes, it expands. Nobody checked.
+
+In 2023, the company changed how it got to the dive site. Instead of riding on the ship's deck, Titan was towed behind it on its launch platform. About twenty-nine hundred miles of open ocean, in all. Vibration, waves, impacts. Nobody had studied what that does to a carbon fiber hull either.
+
+By June, the 2023 season had four dives, and none of them deeper than about thirty feet. The fifth would be the first deep dive in eleven months.
+
+June eighteenth. The dome was bolted shut at about half past eight. At nine, Titan left the platform and started down.
+
+At 10:47, at about eleven thousand feet, it sent its message: dropping two weights. That was a normal step at that depth.
+
+After that, nothing. At first, the crew on the ship assumed it was a communications problem. That had happened before.
+
+The plan said that if contact was lost for an hour, Titan would come back up. It should have surfaced around three in the afternoon. It didn't. The rescue centers were called that evening.
+
+No rescue vehicle was standing by. The Coast Guard's own guidance says operators must have rescue resources ready, because the Coast Guard has none that can go that deep. Ships, planes and deep-sea robots from several countries had to be found and moved in.
+
+On June twenty-second, a robot found the debris field, a few hundred meters from the bow of the Titanic.
+
+The investigators were clear about one thing: a rescue was never possible.
+
+Then came the investigation. The NTSB looked at pieces of the hull and at the offcuts trimmed from the cylinder when it was made.
+
+It found voids in the glue between the layers. Porosity in the carbon fiber, which made each layer thicker than designed. So thick that the cylinder didn't fit its titanium rings, and the outside had to be trimmed down.
+
+It found wrinkles in the fibers. Some of them had been ground flat with a grinding tool during manufacturing.
+
+And it found two of the glue joints between layers had come apart. One showed rubbing and wear. That separation had been there for a while.
+
+The NTSB's finding: the probable cause was OceanGate's inadequate engineering process, which never established how strong the hull really was or how long it would last. The damaged layers buckled.
+
+The Coast Guard's investigation board, two months earlier, used one word: preventable.
+
+So here's the diagnosis. I call it the experimental syndrome. Four symptoms.
+
+One. You rename the risk instead of reducing it. "Experimental." "Mission specialist." The water doesn't read labels.
+
+Two. You test the idea, not the thing you built. The scale models failed, so the method changed, and the new method went straight to full size.
+
+Three. Your sensors have no baseline. If you've never seen how your hull fails, you don't know what failing looks like on the graph.
+
+Four. The people who said stop are the ones who left. The inspector. The engineer. The letter-signers.
+
+And underneath all four, there's one sentence. "Let's dive again and see what happens."
+
+That's not a test plan. A test plan is how you find out before people are on board.
+
+Titan. June eighteenth, 2023. Five people on board. None came home.
+
+If this was useful, please like and subscribe. Thanks for watching.
+
