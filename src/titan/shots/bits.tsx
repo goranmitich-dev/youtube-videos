@@ -1,6 +1,7 @@
 import React from "react";
-import { useCurrentFrame } from "remotion";
-import { colors } from "../theme";
+import { AbsoluteFill, Easing, interpolate, useCurrentFrame } from "remotion";
+import { commentWord } from "../remind";
+import { colors, fonts } from "../theme";
 import { ramp, Typewriter } from "./common";
 import { INK, mono, OUT, serif } from "./kit";
 
@@ -47,5 +48,47 @@ export const Big: React.FC<{ text: React.ReactNode; sub?: string; from?: number;
       <div style={{ ...serif, fontSize: size, letterSpacing: 3, lineHeight: 1.06, whiteSpace: "pre-line" }}>{text}</div>
       {sub ? <div style={{ ...mono, fontSize: 34, letterSpacing: 5, color: "#5a4a30", marginTop: 12 }}>{sub}</div> : null}
     </PCard>
+  );
+};
+
+/**
+ * The comment call to action. g = frames since comment.mp3 started. A comment box types itself from
+ * "Drop", the COMMENT button is clicked on "comment", and a heart pops on "love".
+ */
+export const CommentCard: React.FC<{ g: number }> = ({ g }) => {
+  const cl = { extrapolateLeft: "clamp" as const, extrapolateRight: "clamp" as const };
+  const pop = (a: number) => interpolate(g, [a, a + 8], [0, 1], { ...cl, easing: Easing.out(Easing.back(2)) });
+  const DROP = commentWord("drop");
+  const POST = commentWord("comment") + 4;
+  const LOVE = commentWord("love");
+  const IDEA = commentWord("idea");
+  const text = "What should the next video be?";
+  const typed = text.slice(0, Math.round(interpolate(g, [DROP - 34, POST - 8], [0, text.length], cl)));
+  const posted = g >= POST;
+  const press = 1 - 0.1 * interpolate(g, [POST - 2, POST, POST + 4], [0, 1, 0], cl);
+  const cx = interpolate(g, [0, POST - 16, POST - 2, POST + 40], [1560, 1500, 1440, 1620], { ...cl, easing: Easing.inOut(Easing.quad) });
+  const cy = interpolate(g, [0, POST - 16, POST - 2, POST + 40], [940, 800, 700, 900], { ...cl, easing: Easing.inOut(Easing.quad) });
+  const chip = (t: string, a: number, x: number) => (
+    <div style={{ position: "absolute", left: x, top: 250, translate: "-50% -50%", scale: String(pop(a)), opacity: pop(a) > 0 ? 1 : 0, background: colors.parchment, color: colors.ink, border: `4px solid ${colors.ink}`, boxShadow: "8px 10px 0 rgba(0,0,0,0.4)", padding: "16px 34px", fontFamily: fonts.serif, fontWeight: 700, fontSize: 46, letterSpacing: 4, whiteSpace: "nowrap" }}>{t}</div>
+  );
+  return (
+    <AbsoluteFill>
+      {chip("A QUESTION?", 2, 470)}
+      {chip("AN IDEA FOR THE NEXT VIDEO?", Math.max(10, IDEA - 14), 1230)}
+      <div style={{ position: "absolute", left: 960, top: 560, width: 1240, translate: "-50% -50%", scale: String(0.9 + 0.1 * pop(DROP - 44)), opacity: pop(DROP - 44) > 0 ? 1 : 0, background: "#f4efe2", border: `4px solid ${colors.ink}`, borderRadius: 18, boxShadow: "10px 12px 0 rgba(0,0,0,0.4)", padding: "30px 36px 28px" }}>
+        <div style={{ fontFamily: fonts.mono, fontWeight: 600, fontSize: 26, letterSpacing: 4, color: "#5a4a30" }}>{posted ? "1 COMMENT" : "COMMENTS"}</div>
+        <div style={{ marginTop: 18, minHeight: 78, borderBottom: `4px solid ${posted ? "#b8ab84" : "#1f6fd1"}`, fontFamily: fonts.sans, fontWeight: 600, fontSize: 50, color: typed ? colors.ink : "#9a8f76", paddingBottom: 10, whiteSpace: "nowrap" }}>
+          {typed || "Add a comment…"}
+          {!posted && g > DROP - 40 && Math.floor(g / 8) % 2 === 0 ? <span style={{ color: "#1f6fd1" }}>|</span> : null}
+        </div>
+        <div style={{ display: "flex", justifyContent: "flex-end", alignItems: "center", gap: 26, marginTop: 22 }}>
+          <div style={{ fontSize: 60, scale: String(pop(LOVE) * (1 + 0.15 * Math.sin(Math.max(0, g - LOVE) / 4) * (g > LOVE ? 1 : 0))), opacity: g >= LOVE ? 1 : 0, color: "#d6262e" }}>♥</div>
+          <div style={{ scale: String(press), background: posted ? "#4a4e55" : "#1f6fd1", color: "#fff", borderRadius: 40, padding: "14px 40px", fontFamily: fonts.mono, fontWeight: 700, fontSize: 40, letterSpacing: 3, border: `4px solid ${colors.ink}` }}>{posted ? "POSTED ✓" : "COMMENT"}</div>
+        </div>
+      </div>
+      <svg width={70} height={84} viewBox="0 0 70 84" style={{ position: "absolute", left: cx, top: cy, opacity: interpolate(g, [DROP - 40, DROP - 30], [0, 1], cl) }}>
+        <path d="M 6 4 L 6 66 L 22 52 L 34 78 L 46 72 L 34 47 L 56 47 Z" fill="#fff" stroke="#111" strokeWidth={5} strokeLinejoin="round" />
+      </svg>
+    </AbsoluteFill>
   );
 };

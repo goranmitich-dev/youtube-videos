@@ -2,11 +2,11 @@ import React from "react";
 import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
 import { LikeSubscribe } from "../../gimli/shots/Chapter4";
 import { shotByNumber } from "../data";
-import { REMIND_FROM, remindClicks } from "../remind";
+import { COMMENT_MID_FROM, REMIND_FROM, remindClicks } from "../remind";
 import { Hull, LayeredCylinder } from "../three/Sub";
 import { orbit, Studio } from "../three/scenes";
 import { colors, fonts } from "../theme";
-import { Big } from "./bits";
+import { Big, CommentCard } from "./bits";
 import { Pinned } from "./ChB";
 import { at, beatAt, ramp, shotLen } from "./common";
 import { Badge, C, Cap, Cover, DepthColumn, DMark, dX, dY, FadeIn, GOLD, Hdr, HullSide, INK, mono, Navy, OK, OUT, QDoc, RED, Row, Seats, serif, Stamp, SubSil, Svg, T, TagAt } from "./kit";
@@ -335,19 +335,23 @@ const Shot63: React.FC = () => {
   );
 };
 
-/** 64: the bars hold while "one point one" finishes, then like and subscribe (music only; remind.mp3 is placed by TitanVideo). */
+/** 64: the bars hold while "one point one" finishes, then like and subscribe, then the comment card (remind.mp3 and comment.mp3 are placed by TitanVideo). */
 const Shot64: React.FC = () => {
   const f = useCurrentFrame();
   const g = f + shotByNumber(64).from - REMIND_FROM;
   const d = shotLen(64);
   const hold = 20;
+  const cm = COMMENT_MID_FROM - shotByNumber(64).from;
   return (
     <Navy>
       <AbsoluteFill style={{ opacity: 1 - ramp(f, hold - 6, hold) }}>
         <Bars f={999} a={0} />
       </AbsoluteFill>
-      <AbsoluteFill style={{ opacity: ramp(f, hold - 2, hold + 6) * interpolate(f, [d - 10, d], [1, 0], C) }}>
+      <AbsoluteFill style={{ opacity: ramp(f, hold - 2, hold + 6) * (1 - ramp(f, cm - 12, cm - 4)) }}>
         <LikeSubscribe g={g} clicks={remindClicks()} title="LIKING THIS VIDEO?" />
+      </AbsoluteFill>
+      <AbsoluteFill style={{ opacity: ramp(f, cm - 6, cm) * interpolate(f, [d - 10, d], [1, 0], C) }}>
+        <CommentCard g={f - cm} />
       </AbsoluteFill>
     </Navy>
   );

@@ -1,5 +1,5 @@
 import { cueFrame, sentenceEndFrame, shotByNumber } from "./data";
-import { REMIND_FROM, remindClicks } from "./remind";
+import { COMMENT_STARTS, commentWord, REMIND_FROM, remindClicks } from "./remind";
 
 /** One sound: file in public/titan/sfx, start frame, length in frames, volume, fades (frames), loop. */
 export type SfxCue = { name: string; file: string; from: number; dur: number; vol: number; fadeIn?: number; fadeOut?: number; loop?: boolean };
@@ -100,5 +100,7 @@ export const sfxCues = (): SfxCue[] => {
   // Like and subscribe
   const sub = q("S197:subscribe", sh(150).from + 40);
   [q("S197:like", sh(150).from + 20), sub, sub + 16].forEach((k, i) => add(`End click ${i + 1} (150)`, "click", k, S, 0.35));
+  // The comment card (after the reminder, and before "Thanks for watching"): the COMMENT button click
+  COMMENT_STARTS.forEach((k, i) => add(`Comment posted ${i + 1}`, "click", k + commentWord("comment") + 4, S, 0.3));
   return c;
 };

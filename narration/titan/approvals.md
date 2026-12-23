@@ -28,6 +28,8 @@
 | 2026-12-23 | Voiceover: part1–part4 and the reminder clip (eleven_v4, one take each) | 5,678 | 1.14 |
 | 2026-12-23 | Sound effects in the proof render: library sounds only | 0 | 0.00 |
 | 2026-12-23 | Four new sound effects (msg-tick, deep-hum, grinder, tow), one take each. Owner: "Yes, generate the four sounds and add them" | 32 | 0.01 |
+| 2026-12-23 | Comment call-to-action line (`comment.mp3`, 6.72 s, eleven_v4, one take), requested by the owner | 58 | 0.01 |
 
 ## Waiting for the owner
-- Full render `out/titan-full.mp4` (11:52.5) sent for proofing 2026-12-23.
+- Full render `out/titan-full.mp4` (11:52.5) proofed 2026-12-23: "Looks great!"; the owner then asked for a comment CTA after the mid reminder and at the end.
+- CTA proof clip `out/titan-cta-proof.mp4` sent 2026-12-23; the full render with the new CTAs (12:07) waits for the owner’s OK on it.

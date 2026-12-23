@@ -2,7 +2,7 @@ import type { Caption } from "@remotion/captions";
 import React, { useMemo } from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
 import { FPS, sentences } from "./data";
-import { REMIND_FROM, REMIND_VO_DELAY, REMIND_WORDS } from "./remind";
+import { COMMENT_STARTS, COMMENT_WORDS, REMIND_FROM, REMIND_VO_DELAY, REMIND_WORDS } from "./remind";
 import { fonts } from "./theme";
 
 type Page = { words: Caption[]; startMs: number; endMs: number };
@@ -33,6 +33,12 @@ const buildPages = (): Page[] => {
   const t0 = ((REMIND_FROM + REMIND_VO_DELAY) / FPS) * 1000;
   const words: Caption[] = REMIND_WORDS.map(([w, a, b], i) => ({ text: (i ? " " : "") + w, startMs: t0 + a * 1000, endMs: t0 + b * 1000, timestampMs: null, confidence: 1 }));
   for (const part of [words.slice(0, 10), words.slice(10)]) pages.push({ words: part, startMs: part[0].startMs, endMs: part[part.length - 1].endMs });
+  // the comment line (a separate clip, played after the reminder and again before "Thanks for watching")
+  for (const from of COMMENT_STARTS) {
+    const c0 = (from / FPS) * 1000;
+    const cw: Caption[] = COMMENT_WORDS.map(([w, a, b], i) => ({ text: (i ? " " : "") + w, startMs: c0 + a * 1000, endMs: c0 + b * 1000, timestampMs: null, confidence: 1 }));
+    for (const part of [cw.slice(0, 6), cw.slice(6, 13), cw.slice(13, 17), cw.slice(17)]) pages.push({ words: part, startMs: part[0].startMs, endMs: part[part.length - 1].endMs });
+  }
   pages.sort((a, b) => a.startMs - b.startMs);
   return pages;
 };

@@ -106,7 +106,7 @@ sh("S78", "2D", "The column below 4,200 m is a question mark: no failure point m
 sh("S79", "2D", "A dive-life gauge with no scale and a question mark.", "HOW MANY DIVES? NEVER WORKED OUT")
 sh("S80", "2D", "The pinned SAFETY FACTOR 2.25 tag returns from the corner.", "DESIGN GOAL: 2.25")
 sh("S82", "2D", "Two bars: goal 2.25 and, much shorter, tested 4,200 m ÷ needed 3,840 m.", "DEMONSTRATED: ABOUT 1.1 (tested 4,200 m · needed 3,840 m)")
-S.append({"pause_after": "S82", "seconds": 5.9, "type": "2D", "visual": "Like-and-subscribe card (separate clip remind.mp3, 5.15 s, starts 0.4 s in) with the LIKE / SUBSCRIBE / bell click demo.", "text": "LIKING THIS VIDEO?"})
+S.append({"pause_after": "S82", "seconds": 13.2, "type": "2D", "visual": "Like-and-subscribe card (separate clip remind.mp3, 5.15 s) with the LIKE / SUBSCRIBE / bell click demo; then the comment card (separate clip comment.mp3, 6.72 s): a comment box types itself and is posted.", "text": "LIKING THIS VIDEO? · QUESTION? IDEA FOR THE NEXT VIDEO? DROP ME A COMMENT"})
 
 ch("Passengers, renamed")
 sh("S83", "2D", "Headed THE PAPERWORK. Rule card: a sub icon + one ticket = SMALL PASSENGER VESSEL.", "U.S. LAW: ONE PAYING PASSENGER = A PASSENGER VESSEL")
@@ -226,6 +226,7 @@ sh("S192:how", "2D", "A test-plan flow: model → test to failure → limits →
 ch("Thanks for watching")
 sh("S193", "End card", "Calm toon sea at dusk, an empty horizon; text fades up and holds.", "TITAN · JUNE 18, 2023 · IN MEMORY OF THE FIVE PEOPLE ON BOARD")
 sh("S197", "2D", "Like-and-subscribe card with the click demo.", "LIKE & SUBSCRIBE")
+S.append({"pause_after": "S197", "seconds": 7.5, "type": "2D", "visual": "Comment card (separate clip comment.mp3, 6.72 s): a comment box types itself and is posted.", "text": "QUESTION? IDEA FOR THE NEXT VIDEO? DROP ME A COMMENT"})
 sh("S198", "End card", "Back to the calm sea; then 20 s of plain end-screen space with the music fading.", "THANKS FOR WATCHING", hold_after="S198", hold_seconds=21)
 
 out = {

@@ -1,7 +1,7 @@
 # Storyboard: The Titan Submersible: Every Warning Was in Writing (working title)
 
-**Running time:** 11:52.5 (712.5 s) · **Shots:** 149 (+ 30 beats inside shots) · **Music-only pauses:** 2 (30.9 s)
-**Average shot length:** 4.7 s (reference video: 3–7 s)
+**Running time:** 12:07.3 (727.3 s) · **Shots:** 149 (+ 30 beats inside shots) · **Music-only pauses:** 3 (45.7 s)
+**Average shot length:** 4.8 s (reference video: 3–7 s)
 
 Times are video times (pauses included). Captions run bottom-center throughout; labels and data boxes stay in the top two-thirds.
 
@@ -12,14 +12,14 @@ Times are video times (pauses included). Captions run bottom-center throughout; 
 1:36 Why carbon fiber?
 2:36 The first hull, and the first warnings
 3:57 The second hull
-5:03 Passengers, renamed
-6:11 A safety system, read the wrong way
-7:14 Dive 80: a loud bang
-8:03 A winter outside
-8:46 The last dive
-9:48 What the hull showed
-10:35 The experimental syndrome
-11:22 Thanks for watching
+5:11 Passengers, renamed
+6:19 A safety system, read the wrong way
+7:21 Dive 80: a loud bang
+8:11 A winter outside
+8:54 The last dive
+9:55 What the hull showed
+10:42 The experimental syndrome
+11:29 Thanks for watching
 
 ## A routine message, then silence
 
@@ -121,153 +121,154 @@ Times are video times (pauses included). Captions run bottom-center throughout; 
 | 61 | 4:47.6 | 2.8s | 2D | A dive-life gauge with no scale and a question mark. | HOW MANY DIVES? NEVER WORKED OUT | And nobody worked out how many dives it could take. |
 | 62 | 4:50.4 | 3.9s | 2D | The pinned SAFETY FACTOR 2.25 tag returns from the corner. | DESIGN GOAL: 2.25 | Remember that design goal? |
 | 63 | 4:54.4 | 2.1s | 2D | Two bars: goal 2.25 and, much shorter, tested 4,200 m ÷ needed 3,840 m. | DEMONSTRATED: ABOUT 1.1 (tested 4,200 m · needed 3,840 m) | What they had demonstrated was about one point one. |
-| 64 | 4:56.4 | 7.3s | 2D | Like-and-subscribe card (separate clip remind.mp3, 5.15 s, starts 0.4 s in) with the LIKE / SUBSCRIBE / bell click demo. | LIKING THIS VIDEO? | *(music only)* |
+| 64 | 4:56.4 | 14.6s | 2D | Like-and-subscribe card (separate clip remind.mp3, 5.15 s) with the LIKE / SUBSCRIBE / bell click demo; then the comment card (separate clip comment.mp3, 6.72 s): a comment box types itself and is posted. | LIKING THIS VIDEO? · QUESTION? IDEA FOR THE NEXT VIDEO? DROP ME A COMMENT | *(music only)* |
 
 ## Passengers, renamed
 
 | # | Time | Len | Type | What we see | On-screen text | Narration starts |
 |---|---|---|---|---|---|---|
-| 65 | 5:03.8 | 8.0s | 2D | Headed THE PAPERWORK. Rule card: a sub icon + one ticket = SMALL PASSENGER VESSEL. | U.S. LAW: ONE PAYING PASSENGER = A PASSENGER VESSEL | Now the paperwork. |
-| 66 | 5:11.8 | 3.0s | 2D | A generic inspection clipboard and a rule book (no real seal or logo). | COAST GUARD INSPECTION AND RULES | That means Coast Guard inspection and rules. |
-| 67 | 5:14.8 | 2.5s | 2D | Registration checklist, first box empty. | REGISTERED IN A STATE: NO | Titan wasn't registered in any state. |
-| 68 | 5:17.3 | 4.5s | 2D | Next two boxes stay empty. | DOCUMENTED: NO · INSPECTED BY ANY COUNTRY: NO | It wasn't documented by the Coast Guard, and it wasn't inspected by… |
-| 69 | 5:21.8 | 5.8s | 2D | A plain web-page mockup; the product line retypes itself. | "EXPERIMENTAL SUBMERSIBLE" | On the website, it became an "experimental submersible." |
-| ↳ | 5:25.7 | +3.9s | beat | A filing cabinet of categories; the EXPERIMENTAL drawer doesn't exist. | NO SUCH CATEGORY | There is no such category. |
-| 70 | 5:27.6 | 6.8s | 2D | Two rule books side by side; a rubber stamp marked EXPERIMENTAL fades out as a dashed outline. | NO "EXPERIMENTAL" STAMP FOR VESSELS WITH PASSENGERS | Neither the Coast Guard nor any classification society has an "expe… |
-| 71 | 5:34.4 | 4.8s | 2D | Five empty seats; the label PASSENGER over them is struck through. | NOT "PASSENGERS" | And the paying guests weren't called passengers. |
-| ↳ | 5:37.1 | +2.7s | beat | A new label drops onto the seats. | "MISSION SPECIALISTS" | They were "mission specialists." |
-| 72 | 5:39.3 | 3.7s | 2D | Task list: clean the sub, charge batteries. | TASKS: CLEANING · CHARGING BATTERIES | They helped with tasks like cleaning the sub and charging batteries. |
-| 73 | 5:43.0 | 8.1s | 2D | Job-title badge: OPERATIONS TECHNICIAN; DOC quote. | "YOU CAN'T JUST CHANGE THE TITLE OF A PERSON WHEN YOU'RE RECEIVING COMPENSATION" | Years earlier, one of the company's own technicians had told the CE… |
-| 74 | 5:51.1 | 2.3s | 2D kinetic | NTSB report cover (plain type: NTSB · MIR-25-36). | THE NTSB WAS LESS POLITE | The NTSB was less polite. |
-| 75 | 5:53.4 | 7.3s | 2D | DOC quote from the report, highlighted. | "OCEANGATE'S INTENT TO AVOID SAFETY OVERSIGHT BY ASSIGNING TASKS TO THOSE PAYING TO RIDE" | It noted, quote, "OceanGate's intent to avoid safety oversight by a… |
-| 76 | 6:00.8 | 2.1s | 2D kinetic | A dusty rule book slides in. | TO BE FAIR, THE RULE BOOK HELPED | To be fair, the rule book helped. |
-| 77 | 6:02.8 | 4.4s | 2D | The rule book's cover date. | PASSENGER SUBMERSIBLE GUIDANCE · 1993 | The Coast Guard's guidance for passenger submersibles is from 1993. |
-| 78 | 6:07.2 | 4.6s | 2D | Timeline: July 1993 guidance; December 1993 the law changes; then a long flat line to 2023. | LAW CHANGED THAT YEAR · GUIDANCE NEVER UPDATED | Congress changed the law that same year, and the guidance was never… |
+| 65 | 5:11.1 | 8.0s | 2D | Headed THE PAPERWORK. Rule card: a sub icon + one ticket = SMALL PASSENGER VESSEL. | U.S. LAW: ONE PAYING PASSENGER = A PASSENGER VESSEL | Now the paperwork. |
+| 66 | 5:19.1 | 3.0s | 2D | A generic inspection clipboard and a rule book (no real seal or logo). | COAST GUARD INSPECTION AND RULES | That means Coast Guard inspection and rules. |
+| 67 | 5:22.1 | 2.5s | 2D | Registration checklist, first box empty. | REGISTERED IN A STATE: NO | Titan wasn't registered in any state. |
+| 68 | 5:24.6 | 4.5s | 2D | Next two boxes stay empty. | DOCUMENTED: NO · INSPECTED BY ANY COUNTRY: NO | It wasn't documented by the Coast Guard, and it wasn't inspected by… |
+| 69 | 5:29.1 | 5.8s | 2D | A plain web-page mockup; the product line retypes itself. | "EXPERIMENTAL SUBMERSIBLE" | On the website, it became an "experimental submersible." |
+| ↳ | 5:33.0 | +3.9s | beat | A filing cabinet of categories; the EXPERIMENTAL drawer doesn't exist. | NO SUCH CATEGORY | There is no such category. |
+| 70 | 5:34.9 | 6.8s | 2D | Two rule books side by side; a rubber stamp marked EXPERIMENTAL fades out as a dashed outline. | NO "EXPERIMENTAL" STAMP FOR VESSELS WITH PASSENGERS | Neither the Coast Guard nor any classification society has an "expe… |
+| 71 | 5:41.8 | 4.8s | 2D | Five empty seats; the label PASSENGER over them is struck through. | NOT "PASSENGERS" | And the paying guests weren't called passengers. |
+| ↳ | 5:44.4 | +2.7s | beat | A new label drops onto the seats. | "MISSION SPECIALISTS" | They were "mission specialists." |
+| 72 | 5:46.6 | 3.7s | 2D | Task list: clean the sub, charge batteries. | TASKS: CLEANING · CHARGING BATTERIES | They helped with tasks like cleaning the sub and charging batteries. |
+| 73 | 5:50.3 | 8.1s | 2D | Job-title badge: OPERATIONS TECHNICIAN; DOC quote. | "YOU CAN'T JUST CHANGE THE TITLE OF A PERSON WHEN YOU'RE RECEIVING COMPENSATION" | Years earlier, one of the company's own technicians had told the CE… |
+| 74 | 5:58.4 | 2.3s | 2D kinetic | NTSB report cover (plain type: NTSB · MIR-25-36). | THE NTSB WAS LESS POLITE | The NTSB was less polite. |
+| 75 | 6:00.7 | 7.3s | 2D | DOC quote from the report, highlighted. | "OCEANGATE'S INTENT TO AVOID SAFETY OVERSIGHT BY ASSIGNING TASKS TO THOSE PAYING TO RIDE" | It noted, quote, "OceanGate's intent to avoid safety oversight by a… |
+| 76 | 6:08.1 | 2.1s | 2D kinetic | A dusty rule book slides in. | TO BE FAIR, THE RULE BOOK HELPED | To be fair, the rule book helped. |
+| 77 | 6:10.1 | 4.4s | 2D | The rule book's cover date. | PASSENGER SUBMERSIBLE GUIDANCE · 1993 | The Coast Guard's guidance for passenger submersibles is from 1993. |
+| 78 | 6:14.5 | 4.6s | 2D | Timeline: July 1993 guidance; December 1993 the law changes; then a long flat line to 2023. | LAW CHANGED THAT YEAR · GUIDANCE NEVER UPDATED | Congress changed the law that same year, and the guidance was never… |
 
 ## A safety system, read the wrong way
 
 | # | Time | Len | Type | What we see | On-screen text | Narration starts |
 |---|---|---|---|---|---|---|
-| 79 | 6:11.8 | 2.3s | 3D | HULL3D with small sensor dots lighting up along the cylinder. | OCEANGATE DID HAVE A SAFETY SYSTEM | OceanGate did have a safety system. |
-| 80 | 6:14.1 | 8.6s | 3D | Callouts on the dots: 8 acoustic sensors, 16 strain gauges; a small waveform and a strain number beside them. | REAL-TIME MONITORING · 8 ACOUSTIC SENSORS · 16 STRAIN GAUGES | It was real-time monitoring: eight microphones listening for cracki… |
-| 81 | 6:22.8 | 5.7s | 2D | A hit counter and a traffic light: the counter passes 30 and the light goes yellow. | 30 HITS: YELLOW | A few cracking sounds in a dive meant a yellow warning. |
-| ↳ | 6:26.0 | +3.2s | beat | The counter passes 50; red; ABORT. | 50 HITS: RED · ABORT | More meant red: abort. |
-| 82 | 6:28.4 | 3.1s | 2D | Dive ends; the counter snaps back to 0. | COUNTER RESETS EVERY DIVE | But the counter reset to zero every dive. |
-| 83 | 6:31.5 | 2.7s | 2D | The capsule icon at the surface; sound ticks appear but the counter stays at 0. | AT THE SURFACE: NOT COUNTED | And sounds at the surface weren't counted at all. |
-| 84 | 6:34.2 | 5.2s | 2D | Eight channel meters; three sit flat and gray. | 2022 · 3 OF 8 SENSORS RECORDED NOTHING | In 2022, three of the eight microphones recorded nothing on any dive. |
-| 85 | 6:39.3 | 2.4s | 2D kinetic | Card. | A SUBTLER PROBLEM | The strain gauges had a subtler problem. |
-| 86 | 6:41.7 | 2.7s | 2D | STRIP: strain vs TIME; several dives as stretched, different-length humps. | STRAIN vs TIME | The company plotted strain against time. |
-| 87 | 6:44.4 | 4.8s | 2D | The axis label flips from TIME to DEPTH; pressure arrows on the depth axis. | THE STANDARD WAY: STRAIN vs DEPTH | The standard way is to plot it against depth, because depth is what… |
-| 88 | 6:49.3 | 6.4s | 2D | Two time-plots side by side that can't be overlaid. | vs TIME: HARD TO COMPARE | Plotted against time, two dives are hard to compare. |
-| ↳ | 6:52.5 | +3.2s | beat | Depth-plots stack into one straight line; one departs from it. | vs DEPTH: A CHANGE JUMPS OUT | Plotted against depth, a change jumps out. |
-| 89 | 6:55.7 | 3.0s | 3D | SHIP on a gray sea with the launch platform at the stern ramp. | MEANWHILE, THE OPERATION WAS ROUGH | Meanwhile, the operation itself was rough. |
-| 90 | 6:58.6 | 5.9s | 3D | Front dome close-up: 18 bolt positions, only 4 filled (gold), 14 empty (outlines). | 2021 · 4 OF 18 BOLTS, TO SAVE TIME | In 2021, to save time, the front dome was held on with four of its… |
-| 91 | 7:04.5 | 7.3s | 2D | Side diagram of the stern ramp: the platform bumps the deck, four bolt icons break, the dome (outline only) slides down the ramp and stops. No people drawn. | THE BOLTS SHEARED · THE DOME SLID DOWN THE RAMP | The launch platform hit the deck, the bolts sheared, and the dome s… |
-| ↳ | 7:10.6 | +6.0s | beat | Tag. | NOBODY WAS HURT | Nobody was hurt. |
-| 92 | 7:11.8 | 2.5s | 3D | The dome with all 18 bolts gold. | AFTER THAT: ALL 18 | After that, they used all eighteen. |
+| 79 | 6:19.1 | 2.3s | 3D | HULL3D with small sensor dots lighting up along the cylinder. | OCEANGATE DID HAVE A SAFETY SYSTEM | OceanGate did have a safety system. |
+| 80 | 6:21.4 | 8.6s | 3D | Callouts on the dots: 8 acoustic sensors, 16 strain gauges; a small waveform and a strain number beside them. | REAL-TIME MONITORING · 8 ACOUSTIC SENSORS · 16 STRAIN GAUGES | It was real-time monitoring: eight microphones listening for cracki… |
+| 81 | 6:30.1 | 5.7s | 2D | A hit counter and a traffic light: the counter passes 30 and the light goes yellow. | 30 HITS: YELLOW | A few cracking sounds in a dive meant a yellow warning. |
+| ↳ | 6:33.3 | +3.2s | beat | The counter passes 50; red; ABORT. | 50 HITS: RED · ABORT | More meant red: abort. |
+| 82 | 6:35.7 | 3.1s | 2D | Dive ends; the counter snaps back to 0. | COUNTER RESETS EVERY DIVE | But the counter reset to zero every dive. |
+| 83 | 6:38.8 | 2.7s | 2D | The capsule icon at the surface; sound ticks appear but the counter stays at 0. | AT THE SURFACE: NOT COUNTED | And sounds at the surface weren't counted at all. |
+| 84 | 6:41.5 | 5.2s | 2D | Eight channel meters; three sit flat and gray. | 2022 · 3 OF 8 SENSORS RECORDED NOTHING | In 2022, three of the eight microphones recorded nothing on any dive. |
+| 85 | 6:46.6 | 2.4s | 2D kinetic | Card. | A SUBTLER PROBLEM | The strain gauges had a subtler problem. |
+| 86 | 6:49.0 | 2.7s | 2D | STRIP: strain vs TIME; several dives as stretched, different-length humps. | STRAIN vs TIME | The company plotted strain against time. |
+| 87 | 6:51.8 | 4.8s | 2D | The axis label flips from TIME to DEPTH; pressure arrows on the depth axis. | THE STANDARD WAY: STRAIN vs DEPTH | The standard way is to plot it against depth, because depth is what… |
+| 88 | 6:56.6 | 6.4s | 2D | Two time-plots side by side that can't be overlaid. | vs TIME: HARD TO COMPARE | Plotted against time, two dives are hard to compare. |
+| ↳ | 6:59.8 | +3.2s | beat | Depth-plots stack into one straight line; one departs from it. | vs DEPTH: A CHANGE JUMPS OUT | Plotted against depth, a change jumps out. |
+| 89 | 7:03.0 | 3.0s | 3D | SHIP on a gray sea with the launch platform at the stern ramp. | MEANWHILE, THE OPERATION WAS ROUGH | Meanwhile, the operation itself was rough. |
+| 90 | 7:05.9 | 5.9s | 3D | Front dome close-up: 18 bolt positions, only 4 filled (gold), 14 empty (outlines). | 2021 · 4 OF 18 BOLTS, TO SAVE TIME | In 2021, to save time, the front dome was held on with four of its… |
+| 91 | 7:11.8 | 7.3s | 2D | Side diagram of the stern ramp: the platform bumps the deck, four bolt icons break, the dome (outline only) slides down the ramp and stops. No people drawn. | THE BOLTS SHEARED · THE DOME SLID DOWN THE RAMP | The launch platform hit the deck, the bolts sheared, and the dome s… |
+| ↳ | 7:17.9 | +6.0s | beat | Tag. | NOBODY WAS HURT | Nobody was hurt. |
+| 92 | 7:19.1 | 2.5s | 3D | The dome with all 18 bolts gold. | AFTER THAT: ALL 18 | After that, they used all eighteen. |
 
 ## Dive 80: a loud bang
 
 | # | Time | Len | Type | What we see | On-screen text | Narration starts |
 |---|---|---|---|---|---|---|
-| 93 | 7:14.3 | 5.0s | 2D | DEPTH column with thirteen small dive tracks reaching the Titanic line, 2021 and 2022. | 13 DIVES TO THE TITANIC · 2021–2022 | Titan made it to the Titanic thirteen times in 2021 and 2022. |
-| 94 | 7:19.4 | 3.1s | 2D | Dive 80's track: down to the wreck, then coming back up; date tag. | JULY 15, 2022 · DIVE 80 | On July fifteenth, 2022, on dive eighty, it was coming back up from… |
-| 95 | 7:22.5 | 7.0s | 2D | The track turns and climbs back toward the surface; near the top, on 'heard', a single plain sound ring (no explosion graphic; no sound effect). | ON THE WAY UP: A LOUD BANG | it was coming back up from the wreck when the people inside, and a… |
-| 96 | 7:29.5 | 3.3s | 2D | The sub outline sitting in its metal cradle; an arrow suggests a small shift. | THE EXPLANATION GIVEN: THE HULL SHIFTED IN ITS CRADLE | Staff and guests were told the hull had shifted in its cradle. |
-| 97 | 7:32.8 | 6.7s | 2D | A data printout on a desk; DOC quote card over it. | "LET'S DIVE AGAIN AND SEE WHAT HAPPENS" | The CEO looked at the data and told the director of engineering, qu… |
-| 98 | 7:39.5 | 3.8s | 2D | Three more dive tracks: 81, 82, 83. | 3 MORE DIVES THAT SUMMER | Titan dove three more times that summer. |
-| ↳ | 7:42.2 | +2.7s | beat | The traffic light stays green. | NO ALARM | Nothing alarmed. |
-| 99 | 7:43.3 | 5.4s | 2D | NTSB report page; the same data re-plotted, axis DEPTH. | YEARS LATER: THE SAME DATA, vs DEPTH | But years later, the investigators took the same strain data and pl… |
-| 100 | 7:48.7 | 3.0s | 2D | STRIP: dives up to 80 lie on one straight line (after NTSB figure 21, shapes only). | DIVES BEFORE 80: A STRAIGHT LINE | The dives before eighty traced a straight line. |
-| 101 | 7:51.7 | 3.8s | 2D | Dives 81–83 drawn in gold: bent near the surface, at the start of the descent. | DIVES AFTER 80: BENT | The dives after it bent near the surface, right at the start. |
-| 102 | 7:55.5 | 4.0s | 2D | WALL: a thin gap opening between two layers near one end of the cylinder. | THE SIGNATURE OF LAYERS COMING APART | That's the signature of layers starting to come apart inside the hull. |
-| 103 | 7:59.5 | 4.2s | 2D | A file folder labeled 2022 with the plot inside. | IN THE FILES THE WHOLE TIME | It was in the files the whole time. |
-| ↳ | 8:01.4 | +1.9s | beat | The time-plot and the depth-plot side by side; the time-plot is labeled. | THE WRONG GRAPH | It was just on the wrong graph. |
+| 93 | 7:21.6 | 5.0s | 2D | DEPTH column with thirteen small dive tracks reaching the Titanic line, 2021 and 2022. | 13 DIVES TO THE TITANIC · 2021–2022 | Titan made it to the Titanic thirteen times in 2021 and 2022. |
+| 94 | 7:26.7 | 3.1s | 2D | Dive 80's track: down to the wreck, then coming back up; date tag. | JULY 15, 2022 · DIVE 80 | On July fifteenth, 2022, on dive eighty, it was coming back up from… |
+| 95 | 7:29.8 | 7.0s | 2D | The track turns and climbs back toward the surface; near the top, on 'heard', a single plain sound ring (no explosion graphic; no sound effect). | ON THE WAY UP: A LOUD BANG | it was coming back up from the wreck when the people inside, and a… |
+| 96 | 7:36.8 | 3.3s | 2D | The sub outline sitting in its metal cradle; an arrow suggests a small shift. | THE EXPLANATION GIVEN: THE HULL SHIFTED IN ITS CRADLE | Staff and guests were told the hull had shifted in its cradle. |
+| 97 | 7:40.1 | 6.7s | 2D | A data printout on a desk; DOC quote card over it. | "LET'S DIVE AGAIN AND SEE WHAT HAPPENS" | The CEO looked at the data and told the director of engineering, qu… |
+| 98 | 7:46.8 | 3.8s | 2D | Three more dive tracks: 81, 82, 83. | 3 MORE DIVES THAT SUMMER | Titan dove three more times that summer. |
+| ↳ | 7:49.5 | +2.7s | beat | The traffic light stays green. | NO ALARM | Nothing alarmed. |
+| 99 | 7:50.6 | 5.4s | 2D | NTSB report page; the same data re-plotted, axis DEPTH. | YEARS LATER: THE SAME DATA, vs DEPTH | But years later, the investigators took the same strain data and pl… |
+| 100 | 7:56.0 | 3.0s | 2D | STRIP: dives up to 80 lie on one straight line (after NTSB figure 21, shapes only). | DIVES BEFORE 80: A STRAIGHT LINE | The dives before eighty traced a straight line. |
+| 101 | 7:59.0 | 3.8s | 2D | Dives 81–83 drawn in gold: bent near the surface, at the start of the descent. | DIVES AFTER 80: BENT | The dives after it bent near the surface, right at the start. |
+| 102 | 8:02.8 | 4.0s | 2D | WALL: a thin gap opening between two layers near one end of the cylinder. | THE SIGNATURE OF LAYERS COMING APART | That's the signature of layers starting to come apart inside the hull. |
+| 103 | 8:06.8 | 4.2s | 2D | A file folder labeled 2022 with the plot inside. | IN THE FILES THE WHOLE TIME | It was in the files the whole time. |
+| ↳ | 8:08.7 | +1.9s | beat | The time-plot and the depth-plot side by side; the time-plot is labeled. | THE WRONG GRAPH | It was just on the wrong graph. |
 
 ## A winter outside
 
 | # | Time | Len | Type | What we see | On-screen text | Narration starts |
 |---|---|---|---|---|---|---|
-| 104 | 8:03.7 | 8.5s | 3D | A plain parking lot with a few parked cars and two shipping containers; SUB3D sits uncovered on its frame. Gray sky. | AFTER 2022 · A PARKING LOT IN ST. JOHN'S | After the 2022 season, Titan was left outside, uncovered, in a park… |
-| ↳ | 8:10.3 | +6.5s | beat | Snow begins to fall and settle on the sub. | A NEWFOUNDLAND WINTER | For a Newfoundland winter. |
-| 105 | 8:12.3 | 5.5s | 2D | WALL: a water drop in a gap between layers turns to ice and pushes the gap wider (physics diagram, marked 'if'). | IF WATER FREEZES IN A LAYERED WALL, IT EXPANDS | If water gets into a layered structure and freezes, it expands. |
-| ↳ | 8:16.4 | +4.2s | beat | An empty checkbox. | NOBODY CHECKED | Nobody checked. |
-| 106 | 8:17.7 | 4.0s | 2D | Two transport sketches side by side: 2021–22 on the ship's deck; 2023 behind the ship. | 2023 · A NEW WAY TO GET THERE | In 2023, the company changed how it got to the dive site. |
-| 107 | 8:21.7 | 4.9s | 3D | SHIP towing the low platform with the sub on it through a choppy toon sea, seen from far. | TOWED BEHIND THE SHIP | Instead of riding on the ship's deck, Titan was towed behind it on… |
-| 108 | 8:26.6 | 6.5s | 2D | Map: tow tracks back and forth between St. John's and the dive site; an odometer. | ≈ 2,900 MILES OF OPEN OCEAN | About twenty-nine hundred miles of open ocean, in all. |
-| ↳ | 8:30.2 | +3.6s | beat | Three icons on the words. | VIBRATION · WAVES · IMPACTS | Vibration, waves, impacts. |
-| 109 | 8:33.1 | 3.7s | 2D | An empty study folder. | EFFECT ON A CARBON FIBER HULL: NOT STUDIED | Nobody had studied what that does to a carbon fiber hull either. |
-| 110 | 8:36.9 | 5.9s | 2D | DEPTH column, top only: four 2023 dive tracks that barely leave the surface. | 2023 · 4 DIVES · NONE DEEPER THAN ~30 FT | By June, the 2023 season had four dives, and none of them deeper th… |
-| 111 | 8:42.8 | 3.9s | 2D | Calendar from July 2022 to June 2023; a fifth track is drawn as a dashed plan line to the Titanic. | THE FIRST DEEP DIVE IN 11 MONTHS | The fifth would be the first deep dive in eleven months. |
+| 104 | 8:11.0 | 8.5s | 3D | A plain parking lot with a few parked cars and two shipping containers; SUB3D sits uncovered on its frame. Gray sky. | AFTER 2022 · A PARKING LOT IN ST. JOHN'S | After the 2022 season, Titan was left outside, uncovered, in a park… |
+| ↳ | 8:17.6 | +6.5s | beat | Snow begins to fall and settle on the sub. | A NEWFOUNDLAND WINTER | For a Newfoundland winter. |
+| 105 | 8:19.6 | 5.5s | 2D | WALL: a water drop in a gap between layers turns to ice and pushes the gap wider (physics diagram, marked 'if'). | IF WATER FREEZES IN A LAYERED WALL, IT EXPANDS | If water gets into a layered structure and freezes, it expands. |
+| ↳ | 8:23.7 | +4.2s | beat | An empty checkbox. | NOBODY CHECKED | Nobody checked. |
+| 106 | 8:25.0 | 4.0s | 2D | Two transport sketches side by side: 2021–22 on the ship's deck; 2023 behind the ship. | 2023 · A NEW WAY TO GET THERE | In 2023, the company changed how it got to the dive site. |
+| 107 | 8:29.0 | 4.9s | 3D | SHIP towing the low platform with the sub on it through a choppy toon sea, seen from far. | TOWED BEHIND THE SHIP | Instead of riding on the ship's deck, Titan was towed behind it on… |
+| 108 | 8:33.9 | 6.5s | 2D | Map: tow tracks back and forth between St. John's and the dive site; an odometer. | ≈ 2,900 MILES OF OPEN OCEAN | About twenty-nine hundred miles of open ocean, in all. |
+| ↳ | 8:37.5 | +3.6s | beat | Three icons on the words. | VIBRATION · WAVES · IMPACTS | Vibration, waves, impacts. |
+| 109 | 8:40.4 | 3.7s | 2D | An empty study folder. | EFFECT ON A CARBON FIBER HULL: NOT STUDIED | Nobody had studied what that does to a carbon fiber hull either. |
+| 110 | 8:44.2 | 5.9s | 2D | DEPTH column, top only: four 2023 dive tracks that barely leave the surface. | 2023 · 4 DIVES · NONE DEEPER THAN ~30 FT | By June, the 2023 season had four dives, and none of them deeper th… |
+| 111 | 8:50.1 | 3.9s | 2D | Calendar from July 2022 to June 2023; a fifth track is drawn as a dashed plan line to the Titanic. | THE FIRST DEEP DIVE IN 11 MONTHS | The fifth would be the first deep dive in eleven months. |
 
 ## The last dive
 
 | # | Time | Len | Type | What we see | On-screen text | Narration starts |
 |---|---|---|---|---|---|---|
-| 112 | 8:46.7 | 4.2s | 3D | Calm gray sea at morning; SHIP far off with the platform. Date tag. Quiet shot. | JUNE 18, 2023 | June eighteenth. |
-| ↳ | 8:48.0 | +1.2s | beat | Inset: the front dome closed, 18 bolts in place; clock tag. | ~8:30 a.m. · DOME BOLTED | The dome was bolted shut at about half past eight. |
-| 113 | 8:51.0 | 3.6s | 2D | DEPTH column: the capsule icon leaves the platform and starts down; clock tag. | 9:00 a.m. · DESCENT BEGINS | At nine, Titan left the platform and started down. |
-| 114 | 8:54.6 | 7.9s | 2D | The icon passes a marker; a message bubble rises to the ship. | 10:47 · ~11,000 FT · "DROPPING TWO WEIGHTS" | At 10:47, at about eleven thousand feet, it sent its message: dropp… |
-| ↳ | 9:00.3 | +5.7s | beat | A checklist line ticks: a normal step. | A NORMAL STEP AT THAT DEPTH | That was a normal step at that depth. |
-| 115 | 9:02.6 | 2.9s | 2D | The dotted line empty; the capsule icon fades to a gray outline at that depth and the frame holds still. No animation of the failure, no sound. | NO FURTHER MESSAGES | After that, nothing. |
-| 116 | 9:05.4 | 4.2s | 2D | On the ship icon, a communications symbol with a question mark. | FIRST ASSUMED: A COMMUNICATIONS PROBLEM | crew on the ship assumed it was a communications problem. |
-| ↳ | 9:08.2 | +2.8s | beat | Small log lines of earlier dropouts. | IT HAD HAPPENED BEFORE | That had happened before. |
-| 117 | 9:09.6 | 4.4s | 2D | Plan card: lost contact for 60 minutes → ascend. | THE PLAN: NO CONTACT FOR 1 HOUR → COME UP | The plan said that if contact was lost for an hour, Titan would com… |
-| 118 | 9:14.0 | 3.8s | 2D | Clock runs to 3:00 p.m.; the surface line stays empty. | EXPECTED AT THE SURFACE: ~3 p.m. | It should have surfaced around three in the afternoon. |
-| 119 | 9:17.8 | 2.3s | 2D | Clock to evening; two call icons. | 6:55 p.m. · RESCUE CENTERS CALLED | The rescue centers were called that evening. |
-| 120 | 9:20.0 | 2.2s | 2D | An empty standby box beside the ship. | RESCUE VEHICLE STANDING BY: NONE | No rescue vehicle was standing by. |
-| 121 | 9:22.2 | 7.7s | 2D | DOC: guidance quote, paraphrased and marked so. | GUIDANCE: OPERATORS MUST HAVE RESCUE RESOURCES READY (paraphrased) | The Coast Guard's own guidance says operators must have rescue reso… |
-| 122 | 9:29.9 | 5.6s | 2D | Map of the North Atlantic: ship and aircraft icons converging over days from several directions (generic icons, no flags). | SHIPS · PLANES · DEEP-SEA ROBOTS, FROM SEVERAL COUNTRIES | Ships, planes and deep-sea robots from several countries had to be… |
-| 123 | 9:35.5 | 5.8s | 2D | Sea-floor map: the Titanic silhouette and a single map dot a short distance from the bow. No debris drawn. | JUNE 22 · FOUND A FEW HUNDRED METERS FROM THE TITANIC'S BOW | On June twenty-second, a robot found the debris field, a few hundre… |
-| 124 | 9:41.4 | 7.1s | 2D | Plain navy; one line of text fades up and holds. | A RESCUE WAS NEVER POSSIBLE | The investigators were clear about one thing: a rescue was never po… |
+| 112 | 8:54.0 | 4.2s | 3D | Calm gray sea at morning; SHIP far off with the platform. Date tag. Quiet shot. | JUNE 18, 2023 | June eighteenth. |
+| ↳ | 8:55.3 | +1.2s | beat | Inset: the front dome closed, 18 bolts in place; clock tag. | ~8:30 a.m. · DOME BOLTED | The dome was bolted shut at about half past eight. |
+| 113 | 8:58.3 | 3.6s | 2D | DEPTH column: the capsule icon leaves the platform and starts down; clock tag. | 9:00 a.m. · DESCENT BEGINS | At nine, Titan left the platform and started down. |
+| 114 | 9:01.9 | 7.9s | 2D | The icon passes a marker; a message bubble rises to the ship. | 10:47 · ~11,000 FT · "DROPPING TWO WEIGHTS" | At 10:47, at about eleven thousand feet, it sent its message: dropp… |
+| ↳ | 9:07.6 | +5.7s | beat | A checklist line ticks: a normal step. | A NORMAL STEP AT THAT DEPTH | That was a normal step at that depth. |
+| 115 | 9:09.9 | 2.9s | 2D | The dotted line empty; the capsule icon fades to a gray outline at that depth and the frame holds still. No animation of the failure, no sound. | NO FURTHER MESSAGES | After that, nothing. |
+| 116 | 9:12.7 | 4.2s | 2D | On the ship icon, a communications symbol with a question mark. | FIRST ASSUMED: A COMMUNICATIONS PROBLEM | crew on the ship assumed it was a communications problem. |
+| ↳ | 9:15.5 | +2.8s | beat | Small log lines of earlier dropouts. | IT HAD HAPPENED BEFORE | That had happened before. |
+| 117 | 9:16.9 | 4.4s | 2D | Plan card: lost contact for 60 minutes → ascend. | THE PLAN: NO CONTACT FOR 1 HOUR → COME UP | The plan said that if contact was lost for an hour, Titan would com… |
+| 118 | 9:21.3 | 3.8s | 2D | Clock runs to 3:00 p.m.; the surface line stays empty. | EXPECTED AT THE SURFACE: ~3 p.m. | It should have surfaced around three in the afternoon. |
+| 119 | 9:25.1 | 2.3s | 2D | Clock to evening; two call icons. | 6:55 p.m. · RESCUE CENTERS CALLED | The rescue centers were called that evening. |
+| 120 | 9:27.3 | 2.2s | 2D | An empty standby box beside the ship. | RESCUE VEHICLE STANDING BY: NONE | No rescue vehicle was standing by. |
+| 121 | 9:29.5 | 7.7s | 2D | DOC: guidance quote, paraphrased and marked so. | GUIDANCE: OPERATORS MUST HAVE RESCUE RESOURCES READY (paraphrased) | The Coast Guard's own guidance says operators must have rescue reso… |
+| 122 | 9:37.2 | 5.6s | 2D | Map of the North Atlantic: ship and aircraft icons converging over days from several directions (generic icons, no flags). | SHIPS · PLANES · DEEP-SEA ROBOTS, FROM SEVERAL COUNTRIES | Ships, planes and deep-sea robots from several countries had to be… |
+| 123 | 9:42.8 | 5.8s | 2D | Sea-floor map: the Titanic silhouette and a single map dot a short distance from the bow. No debris drawn. | JUNE 22 · FOUND A FEW HUNDRED METERS FROM THE TITANIC'S BOW | On June twenty-second, a robot found the debris field, a few hundre… |
+| 124 | 9:48.6 | 7.1s | 2D | Plain navy; one line of text fades up and holds. | A RESCUE WAS NEVER POSSIBLE | The investigators were clear about one thing: a rescue was never po… |
 
 ## What the hull showed
 
 | # | Time | Len | Type | What we see | On-screen text | Narration starts |
 |---|---|---|---|---|---|---|
-| 125 | 9:48.5 | 7.3s | 2D | NTSB report cover (plain type) opens to two labeled trays: a piece of hull wall (a plain rectangle of layered material) and ring-shaped offcuts from manufacturing. | HULL PIECES · MANUFACTURING OFFCUTS | Then came the investigation. |
-| 126 | 9:55.8 | 2.7s | 2D | WALL close-up: bubbles (voids) along a glue line. | VOIDS IN THE GLUE | It found voids in the glue between the layers. |
-| 127 | 9:58.4 | 4.2s | 2D | WALL: tiny pores inside a layer; a caliper shows the layer thicker than drawn. | POROSITY · LAYERS THICKER THAN DESIGNED | Porosity in the carbon fiber, which made each layer thicker than de… |
-| 128 | 10:02.6 | 5.6s | 2D | The too-thick wall doesn't fit the ring's channel; the outside is trimmed until it does. | TOO THICK FOR ITS RINGS · TRIMMED TO FIT | So thick that the cylinder didn't fit its titanium rings, and the o… |
-| 129 | 10:08.2 | 5.9s | 2D | WALL: wavy fibers in a layer. | WRINKLES IN THE FIBERS | It found wrinkles in the fibers. |
-| ↳ | 10:10.1 | +1.9s | beat | A grinding-tool outline levels a wrinkle flat; cut fiber ends highlighted. | SOME GROUND FLAT WITH A GRINDER | Some of them had been ground flat with a grinding tool during manuf… |
-| 130 | 10:14.1 | 3.7s | 2D | WALL, full five layers: glue lines 1–2 and 3–4 open (gold). | 2 GLUE JOINTS HAD COME APART | And it found two of the glue joints between layers had come apart. |
-| 131 | 10:17.9 | 4.4s | 2D | Close-up of joint 1–2: rub marks along the surfaces. | RUBBING AND WEAR | One showed rubbing and wear. |
-| ↳ | 10:19.7 | +1.8s | beat | Tag on the joint. | THERE FOR A WHILE | That separation had been there for a while. |
-| 132 | 10:22.2 | 5.4s | 2D | DOC: probable cause, quote highlighted, source line NTSB MIR-25-36. | PROBABLE CAUSE: "OCEANGATE'S INADEQUATE ENGINEERING PROCESS" | The NTSB's finding: the probable cause was OceanGate's inadequate e… |
-| 133 | 10:27.7 | 4.9s | 2D | Two empty fields under it. | ACTUAL STRENGTH: NOT ESTABLISHED · DURABILITY: NOT ESTABLISHED | which never established how strong the hull really was or how long… |
-| 134 | 10:32.6 | 2.5s | 2D | WALL diagram, slow and schematic: the separated inner layer bows inward (local buckling). Drawn as a line diagram of the wall only; it stops there. | THE DAMAGED LAYERS BUCKLED | The damaged layers buckled. |
+| 125 | 9:55.8 | 7.3s | 2D | NTSB report cover (plain type) opens to two labeled trays: a piece of hull wall (a plain rectangle of layered material) and ring-shaped offcuts from manufacturing. | HULL PIECES · MANUFACTURING OFFCUTS | Then came the investigation. |
+| 126 | 10:03.1 | 2.7s | 2D | WALL close-up: bubbles (voids) along a glue line. | VOIDS IN THE GLUE | It found voids in the glue between the layers. |
+| 127 | 10:05.7 | 4.2s | 2D | WALL: tiny pores inside a layer; a caliper shows the layer thicker than drawn. | POROSITY · LAYERS THICKER THAN DESIGNED | Porosity in the carbon fiber, which made each layer thicker than de… |
+| 128 | 10:10.0 | 5.6s | 2D | The too-thick wall doesn't fit the ring's channel; the outside is trimmed until it does. | TOO THICK FOR ITS RINGS · TRIMMED TO FIT | So thick that the cylinder didn't fit its titanium rings, and the o… |
+| 129 | 10:15.5 | 5.9s | 2D | WALL: wavy fibers in a layer. | WRINKLES IN THE FIBERS | It found wrinkles in the fibers. |
+| ↳ | 10:17.4 | +1.9s | beat | A grinding-tool outline levels a wrinkle flat; cut fiber ends highlighted. | SOME GROUND FLAT WITH A GRINDER | Some of them had been ground flat with a grinding tool during manuf… |
+| 130 | 10:21.4 | 3.7s | 2D | WALL, full five layers: glue lines 1–2 and 3–4 open (gold). | 2 GLUE JOINTS HAD COME APART | And it found two of the glue joints between layers had come apart. |
+| 131 | 10:25.2 | 4.4s | 2D | Close-up of joint 1–2: rub marks along the surfaces. | RUBBING AND WEAR | One showed rubbing and wear. |
+| ↳ | 10:27.0 | +1.8s | beat | Tag on the joint. | THERE FOR A WHILE | That separation had been there for a while. |
+| 132 | 10:29.5 | 5.4s | 2D | DOC: probable cause, quote highlighted, source line NTSB MIR-25-36. | PROBABLE CAUSE: "OCEANGATE'S INADEQUATE ENGINEERING PROCESS" | The NTSB's finding: the probable cause was OceanGate's inadequate e… |
+| 133 | 10:35.0 | 4.9s | 2D | Two empty fields under it. | ACTUAL STRENGTH: NOT ESTABLISHED · DURABILITY: NOT ESTABLISHED | which never established how strong the hull really was or how long… |
+| 134 | 10:39.9 | 2.6s | 2D | WALL diagram, slow and schematic: the separated inner layer bows inward (local buckling). Drawn as a line diagram of the wall only; it stops there. | THE DAMAGED LAYERS BUCKLED | The damaged layers buckled. |
 
 ## The experimental syndrome
 
 | # | Time | Len | Type | What we see | On-screen text | Narration starts |
 |---|---|---|---|---|---|---|
-| 135 | 10:35.1 | 5.4s | 2D | FORM: the DIAGNOSIS field. | THE DIAGNOSIS | So here's the diagnosis. |
-| ↳ | 10:36.8 | +1.7s | beat | The field fills in. | THE EXPERIMENTAL SYNDROME | I call it the experimental syndrome. |
-| ↳ | 10:39.3 | +4.1s | beat | Four numbered blanks. | 4 SYMPTOMS | Four symptoms. |
-| 136 | 10:40.5 | 3.3s | 2D | Symptom 1 card. | 1 · RENAME THE RISK INSTEAD OF REDUCING IT | One. |
-| 137 | 10:43.8 | 2.5s | 2D kinetic | Two label stickers slap on: EXPERIMENTAL, then MISSION SPECIALIST. | "EXPERIMENTAL" · "MISSION SPECIALIST" | "Experimental." |
-| 138 | 10:46.3 | 2.2s | 2D | The stickers on a hull outline under the DEPTH column; pressure arrows ignore them. | THE WATER DOESN'T READ LABELS | The water doesn't read labels. |
-| 139 | 10:48.5 | 3.4s | 2D | Symptom 2 card. | 2 · TEST THE IDEA, NOT THE THING YOU BUILT | Two. |
-| 140 | 10:51.9 | 5.2s | 2D | Flow: failed models → new method → an arrow that skips the test box and goes straight to FULL SIZE. | FAILED MODELS → NEW METHOD → STRAIGHT TO FULL SIZE | The scale models failed, so the method changed, and the new method… |
-| 141 | 10:57.1 | 2.8s | 2D | Symptom 3 card. | 3 · SENSORS WITH NO BASELINE | Three. |
-| 142 | 10:59.9 | 4.8s | 2D | A live plot beside an empty frame labeled WHAT FAILING LOOKS LIKE. | NEVER SEEN IT FAIL = CAN'T RECOGNIZE FAILING | If you've never seen how your hull fails, you don't know what faili… |
-| 143 | 11:04.7 | 3.6s | 2D | Symptom 4 card. | 4 · THE PEOPLE WHO SAID STOP ARE THE ONES WHO LEFT | Four. |
-| 144 | 11:08.3 | 3.2s | 2D kinetic | Three job-title badges appear and slide out, one per word. | THE INSPECTOR · THE ENGINEER · THE LETTER-SIGNERS | The inspector. |
-| 145 | 11:11.5 | 3.1s | 2D | The four cards stack; one line under them. | UNDERNEATH ALL FOUR | And underneath all four, there's one sentence. |
-| 146 | 11:14.6 | 2.3s | 2D | DOC quote, large. | "LET'S DIVE AGAIN AND SEE WHAT HAPPENS" | "Let's dive again and see what happens." |
-| 147 | 11:16.9 | 2.6s | 2D kinetic | The quote is stamped (ink-stamp sound in the pause). | NOT A TEST PLAN | That's not a test plan. |
-| 148 | 11:19.5 | 2.9s | 2D | A test-plan flow: model → test to failure → limits → then the five empty seats, last. | A TEST PLAN: FIND OUT BEFORE PEOPLE ARE ON BOARD | how you find out before people are on board. |
+| 135 | 10:42.5 | 5.4s | 2D | FORM: the DIAGNOSIS field. | THE DIAGNOSIS | So here's the diagnosis. |
+| ↳ | 10:44.1 | +1.7s | beat | The field fills in. | THE EXPERIMENTAL SYNDROME | I call it the experimental syndrome. |
+| ↳ | 10:46.6 | +4.1s | beat | Four numbered blanks. | 4 SYMPTOMS | Four symptoms. |
+| 136 | 10:47.8 | 3.3s | 2D | Symptom 1 card. | 1 · RENAME THE RISK INSTEAD OF REDUCING IT | One. |
+| 137 | 10:51.1 | 2.5s | 2D kinetic | Two label stickers slap on: EXPERIMENTAL, then MISSION SPECIALIST. | "EXPERIMENTAL" · "MISSION SPECIALIST" | "Experimental." |
+| 138 | 10:53.6 | 2.2s | 2D | The stickers on a hull outline under the DEPTH column; pressure arrows ignore them. | THE WATER DOESN'T READ LABELS | The water doesn't read labels. |
+| 139 | 10:55.8 | 3.4s | 2D | Symptom 2 card. | 2 · TEST THE IDEA, NOT THE THING YOU BUILT | Two. |
+| 140 | 10:59.2 | 5.2s | 2D | Flow: failed models → new method → an arrow that skips the test box and goes straight to FULL SIZE. | FAILED MODELS → NEW METHOD → STRAIGHT TO FULL SIZE | The scale models failed, so the method changed, and the new method… |
+| 141 | 11:04.4 | 2.8s | 2D | Symptom 3 card. | 3 · SENSORS WITH NO BASELINE | Three. |
+| 142 | 11:07.2 | 4.8s | 2D | A live plot beside an empty frame labeled WHAT FAILING LOOKS LIKE. | NEVER SEEN IT FAIL = CAN'T RECOGNIZE FAILING | If you've never seen how your hull fails, you don't know what faili… |
+| 143 | 11:12.0 | 3.6s | 2D | Symptom 4 card. | 4 · THE PEOPLE WHO SAID STOP ARE THE ONES WHO LEFT | Four. |
+| 144 | 11:15.6 | 3.2s | 2D kinetic | Three job-title badges appear and slide out, one per word. | THE INSPECTOR · THE ENGINEER · THE LETTER-SIGNERS | The inspector. |
+| 145 | 11:18.8 | 3.1s | 2D | The four cards stack; one line under them. | UNDERNEATH ALL FOUR | And underneath all four, there's one sentence. |
+| 146 | 11:21.9 | 2.3s | 2D | DOC quote, large. | "LET'S DIVE AGAIN AND SEE WHAT HAPPENS" | "Let's dive again and see what happens." |
+| 147 | 11:24.2 | 2.6s | 2D kinetic | The quote is stamped (ink-stamp sound in the pause). | NOT A TEST PLAN | That's not a test plan. |
+| 148 | 11:26.8 | 2.9s | 2D | A test-plan flow: model → test to failure → limits → then the five empty seats, last. | A TEST PLAN: FIND OUT BEFORE PEOPLE ARE ON BOARD | how you find out before people are on board. |
 
 ## Thanks for watching
 
 | # | Time | Len | Type | What we see | On-screen text | Narration starts |
 |---|---|---|---|---|---|---|
-| 149 | 11:22.4 | 6.0s | End card | Calm toon sea at dusk, an empty horizon; text fades up and holds. | TITAN · JUNE 18, 2023 · IN MEMORY OF THE FIVE PEOPLE ON BOARD | Titan. |
-| 150 | 11:28.4 | 2.4s | 2D | Like-and-subscribe card with the click demo. | LIKE & SUBSCRIBE | If this was useful, please like and subscribe. |
-| 151 | 11:30.9 | 21.6s | End card | Back to the calm sea; then 20 s of plain end-screen space with the music fading. | THANKS FOR WATCHING | Thanks for watching. |
+| 149 | 11:29.7 | 6.0s | End card | Calm toon sea at dusk, an empty horizon; text fades up and holds. | TITAN · JUNE 18, 2023 · IN MEMORY OF THE FIVE PEOPLE ON BOARD | Titan. |
+| 150 | 11:35.7 | 2.2s | 2D | Like-and-subscribe card with the click demo. | LIKE & SUBSCRIBE | If this was useful, please like and subscribe. |
+| 151 | 11:38.0 | 7.7s | 2D | Comment card (separate clip comment.mp3, 6.72 s): a comment box types itself and is posted. | QUESTION? IDEA FOR THE NEXT VIDEO? DROP ME A COMMENT | *(music only)* |
+| 152 | 11:45.6 | 21.6s | End card | Back to the calm sea; then 20 s of plain end-screen space with the music fading. | THANKS FOR WATCHING | Thanks for watching. |
 
 ## Shots outside 2–10 s
 
-- #151 at 11:30.9: 21.6s
+- #152 at 11:45.6: 21.6s
 

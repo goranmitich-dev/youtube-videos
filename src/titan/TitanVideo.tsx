@@ -6,7 +6,7 @@ import { AbsoluteFill, Composition, interpolate, Sequence, staticFile } from "re
 import { Finish, GridBackground } from "../grid/ui";
 import { TitanCaptions } from "./Captions";
 import { FPS, timeline, voToVideo } from "./data";
-import { REMIND_FROM, REMIND_VO_DELAY } from "./remind";
+import { COMMENT_STARTS, REMIND_FROM, REMIND_VO_DELAY } from "./remind";
 import { TitanSfx } from "./Sfx";
 import { colors, fonts } from "./theme";
 import { SHOTS } from "./shots";
@@ -130,6 +130,11 @@ export const TitanVideo: React.FC<{ endFrame: number; noCaptions?: boolean }> = 
         <Audio src={staticFile("titan/remind.mp3")} />
       </Sequence>
     ) : null}
+    {COMMENT_STARTS.filter((k) => k < endFrame).map((k, i) => (
+      <Sequence key={k} name={`Voiceover: drop me a comment #${i + 1}`} from={k} layout="none">
+        <Audio src={staticFile("titan/comment.mp3")} />
+      </Sequence>
+    ))}
     {Array.from({ length: Math.ceil(endFrame / (MUSIC_FRAMES - MUSIC_XFADE)) }, (_, k) => {
       const start = k * (MUSIC_FRAMES - MUSIC_XFADE);
       return (

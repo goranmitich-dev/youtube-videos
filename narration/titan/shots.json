@@ -491,10 +491,10 @@
   },
   {
    "pause_after": "S82",
-   "seconds": 5.9,
+   "seconds": 13.2,
    "type": "2D",
-   "visual": "Like-and-subscribe card (separate clip remind.mp3, 5.15 s, starts 0.4 s in) with the LIKE / SUBSCRIBE / bell click demo.",
-   "text": "LIKING THIS VIDEO?"
+   "visual": "Like-and-subscribe card (separate clip remind.mp3, 5.15 s) with the LIKE / SUBSCRIBE / bell click demo; then the comment card (separate clip comment.mp3, 6.72 s): a comment box types itself and is posted.",
+   "text": "LIKING THIS VIDEO? · QUESTION? IDEA FOR THE NEXT VIDEO? DROP ME A COMMENT"
   },
   {
    "chapter": "Passengers, renamed"
@@ -1156,6 +1156,13 @@
    "type": "2D",
    "visual": "Like-and-subscribe card with the click demo.",
    "text": "LIKE & SUBSCRIBE"
+  },
+  {
+   "pause_after": "S197",
+   "seconds": 7.5,
+   "type": "2D",
+   "visual": "Comment card (separate clip comment.mp3, 6.72 s): a comment box types itself and is posted.",
+   "text": "QUESTION? IDEA FOR THE NEXT VIDEO? DROP ME A COMMENT"
   },
   {
    "cue": "S198",

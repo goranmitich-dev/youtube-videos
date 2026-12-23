@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "durationInFrames": 21375,
+ "durationInFrames": 21819,
  "pauses": [
   {
    "voiceoverAt": 44.928,
@@ -9,18 +9,23 @@
   },
   {
    "voiceoverAt": 294.446,
-   "seconds": 5.9,
+   "seconds": 13.2,
    "videoFrame": 8893
   },
   {
    "voiceoverAt": 578.225,
    "seconds": 2,
-   "videoFrame": 17584
+   "videoFrame": 17803
+  },
+  {
+   "voiceoverAt": 680.747,
+   "seconds": 7.5,
+   "videoFrame": 20938
   },
   {
    "voiceoverAt": 681.84,
    "seconds": 21,
-   "videoFrame": 20752
+   "videoFrame": 21196
   }
  ],
  "shots": [
@@ -799,10 +804,10 @@
    "kind": "pause",
    "chapter": "The second hull",
    "type": "2D",
-   "visual": "Like-and-subscribe card (separate clip remind.mp3, 5.15 s, starts 0.4 s in) with the LIKE / SUBSCRIBE / bell click demo.",
-   "text": "LIKING THIS VIDEO?",
+   "visual": "Like-and-subscribe card (separate clip remind.mp3, 5.15 s) with the LIKE / SUBSCRIBE / bell click demo; then the comment card (separate clip comment.mp3, 6.72 s): a comment box types itself and is posted.",
+   "text": "LIKING THIS VIDEO? · QUESTION? IDEA FOR THE NEXT VIDEO? DROP ME A COMMENT",
    "from": 8894,
-   "durationInFrames": 219,
+   "durationInFrames": 438,
    "beats": []
   },
   {
@@ -812,7 +817,7 @@
    "type": "2D",
    "visual": "Headed THE PAPERWORK. Rule card: a sub icon + one ticket = SMALL PASSENGER VESSEL.",
    "text": "U.S. LAW: ONE PAYING PASSENGER = A PASSENGER VESSEL",
-   "from": 9113,
+   "from": 9332,
    "durationInFrames": 240,
    "beats": []
   },
@@ -823,7 +828,7 @@
    "type": "2D",
    "visual": "A generic inspection clipboard and a rule book (no real seal or logo).",
    "text": "COAST GUARD INSPECTION AND RULES",
-   "from": 9353,
+   "from": 9572,
    "durationInFrames": 91,
    "beats": []
   },
@@ -834,7 +839,7 @@
    "type": "2D",
    "visual": "Registration checklist, first box empty.",
    "text": "REGISTERED IN A STATE: NO",
-   "from": 9444,
+   "from": 9663,
    "durationInFrames": 75,
    "beats": []
   },
@@ -845,7 +850,7 @@
    "type": "2D",
    "visual": "Next two boxes stay empty.",
    "text": "DOCUMENTED: NO · INSPECTED BY ANY COUNTRY: NO",
-   "from": 9519,
+   "from": 9738,
    "durationInFrames": 136,
    "beats": []
   },
@@ -856,7 +861,7 @@
    "type": "2D",
    "visual": "A plain web-page mockup; the product line retypes itself.",
    "text": "\"EXPERIMENTAL SUBMERSIBLE\"",
-   "from": 9655,
+   "from": 9874,
    "durationInFrames": 173,
    "beats": [
     {
@@ -873,7 +878,7 @@
    "type": "2D",
    "visual": "Two rule books side by side; a rubber stamp marked EXPERIMENTAL fades out as a dashed outline.",
    "text": "NO \"EXPERIMENTAL\" STAMP FOR VESSELS WITH PASSENGERS",
-   "from": 9828,
+   "from": 10047,
    "durationInFrames": 205,
    "beats": []
   },
@@ -884,7 +889,7 @@
    "type": "2D",
    "visual": "Five empty seats; the label PASSENGER over them is struck through.",
    "text": "NOT \"PASSENGERS\"",
-   "from": 10034,
+   "from": 10252,
    "durationInFrames": 145,
    "beats": [
     {
@@ -901,7 +906,7 @@
    "type": "2D",
    "visual": "Task list: clean the sub, charge batteries.",
    "text": "TASKS: CLEANING · CHARGING BATTERIES",
-   "from": 10178,
+   "from": 10397,
    "durationInFrames": 112,
    "beats": []
   },
@@ -912,7 +917,7 @@
    "type": "2D",
    "visual": "Job-title badge: OPERATIONS TECHNICIAN; DOC quote.",
    "text": "\"YOU CAN'T JUST CHANGE THE TITLE OF A PERSON WHEN YOU'RE RECEIVING COMPENSATION\"",
-   "from": 10291,
+   "from": 10510,
    "durationInFrames": 242,
    "beats": []
   },
@@ -923,7 +928,7 @@
    "type": "2D kinetic",
    "visual": "NTSB report cover (plain type: NTSB · MIR-25-36).",
    "text": "THE NTSB WAS LESS POLITE",
-   "from": 10533,
+   "from": 10752,
    "durationInFrames": 70,
    "beats": []
   },
@@ -934,7 +939,7 @@
    "type": "2D",
    "visual": "DOC quote from the report, highlighted.",
    "text": "\"OCEANGATE'S INTENT TO AVOID SAFETY OVERSIGHT BY ASSIGNING TASKS TO THOSE PAYING TO RIDE\"",
-   "from": 10603,
+   "from": 10822,
    "durationInFrames": 220,
    "beats": []
   },
@@ -945,7 +950,7 @@
    "type": "2D kinetic",
    "visual": "A dusty rule book slides in.",
    "text": "TO BE FAIR, THE RULE BOOK HELPED",
-   "from": 10823,
+   "from": 11042,
    "durationInFrames": 62,
    "beats": []
   },
@@ -956,7 +961,7 @@
    "type": "2D",
    "visual": "The rule book's cover date.",
    "text": "PASSENGER SUBMERSIBLE GUIDANCE · 1993",
-   "from": 10885,
+   "from": 11104,
    "durationInFrames": 132,
    "beats": []
   },
@@ -967,7 +972,7 @@
    "type": "2D",
    "visual": "Timeline: July 1993 guidance; December 1993 the law changes; then a long flat line to 2023.",
    "text": "LAW CHANGED THAT YEAR · GUIDANCE NEVER UPDATED",
-   "from": 11017,
+   "from": 11236,
    "durationInFrames": 137,
    "beats": []
   },
@@ -978,7 +983,7 @@
    "type": "3D",
    "visual": "HULL3D with small sensor dots lighting up along the cylinder.",
    "text": "OCEANGATE DID HAVE A SAFETY SYSTEM",
-   "from": 11154,
+   "from": 11373,
    "durationInFrames": 70,
    "beats": []
   },
@@ -989,7 +994,7 @@
    "type": "3D",
    "visual": "Callouts on the dots: 8 acoustic sensors, 16 strain gauges; a small waveform and a strain number beside them.",
    "text": "REAL-TIME MONITORING · 8 ACOUSTIC SENSORS · 16 STRAIN GAUGES",
-   "from": 11224,
+   "from": 11444,
    "durationInFrames": 258,
    "beats": []
   },
@@ -1000,7 +1005,7 @@
    "type": "2D",
    "visual": "A hit counter and a traffic light: the counter passes 30 and the light goes yellow.",
    "text": "30 HITS: YELLOW",
-   "from": 11483,
+   "from": 11702,
    "durationInFrames": 170,
    "beats": [
     {
@@ -1017,7 +1022,7 @@
    "type": "2D",
    "visual": "Dive ends; the counter snaps back to 0.",
    "text": "COUNTER RESETS EVERY DIVE",
-   "from": 11653,
+   "from": 11872,
    "durationInFrames": 92,
    "beats": []
   },
@@ -1028,7 +1033,7 @@
    "type": "2D",
    "visual": "The capsule icon at the surface; sound ticks appear but the counter stays at 0.",
    "text": "AT THE SURFACE: NOT COUNTED",
-   "from": 11745,
+   "from": 11964,
    "durationInFrames": 80,
    "beats": []
   },
@@ -1039,7 +1044,7 @@
    "type": "2D",
    "visual": "Eight channel meters; three sit flat and gray.",
    "text": "2022 · 3 OF 8 SENSORS RECORDED NOTHING",
-   "from": 11825,
+   "from": 12044,
    "durationInFrames": 155,
    "beats": []
   },
@@ -1050,7 +1055,7 @@
    "type": "2D kinetic",
    "visual": "Card.",
    "text": "A SUBTLER PROBLEM",
-   "from": 11980,
+   "from": 12199,
    "durationInFrames": 72,
    "beats": []
   },
@@ -1061,7 +1066,7 @@
    "type": "2D",
    "visual": "STRIP: strain vs TIME; several dives as stretched, different-length humps.",
    "text": "STRAIN vs TIME",
-   "from": 12052,
+   "from": 12271,
    "durationInFrames": 82,
    "beats": []
   },
@@ -1072,7 +1077,7 @@
    "type": "2D",
    "visual": "The axis label flips from TIME to DEPTH; pressure arrows on the depth axis.",
    "text": "THE STANDARD WAY: STRAIN vs DEPTH",
-   "from": 12134,
+   "from": 12352,
    "durationInFrames": 145,
    "beats": []
   },
@@ -1083,7 +1088,7 @@
    "type": "2D",
    "visual": "Two time-plots side by side that can't be overlaid.",
    "text": "vs TIME: HARD TO COMPARE",
-   "from": 12278,
+   "from": 12497,
    "durationInFrames": 192,
    "beats": [
     {
@@ -1100,7 +1105,7 @@
    "type": "3D",
    "visual": "SHIP on a gray sea with the launch platform at the stern ramp.",
    "text": "MEANWHILE, THE OPERATION WAS ROUGH",
-   "from": 12470,
+   "from": 12689,
    "durationInFrames": 89,
    "beats": []
   },
@@ -1111,7 +1116,7 @@
    "type": "3D",
    "visual": "Front dome close-up: 18 bolt positions, only 4 filled (gold), 14 empty (outlines).",
    "text": "2021 · 4 OF 18 BOLTS, TO SAVE TIME",
-   "from": 12559,
+   "from": 12778,
    "durationInFrames": 177,
    "beats": []
   },
@@ -1122,7 +1127,7 @@
    "type": "2D",
    "visual": "Side diagram of the stern ramp: the platform bumps the deck, four bolt icons break, the dome (outline only) slides down the ramp and stops. No people drawn.",
    "text": "THE BOLTS SHEARED · THE DOME SLID DOWN THE RAMP",
-   "from": 12736,
+   "from": 12955,
    "durationInFrames": 218,
    "beats": [
     {
@@ -1139,7 +1144,7 @@
    "type": "3D",
    "visual": "The dome with all 18 bolts gold.",
    "text": "AFTER THAT: ALL 18",
-   "from": 12954,
+   "from": 13173,
    "durationInFrames": 76,
    "beats": []
   },
@@ -1150,7 +1155,7 @@
    "type": "2D",
    "visual": "DEPTH column with thirteen small dive tracks reaching the Titanic line, 2021 and 2022.",
    "text": "13 DIVES TO THE TITANIC · 2021–2022",
-   "from": 13030,
+   "from": 13249,
    "durationInFrames": 151,
    "beats": []
   },
@@ -1161,7 +1166,7 @@
    "type": "2D",
    "visual": "Dive 80's track: down to the wreck, then coming back up; date tag.",
    "text": "JULY 15, 2022 · DIVE 80",
-   "from": 13181,
+   "from": 13400,
    "durationInFrames": 93,
    "beats": []
   },
@@ -1172,7 +1177,7 @@
    "type": "2D",
    "visual": "The track turns and climbs back toward the surface; near the top, on 'heard', a single plain sound ring (no explosion graphic; no sound effect).",
    "text": "ON THE WAY UP: A LOUD BANG",
-   "from": 13274,
+   "from": 13493,
    "durationInFrames": 209,
    "beats": []
   },
@@ -1183,7 +1188,7 @@
    "type": "2D",
    "visual": "The sub outline sitting in its metal cradle; an arrow suggests a small shift.",
    "text": "THE EXPLANATION GIVEN: THE HULL SHIFTED IN ITS CRADLE",
-   "from": 13484,
+   "from": 13703,
    "durationInFrames": 100,
    "beats": []
   },
@@ -1194,7 +1199,7 @@
    "type": "2D",
    "visual": "A data printout on a desk; DOC quote card over it.",
    "text": "\"LET'S DIVE AGAIN AND SEE WHAT HAPPENS\"",
-   "from": 13584,
+   "from": 13803,
    "durationInFrames": 201,
    "beats": []
   },
@@ -1205,7 +1210,7 @@
    "type": "2D",
    "visual": "Three more dive tracks: 81, 82, 83.",
    "text": "3 MORE DIVES THAT SUMMER",
-   "from": 13785,
+   "from": 14004,
    "durationInFrames": 115,
    "beats": [
     {
@@ -1222,7 +1227,7 @@
    "type": "2D",
    "visual": "NTSB report page; the same data re-plotted, axis DEPTH.",
    "text": "YEARS LATER: THE SAME DATA, vs DEPTH",
-   "from": 13900,
+   "from": 14119,
    "durationInFrames": 161,
    "beats": []
   },
@@ -1233,7 +1238,7 @@
    "type": "2D",
    "visual": "STRIP: dives up to 80 lie on one straight line (after NTSB figure 21, shapes only).",
    "text": "DIVES BEFORE 80: A STRAIGHT LINE",
-   "from": 14061,
+   "from": 14280,
    "durationInFrames": 91,
    "beats": []
   },
@@ -1244,7 +1249,7 @@
    "type": "2D",
    "visual": "Dives 81–83 drawn in gold: bent near the surface, at the start of the descent.",
    "text": "DIVES AFTER 80: BENT",
-   "from": 14152,
+   "from": 14371,
    "durationInFrames": 113,
    "beats": []
   },
@@ -1255,7 +1260,7 @@
    "type": "2D",
    "visual": "WALL: a thin gap opening between two layers near one end of the cylinder.",
    "text": "THE SIGNATURE OF LAYERS COMING APART",
-   "from": 14266,
+   "from": 14485,
    "durationInFrames": 119,
    "beats": []
   },
@@ -1266,7 +1271,7 @@
    "type": "2D",
    "visual": "A file folder labeled 2022 with the plot inside.",
    "text": "IN THE FILES THE WHOLE TIME",
-   "from": 14385,
+   "from": 14604,
    "durationInFrames": 127,
    "beats": [
     {
@@ -1283,7 +1288,7 @@
    "type": "3D",
    "visual": "A plain parking lot with a few parked cars and two shipping containers; SUB3D sits uncovered on its frame. Gray sky.",
    "text": "AFTER 2022 · A PARKING LOT IN ST. JOHN'S",
-   "from": 14512,
+   "from": 14731,
    "durationInFrames": 256,
    "beats": [
     {
@@ -1300,7 +1305,7 @@
    "type": "2D",
    "visual": "WALL: a water drop in a gap between layers turns to ice and pushes the gap wider (physics diagram, marked 'if').",
    "text": "IF WATER FREEZES IN A LAYERED WALL, IT EXPANDS",
-   "from": 14768,
+   "from": 14987,
    "durationInFrames": 164,
    "beats": [
     {
@@ -1317,7 +1322,7 @@
    "type": "2D",
    "visual": "Two transport sketches side by side: 2021–22 on the ship's deck; 2023 behind the ship.",
    "text": "2023 · A NEW WAY TO GET THERE",
-   "from": 14932,
+   "from": 15151,
    "durationInFrames": 119,
    "beats": []
   },
@@ -1328,7 +1333,7 @@
    "type": "3D",
    "visual": "SHIP towing the low platform with the sub on it through a choppy toon sea, seen from far.",
    "text": "TOWED BEHIND THE SHIP",
-   "from": 15051,
+   "from": 15270,
    "durationInFrames": 147,
    "beats": []
   },
@@ -1339,7 +1344,7 @@
    "type": "2D",
    "visual": "Map: tow tracks back and forth between St. John's and the dive site; an odometer.",
    "text": "≈ 2,900 MILES OF OPEN OCEAN",
-   "from": 15198,
+   "from": 15417,
    "durationInFrames": 196,
    "beats": [
     {
@@ -1356,7 +1361,7 @@
    "type": "2D",
    "visual": "An empty study folder.",
    "text": "EFFECT ON A CARBON FIBER HULL: NOT STUDIED",
-   "from": 15394,
+   "from": 15613,
    "durationInFrames": 112,
    "beats": []
   },
@@ -1367,7 +1372,7 @@
    "type": "2D",
    "visual": "DEPTH column, top only: four 2023 dive tracks that barely leave the surface.",
    "text": "2023 · 4 DIVES · NONE DEEPER THAN ~30 FT",
-   "from": 15506,
+   "from": 15725,
    "durationInFrames": 178,
    "beats": []
   },
@@ -1378,7 +1383,7 @@
    "type": "2D",
    "visual": "Calendar from July 2022 to June 2023; a fifth track is drawn as a dashed plan line to the Titanic.",
    "text": "THE FIRST DEEP DIVE IN 11 MONTHS",
-   "from": 15684,
+   "from": 15903,
    "durationInFrames": 118,
    "beats": []
   },
@@ -1389,7 +1394,7 @@
    "type": "3D",
    "visual": "Calm gray sea at morning; SHIP far off with the platform. Date tag. Quiet shot.",
    "text": "JUNE 18, 2023",
-   "from": 15802,
+   "from": 16021,
    "durationInFrames": 128,
    "beats": [
     {
@@ -1406,7 +1411,7 @@
    "type": "2D",
    "visual": "DEPTH column: the capsule icon leaves the platform and starts down; clock tag.",
    "text": "9:00 a.m. · DESCENT BEGINS",
-   "from": 15930,
+   "from": 16149,
    "durationInFrames": 109,
    "beats": []
   },
@@ -1417,7 +1422,7 @@
    "type": "2D",
    "visual": "The icon passes a marker; a message bubble rises to the ship.",
    "text": "10:47 · ~11,000 FT · \"DROPPING TWO WEIGHTS\"",
-   "from": 16039,
+   "from": 16258,
    "durationInFrames": 238,
    "beats": [
     {
@@ -1434,7 +1439,7 @@
    "type": "2D",
    "visual": "The dotted line empty; the capsule icon fades to a gray outline at that depth and the frame holds still. No animation of the failure, no sound.",
    "text": "NO FURTHER MESSAGES",
-   "from": 16277,
+   "from": 16496,
    "durationInFrames": 86,
    "beats": []
   },
@@ -1445,11 +1450,11 @@
    "type": "2D",
    "visual": "On the ship icon, a communications symbol with a question mark.",
    "text": "FIRST ASSUMED: A COMMUNICATIONS PROBLEM",
-   "from": 16363,
+   "from": 16582,
    "durationInFrames": 125,
    "beats": [
     {
-     "at": 82,
+     "at": 83,
      "visual": "Small log lines of earlier dropouts.",
      "text": "IT HAD HAPPENED BEFORE"
     }
@@ -1462,7 +1467,7 @@
    "type": "2D",
    "visual": "Plan card: lost contact for 60 minutes → ascend.",
    "text": "THE PLAN: NO CONTACT FOR 1 HOUR → COME UP",
-   "from": 16488,
+   "from": 16707,
    "durationInFrames": 133,
    "beats": []
   },
@@ -1473,7 +1478,7 @@
    "type": "2D",
    "visual": "Clock runs to 3:00 p.m.; the surface line stays empty.",
    "text": "EXPECTED AT THE SURFACE: ~3 p.m.",
-   "from": 16621,
+   "from": 16840,
    "durationInFrames": 113,
    "beats": []
   },
@@ -1484,7 +1489,7 @@
    "type": "2D",
    "visual": "Clock to evening; two call icons.",
    "text": "6:55 p.m. · RESCUE CENTERS CALLED",
-   "from": 16733,
+   "from": 16952,
    "durationInFrames": 68,
    "beats": []
   },
@@ -1495,7 +1500,7 @@
    "type": "2D",
    "visual": "An empty standby box beside the ship.",
    "text": "RESCUE VEHICLE STANDING BY: NONE",
-   "from": 16801,
+   "from": 17020,
    "durationInFrames": 65,
    "beats": []
   },
@@ -1506,7 +1511,7 @@
    "type": "2D",
    "visual": "DOC: guidance quote, paraphrased and marked so.",
    "text": "GUIDANCE: OPERATORS MUST HAVE RESCUE RESOURCES READY (paraphrased)",
-   "from": 16867,
+   "from": 17086,
    "durationInFrames": 232,
    "beats": []
   },
@@ -1517,8 +1522,8 @@
    "type": "2D",
    "visual": "Map of the North Atlantic: ship and aircraft icons converging over days from several directions (generic icons, no flags).",
    "text": "SHIPS · PLANES · DEEP-SEA ROBOTS, FROM SEVERAL COUNTRIES",
-   "from": 17098,
-   "durationInFrames": 168,
+   "from": 17318,
+   "durationInFrames": 167,
    "beats": []
   },
   {
@@ -1528,7 +1533,7 @@
    "type": "2D",
    "visual": "Sea-floor map: the Titanic silhouette and a single map dot a short distance from the bow. No debris drawn.",
    "text": "JUNE 22 · FOUND A FEW HUNDRED METERS FROM THE TITANIC'S BOW",
-   "from": 17266,
+   "from": 17485,
    "durationInFrames": 175,
    "beats": []
   },
@@ -1539,7 +1544,7 @@
    "type": "2D",
    "visual": "Plain navy; one line of text fades up and holds.",
    "text": "A RESCUE WAS NEVER POSSIBLE",
-   "from": 17440,
+   "from": 17660,
    "durationInFrames": 214,
    "beats": []
   },
@@ -1550,7 +1555,7 @@
    "type": "2D",
    "visual": "NTSB report cover (plain type) opens to two labeled trays: a piece of hull wall (a plain rectangle of layered material) and ring-shaped offcuts from manufacturing.",
    "text": "HULL PIECES · MANUFACTURING OFFCUTS",
-   "from": 17654,
+   "from": 17873,
    "durationInFrames": 219,
    "beats": []
   },
@@ -1561,7 +1566,7 @@
    "type": "2D",
    "visual": "WALL close-up: bubbles (voids) along a glue line.",
    "text": "VOIDS IN THE GLUE",
-   "from": 17873,
+   "from": 18092,
    "durationInFrames": 80,
    "beats": []
   },
@@ -1572,7 +1577,7 @@
    "type": "2D",
    "visual": "WALL: tiny pores inside a layer; a caliper shows the layer thicker than drawn.",
    "text": "POROSITY · LAYERS THICKER THAN DESIGNED",
-   "from": 17953,
+   "from": 18172,
    "durationInFrames": 126,
    "beats": []
   },
@@ -1583,7 +1588,7 @@
    "type": "2D",
    "visual": "The too-thick wall doesn't fit the ring's channel; the outside is trimmed until it does.",
    "text": "TOO THICK FOR ITS RINGS · TRIMMED TO FIT",
-   "from": 18080,
+   "from": 18298,
    "durationInFrames": 167,
    "beats": []
   },
@@ -1594,7 +1599,7 @@
    "type": "2D",
    "visual": "WALL: wavy fibers in a layer.",
    "text": "WRINKLES IN THE FIBERS",
-   "from": 18246,
+   "from": 18465,
    "durationInFrames": 178,
    "beats": [
     {
@@ -1611,7 +1616,7 @@
    "type": "2D",
    "visual": "WALL, full five layers: glue lines 1–2 and 3–4 open (gold).",
    "text": "2 GLUE JOINTS HAD COME APART",
-   "from": 18424,
+   "from": 18643,
    "durationInFrames": 112,
    "beats": []
   },
@@ -1622,7 +1627,7 @@
    "type": "2D",
    "visual": "Close-up of joint 1–2: rub marks along the surfaces.",
    "text": "RUBBING AND WEAR",
-   "from": 18536,
+   "from": 18755,
    "durationInFrames": 131,
    "beats": [
     {
@@ -1639,7 +1644,7 @@
    "type": "2D",
    "visual": "DOC: probable cause, quote highlighted, source line NTSB MIR-25-36.",
    "text": "PROBABLE CAUSE: \"OCEANGATE'S INADEQUATE ENGINEERING PROCESS\"",
-   "from": 18667,
+   "from": 18886,
    "durationInFrames": 163,
    "beats": []
   },
@@ -1650,7 +1655,7 @@
    "type": "2D",
    "visual": "Two empty fields under it.",
    "text": "ACTUAL STRENGTH: NOT ESTABLISHED · DURABILITY: NOT ESTABLISHED",
-   "from": 18830,
+   "from": 19049,
    "durationInFrames": 147,
    "beats": []
   },
@@ -1661,8 +1666,8 @@
    "type": "2D",
    "visual": "WALL diagram, slow and schematic: the separated inner layer bows inward (local buckling). Drawn as a line diagram of the wall only; it stops there.",
    "text": "THE DAMAGED LAYERS BUCKLED",
-   "from": 18978,
-   "durationInFrames": 76,
+   "from": 19197,
+   "durationInFrames": 77,
    "beats": []
   },
   {
@@ -1672,7 +1677,7 @@
    "type": "2D",
    "visual": "FORM: the DIAGNOSIS field.",
    "text": "THE DIAGNOSIS",
-   "from": 19054,
+   "from": 19274,
    "durationInFrames": 161,
    "beats": [
     {
@@ -1694,7 +1699,7 @@
    "type": "2D",
    "visual": "Symptom 1 card.",
    "text": "1 · RENAME THE RISK INSTEAD OF REDUCING IT",
-   "from": 19215,
+   "from": 19434,
    "durationInFrames": 99,
    "beats": []
   },
@@ -1705,7 +1710,7 @@
    "type": "2D kinetic",
    "visual": "Two label stickers slap on: EXPERIMENTAL, then MISSION SPECIALIST.",
    "text": "\"EXPERIMENTAL\" · \"MISSION SPECIALIST\"",
-   "from": 19314,
+   "from": 19533,
    "durationInFrames": 75,
    "beats": []
   },
@@ -1716,7 +1721,7 @@
    "type": "2D",
    "visual": "The stickers on a hull outline under the DEPTH column; pressure arrows ignore them.",
    "text": "THE WATER DOESN'T READ LABELS",
-   "from": 19389,
+   "from": 19608,
    "durationInFrames": 67,
    "beats": []
   },
@@ -1727,7 +1732,7 @@
    "type": "2D",
    "visual": "Symptom 2 card.",
    "text": "2 · TEST THE IDEA, NOT THE THING YOU BUILT",
-   "from": 19456,
+   "from": 19675,
    "durationInFrames": 102,
    "beats": []
   },
@@ -1738,7 +1743,7 @@
    "type": "2D",
    "visual": "Flow: failed models → new method → an arrow that skips the test box and goes straight to FULL SIZE.",
    "text": "FAILED MODELS → NEW METHOD → STRAIGHT TO FULL SIZE",
-   "from": 19558,
+   "from": 19777,
    "durationInFrames": 156,
    "beats": []
   },
@@ -1749,7 +1754,7 @@
    "type": "2D",
    "visual": "Symptom 3 card.",
    "text": "3 · SENSORS WITH NO BASELINE",
-   "from": 19714,
+   "from": 19933,
    "durationInFrames": 84,
    "beats": []
   },
@@ -1760,7 +1765,7 @@
    "type": "2D",
    "visual": "A live plot beside an empty frame labeled WHAT FAILING LOOKS LIKE.",
    "text": "NEVER SEEN IT FAIL = CAN'T RECOGNIZE FAILING",
-   "from": 19798,
+   "from": 20017,
    "durationInFrames": 142,
    "beats": []
   },
@@ -1771,7 +1776,7 @@
    "type": "2D",
    "visual": "Symptom 4 card.",
    "text": "4 · THE PEOPLE WHO SAID STOP ARE THE ONES WHO LEFT",
-   "from": 19940,
+   "from": 20159,
    "durationInFrames": 108,
    "beats": []
   },
@@ -1782,7 +1787,7 @@
    "type": "2D kinetic",
    "visual": "Three job-title badges appear and slide out, one per word.",
    "text": "THE INSPECTOR · THE ENGINEER · THE LETTER-SIGNERS",
-   "from": 20049,
+   "from": 20268,
    "durationInFrames": 96,
    "beats": []
   },
@@ -1793,7 +1798,7 @@
    "type": "2D",
    "visual": "The four cards stack; one line under them.",
    "text": "UNDERNEATH ALL FOUR",
-   "from": 20145,
+   "from": 20364,
    "durationInFrames": 94,
    "beats": []
   },
@@ -1804,7 +1809,7 @@
    "type": "2D",
    "visual": "DOC quote, large.",
    "text": "\"LET'S DIVE AGAIN AND SEE WHAT HAPPENS\"",
-   "from": 20238,
+   "from": 20457,
    "durationInFrames": 68,
    "beats": []
   },
@@ -1815,7 +1820,7 @@
    "type": "2D kinetic",
    "visual": "The quote is stamped (ink-stamp sound in the pause).",
    "text": "NOT A TEST PLAN",
-   "from": 20307,
+   "from": 20526,
    "durationInFrames": 80,
    "beats": []
   },
@@ -1826,7 +1831,7 @@
    "type": "2D",
    "visual": "A test-plan flow: model → test to failure → limits → then the five empty seats, last.",
    "text": "A TEST PLAN: FIND OUT BEFORE PEOPLE ARE ON BOARD",
-   "from": 20386,
+   "from": 20605,
    "durationInFrames": 87,
    "beats": []
   },
@@ -1837,7 +1842,7 @@
    "type": "End card",
    "visual": "Calm toon sea at dusk, an empty horizon; text fades up and holds.",
    "text": "TITAN · JUNE 18, 2023 · IN MEMORY OF THE FIVE PEOPLE ON BOARD",
-   "from": 20473,
+   "from": 20692,
    "durationInFrames": 180,
    "beats": []
   },
@@ -1848,18 +1853,29 @@
    "type": "2D",
    "visual": "Like-and-subscribe card with the click demo.",
    "text": "LIKE & SUBSCRIBE",
-   "from": 20653,
-   "durationInFrames": 73,
+   "from": 20872,
+   "durationInFrames": 67,
    "beats": []
   },
   {
    "n": 151,
+   "kind": "pause",
+   "chapter": "Thanks for watching",
+   "type": "2D",
+   "visual": "Comment card (separate clip comment.mp3, 6.72 s): a comment box types itself and is posted.",
+   "text": "QUESTION? IDEA FOR THE NEXT VIDEO? DROP ME A COMMENT",
+   "from": 20938,
+   "durationInFrames": 231,
+   "beats": []
+  },
+  {
+   "n": 152,
    "kind": "shot",
    "chapter": "Thanks for watching",
    "type": "End card",
    "visual": "Back to the calm sea; then 20 s of plain end-screen space with the music fading.",
    "text": "THANKS FOR WATCHING",
-   "from": 20726,
+   "from": 21170,
    "durationInFrames": 649,
    "beats": []
   }

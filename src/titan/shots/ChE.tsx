@@ -5,7 +5,8 @@ import { toScreen } from "../../gimli/three/World";
 import { sentenceEndFrame, shotByNumber } from "../data";
 import { camAt, Ocean, Platform, SupportShip } from "../three/scenes";
 import { colors, fonts } from "../theme";
-import { DateType, Inset, PCard, SymptomCard } from "./bits";
+import { CommentCard, DateType, Inset, PCard, SymptomCard } from "./bits";
+import { COMMENT_END_FROM } from "../remind";
 import { FAIL_M, MSG_V, MsgScene, SITE, ST_JOHNS } from "./ChA";
 import { NtsbCover } from "./ChC";
 import { at, beatAt, ramp, shotLen } from "./common";
@@ -948,12 +949,25 @@ const Shot150: React.FC = () => {
   );
 };
 
-/** 151: thanks for watching; then quiet end-screen space while the music fades. */
+/** 151: the comment card, in its own hold after "please like and subscribe" (comment.mp3 is placed by TitanVideo). */
 const Shot151: React.FC = () => {
   const f = useCurrentFrame();
-  const end = shotLen(151);
-  const g = f + shotByNumber(151).from - shotByNumber(149).from;
-  const thanks = at(151, "S198");
+  const d = shotLen(151);
+  return (
+    <Navy>
+      <AbsoluteFill style={{ opacity: interpolate(f, [0, 6, d - 10, d], [0, 1, 1, 0], C) }}>
+        <CommentCard g={f - (COMMENT_END_FROM - shotByNumber(151).from)} />
+      </AbsoluteFill>
+    </Navy>
+  );
+};
+
+/** 152: thanks for watching; then quiet end-screen space while the music fades. */
+const Shot152: React.FC = () => {
+  const f = useCurrentFrame();
+  const end = shotLen(152);
+  const g = f + shotByNumber(152).from - shotByNumber(149).from;
+  const thanks = at(152, "S198");
   const out = ramp(f, thanks + 80, thanks + 120);
   return (
     <AbsoluteFill style={{ opacity: interpolate(f, [0, 12, end - 70, end - 10], [0, 1, 1, 0], C) }}>
@@ -1021,4 +1035,5 @@ export const CHE: Record<number, React.FC> = {
   149: Shot149,
   150: Shot150,
   151: Shot151,
+  152: Shot152,
 };
