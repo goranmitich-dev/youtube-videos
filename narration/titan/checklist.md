@@ -51,7 +51,7 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 - [x] Description (chapters named for viewers, no "Hook"/"End"; sources, photo credits, music credit), titles, tags
 - [ ] Shorts cut (vertical), audio from the full video; **Shorts approved** (unless the owner said to skip review)
 - [ ] Upload file rendered **after** the last approved change to `src/<video>` (compare with `git log -1`); one version per video (playbook rule 15)
-- [x] Release files on the desktop (full video and description 2026-12-23; Shorts not made yet): full MP4 (after `finish-audio.sh`), `description.txt` (title, description, tags), vertical Shorts (playbook §11). **No uploads: the owner releases by hand; YouTube gets the full video only, Shorts go to other platforms**
+- [x] Release files on the desktop (full video and description 2026-12-23; five Shorts 2026-12-23): full MP4 (after `finish-audio.sh`), `description.txt` (title, description, tags), vertical Shorts (playbook §11). **No uploads: the owner releases by hand; YouTube gets the full video only, Shorts go to other platforms**
 - [ ] Owner told the files are ready; once they've uploaded, record the YouTube ID in `CHANNEL-LOG.md`
 
 ## 9. Wrap-up (§15)

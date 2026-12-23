@@ -6,3 +6,8 @@ started,machine,host,cores,step,concurrency,seconds,units,unit,rate,status,comma
 2026-12-23 01:05,desktop,Mitich_Home,20,cta-mid,12,17.2,515,frames,29.9 fps,ok,"npx remotion render Titan out/titan-cta-mid.mp4 --frames=8831-9345 --gl=angle --log=error --concurrency=12"
 2026-12-23 01:05,desktop,Mitich_Home,20,cta-end,12,21.1,551,frames,26.2 fps,ok,"npx remotion render Titan out/titan-cta-end.mp4 --frames=20750-21300 --gl=angle --log=error --concurrency=12"
 2026-12-23 01:14,desktop,Mitich_Home,20,full-render,12,438.8,21819,frames,49.7 fps,ok,"npx remotion render Titan out/titan-full.mp4 --gl=angle --log=error --concurrency=12"
+2026-12-23 01:37,desktop,Mitich_Home,20,short-render,12,28.3,,,,ok,"npx remotion render TitanShortPressureVertical out/titan-shorts/raw-Pressure.mp4 --gl=angle --log=error --concurrency=12"
+2026-12-23 01:37,desktop,Mitich_Home,20,short-render,12,21.6,,,,ok,"npx remotion render TitanShortCarbonVertical out/titan-shorts/raw-Carbon.mp4 --gl=angle --log=error --concurrency=12"
+2026-12-23 01:38,desktop,Mitich_Home,20,short-render,12,31.4,,,,ok,"npx remotion render TitanShortUntestedVertical out/titan-shorts/raw-Untested.mp4 --gl=angle --log=error --concurrency=12"
+2026-12-23 01:38,desktop,Mitich_Home,20,short-render,12,31.9,,,,ok,"npx remotion render TitanShortRenamedVertical out/titan-shorts/raw-Renamed.mp4 --gl=angle --log=error --concurrency=12"
+2026-12-23 01:39,desktop,Mitich_Home,20,short-render,12,33.2,,,,ok,"npx remotion render TitanShortGraphVertical out/titan-shorts/raw-Graph.mp4 --gl=angle --log=error --concurrency=12"
