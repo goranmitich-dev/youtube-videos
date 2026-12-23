@@ -451,13 +451,13 @@ export const Meters: React.FC<{ x: number; y: number; frame: number; dead?: numb
 // =====================================================================
 
 /** A job-title ID badge: no face, no name. */
-export const Badge: React.FC<{ x: number; y: number; title: string; p?: number; rot?: number; s?: number; dim?: number }> = ({ x, y, title, p = 1, rot = -3, s = 1, dim = 0 }) => (
+export const Badge: React.FC<{ x: number; y: number; title: string; p?: number; rot?: number; s?: number; dim?: number; org?: string }> = ({ x, y, title, p = 1, rot = -3, s = 1, dim = 0, org = "OCEANGATE · STAFF" }) => (
   <div style={{ position: "absolute", left: x, top: y, width: 560, translate: "-50% -50%", rotate: `${rot}deg`, scale: String(s * (0.94 + 0.06 * p)), opacity: p, filter: dim ? `grayscale(${dim}) brightness(${1 - 0.35 * dim})` : undefined }}>
     <div style={{ width: 90, height: 26, margin: "0 auto -6px", background: "#3a4050", borderRadius: 8, border: `3px solid ${OUT}` }} />
     <div style={{ background: colors.parchment, border: "2px solid #b8ab84", boxShadow: "12px 14px 0 rgba(0,0,0,0.45)", padding: "26px 30px 28px", display: "flex", gap: 26, alignItems: "center", color: colors.ink }}>
       <div style={{ width: 132, height: 160, flexShrink: 0, border: "3px solid #5a4a30", background: "repeating-linear-gradient(45deg, rgba(90,74,48,0.28) 0 6px, transparent 6px 14px)" }} />
       <div>
-        <div style={{ ...mono, fontSize: 20, letterSpacing: 4, color: "#5a4a30" }}>OCEANGATE · STAFF</div>
+        <div style={{ ...mono, fontSize: 20, letterSpacing: 4, color: "#5a4a30" }}>{org}</div>
         <div style={{ ...serif, fontSize: 42, lineHeight: 1.05, marginTop: 10, whiteSpace: "pre-line" }}>{title}</div>
         <div style={{ height: 12, width: 210, background: "rgba(26,26,26,0.25)", marginTop: 18 }} />
       </div>

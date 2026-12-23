@@ -31,20 +31,20 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 - [ ] In a cloud session: committed and pushed, `build-plan.md` written, owner asked to start a desktop session for the build (unless the desktop is off) (§10a)
 
 ## 5. Build (§7, §13)
-- [ ] Scaffold `src/<video>/` from the newest video (see `ASSETS.md`); register in `src/Root.tsx`
-- [ ] Each chapter: batch stills (`stills.mjs`) → fixes → render → flicker check → send → commit and push
-- [ ] Objects inside cutaways stay inside their walls; no shared planes in 3D
-- [ ] **Chapters approved** (or standing approval recorded)
+- [x] Scaffold `src/<video>/` from the newest video (see `ASSETS.md`); register in `src/Root.tsx`
+- [x] Each chapter: batch stills (`stills.mjs`) → fixes → render → flicker check → send → commit and push
+- [x] Objects inside cutaways stay inside their walls; no shared planes in 3D
+- [x] **Chapters approved** (standing: owner said no per-chapter reviews, 2026-12-23)
 
 ## 6. Sound (§8)
-- [ ] SFX proposal (reuse first, `ASSETS.md`); no `stamp.mp3`; stamps in narration pauses
+- [x] SFX proposal (reuse first, `ASSETS.md`); no `stamp.mp3`; stamps in narration pauses
 - [ ] **SFX approved** before spending credits
-- [ ] Music leveled; voiceover leveled
+- [x] Music leveled; voiceover leveled
 
 ## 7. Full render and QA (§10)
-- [ ] Full render (one job at a time), run through `scripts/timed.mjs`; fixes re-render only the changed frames or the audio
-- [ ] flicker-check (hits only on cuts/beats), zfight-check, 4 s sweep sheets, photos and title cards spot-checked
-- [ ] Loudness steps ≤ 1.5 dB at chapter changes; `finish-audio.sh` → about -14 LUFS, peak ≤ -1 dBFS
+- [x] Full render (one job at a time), run through `scripts/timed.mjs`; fixes re-render only the changed frames or the audio
+- [x] flicker-check (hits only on cuts/beats), zfight-check, 4 s sweep sheets, photos and title cards spot-checked
+- [x] Loudness steps ≤ 1.5 dB at chapter changes; `finish-audio.sh` → about -14 LUFS, peak ≤ -1 dBFS
 - [ ] **Full video approved**
 
 ## 8. Publish (§11)

@@ -191,7 +191,7 @@ const Shot58: React.FC = () => {
   return (
     <FadeIn n={8}>
       <Studio camera={cam}>
-        <Hull ringOff={1.3 * (1 - ramp(f, 8, 40))} domeOff={f < 36 ? undefined : 1.4 * (1 - ramp(f, 40, 74))} />
+        <Hull ringOff={1.3 * (1 - ramp(f, 8, 40))} domeOff={6 * (1 - ramp(f, 30, 74))} />
       </Studio>
       <Cap a={at(58, "S75:first")} text="THE FIRST AND ONLY ONE" sub={f > at(58, "S75:carried") ? "THE HULL THAT CARRIED PEOPLE" : undefined} size={48} />
     </FadeIn>
@@ -247,7 +247,7 @@ const Test: React.FC<{ stage: 0 | 1 }> = ({ stage }) => {
           </g>
         ) : null}
       </Svg>
-      {stage === 0 ? <TagAt a={4} x={840} y={40} text="2021 · PRESSURE-TESTED ONCE · TO 4,200 m" size={38} out={b - 4} /> : null}
+      {stage === 0 ? <TagAt a={4} x={840} y={40} text="2021 · PRESSURE-TESTED ONCE · TO 4,200 m" size={32} out={b - 4} /> : null}
       {stage === 0 ? <TagAt a={b + 2} x={840} y={40} text="ABOUT 10% DEEPER THAN THE WRECK" size={38} /> : null}
       {stage === 1 ? <TagAt a={2} x={840} y={40} text="WHERE WOULD IT FAIL? NEVER TESTED" size={38} red /> : null}
     </Navy>
@@ -380,7 +380,7 @@ const Shot65: React.FC = () => {
   return (
     <Navy>
       <Svg>
-        <SubSil x={360} y={500} s={1.6} p={ramp(f, a - 4, a + 6)} />
+        <SubSil x={360} y={500} s={1.6} p={ramp(f, at(65, "S84") - 2, at(65, "S84") + 8)} />
         <text x={600} y={530} textAnchor="middle" fontFamily="IBM Plex Mono" fontWeight={600} fontSize={110} fill={INK} opacity={ramp(f, b - 4, b + 4)}>
           +
         </text>
