@@ -13,7 +13,7 @@
 - Lawsuits are left out.
 - A memorial line at the end with the number of people, no names unless the owner decides otherwise.
 
-**Sources:** the NTSB's final report MIR-25-36 (October 2025), read in full. The Coast Guard board's report (August 2025) only where the NTSB cites it, and one press-release line marked for the owner's check. Details in `research.md`.
+**Sources:** the NTSB's final report MIR-25-36 (October 2025), read in full. The Coast Guard board's report (August 2025) only where the NTSB cites it. Details in `research.md`.
 
 Section timings are approximate. Text in *[brackets]* is a note, not narration.
 
@@ -197,9 +197,7 @@ And it found two of the glue joints between layers had come apart. One showed ru
 
 The NTSB's finding: the probable cause was OceanGate's inadequate engineering process, which never established how strong the hull really was or how long it would last. The damaged layers buckled.
 
-The Coast Guard's investigation board, two months earlier, used one word: preventable.
-
-*[Fact check: §1.4.2, §2.2, §3.2. "Preventable": Coast Guard press release, August 5, 2025, via NBC News. OWNER CHECK: confirm the wording in the release or cut this line.]*
+*[Fact check: §1.4.2, §2.2, §3.2. The Coast Guard chair's "preventable" line was cut: the wording couldn't be confirmed at the source.]*
 
 ## 14. The experimental syndrome (10:30 – 11:14)
 
@@ -243,4 +241,3 @@ All about labels, paperwork or manufacturing. None about the people.
 - Numbers spoken as words in the voiceover file: "ten forty-seven", "twenty twenty-three", "forty-two hundred", "twenty-nine hundred".
 - The narration says "microphones" for the acoustic sensors, for clarity; on screen they're labeled "acoustic sensors".
 - "Safety factor about one point one" is our arithmetic, test depth divided by wreck depth. On screen: "tested to 4,200 m / needed 3,840 m", not a rating.
-- Line to cut if the owner prefers: the "preventable" line in chapter 13.

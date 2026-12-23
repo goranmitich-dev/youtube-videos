@@ -1,4 +1,3 @@
-
 June eighteenth, 2023. The North Atlantic, about four hundred miles off Newfoundland. A small submersible called Titan is diving to the wreck of the Titanic, with five people on board.
 
 At 10:47 in the morning, it sends a routine text to the ship above: dropping two weights.
@@ -127,8 +126,6 @@ And it found two of the glue joints between layers had come apart. One showed ru
 
 The NTSB's finding: the probable cause was OceanGate's inadequate engineering process, which never established how strong the hull really was or how long it would last. The damaged layers buckled.
 
-The Coast Guard's investigation board, two months earlier, used one word: preventable.
-
 So here's the diagnosis. I call it the experimental syndrome. Four symptoms.
 
 One. You rename the risk instead of reducing it. "Experimental." "Mission specialist." The water doesn't read labels.
@@ -146,4 +143,3 @@ That's not a test plan. A test plan is how you find out before people are on boa
 Titan. June eighteenth, 2023. Five people on board. None came home.
 
 If this was useful, please like and subscribe. Thanks for watching.
-

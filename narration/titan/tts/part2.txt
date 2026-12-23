@@ -1,0 +1,33 @@
+Now the paperwork.
+
+In the United States, a submersible that carries even one passenger for hire is a small passenger vessel. That means Coast Guard inspection and rules.
+
+Titan wasn't registered in any state. It wasn't documented by the Coast Guard, and it wasn't inspected by any country. On the website, it became an "experimental submersible." There is no such category. Neither the Coast Guard nor any classification society has an "experimental" stamp for vessels that carry passengers.
+
+And the paying guests weren't called passengers. They were "mission specialists." They helped with tasks like cleaning the sub and charging batteries.
+
+Years earlier, one of the company's own technicians had told the CEO: "you can't just change the title of a person when you're receiving compensation." The NTSB was less polite. It noted, quote, "OceanGate's intent to avoid safety oversight by assigning tasks to those paying to ride."
+
+To be fair, the rule book helped. The Coast Guard's guidance for passenger submersibles is from nineteen ninety-three. Congress changed the law that same year, and the guidance was never updated.
+
+OceanGate did have a safety system. It was real-time monitoring: eight microphones listening for cracking inside the hull, and sixteen strain gauges measuring how much it squeezed.
+
+A few cracking sounds in a dive meant a yellow warning. More meant red: abort.
+
+But the counter reset to zero every dive. And sounds at the surface weren't counted at all. In twenty twenty-two, three of the eight microphones recorded nothing on any dive.
+
+The strain gauges had a subtler problem. The company plotted strain against time. The standard way is to plot it against depth, because depth is what's doing the squeezing. Plotted against time, two dives are hard to compare. Plotted against depth, a change jumps out.
+
+Meanwhile, the operation itself was rough. In twenty twenty-one, to save time, the front dome was held on with four of its eighteen bolts. The launch platform hit the deck, the bolts sheared, and the dome slid down the ramp with people inside. Nobody was hurt. After that, they used all eighteen.
+
+Titan made it to the Titanic thirteen times in twenty twenty-one and twenty twenty-two.
+
+On July fifteenth, twenty twenty-two, on dive eighty, it was coming back up from the wreck when the people inside, and a crew in a small boat on the surface, heard a loud bang.
+
+Staff and guests were told the hull had shifted in its cradle. The CEO looked at the data and told the director of engineering, quote, "Let's dive again and see what happens."
+
+Titan dove three more times that summer. Nothing alarmed.
+
+But years later, the investigators took the same strain data and plotted it against depth. The dives before eighty traced a straight line. The dives after it bent near the surface, right at the start.
+
+That's the signature of layers starting to come apart inside the hull. It was in the files the whole time. It was just on the wrong graph.

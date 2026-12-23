@@ -1,0 +1,61 @@
+June eighteenth, twenty twenty-three. The North Atlantic, about four hundred miles off Newfoundland. A small submersible called Titan is diving to the wreck of the Titanic, with five people on board.
+
+At ten forty-seven in the morning, it sends a routine text to the ship above: dropping two weights.
+
+The ship answers. Titan never does.
+
+Four days later, the search found the pieces on the sea floor. The hull had failed, about eleven thousand feet down.
+
+Here's the part that makes this a post-mortem and not a mystery. Almost every warning in this story was written down. In reports, in letters, in data files. Years before that dive.
+
+I'm an engineer, and to me this is a project post-mortem. So let's do one.
+
+Start with the physics. The Titanic lies about twelve and a half thousand feet down. Nearly two and a half miles.
+
+At that depth, the water presses on everything with about fifty-five hundred pounds per square inch. That's almost three tons on every square inch. Your thumbnail would be holding up a pickup truck.
+
+So a deep submersible is really one thing: a pressure vessel. A shell that keeps the people inside at normal air pressure while the ocean tries to crush it.
+
+The usual answer is a sphere of titanium or steel. A sphere spreads the load evenly, and metal gives you warning before it fails. It bends first.
+
+At the time, nine other crewed submersibles in the world could dive that deep. Every one was built to a classification society's rules or a military standard.
+
+And none of them carried paying passengers.
+
+OceanGate wanted something different. A sub for five people, light enough to launch from almost any ship, cheap enough to run as a business.
+
+So the company's CEO chose carbon fiber. According to a former director, he believed it was better in compression than in tension.
+
+Here's the engineering problem. Carbon fiber is famous for tension. Pull on it, and it's incredibly strong. That's why it's in race cars and fishing rods. Squeeze a thick carbon fiber tube from the outside, though, and the danger is that its layers separate and buckle.
+
+The design was a carbon fiber cylinder, five inches thick, with a titanium ring glued onto each end. Each ring carried a titanium dome, held on with eighteen bolts. The front dome had a window.
+
+The window's manufacturer certified it to one thousand meters. The Titanic is at nearly four thousand.
+
+The design goal was ambitious: six thousand meters, a safety factor of two and a quarter, and ten thousand dives.
+
+Hold on to that safety factor. We'll come back to it.
+
+The warnings start early. In twenty sixteen, a one-third scale model of the hull imploded in a pressure test at about forty-two hundred meters. The CEO said it had a delamination: a separation between the layers.
+
+Then, in January twenty eighteen, the company's director of marine operations inspected the first full-size hull. His written report described "very visible signs of delamination and porosity." Four days after a recorded meeting with the CEO, he was fired. He later told a federal investigator the cut-off ends of the cylinder looked "like Swiss cheese."
+
+A month after that, dozens of people from the submersible industry signed a letter, expressing "unanimous concern." It warned that OceanGate's "experimental" approach could lead to outcomes "from minor to catastrophic." Classing the sub, meaning having it checked against a rule book, was, according to one signer, "too expensive" and "not doable."
+
+The first hull went diving anyway. Forty-nine dives. In twenty nineteen, people on board started hearing cracking sounds. Then someone found a hairline crack.
+
+The director of engineering said the hull was done. He would not sign off on that year's Titanic trip. He was let go shortly after.
+
+The trip was canceled, and the first hull was scrapped. That part of the system worked. Once.
+
+In twenty twenty, OceanGate tried again, with a new kind of carbon fiber that came with the resin already in it.
+
+They built two scale models to test it. The first wrinkled and imploded at twenty-eight hundred meters. The second was about to fail at twenty-five hundred, so they stopped the test.
+
+Both were well short of the Titanic. So the company picked a new way of building the cylinder, to stop the wrinkles. Five layers, each one cured separately, then glued to the next.
+
+And here's the key fact of this whole story. That method was never tried on a scale model. The first and only hull ever built that way was the one that carried people to the Titanic.
+
+It was pressure-tested once, in twenty twenty-one, to forty-two hundred meters. That's about ten percent deeper than the wreck. Nobody ever pushed it to find out where it would actually fail. And nobody worked out how many dives it could take.
+
+Remember that design goal? A safety factor of two and a quarter. What they had demonstrated was about one point one.

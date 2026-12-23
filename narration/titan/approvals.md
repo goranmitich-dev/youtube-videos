@@ -1,6 +1,9 @@
 # Owner approvals (Titan submersible)
 
 - Topic chosen 2026-12-23: "Titan Submersible...proceed as quickly as possible...with checks from me ready asap".
+- Script approved 2026-12-23: "Approved , move forward as autonomously as possible". The Coast Guard chair's "preventable" line was cut before recording, because its wording wasn't confirmed at the source.
+- Standing instruction 2026-12-23 (same message): work as autonomously as possible. Read as: voiceover and storyboard go ahead without separate approvals (the owner can still send notes on either); all chapters are built and self-checked without review rounds; the next owner decision is the full render. Spending stays inside the caps below; any new sound effect is still proposed with its cost first; nothing is uploaded.
+- Voiceover recorded 2026-12-23 (5,678 credits). Storyboard generated 2026-12-23: 151 shots + 30 beats, 11:52.5.
 
 ## Caps
 - **Voiceover:** cap 12,000 credits (≈ $2.40). Estimate for this draft: about 11,100 characters → about 5,600 credits (≈ $1.12), plus about 50 for the reminder clip.
@@ -22,3 +25,4 @@
 ## Spend log
 | Date | Item | Credits | ≈ $ |
 |---|---|---|---|
+| 2026-12-23 | Voiceover: part1–part4 and the reminder clip (eleven_v4, one take each) | 5,678 | 1.14 |

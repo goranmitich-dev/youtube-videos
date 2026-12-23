@@ -1,0 +1,1867 @@
+{
+ "fps": 30,
+ "durationInFrames": 21375,
+ "pauses": [
+  {
+   "voiceoverAt": 44.928,
+   "seconds": 2,
+   "videoFrame": 1348
+  },
+  {
+   "voiceoverAt": 294.446,
+   "seconds": 5.9,
+   "videoFrame": 8893
+  },
+  {
+   "voiceoverAt": 578.225,
+   "seconds": 2,
+   "videoFrame": 17584
+  },
+  {
+   "voiceoverAt": 681.84,
+   "seconds": 21,
+   "videoFrame": 20752
+  }
+ ],
+ "shots": [
+  {
+   "n": 1,
+   "kind": "shot",
+   "chapter": "A routine message, then silence",
+   "type": "3D",
+   "visual": "Calm gray-blue toon North Atlantic at morning, empty horizon. Date tag types on.",
+   "text": "JUNE 18, 2023",
+   "from": 0,
+   "durationInFrames": 181,
+   "beats": [
+    {
+     "at": 50,
+     "visual": "Same shot: a small inset map slides in (Newfoundland, a dashed line southeast to an X in open ocean).",
+     "text": "NORTH ATLANTIC · ~400 MILES OFF NEWFOUNDLAND"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "kind": "shot",
+   "chapter": "A routine message, then silence",
+   "type": "3D",
+   "visual": "SUB3D just under the surface, sunbeams above, starting down; small in frame. Data box.",
+   "text": "SUBMERSIBLE TITAN · 5 ON BOARD",
+   "from": 181,
+   "durationInFrames": 180,
+   "beats": []
+  },
+  {
+   "n": 3,
+   "kind": "shot",
+   "chapter": "A routine message, then silence",
+   "type": "2D",
+   "visual": "DEPTH column: the capsule icon descending; a text-message bubble rises along a dotted line to a ship icon at the surface.",
+   "text": "10:47 a.m. · \"DROPPING TWO WEIGHTS\"",
+   "from": 361,
+   "durationInFrames": 221,
+   "beats": [
+    {
+     "at": 176,
+     "visual": "A reply bubble goes down the dotted line from the ship.",
+     "text": "10:48 · SHIP: RECEIVED"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "shot",
+   "chapter": "A routine message, then silence",
+   "type": "2D",
+   "visual": "The dotted line stays empty; a blinking cursor in an empty reply bubble. The capsule icon fades to an outline. No impact, no sound effect.",
+   "text": "NO REPLY",
+   "from": 582,
+   "durationInFrames": 93,
+   "beats": []
+  },
+  {
+   "n": 5,
+   "kind": "shot",
+   "chapter": "A routine message, then silence",
+   "type": "2D",
+   "visual": "Calendar strip June 18 → June 22; map X marks the sea floor near the Titanic silhouette (map dot only, no debris).",
+   "text": "4 DAYS LATER · FOUND ON THE SEA FLOOR",
+   "from": 675,
+   "durationInFrames": 64,
+   "beats": []
+  },
+  {
+   "n": 6,
+   "kind": "shot",
+   "chapter": "A routine message, then silence",
+   "type": "2D",
+   "visual": "DEPTH column with one marker line.",
+   "text": "THE HULL FAILED · ~11,000 FT DOWN",
+   "from": 739,
+   "durationInFrames": 118,
+   "beats": []
+  },
+  {
+   "n": 7,
+   "kind": "shot",
+   "chapter": "A routine message, then silence",
+   "type": "2D kinetic",
+   "visual": "Two cards side by side: MYSTERY (crossed out) and POST-MORTEM (checked).",
+   "text": "NOT A MYSTERY",
+   "from": 856,
+   "durationInFrames": 106,
+   "beats": []
+  },
+  {
+   "n": 8,
+   "kind": "shot",
+   "chapter": "A routine message, then silence",
+   "type": "2D",
+   "visual": "A stack of paper documents slides in, each with a date tab.",
+   "text": "ALMOST EVERY WARNING WAS WRITTEN DOWN",
+   "from": 963,
+   "durationInFrames": 246,
+   "beats": [
+    {
+     "at": 96,
+     "visual": "Three documents fan out on the words: a report, a letter, a data plot.",
+     "text": "REPORTS · LETTERS · DATA FILES"
+    },
+    {
+     "at": 187,
+     "visual": "The date tabs line up on a timeline ahead of 2023: 2016, 2018, 2019, 2020, 2022.",
+     "text": "YEARS BEFORE THAT DIVE"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "kind": "shot",
+   "chapter": "A routine message, then silence",
+   "type": "2D",
+   "visual": "FORM with blank fields; a pen writes PROJECT: TITAN.",
+   "text": "PROJECT POST-MORTEM",
+   "from": 1209,
+   "durationInFrames": 139,
+   "beats": []
+  },
+  {
+   "n": 10,
+   "kind": "pause",
+   "chapter": "A routine message, then silence",
+   "type": "Title card",
+   "visual": "Parchment title card.",
+   "text": "THE TITAN SUBMERSIBLE: EVERY WARNING WAS IN WRITING",
+   "from": 1348,
+   "durationInFrames": 71,
+   "beats": []
+  },
+  {
+   "n": 11,
+   "kind": "shot",
+   "chapter": "Two and a half miles of water",
+   "type": "2D",
+   "visual": "DEPTH column, full height, headed THE PHYSICS: surface, then a long drop to the Titanic silhouette on the sea floor; the scale ticks down.",
+   "text": "TITANIC · ~12,500 FT (3,840 m)",
+   "from": 1419,
+   "durationInFrames": 206,
+   "beats": [
+    {
+     "at": 142,
+     "visual": "A to-scale stack of skyscraper silhouettes beside the column to show the distance.",
+     "text": "NEARLY 2½ MILES"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "kind": "shot",
+   "chapter": "Two and a half miles of water",
+   "type": "2D",
+   "visual": "Arrows press in from all sides on a small square; a gauge needle climbs.",
+   "text": "≈ 5,500 PSI",
+   "from": 1625,
+   "durationInFrames": 172,
+   "beats": []
+  },
+  {
+   "n": 13,
+   "kind": "shot",
+   "chapter": "Two and a half miles of water",
+   "type": "2D",
+   "visual": "The square becomes one square inch with a weight on it.",
+   "text": "ALMOST 3 TONS ON EVERY SQUARE INCH",
+   "from": 1796,
+   "durationInFrames": 91,
+   "beats": []
+  },
+  {
+   "n": 14,
+   "kind": "shot",
+   "chapter": "Two and a half miles of water",
+   "type": "2D",
+   "visual": "A thumbnail outline with a pickup-truck silhouette balanced on it.",
+   "text": "ONE THUMBNAIL = ONE PICKUP TRUCK",
+   "from": 1887,
+   "durationInFrames": 89,
+   "beats": []
+  },
+  {
+   "n": 15,
+   "kind": "shot",
+   "chapter": "Two and a half miles of water",
+   "type": "3D",
+   "visual": "HULL3D alone, turning slowly on navy; label.",
+   "text": "A DEEP SUBMERSIBLE = A PRESSURE VESSEL",
+   "from": 1976,
+   "durationInFrames": 117,
+   "beats": []
+  },
+  {
+   "n": 16,
+   "kind": "shot",
+   "chapter": "Two and a half miles of water",
+   "type": "2D",
+   "visual": "Cross-section of a shell: 1 atmosphere inside (five empty seats), arrows of ocean pressure outside.",
+   "text": "NORMAL AIR INSIDE · THE OCEAN OUTSIDE",
+   "from": 2092,
+   "durationInFrames": 157,
+   "beats": []
+  },
+  {
+   "n": 17,
+   "kind": "shot",
+   "chapter": "Two and a half miles of water",
+   "type": "3D",
+   "visual": "A plain metal sphere with a small window, turning; material tags.",
+   "text": "THE USUAL ANSWER: A SPHERE · TITANIUM OR STEEL",
+   "from": 2249,
+   "durationInFrames": 104,
+   "beats": []
+  },
+  {
+   "n": 18,
+   "kind": "shot",
+   "chapter": "Two and a half miles of water",
+   "type": "3D",
+   "visual": "Pressure arrows land evenly all around the sphere.",
+   "text": "A SPHERE SPREADS THE LOAD",
+   "from": 2353,
+   "durationInFrames": 179,
+   "beats": [
+    {
+     "at": 133,
+     "visual": "Stress–strain sketch for metal: the line bends over long before it breaks; the bend is circled.",
+     "text": "METAL BENDS FIRST: A WARNING"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "kind": "shot",
+   "chapter": "Two and a half miles of water",
+   "type": "2D",
+   "visual": "A row of nine generic deep-sub silhouettes (spheres in frames), each with a depth tag ≥ 4,000 m.",
+   "text": "9 OTHER CREWED SUBS COULD DIVE THAT DEEP",
+   "from": 2532,
+   "durationInFrames": 135,
+   "beats": []
+  },
+  {
+   "n": 20,
+   "kind": "shot",
+   "chapter": "Two and a half miles of water",
+   "type": "2D kinetic",
+   "visual": "Each of the nine gets a stamp: CLASSED or MILITARY STANDARD.",
+   "text": "ALL BUILT TO A RULE BOOK",
+   "from": 2667,
+   "durationInFrames": 141,
+   "beats": []
+  },
+  {
+   "n": 21,
+   "kind": "shot",
+   "chapter": "Two and a half miles of water",
+   "type": "2D",
+   "visual": "Passenger-seat icon under each of the nine: all zero.",
+   "text": "PAYING PASSENGERS: NONE",
+   "from": 2808,
+   "durationInFrames": 83,
+   "beats": []
+  },
+  {
+   "n": 22,
+   "kind": "shot",
+   "chapter": "Why carbon fiber?",
+   "type": "2D",
+   "visual": "Company card: OCEANGATE (plain type, no logo), Everett, Washington.",
+   "text": "OCEANGATE WANTED SOMETHING DIFFERENT",
+   "from": 2890,
+   "durationInFrames": 246,
+   "beats": [
+    {
+     "at": 60,
+     "visual": "Requirement list ticks in: 5 seats; light enough for almost any ship; cheap enough to run as a business.",
+     "text": "5 PEOPLE · LIGHT · AFFORDABLE"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "kind": "shot",
+   "chapter": "Why carbon fiber?",
+   "type": "3D",
+   "visual": "A dark carbon fiber tube turns on a turntable; label.",
+   "text": "THE CHOICE: CARBON FIBER",
+   "from": 3136,
+   "durationInFrames": 89,
+   "beats": []
+  },
+  {
+   "n": 24,
+   "kind": "shot",
+   "chapter": "Why carbon fiber?",
+   "type": "2D",
+   "visual": "DOC quote card with source line.",
+   "text": "\"BETTER IN COMPRESSION THAN TENSION\" · the CEO's view, per a former director (NTSB)",
+   "from": 3226,
+   "durationInFrames": 144,
+   "beats": []
+  },
+  {
+   "n": 25,
+   "kind": "shot",
+   "chapter": "Why carbon fiber?",
+   "type": "2D",
+   "visual": "Headed THE ENGINEERING PROBLEM: a bundle of fibers pulled at both ends; a strength bar fills.",
+   "text": "CARBON FIBER: FAMOUS IN TENSION",
+   "from": 3370,
+   "durationInFrames": 197,
+   "beats": [
+    {
+     "at": 128,
+     "visual": "The pull arrows grow; the fibers hold.",
+     "text": "PULL: VERY STRONG"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "kind": "shot",
+   "chapter": "Why carbon fiber?",
+   "type": "2D",
+   "visual": "Race-car and fishing-rod outlines.",
+   "text": "RACE CARS · FISHING RODS",
+   "from": 3567,
+   "durationInFrames": 78,
+   "beats": []
+  },
+  {
+   "n": 27,
+   "kind": "shot",
+   "chapter": "Why carbon fiber?",
+   "type": "2D",
+   "visual": "WALL: a thick layered tube wall squeezed from outside; a thin gold line opens between two layers and the inner layer bows inward (diagram only).",
+   "text": "SQUEEZE: LAYERS CAN SEPARATE AND BUCKLE",
+   "from": 3645,
+   "durationInFrames": 192,
+   "beats": []
+  },
+  {
+   "n": 28,
+   "kind": "shot",
+   "chapter": "Why carbon fiber?",
+   "type": "3D",
+   "visual": "HULL3D exploded view: the cylinder, then a titanium ring slides onto each end; a glue line glows at each joint.",
+   "text": "CARBON FIBER CYLINDER · 5 IN THICK · TITANIUM RINGS GLUED ON",
+   "from": 3837,
+   "durationInFrames": 189,
+   "beats": []
+  },
+  {
+   "n": 29,
+   "kind": "shot",
+   "chapter": "Why carbon fiber?",
+   "type": "3D",
+   "visual": "A titanium dome closes on each ring; 18 bolts tick around the front one.",
+   "text": "TITANIUM DOMES · 18 BOLTS",
+   "from": 4026,
+   "durationInFrames": 182,
+   "beats": [
+    {
+     "at": 128,
+     "visual": "The camera comes around to the front dome and its round window (dark glass, nothing visible inside).",
+     "text": "ONE WINDOW"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "kind": "shot",
+   "chapter": "Why carbon fiber?",
+   "type": "2D",
+   "visual": "DEPTH column: a marker at 1,000 m with a certificate icon.",
+   "text": "WINDOW CERTIFIED TO 1,000 m",
+   "from": 4208,
+   "durationInFrames": 107,
+   "beats": []
+  },
+  {
+   "n": 31,
+   "kind": "shot",
+   "chapter": "Why carbon fiber?",
+   "type": "2D",
+   "visual": "The column scrolls down to the Titanic at 3,840 m; the gap is bracketed.",
+   "text": "TITANIC: NEARLY 4,000 m",
+   "from": 4315,
+   "durationInFrames": 76,
+   "beats": []
+  },
+  {
+   "n": 32,
+   "kind": "shot",
+   "chapter": "Why carbon fiber?",
+   "type": "2D",
+   "visual": "Design-goal card, three lines ticking in.",
+   "text": "GOAL: 6,000 m · SAFETY FACTOR 2.25 · 10,000 DIVES",
+   "from": 4391,
+   "durationInFrames": 208,
+   "beats": []
+  },
+  {
+   "n": 33,
+   "kind": "shot",
+   "chapter": "Why carbon fiber?",
+   "type": "2D kinetic",
+   "visual": "The SAFETY FACTOR 2.25 line is circled and pinned to the corner of the frame.",
+   "text": "SAFETY FACTOR 2.25",
+   "from": 4599,
+   "durationInFrames": 91,
+   "beats": []
+  },
+  {
+   "n": 34,
+   "kind": "shot",
+   "chapter": "The first hull, and the first warnings",
+   "type": "2D",
+   "visual": "Headed THE WARNINGS START EARLY. A small model hull in a pressure-test chamber outline; a depth gauge climbs and stops; the model's outline turns red (no burst animation).",
+   "text": "2016 · ⅓-SCALE MODEL FAILS AT ~4,200 m",
+   "from": 4690,
+   "durationInFrames": 273,
+   "beats": []
+  },
+  {
+   "n": 35,
+   "kind": "shot",
+   "chapter": "The first hull, and the first warnings",
+   "type": "2D",
+   "visual": "WALL close-up: a gap between two layers, labeled.",
+   "text": "DELAMINATION = LAYERS SEPARATING",
+   "from": 4963,
+   "durationInFrames": 143,
+   "beats": []
+  },
+  {
+   "n": 36,
+   "kind": "shot",
+   "chapter": "The first hull, and the first warnings",
+   "type": "2D",
+   "visual": "Job-title badge (no face): DIRECTOR OF MARINE OPERATIONS; behind it the first full-size cylinder outline.",
+   "text": "JANUARY 2018 · INSPECTION OF HULL No. 1",
+   "from": 5106,
+   "durationInFrames": 207,
+   "beats": []
+  },
+  {
+   "n": 37,
+   "kind": "shot",
+   "chapter": "The first hull, and the first warnings",
+   "type": "2D",
+   "visual": "DOC: quality-control inspection report, quote highlighted.",
+   "text": "\"VERY VISIBLE SIGNS OF DELAMINATION AND POROSITY\"",
+   "from": 5313,
+   "durationInFrames": 156,
+   "beats": []
+  },
+  {
+   "n": 38,
+   "kind": "shot",
+   "chapter": "The first hull, and the first warnings",
+   "type": "2D",
+   "visual": "Calendar: January 19 (meeting) to January 23; the badge card slides out of frame.",
+   "text": "4 DAYS LATER: FIRED",
+   "from": 5469,
+   "durationInFrames": 120,
+   "beats": []
+  },
+  {
+   "n": 39,
+   "kind": "shot",
+   "chapter": "The first hull, and the first warnings",
+   "type": "2D",
+   "visual": "A cut-off end of the cylinder in cross-section, drawn with holes between the layers; quote tag.",
+   "text": "\"LIKE SWISS CHEESE\" · to a federal investigator",
+   "from": 5589,
+   "durationInFrames": 169,
+   "beats": []
+  },
+  {
+   "n": 40,
+   "kind": "shot",
+   "chapter": "The first hull, and the first warnings",
+   "type": "2D",
+   "visual": "DOC: a letter with rows of signature lines filling in.",
+   "text": "FEBRUARY 2018 · \"UNANIMOUS CONCERN\"",
+   "from": 5758,
+   "durationInFrames": 201,
+   "beats": []
+  },
+  {
+   "n": 41,
+   "kind": "shot",
+   "chapter": "The first hull, and the first warnings",
+   "type": "2D",
+   "visual": "The letter's key line highlights.",
+   "text": "\"…FROM MINOR TO CATASTROPHIC\"",
+   "from": 5960,
+   "durationInFrames": 191,
+   "beats": []
+  },
+  {
+   "n": 42,
+   "kind": "shot",
+   "chapter": "The first hull, and the first warnings",
+   "type": "2D",
+   "visual": "A rule-book icon with a price tag and a crossed-out checkbox; quote tags.",
+   "text": "CLASSING: \"TOO EXPENSIVE\" · \"NOT DOABLE\"",
+   "from": 6151,
+   "durationInFrames": 236,
+   "beats": []
+  },
+  {
+   "n": 43,
+   "kind": "shot",
+   "chapter": "The first hull, and the first warnings",
+   "type": "3D",
+   "visual": "SUB3D (hull 1) lowered into calm tropical water from a platform.",
+   "text": "HULL No. 1 WENT DIVING ANYWAY",
+   "from": 6387,
+   "durationInFrames": 130,
+   "beats": [
+    {
+     "at": 79,
+     "visual": "A dive counter runs up.",
+     "text": "49 DIVES"
+    }
+   ]
+  },
+  {
+   "n": 44,
+   "kind": "shot",
+   "chapter": "The first hull, and the first warnings",
+   "type": "2D",
+   "visual": "The hull outline with small sound-wave ticks appearing along the cylinder.",
+   "text": "2019 · CRACKING SOUNDS",
+   "from": 6517,
+   "durationInFrames": 118,
+   "beats": []
+  },
+  {
+   "n": 45,
+   "kind": "shot",
+   "chapter": "The first hull, and the first warnings",
+   "type": "2D",
+   "visual": "A thin gold hairline drawn on the cylinder; a magnifier circles it.",
+   "text": "A HAIRLINE CRACK",
+   "from": 6634,
+   "durationInFrames": 84,
+   "beats": []
+  },
+  {
+   "n": 46,
+   "kind": "shot",
+   "chapter": "The first hull, and the first warnings",
+   "type": "2D",
+   "visual": "Job-title badge: DIRECTOR OF ENGINEERING; quote tag.",
+   "text": "\"DONE\"",
+   "from": 6718,
+   "durationInFrames": 86,
+   "beats": []
+  },
+  {
+   "n": 47,
+   "kind": "shot",
+   "chapter": "The first hull, and the first warnings",
+   "type": "2D",
+   "visual": "A sign-off form with an empty signature line.",
+   "text": "NO SIGN-OFF FOR THE 2019 TITANIC TRIP",
+   "from": 6805,
+   "durationInFrames": 142,
+   "beats": [
+    {
+     "at": 84,
+     "visual": "The badge card slides out of frame.",
+     "text": "LET GO SHORTLY AFTER"
+    }
+   ]
+  },
+  {
+   "n": 48,
+   "kind": "shot",
+   "chapter": "The first hull, and the first warnings",
+   "type": "2D",
+   "visual": "Trip calendar 2019 stamped CANCELED; hull 1 outline stamped SCRAPPED.",
+   "text": "TRIP CANCELED · HULL No. 1 SCRAPPED",
+   "from": 6947,
+   "durationInFrames": 96,
+   "beats": []
+  },
+  {
+   "n": 49,
+   "kind": "shot",
+   "chapter": "The first hull, and the first warnings",
+   "type": "2D kinetic",
+   "visual": "A green check appears on a 'system' flowchart box, then a small '×1' beside it on 'Once.'",
+   "text": "THAT PART WORKED. ONCE.",
+   "from": 7043,
+   "durationInFrames": 83,
+   "beats": []
+  },
+  {
+   "n": 50,
+   "kind": "shot",
+   "chapter": "The second hull",
+   "type": "2D",
+   "visual": "Date box 2020; a roll of carbon fiber tape with resin already in it (pre-preg) unspools.",
+   "text": "2020 · NEW MATERIAL: RESIN ALREADY IN THE FIBER",
+   "from": 7126,
+   "durationInFrames": 185,
+   "beats": []
+  },
+  {
+   "n": 51,
+   "kind": "shot",
+   "chapter": "The second hull",
+   "type": "2D",
+   "visual": "Two small model hulls side by side, labeled MODEL 1 and MODEL 2.",
+   "text": "TWO SCALE MODELS",
+   "from": 7311,
+   "durationInFrames": 73,
+   "beats": []
+  },
+  {
+   "n": 52,
+   "kind": "shot",
+   "chapter": "The second hull",
+   "type": "2D",
+   "visual": "DEPTH column: model 1 marker stops at 2,800 m, outline red; wrinkle lines on it.",
+   "text": "MODEL 1: WRINKLED, FAILED AT 2,800 m",
+   "from": 7384,
+   "durationInFrames": 113,
+   "beats": []
+  },
+  {
+   "n": 53,
+   "kind": "shot",
+   "chapter": "The second hull",
+   "type": "2D",
+   "visual": "Model 2 marker stops at 2,500 m with a STOP sign.",
+   "text": "MODEL 2: TEST STOPPED AT 2,500 m",
+   "from": 7497,
+   "durationInFrames": 207,
+   "beats": [
+    {
+     "at": 134,
+     "visual": "Both markers against the Titanic line far below at 3,840 m.",
+     "text": "BOTH WELL SHORT OF THE TITANIC"
+    }
+   ]
+  },
+  {
+   "n": 54,
+   "kind": "shot",
+   "chapter": "The second hull",
+   "type": "2D",
+   "visual": "A new-method card flips over.",
+   "text": "A NEW METHOD, TO STOP THE WRINKLES",
+   "from": 7704,
+   "durationInFrames": 130,
+   "beats": []
+  },
+  {
+   "n": 55,
+   "kind": "shot",
+   "chapter": "The second hull",
+   "type": "3D",
+   "visual": "HULL3D cylinder built up as five nested shells; each cures (warm glow), then a glue line, then the next.",
+   "text": "5 LAYERS · CURED ONE AT A TIME · GLUED TOGETHER",
+   "from": 7833,
+   "durationInFrames": 125,
+   "beats": []
+  },
+  {
+   "n": 56,
+   "kind": "shot",
+   "chapter": "The second hull",
+   "type": "2D kinetic",
+   "visual": "Card.",
+   "text": "THE KEY FACT",
+   "from": 7958,
+   "durationInFrames": 82,
+   "beats": []
+  },
+  {
+   "n": 57,
+   "kind": "shot",
+   "chapter": "The second hull",
+   "type": "2D",
+   "visual": "A scale-model outline with the new method: dashed, empty, labeled NEVER BUILT.",
+   "text": "NEW METHOD ON A SCALE MODEL: NEVER TRIED",
+   "from": 8040,
+   "durationInFrames": 96,
+   "beats": []
+  },
+  {
+   "n": 58,
+   "kind": "shot",
+   "chapter": "The second hull",
+   "type": "3D",
+   "visual": "The full-size five-layer cylinder gets its rings and domes; tag.",
+   "text": "THE FIRST AND ONLY ONE: THE HULL THAT CARRIED PEOPLE",
+   "from": 8136,
+   "durationInFrames": 161,
+   "beats": []
+  },
+  {
+   "n": 59,
+   "kind": "shot",
+   "chapter": "The second hull",
+   "type": "2D",
+   "visual": "DEPTH column: a test marker at 4,200 m, just below the Titanic line at 3,840 m.",
+   "text": "2021 · PRESSURE-TESTED ONCE · TO 4,200 m",
+   "from": 8297,
+   "durationInFrames": 221,
+   "beats": [
+    {
+     "at": 142,
+     "visual": "The small bracket between the two lines.",
+     "text": "ABOUT 10% DEEPER THAN THE WRECK"
+    }
+   ]
+  },
+  {
+   "n": 60,
+   "kind": "shot",
+   "chapter": "The second hull",
+   "type": "2D",
+   "visual": "The column below 4,200 m is a question mark: no failure point marked.",
+   "text": "WHERE WOULD IT FAIL? NEVER TESTED",
+   "from": 8518,
+   "durationInFrames": 112,
+   "beats": []
+  },
+  {
+   "n": 61,
+   "kind": "shot",
+   "chapter": "The second hull",
+   "type": "2D",
+   "visual": "A dive-life gauge with no scale and a question mark.",
+   "text": "HOW MANY DIVES? NEVER WORKED OUT",
+   "from": 8630,
+   "durationInFrames": 84,
+   "beats": []
+  },
+  {
+   "n": 62,
+   "kind": "shot",
+   "chapter": "The second hull",
+   "type": "2D",
+   "visual": "The pinned SAFETY FACTOR 2.25 tag returns from the corner.",
+   "text": "DESIGN GOAL: 2.25",
+   "from": 8714,
+   "durationInFrames": 117,
+   "beats": []
+  },
+  {
+   "n": 63,
+   "kind": "shot",
+   "chapter": "The second hull",
+   "type": "2D",
+   "visual": "Two bars: goal 2.25 and, much shorter, tested 4,200 m ÷ needed 3,840 m.",
+   "text": "DEMONSTRATED: ABOUT 1.1 (tested 4,200 m · needed 3,840 m)",
+   "from": 8831,
+   "durationInFrames": 63,
+   "beats": []
+  },
+  {
+   "n": 64,
+   "kind": "pause",
+   "chapter": "The second hull",
+   "type": "2D",
+   "visual": "Like-and-subscribe card (separate clip remind.mp3, 5.15 s, starts 0.4 s in) with the LIKE / SUBSCRIBE / bell click demo.",
+   "text": "LIKING THIS VIDEO?",
+   "from": 8894,
+   "durationInFrames": 219,
+   "beats": []
+  },
+  {
+   "n": 65,
+   "kind": "shot",
+   "chapter": "Passengers, renamed",
+   "type": "2D",
+   "visual": "Headed THE PAPERWORK. Rule card: a sub icon + one ticket = SMALL PASSENGER VESSEL.",
+   "text": "U.S. LAW: ONE PAYING PASSENGER = A PASSENGER VESSEL",
+   "from": 9113,
+   "durationInFrames": 240,
+   "beats": []
+  },
+  {
+   "n": 66,
+   "kind": "shot",
+   "chapter": "Passengers, renamed",
+   "type": "2D",
+   "visual": "A generic inspection clipboard and a rule book (no real seal or logo).",
+   "text": "COAST GUARD INSPECTION AND RULES",
+   "from": 9353,
+   "durationInFrames": 91,
+   "beats": []
+  },
+  {
+   "n": 67,
+   "kind": "shot",
+   "chapter": "Passengers, renamed",
+   "type": "2D",
+   "visual": "Registration checklist, first box empty.",
+   "text": "REGISTERED IN A STATE: NO",
+   "from": 9444,
+   "durationInFrames": 75,
+   "beats": []
+  },
+  {
+   "n": 68,
+   "kind": "shot",
+   "chapter": "Passengers, renamed",
+   "type": "2D",
+   "visual": "Next two boxes stay empty.",
+   "text": "DOCUMENTED: NO · INSPECTED BY ANY COUNTRY: NO",
+   "from": 9519,
+   "durationInFrames": 136,
+   "beats": []
+  },
+  {
+   "n": 69,
+   "kind": "shot",
+   "chapter": "Passengers, renamed",
+   "type": "2D",
+   "visual": "A plain web-page mockup; the product line retypes itself.",
+   "text": "\"EXPERIMENTAL SUBMERSIBLE\"",
+   "from": 9655,
+   "durationInFrames": 173,
+   "beats": [
+    {
+     "at": 117,
+     "visual": "A filing cabinet of categories; the EXPERIMENTAL drawer doesn't exist.",
+     "text": "NO SUCH CATEGORY"
+    }
+   ]
+  },
+  {
+   "n": 70,
+   "kind": "shot",
+   "chapter": "Passengers, renamed",
+   "type": "2D",
+   "visual": "Two rule books side by side; a rubber stamp marked EXPERIMENTAL fades out as a dashed outline.",
+   "text": "NO \"EXPERIMENTAL\" STAMP FOR VESSELS WITH PASSENGERS",
+   "from": 9828,
+   "durationInFrames": 205,
+   "beats": []
+  },
+  {
+   "n": 71,
+   "kind": "shot",
+   "chapter": "Passengers, renamed",
+   "type": "2D",
+   "visual": "Five empty seats; the label PASSENGER over them is struck through.",
+   "text": "NOT \"PASSENGERS\"",
+   "from": 10034,
+   "durationInFrames": 145,
+   "beats": [
+    {
+     "at": 81,
+     "visual": "A new label drops onto the seats.",
+     "text": "\"MISSION SPECIALISTS\""
+    }
+   ]
+  },
+  {
+   "n": 72,
+   "kind": "shot",
+   "chapter": "Passengers, renamed",
+   "type": "2D",
+   "visual": "Task list: clean the sub, charge batteries.",
+   "text": "TASKS: CLEANING · CHARGING BATTERIES",
+   "from": 10178,
+   "durationInFrames": 112,
+   "beats": []
+  },
+  {
+   "n": 73,
+   "kind": "shot",
+   "chapter": "Passengers, renamed",
+   "type": "2D",
+   "visual": "Job-title badge: OPERATIONS TECHNICIAN; DOC quote.",
+   "text": "\"YOU CAN'T JUST CHANGE THE TITLE OF A PERSON WHEN YOU'RE RECEIVING COMPENSATION\"",
+   "from": 10291,
+   "durationInFrames": 242,
+   "beats": []
+  },
+  {
+   "n": 74,
+   "kind": "shot",
+   "chapter": "Passengers, renamed",
+   "type": "2D kinetic",
+   "visual": "NTSB report cover (plain type: NTSB · MIR-25-36).",
+   "text": "THE NTSB WAS LESS POLITE",
+   "from": 10533,
+   "durationInFrames": 70,
+   "beats": []
+  },
+  {
+   "n": 75,
+   "kind": "shot",
+   "chapter": "Passengers, renamed",
+   "type": "2D",
+   "visual": "DOC quote from the report, highlighted.",
+   "text": "\"OCEANGATE'S INTENT TO AVOID SAFETY OVERSIGHT BY ASSIGNING TASKS TO THOSE PAYING TO RIDE\"",
+   "from": 10603,
+   "durationInFrames": 220,
+   "beats": []
+  },
+  {
+   "n": 76,
+   "kind": "shot",
+   "chapter": "Passengers, renamed",
+   "type": "2D kinetic",
+   "visual": "A dusty rule book slides in.",
+   "text": "TO BE FAIR, THE RULE BOOK HELPED",
+   "from": 10823,
+   "durationInFrames": 62,
+   "beats": []
+  },
+  {
+   "n": 77,
+   "kind": "shot",
+   "chapter": "Passengers, renamed",
+   "type": "2D",
+   "visual": "The rule book's cover date.",
+   "text": "PASSENGER SUBMERSIBLE GUIDANCE · 1993",
+   "from": 10885,
+   "durationInFrames": 132,
+   "beats": []
+  },
+  {
+   "n": 78,
+   "kind": "shot",
+   "chapter": "Passengers, renamed",
+   "type": "2D",
+   "visual": "Timeline: July 1993 guidance; December 1993 the law changes; then a long flat line to 2023.",
+   "text": "LAW CHANGED THAT YEAR · GUIDANCE NEVER UPDATED",
+   "from": 11017,
+   "durationInFrames": 137,
+   "beats": []
+  },
+  {
+   "n": 79,
+   "kind": "shot",
+   "chapter": "A safety system, read the wrong way",
+   "type": "3D",
+   "visual": "HULL3D with small sensor dots lighting up along the cylinder.",
+   "text": "OCEANGATE DID HAVE A SAFETY SYSTEM",
+   "from": 11154,
+   "durationInFrames": 70,
+   "beats": []
+  },
+  {
+   "n": 80,
+   "kind": "shot",
+   "chapter": "A safety system, read the wrong way",
+   "type": "3D",
+   "visual": "Callouts on the dots: 8 acoustic sensors, 16 strain gauges; a small waveform and a strain number beside them.",
+   "text": "REAL-TIME MONITORING · 8 ACOUSTIC SENSORS · 16 STRAIN GAUGES",
+   "from": 11224,
+   "durationInFrames": 258,
+   "beats": []
+  },
+  {
+   "n": 81,
+   "kind": "shot",
+   "chapter": "A safety system, read the wrong way",
+   "type": "2D",
+   "visual": "A hit counter and a traffic light: the counter passes 30 and the light goes yellow.",
+   "text": "30 HITS: YELLOW",
+   "from": 11483,
+   "durationInFrames": 170,
+   "beats": [
+    {
+     "at": 97,
+     "visual": "The counter passes 50; red; ABORT.",
+     "text": "50 HITS: RED · ABORT"
+    }
+   ]
+  },
+  {
+   "n": 82,
+   "kind": "shot",
+   "chapter": "A safety system, read the wrong way",
+   "type": "2D",
+   "visual": "Dive ends; the counter snaps back to 0.",
+   "text": "COUNTER RESETS EVERY DIVE",
+   "from": 11653,
+   "durationInFrames": 92,
+   "beats": []
+  },
+  {
+   "n": 83,
+   "kind": "shot",
+   "chapter": "A safety system, read the wrong way",
+   "type": "2D",
+   "visual": "The capsule icon at the surface; sound ticks appear but the counter stays at 0.",
+   "text": "AT THE SURFACE: NOT COUNTED",
+   "from": 11745,
+   "durationInFrames": 80,
+   "beats": []
+  },
+  {
+   "n": 84,
+   "kind": "shot",
+   "chapter": "A safety system, read the wrong way",
+   "type": "2D",
+   "visual": "Eight channel meters; three sit flat and gray.",
+   "text": "2022 · 3 OF 8 SENSORS RECORDED NOTHING",
+   "from": 11825,
+   "durationInFrames": 155,
+   "beats": []
+  },
+  {
+   "n": 85,
+   "kind": "shot",
+   "chapter": "A safety system, read the wrong way",
+   "type": "2D kinetic",
+   "visual": "Card.",
+   "text": "A SUBTLER PROBLEM",
+   "from": 11980,
+   "durationInFrames": 72,
+   "beats": []
+  },
+  {
+   "n": 86,
+   "kind": "shot",
+   "chapter": "A safety system, read the wrong way",
+   "type": "2D",
+   "visual": "STRIP: strain vs TIME; several dives as stretched, different-length humps.",
+   "text": "STRAIN vs TIME",
+   "from": 12052,
+   "durationInFrames": 82,
+   "beats": []
+  },
+  {
+   "n": 87,
+   "kind": "shot",
+   "chapter": "A safety system, read the wrong way",
+   "type": "2D",
+   "visual": "The axis label flips from TIME to DEPTH; pressure arrows on the depth axis.",
+   "text": "THE STANDARD WAY: STRAIN vs DEPTH",
+   "from": 12134,
+   "durationInFrames": 145,
+   "beats": []
+  },
+  {
+   "n": 88,
+   "kind": "shot",
+   "chapter": "A safety system, read the wrong way",
+   "type": "2D",
+   "visual": "Two time-plots side by side that can't be overlaid.",
+   "text": "vs TIME: HARD TO COMPARE",
+   "from": 12278,
+   "durationInFrames": 192,
+   "beats": [
+    {
+     "at": 97,
+     "visual": "Depth-plots stack into one straight line; one departs from it.",
+     "text": "vs DEPTH: A CHANGE JUMPS OUT"
+    }
+   ]
+  },
+  {
+   "n": 89,
+   "kind": "shot",
+   "chapter": "A safety system, read the wrong way",
+   "type": "3D",
+   "visual": "SHIP on a gray sea with the launch platform at the stern ramp.",
+   "text": "MEANWHILE, THE OPERATION WAS ROUGH",
+   "from": 12470,
+   "durationInFrames": 89,
+   "beats": []
+  },
+  {
+   "n": 90,
+   "kind": "shot",
+   "chapter": "A safety system, read the wrong way",
+   "type": "3D",
+   "visual": "Front dome close-up: 18 bolt positions, only 4 filled (gold), 14 empty (outlines).",
+   "text": "2021 · 4 OF 18 BOLTS, TO SAVE TIME",
+   "from": 12559,
+   "durationInFrames": 177,
+   "beats": []
+  },
+  {
+   "n": 91,
+   "kind": "shot",
+   "chapter": "A safety system, read the wrong way",
+   "type": "2D",
+   "visual": "Side diagram of the stern ramp: the platform bumps the deck, four bolt icons break, the dome (outline only) slides down the ramp and stops. No people drawn.",
+   "text": "THE BOLTS SHEARED · THE DOME SLID DOWN THE RAMP",
+   "from": 12736,
+   "durationInFrames": 218,
+   "beats": [
+    {
+     "at": 180,
+     "visual": "Tag.",
+     "text": "NOBODY WAS HURT"
+    }
+   ]
+  },
+  {
+   "n": 92,
+   "kind": "shot",
+   "chapter": "A safety system, read the wrong way",
+   "type": "3D",
+   "visual": "The dome with all 18 bolts gold.",
+   "text": "AFTER THAT: ALL 18",
+   "from": 12954,
+   "durationInFrames": 76,
+   "beats": []
+  },
+  {
+   "n": 93,
+   "kind": "shot",
+   "chapter": "Dive 80: a loud bang",
+   "type": "2D",
+   "visual": "DEPTH column with thirteen small dive tracks reaching the Titanic line, 2021 and 2022.",
+   "text": "13 DIVES TO THE TITANIC · 2021–2022",
+   "from": 13030,
+   "durationInFrames": 151,
+   "beats": []
+  },
+  {
+   "n": 94,
+   "kind": "shot",
+   "chapter": "Dive 80: a loud bang",
+   "type": "2D",
+   "visual": "Dive 80's track: down to the wreck, then coming back up; date tag.",
+   "text": "JULY 15, 2022 · DIVE 80",
+   "from": 13181,
+   "durationInFrames": 93,
+   "beats": []
+  },
+  {
+   "n": 95,
+   "kind": "shot",
+   "chapter": "Dive 80: a loud bang",
+   "type": "2D",
+   "visual": "The track turns and climbs back toward the surface; near the top, on 'heard', a single plain sound ring (no explosion graphic; no sound effect).",
+   "text": "ON THE WAY UP: A LOUD BANG",
+   "from": 13274,
+   "durationInFrames": 209,
+   "beats": []
+  },
+  {
+   "n": 96,
+   "kind": "shot",
+   "chapter": "Dive 80: a loud bang",
+   "type": "2D",
+   "visual": "The sub outline sitting in its metal cradle; an arrow suggests a small shift.",
+   "text": "THE EXPLANATION GIVEN: THE HULL SHIFTED IN ITS CRADLE",
+   "from": 13484,
+   "durationInFrames": 100,
+   "beats": []
+  },
+  {
+   "n": 97,
+   "kind": "shot",
+   "chapter": "Dive 80: a loud bang",
+   "type": "2D",
+   "visual": "A data printout on a desk; DOC quote card over it.",
+   "text": "\"LET'S DIVE AGAIN AND SEE WHAT HAPPENS\"",
+   "from": 13584,
+   "durationInFrames": 201,
+   "beats": []
+  },
+  {
+   "n": 98,
+   "kind": "shot",
+   "chapter": "Dive 80: a loud bang",
+   "type": "2D",
+   "visual": "Three more dive tracks: 81, 82, 83.",
+   "text": "3 MORE DIVES THAT SUMMER",
+   "from": 13785,
+   "durationInFrames": 115,
+   "beats": [
+    {
+     "at": 81,
+     "visual": "The traffic light stays green.",
+     "text": "NO ALARM"
+    }
+   ]
+  },
+  {
+   "n": 99,
+   "kind": "shot",
+   "chapter": "Dive 80: a loud bang",
+   "type": "2D",
+   "visual": "NTSB report page; the same data re-plotted, axis DEPTH.",
+   "text": "YEARS LATER: THE SAME DATA, vs DEPTH",
+   "from": 13900,
+   "durationInFrames": 161,
+   "beats": []
+  },
+  {
+   "n": 100,
+   "kind": "shot",
+   "chapter": "Dive 80: a loud bang",
+   "type": "2D",
+   "visual": "STRIP: dives up to 80 lie on one straight line (after NTSB figure 21, shapes only).",
+   "text": "DIVES BEFORE 80: A STRAIGHT LINE",
+   "from": 14061,
+   "durationInFrames": 91,
+   "beats": []
+  },
+  {
+   "n": 101,
+   "kind": "shot",
+   "chapter": "Dive 80: a loud bang",
+   "type": "2D",
+   "visual": "Dives 81–83 drawn in gold: bent near the surface, at the start of the descent.",
+   "text": "DIVES AFTER 80: BENT",
+   "from": 14152,
+   "durationInFrames": 113,
+   "beats": []
+  },
+  {
+   "n": 102,
+   "kind": "shot",
+   "chapter": "Dive 80: a loud bang",
+   "type": "2D",
+   "visual": "WALL: a thin gap opening between two layers near one end of the cylinder.",
+   "text": "THE SIGNATURE OF LAYERS COMING APART",
+   "from": 14266,
+   "durationInFrames": 119,
+   "beats": []
+  },
+  {
+   "n": 103,
+   "kind": "shot",
+   "chapter": "Dive 80: a loud bang",
+   "type": "2D",
+   "visual": "A file folder labeled 2022 with the plot inside.",
+   "text": "IN THE FILES THE WHOLE TIME",
+   "from": 14385,
+   "durationInFrames": 127,
+   "beats": [
+    {
+     "at": 57,
+     "visual": "The time-plot and the depth-plot side by side; the time-plot is labeled.",
+     "text": "THE WRONG GRAPH"
+    }
+   ]
+  },
+  {
+   "n": 104,
+   "kind": "shot",
+   "chapter": "A winter outside",
+   "type": "3D",
+   "visual": "A plain parking lot with a few parked cars and two shipping containers; SUB3D sits uncovered on its frame. Gray sky.",
+   "text": "AFTER 2022 · A PARKING LOT IN ST. JOHN'S",
+   "from": 14512,
+   "durationInFrames": 256,
+   "beats": [
+    {
+     "at": 196,
+     "visual": "Snow begins to fall and settle on the sub.",
+     "text": "A NEWFOUNDLAND WINTER"
+    }
+   ]
+  },
+  {
+   "n": 105,
+   "kind": "shot",
+   "chapter": "A winter outside",
+   "type": "2D",
+   "visual": "WALL: a water drop in a gap between layers turns to ice and pushes the gap wider (physics diagram, marked 'if').",
+   "text": "IF WATER FREEZES IN A LAYERED WALL, IT EXPANDS",
+   "from": 14768,
+   "durationInFrames": 164,
+   "beats": [
+    {
+     "at": 125,
+     "visual": "An empty checkbox.",
+     "text": "NOBODY CHECKED"
+    }
+   ]
+  },
+  {
+   "n": 106,
+   "kind": "shot",
+   "chapter": "A winter outside",
+   "type": "2D",
+   "visual": "Two transport sketches side by side: 2021–22 on the ship's deck; 2023 behind the ship.",
+   "text": "2023 · A NEW WAY TO GET THERE",
+   "from": 14932,
+   "durationInFrames": 119,
+   "beats": []
+  },
+  {
+   "n": 107,
+   "kind": "shot",
+   "chapter": "A winter outside",
+   "type": "3D",
+   "visual": "SHIP towing the low platform with the sub on it through a choppy toon sea, seen from far.",
+   "text": "TOWED BEHIND THE SHIP",
+   "from": 15051,
+   "durationInFrames": 147,
+   "beats": []
+  },
+  {
+   "n": 108,
+   "kind": "shot",
+   "chapter": "A winter outside",
+   "type": "2D",
+   "visual": "Map: tow tracks back and forth between St. John's and the dive site; an odometer.",
+   "text": "≈ 2,900 MILES OF OPEN OCEAN",
+   "from": 15198,
+   "durationInFrames": 196,
+   "beats": [
+    {
+     "at": 108,
+     "visual": "Three icons on the words.",
+     "text": "VIBRATION · WAVES · IMPACTS"
+    }
+   ]
+  },
+  {
+   "n": 109,
+   "kind": "shot",
+   "chapter": "A winter outside",
+   "type": "2D",
+   "visual": "An empty study folder.",
+   "text": "EFFECT ON A CARBON FIBER HULL: NOT STUDIED",
+   "from": 15394,
+   "durationInFrames": 112,
+   "beats": []
+  },
+  {
+   "n": 110,
+   "kind": "shot",
+   "chapter": "A winter outside",
+   "type": "2D",
+   "visual": "DEPTH column, top only: four 2023 dive tracks that barely leave the surface.",
+   "text": "2023 · 4 DIVES · NONE DEEPER THAN ~30 FT",
+   "from": 15506,
+   "durationInFrames": 178,
+   "beats": []
+  },
+  {
+   "n": 111,
+   "kind": "shot",
+   "chapter": "A winter outside",
+   "type": "2D",
+   "visual": "Calendar from July 2022 to June 2023; a fifth track is drawn as a dashed plan line to the Titanic.",
+   "text": "THE FIRST DEEP DIVE IN 11 MONTHS",
+   "from": 15684,
+   "durationInFrames": 118,
+   "beats": []
+  },
+  {
+   "n": 112,
+   "kind": "shot",
+   "chapter": "The last dive",
+   "type": "3D",
+   "visual": "Calm gray sea at morning; SHIP far off with the platform. Date tag. Quiet shot.",
+   "text": "JUNE 18, 2023",
+   "from": 15802,
+   "durationInFrames": 128,
+   "beats": [
+    {
+     "at": 38,
+     "visual": "Inset: the front dome closed, 18 bolts in place; clock tag.",
+     "text": "~8:30 a.m. · DOME BOLTED"
+    }
+   ]
+  },
+  {
+   "n": 113,
+   "kind": "shot",
+   "chapter": "The last dive",
+   "type": "2D",
+   "visual": "DEPTH column: the capsule icon leaves the platform and starts down; clock tag.",
+   "text": "9:00 a.m. · DESCENT BEGINS",
+   "from": 15930,
+   "durationInFrames": 109,
+   "beats": []
+  },
+  {
+   "n": 114,
+   "kind": "shot",
+   "chapter": "The last dive",
+   "type": "2D",
+   "visual": "The icon passes a marker; a message bubble rises to the ship.",
+   "text": "10:47 · ~11,000 FT · \"DROPPING TWO WEIGHTS\"",
+   "from": 16039,
+   "durationInFrames": 238,
+   "beats": [
+    {
+     "at": 170,
+     "visual": "A checklist line ticks: a normal step.",
+     "text": "A NORMAL STEP AT THAT DEPTH"
+    }
+   ]
+  },
+  {
+   "n": 115,
+   "kind": "shot",
+   "chapter": "The last dive",
+   "type": "2D",
+   "visual": "The dotted line empty; the capsule icon fades to a gray outline at that depth and the frame holds still. No animation of the failure, no sound.",
+   "text": "NO FURTHER MESSAGES",
+   "from": 16277,
+   "durationInFrames": 86,
+   "beats": []
+  },
+  {
+   "n": 116,
+   "kind": "shot",
+   "chapter": "The last dive",
+   "type": "2D",
+   "visual": "On the ship icon, a communications symbol with a question mark.",
+   "text": "FIRST ASSUMED: A COMMUNICATIONS PROBLEM",
+   "from": 16363,
+   "durationInFrames": 125,
+   "beats": [
+    {
+     "at": 82,
+     "visual": "Small log lines of earlier dropouts.",
+     "text": "IT HAD HAPPENED BEFORE"
+    }
+   ]
+  },
+  {
+   "n": 117,
+   "kind": "shot",
+   "chapter": "The last dive",
+   "type": "2D",
+   "visual": "Plan card: lost contact for 60 minutes → ascend.",
+   "text": "THE PLAN: NO CONTACT FOR 1 HOUR → COME UP",
+   "from": 16488,
+   "durationInFrames": 133,
+   "beats": []
+  },
+  {
+   "n": 118,
+   "kind": "shot",
+   "chapter": "The last dive",
+   "type": "2D",
+   "visual": "Clock runs to 3:00 p.m.; the surface line stays empty.",
+   "text": "EXPECTED AT THE SURFACE: ~3 p.m.",
+   "from": 16621,
+   "durationInFrames": 113,
+   "beats": []
+  },
+  {
+   "n": 119,
+   "kind": "shot",
+   "chapter": "The last dive",
+   "type": "2D",
+   "visual": "Clock to evening; two call icons.",
+   "text": "6:55 p.m. · RESCUE CENTERS CALLED",
+   "from": 16733,
+   "durationInFrames": 68,
+   "beats": []
+  },
+  {
+   "n": 120,
+   "kind": "shot",
+   "chapter": "The last dive",
+   "type": "2D",
+   "visual": "An empty standby box beside the ship.",
+   "text": "RESCUE VEHICLE STANDING BY: NONE",
+   "from": 16801,
+   "durationInFrames": 65,
+   "beats": []
+  },
+  {
+   "n": 121,
+   "kind": "shot",
+   "chapter": "The last dive",
+   "type": "2D",
+   "visual": "DOC: guidance quote, paraphrased and marked so.",
+   "text": "GUIDANCE: OPERATORS MUST HAVE RESCUE RESOURCES READY (paraphrased)",
+   "from": 16867,
+   "durationInFrames": 232,
+   "beats": []
+  },
+  {
+   "n": 122,
+   "kind": "shot",
+   "chapter": "The last dive",
+   "type": "2D",
+   "visual": "Map of the North Atlantic: ship and aircraft icons converging over days from several directions (generic icons, no flags).",
+   "text": "SHIPS · PLANES · DEEP-SEA ROBOTS, FROM SEVERAL COUNTRIES",
+   "from": 17098,
+   "durationInFrames": 168,
+   "beats": []
+  },
+  {
+   "n": 123,
+   "kind": "shot",
+   "chapter": "The last dive",
+   "type": "2D",
+   "visual": "Sea-floor map: the Titanic silhouette and a single map dot a short distance from the bow. No debris drawn.",
+   "text": "JUNE 22 · FOUND A FEW HUNDRED METERS FROM THE TITANIC'S BOW",
+   "from": 17266,
+   "durationInFrames": 175,
+   "beats": []
+  },
+  {
+   "n": 124,
+   "kind": "shot",
+   "chapter": "The last dive",
+   "type": "2D",
+   "visual": "Plain navy; one line of text fades up and holds.",
+   "text": "A RESCUE WAS NEVER POSSIBLE",
+   "from": 17440,
+   "durationInFrames": 214,
+   "beats": []
+  },
+  {
+   "n": 125,
+   "kind": "shot",
+   "chapter": "What the hull showed",
+   "type": "2D",
+   "visual": "NTSB report cover (plain type) opens to two labeled trays: a piece of hull wall (a plain rectangle of layered material) and ring-shaped offcuts from manufacturing.",
+   "text": "HULL PIECES · MANUFACTURING OFFCUTS",
+   "from": 17654,
+   "durationInFrames": 219,
+   "beats": []
+  },
+  {
+   "n": 126,
+   "kind": "shot",
+   "chapter": "What the hull showed",
+   "type": "2D",
+   "visual": "WALL close-up: bubbles (voids) along a glue line.",
+   "text": "VOIDS IN THE GLUE",
+   "from": 17873,
+   "durationInFrames": 80,
+   "beats": []
+  },
+  {
+   "n": 127,
+   "kind": "shot",
+   "chapter": "What the hull showed",
+   "type": "2D",
+   "visual": "WALL: tiny pores inside a layer; a caliper shows the layer thicker than drawn.",
+   "text": "POROSITY · LAYERS THICKER THAN DESIGNED",
+   "from": 17953,
+   "durationInFrames": 126,
+   "beats": []
+  },
+  {
+   "n": 128,
+   "kind": "shot",
+   "chapter": "What the hull showed",
+   "type": "2D",
+   "visual": "The too-thick wall doesn't fit the ring's channel; the outside is trimmed until it does.",
+   "text": "TOO THICK FOR ITS RINGS · TRIMMED TO FIT",
+   "from": 18080,
+   "durationInFrames": 167,
+   "beats": []
+  },
+  {
+   "n": 129,
+   "kind": "shot",
+   "chapter": "What the hull showed",
+   "type": "2D",
+   "visual": "WALL: wavy fibers in a layer.",
+   "text": "WRINKLES IN THE FIBERS",
+   "from": 18246,
+   "durationInFrames": 178,
+   "beats": [
+    {
+     "at": 58,
+     "visual": "A grinding-tool outline levels a wrinkle flat; cut fiber ends highlighted.",
+     "text": "SOME GROUND FLAT WITH A GRINDER"
+    }
+   ]
+  },
+  {
+   "n": 130,
+   "kind": "shot",
+   "chapter": "What the hull showed",
+   "type": "2D",
+   "visual": "WALL, full five layers: glue lines 1–2 and 3–4 open (gold).",
+   "text": "2 GLUE JOINTS HAD COME APART",
+   "from": 18424,
+   "durationInFrames": 112,
+   "beats": []
+  },
+  {
+   "n": 131,
+   "kind": "shot",
+   "chapter": "What the hull showed",
+   "type": "2D",
+   "visual": "Close-up of joint 1–2: rub marks along the surfaces.",
+   "text": "RUBBING AND WEAR",
+   "from": 18536,
+   "durationInFrames": 131,
+   "beats": [
+    {
+     "at": 54,
+     "visual": "Tag on the joint.",
+     "text": "THERE FOR A WHILE"
+    }
+   ]
+  },
+  {
+   "n": 132,
+   "kind": "shot",
+   "chapter": "What the hull showed",
+   "type": "2D",
+   "visual": "DOC: probable cause, quote highlighted, source line NTSB MIR-25-36.",
+   "text": "PROBABLE CAUSE: \"OCEANGATE'S INADEQUATE ENGINEERING PROCESS\"",
+   "from": 18667,
+   "durationInFrames": 163,
+   "beats": []
+  },
+  {
+   "n": 133,
+   "kind": "shot",
+   "chapter": "What the hull showed",
+   "type": "2D",
+   "visual": "Two empty fields under it.",
+   "text": "ACTUAL STRENGTH: NOT ESTABLISHED · DURABILITY: NOT ESTABLISHED",
+   "from": 18830,
+   "durationInFrames": 147,
+   "beats": []
+  },
+  {
+   "n": 134,
+   "kind": "shot",
+   "chapter": "What the hull showed",
+   "type": "2D",
+   "visual": "WALL diagram, slow and schematic: the separated inner layer bows inward (local buckling). Drawn as a line diagram of the wall only; it stops there.",
+   "text": "THE DAMAGED LAYERS BUCKLED",
+   "from": 18978,
+   "durationInFrames": 76,
+   "beats": []
+  },
+  {
+   "n": 135,
+   "kind": "shot",
+   "chapter": "The experimental syndrome",
+   "type": "2D",
+   "visual": "FORM: the DIAGNOSIS field.",
+   "text": "THE DIAGNOSIS",
+   "from": 19054,
+   "durationInFrames": 161,
+   "beats": [
+    {
+     "at": 50,
+     "visual": "The field fills in.",
+     "text": "THE EXPERIMENTAL SYNDROME"
+    },
+    {
+     "at": 124,
+     "visual": "Four numbered blanks.",
+     "text": "4 SYMPTOMS"
+    }
+   ]
+  },
+  {
+   "n": 136,
+   "kind": "shot",
+   "chapter": "The experimental syndrome",
+   "type": "2D",
+   "visual": "Symptom 1 card.",
+   "text": "1 · RENAME THE RISK INSTEAD OF REDUCING IT",
+   "from": 19215,
+   "durationInFrames": 99,
+   "beats": []
+  },
+  {
+   "n": 137,
+   "kind": "shot",
+   "chapter": "The experimental syndrome",
+   "type": "2D kinetic",
+   "visual": "Two label stickers slap on: EXPERIMENTAL, then MISSION SPECIALIST.",
+   "text": "\"EXPERIMENTAL\" · \"MISSION SPECIALIST\"",
+   "from": 19314,
+   "durationInFrames": 75,
+   "beats": []
+  },
+  {
+   "n": 138,
+   "kind": "shot",
+   "chapter": "The experimental syndrome",
+   "type": "2D",
+   "visual": "The stickers on a hull outline under the DEPTH column; pressure arrows ignore them.",
+   "text": "THE WATER DOESN'T READ LABELS",
+   "from": 19389,
+   "durationInFrames": 67,
+   "beats": []
+  },
+  {
+   "n": 139,
+   "kind": "shot",
+   "chapter": "The experimental syndrome",
+   "type": "2D",
+   "visual": "Symptom 2 card.",
+   "text": "2 · TEST THE IDEA, NOT THE THING YOU BUILT",
+   "from": 19456,
+   "durationInFrames": 102,
+   "beats": []
+  },
+  {
+   "n": 140,
+   "kind": "shot",
+   "chapter": "The experimental syndrome",
+   "type": "2D",
+   "visual": "Flow: failed models → new method → an arrow that skips the test box and goes straight to FULL SIZE.",
+   "text": "FAILED MODELS → NEW METHOD → STRAIGHT TO FULL SIZE",
+   "from": 19558,
+   "durationInFrames": 156,
+   "beats": []
+  },
+  {
+   "n": 141,
+   "kind": "shot",
+   "chapter": "The experimental syndrome",
+   "type": "2D",
+   "visual": "Symptom 3 card.",
+   "text": "3 · SENSORS WITH NO BASELINE",
+   "from": 19714,
+   "durationInFrames": 84,
+   "beats": []
+  },
+  {
+   "n": 142,
+   "kind": "shot",
+   "chapter": "The experimental syndrome",
+   "type": "2D",
+   "visual": "A live plot beside an empty frame labeled WHAT FAILING LOOKS LIKE.",
+   "text": "NEVER SEEN IT FAIL = CAN'T RECOGNIZE FAILING",
+   "from": 19798,
+   "durationInFrames": 142,
+   "beats": []
+  },
+  {
+   "n": 143,
+   "kind": "shot",
+   "chapter": "The experimental syndrome",
+   "type": "2D",
+   "visual": "Symptom 4 card.",
+   "text": "4 · THE PEOPLE WHO SAID STOP ARE THE ONES WHO LEFT",
+   "from": 19940,
+   "durationInFrames": 108,
+   "beats": []
+  },
+  {
+   "n": 144,
+   "kind": "shot",
+   "chapter": "The experimental syndrome",
+   "type": "2D kinetic",
+   "visual": "Three job-title badges appear and slide out, one per word.",
+   "text": "THE INSPECTOR · THE ENGINEER · THE LETTER-SIGNERS",
+   "from": 20049,
+   "durationInFrames": 96,
+   "beats": []
+  },
+  {
+   "n": 145,
+   "kind": "shot",
+   "chapter": "The experimental syndrome",
+   "type": "2D",
+   "visual": "The four cards stack; one line under them.",
+   "text": "UNDERNEATH ALL FOUR",
+   "from": 20145,
+   "durationInFrames": 94,
+   "beats": []
+  },
+  {
+   "n": 146,
+   "kind": "shot",
+   "chapter": "The experimental syndrome",
+   "type": "2D",
+   "visual": "DOC quote, large.",
+   "text": "\"LET'S DIVE AGAIN AND SEE WHAT HAPPENS\"",
+   "from": 20238,
+   "durationInFrames": 68,
+   "beats": []
+  },
+  {
+   "n": 147,
+   "kind": "shot",
+   "chapter": "The experimental syndrome",
+   "type": "2D kinetic",
+   "visual": "The quote is stamped (ink-stamp sound in the pause).",
+   "text": "NOT A TEST PLAN",
+   "from": 20307,
+   "durationInFrames": 80,
+   "beats": []
+  },
+  {
+   "n": 148,
+   "kind": "shot",
+   "chapter": "The experimental syndrome",
+   "type": "2D",
+   "visual": "A test-plan flow: model → test to failure → limits → then the five empty seats, last.",
+   "text": "A TEST PLAN: FIND OUT BEFORE PEOPLE ARE ON BOARD",
+   "from": 20386,
+   "durationInFrames": 87,
+   "beats": []
+  },
+  {
+   "n": 149,
+   "kind": "shot",
+   "chapter": "Thanks for watching",
+   "type": "End card",
+   "visual": "Calm toon sea at dusk, an empty horizon; text fades up and holds.",
+   "text": "TITAN · JUNE 18, 2023 · IN MEMORY OF THE FIVE PEOPLE ON BOARD",
+   "from": 20473,
+   "durationInFrames": 180,
+   "beats": []
+  },
+  {
+   "n": 150,
+   "kind": "shot",
+   "chapter": "Thanks for watching",
+   "type": "2D",
+   "visual": "Like-and-subscribe card with the click demo.",
+   "text": "LIKE & SUBSCRIBE",
+   "from": 20653,
+   "durationInFrames": 73,
+   "beats": []
+  },
+  {
+   "n": 151,
+   "kind": "shot",
+   "chapter": "Thanks for watching",
+   "type": "End card",
+   "visual": "Back to the calm sea; then 20 s of plain end-screen space with the music fading.",
+   "text": "THANKS FOR WATCHING",
+   "from": 20726,
+   "durationInFrames": 649,
+   "beats": []
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+started,machine,host,cores,step,concurrency,seconds,units,unit,rate,status,command
+2026-12-23 05:08,cloud,vm,4,transcribe,,368.7,682,audio-s,1.85x realtime,ok,"./transcribe.sh public/titan/voiceover.wav --model medium --initial_prompt Titan, OceanGate, Titanic, submersible, carbon fiber, delamination, porosity, NTSB, Coast Guard, St. John's, Newfoundland, mission specialists"

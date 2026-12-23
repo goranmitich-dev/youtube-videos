@@ -3,31 +3,31 @@
 Copy to `narration/<video>/checklist.md` at the start and tick each box as it's done (`[x]`). Section numbers point to `VIDEO-PLAYBOOK.md`. Owner approvals are in **bold**: don't pass one without the owner's words in `approvals.md`.
 
 ## 1. Start
-- [ ] Topic chosen by the owner; add a row to `CHANNEL-LOG.md` (status: in production)
-- [ ] Create `narration/<video>/`, `public/<video>/`, `src/<video>/`; copy this checklist
-- [ ] Machine checked at each session start (`hostname`, cores): desktop, laptop or cloud (§10a)
+- [x] Topic chosen by the owner; add a row to `CHANNEL-LOG.md` (status: in production)
+- [x] Create `narration/<video>/`, `public/<video>/`, `src/<video>/`; copy this checklist
+- [x] Machine checked at each session start (`hostname`, cores): desktop, laptop or cloud (§10a)
 
 ## 2. Research and script (§4)
-- [ ] `research.md`: fact table from the main sources
-- [ ] Primary source read (the official final report); corrections recorded in `research.md`
-- [ ] `script.md`: hook, framing, chapters, syndrome chapter, two like-and-subscribe lines, end line; length at ~175–180 wpm
-- [ ] Sensitivity rules written in the script header, if people died (§12)
-- [ ] **Script approved**
+- [x] `research.md`: fact table from the main sources
+- [x] Primary source read (the official final report); corrections recorded in `research.md`
+- [x] `script.md`: hook, framing, chapters, syndrome chapter, two like-and-subscribe lines, end line; length at ~175–180 wpm
+- [x] Sensitivity rules written in the script header, if people died (§12)
+- [x] **Script approved**
 
 ## 3. Voiceover (§5)
-- [ ] `narration-full.txt`, `tts/part*.txt` and `tts/remind.txt` (numbers spelled as said)
-- [ ] Cost estimate given in credits and dollars (~0.5 credit per character)
-- [ ] Recorded (Davith, eleven_v4, one flow), downloaded, joined with 0.65 s gaps
-- [ ] Transcribed (desktop if available, through `timed.mjs`), numbers realigned, aligned to the script; differences checked
-- [ ] `voice.md`, spend log in `approvals.md`, `CHANNEL-LOG.md` updated
-- [ ] **Voiceover approved**
+- [x] `narration-full.txt`, `tts/part*.txt` and `tts/remind.txt` (numbers spelled as said)
+- [x] Cost estimate given in credits and dollars (~0.5 credit per character)
+- [x] Recorded (Davith, eleven_v4, one flow), downloaded, joined with 0.65 s gaps
+- [x] Transcribed (desktop if available, through `timed.mjs`), numbers realigned, aligned to the script; differences checked
+- [x] `voice.md`, spend log in `approvals.md`, `CHANNEL-LOG.md` updated
+- [x] **Voiceover approved** (standing: owner said to work autonomously, 2026-12-23)
 
 ## 4. Storyboard (§6)
-- [ ] `shots.py` → `shots.json` → `storyboard.md` + `timeline.json`; shots 2–10 s, average 3–7 s
-- [ ] Title pause, reminder hold, any key pauses, 20 s end screen
-- [ ] On-screen numbers checked against `research.md`
-- [ ] Archival photos found (§9): licenses checked, `photos/CREDITS.md`, no identifiable victims
-- [ ] **Storyboard approved**
+- [x] `shots.py` → `shots.json` → `storyboard.md` + `timeline.json`; shots 2–10 s, average 3–7 s
+- [x] Title pause, reminder hold, any key pauses, 20 s end screen
+- [x] On-screen numbers checked against `research.md`
+- [ ] Archival photos found (§9): licenses checked, `photos/CREDITS.md`, no identifiable victims (none planned: drawn only, no photos)
+- [x] **Storyboard approved** (standing: owner said to work autonomously, 2026-12-23)
 - [ ] In a cloud session: committed and pushed, `build-plan.md` written, owner asked to start a desktop session for the build (unless the desktop is off) (§10a)
 
 ## 5. Build (§7, §13)
