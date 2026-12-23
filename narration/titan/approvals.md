@@ -32,4 +32,5 @@
 
 ## Waiting for the owner
 - Full render `out/titan-full.mp4` (11:52.5) proofed 2026-12-23: "Looks great!"; the owner then asked for a comment CTA after the mid reminder and at the end.
-- CTA proof clip `out/titan-cta-proof.mp4` sent 2026-12-23; the full render with the new CTAs (12:07) waits for the owner’s OK on it.
+- CTA proof clip `out/titan-cta-proof.mp4` sent 2026-12-23; the owner approved it ("looks and sounds great") and asked for the full render, the description and the release files.
+- Final render `out/titan-full.mp4` (12:07.3, 21,819 frames, -14.2 LUFS) and `description.txt` copied to the release folder `15 Titan` and mirrored to Google Drive 2026-12-23. Not uploaded; Shorts not made.

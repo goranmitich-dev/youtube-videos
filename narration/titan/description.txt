@@ -1,0 +1,42 @@
+TITLE
+The Titan Submersible: Every Warning Was in Writing
+
+DESCRIPTION
+On June 18, 2023, a small submersible called Titan was diving to the wreck of the Titanic with five people on board. At 10:47 a.m. it sent a routine message to the ship above. It never answered again. Its carbon fiber hull had failed about 11,000 feet down.
+
+This wasn't a mystery. Almost every warning was written down years earlier: in an inspection report, in an industry letter, in the sub's own sensor data. This video walks through it as an engineer's project post-mortem: why carbon fiber, two hulls, scale models that imploded in testing, a build method that was never tested on a model, a safety factor of about 1.1 against a goal of 2.25, passengers renamed "mission specialists", a loud bang on dive 80, a winter in a parking lot, and what the NTSB found in the hull.
+
+Chapters
+0:00 A routine message, then silence
+0:47 Two and a half miles of water
+1:36 Why carbon fiber?
+2:36 The first hull, and the first warnings
+3:57 The second hull
+5:11 Passengers, renamed
+6:19 A safety system, read the wrong way
+7:21 Dive 80: a loud bang
+8:11 A winter outside
+8:54 The last dive
+9:55 What the hull showed
+10:42 The experimental syndrome
+
+Sources
+- NTSB Marine Investigation Report MIR-25-36, "Hull Failure and Implosion of Submersible Titan" (October 2, 2025): https://www.ntsb.gov/investigations/AccidentReports/Reports/MIR2536.pdf
+- U.S. Coast Guard Marine Board of Investigation, Report of Investigation into the loss of the submersible Titan (August 5, 2025), as cited in the NTSB report
+
+Investigators determine causes, not blame. Quotes on screen are from the NTSB report; document pages are summaries, not facsimiles. No one is named, and the failure itself is not shown.
+
+All visuals are original diagrams and 3D illustrations, not footage or photos of the accident.
+
+Music: "Echoes of Time v2" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
+
+Narration voice is AI-generated.
+
+Have a question about this video, or an idea for the next one? Drop me a comment. I love to hear from viewers.
+
+In memory of the five people on board Titan.
+
+#Titan #OceanGate #EngineeringFailure
+
+TAGS
+Engineered to Fail, Titan submersible, OceanGate, Titan sub, Titanic submersible, Titan implosion, carbon fiber hull, NTSB report, submersible disaster, engineering failure, engineering disaster, pressure vessel, safety factor, delamination, acoustic monitoring, strain gauge, mission specialist, Coast Guard, Titanic wreck, deep sea, project post-mortem, what went wrong
