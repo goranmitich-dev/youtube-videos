@@ -44,6 +44,7 @@ import { MtKitPreviews } from "./millennium/shots/KitPreview";
 import { MtPreviews } from "./millennium/three/Preview";
 import { Max737Compositions } from "./max737/Max737Video";
 import { MaxShortCompositions } from "./max737/Shorts";
+import { TitanCompositions } from "./titan/TitanVideo";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -81,6 +82,7 @@ export const RemotionRoot: React.FC = () => {
       <MtShortCompositions />
       <Max737Compositions />
       <MaxShortCompositions />
+      <TitanCompositions />
       <AiRaceCompositions />
       <RacePreviews />
       <KbPreviews />
