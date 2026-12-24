@@ -35,6 +35,7 @@ All files are in `public/<video>/sfx/`. Many are byte-identical copies, so each 
 | `public/molasses-alt/sfx/creak-slow.mp3` | 5.93 | Slow wood/steel creak under strain (mono) | vasa, molasses | vasa, molasses |
 | `public/gimli/sfx/cruise.mp3` | 10.03 | Jet cabin cruise hum | gimli | gimli |
 | `public/surfside/sfx/dawn.mp3` | 6.03 | Dawn ambience (birds, quiet) | hyatt (copy unused in surfside) | hyatt, surfside |
+| `public/titan/sfx/deep-hum.mp3` | 8.0 | Deep underwater hum: one slow low swell, not a steady bed (play once, don't loop) | titan | titan |
 | `public/aiteam/sfx/dominoes.mp3` | 6.03 | Dominoes tapping and falling in a chain | grid (copy unused in aiteam) | grid, aiteam |
 | `public/surfside/sfx/drawer.mp3` | 2.04 | Drawer sliding open | vasa, surfside | vasa, surfside |
 | `public/molasses-alt/sfx/drip-long.mp3` | 36.55 | Long drip / leak loop (36 s) | molasses | molasses |
@@ -48,6 +49,7 @@ All files are in `public/<video>/sfx/`. Many are byte-identical copies, so each 
 | `public/molasses-alt/sfx/gavel.mp3` | 2.04 | Gavel strike | molasses | molasses |
 | `public/gimli/sfx/gear.mp3` | 3.02 | Landing gear dropping, clunk | gimli | gimli |
 | `public/aiteam/sfx/generator.mp3` | 8.05 | Diesel generator running (loopable) | grid (copy unused in aiteam) | grid, aiteam |
+| `public/titan/sfx/grinder.mp3` | 3.0 | Short pass of a hand grinder on a hard surface | titan | titan |
 | `public/molasses-alt/sfx/groan.mp3` | 5.04 | Deep metal groan | molasses | molasses |
 | `public/surfside/sfx/gush.mp3` | 5.04 | Water gushing in | vasa, grid, surfside | vasa, grid, surfside |
 | `public/molasses-alt/sfx/harbor-long.mp3` | 42.03 | Same harbor bed, 42 s (loops cleanly) | molasses | molasses |
@@ -57,6 +59,7 @@ All files are in `public/<video>/sfx/`. Many are byte-identical copies, so each 
 | `public/max737/sfx/jet-spool.mp3` | 6.0 | Airliner engines spooling up for a takeoff roll, heard from a distance | max737 | max737 |
 | `public/aiteam/sfx/knock.mp3` | 2.04 | Door knock | grid (copy unused in aiteam) | grid, aiteam |
 | `public/soyuz11/sfx/launch.mp3` | 6.02 | Rocket launch / engine roar | orbit, ariane5, soyuz11 (copy unused in aiteam) | orbit, ariane5, aiteam, soyuz11 |
+| `public/titan/sfx/msg-tick.mp3` | 1.0 | Soft text-message tick | titan | titan |
 | `public/surfside/sfx/nightstreet.mp3` | 10.03 | Night city street, distant sirens | hyatt, orbit, surfside (copy unused in aiteam) | hyatt, orbit, aiteam, surfside |
 | `public/soyuz11/sfx/pages.mp3` | 3.02 | Paper pages flipping / rustle | gimli, grid, hyatt, orbit, ariane5, aiteam, surfside, molasses, soyuz11 | gimli, grid, hyatt, orbit, ariane5, aiteam, surfside, molasses, soyuz11 |
 | `public/hyatt/sfx/party.mp3` | 10.03 | Distant crowd and dance band (tea dance) | hyatt | hyatt |
@@ -88,6 +91,7 @@ All files are in `public/<video>/sfx/`. Many are byte-identical copies, so each 
 | `public/surfside/sfx/tear.mp3` | 3.03 | Tearing / cracking (nut pulling through, concrete crack) | hyatt, surfside | hyatt, surfside |
 | `public/gimli/sfx/tires.mp3` | 4.03 | Tire screech and blowout | gimli | gimli |
 | `public/surfside/sfx/tone.mp3` | 4.03 | Long sustained warning tone | gimli, grid, ariane5 (copy unused in hyatt, orbit, aiteam, surfside) | gimli, grid, hyatt, orbit, ariane5, aiteam, surfside |
+| `public/titan/sfx/tow.mp3` | 8.0 | Tow rope creaking with choppy water | titan | titan |
 | `public/max737/sfx/trim-stop.mp3` | 2.0 | Heavy metal wheel straining to a stop; the clunk is about 1.45 s (44 frames) in | max737 | max737 |
 | `public/max737/sfx/trim-wheel.mp3` | 4.0 | Mechanical trim wheel spinning, steady ratcheting clack | max737 | max737 |
 | `public/soyuz11/sfx/typewriter.mp3` | 3.03 | Typewriter typing | grid, hyatt, orbit, ariane5, aiteam, surfside, molasses, soyuz11 | grid, hyatt, orbit, ariane5, aiteam, surfside, molasses, soyuz11 |
@@ -155,6 +159,8 @@ The shared base is `src/gimli/three/World.tsx` (Scene3D, CameraSpec, toScreen) a
 | `Crane`, `Terminal` | src/keybridge/three/Harbor.tsx:671, :696 | Ship-to-shore container crane; container terminal along a quay with berth depth shading | position, h, boom / zEdge, deep, cranes |
 | `Track`, `Car`, `Cable` | src/airace/three/Track.tsx:177, :30, :106 | Endless scrolling race track with lanes and gantry; low-poly car in a lab color with brake lights; glowing cable between two cars that can snap | t, scroll, cars, cables / color, brake, spin / lit, draw, cut |
 | `Region` | src/airace/three/Region.tsx:241 | Dusk or night power region: data-center campuses, power plants, lines with flowing current, fault and blackout | mood, campus, dark, plants, lineFlow, fault, units |
+| `Sub`, `Hull`, `LayeredCylinder`, `Sphere` | src/titan/three/Sub.tsx:257, :124, :191, :225 | Toon submersible (white fairing, skids, one dark window; nobody inside); pressure hull alone (carbon cylinder, titanium rings and domes, bolts) with exploded view; cylinder built from nested layers; plain metal sphere hull | snow, outline / cyl, ringOff, domeOff, bolts, glue / layers, glue / r |
+| `Ocean`, `Studio`, `SupportShip`, `Platform`, `TowLine`, `ParkingLot` | src/titan/three/scenes.tsx:67, :79, :100, :169, :195, :238 | Open-sea scene by mood with `swell()`; neutral studio with optional table; generic support ship with stern ramp; launch platform with or without the sub; sagging tow line; winter parking lot with snow | mood, camera, frame / table / position, heading / sub, sink / a, b / snow |
 | `*Previews` | src/<video>/three/Preview.tsx | Test-still compositions of each video's 3D scenes (not in the video) | — |
 
 2D "scene" art (SVG, not 3D) in grid: `Street`, `Car`, `ControlRoom`, `Kitchen`, `WallClock`, `Snow` (src/grid/scenes.tsx:57, :172, :208, :297, :280, :17); `Room`, `Thermostat`, `LightSwitch`, appliances (src/grid/interiors.tsx:15, :219, :242); `DominoRow`, `DominoField` (src/grid/dominoes.tsx:13, :94). Hyatt: `HotelExterior`, `CityMap`, `Memorial` (src/hyatt/scenes.tsx:32, :174, :218).
@@ -262,6 +268,20 @@ Newest and best to copy: `grid/ui.tsx` (superset of vasa/gimli ui.tsx and the on
 | `LabPlate`, `Gauge`, `VBar` | src/airace/shots/parts.tsx:182, :208, :242 | Name plate in a lab color; semicircle gauge with red zone; labeled vertical bar |
 | `Icon` | src/airace/shots/parts.tsx:251 | Flat icon set: tower, plant, reactor, data center, chip, clipboard, gavel, book, phone and more |
 | `ChapterOpen`, `Panel`, `Toggle`, `LineChart`, `Gavel` | src/airace/shots/kit.tsx:9, :31, :44, :51, :76 | Chapter card that fades into the shot; made-up dashboard panel; toggle switch; simple line chart; gavel |
+
+**Titan (`src/titan/shots/kit.tsx`, `bits.tsx`)**
+
+| Name | File:line | What it does |
+|---|---|---|
+| `DepthColumn`, `DMark`, `diveD`, `Titanic`, `Capsule`, `ShipIcon`, `Bubble` | src/titan/shots/kit.tsx:123, :179, :201, :72, :88, :98, :109 | Depth scale from the surface to a wreck silhouette, with a zoomable view (`DV`, `mixDV`); depth markers; dive-track path; sub and ship icons; message bubble |
+| `WallSection` | src/titan/shots/kit.tsx:242 | Cross-section of a layered wall with glue lines: wrinkles, voids, porosity, a gap that opens, an inward bow |
+| `PlotFrame`, `humpD`, `depthLineD` | src/titan/shots/kit.tsx:350, :376, :388 | Plain plot axes; hump curves over time; a line against depth that can bend near one end (shapes only, no values) |
+| `TrafficLight`, `HitCounter`, `Meters` | src/titan/shots/kit.tsx:398, :415, :428 | Green/yellow/red light; event counter; row of channel meters, some dead |
+| `Badge`, `Seats` | src/titan/shots/kit.tsx:454, :469 | Job-title ID badge with no face or name; row of empty seats (stand-ins for people, §12) |
+| `QDoc`, `Cover`, `Folder`, `Row`, `CheckBox`, `Sticker`, `Pane` | src/titan/shots/kit.tsx:483, :503, :514, :540, :526, :659, :665 | Quote document with a source line; report cover in plain type; folder that opens; check/cross rows; sticker label; framed pane |
+| `CalStrip`, `BoltRing`, `HullSide`, `SubSide`, `SubSil` | src/titan/shots/kit.tsx:556, :625, :587, :606, :648 | Calendar strip; ring of bolts, any subset filled; side views of the hull and the sub; generic deep-sub silhouettes |
+| `CommentCard` | src/titan/shots/bits.tsx:58 | Comment call-to-action card for the spoken comment line (`public/titan/comment.mp3`, timings in `src/titan/remind.ts`: `COMMENT_STARTS`, `commentWord`) |
+| `DateType`, `Inset`, `SymptomCard`, `Big`, `Hdr` | src/titan/shots/bits.tsx:9, :20, :33, :44; kit.tsx:43 | Typed date tag; inset frame; numbered symptom card; big kinetic line; chapter header that sits on a shot (replaces a short title card) |
 
 ## 5. Scripts (`scripts/`)
 

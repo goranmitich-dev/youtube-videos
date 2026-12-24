@@ -55,7 +55,7 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 - [ ] Owner told the files are ready; once they've uploaded, record the YouTube ID in `CHANNEL-LOG.md`
 
 ## 9. Wrap-up (§15)
-- [ ] "Lessons from video N" in `PLAYBOOK-HISTORY.md`; each rule folded into its playbook topic
-- [ ] New reusable parts and sounds added to `ASSETS.md`
-- [ ] `timings.csv` compared with the speed table (§10a); table updated if a rate moved
+- [x] "Lessons from video N" in `PLAYBOOK-HISTORY.md`; each rule folded into its playbook topic
+- [x] New reusable parts and sounds added to `ASSETS.md`
+- [x] `timings.csv` compared with the speed table (§10a); table updated if a rate moved
 - [ ] At release, +7 and +28 days: `PERFORMANCE.md` refreshed with one line on what we learned

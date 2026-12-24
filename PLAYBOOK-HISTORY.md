@@ -135,3 +135,16 @@ The record of what each video taught us, in order. **Every rule here has been fo
 - **Build:** 149 shots; full render 7.1 min at 52 fps on the desktop (concurrency 12); five Shorts rendered one at a time, audio muxed from the finished full video.
 - **Release:** full video, description and five Shorts in `Videos\Engineered to Fail\14 737 MAX`; the owner uploads by hand.
 
+## Lessons from video 15 (Titan submersible, 12:07)
+
+- **Topic to approved video in one day.** The owner approved the script with "move forward as autonomously as possible". Voiceover and storyboard went ahead without separate approvals, all shots were built and self-checked without review rounds, and the owner's first look was the full render ("Looks great!"). The owner made five decisions in all: topic, script, the proof, the comment clip, the Shorts.
+- **The cloud can do the timing steps.** whisperX medium ran at 1.85× realtime on the 4-core cloud machine (6.1 min for 11:22 of voice), about the desktop's rate. So the cloud session transcribed, realigned and wrote the storyboard with real times, and the desktop session started straight at the build with nothing to re-time.
+- **`segment-fixes.json` matches by substring.** A fix for the one-word sentence "Three." would also have hit "twenty twenty-three." Give one-word sentences their windows directly in `voiceover.json` before realigning, and keep `match` strings long enough to be unique.
+- **A primary source can be blocked.** The Coast Guard sites refuse automated requests even with the hosts allowed, so the NTSB final report was the only primary source read. One quoted line that couldn't be confirmed at its source was cut before recording, not kept with a caveat.
+- **Storyboard flags clear fastest by merging.** The first pass had 13 shots of 2 s or less, nearly all one-line title cards. Turning each card into a header on the next shot, or into a beat of the shot before, cleared them without changing the script. A `pause_after` on a shot makes that shot the music-only one, so the sentence before it needs its own shot.
+- **A hard sensitivity brief held up.** No people, no wreckage, no implosion animation and no impact sounds: the failure is one wall-section line diagram, the people on board are five empty seats, staff are job-title badges, and the silent shots carry music only. The owner asked for no changes to any of it.
+- **Comment call to action** (owner, 2026-12-23): a short spoken line asking for questions and video ideas, with a `CommentCard`, after the mid-video reminder and before the end card. It added 15 s (11:52 → 12:07). One clip, 58 credits, used twice.
+- **Sound:** 17 library sounds and four new ones (msg-tick, deep-hum, grinder, tow) at 8 credits each. `deep-hum` came out as one slow swell, not a steady bed, so it plays once per descent over the underwater loop.
+- **Build:** 152 shots; full render 7.3 min at 50–52 fps on the desktop (concurrency 12), four full renders in all; five Shorts rendered in 22–33 s each.
+- **Spend:** 5,768 credits (≈ $1.15): voiceover 5,678, comment clip 58, sound effects 32.
+- **Release:** full video, description and five Shorts in `Videos\Engineered to Fail\15 Titan`, mirrored to Google Drive; the owner uploads by hand.

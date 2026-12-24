@@ -26,7 +26,7 @@ The ones that cost us a redo when forgotten. Details are in the sections below.
 9. **American English** everywhere.
 10. **QA every full render** with flicker-check, zfight-check, sweep sheets, a loudness scan and `finish-audio.sh` (§10). Render one job at a time.
 11. **Sound files:** never use `stamp.mp3` (a 10 ms click); stamps use `ink-stamp`, placed in a narration pause (§8).
-12. **Run each step where it's fastest:** renders, stills, whisperX and audio renders go on the desktop; in a cloud session, push and hand off at the build unless the owner says the desktop is off. Wrap every slow step in `scripts/timed.mjs` (§10a).
+12. **Run each step where it's fastest:** renders, stills and audio renders go on the desktop; whisperX runs about as fast in the cloud, so a cloud session times the voiceover and writes the real storyboard, then pushes and hands off at the build unless the owner says the desktop is off. Wrap every slow step in `scripts/timed.mjs` (§10a).
 13. **Keep the notes current:** update `CHANNEL-LOG.md` at each milestone, and fold each video's lessons into this playbook when it wraps (§15).
 14. **Chapter titles are for viewers:** name what happens in each chapter; never production labels such as "Hook", "What we're doing" or "End" (§11).
 15. **One version per video, and upload only the latest:** one session builds a video. Before any upload, check that the file was rendered after the last approved change to `src/<video>`; never send a draft prepared before the owner's notes (§11).
@@ -80,7 +80,7 @@ The ones that cost us a redo when forgotten. Details are in the sections below.
 - **Out folder:** `out/` is gitignored. Rendered videos and thumbnails live only there (and in what was sent to the owner).
 - **Unattended mode:** after the storyboard, the owner often gives standing approvals (build all chapters without waiting, self-QA, send each for an optional look, fix notes in one batch). Write them in `narration/<video>/approvals.md` with caps per item and a spend log; `narration/hyatt/approvals.md` is the template.
 - **Standing OK for private uploads:** when the owner says "send them to YouTube as private when ready", upload the main video and Shorts as private after QA without asking again. Shorts normally go for review first, unless the owner says otherwise for that video ("cut the Shorts then upload").
-- **Network:** if a primary source's host is blocked, propose adding the exact hosts to the environment (`update_environment`); don't settle for secondary sources.
+- **Network:** if a primary source's host is blocked, propose adding the exact hosts to the environment (`update_environment`); don't settle for secondary sources. Some sites refuse automated requests even when allowed (the Coast Guard's, Titan video): then use the other primary report, and cut any quote that can't be confirmed at its source.
 
 ## 3. Project layout (per video)
 
@@ -128,6 +128,7 @@ For a new video, create `narration/<video>/`, `public/<video>/` and `src/<video>
   - Transcribe: `./transcribe.sh public/<video>/voiceover.wav --model medium --initial_prompt "Vasa, Gustav Adolf, ..."` writes `voiceover.json` with `word_segments`.
   - Script-accurate captions: `.venv-whisperx/bin/python scripts/align-script.py narration/<video>/narration-full.txt public/<video>/voiceover.json public/<video>/voiceover.captions.json`. This uses the approved wording with whisperX timings, and lists differences: check them; mismatches usually mean a misread line to re-record.
   - **Numbers break the timings.** whisperX writes spoken numbers as digits ("7,682", "1.77"), and its aligner can't place digits, so the words around them get squeezed into a fraction of a second. Whisper's segment windows can also end too early in number-heavy passages. Fix (Gimli video): spell the numbers back as words with `scripts/realign-words.py <wav> public/<video>/voiceover.json narration/<video>/numbers.json`, and where a sentence's timing is still too short, set its window from the real pauses (`ffmpeg -af silencedetect=n=-40dB:d=0.25`) in `narration/<video>/segment-fixes.json`. Then check words per second per sentence: anything over ~5 w/s or a gap over 2 s is suspect.
+  - **`segment-fixes.json` matches by substring**, on every segment. Keep each `match` long enough to be unique: "three." also hits "twenty twenty-three." For a one-word sentence ("Three."), set its window directly in `voiceover.json` before realigning (Titan video).
   - **Speech text:** write numbers in the ElevenLabs prompt the way they should be said ("seven-sixty-seven", "Flight one forty-three", "nineteen eighty-three", "C, G, A, U, N"); captions keep the script's wording.
   - Narration text from the script: `awk '/^## 1\. Hook/{f=1} /^## Notes for proofing/{f=0} f' narration/<video>/script.md | grep -v -E '^(##|\*\[|---)' | sed 's/\*//g' > narration/<video>/narration-full.txt`
 - **Cost:** about **0.5 credit per character** on eleven_v4 (Soyuz 10,048 characters → 5,021 credits; Key Bridge 11,934 → 5,964).
@@ -142,7 +143,8 @@ For a new video, create `narration/<video>/`, `public/<video>/` and `src/<video>
   - Chapters, then one entry per shot.
   - `cue` is a sentence number or `S#:word`; `type` is 3D, 2D, Title card or End card; then `visual` and `text`.
   - `beat: true` marks an event inside the previous shot.
-  - `pause_after` (seconds) adds a music-only gap.
+  - `pause_after` (seconds) adds a music-only gap. On a shot entry, that shot becomes the music-only one, so the sentence before it needs its own shot.
+  - **Clearing short-shot flags:** a one-line title card under 2 s becomes a header on the next shot or a beat of the shot before (Titan: 13 flags cleared this way).
   - `end_tail_seconds` sets the tail after the last line.
 - Generate: `python3 scripts/storyboard.py narration/<video>/shots.json public/<video>/voiceover.captions.json narration/<video>/storyboard.md public/<video>/timeline.json`.
 - **Pacing target:** a new visual every 3–7 s (Vasa averaged 4.7 s over 101 shots and 21 beats).
@@ -271,17 +273,17 @@ A Claude session runs every step on the machine it was started on: a cloud sessi
 |---|---|---|---|
 | Research, script, fact check | Anywhere (the cloud is fine, and works while the desktop is off) | Read the primary report first (§4) | — |
 | Voiceover | Anywhere: ElevenLabs does the work | ElevenLabs MCP, one flow, all parts at once | parts arrive in seconds |
-| Transcription and alignment | Desktop | whisperX medium through `scripts/nosk-run.py` (`transcribe.ps1`) | 9.5 min of voice in 4.9 min (≈ 1.9× realtime); AI race 11.2 min in 4.5 min (2.5×) |
+| Transcription and alignment | Anywhere: the cloud is about as fast | whisperX medium (`transcribe.sh`; on the desktop through `scripts/nosk-run.py`, `transcribe.ps1`) | desktop: 9.5 min of voice in 4.9 min (≈ 1.9× realtime); AI race 11.2 min in 4.5 min (2.5×). Cloud (4 cores): Titan 11.4 min in 6.1 min (1.85×) |
 | Storyboard and timeline | Anywhere | `storyboard.py` | seconds |
 | 3D/2D build | Desktop | Batch stills after each chapter (`stills.mjs`) | ≈ 2.4 s per still (Key Bridge: 3.6 s) |
-| Chapter and full renders | **Desktop** | `--concurrency=12`, one job at a time | 36–41 fps; 737 MAX (light toon 3D, mostly 2D) 52 fps; heavy 3D (AI race track and region) 26 fps (cloud: 4.8–11.5 fps) |
+| Chapter and full renders | **Desktop** | `--concurrency=12`, one job at a time | 36–41 fps; 737 MAX and Titan (light toon 3D, mostly 2D) 50–52 fps; heavy 3D (AI race track and region) 26 fps (cloud: 4.8–11.5 fps) |
 | Fixes after review | Desktop | Re-render only the changed `--frames` range; audio-only changes as `--codec=wav` + mux | wav for a whole video: 3 min 49 s (cloud: 5–6 min) |
 | QA scripts | Where the render is | flicker-check and zfight-check on the render; zfight test on 96 frames before a full re-render | 19 heat maps in ≈ 40 s |
 | Audio finishing | Where the render is | `finish-audio.sh` (Git Bash on Windows) | seconds |
-| Shorts | Desktop | Render all clips in one session; sound from the finished video | 20–28 fps (3D: 11–18); 5 Key Bridge Shorts in 4.5 min; 10 Shorts with audio and finishing in 9.7 min |
+| Shorts | Desktop | Render all clips in one session; sound from the finished video | 20–28 fps (3D: 11–18); 5 Key Bridge Shorts in 4.5 min; 5 Titan Shorts (mostly 2D) in 22–33 s each; 10 Shorts with audio and finishing in 9.7 min |
 | Release files | Desktop | Copy the full video, `description.txt` and Shorts into the release folder (§11), then mirror it to the Google Drive folder; the owner uploads by hand (2026-12-17) | 961 MB for 12 videos in about a minute |
 
-**The rule:** thinking steps (research, script, voiceover, storyboard, description, upload) run wherever the session is. **CPU steps (whisperX, stills, every render, the QA on a render) run on the desktop.** When a cloud session reaches the build (storyboard approved), it commits and pushes, writes `narration/<video>/build-plan.md` for the hand-off, and tells the owner to start a desktop session. It keeps going in the cloud only if the owner says the desktop is off or busy. Then it plans for about 5 fps: tell the owner the expected time first (frames ÷ 5).
+**The rule:** thinking steps (research, script, voiceover, storyboard, description, upload) run wherever the session is. **Render steps (stills, every render, the QA on a render) run on the desktop.** whisperX is the exception: the cloud runs it at about the desktop's rate (Titan: 1.85× realtime), so a cloud session transcribes, realigns and writes the storyboard with real times, and the desktop has nothing to re-time. When a cloud session reaches the build (storyboard approved), it commits and pushes, writes `narration/<video>/build-plan.md` for the hand-off, and tells the owner to start a desktop session. It keeps going in the cloud only if the owner says the desktop is off or busy. Then it plans for about 5 fps: tell the owner the expected time first (frames ÷ 5).
 
 **The laptop (8 cores):** no timing yet; the owner asked for a benchmark the next time a session runs on it. Plug it in and close other apps, then run (about 10–20 min):
 
