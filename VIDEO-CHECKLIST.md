@@ -10,7 +10,7 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 ## 2. Research and script (§4)
 - [ ] `research.md`: fact table from the main sources
 - [ ] Primary source read (the official final report); corrections recorded in `research.md`
-- [ ] `script.md`: hook, framing, chapters, syndrome chapter, two like-and-subscribe lines, end line; length at ~175–180 wpm
+- [ ] `script.md`: hook, framing, chapters, syndrome chapter, two like-and-subscribe lines, the comment call to action (after the mid reminder and before the end card), end line; length at ~175–180 wpm
 - [ ] Sensitivity rules written in the script header, if people died (§12)
 - [ ] **Script approved**
 

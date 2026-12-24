@@ -21,7 +21,7 @@ The ones that cost us a redo when forgotten. Details are in the sections below.
 4. **Check facts against the primary source** (the official investigation report) before the script goes for approval (§4).
 5. **Every video stands alone:** never refer to earlier videos (§1).
 6. **Disasters with deaths:** follow the sensitivity rules (§12).
-7. **Two like-and-subscribe reminders** (each its own clip) and **20 s of end-screen space** in every video (§1).
+7. **Two like-and-subscribe reminders** (each its own clip), **a comment call to action after each**, and **20 s of end-screen space** in every video (§1).
 8. **No thumbnails unless asked**; the owner makes them (§11). Every upload is tagged **"Engineered to Fail"** (exact spelling); tags stay under 500 characters (§11).
 9. **American English** everywhere.
 10. **QA every full render** with flicker-check, zfight-check, sweep sheets, a loudness scan and `finish-audio.sh` (§10). Render one job at a time.
@@ -49,6 +49,7 @@ The ones that cost us a redo when forgotten. Details are in the sections below.
 - **Like-and-subscribe reminders (owner's request, every video from now on):** two per video, each spoken by the narrator *and* shown with an animated demo of liking and subscribing.
   - **First: about a third of the way in,** at a natural chapter break (Gimli: end of chapter 4, shot 56). Line: "If you're liking this video, please hit like and subscribe. It's a free way to support this channel."
   - **Second: at the end,** over or just before the end card: a short ask to like and subscribe.
+- **Comment call to action (owner, 2026-12-23: every video from Titan on):** one spoken clip, played twice: right after the mid-video reminder and just before the end card, with the `CommentCard` (`src/titan/shots/bits.tsx`). Line: "Have a question about this video, or an idea for our next video? Drop me a comment! I love to hear from our viewers!" Record it with the voiceover (about 6.7 s, about 58 credits); it adds about 15 s to the video. The line is the same in every video, so the Titan clip (`public/titan/comment.mp3`, `comment.words.json`) can be copied at no cost.
   - **Visual:** reuse `LikeSubscribe` in `src/gimli/shots/Chapter4.tsx`: an "ENJOYING THE STORY?" card, LIKE / SUBSCRIBE / bell buttons, and a cursor that clicks each one on the spoken word ("like", "subscribe", "support"), with bursts and SUBSCRIBE turning to a gray "SUBSCRIBED ✓".
   - **Audio:** record the line as its own clip (`public/<video>/remind.mp3`, same voice and model; about 100 credits) and play it in a `hold_after` gap in shots.json (`hold_seconds` ≈ clip length + 0.4 s), so the main narration doesn't need re-recording. Caption it by adding its word timings as extra caption pages (see `REMIND_WORDS` in Chapter4.tsx and `src/gimli/Captions.tsx`).
   - Plan both reminders in the script and storyboard from the start.
