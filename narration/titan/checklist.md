@@ -45,11 +45,11 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 - [x] Full render (one job at a time), run through `scripts/timed.mjs`; fixes re-render only the changed frames or the audio
 - [x] flicker-check (hits only on cuts/beats), zfight-check, 4 s sweep sheets, photos and title cards spot-checked
 - [x] Loudness steps ≤ 1.5 dB at chapter changes; `finish-audio.sh` → about -14 LUFS, peak ≤ -1 dBFS
-- [ ] **Full video approved**
+- [x] **Full video approved** (proof approved 2026-12-23: "looks and sounds great")
 
 ## 8. Publish (§11)
 - [x] Description (chapters named for viewers, no "Hook"/"End"; sources, photo credits, music credit), titles, tags
-- [ ] Shorts cut (vertical), audio from the full video; **Shorts approved** (unless the owner said to skip review)
+- [x] Shorts cut (vertical), audio from the full video; **Shorts approved** (unless the owner said to skip review)
 - [ ] Upload file rendered **after** the last approved change to `src/<video>` (compare with `git log -1`); one version per video (playbook rule 15)
 - [x] Release files on the desktop (full video and description 2026-12-23; five Shorts 2026-12-23): full MP4 (after `finish-audio.sh`), `description.txt` (title, description, tags), vertical Shorts (playbook §11). **No uploads: the owner releases by hand; YouTube gets the full video only, Shorts go to other platforms**
 - [ ] Owner told the files are ready; once they've uploaded, record the YouTube ID in `CHANNEL-LOG.md`
