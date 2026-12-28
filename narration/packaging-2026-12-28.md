@@ -88,6 +88,8 @@
 
 ---
 
+**Ready-to-paste image prompts for all four:** `thumbnail-prompts-2026-12-28.md`.
+
 ## How to judge it
 - Release one at a time, a few days apart.
 - Compare CTR at about 1,000 impressions. The current average is 2.5%; the target for these is **4% or more**, which is what the satellite video reached (549 impressions).
