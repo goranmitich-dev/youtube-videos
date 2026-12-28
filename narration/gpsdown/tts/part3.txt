@@ -1,0 +1,35 @@
+Sunday. In Colorado, they've found it. The fix is small. They usually are.
+
+And sending it is fast. In twenty sixteen, once the operators had good data, they re-uploaded fifteen satellites in an hour and a half. The whole constellation is an afternoon's work.
+
+Monday, the flags come off. GPS is back. One week, almost to the hour.
+
+Except it isn't over. Because some receivers didn't just lose the signal. They choked on it.
+
+April twenty nineteen. The week counter inside the GPS signal rolled over to zero. On schedule. Announced years ahead. That night, New York City's wireless network went down. About ten city agencies depended on it. It was out for eleven days. And the city's own review said a firmware update would have prevented it.
+
+So the signal comes back on Monday. The last receiver comes back whenever somebody drives out to it with a laptop.
+
+What does a week like that cost?
+
+The best American estimate is about a billion dollars a day, and up to half again as much during spring planting. But read the fine print. That study assumed every satellite system failed, not just GPS. It's an average over a month. And its own authors call it a rough order of magnitude.
+
+Britain ran the numbers for seven days. Seven point six billion pounds. Most of it on the roads, in the ports, and in the emergency services.
+
+Ours is milder than both, because the other systems stayed up. So I'll say billions, and I'll say that I'm guessing.
+
+Not a catastrophe. A very expensive week, caused by a handful of wrong numbers.
+
+Here's what bothers me. Almost none of this needs new science.
+
+One. Check the upload before it goes. That was the recommendation after twenty sixteen. Test the numbers on the ground, before they're sent to a satellite. And the ground system itself is old. Its replacement was canceled in April twenty twenty-six, after years of delays and more than six billion dollars.
+
+Two. Don't trust one voice. A receiver that hears four systems can notice when one of them is lying. Your phone already listens to five. A lot of critical equipment listens to one.
+
+Three. Buy the clock. A better clock in a cell tower turns a one-day problem into a one-month problem.
+
+Four. Build a backup that isn't a satellite. America had one. It was called Loran, a chain of radio towers on the ground. The Coast Guard switched it off on February eighth, twenty ten. In twenty eighteen, Congress passed a law ordering a new ground-based backup within two years. It came with six words attached. Subject to the availability of appropriations.
+
+It hasn't been built. Britain, meanwhile, put seventy-one million pounds into its own version in twenty twenty-five.
+
+Five. Keep the old stuff. That airport in Estonia got its flights back with an old-fashioned radio beacon. It took about a month.

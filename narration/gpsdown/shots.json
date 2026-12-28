@@ -1,0 +1,1440 @@
+{
+ "title": "What If GPS Went Down for a Week? (working title)",
+ "notes": "cue = sentence number (S#) from the voiceover (sentences.txt), optionally with a word. SCENARIO shots carry the day counter (DAYBAR); REAL shots carry a gold 'REAL · year' tag and never the day counter.",
+ "end_tail_seconds": 0,
+ "shots": [
+  {
+   "chapter": "Monday, 4:30 p.m.: a routine upload"
+  },
+  {
+   "cue": "S1",
+   "type": "2D",
+   "visual": "Dusk over a low building with a big dish antenna beside it, Colorado foothills behind (flat toon side view). DAYBAR appears: DAY 0 · MONDAY.",
+   "text": "SCENARIO · MONDAY, 4:30 p.m. · COLORADO"
+  },
+  {
+   "cue": "S2",
+   "type": "3D",
+   "visual": "ORBIT3D: from the dish, a thin beam climbs to one satellite high above the Earth; small number packets ride up the beam.",
+   "text": "ROUTINE UPLOAD · 12,550 MILES UP"
+  },
+  {
+   "cue": "S3",
+   "type": "2D",
+   "visual": "UPLOAD card: the rows of numbers look normal; one row quietly turns amber.",
+   "text": "THE UPDATE IS WRONG"
+  },
+  {
+   "cue": "S4",
+   "type": "2D",
+   "visual": "CONSOLE: empty chairs, every screen green.",
+   "text": "NOBODY KNOWS"
+  },
+  {
+   "cue": "S6",
+   "type": "3D",
+   "visual": "SAT close up, calmly broadcasting; a faint amber tint creeps into its ping.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S7",
+   "type": "3D",
+   "visual": "ORBIT3D wide: the amber spreads from that one satellite around the rings until all of them are amber; DAYBAR ticks to DAY 1.",
+   "text": "BY TOMORROW: EVERY GPS SATELLITE"
+  },
+  {
+   "cue": "S8",
+   "type": "2D kinetic",
+   "visual": "The SCENARIO tag enlarges to fill a card; under it a row of empty gold REAL tags waits.",
+   "text": "THIS WEEK HASN'T HAPPENED"
+  },
+  {
+   "cue": "S9",
+   "type": "2D",
+   "visual": "The REAL tags fill with years one by one: 2014, 2016, 2018, 2019, 2022, 2024.",
+   "text": "EVERY PIECE OF IT HAS",
+   "beat": true
+  },
+  {
+   "cue": "S10",
+   "type": "2D",
+   "visual": "Four small panels fill in on the words. Panel 1: a ring of satellites, half of them amber.",
+   "text": "REAL · 2016 · HALF THE CONSTELLATION"
+  },
+  {
+   "cue": "S11",
+   "type": "2D",
+   "visual": "Panel 2: a satellite icon with a ghost copy of itself far off to the side, a dashed line between them.",
+   "text": "REAL · 2014 · OFF BY 100 MILES",
+   "beat": true
+  },
+  {
+   "cue": "S12",
+   "type": "2D",
+   "visual": "Panel 3: two identical control boxes, A and B; both show the same error mark.",
+   "text": "REAL · 2018 · THE BACKUP FAILED TOO",
+   "beat": true
+  },
+  {
+   "cue": "S13",
+   "type": "2D",
+   "visual": "Panel 4: a week strip of seven blank days.",
+   "text": "REAL · 2019 · A WEEK OF SILENCE",
+   "beat": true
+  },
+  {
+   "cue": "S14",
+   "type": "2D",
+   "visual": "A blank incident form headed PRE-MORTEM; a pen writes EVENT: GPS OUTAGE, CAUSE: BAD UPLOAD, LENGTH: ONE WEEK.",
+   "text": "A FAILURE WE CAN STUDY FIRST"
+  },
+  {
+   "cue": "S15",
+   "type": "2D",
+   "visual": "A week strip, MON to MON, eight boxes; a small gold REAL tag with a year drops onto each day in turn.",
+   "text": "DAY BY DAY · A REAL DATE ON EVERY STEP"
+  },
+  {
+   "cue": "S16",
+   "type": "2D",
+   "visual": "Two columns of icons: WHAT YOU'D GUESS (power plant, stock ticker) and WHAT BREAKS (covered with question marks).",
+   "text": "NOT THE THINGS YOU'D GUESS"
+  },
+  {
+   "pause_after": "S17",
+   "seconds": 3.5,
+   "type": "Title card",
+   "visual": "Title card over the Earth and its ring of satellites, music only.",
+   "text": "WHAT IF GPS WENT DOWN FOR A WEEK?"
+  },
+  {
+   "chapter": "How GPS really works"
+  },
+  {
+   "cue": "S18",
+   "type": "3D",
+   "visual": "ORBIT3D, slow orbit of the camera: six rings, about thirty satellites. A height bar to the side.",
+   "text": "ABOUT 30 SATELLITES · 12,550 MILES UP"
+  },
+  {
+   "cue": "S19",
+   "type": "3D",
+   "visual": "SAT close up; a cutaway window shows a small glowing clock inside.",
+   "text": "ATOMIC CLOCKS ON BOARD"
+  },
+  {
+   "cue": "S20",
+   "type": "3D",
+   "visual": "The satellite sends rings of signal toward Earth; each ring carries a small two-line message.",
+   "text": "\"HERE I AM\" · \"THIS IS THE TIME\""
+  },
+  {
+   "cue": "S22",
+   "type": "2D",
+   "visual": "PHONE at the bottom; four satellites above; four signal lines arrive at slightly different times, each with a tiny stopwatch; four circles cross at one point.",
+   "text": "FOUR SATELLITES · FOUR ARRIVAL TIMES · ONE POSITION"
+  },
+  {
+   "cue": "S23",
+   "type": "2D",
+   "visual": "A ruler one foot long; a pulse of light crosses it while a counter shows 0.000000001 s.",
+   "text": "1 BILLIONTH OF A SECOND = ABOUT 1 FOOT"
+  },
+  {
+   "cue": "S24",
+   "type": "2D",
+   "visual": "The four-circle diagram again: one satellite's clock is nudged, its circle grows, and the crossing point slides off the street.",
+   "text": "1 MILLIONTH OF A SECOND = 1,000 FEET OFF"
+  },
+  {
+   "cue": "S25",
+   "type": "3D",
+   "visual": "SAT close up, turning; a question mark over it.",
+   "text": "THE PART NOBODY TELLS YOU"
+  },
+  {
+   "cue": "S27",
+   "type": "3D",
+   "visual": "ORBIT3D: the dish in Colorado lights up; a beam reaches the satellite.",
+   "text": "THEY'RE TOLD",
+   "beat": true
+  },
+  {
+   "cue": "S28",
+   "type": "2D",
+   "visual": "CONSOLE wall display: a world map with tracking stations as dots, a predicted orbit curve, and a clock-drift line; then the UPLOAD card assembles from them.",
+   "text": "TRACK · PREDICT · UPLOAD"
+  },
+  {
+   "cue": "S29",
+   "type": "2D",
+   "visual": "A 24-hour dial; a tick mark per satellite goes around it once.",
+   "text": "ONCE A DAY, EACH SATELLITE"
+  },
+  {
+   "cue": "S30",
+   "type": "3D",
+   "visual": "ORBIT3D: under each satellite hangs a small sheet of paper.",
+   "text": "30 SATELLITES READING FROM A SCRIPT"
+  },
+  {
+   "cue": "S32",
+   "type": "2D",
+   "visual": "The sheets trace back down thin lines to the one building with the dish.",
+   "text": "THE SCRIPT IS WRITTEN ON THE GROUND"
+  },
+  {
+   "cue": "S33",
+   "type": "2D",
+   "visual": "A satellite icon; out of it comes a clock face instead of a map pin.",
+   "text": "ONE MORE THING: THE TIME"
+  },
+  {
+   "cue": "S35",
+   "type": "2D",
+   "visual": "Three icons light in turn, each with a small clock wired to a GPS puck: TOWER.",
+   "text": "CELL TOWERS"
+  },
+  {
+   "cue": "S36",
+   "type": "2D",
+   "visual": "A substation icon.",
+   "text": "POWER COMPANIES",
+   "beat": true
+  },
+  {
+   "cue": "S37",
+   "type": "2D",
+   "visual": "A trading-floor ticker board.",
+   "text": "STOCK EXCHANGES",
+   "beat": true
+  },
+  {
+   "cue": "S38",
+   "type": "2D",
+   "visual": "A map pin shrinks to the corner; the clock grows to fill the card.",
+   "text": "MOSTLY NOT ABOUT THE MAP"
+  },
+  {
+   "chapter": "Day 0: the upload nobody caught"
+  },
+  {
+   "cue": "S39",
+   "type": "2D",
+   "visual": "DAYBAR full width for a moment: DAY 0 · MONDAY lit.",
+   "text": "SCENARIO · DAY 0 · MONDAY"
+  },
+  {
+   "cue": "S41",
+   "type": "3D",
+   "visual": "ORBIT3D: one old satellite, drawn a little weathered, gets a RETIRED tag and its ping stops.",
+   "text": "AN OLD SATELLITE IS RETIRED"
+  },
+  {
+   "cue": "S43",
+   "type": "2D",
+   "visual": "A flow diagram: CONSTELLATION LIST (one row struck out) feeds GROUND SOFTWARE, which feeds UPLOAD. The software box stumbles (a small jolt) and the UPLOAD card's rows turn amber.",
+   "text": "THE GROUND SOFTWARE TRIPS"
+  },
+  {
+   "cue": "S44",
+   "type": "2D",
+   "visual": "A graph: error against time. The line starts on zero and curves slowly upward past a dashed limit.",
+   "text": "STARTS SMALL · GROWS"
+  },
+  {
+   "cue": "S46",
+   "type": "3D",
+   "visual": "ORBIT3D: the dish beams to one satellite (it turns amber), then the next, then the next; a counter of satellites uploaded.",
+   "text": "UPLOADS GO OUT ON SCHEDULE"
+  },
+  {
+   "cue": "S48",
+   "type": "2D",
+   "visual": "A gold REAL card slides in over a dimmed orbit view.",
+   "text": "REAL · JANUARY 2016"
+  },
+  {
+   "cue": "S49",
+   "type": "3D",
+   "visual": "SAT close up, older and weathered, its ping fading out.",
+   "text": "REAL · 2016 · THE OLDEST GPS SATELLITE IS RETIRED · 25 YEARS OLD"
+  },
+  {
+   "cue": "S51",
+   "type": "2D",
+   "visual": "The same flow diagram with a REAL frame: the software box flags, the upload turns amber. A quote line under it.",
+   "text": "REAL · 2016 · \"AN ISSUE IN THE ... GROUND SOFTWARE\" (U.S. AIR FORCE)"
+  },
+  {
+   "cue": "S52",
+   "type": "2D",
+   "visual": "A ring of 31 small satellites; 15 turn amber one by one while a clock runs to 8 h.",
+   "text": "REAL · 2016 · 15 SATELLITES · 8 HOURS"
+  },
+  {
+   "cue": "S53",
+   "type": "2D",
+   "visual": "A big number on a mono data card.",
+   "text": "THE ERROR: 13 MICROSECONDS"
+  },
+  {
+   "cue": "S54",
+   "type": "2D",
+   "visual": "Under it: 0.000013 s.",
+   "text": "13 MILLIONTHS OF A SECOND",
+   "beat": true
+  },
+  {
+   "cue": "S55",
+   "type": "2D",
+   "visual": "A meeting-room wall clock and an empty conference table with coffee cups; the clock's second hand barely moves.",
+   "text": ""
+  },
+  {
+   "cue": "S56",
+   "type": "2D",
+   "visual": "A horizontal bar: a tiny green segment marked PROMISED: 40 BILLIONTHS OF A SECOND.",
+   "text": "REAL · THE PROMISE: 40 NANOSECONDS"
+  },
+  {
+   "cue": "S57",
+   "type": "2D",
+   "visual": "The bar zooms out and out; a red segment runs far past the green one.",
+   "text": "325 TIMES PAST THE LIMIT",
+   "beat": true
+  },
+  {
+   "cue": "S58",
+   "type": "2D",
+   "visual": "CONSOLE: empty chairs, green screens; then a desk phone starts to blink.",
+   "text": "REAL · 2016 · THE OPERATORS DIDN'T CATCH IT"
+  },
+  {
+   "cue": "S59",
+   "type": "2D",
+   "visual": "A report page with one sentence highlighted.",
+   "text": "\"UNAWARE OF THE PROBLEM UNTIL EXTERNAL USER REPORTS ARRIVED\" · TECHNICAL REVIEW, 2016"
+  },
+  {
+   "cue": "S60",
+   "type": "2D",
+   "visual": "Split card. Left: a map pin, steady, green check. Right: a clock, amber.",
+   "text": "2016: POSITIONS RIGHT · TIME WRONG"
+  },
+  {
+   "cue": "S62",
+   "type": "2D",
+   "visual": "The two sides swap: the pin turns amber and starts to slide.",
+   "text": "OURS: THE OTHER KIND",
+   "beat": true
+  },
+  {
+   "cue": "S63",
+   "type": "2D",
+   "visual": "A gold REAL card.",
+   "text": "REAL · APRIL 2014"
+  },
+  {
+   "cue": "S65",
+   "type": "3D",
+   "visual": "ORBIT3D redrawn with a different, 24-satellite constellation on three rings (so it doesn't read as GPS).",
+   "text": "REAL · 2014 · RUSSIA'S SYSTEM: GLONASS"
+  },
+  {
+   "cue": "S66",
+   "type": "3D",
+   "visual": "All of its satellites turn amber in the same instant.",
+   "text": "EVERY SATELLITE · THE SAME MOMENT"
+  },
+  {
+   "cue": "S67",
+   "type": "3D",
+   "visual": "Each satellite grows a ghost copy displaced along its orbit, with a dashed measure line.",
+   "text": "WRONG BY UP TO 120 MILES"
+  },
+  {
+   "cue": "S68",
+   "type": "2D",
+   "visual": "A clock runs 10 hours; the ring returns to white.",
+   "text": "REAL · 2014 · ABOUT 10 HOURS"
+  },
+  {
+   "cue": "S69",
+   "type": "2D",
+   "visual": "A press-statement page, blank, with an empty signature line.",
+   "text": "NO OFFICIAL EXPLANATION"
+  },
+  {
+   "cue": "S70",
+   "type": "2D",
+   "visual": "A slide from a briefing with one line.",
+   "text": "\"PROBABLY CAUSED BY A SOFTWARE UPDATE\" · IGS BRIEFING, JUNE 2014"
+  },
+  {
+   "chapter": "Day 1: GPS is switched off"
+  },
+  {
+   "cue": "S71",
+   "type": "2D",
+   "visual": "DAYBAR big in the center for a moment (DAY 1 · TUESDAY), then it settles top left over the error graph from before: the curve crosses the dashed limit and keeps going.",
+   "text": "SCENARIO · DAY 1 · TUESDAY MORNING · PAST WHAT A RECEIVER CAN HIDE"
+  },
+  {
+   "cue": "S73",
+   "type": "2D",
+   "visual": "PHONE: the blue dot slides off the road and across a river.",
+   "text": "MAPS DRIFT"
+  },
+  {
+   "cue": "S74",
+   "type": "2D",
+   "visual": "Three receiver boxes side by side. The first shows GPS: IGNORED (green).",
+   "text": "SOME NOTICE"
+  },
+  {
+   "cue": "S75",
+   "type": "2D",
+   "visual": "The second keeps showing a wrong position, unaware.",
+   "text": "SOME DON'T",
+   "beat": true
+  },
+  {
+   "cue": "S76",
+   "type": "2D",
+   "visual": "The third freezes: its display stops, a small padlock appears.",
+   "text": "SOME LOCK UP",
+   "beat": true
+  },
+  {
+   "cue": "S77",
+   "type": "2D",
+   "visual": "A grid of 60 small receiver boxes; 24 of them freeze, and a hand-reset arrow appears on each.",
+   "text": "REAL · 2014 · ABOUT 40% OF ONE NETWORK'S RECEIVERS FROZE"
+  },
+  {
+   "cue": "S78",
+   "type": "2D",
+   "visual": "CONSOLE: the wall display is amber now; phones blink on every desk.",
+   "text": "THE OPERATORS KNOW"
+  },
+  {
+   "cue": "S80",
+   "type": "3D",
+   "visual": "SAT close up: a small red flag clicks up on it (UNHEALTHY); on the ground a receiver icon turns its dish away from it.",
+   "text": "FLAG: UNHEALTHY · RECEIVERS IGNORE IT"
+  },
+  {
+   "cue": "S81",
+   "type": "3D",
+   "visual": "ORBIT3D wide: flags go up around the rings, one after another, until every satellite is gray.",
+   "text": "THEY FLAG ALL OF THEM"
+  },
+  {
+   "cue": "S83",
+   "type": "2D kinetic",
+   "visual": "Two lines of type over the gray constellation.",
+   "text": "NOT BROKEN · SWITCHED OFF, ON PURPOSE"
+  },
+  {
+   "cue": "S86",
+   "type": "2D",
+   "visual": "Two road signs: one pointing confidently the wrong way, one blank. The blank one gets the check mark.",
+   "text": "WRONG IS WORSE THAN NOTHING"
+  },
+  {
+   "cue": "S87",
+   "type": "2D",
+   "visual": "A US map: a pin in Colorado (MAIN) and a pin in California (BACKUP); a switch flips from one to the other.",
+   "text": "THE BACKUP STATION"
+  },
+  {
+   "cue": "S89",
+   "type": "2D",
+   "visual": "Two identical flow diagrams, A and B. B runs: the same stumble, the same amber upload.",
+   "text": "SCENARIO · SAME SOFTWARE · SAME MISTAKE"
+  },
+  {
+   "cue": "S91",
+   "type": "2D",
+   "visual": "A gold REAL card over a map of Europe.",
+   "text": "REAL · NOVEMBER 2018 · EUROPE'S SYSTEM"
+  },
+  {
+   "cue": "S92",
+   "type": "2D",
+   "visual": "An equipment rack restarts; its date display spins and settles on 1994.",
+   "text": "REAL · 2018 · CLOCK SET TO 1994"
+  },
+  {
+   "cue": "S93",
+   "type": "2D",
+   "visual": "A switch flips to the spare rack; its date display also settles on 1994.",
+   "text": "THE SPARE: SAME MALFUNCTION"
+  },
+  {
+   "cue": "S95",
+   "type": "2D",
+   "visual": "Two identical boxes labeled ORIGINAL and COPY, with the same crack in the same place.",
+   "text": "AN EXACT COPY"
+  },
+  {
+   "cue": "S97",
+   "type": "2D",
+   "visual": "The week strip from the opening, empty, with a question mark.",
+   "text": "HOW LONG IS GPS OFF?"
+  },
+  {
+   "cue": "S99",
+   "type": "2D",
+   "visual": "A bar chart with one short bar.",
+   "text": "REAL GPS RECORD: UNDER 14 HOURS (2016)"
+  },
+  {
+   "cue": "S100",
+   "type": "2D",
+   "visual": "Next to it a tall dashed bar labeled A WEEK, with a stack of three bad-luck blocks needed to reach it.",
+   "text": "TO GET A WEEK: STACK THE BAD LUCK"
+  },
+  {
+   "cue": "S101",
+   "type": "2D",
+   "visual": "A gold REAL card over the map of Europe.",
+   "text": "REAL · JULY 2019 · GALILEO"
+  },
+  {
+   "cue": "S103",
+   "type": "3D",
+   "visual": "A different constellation again (three rings); all of its satellites go gray during a progress bar labeled UPGRADE.",
+   "text": "REAL · 2019 · DOWN IN THE MIDDLE OF AN UPGRADE"
+  },
+  {
+   "cue": "S104",
+   "type": "2D",
+   "visual": "Three blocks drop into a row: 1, 2, 3.",
+   "text": "THREE SEPARATE FAILURES"
+  },
+  {
+   "cue": "S105",
+   "type": "2D",
+   "visual": "A switch to BACKUP EQUIPMENT flips and springs back.",
+   "text": "THE SWITCH TO BACKUP DIDN'T WORK"
+  },
+  {
+   "cue": "S106",
+   "type": "2D",
+   "visual": "A progress bar labeled REBUILDING THE SYSTEM'S TIME restarts from zero.",
+   "text": "BROUGHT BACK UP FROM SCRATCH"
+  },
+  {
+   "cue": "S107",
+   "type": "2D",
+   "visual": "The week strip: six days fill in gold.",
+   "text": "REAL · 2019 · SIX DAYS"
+  },
+  {
+   "cue": "S108",
+   "type": "2D",
+   "visual": "The same strip slides under DAYBAR and becomes the scenario's eight pips.",
+   "text": "SCENARIO · CALL IT A WEEK"
+  },
+  {
+   "pause_after": "S109",
+   "seconds": 13.2,
+   "type": "2D",
+   "visual": "Like-and-subscribe card (clip remind.mp3, 5.15 s) with the LIKE / SUBSCRIBE / bell click demo; then the comment card (clip comment.mp3, 6.72 s): a comment box types itself and is posted.",
+   "text": "ENJOYING THE STORY? LIKE · SUBSCRIBE · THEN: QUESTION? IDEA FOR THE NEXT VIDEO? DROP ME A COMMENT"
+  },
+  {
+   "chapter": "Day 1: where am I?"
+  },
+  {
+   "cue": "S110",
+   "type": "2D",
+   "visual": "DAYBAR: DAY 1 · TUESDAY. A dark phone on a table.",
+   "text": "SCENARIO · DAY 1 · WHERE AM I?"
+  },
+  {
+   "cue": "S112",
+   "type": "2D",
+   "visual": "PHONE lights up: the blue dot sits exactly on the road.",
+   "text": "YOUR PHONE IS FINE",
+   "beat": true
+  },
+  {
+   "cue": "S113",
+   "type": "2D",
+   "visual": "Above the phone, five small constellations as five colored arcs of dots; five bars on the phone.",
+   "text": "ONE PHONE · FIVE SATELLITE SYSTEMS"
+  },
+  {
+   "cue": "S115",
+   "type": "2D",
+   "visual": "One arc (GPS) goes gray; four bars stay; the blue dot's halo widens a little and settles.",
+   "text": "GPS GONE · FOUR LEFT"
+  },
+  {
+   "cue": "S116",
+   "type": "2D kinetic",
+   "visual": "",
+   "text": "SURPRISE No. 1: FOUR SPARES"
+  },
+  {
+   "cue": "S118",
+   "type": "2D",
+   "visual": "An airliner in side view cruising over clouds.",
+   "text": "AIRLINERS: STILL FLYING"
+  },
+  {
+   "cue": "S120",
+   "type": "2D",
+   "visual": "Below it on the ground: a radio beacon (a round white hut with antenna), a radar dish turning, their signals reaching up to the airplane.",
+   "text": "OLD RADIO BEACONS + RADAR, KEPT ON PURPOSE"
+  },
+  {
+   "cue": "S121",
+   "type": "2D",
+   "visual": "A map of Colorado with a pin on Denver and a shaded circle around it; a small transmitter icon inside; a clock runs to 33 h.",
+   "text": "REAL · JANUARY 2022 · DENVER · 33 HOURS"
+  },
+  {
+   "cue": "S122",
+   "type": "2D",
+   "visual": "An arrivals board: every row ON TIME.",
+   "text": "REAL · 2022 · NO EFFECT FOUND ON FLIGHTS"
+  },
+  {
+   "cue": "S123",
+   "type": "2D",
+   "visual": "A small airfield from above: one runway, a windsock, a few parked planes.",
+   "text": "THE TROUBLE: SMALL AIRPORTS"
+  },
+  {
+   "cue": "S124",
+   "type": "2D",
+   "visual": "Two stacks of approach-chart cards: a tall one (GPS) and a short one (RADIO).",
+   "text": "REAL · U.S. APPROACHES: 4,985 NEED GPS · 1,290 OLD RADIO KIND"
+  },
+  {
+   "cue": "S125",
+   "type": "2D",
+   "visual": "The small airfield again with one card over it, marked GPS ONLY.",
+   "text": "NOTHING ELSE",
+   "beat": true
+  },
+  {
+   "cue": "S126",
+   "type": "2D",
+   "visual": "Map of the Baltic: a route line from Helsinki to Tartu, Estonia, turns dashed; a calendar shows APR 29 to JUN 1.",
+   "text": "REAL · 2024 · ESTONIA · ROUTE SUSPENDED FOR A MONTH"
+  },
+  {
+   "cue": "S127",
+   "type": "2D",
+   "visual": "The runway at Tartu with an approach path; interference ripples cross it and the path breaks up.",
+   "text": "REAL · 2024 · GPS JAMMED · EVERY APPROACH NEEDED IT"
+  },
+  {
+   "cue": "S128",
+   "type": "2D",
+   "visual": "The small airfield in sun: a plane lands.",
+   "text": "SCENARIO · CLEAR DAY: OPEN"
+  },
+  {
+   "cue": "S129",
+   "type": "2D",
+   "visual": "The same airfield under low cloud: the plane circles and leaves.",
+   "text": "CLOUDY DAY: CLOSED",
+   "beat": true
+  },
+  {
+   "cue": "S130",
+   "type": "2D",
+   "visual": "A ship at sea in side view; on the bridge window, a radar sweep, a compass and a paper chart with dividers.",
+   "text": "SHIPS AT SEA: FINE"
+  },
+  {
+   "cue": "S132",
+   "type": "3D",
+   "visual": "PORT3D wide: cranes working, yard trucks moving, DAYBAR.",
+   "text": "THE PORTS ARE THE PROBLEM"
+  },
+  {
+   "cue": "S133",
+   "type": "3D",
+   "visual": "The camera rises to look down on the yard: every container stack has a small position tick; each crane has a position ring.",
+   "text": "GPS KNOWS WHERE EVERY BOX IS",
+   "beat": true
+  },
+  {
+   "cue": "S134",
+   "type": "3D",
+   "visual": "PORT3D with a REAL tag: two cranes stop (red), two slow (amber); a clock runs to 7 h.",
+   "text": "REAL · REPORTED 2015 · EAST COAST TERMINAL · 2 CRANES STOPPED, 2 DEGRADED · 7 HOURS"
+  },
+  {
+   "cue": "S135",
+   "type": "2D",
+   "visual": "US map with dots on the biggest container ports; all turn amber.",
+   "text": "SCENARIO · EVERY BIG PORT, ALL WEEK"
+  },
+  {
+   "cue": "S136",
+   "type": "3D",
+   "visual": "PORT3D: the position ticks vanish; a clipboard appears on a stack; the cranes move at half pace.",
+   "text": "THEY GO MANUAL"
+  },
+  {
+   "cue": "S138",
+   "type": "2D",
+   "visual": "A gauge needle drops from 100% to 50%.",
+   "text": "ONE EXPERT'S ESTIMATE: HALF SPEED"
+  },
+  {
+   "cue": "S139",
+   "type": "2D",
+   "visual": "A field from above in spring: bare soil, a tractor drawing perfectly straight rows.",
+   "text": "SCENARIO · IT'S APRIL"
+  },
+  {
+   "cue": "S141",
+   "type": "2D",
+   "visual": "A bar fills to 58%.",
+   "text": "REAL · 58% OF U.S. CORN ACRES: AUTO-STEER OR GUIDANCE (USDA)"
+  },
+  {
+   "cue": "S142",
+   "type": "2D",
+   "visual": "Two tractors: one keeps straight rows; the other's steering-wheel icon appears and its rows start to overlap.",
+   "text": "SOME SWITCH SYSTEMS · THE REST: BY HAND"
+  },
+  {
+   "cue": "S144",
+   "type": "2D",
+   "visual": "A planting calendar: the green window labeled PLANTING shrinks as a slow progress line crawls across it.",
+   "text": "PLANTING SLOWS IN THE WEEKS THAT MATTER"
+  },
+  {
+   "cue": "S145",
+   "type": "2D",
+   "visual": "A dispatch desk without people: headset, a large wall map with moving vehicle dots.",
+   "text": "9-1-1"
+  },
+  {
+   "cue": "S146",
+   "type": "2D",
+   "visual": "An incoming-call card pops up on the desk screen: CALL CONNECTED, green.",
+   "text": "THE CALL STILL CONNECTS",
+   "beat": true
+  },
+  {
+   "cue": "S147",
+   "type": "2D",
+   "visual": "On the wall map the caller's small circle widens to a large one; the vehicle dots fade out one by one.",
+   "text": "LOCATION ROUGHER · NO MOVING DOTS"
+  },
+  {
+   "cue": "S148",
+   "type": "2D",
+   "visual": "The headset on the desk; a text field: ADDRESS?",
+   "text": "\"WHERE ARE YOU?\""
+  },
+  {
+   "chapter": "Day 2: what time is it?"
+  },
+  {
+   "cue": "S150",
+   "type": "2D",
+   "visual": "DAYBAR big in the center for a moment (DAY 2 · WEDNESDAY), then it settles top left; a map pin shrinks away and a clock face takes the center.",
+   "text": "SCENARIO · DAY 2 · WEDNESDAY · THE REAL PROBLEM: TIME"
+  },
+  {
+   "cue": "S153",
+   "type": "2D",
+   "visual": "Three TOWERS in a row, each with a clock; the three second hands tick in perfect step.",
+   "text": "TOWERS AGREE TO ABOUT 1 MILLIONTH OF A SECOND"
+  },
+  {
+   "cue": "S154",
+   "type": "2D",
+   "visual": "Between the towers, phones' transmissions as colored blocks in neat alternating time slots, never overlapping.",
+   "text": "TAKING TURNS ON THE AIRWAVES"
+  },
+  {
+   "cue": "S155",
+   "type": "2D",
+   "visual": "TOWER close: a line from the GPS puck on the cabinet to the clock.",
+   "text": "THE TIME COMES FROM A GPS ANTENNA"
+  },
+  {
+   "cue": "S156",
+   "type": "2D",
+   "visual": "The line from the puck goes gray; the clock keeps ticking on its own, with a small label.",
+   "text": "SCENARIO · COASTING: HOLDOVER"
+  },
+  {
+   "cue": "S158",
+   "type": "2D",
+   "visual": "Two clocks side by side: a heavy lab clock (ATOMIC) with a long bar, WEEKS.",
+   "text": "A GOOD CLOCK: WEEKS"
+  },
+  {
+   "cue": "S159",
+   "type": "2D",
+   "visual": "A small cheap crystal (a tiny metal can) with a short bar, ABOUT A DAY.",
+   "text": "MOST TOWERS: A CHEAP ONE",
+   "beat": true
+  },
+  {
+   "cue": "S161",
+   "type": "2D",
+   "visual": "A report cover in plain type.",
+   "text": "REAL · 2019 · STUDY FOR THE U.S. STANDARDS INSTITUTE (RTI / NIST)"
+  },
+  {
+   "cue": "S162",
+   "type": "2D",
+   "visual": "A timeline of days 1 to 30. Day 1: green.",
+   "text": "DAY 1: NOTHING HAPPENS"
+  },
+  {
+   "cue": "S163",
+   "type": "2D",
+   "visual": "Day 2 onward: amber. Inset: a phone moving between two towers, the handoff line breaking; a download bar slowing.",
+   "text": "FROM DAY 2: DROPPED HANDOFFS · SLOW DATA"
+  },
+  {
+   "cue": "S164",
+   "type": "2D",
+   "visual": "The timeline forks into two branches.",
+   "text": "THEN THE EXPERTS SPLIT"
+  },
+  {
+   "cue": "S165",
+   "type": "2D",
+   "visual": "Upper branch ends in red at two weeks.",
+   "text": "ONE: TOTAL FAILURE IN ABOUT 2 WEEKS",
+   "beat": true
+  },
+  {
+   "cue": "S166",
+   "type": "2D",
+   "visual": "Lower branch stays amber to day 30.",
+   "text": "OTHERS: STILL SOMETHING AFTER A MONTH",
+   "beat": true
+  },
+  {
+   "cue": "S167",
+   "type": "2D",
+   "visual": "The report page with one line highlighted.",
+   "text": "\"SUCH A CATASTROPHIC FAILURE HAS NEVER HAPPENED BEFORE, MAKING THE OUTCOME UNPREDICTABLE\""
+  },
+  {
+   "cue": "S169",
+   "type": "2D",
+   "visual": "A gold REAL card.",
+   "text": "REAL · JANUARY 2016, AGAIN"
+  },
+  {
+   "cue": "S170",
+   "type": "2D",
+   "visual": "A network control wall (no people): a map of Britain with site dots; alarm lights come on in hundreds.",
+   "text": "REAL · 2016 · HUNDREDS OF ALARMS · ONE BRITISH PHONE COMPANY"
+  },
+  {
+   "cue": "S171",
+   "type": "2D",
+   "visual": "A rack with a backup clock module glowing steady green.",
+   "text": "BACKUP CLOCKS CARRIED THE NETWORK"
+  },
+  {
+   "cue": "S172",
+   "type": "2D",
+   "visual": "Two bars. Short: BAD DATA, UNDER 14 HOURS.",
+   "text": "BAD DATA: UNDER 14 HOURS"
+  },
+  {
+   "cue": "S173",
+   "type": "2D",
+   "visual": "Long: CLEARING THE ALARMS, 4 DAYS.",
+   "text": "CLEARING THE ALARMS: 4 DAYS",
+   "beat": true
+  },
+  {
+   "cue": "S174",
+   "type": "2D",
+   "visual": "A pager on a nightstand, buzzing.",
+   "text": ""
+  },
+  {
+   "chapter": "Days 3 and 4: what doesn't break"
+  },
+  {
+   "cue": "S175",
+   "type": "2D",
+   "visual": "DAYBAR: DAY 3 · THURSDAY. The two guess icons from the opening (power plant, stock ticker).",
+   "text": "SCENARIO · DAY 3 · SURPRISE No. 2"
+  },
+  {
+   "cue": "S176",
+   "type": "2D",
+   "visual": "Both icons get a green check.",
+   "text": "THE TWO PREDICTED DISASTERS NEVER ARRIVE",
+   "beat": true
+  },
+  {
+   "cue": "S177",
+   "type": "2D",
+   "visual": "A town at night in side view, windows lit; a transmission line behind.",
+   "text": "THE POWER GRID STAYS ON"
+  },
+  {
+   "cue": "S178",
+   "type": "2D",
+   "visual": "Two report covers side by side in plain type.",
+   "text": "REAL · 2020 · DEPARTMENT OF ENERGY · HOMELAND SECURITY"
+  },
+  {
+   "cue": "S179",
+   "type": "2D",
+   "visual": "A quote card.",
+   "text": "\"THE ELECTRIC GRID WILL CONTINUE TO OPERATE\" · DHS, 2020"
+  },
+  {
+   "cue": "S180",
+   "type": "2D",
+   "visual": "A generator turbine spinning, a smooth sine wave coming off it.",
+   "text": "A GENERATOR DOESN'T NEED A SATELLITE"
+  },
+  {
+   "cue": "S181",
+   "type": "2D",
+   "visual": "An instrument panel: several gauges go dark, the lights stay on.",
+   "text": "IT LOSES ITS BEST INSTRUMENTS"
+  },
+  {
+   "cue": "S182",
+   "type": "2D",
+   "visual": "A long power line across hills with a break somewhere; a FAULT LOCATED pin flickers out; a utility truck drives along the line with its searchlight.",
+   "text": "FAULT LOCATOR OFF · A CREW GOES LOOKING"
+  },
+  {
+   "cue": "S183",
+   "type": "2D",
+   "visual": "The lit town again; the truck still driving the line in the distance.",
+   "text": "LIGHTS ON · REPAIRS SLOWER"
+  },
+  {
+   "cue": "S185",
+   "type": "2D",
+   "visual": "A ticker board, numbers flowing.",
+   "text": "THE STOCK MARKET KEEPS TRADING"
+  },
+  {
+   "cue": "S186",
+   "type": "2D",
+   "visual": "A trade slip gets a time stamp with many decimal places.",
+   "text": "EVERY TRADE STAMPED TO A FRACTION OF A SECOND"
+  },
+  {
+   "cue": "S187",
+   "type": "2D",
+   "visual": "A rack-mounted atomic clock slides into a server rack and glows.",
+   "text": "SO THEY BOUGHT ATOMIC CLOCKS"
+  },
+  {
+   "cue": "S188",
+   "type": "2D",
+   "visual": "The report cover again with one line.",
+   "text": "REAL · 2019 · \"TRADING ... COULD CONTINUE LARGELY UNINTERRUPTED\""
+  },
+  {
+   "cue": "S189",
+   "type": "2D",
+   "visual": "A rule page: the timestamp limit is crossed out and a looser one penciled in; the market bell stays untouched.",
+   "text": "RELAX THE RULE BEFORE CLOSING THE MARKET"
+  },
+  {
+   "cue": "S190",
+   "type": "2D",
+   "visual": "Split card. Left: a letter headed REQUIREMENT, and an atomic clock.",
+   "text": "TOLD IN WRITING: BOUGHT A CLOCK"
+  },
+  {
+   "cue": "S192",
+   "type": "2D",
+   "visual": "Right: an antenna puck with a FREE price tag, and no clock.",
+   "text": "GOT IT FREE: DIDN'T",
+   "beat": true
+  },
+  {
+   "cue": "S193",
+   "type": "3D",
+   "visual": "PORT3D on DAY 4: the stacks are taller, ships wait offshore in a line.",
+   "text": "SCENARIO · DAY 4 · THE SLOW STUFF PILES UP"
+  },
+  {
+   "cue": "S196",
+   "type": "2D",
+   "visual": "A factory line in side view: the parts bin on a conveyor runs empty; a calendar shows DAY 1. Hold, music only.",
+   "text": "REAL · U.K. STUDY, 2017 · JUST-IN-TIME FACTORIES: SHORT ON DAY ONE",
+   "hold_after": "S196",
+   "hold_seconds": 2
+  },
+  {
+   "chapter": "Days 5 to 7: the fix, and the tail"
+  },
+  {
+   "cue": "S197",
+   "type": "2D",
+   "visual": "DAYBAR: DAY 6 · SUNDAY. CONSOLE: one screen shows a single highlighted line in a long listing.",
+   "text": "SCENARIO · DAY 6 · SUNDAY · THEY'VE FOUND IT"
+  },
+  {
+   "cue": "S199",
+   "type": "2D",
+   "visual": "Close on the listing: one small value changes.",
+   "text": "THE FIX IS SMALL"
+  },
+  {
+   "cue": "S201",
+   "type": "3D",
+   "visual": "ORBIT3D: the dish sends beam after beam, quickly; satellites turn from gray to white around the rings.",
+   "text": "SENDING IT IS FAST"
+  },
+  {
+   "cue": "S202",
+   "type": "2D",
+   "visual": "A stopwatch and a ring of 15 satellites turning white.",
+   "text": "REAL · 2016 · 15 SATELLITES RE-UPLOADED IN 1.5 HOURS"
+  },
+  {
+   "cue": "S203",
+   "type": "3D",
+   "visual": "ORBIT3D: the last gray satellites turn white.",
+   "text": "AN AFTERNOON'S WORK"
+  },
+  {
+   "cue": "S204",
+   "type": "3D",
+   "visual": "The red flags drop all around the rings; pings resume. DAYBAR: DAY 7 · MONDAY.",
+   "text": "SCENARIO · DAY 7 · MONDAY · GPS IS BACK"
+  },
+  {
+   "cue": "S206",
+   "type": "2D",
+   "visual": "DAYBAR full width: all eight pips lit.",
+   "text": "ONE WEEK",
+   "beat": true
+  },
+  {
+   "cue": "S207",
+   "type": "2D",
+   "visual": "The grid of receiver boxes from Day 1: most light up green, but the frozen ones stay dark.",
+   "text": "EXCEPT IT ISN'T OVER"
+  },
+  {
+   "cue": "S209",
+   "type": "2D",
+   "visual": "One frozen receiver close up: padlock, a blinking error code.",
+   "text": "THEY CHOKED ON IT"
+  },
+  {
+   "cue": "S210",
+   "type": "2D",
+   "visual": "The gold REAL tag lands (APRIL 2019); a mechanical counter labeled GPS WEEK sits at 1023, then rolls to 0000 on the words.",
+   "text": "REAL · APRIL 2019 · THE WEEK COUNTER ROLLED OVER"
+  },
+  {
+   "cue": "S212",
+   "type": "2D",
+   "visual": "A calendar with the date circled years earlier.",
+   "text": "ON SCHEDULE · ANNOUNCED YEARS AHEAD"
+  },
+  {
+   "cue": "S214",
+   "type": "2D",
+   "visual": "Night skyline of a big city in silhouette (generic, no landmarks named); a web of wireless links between rooftops goes dark.",
+   "text": "REAL · 2019 · NEW YORK CITY'S WIRELESS NETWORK WENT DOWN"
+  },
+  {
+   "cue": "S215",
+   "type": "2D",
+   "visual": "Ten small office-building icons lose their link lines.",
+   "text": "ABOUT 10 CITY AGENCIES"
+  },
+  {
+   "cue": "S216",
+   "type": "2D",
+   "visual": "A calendar: April 6 to April 17, eleven days marked.",
+   "text": "REAL · 2019 · OUT FOR 11 DAYS"
+  },
+  {
+   "cue": "S217",
+   "type": "2D",
+   "visual": "A review page with one line highlighted.",
+   "text": "\"COULD HAVE BEEN PREVENTED BY THE TIMELY UPDATE OF THE GPS COMPONENT FIRMWARE\" · CITY'S REVIEW, 2019"
+  },
+  {
+   "cue": "S218",
+   "type": "2D",
+   "visual": "ORBIT view small in the corner, all white; in front, a roadside equipment cabinet still dark.",
+   "text": "SCENARIO · THE SIGNAL IS BACK"
+  },
+  {
+   "cue": "S219",
+   "type": "2D",
+   "visual": "A service van parked by the cabinet; an open laptop on the cabinet, cable plugged in; the cabinet light turns green.",
+   "text": "THE LAST RECEIVER: WHEN SOMEONE DRIVES OUT"
+  },
+  {
+   "chapter": "What a week costs"
+  },
+  {
+   "cue": "S220",
+   "type": "2D",
+   "visual": "A blank invoice headed ONE WEEK WITHOUT GPS.",
+   "text": "THE BILL"
+  },
+  {
+   "cue": "S221",
+   "type": "2D",
+   "visual": "Invoice line 1 fills in.",
+   "text": "REAL · 2019 ESTIMATE · ABOUT $1 BILLION A DAY"
+  },
+  {
+   "cue": "S221:half",
+   "type": "2D",
+   "visual": "A small seedling icon adds a second line under it.",
+   "text": "UP TO 50% MORE IN PLANTING SEASON",
+   "beat": true
+  },
+  {
+   "cue": "S222",
+   "type": "2D",
+   "visual": "A magnifying glass moves down to three lines of small print.",
+   "text": "THE FINE PRINT"
+  },
+  {
+   "cue": "S223",
+   "type": "2D",
+   "visual": "Fine print 1: five constellation arcs, all gray.",
+   "text": "ASSUMED EVERY SATELLITE SYSTEM FAILED",
+   "beat": true
+  },
+  {
+   "cue": "S224",
+   "type": "2D",
+   "visual": "Fine print 2: a 30-day strip with an average line.",
+   "text": "AN AVERAGE OVER 30 DAYS",
+   "beat": true
+  },
+  {
+   "cue": "S225",
+   "type": "2D",
+   "visual": "Fine print 3: the quote.",
+   "text": "\"A ROUGH ORDER OF MAGNITUDE\"",
+   "beat": true
+  },
+  {
+   "cue": "S226",
+   "type": "2D",
+   "visual": "Invoice line 2 with a map of Britain.",
+   "text": "REAL · U.K. ESTIMATE, 2023 · SEVEN DAYS"
+  },
+  {
+   "cue": "S227",
+   "type": "2D",
+   "visual": "The figure types on.",
+   "text": "£7.6 BILLION",
+   "beat": true
+  },
+  {
+   "cue": "S228",
+   "type": "2D",
+   "visual": "Three icons with shares: a road, a container crane, an ambulance light bar (no people).",
+   "text": "ROADS · PORTS · EMERGENCY SERVICES: 88% OF IT"
+  },
+  {
+   "cue": "S229",
+   "type": "2D",
+   "visual": "Invoice line 3, OURS: four constellation arcs still lit; the amount field is written in pencil.",
+   "text": "SCENARIO · OURS: MILDER"
+  },
+  {
+   "cue": "S230",
+   "type": "2D",
+   "visual": "The pencil writes BILLIONS, with a small (A GUESS) beside it.",
+   "text": "BILLIONS · AND THAT'S A GUESS",
+   "beat": true
+  },
+  {
+   "cue": "S231",
+   "type": "2D kinetic",
+   "visual": "Two lines of type; hold, music only.",
+   "text": "NOT A CATASTROPHE · A VERY EXPENSIVE WEEK",
+   "hold_after": "S232",
+   "hold_seconds": 2
+  },
+  {
+   "chapter": "Five fixes"
+  },
+  {
+   "cue": "S233",
+   "type": "2D",
+   "visual": "A checklist card headed THE FIXES with five empty boxes.",
+   "text": "NONE OF THIS NEEDS NEW SCIENCE"
+  },
+  {
+   "cue": "S235",
+   "type": "2D",
+   "visual": "Row 1 ticks. The flow diagram again, now with a new box between SOFTWARE and UPLOAD: CHECK.",
+   "text": "1 · CHECK THE UPLOAD BEFORE IT GOES"
+  },
+  {
+   "cue": "S237",
+   "type": "2D",
+   "visual": "A report page with the recommendation highlighted.",
+   "text": "REAL · 2016 REVIEW · CHECK THE DATA \"PRIOR TO THE MOMENT THE DATA ARE UPLOADED\""
+  },
+  {
+   "cue": "S238",
+   "type": "2D",
+   "visual": "The CHECK box catches an amber upload and holds it; a green one passes.",
+   "text": "TEST ON THE GROUND FIRST"
+  },
+  {
+   "cue": "S239",
+   "type": "2D",
+   "visual": "CONSOLE with visibly old equipment: beige cabinets, a tape reel.",
+   "text": "THE GROUND SYSTEM IS OLD"
+  },
+  {
+   "cue": "S240",
+   "type": "2D",
+   "visual": "A project binder labeled REPLACEMENT GROUND SYSTEM gets a CANCELED mark (in a narration pause); a cost counter stops.",
+   "text": "REAL · APRIL 2026 · REPLACEMENT CANCELED · ABOUT $6.27 BILLION SPENT"
+  },
+  {
+   "cue": "S241",
+   "type": "2D",
+   "visual": "Row 2 ticks. A receiver with four inputs.",
+   "text": "2 · DON'T TRUST ONE VOICE"
+  },
+  {
+   "cue": "S243",
+   "type": "2D",
+   "visual": "Four position pins from four systems: three agree, one sits far away and is crossed out.",
+   "text": "FOUR SYSTEMS: THE LIAR STANDS OUT"
+  },
+  {
+   "cue": "S244",
+   "type": "2D",
+   "visual": "PHONE with five bars.",
+   "text": "YOUR PHONE: FIVE"
+  },
+  {
+   "cue": "S245",
+   "type": "2D",
+   "visual": "An equipment cabinet with one bar.",
+   "text": "CRITICAL EQUIPMENT: OFTEN ONE",
+   "beat": true
+  },
+  {
+   "cue": "S246",
+   "type": "2D",
+   "visual": "Row 3 ticks. TOWER: the cheap crystal is swapped for a better clock module.",
+   "text": "3 · BUY THE CLOCK"
+  },
+  {
+   "cue": "S248",
+   "type": "2D",
+   "visual": "Two bars: 1 DAY becomes 1 MONTH.",
+   "text": "A ONE-DAY PROBLEM BECOMES A ONE-MONTH PROBLEM"
+  },
+  {
+   "cue": "S249",
+   "type": "2D",
+   "visual": "Row 4 ticks. A tall guyed radio mast on the ground with rings of long waves spreading over a map.",
+   "text": "4 · A BACKUP THAT ISN'T A SATELLITE"
+  },
+  {
+   "cue": "S251",
+   "type": "2D",
+   "visual": "US map with a chain of mast icons along the coasts and across the interior.",
+   "text": "REAL · AMERICA HAD ONE: LORAN"
+  },
+  {
+   "cue": "S253",
+   "type": "2D",
+   "visual": "The masts switch off one by one; a date tag.",
+   "text": "REAL · SWITCHED OFF FEBRUARY 8, 2010"
+  },
+  {
+   "cue": "S254",
+   "type": "2D",
+   "visual": "A law page in plain type with a two-year deadline bar.",
+   "text": "REAL · 2018 LAW · A GROUND-BASED BACKUP WITHIN 2 YEARS"
+  },
+  {
+   "cue": "S255",
+   "type": "2D",
+   "visual": "Close on the page's first line, six words highlighted one by one.",
+   "text": "\"SUBJECT TO THE AVAILABILITY OF APPROPRIATIONS\""
+  },
+  {
+   "cue": "S257",
+   "type": "2D",
+   "visual": "The deadline bar runs past 2020 to 2026; the mast site is an empty field with survey stakes.",
+   "text": "NOT BUILT"
+  },
+  {
+   "cue": "S258",
+   "type": "2D",
+   "visual": "Map of Britain with a mast icon and a figure.",
+   "text": "REAL · U.K., NOVEMBER 2025 · £71 MILLION FOR ITS OWN"
+  },
+  {
+   "cue": "S259",
+   "type": "2D",
+   "visual": "Row 5 ticks. The radio beacon hut from the airliner shot.",
+   "text": "5 · KEEP THE OLD STUFF"
+  },
+  {
+   "cue": "S261",
+   "type": "2D",
+   "visual": "The Tartu runway: a small beacon mast is installed beside it and the route line on the Baltic map turns solid again.",
+   "text": "REAL · JUNE 2024 · ESTONIA: FLIGHTS BACK WITH A RADIO BEACON"
+  },
+  {
+   "cue": "S262",
+   "type": "2D",
+   "visual": "The calendar from before: APR 29 to JUN 1.",
+   "text": "ABOUT A MONTH",
+   "beat": true
+  },
+  {
+   "chapter": "The same week, with the fixes"
+  },
+  {
+   "cue": "S263",
+   "type": "2D",
+   "visual": "DAYBAR rewinds to DAY 0 with a REPLAY tag; the five fix rows sit ticked at the side.",
+   "text": "REPLAY · ALL FIVE FIXES IN PLACE"
+  },
+  {
+   "cue": "S264",
+   "type": "2D",
+   "visual": "The dusk building and dish from the opening.",
+   "text": "REPLAY · MONDAY, 4:30 p.m."
+  },
+  {
+   "cue": "S265",
+   "type": "2D",
+   "visual": "The flow diagram: the list row is struck out, the software stumbles, the upload turns amber.",
+   "text": "THE SAME MISTAKE",
+   "beat": true
+  },
+  {
+   "cue": "S268",
+   "type": "2D",
+   "visual": "The CHECK box compares the amber upload with yesterday's, flashes, and holds it. The beam never leaves the dish.",
+   "text": "CHECK: DOESN'T FIT · NOT SENT"
+  },
+  {
+   "cue": "S269",
+   "type": "2D",
+   "visual": "An inset pops in at the corner: the pager on the nightstand buzzes once.",
+   "text": "SOMEBODY GETS PAGED",
+   "beat": true
+  },
+  {
+   "cue": "S270",
+   "type": "3D",
+   "visual": "ORBIT3D: suppose it got out: the satellites turn amber.",
+   "text": "REPLAY · SAY IT SLIPS THROUGH"
+  },
+  {
+   "cue": "S271",
+   "type": "2D",
+   "visual": "The four-pin diagram: three agree, GPS is crossed out; the receiver grid stays green.",
+   "text": "TUESDAY: RECEIVERS STOP LISTENING TO IT"
+  },
+  {
+   "cue": "S272",
+   "type": "2D",
+   "visual": "TOWERS ticking in step, each with the better clock, and long waves from the ground mast reaching them.",
+   "text": "BETTER CLOCKS + A GROUND SIGNAL"
+  },
+  {
+   "cue": "S273",
+   "type": "2D",
+   "visual": "The airliner over the beacon hut; the small airfield under cloud, a plane landing.",
+   "text": "PLANES FLY THE OLD BEACONS"
+  },
+  {
+   "cue": "S274",
+   "type": "3D",
+   "visual": "PORT3D at full pace, position ticks on.",
+   "text": "THE PORTS NEVER NOTICE",
+   "beat": true
+  },
+  {
+   "cue": "S275",
+   "type": "3D",
+   "visual": "ORBIT3D: satellites turn white again; DAYBAR shows only DAY 3.",
+   "text": "A FEW DAYS LATER: GPS IS BACK"
+  },
+  {
+   "cue": "S276",
+   "type": "2D",
+   "visual": "PHONE on a table, blue dot steady; a coffee cup beside it.",
+   "text": "MOST PEOPLE NEVER KNEW"
+  },
+  {
+   "cue": "S277",
+   "type": "2D kinetic",
+   "visual": "One line of type over the calm ring of satellites.",
+   "text": "BORING IS THE GOAL",
+   "hold_after": "S277",
+   "hold_seconds": 1.5
+  },
+  {
+   "chapter": "Thanks for watching"
+  },
+  {
+   "cue": "S278",
+   "type": "3D",
+   "visual": "ORBIT3D, calm, slowly turning, all white.",
+   "text": "FREE · EVERYWHERE"
+  },
+  {
+   "cue": "S281",
+   "type": "2D",
+   "visual": "A long row of everyday icons (phone, tower, tractor, crane, airplane, ambulance light bar), each with a thin thread up to one satellite.",
+   "text": "NOBODY DECIDED TO DEPEND ON IT"
+  },
+  {
+   "cue": "S284",
+   "type": "2D",
+   "visual": "Like-and-subscribe card with the click demo.",
+   "text": "LIKE & SUBSCRIBE"
+  },
+  {
+   "pause_after": "S284",
+   "seconds": 7.5,
+   "type": "2D",
+   "visual": "Comment card (clip comment.mp3, 6.72 s): a comment box types itself and is posted.",
+   "text": "QUESTION? IDEA FOR THE NEXT VIDEO? DROP ME A COMMENT"
+  },
+  {
+   "cue": "S285",
+   "type": "End card",
+   "visual": "The Earth and its ring of satellites, then 20 s of plain end-screen space with the music fading.",
+   "text": "WHAT IF GPS WENT DOWN FOR A WEEK? · SCENARIO: EVERY STEP HAS A REAL DATE · THANKS FOR WATCHING",
+   "hold_after": "S285",
+   "hold_seconds": 21
+  }
+ ]
+}

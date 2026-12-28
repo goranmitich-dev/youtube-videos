@@ -1,0 +1,43 @@
+Start with the thing everyone expects. Your phone.
+
+Your phone is fine. A modern phone doesn't listen to one satellite system. It listens to five. Take GPS away, and the blue dot barely notices.
+
+That's the first surprise. The device you'd miss the most has four spares.
+
+Airliners? Still flying. The FAA kept the old radio beacons and the radar for exactly this. In January twenty twenty-two, a stray transmitter jammed GPS around Denver's airport for thirty-three hours. A later study couldn't find any effect on the flights.
+
+The trouble is the small airports. In America, landing approaches that need GPS now outnumber the old radio kind by about four to one. A lot of small fields have nothing else. In twenty twenty-four, an airline suspended its route to a city in Estonia for a month. GPS there kept getting jammed, and every approach to that runway needed it.
+
+So on a clear day, the small airports are open. On a cloudy day, they're not.
+
+Ships at sea do fine. Navigators still know how to navigate. The ports are the problem. A big container terminal uses GPS to know where every box is, and the cranes use it to know where they are. In one reported case, a GPS problem at an East Coast terminal stopped two cranes and hobbled two more, for seven hours.
+
+Now it's every big port, for a week. They don't close. They go manual. One expert's estimate: half speed.
+
+Then the farms. It's April. More than half of America's corn acres are planted by tractors that steer themselves by satellite. Some of them can use the other systems. The rest get steered by hand. The rows overlap, and planting slows down, in the weeks when it matters most.
+
+And nine-one-one. The call still connects. But the location that comes with it can get rougher, and the map in the dispatch center loses its moving dots. So dispatchers go back to the oldest question in the business. Where are you?
+
+Wednesday. Now the real problem shows up. And it has nothing to do with maps.
+
+A cell tower has to agree with its neighbors on the time, to about a millionth of a second. That's how thousands of phones share the same airwaves without talking over each other. And the tower gets that time from a GPS antenna.
+
+When GPS goes quiet, the tower coasts on its own clock. Engineers call that holdover. A good clock can coast for weeks. Most towers don't have a good clock. They have a cheap one.
+
+The best study we have says this. For about a day, nothing happens. From the second day, calls start to drop when you move from one tower to the next, and data slows down. After that, the experts split. One said the networks would fail completely in about two weeks. Others said something would still be working after a month.
+
+And the study adds a line I respect. This has never happened, so nobody really knows.
+
+What we do have is twenty sixteen again. Those thirteen microseconds set off hundreds of alarms at one British phone company. Backup clocks carried the network. The bad data was gone in under fourteen hours. Clearing the alarms took four days.
+
+Anyone who has ever been on call knows that ratio.
+
+Here's the second surprise. The two disasters everyone predicts never arrive.
+
+The power grid stays on. The Department of Energy and Homeland Security both said so in twenty twenty, in plain words. The grid will continue to operate. A generator doesn't need a satellite to spin. What the grid loses is its best instruments. When a power line fails, the system that pinpoints the break stops working, and a crew has to go and find it. The lights stay on. The repairs get slower.
+
+And the stock market keeps trading. The exchanges have to stamp every trade to a tiny fraction of a second. So they bought atomic clocks. The experts agreed: trading goes on. And if the clocks ever drifted too far, the regulators would relax the rule before they'd close the market.
+
+Notice the pattern. The people who were told, in writing, that time mattered went out and bought a clock. The people who got the time for free, with the antenna, didn't.
+
+Meanwhile, the slow stuff piles up. Containers. Deliveries. A British study found that factories running on just-in-time deliveries start running out of parts on day one.

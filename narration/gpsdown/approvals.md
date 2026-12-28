@@ -20,7 +20,9 @@
 
 ## Approvals
 - 2026-12-27: research and script written and sent to the owner for notes (no approval stop, per the owner). Estimated voiceover cost stated: about 6,300 credits (≈ $1.26).
+- 2026-12-27: voiceover recorded (6,366 credits ≈ $1.27, stated before recording), timed and aligned; storyboard written: 189 shots, 14:02.
 
 ## Spend log
 | Date | Item | Credits | ≈ $ |
 |---|---|---|---|
+| 2026-12-27 | Voiceover: part1–part4 (eleven_v4, one take each; cost stated to the owner first). Reminder and comment clips reused from Titan | 6,366 | 1.27 |

@@ -1,0 +1,2 @@
+started,machine,host,cores,step,concurrency,seconds,units,unit,rate,status,command
+2026-12-27 22:57,desktop,Mitich_Home,20,transcribe,,305.7,791,audio-s,2.59x realtime,ok,"powershell -ExecutionPolicy Bypass -File transcribe.ps1 public/gpsdown/voiceover.wav --model medium --initial_prompt GPS, GLONASS, Galileo, Loran, Space Force, FAA, Estonia, Colorado, microseconds, holdover, constellation, nine-one-one, just-in-time"

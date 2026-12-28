@@ -50,6 +50,9 @@ import { SolarStormCompositions } from "./solarstorm/SolarStormVideo";
 import { SolarStormShortCompositions } from "./solarstorm/Shorts";
 import { SolarPreviews } from "./solarstorm/three/Preview";
 import { SolarKitPreviews } from "./solarstorm/shots/KitPreview";
+import { GpsDownCompositions } from "./gpsdown/GpsDownVideo";
+import { GpsKitPreviews } from "./gpsdown/shots/KitPreview";
+import { GpsPortPreviews } from "./gpsdown/three/PortPreview";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -93,6 +96,9 @@ export const RemotionRoot: React.FC = () => {
       <SolarStormShortCompositions />
       <SolarPreviews />
       <SolarKitPreviews />
+      <GpsDownCompositions />
+      <GpsKitPreviews />
+      <GpsPortPreviews />
       <AiRaceCompositions />
       <RacePreviews />
       <KbPreviews />
