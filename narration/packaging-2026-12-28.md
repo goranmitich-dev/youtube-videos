@@ -1,6 +1,6 @@
 # New packaging: four finished, unreleased videos (draft, 2026-12-28)
 
-**Status: draft for the owner. Millennium's opening was recorded 2026-12-28 (`millennium/voice.md`) and is waiting for the owner's OK; nothing else is recorded, and no video has changed.** Based on the Studio export of 2026-12-28 (`PERFORMANCE.md`) and a comparison with small channels in the niche.
+**Status: draft for the owner. Millennium's opening was recorded 2026-12-28 (`millennium/voice.md`) and is storyboarded and approved for the desktop build. The 737 MAX opening was recorded the same day (`max737/voice.md`) and is waiting for the owner's OK. No video has changed yet.** Based on the Studio export of 2026-12-28 (`PERFORMANCE.md`) and a comparison with small channels in the niche.
 
 **The rules used here**
 - **Opening:** start on the object or the strange fact. No date-and-place first line, no "I'm an engineer… let's do one" in the first 40 seconds.

@@ -9,6 +9,8 @@
 - Full video approved 2026-12-21: "Approved" (out/max737-full.mp4, rendered 2026-12-21 16:52 from commit b187d34, finished to -14.1 LUFS).
 - Shorts approved 2026-12-21: "Approved" (five vertical Shorts, in the desktop release folder 14 737 MAX).
 
+- **New opening 2026-12-28:** owner approved recording it ("Record 737 MAX"; draft in `narration/packaging-2026-12-28.md`). First take recorded, waiting for the owner's OK by ear. Not in the video.
+
 ## Caps
 - **Voiceover:** cap 12,000 credits (≈ $2.40). Estimate for this draft: about 11,800 characters → about 5,900 credits (≈ $1.18), plus about 100 for the reminder clip.
 - **Music and sound effects:** cap 2,000 credits (≈ $0.40). Ask before spending on SFX.
@@ -28,4 +30,5 @@
 | Voiceover part3 | 1,156 |
 | Voiceover part4 | 933 |
 | SFX: jet-spool, trim-wheel, trim-stop (approved 2026-12-21) | 24 |
-| **Total** | **6,086** (≈ $1.22) |
+| New opening, `hook-v2`, take 1 (2026-12-28) | 281 |
+| **Total** | **6,367** (≈ $1.27) |
