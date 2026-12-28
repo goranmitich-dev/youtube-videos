@@ -27,26 +27,31 @@ export const sfxCues = (): SfxCue[] => {
   const add = (name: string, file: string, from: number, dur: number, vol: number, extra: Partial<SfxCue> = {}) =>
     c.push({ name, file, from: Math.max(0, from), dur, vol, ...extra });
 
-  // A tower that sank sixteen inches
-  add("City at dusk", "nightstreet", 0, sh(4).from, 0.08, { fadeIn: 20, fadeOut: 30 });
-  add("Base sinks", "groan", 409, 4 * S, 0.08, { fadeIn: 10, fadeOut: 30 });
-  add("Leaning creak", "creak-slow", 517, 4 * S, 0.1, { fadeOut: 30 });
-  add("SAFE", "ink-stamp", 694 + STAMP, S, 0.28);
-  add("Bar overflows", "whoosh", 844, 2 * S, 0.12);
-  add("STOP", "folder", 1045, S, 0.2);
-  add("Pen: MILLENNIUM TOWER", "pen", 1110, 2 * S, 0.2);
-  add("Pen: underline", "pen", 1195, S, 0.16, { fadeOut: 10 });
+  // 950 piles, and none reached rock
+  add("Piles go in", "construction", sh(1).from + 14, 108, 0.07, { fadeIn: 10, fadeOut: 20 });
+  add("Gold line at the tips", "folder", sh(2).from + (sh(2).beats[0]?.at ?? 63) + 2, S, 0.14);
+  add("Falling through the clay", "whoosh", sh(3).from + 4, S, 0.07);
+  add("Rock", "folder", q("S3:hundred", sh(3).from + 42) + 4, S, 0.16);
+  add("Pen: tick", "pen", q("S4:knew", sh(4).from + 15) - 2, S, 0.16, { fadeOut: 12 });
+  add("Pen: 1 IN + 5 IN", "pen", q("S5:sink", sh(4).from + 81) - 6, 40, 0.16, { fadeOut: 10 });
+  add("Move-in page", "flap", q("S6:moved", sh(5).from + 64) - 10, S, 0.12, { fadeOut: 10 });
+  add("Gauge overflows", "whoosh", sh(5).from + (sh(5).beats[0]?.at ?? 95) - 2, 2 * S, 0.12);
+  add("Sixteen inches down", "groan", sh(6).from, 50, 0.08, { fadeIn: 6, fadeOut: 20 });
+  add("Leaning creak", "creak-slow", sh(6).from + (sh(6).beats[0]?.at ?? 45), 3 * S, 0.1, { fadeOut: 30 });
+  add("Faster", "whoosh", q("S10:faster", sh(7).from + 82) - 6, S, 0.1);
+  add("SAFE", "ink-stamp", q("S11:safe", sh(8).from + 41) + STAMP, S, 0.28);
+  add("City at dusk", "nightstreet", sh(9).from, len(9), 0.08, { fadeIn: 20, fadeOut: 25 });
 
   // The ground under San Francisco
   add("Old waterfront", "harbor", sh(12).from, len(12), 0.07, { fadeIn: 20, fadeOut: 25 });
-  [1915, 1980, 2066, 2209].forEach((f, i) => add(`Layer ${i + 1}`, "whoosh", f - 6, S, 0.07));
-  add("Bedrock", "folder", 2374, S, 0.14);
-  add("Press", "folder", 2600, S, 0.16);
-  add("Water squeezed", "drip", 2735, 3 * S, 0.1, { fadeOut: 20 });
-  add("Years flip", "pages", 2900, 2 * S, 0.12, { fadeOut: 10 });
-  add("Driving piles A", "construction", 3120, 50, 0.07, { fadeIn: 6, fadeOut: 12 });
-  add("Driving piles B", "construction", 3236, 35, 0.07, { fadeIn: 6, fadeOut: 12 });
-  [3386, 3409, 3450].forEach((f, i) => add(`Ledger tick ${i + 1}`, "pen", f, S, 0.12, { fadeOut: 12 }));
+  [1830, 1895, 1981, 2124].forEach((f, i) => add(`Layer ${i + 1}`, "whoosh", f - 6, S, 0.07));
+  add("Bedrock", "folder", 2289, S, 0.14);
+  add("Press", "folder", 2515, S, 0.16);
+  add("Water squeezed", "drip", 2650, 3 * S, 0.1, { fadeOut: 20 });
+  add("Years flip", "pages", 2815, 2 * S, 0.12, { fadeOut: 10 });
+  add("Driving piles A", "construction", 3035, 50, 0.07, { fadeIn: 6, fadeOut: 12 });
+  add("Driving piles B", "construction", 3151, 35, 0.07, { fadeIn: 6, fadeOut: 12 });
+  [3301, 3324, 3365].forEach((f, i) => add(`Ledger tick ${i + 1}`, "pen", f, S, 0.12, { fadeOut: 12 }));
 
   // A six-inch promise
   add("Tower goes up", "construction", sh(29).from, len(29), 0.07, { fadeIn: 10, fadeOut: 20 });

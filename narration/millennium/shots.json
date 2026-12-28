@@ -1,91 +1,105 @@
 {
- "title": "The Luxury Skyscraper That's Slowly Sinking",
+ "title": "This Skyscraper Was Built on 950 Piles. None Reached Bedrock.",
  "notes": "cue = sentence number (S#) from the voiceover, optionally with a word. Low-poly toon 3D: the 58-story blue-gray glass tower with its 12-story neighbor, Mission and Fremont streets, the transit center dig next door, a cutaway of the ground (fill, bay mud, sand 40-90 ft, old clay 90-220 ft, bedrock ~220 ft), the 10-ft mat on ~950 piles, the new perimeter piles, collar and jacks. Any lean is drawn exaggerated and labeled so. 2D navy-grid diagrams for soil, charts redrawn from the city's monitoring reports (settlement 2006-2026, roof lean), tolerance gauges, the bumper-jack analogy, the casing detail, load steps. Tone: nobody hurt; humor on soil, numbers, paperwork and the fix, never on residents. Nobody blamed by name: the developer and the transit agency only as roles; no company, lawyer or person names on screen. Archive photos: Wikimedia Commons (public domain or CC BY-SA, credited), no identifiable people.",
  "end_tail_seconds": 0,
  "shots": [
   {
-   "chapter": "A tower that sank sixteen inches"
+   "chapter": "950 piles, and none reached rock"
   },
   {
    "cue": "S1",
    "type": "3D",
-   "visual": "Dusk over downtown San Francisco, low-poly toon: the blue-gray glass tower (58 stories, crystal-cut crown) rising above Mission Street, the bay beyond. Slow push-in. Date tag types on.",
-   "text": "SAN FRANCISCO · 2016"
+   "visual": "NEW. First frame, in daylight: the foot of the tower with the ground already cut away below it, close enough that the slab and piles are the subject (the whole tower makes them tiny). Bedrock stays just out of frame, so shot 3 can reveal it. The forest of piles drops into the sand as the camera eases down; a counter runs 0 to ~950, landing on \"fifty\". Small name tag, since the narration doesn't name the building here.",
+   "text": "MILLENNIUM TOWER · SAN FRANCISCO / ~950 PILES"
+  },
+  {
+   "cue": "S1:each",
+   "type": "3D",
+   "visual": "NEW. Close under the slab, looking along the pile tips. One pile lights up and a tape measure runs down it.",
+   "text": "~80 FT"
   },
   {
    "cue": "S2",
-   "type": "Archive photo",
-   "visual": "Photo of the Millennium Tower from the street (2016, CC BY-SA), slow zoom up the facade; parchment tag.",
-   "text": "MILLENNIUM TOWER · 58 STORIES"
+   "type": "3D",
+   "visual": "Same shot: a gold line snaps across all the tips where they stop, in the sand.",
+   "text": "THEY STOP HERE: SAND",
+   "beat": true
   },
   {
    "cue": "S3",
    "type": "3D",
-   "visual": "Camera rises up the facade to the top floors; warm lit windows; a price tag card pins to the crown.",
-   "text": "THE TOP FLOORS: $ MILLIONS"
+   "visual": "NEW. The camera keeps falling, past the tips and through the thick clay, until it lands on rock. No names on the other layers: the next chapter introduces them. The depth ruler counts down beside it and the empty gap between tips and rock is bracketed in gold.",
+   "text": "ROCK: 220 FT DOWN"
   },
   {
    "cue": "S4",
-   "type": "3D",
-   "visual": "Street-level 3D: a depth gauge overlay beside the tower base drops to 16 in as the ground line rises up the base.",
-   "text": "SUNK 16 INCHES"
+   "type": "2D",
+   "visual": "NEW, from the kit's report page. Generic foundation report opens (no company names); a pen ticks the line \"PILES END IN SAND\".",
+   "text": "IT WAS IN THE DESIGN"
   },
   {
    "cue": "S5",
-   "type": "3D",
-   "visual": "Same shot: the tower slowly tips a few degrees (northwest), a plumb line stays vertical beside it.",
-   "text": "AND LEANING · TILT EXAGGERATED",
+   "type": "2D",
+   "visual": "Same page: the settlement line writes itself, 1 IN + 5 IN.",
+   "text": "EXPECTED: ~6 IN, WHOLE LIFE",
    "beat": true
   },
   {
    "cue": "S6",
-   "type": "3D",
-   "visual": "Same tower back upright in daylight, people-free street; calm.",
-   "text": "STILL STANDING"
+   "type": "2D",
+   "visual": "NEW, from the kit's tolerance gauge. A small tower with dark, empty windows next to a gauge marked 0 to 6 IN; the gauge fills to the top, then a MOVE-IN calendar page flips up after it.",
+   "text": "6 OF 6 IN USED · BEFORE MOVE-IN"
   },
   {
    "cue": "S7",
-   "type": "2D kinetic",
-   "visual": "Check mark.",
-   "text": "NOBODY HURT",
+   "type": "2D",
+   "visual": "Same shot: the fill breaks through the top of the gauge and keeps rising.",
+   "text": "AND IT KEPT GOING",
    "beat": true
   },
   {
    "cue": "S8",
-   "type": "2D",
-   "visual": "City seal-style card (generic, no real seal) with a SAFE stamp in ink.",
-   "text": "CITY ENGINEERS: SAFE"
+   "type": "3D",
+   "visual": "REWORK of old shot 4, wide view only (no street-level close-up; there's no time for the pull-back). The tower at dusk, the depth gauge dropping to 16.",
+   "text": "16 INCHES DOWN"
   },
   {
    "cue": "S9",
-   "type": "2D",
-   "visual": "Bar chart: PROMISED 6 IN vs ACTUAL ~17 IN; the second bar keeps growing past the card edge.",
-   "text": "PROMISED 6 IN · WENT ~17 IN"
+   "type": "3D",
+   "visual": "Same shot: the tower tips to the northwest beside a vertical plumb line.",
+   "text": "AND LEANING · TILT EXAGGERATED",
+   "beat": true
   },
   {
    "cue": "S10",
    "type": "2D",
-   "visual": "A dollar tag $100 MILLION FIX; a down-arrow speeds up, then a STOP sign slams.",
-   "text": "$100M FIX: FASTER, THEN STOPPED"
+   "visual": "REWORK of old shot 8. $100 MILLION FIX tag; the sinking arrow speeds up on \"faster\". No STOP sign: how it ends stays open.",
+   "text": "$100M FIX: SANK FASTER"
   },
   {
    "cue": "S11",
    "type": "2D",
-   "visual": "Post-mortem form with blank fields (PROJECT, ROOT CAUSE, CONTRIBUTING FACTORS, LESSONS); a pen writes PROJECT: MILLENNIUM TOWER.",
-   "text": "PROJECT POST-MORTEM"
+   "visual": "REWORK of old shot 6. Generic city review card (no real seal) with a SAFE ink stamp.",
+   "text": "CITY ENGINEERS: SAFE"
   },
   {
-   "cue": "S12",
+   "cue": "S11:nobody",
    "type": "2D",
-   "visual": "The pen underlines the form's title.",
-   "text": "",
+   "visual": "Same card: check mark.",
+   "text": "NOBODY HURT",
    "beat": true
   },
   {
-   "cue": "S12:one",
+   "cue": "S12",
+   "type": "3D",
+   "visual": "NEW, mirrors shot 1. Dusk (at full night the ground goes black): the same cutaway, piles in the sand and the rock far below; slow pull back until the whole tower is in frame. On \"people living inside\" the windows light up floor by floor.",
+   "text": "58 STORIES"
+  },
+  {
+   "cue": "S12:inside",
    "type": "Title card",
-   "visual": "Parchment title card.",
-   "text": "THE LUXURY SKYSCRAPER THAT'S SLOWLY SINKING",
+   "visual": "Parchment title card. Names the building, which the new narration doesn't do until 1:58.",
+   "text": "THE MILLENNIUM TOWER · SAN FRANCISCO",
    "pause_after": "S12",
    "seconds": 2
   },

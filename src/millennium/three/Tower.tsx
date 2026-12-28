@@ -217,12 +217,13 @@ const makeTex = (kind: "glass" | "lit" | "facade" | "facadeLit") => {
 };
 
 /** A window-textured toon material (tower glass or building facade), lit windows by an emissive map. */
-const useWindowMat = (color: string, kind: "glass" | "facade", lit: number, opacity = 1) => {
+const useWindowMat = (color: string, kind: "glass" | "facade", lit: number, opacity = 1, litTop?: number) => {
+  const byFloor = litTop !== undefined;
   const mood = useContext(MoodCtx);
   const m = useMemo(() => {
     const M = MOODS[mood];
     const c = new THREE.Color(color).multiplyScalar(M.k).multiply(new THREE.Color(M.tint));
-    return new THREE.MeshToonMaterial({
+    const mat = new THREE.MeshToonMaterial({
       color: c,
       gradientMap: toonGradient(),
       map: makeTex(kind),
@@ -233,8 +234,23 @@ const useWindowMat = (color: string, kind: "glass" | "facade", lit: number, opac
       opacity,
       depthWrite: opacity >= 1,
     });
-  }, [mood, color, kind, opacity]);
+    if (byFloor) {
+      // windows are lit only below uLitTop (ft), so the lights can climb the tower
+      const u = { value: 0 };
+      mat.userData.uLitTop = u;
+      mat.customProgramCacheKey = () => "litTop";
+      mat.onBeforeCompile = (sh) => {
+        sh.uniforms.uLitTop = u;
+        sh.vertexShader = sh.vertexShader.replace("#include <common>", "#include <common>\nvarying float vFeet;").replace("#include <begin_vertex>", "#include <begin_vertex>\nvFeet = position.y;");
+        sh.fragmentShader = sh.fragmentShader
+          .replace("#include <common>", "#include <common>\nvarying float vFeet;\nuniform float uLitTop;")
+          .replace("#include <emissivemap_fragment>", "#include <emissivemap_fragment>\ntotalEmissiveRadiance *= step(vFeet, uLitTop);");
+      };
+    }
+    return mat;
+  }, [mood, color, kind, opacity, byFloor]);
   m.emissiveIntensity = lit;
+  if (byFloor) m.userData.uLitTop.value = litTop;
   return m;
 };
 
@@ -333,6 +349,8 @@ export type TowerProps = {
   floors?: number;
   /** 0..1 lit windows (night / dusk). */
   lit?: number;
+  /** Only the windows below this height (ft) are lit, floor by floor. Default: all. */
+  litTop?: number;
   /** 0..1 opacity: < 1 makes a see-through ghost (for sensors or piles inside). */
   opacity?: number;
   /** Wireframe computer-model look (cyan lines, faint faces). */
@@ -365,7 +383,7 @@ export const towerFrame = (tilt = 0, sink = 0, leanDir = Math.atan2(6, 14)) => {
   return { matrix: m, at, pivot: [pivot.x, -sink, pivot.z] as V3 };
 };
 
-export const Tower: React.FC<TowerProps> = ({ tilt = 0, sink = 0, floors = 58, lit, opacity = 1, wire = false, sway = 0, crane, leanDir, children }) => {
+export const Tower: React.FC<TowerProps> = ({ tilt = 0, sink = 0, floors = 58, lit, litTop, opacity = 1, wire = false, sway = 0, crane, leanDir, children }) => {
   const mood = useMood();
   const litV = lit ?? MOODS[mood].windows;
   const buildH = floors >= 58 ? 10000 : Math.max(0.5, floors * TOWER.floorH);
@@ -380,7 +398,7 @@ export const Tower: React.FC<TowerProps> = ({ tilt = 0, sink = 0, floors = 58, l
     const top = Math.min(buildH, 585);
     return boxB(-TOWER.notch - 0.5, TOWER.notch + 0.5, 0, top, TOWER.z0 + 2.5, TOWER.z1 - 2.5);
   }, [key]); // eslint-disable-line react-hooks/exhaustive-deps
-  const glass = useWindowMat(colors.glass, "glass", litV * (wire ? 0 : 1), wire ? 0.12 : opacity);
+  const glass = useWindowMat(colors.glass, "glass", litV * (wire ? 0 : 1), wire ? 0.12 : opacity, litTop === undefined ? undefined : Math.floor(litTop / TOWER.floorH) * TOWER.floorH);
   const notchM = useMat("#c9d6df", wire ? 0.1 : opacity);
   const lobby = useMat(colors.glassDark, opacity);
   const lobbyGeo = useMemo(() => prism(footprint(-1000, 1000, 0.6), () => 18, 80, 80), []);

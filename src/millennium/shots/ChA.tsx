@@ -1,15 +1,14 @@
 import React from "react";
-import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame } from "remotion";
-import { useEnter } from "../../grid/ui";
+import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
 import { shotByNumber } from "../data";
 import { colors, fonts } from "../theme";
 import { CAM, MillenniumScene, NeighborTower, Tower, MidRise, toScreen, type CameraSpec, type V3 } from "../three/Tower";
-import { GroundCutaway, facePoint } from "../three/Ground";
-import { at, beatAt, ramp, shotLen, Tag, TopTag, Typewriter } from "./common";
-import { BarCompare, ClayParticles, DepthGauge, Mark, MtTitleCard, Navy, PostMortem, SoilColumn, Sponge, Stamp, Svg, TiltTag, Tx, YearFlip, OldShorelineMap } from "./mt";
+import { Foundation, GroundCutaway, facePoint } from "../three/Ground";
+import { at, beatAt, PlaceTag, ramp, shotLen, Tag, TopTag } from "./common";
+import { ClayParticles, DepthGauge, Mark, MtTitleCard, Navy, SoilColumn, Sponge, Stamp, Svg, TiltTag, Tx, YearFlip, OldShorelineMap } from "./mt";
 
 /*
- * Chapter group A: shots 1–27 ("A tower that sank sixteen inches", "The ground under San Francisco"),
+ * Chapter group A: shots 1–27 ("950 piles, and none reached rock", "The ground under San Francisco"),
  * with the title card (10).
  */
 
@@ -50,16 +49,6 @@ const Zoom: React.FC<{ s: number; ox?: number; oy?: number; children: React.Reac
   <AbsoluteFill style={{ transform: `scale(${s})`, transformOrigin: `${ox}px ${oy}px` }}>{children}</AbsoluteFill>
 );
 
-/** Date typed top-left. */
-const DateType: React.FC<{ text: string; from?: number }> = ({ text, from = 4 }) => {
-  const p = useEnter(from - 2);
-  return (
-    <div style={{ position: "absolute", top: 80, left: 80, opacity: p, background: "rgba(0,0,0,0.72)", border: "1px solid rgba(255,255,255,0.25)", padding: "12px 26px", color: colors.white }}>
-      <Typewriter text={text} from={from} perChar={2} style={{ fontSize: 44, letterSpacing: 4 }} />
-    </div>
-  );
-};
-
 /** HTML label centered at a screen point (for labels pinned to 3D). */
 const PinTag: React.FC<{ x: number; y: number; from: number; size?: number; color?: string; border?: string; children: React.ReactNode }> = ({ x, y, from, size = 34, color = colors.white, border, children }) => {
   const f = useCurrentFrame();
@@ -88,203 +77,413 @@ const ParchTag: React.FC<{ x: number; y: number; p: number; lines: { text: strin
 );
 
 // =====================================================================
-// A tower that sank sixteen inches
+// 950 piles, and none reached rock (opening v2, 2026-12-28)
 // =====================================================================
 
-/** 1: dusk over downtown; the glass tower above the roofs; slow push-in; date types on. */
+const SOUTH_CUT = { face: "south" as const, at: 0 };
+/** Opening cameras (all with the ground cut south at z = 0). Shots 2 and 3 are one continuous fall. */
+const OPEN_CAM = {
+  foot0: { position: [40, -20, 560], target: [30, 18, 0], fov: 42 } as CameraSpec,
+  foot1: { position: [40, -62, 520], target: [30, -14, 0], fov: 42 } as CameraSpec,
+  under: { position: [44, -84, 205], target: [6, -52, 20], fov: 44 } as CameraSpec,
+  rock: { position: [15, -140, 420], target: [25, -140, 0], fov: 40 } as CameraSpec,
+  dusk: { position: [60, 10, 1150], target: [60, 85, 0], fov: 42 } as CameraSpec,
+};
+/** Front row of piles (south edge of the slab), tips and tops in feet. */
+const PILE_Z = 65.2, PILE_TIP = -86.5, PILE_TOP = -11.5;
+
+/** 1: daylight, the ground already cut away; the forest of piles drops into the sand while the counter runs to ~950. */
 const Shot1: React.FC = () => {
   const f = useCurrentFrame();
-  const cam = camMix(CAM.streetDusk, CAM.streetDuskEnd, ramp(f, 0, shotLen(1) + 40, 0, 1));
+  const a = at(1, "S1:built") - 22, b = at(1, "S1:fifty") + 4;
+  const cam = camMix(OPEN_CAM.foot0, OPEN_CAM.foot1, ramp(f, -30, shotLen(1), 0, 1));
+  const p = ramp(f, a, b, 0.04, 1, (t) => t);
+  const n = Math.round((950 * p) / 10) * 10;
   return (
-    <FadeIn n={14}>
-      <MillenniumScene mood="dusk" camera={cam}>
-        <Tower lit={0.25} />
+    <AbsoluteFill>
+      <MillenniumScene mood="day" camera={cam} cut={SOUTH_CUT}>
+        <GroundCutaway />
+        <Foundation piles={p} />
+        <Tower />
         <MidRise />
       </MillenniumScene>
-      <DateType text="SAN FRANCISCO · 2016" from={4} />
-    </FadeIn>
+      <PlaceTag text="MILLENNIUM TOWER · SAN FRANCISCO" from={2} />
+      <div style={{ position: "absolute", left: 1250, top: 500 }}>
+        <Tag from={a - 2} size={58}>
+          <span style={{ display: "inline-block", minWidth: 150, textAlign: "right", fontVariantNumeric: "tabular-nums" }}>{p >= 1 ? "~950" : n}</span> PILES
+        </Tag>
+      </div>
+    </AbsoluteFill>
   );
 };
 
-/** 2: the 2016 photo, slow zoom up the facade; parchment tag. */
+/** The underground scene of shots 2 and 3: slab, piles, the lit pile, the tape and the gold line across the tips. */
+const TipsScene: React.FC<{ cam: CameraSpec; tape: number; line: number; ruler?: number; children?: React.ReactNode }> = ({ cam, tape, line, ruler = 0, children }) => {
+  const px = -55 + 2 + (17 * 106) / 26; // the 18th pile of the front row
+  const len = (PILE_TOP - PILE_TIP) * tape;
+  const rulerTo = Math.max(10, Math.round(ruler / 10) * 10);
+  return (
+    <AbsoluteFill>
+      <MillenniumScene mood="underground" camera={cam} cut={SOUTH_CUT} streetProps={{ clearRadius: 250 }}>
+        <GroundCutaway ruler={ruler > 0 ? 1 : 0} rulerTo={rulerTo} rulerX={-125} />
+        <Foundation />
+        <Tower lit={0.4} />
+        <MidRise />
+        {tape > 0.01 ? (
+          <group>
+            <mesh position={[px, PILE_TOP - len / 2, PILE_Z]}>
+              <boxGeometry args={[1.9, len, 1]} />
+              <meshBasicMaterial color="#ffd35a" fog={false} />
+            </mesh>
+            <mesh position={[px + 4, PILE_TOP - len / 2, PILE_Z + 1.4]}>
+              <boxGeometry args={[2.6, len, 0.3]} />
+              <meshBasicMaterial color="#f4efe2" fog={false} />
+            </mesh>
+            {Array.from({ length: 16 }, (_, i) => i * 5)
+              .filter((d) => d <= len)
+              .map((d) => (
+                <mesh key={d} position={[px + (d % 10 === 0 ? 4.2 : 4.6), PILE_TOP - d - 0.3, PILE_Z + 2]}>
+                  <boxGeometry args={[d % 10 === 0 ? 2 : 1.2, 0.45, 0.3]} />
+                  <meshBasicMaterial color="#1a1a1a" fog={false} />
+                </mesh>
+              ))}
+          </group>
+        ) : null}
+        {line > 0.005 ? (
+          <mesh position={[-56 + 56 * line, PILE_TIP - 0.6, PILE_Z + 3]}>
+            <boxGeometry args={[112 * line, 1.3, 0.4]} />
+            <meshBasicMaterial color={colors.gold} fog={false} />
+          </mesh>
+        ) : null}
+      </MillenniumScene>
+      {children}
+    </AbsoluteFill>
+  );
+};
+
+/** 2: close under the slab: one pile lights up with a tape beside it; then a gold line snaps across all the tips. */
 const Shot2: React.FC = () => {
   const f = useCurrentFrame();
-  const L = shotLen(2);
-  const t = ramp(f, 0, L + 20, 0, 1);
-  const W = 1110, H = 740;
+  const b = beatAt(2, 0);
+  const cam = camMix(OPEN_CAM.under, CAM.pileTips, ramp(f, 18, b + 6));
+  const line = ramp(f, b + 2, b + 14);
   return (
-    <FadeIn n={8}>
+    <TipsScene cam={cam} tape={ramp(f, 2, at(2, "S1:eighty") + 8)} line={line}>
+      {f < b ? (
+        <div style={{ position: "absolute", left: 1330, top: 330 }}>
+          <Tag from={at(2, "S1:eighty") - 4} size={60} color={colors.gold}>
+            ~80 FT
+          </Tag>
+        </div>
+      ) : (
+        <TopTag from={b + 4} size={54}>
+          THEY STOP HERE: SAND
+        </TopTag>
+      )}
+    </TipsScene>
+  );
+};
+
+/** 3: the camera keeps falling through the thick clay and lands on rock; the gap from tips to rock is bracketed. */
+const Shot3: React.FC = () => {
+  const f = useCurrentFrame();
+  const hit = at(3, "S3:hundred");
+  const cam = camMix(CAM.pileTips, OPEN_CAM.rock, ramp(f, 0, hit + 6));
+  const ruler = ramp(f, 2, hit + 4, 80, 220);
+  const br = ramp(f, hit - 4, hit + 10);
+  const [bx, y0] = toScreen(cam, facePoint(SOUTH_CUT, 92, 88, 3));
+  const [, y1] = toScreen(cam, facePoint(SOUTH_CUT, 92, 220, 3));
+  const [rx, ry] = toScreen(cam, facePoint(SOUTH_CUT, -125, ruler, 3));
+  const ey = lerp(y0, y1, br);
+  return (
+    <TipsScene cam={cam} tape={0} line={1} ruler={ruler}>
+      {f >= 12 ? (
+        <div style={{ position: "absolute", left: rx - 20, top: Math.min(ry, 830), translate: "-100% -50%", opacity: ramp(f, 12, 20), ...mono, fontSize: 38, letterSpacing: 2, color: colors.white, background: "rgba(0,0,0,0.75)", padding: "4px 14px", whiteSpace: "nowrap" }}>{Math.round(ruler)} FT</div>
+      ) : null}
+      {br > 0 ? (
+        <Svg>
+          <g stroke={colors.gold} strokeWidth={7} strokeLinecap="round">
+            <line x1={bx} x2={bx} y1={y0} y2={ey} />
+            <line x1={bx - 30} x2={bx + 30} y1={y0} y2={y0} />
+            <line x1={bx - 30} x2={bx + 30} y1={ey} y2={ey} />
+          </g>
+        </Svg>
+      ) : null}
+      <div style={{ position: "absolute", left: bx + 40, top: (y0 + y1) / 2, translate: "0 -50%" }}>
+        <Tag from={hit - 2} size={52} color={colors.gold}>
+          ROCK: 220 FT DOWN
+        </Tag>
+      </div>
+    </TipsScene>
+  );
+};
+
+/** The pen of the paper shots, its nib at (x, y). */
+const Pen: React.FC<{ x: number; y: number; opacity?: number }> = ({ x, y, opacity = 1 }) => (
+  <Svg opacity={opacity}>
+    <g transform={`translate(${x} ${y}) rotate(-40)`}>
+      <path d="M 18 -9 L 170 -9 L 182 0 L 170 9 L 18 9 Z" fill="#1d3a8a" stroke={OUTC} strokeWidth={3} />
+      <path d="M 0 0 L 20 -9 L 20 9 Z" fill="#d9c9a0" stroke={OUTC} strokeWidth={2} />
+      <rect x={60} y={-12} width={10} height={24} fill="#c9b27a" stroke={OUTC} strokeWidth={2} />
+    </g>
+  </Svg>
+);
+
+/** 4: a generic foundation report; a pen ticks PILES END IN SAND, then writes the settlement line, 1 IN + 5 IN. */
+const Shot4: React.FC = () => {
+  const f = useCurrentFrame();
+  const b = beatAt(4, 0);
+  const p = ramp(f, 0, 10);
+  const tickA = at(4, "S4:knew") - 2;
+  const tick = ramp(f, tickA, tickA + 12);
+  const wa = at(4, "S5:sink") - 6, wb = at(4, "S5:inches") + 2;
+  const write = ramp(f, wa, wb, 0, 1, (t) => t);
+  const BLUE = "#1d3a8a";
+  const X = 470, W = 980, T = 215;
+  const row = (y: number, label: string) => (
+    <g>
+      <Tx x={X + 70} y={y} size={34} anchor="start" color={colors.ink}>
+        {label}
+      </Tx>
+      <line x1={X + 60} x2={X + W - 60} y1={y + 24} y2={y + 24} stroke="rgba(26,26,26,0.35)" strokeWidth={2} />
+    </g>
+  );
+  const yS = 545, y6 = 675;
+  // nib: on the tick, then over to the settlement line
+  const toLine = ramp(f, tickA + 16, wa);
+  const tickX = X + W - 150 + 56 * tick, tickY = tick < 0.4 ? 418 + 60 * tick : 442 - 66 * ((tick - 0.4) / 0.6);
+  const wx = X + 480 + 390 * write, wy = yS - 8 + 7 * Math.sin(f * 1.3) * (write > 0 && write < 1 ? 1 : 0);
+  const penX = f < tickA + 16 ? tickX : lerp(tickX, wx, toLine);
+  const penY = f < tickA + 16 ? tickY : lerp(tickY, wy, toLine);
+  const penO = ramp(f, 4, 12) * (1 - ramp(f, wb + 4, wb + 14));
+  return (
+    <Navy>
+      <Zoom s={1 + 0.03 * ramp(f, 0, shotLen(4), 0, 1)}>
+        <Svg opacity={p}>
+          <rect x={X + 16} y={T + 18} width={W} height={570} fill="rgba(0,0,0,0.45)" />
+          <rect x={X} y={T} width={W} height={570} fill={colors.parchment} stroke={colors.ink} strokeWidth={4} />
+          <Tx x={X + 70} y={T + 78} size={58} anchor="start" color={colors.ink} serif weight={700}>
+            Foundation Report
+          </Tx>
+          <Tx x={X + W - 60} y={T + 74} size={28} anchor="end" color="#5a4a30">
+            58-STORY TOWER
+          </Tx>
+          <line x1={X + 60} x2={X + W - 60} y1={T + 104} y2={T + 104} stroke={colors.ink} strokeWidth={4} />
+          {row(432, "PILES END IN: SAND")}
+          <rect x={X + W - 158} y={396} width={52} height={52} fill="none" stroke={colors.ink} strokeWidth={4} />
+          <path d={`M ${X + W - 150} 418 L ${X + W - 130} 442 L ${X + W - 94} 376`} fill="none" stroke={BLUE} strokeWidth={9} strokeLinecap="round" strokeLinejoin="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - tick} opacity={tick > 0 ? 1 : 0} />
+          {row(yS, "SETTLEMENT:")}
+          <clipPath id="chA-write4">
+            <rect x={X + 440} y={yS - 60} width={40 + 440 * write} height={90} />
+          </clipPath>
+          <g clipPath="url(#chA-write4)" opacity={write > 0 ? 1 : 0}>
+            <Tx x={X + 480} y={yS} size={52} anchor="start" color={BLUE}>
+              1 IN + 5 IN
+            </Tx>
+          </g>
+          <g opacity={ramp(f, wb, wb + 10)}>
+            <Tx x={X + 480} y={y6} size={64} anchor="start" color={colors.red}>
+              = ~6 IN
+            </Tx>
+          </g>
+        </Svg>
+        <Pen x={penX} y={penY} opacity={penO} />
+      </Zoom>
+      {f < b ? (
+        <TopTag from={at(4, "S4:knew") - 2} size={52}>
+          IT WAS IN THE DESIGN
+        </TopTag>
+      ) : f >= at(4, "S5:six") - 8 ? (
+        <TopTag key="six" from={at(4, "S5:six") - 6} size={52} color={colors.gold}>
+          EXPECTED: ~6 IN, WHOLE LIFE
+        </TopTag>
+      ) : null}
+    </Navy>
+  );
+};
+
+/** 5: an empty tower beside a 0-to-6-inch gauge that fills up before the MOVE-IN page arrives, then breaks through the top. */
+const Shot5: React.FC = () => {
+  const f = useCurrentFrame();
+  const L = shotLen(5);
+  const b = beatAt(5, 0);
+  const K = 66, base = 770, gx = 990; // px per inch
+  const v = f < b ? ramp(f, at(5, "S6:used") - 3, at(5, "S6:six") + 6, 0, 6) : 6 + ramp(f, b + 1, L + 8, 0, 2.6, (t) => 1 - (1 - t) * (1 - t));
+  const over = v > 6.02;
+  const lid = ramp(f, b, b + 10); // the lid flips off
+  const page = ramp(f, at(5, "S6:moved") - 12, at(5, "S6:moved") + 6);
+  const top = base - 6 * K;
+  const tx = 480, tw = 190, th = 560;
+  return (
+    <FadeIn n={6}>
       <Navy>
-        <div style={{ position: "absolute", left: 960, top: 478, width: W + 28, translate: "-50% -50%", rotate: "-0.6deg" }}>
-          <div style={{ background: "#f4f1e8", padding: 14, boxShadow: "14px 16px 0 rgba(0,0,0,0.4)" }}>
-            <div style={{ width: W, height: H, overflow: "hidden", background: "#222" }}>
-              <Img src={staticFile("millennium/photos/tower-2016.jpg")} style={{ width: W, height: H, objectFit: "cover", display: "block", transform: `scale(${1.06 + 0.16 * t})`, transformOrigin: `50% ${lerp(90, 10, t)}%` }} />
+        <Svg>
+          {/* the tower, nobody home */}
+          <line x1={tx - 190} x2={tx + 190} y1={base} y2={base} stroke={colors.sand} strokeWidth={6} />
+          <path d={`M ${tx - tw / 2} ${base} L ${tx - tw / 2} ${base - th} L ${tx - 6} ${base - th + 26} L ${tx - 6} ${base - th + 40} L ${tx + tw / 2} ${base - th + 62} L ${tx + tw / 2} ${base} Z`} fill={colors.glassDark} stroke={OUTC} strokeWidth={5} />
+          {Array.from({ length: 13 }, (_, r) =>
+            Array.from({ length: 5 }, (_, c) => <rect key={`${r}-${c}`} x={tx - tw / 2 + 15 + c * 34} y={base - 46 - r * 36} width={24} height={22} fill="#161d2b" stroke={OUTC} strokeWidth={2} />),
+          )}
+          {/* gauge */}
+          <rect x={gx - 62} y={top} width={124} height={6 * K} fill="#1b2235" />
+          <rect x={gx - 56} y={base - Math.min(v, 6) * K} width={112} height={Math.min(v, 6) * K} fill={over ? colors.redBright : colors.orange} />
+          {over ? <path d={`M ${gx - 56} ${top + 2} L ${gx - 56} ${base - v * K + 10} Q ${gx - 28} ${base - v * K - 8 + 5 * Math.sin(f / 4)} ${gx} ${base - v * K + 4} T ${gx + 56} ${base - v * K + 4 + 4 * Math.sin(f / 5)} L ${gx + 56} ${top + 2} Z`} fill={colors.redBright} stroke={OUTC} strokeWidth={4} /> : null}
+          <path d={`M ${gx - 62} ${top} L ${gx - 62} ${base} L ${gx + 62} ${base} L ${gx + 62} ${top}`} fill="none" stroke="#e9f1fb" strokeWidth={7} />
+          <g transform={`translate(${gx + 62 + 150 * lid} ${top - 120 * Math.sin((Math.PI * lid) / 1.6)}) rotate(${115 * lid})`} opacity={1 - ramp(f, b + 12, b + 24)}>
+            <rect x={-134} y={-9} width={144} height={18} fill="#e9f1fb" stroke={OUTC} strokeWidth={3} />
+          </g>
+          {Array.from({ length: 7 }, (_, i) => (
+            <g key={i}>
+              <line x1={gx + 62} x2={gx + 92} y1={base - i * K} y2={base - i * K} stroke="#e9f1fb" strokeWidth={5} />
+              {i % 2 === 0 ? (
+                <Tx x={gx + 106} y={base - i * K + 13} size={38} anchor="start" color={i === 6 ? colors.gold : colors.white}>
+                  {i === 6 ? "6 IN" : String(i)}
+                </Tx>
+              ) : null}
+            </g>
+          ))}
+          <Tx x={gx} y={base + 52} size={28}>
+            SETTLEMENT
+          </Tx>
+        </Svg>
+        {/* the MOVE-IN page flips up, too late */}
+        {page > 0 ? (
+          <div style={{ position: "absolute", left: 1330, top: 330, width: 360, height: 390, perspective: 1600 }}>
+            <div style={{ position: "absolute", inset: 0, transformOrigin: "50% 100%", transform: `rotateX(${-86 * (1 - page)}deg)`, background: colors.parchment, border: `4px solid ${colors.ink}`, boxShadow: "12px 14px 0 rgba(0,0,0,0.45)", display: "flex", flexDirection: "column", alignItems: "center" }}>
+              <div style={{ width: "100%", height: 84, background: colors.redBright, borderBottom: `4px solid ${colors.ink}`, display: "flex", alignItems: "center", justifyContent: "center", ...mono, fontSize: 42, letterSpacing: 4, color: "#f4efe2" }}>2009</div>
+              <div style={{ flex: 1, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: fonts.serif, fontWeight: 700, fontSize: 92, lineHeight: 0.98, color: colors.ink, textAlign: "center" }}>
+                MOVE-
+                <br />
+                IN
+              </div>
             </div>
           </div>
-          <div style={{ display: "flex", justifyContent: "flex-end", marginTop: 10 }}>
-            <div style={{ fontFamily: fonts.mono, fontSize: 18, letterSpacing: 1, color: "rgba(255,255,255,0.9)", background: "rgba(0,0,0,0.6)", padding: "4px 10px", whiteSpace: "nowrap" }}>Frank Schulenburg, CC BY-SA 4.0, via Wikimedia Commons</div>
-          </div>
-        </div>
-        <ParchTag
-          x={330}
-          y={210}
-          anchor="left"
-          p={ramp(f, at(2, "S2:tower") - 6, at(2, "S2:tower") + 8)}
-          lines={[
-            { text: "MILLENNIUM TOWER", size: 44 },
-            { text: "58 STORIES", size: 36, color: colors.red, p: ramp(f, at(2, "S2:fiftyeightstory") - 2, at(2, "S2:fiftyeightstory") + 8) },
-          ]}
-        />
+        ) : null}
+        {f < b ? (
+          <TopTag from={at(5, "S6:six") - 2} size={52}>
+            6 OF 6 IN USED<span style={{ opacity: ramp(f, at(5, "S6:before") - 2, at(5, "S6:before") + 8) }}> · BEFORE MOVE-IN</span>
+          </TopTag>
+        ) : (
+          <TopTag key="kept" from={b} size={52} color="#ff8a7a" top={90}>
+            AND IT KEPT GOING
+          </TopTag>
+        )}
       </Navy>
     </FadeIn>
   );
 };
 
-/** 3: camera rises up the facade to the crown; warm lit windows; a price tag pins to the crown. */
-const Shot3: React.FC = () => {
+/** 6: the whole tower at dusk; the gauge drops to 16, then it tips to the northwest beside a plumb line. */
+const Shot6: React.FC = () => {
   const f = useCurrentFrame();
-  const L = shotLen(3);
-  const t = ramp(f, -10, L, 0, 1);
-  const cam = camMix({ ...CAM.riseStart, position: [-300, 300, 150], target: [0, 360, 0] }, CAM.riseEnd, t);
-  const pin = toScreen(cam, [-48, 560, 10]);
-  const p = ramp(f, at(3, "S3:top") - 6, at(3, "S3:top") + 8);
-  const tx = 1260, ty = 380;
-  return (
-    <AbsoluteFill>
-      <MillenniumScene mood="dusk" camera={cam}>
-        <Tower lit={0.95} />
-        <MidRise />
-      </MillenniumScene>
-      <Svg opacity={p}>
-        <line x1={pin[0]} y1={pin[1]} x2={tx} y2={ty} stroke={colors.white} strokeWidth={4} />
-        <circle cx={pin[0]} cy={pin[1]} r={10} fill={colors.redBright} stroke={OUTC} strokeWidth={3} />
-      </Svg>
-      <ParchTag
-        x={tx}
-        y={ty}
-        anchor="left"
-        rot={-4}
-        p={p}
-        lines={[
-          { text: "THE TOP FLOORS:", size: 38 },
-          { text: "$ MILLIONS", size: 60, color: colors.red, p: ramp(f, at(3, "S3:millions") - 2, at(3, "S3:millions") + 8) },
-        ]}
-      />
-    </AbsoluteFill>
-  );
-};
-
-/** 4: at the base the ground line rises 16 in up the facade (gauge drops); then the camera pulls back as the tower leans. */
-const Shot4: React.FC = () => {
-  const f = useCurrentFrame();
-  const lean = beatAt(4, 0);
-  const sinkT = ramp(f, at(4, "S4:sunk") - 4, at(4, "S4:inches") + 14);
-  const sink = (16 / 12) * sinkT;
-  // close on the northwest corner from Mission Street, then out to the wide view from the north
-  const close0: CameraSpec = { position: [-80, 5.5, -112], target: [-40, 3.2, -60], fov: 38 };
-  const close1: CameraSpec = { position: [-74, 6.5, -104], target: [-40, 3.2, -60], fov: 36 };
-  const wide: CameraSpec = { position: [-60, 360, -1450], target: [-230, 310, 0], fov: 38 };
-  const out = ramp(f, lean - 36, lean + 30);
-  const base = camMix(close0, close1, ramp(f, 0, lean - 36, 0, 1));
-  // pull back along a log path so the move reads smooth from 50 ft to 1,500 ft
-  const k = (Math.pow(30, out) - 1) / 29;
-  const cam: CameraSpec = { position: mix3(base.position, wide.position, k), target: mix3(base.target, wide.target, Math.min(1, out * 1.1)), fov: lerp(base.fov ?? 38, 34, out) };
-  const tilt = 4 * ramp(f, lean + 4, lean + 44);
-  // the 16-in band painted at the base: it disappears into the pavement as the tower sinks
-  const bandTop = 16 / 12;
-  const corner = toScreen(cam, [-48, -sink + bandTop, -60]);
-  const ground = toScreen(cam, [-48, 0, -60]);
+  const L = shotLen(6);
+  const lean = beatAt(6, 0);
+  const sinkT = ramp(f, 0, at(6, "S8:down") - 2);
+  const t = ramp(f, 0, L + 20, 0, 1);
+  const cam: CameraSpec = { position: [-60, 360, lerp(-1500, -1420, t)], target: [-230, 310, 0], fov: 34 };
+  const tilt = 4 * ramp(f, lean, at(6, "S9:leaning") + 14);
   const top = toScreen(cam, [-48, 605, -60]);
   const foot = toScreen(cam, [-48, 0, -60]);
-  const gaugeO = 1 - ramp(f, lean - 30, lean - 10);
-  const closeO = 1 - ramp(f, lean - 40, lean - 26);
-  const plumb = ramp(f, lean + 10, lean + 40);
+  const plumb = ramp(f, lean, lean + 14);
+  const py = lerp(top[1], foot[1], plumb);
   return (
     <AbsoluteFill>
-      <MillenniumScene mood="dusk" camera={cam} supersample streetProps={{ clearRadius: 700, contextOpacity: lerp(1, 0.85, out) }}>
-        <Tower lit={0.55} sink={sink} tilt={tilt}>
-          <mesh position={[-48 + 0.35, bandTop / 2, -20]}>
-            <boxGeometry args={[0.6, bandTop, 70]} />
-            <meshBasicMaterial color={colors.gold} />
-          </mesh>
-          <mesh position={[-20, bandTop / 2, -60 - 0.35]}>
-            <boxGeometry args={[52, bandTop, 0.6]} />
-            <meshBasicMaterial color={colors.gold} />
-          </mesh>
-        </Tower>
+      <MillenniumScene mood="dusk" camera={cam} supersample streetProps={{ clearRadius: 700, contextOpacity: 0.85 }}>
+        <Tower lit={0.55} sink={(16 / 12) * sinkT} tilt={tilt} />
         <MidRise />
       </MillenniumScene>
-      {closeO > 0 && sinkT > 0.02 ? (
-        <Svg opacity={closeO}>
-          <line x1={corner[0] - 60} x2={corner[0] - 20} y1={corner[1]} y2={corner[1]} stroke={colors.gold} strokeWidth={4} />
-          <line x1={corner[0] - 60} x2={corner[0] - 20} y1={ground[1]} y2={ground[1]} stroke={colors.gold} strokeWidth={4} />
-          <line x1={corner[0] - 40} x2={corner[0] - 40} y1={corner[1]} y2={ground[1]} stroke={colors.gold} strokeWidth={4} />
-        </Svg>
-      ) : null}
-      {f < lean ? (
-        <TopTag from={at(4, "S4:sunk")} color={colors.gold} size={54}>
-          SUNK 16 INCHES
-        </TopTag>
-      ) : (
-        <div style={{ position: "absolute", left: 1150, top: 330 }}>
-          <Tag from={lean} size={54}>
+      <div style={{ position: "absolute", left: 1130, top: 330 }}>
+        {f < lean ? (
+          <Tag from={0} size={54} color={colors.gold}>
+            16 INCHES DOWN
+          </Tag>
+        ) : (
+          <Tag key="lean" from={lean} size={54}>
             AND LEANING
           </Tag>
-        </div>
-      )}
-      <DepthGauge value={16 * sinkT} max={20} x={1600} y={190} h={460} label="SUNK" p={gaugeO * ramp(f, 4, 16)} />
+        )}
+      </div>
+      <DepthGauge value={16 * sinkT} max={20} x={210} y={190} h={460} label="SUNK" p={ramp(f, -8, 4)} />
       {plumb > 0 ? (
         <Svg opacity={plumb}>
-          <line x1={top[0]} y1={top[1]} x2={top[0]} y2={lerp(top[1], foot[1], plumb)} stroke={colors.gold} strokeWidth={4} strokeDasharray="14 10" />
+          <line x1={top[0]} y1={top[1]} x2={top[0]} y2={py} stroke={colors.gold} strokeWidth={4} strokeDasharray="14 10" />
           <circle cx={top[0]} cy={top[1]} r={8} fill={colors.gold} />
-          <path d={`M ${top[0] - 12} ${lerp(top[1], foot[1], plumb) - 10} L ${top[0] + 12} ${lerp(top[1], foot[1], plumb) - 10} L ${top[0]} ${lerp(top[1], foot[1], plumb) + 14} Z`} fill={colors.gold} stroke={OUTC} strokeWidth={2} />
-          <rect x={top[0] - 290} y={(top[1] + foot[1]) / 2 - 30} width={230} height={44} fill="rgba(0,0,0,0.75)" />
-          <Tx x={top[0] - 175} y={(top[1] + foot[1]) / 2} size={26} color={colors.gold}>
-            PLUMB LINE
-          </Tx>
+          <path d={`M ${top[0] - 12} ${py - 10} L ${top[0] + 12} ${py - 10} L ${top[0]} ${py + 14} Z`} fill={colors.gold} stroke={OUTC} strokeWidth={2} />
         </Svg>
       ) : null}
-      <TiltTag p={ramp(f, lean + 4, lean + 16)} x={1640} y={440} />
+      <TiltTag p={ramp(f, lean + 2, lean + 12)} x={1620} y={440} />
     </AbsoluteFill>
   );
 };
 
-/** 5: daylight, upright, people-free; calm orbit. Check mark: nobody hurt. */
-const Shot5: React.FC = () => {
+/** 7: $100 MILLION FIX tag; the sinking arrow speeds up on "faster". How it ends stays open. */
+const Shot7: React.FC = () => {
   const f = useCurrentFrame();
-  const L = shotLen(5);
-  const b = beatAt(5, 0);
-  const a = interpolate(f, [0, L], [-1.78, -1.62]);
-  const cam: CameraSpec = { position: [Math.cos(a) * 1350, 230, Math.sin(a) * 1350], target: [0, 300, 0], fov: 34 };
+  const fast = at(7, "S10:faster");
+  const sinkF = at(7, "S10:sink");
+  // arrow speed: slow, then faster; phase is the running sum
+  const speed = (g: number) => interpolate(g, [0, sinkF - 6, fast + 12], [1.2, 1.4, 7], C);
+  let phase = 0;
+  for (let g = 0; g < f; g++) phase += speed(g);
+  const sunk = Math.min(phase * 0.16, 90);
+  const money = at(7, "S10:hundredmilliondollar");
+  const tagP = ramp(f, money - 4, money + 10);
+  const gx = 1180, gy = 640;
   return (
-    <FadeIn n={8}>
-      <MillenniumScene mood="day" camera={cam}>
-        <Tower />
-        <MidRise />
-      </MillenniumScene>
-      <div style={{ position: "absolute", left: 110, top: 200, display: "flex", flexDirection: "column", gap: 26, alignItems: "flex-start" }}>
-        <Tag from={at(5, "S6:standing") - 4} size={54}>
-          STILL STANDING
+    <Navy>
+      <Svg>
+        <rect x={gx - 330} y={gy} width={660} height={260} fill="#3b3228" stroke={OUTC} strokeWidth={4} />
+        <clipPath id="chA-above7">
+          <rect x={gx - 330} y={0} width={660} height={gy} />
+        </clipPath>
+        <g clipPath="url(#chA-above7)">
+          <g transform={`translate(0 ${sunk})`}>
+            <path d={`M ${gx - 70} ${gy + 100} L ${gx - 70} ${gy - 380} L ${gx - 40} ${gy - 420} L ${gx + 70} ${gy - 400} L ${gx + 70} ${gy + 100} Z`} fill={colors.glass} stroke={OUTC} strokeWidth={5} />
+            {Array.from({ length: 14 }, (_, i) => (
+              <line key={i} x1={gx - 60} x2={gx + 60} y1={gy + 66 - i * 32} y2={gy + 66 - i * 32} stroke={colors.glassDark} strokeWidth={3} />
+            ))}
+          </g>
+        </g>
+        <line x1={gx - 330} x2={gx + 330} y1={gy} y2={gy} stroke={colors.sand} strokeWidth={6} />
+        <clipPath id="chA-arrowclip">
+          <rect x={gx - 330} y={gy + 8} width={660} height={250} />
+        </clipPath>
+        <g clipPath="url(#chA-arrowclip)">
+          {Array.from({ length: 6 }, (_, i) => {
+            const y = gy + 20 + ((i * 50 + phase * 3) % 300) - 40;
+            return <path key={i} d={`M ${gx - 50} ${y} L ${gx} ${y + 36} L ${gx + 50} ${y}`} fill="none" stroke={colors.redBright} strokeWidth={14} strokeLinecap="round" strokeLinejoin="round" opacity={0.9} />;
+          })}
+        </g>
+        {f >= fast - 2 ? (
+          <Tx x={gx + 210} y={gy + 130} size={40} color="#ff8a7a" opacity={ramp(f, fast - 2, fast + 8)}>
+            FASTER
+          </Tx>
+        ) : null}
+      </Svg>
+      <ParchTag x={180} y={480} anchor="left" rot={-5} p={tagP} lines={[{ text: "$100 MILLION", size: 64, color: colors.red }, { text: "FIX", size: 48 }]} />
+      <div style={{ position: "absolute", top: 100, width: "100%", display: "flex", justifyContent: "center", gap: 20 }}>
+        <Tag from={at(7, "S10:fix") - 6} size={46} color={colors.gold}>
+          $100M FIX:
         </Tag>
-        {f >= b - 2 ? (
-          <Tag from={b} size={54} color={colors.ok}>
-            NOBODY HURT
+        {f >= sinkF - 4 ? (
+          <Tag from={sinkF - 2} size={46} color="#ff8a7a">
+            SANK FASTER
           </Tag>
         ) : null}
       </div>
-      {f >= b ? <Mark kind="check" x={740} y={340} s={1.1} p={ramp(f, at(5, "S7:hurt") - 6, at(5, "S7:hurt") + 8)} /> : null}
-    </FadeIn>
+    </Navy>
   );
 };
 
-/** 6: generic city card (no real seal) and a SAFE stamp. */
-const Shot6: React.FC = () => {
+/** 8: generic city card (no real seal) with a SAFE stamp; then the check mark, NOBODY HURT. */
+const Shot8: React.FC = () => {
   const f = useCurrentFrame();
-  const p = ramp(f, 0, 12);
-  const safe = at(6, "S8:safe");
+  const p = ramp(f, 0, 10);
+  const b = beatAt(8, 0);
+  const safe = at(8, "S11:safe");
   return (
     <Navy>
-      <div style={{ position: "absolute", left: 960, top: 520, width: 1100, translate: "-50% -50%", rotate: "-1deg", opacity: p, scale: String(0.94 + 0.06 * p + 0.02 * ramp(f, 0, shotLen(6), 0, 1)), background: colors.parchment, border: `3px solid ${colors.ink}`, boxShadow: "16px 18px 0 rgba(0,0,0,0.45)", padding: "40px 56px", display: "flex", gap: 48, alignItems: "center" }}>
+      <div style={{ position: "absolute", left: 960, top: 520, width: 1100, translate: "-50% -50%", rotate: "-1deg", opacity: p, scale: String(0.94 + 0.06 * p + 0.02 * ramp(f, 0, shotLen(8), 0, 1)), background: colors.parchment, border: `3px solid ${colors.ink}`, boxShadow: "16px 18px 0 rgba(0,0,0,0.45)", padding: "40px 56px", display: "flex", gap: 48, alignItems: "center" }}>
         <svg width={230} height={230} viewBox="-115 -115 230 230">
           <circle r={108} fill="none" stroke={colors.ink} strokeWidth={6} />
           <circle r={90} fill="none" stroke={colors.ink} strokeWidth={3} strokeDasharray="6 6" />
@@ -306,141 +505,40 @@ const Shot6: React.FC = () => {
         </div>
       </div>
       <Stamp text="SAFE" at={safe} x={1240} y={600} size={110} rot={-10} color="#1f7a3e" />
-      <TopTag from={at(6, "S8:engineers") - 4} size={50}>
-        CITY ENGINEERS: SAFE
-      </TopTag>
+      {f < b ? (
+        <TopTag from={at(8, "S11:engineers") - 4} size={50}>
+          CITY ENGINEERS: SAFE
+        </TopTag>
+      ) : (
+        <TopTag key="hurt" from={b} size={50} color={colors.ok}>
+          NOBODY HURT
+        </TopTag>
+      )}
+      {f >= b ? <Mark kind="check" x={1270} y={140} s={0.9} p={ramp(f, at(8, "S11:hurt") - 10, at(8, "S11:hurt") + 4)} /> : null}
     </Navy>
   );
 };
 
-/** 7: PROMISED 6 IN vs ACTUAL ~17 IN; the second bar grows past the card's edge. */
-const Shot7: React.FC = () => {
-  const f = useCurrentFrame();
-  const p1 = ramp(f, at(7, "S9:six") - 6, at(7, "S9:inches") + 4);
-  const a = ramp(f, at(7, "S9:went") - 4, at(7, "S9:that") + 10, 0, 1);
-  return (
-    <FadeIn n={8}>
-      <Navy>
-        <BarCompare promised={6} actual={17 * a} p1={p1} x={960} y={570} k={30} p={ramp(f, 0, 10)} />
-        <div style={{ position: "absolute", top: 100, width: "100%", display: "flex", justifyContent: "center", gap: 24 }}>
-          <Tag from={at(7, "S9:promised") - 4} size={48}>
-            PROMISED 6 IN
-          </Tag>
-          {f >= at(7, "S9:went") - 6 ? (
-            <Tag from={at(7, "S9:went") - 4} size={48} color="#ff8a7a">
-              WENT ~17 IN
-            </Tag>
-          ) : null}
-        </div>
-      </Navy>
-    </FadeIn>
-  );
-};
-
-/** 8: $100 MILLION FIX tag; the sinking arrow speeds up, then a STOP sign slams. */
-const Shot8: React.FC = () => {
-  const f = useCurrentFrame();
-  const sinkF = at(8, "S10:sink");
-  const fast = at(8, "S10:faster");
-  const stop = at(8, "S10:stop");
-  // arrow speed: slow, then faster, then stopped; phase is the running sum
-  const speed = (g: number) => (g >= stop + 2 ? 0 : interpolate(g, [0, sinkF, fast + 14], [1.2, 1.4, 6], C));
-  let phase = 0;
-  for (let g = 0; g < f; g++) phase += speed(g);
-  const sunk = Math.min(phase * 0.12, 70);
-  const slam = ramp(f, stop - 2, stop + 5);
-  const tagP = ramp(f, at(8, "S10:hundredmilliondollar") - 4, at(8, "S10:hundredmilliondollar") + 10);
-  const gx = 1180, gy = 640;
-  return (
-    <Navy>
-      <Svg>
-        {/* ground */}
-        <rect x={gx - 330} y={gy} width={660} height={260} fill="#3b3228" stroke={OUTC} strokeWidth={4} />
-        <line x1={gx - 330} x2={gx + 330} y1={gy} y2={gy} stroke={colors.sand} strokeWidth={6} />
-        {/* tower, sinking */}
-        <g transform={`translate(0 ${sunk})`}>
-          <path d={`M ${gx - 70} ${gy} L ${gx - 70} ${gy - 380} L ${gx - 40} ${gy - 420} L ${gx + 70} ${gy - 400} L ${gx + 70} ${gy} Z`} fill={colors.glass} stroke={OUTC} strokeWidth={5} />
-          {Array.from({ length: 11 }, (_, i) => (
-            <line key={i} x1={gx - 60} x2={gx + 60} y1={gy - 30 - i * 32} y2={gy - 30 - i * 32} stroke={colors.glassDark} strokeWidth={3} />
-          ))}
-        </g>
-        <rect x={gx - 330} y={gy} width={660} height={4} fill={colors.sand} />
-        {/* the down arrow: moving chevrons */}
-        <clipPath id="chA-arrowclip">
-          <rect x={gx - 330} y={gy + 8} width={660} height={250} />
-        </clipPath>
-        <g clipPath="url(#chA-arrowclip)">
-          {Array.from({ length: 6 }, (_, i) => {
-            const y = gy + 20 + ((i * 50 + phase * 3) % 300) - 40;
-            return <path key={i} d={`M ${gx - 50} ${y} L ${gx} ${y + 36} L ${gx + 50} ${y}`} fill="none" stroke={colors.redBright} strokeWidth={14} strokeLinecap="round" strokeLinejoin="round" opacity={0.9} />;
-          })}
-        </g>
-        {f >= fast - 2 ? (
-          <Tx x={gx + 210} y={gy + 130} size={40} color="#ff8a7a" opacity={ramp(f, fast - 2, fast + 8) * (1 - slam * 0.6)}>
-            FASTER
-          </Tx>
-        ) : null}
-        {/* STOP sign */}
-        {slam > 0 ? (
-          <g transform={`translate(${gx} ${gy + 120}) scale(${1.8 - 0.8 * slam}) rotate(${-8 + 8 * slam})`} opacity={slam}>
-            <path d={Array.from({ length: 8 }, (_, i) => { const q = (i / 8) * Math.PI * 2 + Math.PI / 8; return `${i ? "L" : "M"} ${Math.cos(q) * 120} ${Math.sin(q) * 120}`; }).join(" ") + " Z"} fill={colors.redBright} stroke="#f4efe2" strokeWidth={10} />
-            <Tx x={0} y={22} size={64} color="#f4efe2" ls={4}>
-              STOP
-            </Tx>
-          </g>
-        ) : null}
-      </Svg>
-      <ParchTag x={180} y={480} anchor="left" rot={-5} p={tagP} lines={[{ text: "$100 MILLION", size: 64, color: colors.red }, { text: "FIX", size: 48 }]} />
-      <div style={{ position: "absolute", top: 100, width: "100%", display: "flex", justifyContent: "center", gap: 20 }}>
-        <Tag from={at(8, "S10:fix") - 6} size={46} color={colors.gold}>
-          $100M FIX:
-        </Tag>
-        {f >= fast - 4 ? (
-          <Tag from={fast - 2} size={46} color="#ff8a7a">
-            FASTER,
-          </Tag>
-        ) : null}
-        {f >= stop - 4 ? (
-          <Tag from={stop - 2} size={46}>
-            THEN STOPPED
-          </Tag>
-        ) : null}
-      </div>
-    </Navy>
-  );
-};
-
-/** 9: post-mortem form; a pen writes PROJECT: MILLENNIUM TOWER, then underlines the title. */
+/** 9: shot 1 again at dusk: the same piles, the rock far below; pull back to the whole tower as its windows light floor by floor. */
 const Shot9: React.FC = () => {
   const f = useCurrentFrame();
-  const b = beatAt(9, 0);
-  const p = ramp(f, 0, 12);
-  const write = ramp(f, at(9, "S11:project") - 30, at(9, "S11:postmortem") + 6, 0, 1);
-  const under = ramp(f, at(9, "S12:do") - 8, at(9, "S12:one") + 6);
-  // pen: writing on the PROJECT line, then along the title
-  const wx = 822 + 430 * write;
-  const wy = 488 + 4 * Math.sin(f * 1.3) * (write > 0 && write < 1 ? 1 : 0);
-  const ux = 378 + 720 * under;
-  const uy = 430;
-  const toUnder = ramp(f, b - 6, at(9, "S12:do") - 8);
-  const px = f < b - 6 ? wx : under > 0 ? ux : lerp(wx, 378, toUnder);
-  const py = f < b - 6 ? wy : under > 0 ? uy : lerp(wy, uy, toUnder);
-  const penO = ramp(f, 8, 18) * (1 - ramp(f, at(9, "S12:one") + 8, at(9, "S12:one") + 18));
+  const L = shotLen(9);
+  const cam = camMix(OPEN_CAM.dusk, CAM.cutawayFull, ramp(f, 0, L + 14));
+  const up = ramp(f, at(9, "S12:people") - 6, L - 6, 0, 650, (t) => t);
   return (
-    <Navy>
-      <PostMortem
-        p={p}
-        underline={under}
-        fields={[{ label: "PROJECT", value: "MILLENNIUM TOWER", p: 0.38 * write }, { label: "ROOT CAUSE" }, { label: "CONTRIBUTING FACTORS" }, { label: "LESSONS" }]}
-      />
-      <Svg opacity={penO}>
-        <g transform={`translate(${px} ${py}) rotate(-40)`}>
-          <path d="M 18 -9 L 170 -9 L 182 0 L 170 9 L 18 9 Z" fill="#1d3a8a" stroke={OUTC} strokeWidth={3} />
-          <path d="M 0 0 L 20 -9 L 20 9 Z" fill="#d9c9a0" stroke={OUTC} strokeWidth={2} />
-          <rect x={60} y={-12} width={10} height={24} fill="#c9b27a" stroke={OUTC} strokeWidth={2} />
-        </g>
-      </Svg>
-    </Navy>
+    <AbsoluteFill>
+      <MillenniumScene mood="dusk" camera={cam} cut={SOUTH_CUT}>
+        <GroundCutaway />
+        <Foundation tips={1} />
+        <Tower lit={0.95} litTop={up} />
+        <MidRise lit={0.25} />
+      </MillenniumScene>
+      <div style={{ position: "absolute", left: 1180, top: 190 }}>
+        <Tag from={at(9, "S12:fiftyeightstory") - 4} size={58}>
+          58 STORIES
+        </Tag>
+      </div>
+    </AbsoluteFill>
   );
 };
 
@@ -449,7 +547,7 @@ const Shot10: React.FC = () => {
   const f = useCurrentFrame();
   return (
     <Zoom s={1 + 0.03 * ramp(f, 0, shotLen(10) + 20, 0, 1)}>
-      <MtTitleCard from={2} />
+      <MtTitleCard from={2} title={["THE MILLENNIUM TOWER", "SAN FRANCISCO"]} />
     </Zoom>
   );
 };

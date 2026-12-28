@@ -10,23 +10,21 @@ Section timings are approximate. Text in *[brackets]* is a note for you or for t
 
 ---
 
-## 1. Hook (0:00 – 0:25)
+## 1. Hook (0:00 – 0:39)
 
-San Francisco, 2016. The tallest apartment tower in the city is a fifty-eight-story glass building on Mission Street. The apartments at the top sell for millions.
+*[New opening, approved 2026-12-28. It replaces sections 1 and 2; the times of the sections below are from the first version.]*
 
-That year, the people who live there learn that their building has sunk sixteen inches into the ground.
+When this skyscraper was built, it was set on about nine hundred and fifty concrete piles, each around eighty feet long. Not one of them reached rock. The rock was more than two hundred feet down.
 
-And it's leaning.
+The designers knew that. They expected the tower to sink about six inches in its whole life.
 
-## 2. What we're doing (0:25 – 0:55)
+It used up all six before anyone moved in. And it kept going.
 
-The Millennium Tower is still standing. Nobody has been hurt. The city's engineers say it's safe.
+Sixteen inches down. And leaning. Then a hundred-million-dollar fix made it sink faster.
 
-But a building was promised to settle about six inches in its whole life, and it went down almost three times that. Then a hundred-million-dollar fix made it sink faster before it made it stop.
+The city's engineers say it's safe, and nobody has been hurt. But how do you stop a fifty-eight-story building from sinking, with people living inside?
 
-I'm an engineer, and to me it's a project post-mortem. So let's do one.
-
-*[Music-only pause, ~2 s: title card.]*
+*[Music-only pause: title card.]*
 
 ## 3. What San Francisco is built on (0:55 – 2:05)
 
