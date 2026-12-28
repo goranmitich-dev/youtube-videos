@@ -8,3 +8,4 @@ started,machine,host,cores,step,concurrency,seconds,units,unit,rate,status,comma
 2026-12-27 22:25,desktop,Mitich_Home,20,short-Telegraph,12,18.9,,,,ok,"npx remotion render SolarStormShortTelegraphVertical out/solarstorm-shorts/raw/Telegraph.mp4 --gl=angle --log=error --concurrency=12"
 2026-12-27 22:25,desktop,Mitich_Home,20,short-Quebec,12,21.4,,,,ok,"npx remotion render SolarStormShortQuebecVertical out/solarstorm-shorts/raw/Quebec.mp4 --gl=angle --log=error --concurrency=12"
 2026-12-27 22:25,desktop,Mitich_Home,20,short-Missed,12,21.8,,,,ok,"npx remotion render SolarStormShortMissedVertical out/solarstorm-shorts/raw/Missed.mp4 --gl=angle --log=error --concurrency=12"
+2026-12-28 15:10,desktop,Mitich_Home,20,full-render,12,545.7,20862,frames,38.2 fps,ok,"npx remotion render SolarStorm out/solarstorm-v2-full.mp4 --gl=angle --log=error --concurrency=12"

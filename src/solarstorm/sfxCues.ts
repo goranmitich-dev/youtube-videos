@@ -40,7 +40,6 @@ export const sfxCues = (): SfxCue[] => {
   add("Radio fades (2)", "static", sh(2).from + 84, 45, 0.07, { fadeIn: 6, fadeOut: 20 });
   card(5, "Scenario card");
   card(6, "Panel 2", sh(6).beats[0]?.at ?? 59, 0.1);
-  add("Pen: pre-mortem (7)", "pen", sh(7).from + 16, 2 * S, 0.16, { fadeOut: 10 });
   // Three things leave the Sun
   card(9, "Three lanes");
   paper(19, "Forecast card", 4, "folder");

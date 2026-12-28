@@ -1,41 +1,41 @@
 {
  "fps": 30,
- "durationInFrames": 20984,
+ "durationInFrames": 20862,
  "pauses": [
   {
-   "voiceoverAt": 45.152,
+   "voiceoverAt": 41.085,
    "seconds": 2,
-   "videoFrame": 1355
+   "videoFrame": 1233
   },
   {
-   "voiceoverAt": 201.342,
+   "voiceoverAt": 197.275,
    "seconds": 13.2,
-   "videoFrame": 6100
+   "videoFrame": 5978
   },
   {
-   "voiceoverAt": 260.349,
+   "voiceoverAt": 256.282,
    "seconds": 2,
-   "videoFrame": 8266
+   "videoFrame": 8144
   },
   {
-   "voiceoverAt": 510.411,
+   "voiceoverAt": 506.344,
    "seconds": 2,
-   "videoFrame": 15828
+   "videoFrame": 15706
   },
   {
-   "voiceoverAt": 636.42,
+   "voiceoverAt": 632.353,
    "seconds": 1.5,
-   "videoFrame": 19669
+   "videoFrame": 19547
   },
   {
-   "voiceoverAt": 649.453,
+   "voiceoverAt": 645.386,
    "seconds": 7.5,
-   "videoFrame": 20105
+   "videoFrame": 19983
   },
   {
-   "voiceoverAt": 650.533,
+   "voiceoverAt": 646.466,
    "seconds": 21,
-   "videoFrame": 20362
+   "videoFrame": 20240
   }
  ],
  "shots": [
@@ -114,17 +114,12 @@
    "visual": "Three small panels fill in on the words. Panel 1: a province outline going dark.",
    "text": "REAL · 1989 · BLACKOUT IN UNDER 2 MINUTES",
    "from": 901,
-   "durationInFrames": 189,
+   "durationInFrames": 111,
    "beats": [
     {
      "at": 59,
      "visual": "Panel 2: small satellite icons arcing down and fading.",
      "text": "REAL · 2022 · SATELLITES LOST"
-    },
-    {
-     "at": 111,
-     "visual": "Panel 3: a tractor icon drawing a wavy row.",
-     "text": "REAL · 2024 · TRACTORS OFF COURSE"
     }
    ]
   },
@@ -133,10 +128,10 @@
    "kind": "shot",
    "chapter": "Tomorrow, a little after ten",
    "type": "2D",
-   "visual": "A blank incident form headed PRE-MORTEM; a pen writes EVENT: SOLAR SUPERSTORM, DATE: TOMORROW.",
-   "text": "A FAILURE WE CAN STUDY FIRST",
-   "from": 1090,
-   "durationInFrames": 122,
+   "visual": "Panel 3 fills in: a tractor icon drawing a wavy row. Carries straight on from shot 6, no visible cut.",
+   "text": "REAL · 2024 · TRACTORS OFF COURSE",
+   "from": 1012,
+   "durationInFrames": 77,
    "beats": []
   },
   {
@@ -146,7 +141,7 @@
    "type": "Title card",
    "visual": "Title card over the Sun's limb.",
    "text": "WHAT IF A SOLAR SUPERSTORM HIT TOMORROW?",
-   "from": 1211,
+   "from": 1089,
    "durationInFrames": 227,
    "beats": []
   },
@@ -157,7 +152,7 @@
    "type": "2D",
    "visual": "TRACK, full width, headed THREE DELIVERIES: three empty lanes from Sun to Earth.",
    "text": "1 LIGHT · 2 RADIATION · 3 THE CLOUD",
-   "from": 1439,
+   "from": 1317,
    "durationInFrames": 121,
    "beats": []
   },
@@ -168,8 +163,8 @@
    "type": "2D",
    "visual": "Lane 1 lights: a white ray crosses instantly; label on 'flare'.",
    "text": "1 · THE FLARE: X-RAYS",
-   "from": 1560,
-   "durationInFrames": 200,
+   "from": 1438,
+   "durationInFrames": 201,
    "beats": [
     {
      "at": 169,
@@ -185,7 +180,7 @@
    "type": "2D",
    "visual": "A warning envelope leaves the Sun at the same time as the ray and arrives beside it, too late.",
    "text": "NO WARNING POSSIBLE",
-   "from": 1760,
+   "from": 1639,
    "durationInFrames": 126,
    "beats": []
   },
@@ -196,8 +191,8 @@
    "type": "2D",
    "visual": "Lane 2 lights: a stream of small dots follows a curved path to Earth.",
    "text": "2 · RADIATION: FAST PROTONS · WITHIN THE HOUR",
-   "from": 1886,
-   "durationInFrames": 134,
+   "from": 1765,
+   "durationInFrames": 133,
    "beats": []
   },
   {
@@ -207,7 +202,7 @@
    "type": "2D",
    "visual": "Three icons light in turn: a space-suit helmet (empty visor), a satellite, an airliner over a polar map.",
    "text": "ASTRONAUTS · SATELLITES · POLAR FLIGHTS",
-   "from": 2020,
+   "from": 1898,
    "durationInFrames": 143,
    "beats": []
   },
@@ -218,7 +213,7 @@
    "type": "3D",
    "visual": "SUN3D: the CLOUD erupting in profile, huge against the disk.",
    "text": "3 · THE BIG ONE",
-   "from": 2163,
+   "from": 2041,
    "durationInFrames": 151,
    "beats": [
     {
@@ -235,7 +230,7 @@
    "type": "3D",
    "visual": "Close on the CLOUD: looped field lines inside the gold shell, an arrow marking its field.",
    "text": "A PIECE OF THE SUN'S ATMOSPHERE · ITS OWN MAGNETIC FIELD",
-   "from": 2314,
+   "from": 2192,
    "durationInFrames": 140,
    "beats": []
   },
@@ -246,7 +241,7 @@
    "type": "2D",
    "visual": "Lane 3: a slow cloud icon with a 2–3 day clock; then a faster one overtakes it.",
    "text": "USUALLY 2–3 DAYS",
-   "from": 2453,
+   "from": 2331,
    "durationInFrames": 143,
    "beats": [
     {
@@ -263,7 +258,7 @@
    "type": "2D",
    "visual": "An 1850s telescope projecting the Sun's disk onto a card; two white patches appear on the drawn sunspots (after Carrington's sketch).",
    "text": "REAL · SEPT 1, 1859 · RICHARD CARRINGTON",
-   "from": 2597,
+   "from": 2475,
    "durationInFrames": 157,
    "beats": []
   },
@@ -274,8 +269,8 @@
    "type": "2D",
    "visual": "TRACK with a distance bar and a clock.",
    "text": "93 MILLION MILES IN ABOUT 17 HOURS",
-   "from": 2753,
-   "durationInFrames": 218,
+   "from": 2632,
+   "durationInFrames": 217,
    "beats": [
     {
      "at": 148,
@@ -291,7 +286,7 @@
    "type": "2D",
    "visual": "A forecaster's desk (CONSOLE, empty chair): a forecast card with one blank field.",
    "text": "THE PART FORECASTERS HATE",
-   "from": 2971,
+   "from": 2849,
    "durationInFrames": 85,
    "beats": []
   },
@@ -302,7 +297,7 @@
    "type": "3D",
    "visual": "EARTH3D with its field lines; the CLOUD approaching with its own field arrow spinning undecided.",
    "text": "WHICH WAY DOES ITS FIELD POINT?",
-   "from": 3056,
+   "from": 2933,
    "durationInFrames": 114,
    "beats": []
   },
@@ -313,7 +308,7 @@
    "type": "3D",
    "visual": "Arrow SOUTH: the cloud's field lines join Earth's and energy streams in at the poles (gold flow).",
    "text": "SOUTH: IT CONNECTS",
-   "from": 3170,
+   "from": 3047,
    "durationInFrames": 111,
    "beats": []
   },
@@ -324,7 +319,7 @@
    "type": "3D",
    "visual": "Arrow NORTH: the cloud drapes around the field and slides past.",
    "text": "NORTH: MOST OF IT SLIDES PAST",
-   "from": 3280,
+   "from": 3159,
    "durationInFrames": 76,
    "beats": []
   },
@@ -335,7 +330,7 @@
    "type": "2D",
    "visual": "TRACK: a question mark rides on the cloud all the way across; it only resolves at the L1 mark near Earth.",
    "text": "UNKNOWN UNTIL IT'S ALMOST HERE",
-   "from": 3356,
+   "from": 3234,
    "durationInFrames": 125,
    "beats": []
   },
@@ -346,7 +341,7 @@
    "type": "3D",
    "visual": "EARTH3D, the US east coast in morning light. CLOCK.",
    "text": "SCENARIO · 10:04 a.m. EASTERN · T+0",
-   "from": 3481,
+   "from": 3359,
    "durationInFrames": 81,
    "beats": []
   },
@@ -357,7 +352,7 @@
    "type": "3D",
    "visual": "A soft white wash sweeps the day side; shortwave radio waves bouncing off the upper atmosphere fade out.",
    "text": "SHORTWAVE RADIO: OUT ON THE SUNLIT SIDE",
-   "from": 3562,
+   "from": 3440,
    "durationInFrames": 166,
    "beats": []
   },
@@ -368,7 +363,7 @@
    "type": "2D",
    "visual": "MAP (North Atlantic): airliner icons on tracks; their HF link lines drop, satellite link lines appear.",
    "text": "PLANES SWITCH TO SATELLITE LINKS",
-   "from": 3729,
+   "from": 3607,
    "durationInFrames": 249,
    "beats": [
     {
@@ -390,7 +385,7 @@
    "type": "2D",
    "visual": "TRACK lane 2: the proton dots arrive. CLOCK.",
    "text": "SCENARIO · ~10:45 a.m. · PROTONS ARRIVE",
-   "from": 3978,
+   "from": 3856,
    "durationInFrames": 73,
    "beats": []
   },
@@ -401,7 +396,7 @@
    "type": "2D",
    "visual": "MAP (polar view): a route over the pole redrawn farther south and lower.",
    "text": "POLAR FLIGHTS REROUTED",
-   "from": 4051,
+   "from": 3928,
    "durationInFrames": 161,
    "beats": []
   },
@@ -412,8 +407,8 @@
    "type": "3D",
    "visual": "A toon space station over Earth; one module is highlighted as the shelter (no people shown).",
    "text": "CREW MOVES TO THE SHIELDED MODULE",
-   "from": 4211,
-   "durationInFrames": 176,
+   "from": 4089,
+   "durationInFrames": 177,
    "beats": [
     {
      "at": 101,
@@ -429,8 +424,8 @@
    "type": "3D",
    "visual": "A toon spacecraft with a disk blocking the Sun (a coronagraph view): the CLOUD seen as a halo growing around the disk.",
    "text": "A CAMERA WATCHES THE CLOUD LEAVE",
-   "from": 4388,
-   "durationInFrames": 108,
+   "from": 4266,
+   "durationInFrames": 107,
    "beats": []
   },
   {
@@ -440,7 +435,7 @@
    "type": "3D",
    "visual": "Pull back on the old spacecraft, slightly weathered.",
    "text": "ONE SPACECRAFT · 30 YEARS",
-   "from": 4496,
+   "from": 4373,
    "durationInFrames": 101,
    "beats": []
   },
@@ -451,7 +446,7 @@
    "type": "2D",
    "visual": "A mission plan card: LAUNCH 1995 · PLANNED LIFE 2 YEARS; a calendar flips far past it.",
    "text": "REAL · LAUNCHED 1995 · 2-YEAR MISSION",
-   "from": 4596,
+   "from": 4474,
    "durationInFrames": 239,
    "beats": [
     {
@@ -468,7 +463,7 @@
    "type": "2D",
    "visual": "A forecast bulletin slides in (plain type, no agency logo). CLOCK.",
    "text": "SCENARIO · 12:30 p.m. · SEVERE STORM WATCH",
-   "from": 4835,
+   "from": 4713,
    "durationInFrames": 154,
    "beats": [
     {
@@ -485,7 +480,7 @@
    "type": "2D",
    "visual": "TRACK: the cloud a third of the way across; a long countdown bar. CLOCK.",
    "text": "SCENARIO · AFTERNOON · NOW WE WAIT",
-   "from": 4989,
+   "from": 4867,
    "durationInFrames": 117,
    "beats": []
   },
@@ -496,7 +491,7 @@
    "type": "2D",
    "visual": "CONSOLE: a binder opens on the desk, tab STORM PROCEDURE.",
    "text": "THE GRID HAS A WRITTEN PLAN",
-   "from": 5106,
+   "from": 4984,
    "durationInFrames": 70,
    "beats": []
   },
@@ -507,7 +502,7 @@
    "type": "2D",
    "visual": "GRID: maintenance cones lift off a line and a transformer; both return to service.",
    "text": "1 · CANCEL MAINTENANCE",
-   "from": 5176,
+   "from": 5054,
    "durationInFrames": 130,
    "beats": []
   },
@@ -518,7 +513,7 @@
    "type": "2D",
    "visual": "GRID: two more plant icons start up.",
    "text": "2 · EXTRA PLANTS ONLINE",
-   "from": 5306,
+   "from": 5184,
    "durationInFrames": 65,
    "beats": []
   },
@@ -529,7 +524,7 @@
    "type": "2D",
    "visual": "GRID: load bars on each line drop to a comfortable level.",
    "text": "3 · RUN IT GENTLY: MORE SLACK",
-   "from": 5372,
+   "from": 5249,
    "durationInFrames": 133,
    "beats": []
   },
@@ -540,7 +535,7 @@
    "type": "2D",
    "visual": "MAP of New Zealand; long lines on the South Island drawn in.",
    "text": "REAL · MAY 2024 · NEW ZEALAND",
-   "from": 5505,
+   "from": 5383,
    "durationInFrames": 156,
    "beats": []
   },
@@ -551,8 +546,8 @@
    "type": "2D",
    "visual": "A few of the long lines turn gray and open at each end, on purpose; the transformers at the ends get a shield icon.",
    "text": "LINES SWITCHED OUT ON PURPOSE",
-   "from": 5661,
-   "durationInFrames": 197,
+   "from": 5539,
+   "durationInFrames": 198,
    "beats": [
     {
      "at": 152,
@@ -568,7 +563,7 @@
    "type": "2D",
    "visual": "Split: a satellite ops checklist and an airline dispatch board, each ticking a line.",
    "text": "SATELLITES READY · AIRLINES READY",
-   "from": 5858,
+   "from": 5737,
    "durationInFrames": 96,
    "beats": []
   },
@@ -579,7 +574,7 @@
    "type": "2D",
    "visual": "The forecast card again, the blank field pulsing.",
    "text": "ONE NUMBER DOESN'T EXIST YET",
-   "from": 5955,
+   "from": 5833,
    "durationInFrames": 146,
    "beats": [
     {
@@ -596,7 +591,7 @@
    "type": "2D",
    "visual": "Like-and-subscribe card (clip remind.mp3, 5.15 s) with the LIKE / SUBSCRIBE / bell click demo; then the comment card (clip comment.mp3, 6.72 s): a comment box types itself and is posted.",
    "text": "ENJOYING THE STORY? LIKE · SUBSCRIBE · THEN: QUESTION? IDEA FOR THE NEXT VIDEO? DROP ME A COMMENT",
-   "from": 6100,
+   "from": 5978,
    "durationInFrames": 421,
    "beats": []
   },
@@ -607,7 +602,7 @@
    "type": "3D",
    "visual": "EARTH3D night side, city lights across North America. CLOCK.",
    "text": "SCENARIO · 3:40 a.m. · T+17:36",
-   "from": 6521,
+   "from": 6400,
    "durationInFrames": 119,
    "beats": []
   },
@@ -618,7 +613,7 @@
    "type": "2D",
    "visual": "TRACK zoomed to the Earth end: the L1 point marked with a small spacecraft.",
    "text": "1 MILLION MILES SUNWARD · THE LOOKOUT POINT",
-   "from": 6641,
+   "from": 6519,
    "durationInFrames": 153,
    "beats": [
     {
@@ -635,7 +630,7 @@
    "type": "3D",
    "visual": "The CLOUD front washes over the spacecraft; a readout wakes up.",
    "text": "FIRST REAL MEASUREMENT",
-   "from": 6794,
+   "from": 6672,
    "durationInFrames": 130,
    "beats": []
   },
@@ -646,7 +641,7 @@
    "type": "2D",
    "visual": "The compass needle from before swings and locks.",
    "text": "SOUTH",
-   "from": 6924,
+   "from": 6802,
    "durationInFrames": 93,
    "beats": [
     {
@@ -663,7 +658,7 @@
    "type": "2D",
    "visual": "A warning-time bar: a normal storm fills up to 60 minutes.",
    "text": "NORMAL STORM: UP TO AN HOUR",
-   "from": 7016,
+   "from": 6894,
    "durationInFrames": 106,
    "beats": []
   },
@@ -674,7 +669,7 @@
    "type": "2D",
    "visual": "The bar shrinks.",
    "text": "THIS ONE: ABOUT 15 MINUTES",
-   "from": 7122,
+   "from": 7000,
    "durationInFrames": 126,
    "beats": []
   },
@@ -685,7 +680,7 @@
    "type": "2D kinetic",
    "visual": "Two bars compared, wildly different lengths.",
    "text": "18 HOURS TO KNOW IT'S COMING",
-   "from": 7248,
+   "from": 7126,
    "durationInFrames": 197,
    "beats": [
     {
@@ -702,7 +697,7 @@
    "type": "3D",
    "visual": "NIGHT3D: a dark town; the first green glow rises on the northern horizon. CLOCK.",
    "text": "SCENARIO · 4:00 a.m.",
-   "from": 7445,
+   "from": 7323,
    "durationInFrames": 88,
    "beats": []
   },
@@ -713,8 +708,8 @@
    "type": "3D",
    "visual": "EARTH3D from above the pole: the aurora ring swells and slides south over the US.",
    "text": "THE NORTHERN LIGHTS COME SOUTH",
-   "from": 7534,
-   "durationInFrames": 104,
+   "from": 7412,
+   "durationInFrames": 105,
    "beats": []
   },
   {
@@ -724,7 +719,7 @@
    "type": "2D",
    "visual": "A mountain camp: tents, a coffee pot on a fire, red sky (no figures). REAL tag.",
    "text": "REAL · 1859 · ROCKY MOUNTAINS: 'IT MUST BE DAWN'",
-   "from": 7638,
+   "from": 7516,
    "durationInFrames": 194,
    "beats": []
   },
@@ -735,8 +730,8 @@
    "type": "2D",
    "visual": "MAP: pins at the Florida Keys and Mexico under a red-green band.",
    "text": "REAL · MAY 2024 · FLORIDA KEYS · MEXICO",
-   "from": 7832,
-   "durationInFrames": 158,
+   "from": 7711,
+   "durationInFrames": 157,
    "beats": []
   },
   {
@@ -746,7 +741,7 @@
    "type": "3D",
    "visual": "NIGHT3D: porch lights on, phones on tripods in yards pointed up (no people), red and green curtains overhead.",
    "text": "4 a.m. · EVERYONE IS LOOKING UP",
-   "from": 7990,
+   "from": 7868,
    "durationInFrames": 214,
    "beats": [
     {
@@ -763,7 +758,7 @@
    "type": "3D",
    "visual": "The aurora alone, full frame, music only.",
    "text": "",
-   "from": 8204,
+   "from": 8082,
    "durationInFrames": 145,
    "beats": []
   },
@@ -774,7 +769,7 @@
    "type": "2D",
    "visual": "Cross-section of the atmosphere's edge: a thin blue layer puffs upward as it is heated; altitude scale.",
    "text": "THE UPPER ATMOSPHERE SWELLS",
-   "from": 8349,
+   "from": 8227,
    "durationInFrames": 173,
    "beats": []
   },
@@ -785,7 +780,7 @@
    "type": "3D",
    "visual": "A satellite in orbit: faint streaks of air begin to drag past it; its orbit line sags.",
    "text": "MORE AIR = MORE DRAG",
-   "from": 8522,
+   "from": 8400,
    "durationInFrames": 148,
    "beats": []
   },
@@ -796,8 +791,8 @@
    "type": "3D",
    "visual": "A stack of 49 small flat satellites just released in a very low orbit. REAL tag.",
    "text": "REAL · FEBRUARY 2022 · 49 NEW SATELLITES",
-   "from": 8670,
-   "durationInFrames": 193,
+   "from": 8548,
+   "durationInFrames": 194,
    "beats": []
   },
   {
@@ -807,7 +802,7 @@
    "type": "3D",
    "visual": "38 of them drift down and burn up as short streaks; 11 climb away. Counter.",
    "text": "38 OF 49 LOST",
-   "from": 8863,
+   "from": 8741,
    "durationInFrames": 67,
    "beats": []
   },
@@ -818,7 +813,7 @@
    "type": "2D",
    "visual": "A five-step storm scale; the pointer sits on the bottom step.",
    "text": "STORM RATING: MINOR",
-   "from": 8930,
+   "from": 8808,
    "durationInFrames": 129,
    "beats": [
     {
@@ -835,7 +830,7 @@
    "type": "3D",
    "visual": "EARTH3D with thousands of orbit dots. REAL tag.",
    "text": "REAL · MAY 2024",
-   "from": 9059,
+   "from": 8937,
    "durationInFrames": 155,
    "beats": []
   },
@@ -846,7 +841,7 @@
    "type": "3D",
    "visual": "Half of the dots flare a small thruster puff at once and climb.",
    "text": "NEARLY HALF OF ALL ACTIVE LOW-ORBIT SATELLITES MANEUVERED",
-   "from": 9214,
+   "from": 9092,
    "durationInFrames": 249,
    "beats": [
     {
@@ -863,7 +858,7 @@
    "type": "2D",
    "visual": "A tracking screen: tidy orbit lines turn into a smeared, shifting band.",
    "text": "TRACKING A MOVING CROWD",
-   "from": 9463,
+   "from": 9341,
    "durationInFrames": 152,
    "beats": []
   },
@@ -874,7 +869,7 @@
    "type": "3D",
    "visual": "Back to the scenario sky. CLOCK. Some satellites dim to a SAFE MODE tag.",
    "text": "SCENARIO · 4:20 a.m. · WORSE THAN BOTH",
-   "from": 9615,
+   "from": 9493,
    "durationInFrames": 165,
    "beats": [
     {
@@ -891,7 +886,7 @@
    "type": "2D",
    "visual": "A position fix on a map: the dot blurs into a wide circle.",
    "text": "POSITIONS GET FUZZY",
-   "from": 9780,
+   "from": 9658,
    "durationInFrames": 89,
    "beats": []
   },
@@ -902,7 +897,7 @@
    "type": "2D",
    "visual": "GPS signal rays from a satellite bending and scattering through a disturbed layer before reaching a receiver.",
    "text": "GPS CROSSES THE SAME DISTURBED AIR",
-   "from": 9869,
+   "from": 9747,
    "durationInFrames": 109,
    "beats": []
   },
@@ -913,7 +908,7 @@
    "type": "2D",
    "visual": "A dealer notice card (plain type); the quote highlights. REAL tag.",
    "text": "REAL · MAY 2024 · DEALER NOTICE: \"EXTREMELY COMPROMISED\"",
-   "from": 9978,
+   "from": 9856,
    "durationInFrames": 244,
    "beats": []
   },
@@ -924,7 +919,7 @@
    "type": "2D",
    "visual": "Top view of a field: a tractor icon planting rows that wander.",
    "text": "SOME ROWS WENT IN CROOKED",
-   "from": 10221,
+   "from": 10099,
    "durationInFrames": 217,
    "beats": [
     {
@@ -941,7 +936,7 @@
    "type": "2D",
    "visual": "Card over the night town's power line.",
    "text": "THE PART THAT MATTERS MOST",
-   "from": 10438,
+   "from": 10316,
    "durationInFrames": 63,
    "beats": []
   },
@@ -952,7 +947,7 @@
    "type": "3D",
    "visual": "EARTH3D: the field lines shake; under a cutaway of the crust, a slow gold current begins to flow.",
    "text": "A SHAKING FIELD DRIVES CURRENT THROUGH THE GROUND",
-   "from": 10502,
+   "from": 10379,
    "durationInFrames": 155,
    "beats": []
   },
@@ -963,8 +958,8 @@
    "type": "2D",
    "visual": "Ground cross-section: the gold current meanders through rock, searching.",
    "text": "LOOKING FOR AN EASY PATH",
-   "from": 10656,
-   "durationInFrames": 76,
+   "from": 10534,
+   "durationInFrames": 75,
    "beats": []
   },
   {
@@ -974,7 +969,7 @@
    "type": "2D",
    "visual": "A long wire on poles appears above, grounded at both ends; the current jumps up into it.",
    "text": "WE BUILT IT ONE",
-   "from": 10732,
+   "from": 10610,
    "durationInFrames": 194,
    "beats": [
     {
@@ -991,11 +986,11 @@
    "type": "2D",
    "visual": "An 1859 telegraph office desk: key, sounder, battery jars, paper tape (no people). REAL tag.",
    "text": "REAL · 1859 · THE TELEGRAPH",
-   "from": 10925,
+   "from": 10804,
    "durationInFrames": 174,
    "beats": [
     {
-     "at": 93,
+     "at": 92,
      "visual": "A spark jumps from the key.",
      "text": "OPERATORS SHOCKED"
     },
@@ -1013,7 +1008,7 @@
    "type": "2D",
    "visual": "MAP: Boston and Portland, Maine, joined by a wire; at each end the battery jars are unplugged; dots and dashes keep flowing.",
    "text": "REAL · SEPT 2, 1859 · BOSTON ↔ PORTLAND · BATTERIES OFF",
-   "from": 11100,
+   "from": 10978,
    "durationInFrames": 272,
    "beats": [
     {
@@ -1030,7 +1025,7 @@
    "type": "2D",
    "visual": "The telegraph tape prints the reply.",
    "text": "\"BETTER THAN WITH OUR BATTERIES ON\"",
-   "from": 11371,
+   "from": 11249,
    "durationInFrames": 88,
    "beats": []
   },
@@ -1041,7 +1036,7 @@
    "type": "2D kinetic",
    "visual": "A sales tag on the wire: FREE ELECTRICITY FROM SPACE; the tag falls off.",
    "text": "FREE ELECTRICITY FROM SPACE",
-   "from": 11459,
+   "from": 11337,
    "durationInFrames": 145,
    "beats": []
   },
@@ -1052,7 +1047,7 @@
    "type": "2D",
    "visual": "The telegraph wire morphs into GRID: towers, transformers, a town.",
    "text": "TODAY THE WIRE IS THE POWER GRID",
-   "from": 11604,
+   "from": 11482,
    "durationInFrames": 75,
    "beats": []
   },
@@ -1063,7 +1058,7 @@
    "type": "2D",
    "visual": "A blue sine ribbon runs along the line.",
    "text": "BUILT FOR ALTERNATING CURRENT",
-   "from": 11680,
+   "from": 11558,
    "durationInFrames": 138,
    "beats": [
     {
@@ -1080,7 +1075,7 @@
    "type": "2D",
    "visual": "XFMR cutaway: the gold current enters through the neutral lead into the windings.",
    "text": "IT ENTERS THROUGH THE BIG TRANSFORMERS",
-   "from": 11818,
+   "from": 11696,
    "durationInFrames": 119,
    "beats": []
   },
@@ -1091,7 +1086,7 @@
    "type": "2D",
    "visual": "The core glows; the sine ribbon leaving it becomes lopsided; a voltage gauge sags.",
    "text": "OVERHEATING · DISTORTED POWER · SAGGING VOLTAGE",
-   "from": 11937,
+   "from": 11815,
    "durationInFrames": 182,
    "beats": []
   },
@@ -1102,8 +1097,8 @@
    "type": "2D",
    "visual": "MAP of Québec with its long lines from the far north down to the cities. REAL tag.",
    "text": "REAL · MARCH 13, 1989 · QUÉBEC",
-   "from": 12119,
-   "durationInFrames": 84,
+   "from": 11997,
+   "durationInFrames": 85,
    "beats": []
   },
   {
@@ -1113,11 +1108,11 @@
    "type": "2D",
    "visual": "A wall clock.",
    "text": "2:44 a.m.",
-   "from": 12203,
+   "from": 12081,
    "durationInFrames": 199,
    "beats": [
     {
-     "at": 108,
+     "at": 107,
      "visual": "Along the northern lines, protection flags trip one after another, with their logged seconds.",
      "text": "SAFETY SYSTEMS TRIP, ONE AFTER ANOTHER"
     }
@@ -1130,7 +1125,7 @@
    "type": "2D",
    "visual": "The province's lights go out from north to south; a stopwatch stops.",
    "text": "ABOUT 90 SECONDS",
-   "from": 12402,
+   "from": 12280,
    "durationInFrames": 207,
    "beats": [
     {
@@ -1147,7 +1142,7 @@
    "type": "2D kinetic",
    "visual": "A file card.",
    "text": "FAILURE 1 · VOLTAGE COLLAPSE",
-   "from": 12609,
+   "from": 12488,
    "durationInFrames": 151,
    "beats": [
     {
@@ -1164,7 +1159,7 @@
    "type": "2D kinetic",
    "visual": "A second file card.",
    "text": "FAILURE 2 · COOKED TRANSFORMERS",
-   "from": 12760,
+   "from": 12638,
    "durationInFrames": 64,
    "beats": []
   },
@@ -1175,7 +1170,7 @@
    "type": "2D",
    "visual": "XFMR cutaway: heat marks on the windings, melted connections highlighted. REAL tag.",
    "text": "REAL · 1989 · NUCLEAR PLANT, NEW JERSEY",
-   "from": 12824,
+   "from": 12702,
    "durationInFrames": 180,
    "beats": []
   },
@@ -1186,7 +1181,7 @@
    "type": "2D",
    "visual": "MAP of South Africa: transformer icons failing one by one along a calendar of weeks. REAL tag.",
    "text": "REAL · 2003 · SOUTH AFRICA · OVER THE FOLLOWING WEEKS",
-   "from": 13004,
+   "from": 12882,
    "durationInFrames": 189,
    "beats": []
   },
@@ -1197,7 +1192,7 @@
    "type": "3D",
    "visual": "XFMR 3D on its pad, a small pickup beside it for scale; an empty warehouse shelf fades in and out.",
    "text": "NOT A PART YOU KEEP ON A SHELF",
-   "from": 13193,
+   "from": 13072,
    "durationInFrames": 100,
    "beats": []
   },
@@ -1208,7 +1203,7 @@
    "type": "3D",
    "visual": "Weight readout; a multi-axle heavy-haul trailer under it.",
    "text": "CUSTOM BUILT · UP TO 400 TONS",
-   "from": 13293,
+   "from": 13171,
    "durationInFrames": 137,
    "beats": []
   },
@@ -1219,7 +1214,7 @@
    "type": "2D",
    "visual": "An order form: DELIVERY: 120+ WEEKS; a calendar flips two years.",
    "text": "AVERAGE WAIT: OVER 2 YEARS (Wood Mackenzie, 2024)",
-   "from": 13431,
+   "from": 13309,
    "durationInFrames": 134,
    "beats": []
   },
@@ -1230,7 +1225,7 @@
    "type": "2D",
    "visual": "A wide scale bar from A BAD WEEK to A BAD DECADE, empty. CLOCK in the corner.",
    "text": "HOW BAD DOES TONIGHT GET?",
-   "from": 13565,
+   "from": 13443,
    "durationInFrames": 140,
    "beats": [
     {
@@ -1247,8 +1242,8 @@
    "type": "2D",
    "visual": "A report cover in plain type (no logo).",
    "text": "LLOYD'S, 2013 · A CARRINGTON-SIZE STORM OVER NORTH AMERICA",
-   "from": 13705,
-   "durationInFrames": 119,
+   "from": 13583,
+   "durationInFrames": 120,
    "beats": []
   },
   {
@@ -1258,7 +1253,7 @@
    "type": "2D",
    "visual": "Numbers land on the scale bar's far end.",
    "text": "20–40 MILLION PEOPLE · 16 DAYS TO 1–2 YEARS",
-   "from": 13824,
+   "from": 13702,
    "durationInFrames": 202,
    "beats": []
   },
@@ -1269,7 +1264,7 @@
    "type": "2D",
    "visual": "Cost line lands under it.",
    "text": "$0.6–2.6 TRILLION",
-   "from": 14026,
+   "from": 13904,
    "durationInFrames": 113,
    "beats": []
   },
@@ -1280,7 +1275,7 @@
    "type": "2D",
    "visual": "The long end of the bar is tagged with a transformer icon.",
    "text": "THE LONG END = TRANSFORMERS",
-   "from": 14139,
+   "from": 14017,
    "durationInFrames": 96,
    "beats": []
   },
@@ -1291,8 +1286,8 @@
    "type": "2D",
    "visual": "A second report cover.",
    "text": "NERC (THE GRID'S RELIABILITY AGENCY), 2012",
-   "from": 14235,
-   "durationInFrames": 171,
+   "from": 14113,
+   "durationInFrames": 170,
    "beats": [
     {
      "at": 87,
@@ -1308,7 +1303,7 @@
    "type": "2D",
    "visual": "A map blinks dark then relights.",
    "text": "A WIDE BLACKOUT · BACK IN HOURS OR DAYS",
-   "from": 14406,
+   "from": 14284,
    "durationInFrames": 139,
    "beats": []
   },
@@ -1319,7 +1314,7 @@
    "type": "2D",
    "visual": "MAP of North America, every region lit. REAL tag.",
    "text": "REAL · MAY 2024 · STRONGEST STORM IN 20 YEARS",
-   "from": 14545,
+   "from": 14422,
    "durationInFrames": 213,
    "beats": [
     {
@@ -1336,8 +1331,8 @@
    "type": "2D",
    "visual": "Two bars: MAY 2024 and 1859; the second more than twice as tall.",
    "text": "MAY 2024: LESS THAN HALF OF 1859",
-   "from": 14758,
-   "durationInFrames": 129,
+   "from": 14636,
+   "durationInFrames": 128,
    "beats": []
   },
   {
@@ -1347,7 +1342,7 @@
    "type": "2D",
    "visual": "A test form: MODERN GRID vs 1859-SIZE STORM · RESULT: (blank).",
    "text": "THE REAL TEST HASN'T BEEN RUN",
-   "from": 14886,
+   "from": 14764,
    "durationInFrames": 88,
    "beats": []
   },
@@ -1358,7 +1353,7 @@
    "type": "2D",
    "visual": "MAP of the lower 48 as a hazard map in two tones.",
    "text": "IT DEPENDS WHERE YOU LIVE",
-   "from": 14974,
+   "from": 14852,
    "durationInFrames": 116,
    "beats": [
     {
@@ -1375,7 +1370,7 @@
    "type": "2D",
    "visual": "Two pins: Maine and Idaho, with bars of very different height.",
    "text": "MAINE vs IDAHO: OVER 1,000× DIFFERENCE",
-   "from": 15089,
+   "from": 14967,
    "durationInFrames": 210,
    "beats": [
     {
@@ -1392,7 +1387,7 @@
    "type": "2D",
    "visual": "The scale bar again; a hand-drawn pin is placed in the middle and labeled.",
    "text": "SCENARIO · OUR PICK: THE MIDDLE",
-   "from": 15300,
+   "from": 15178,
    "durationInFrames": 97,
    "beats": []
   },
@@ -1403,7 +1398,7 @@
    "type": "2D",
    "visual": "MAP: parts of the Northeast and Upper Midwest go dark. CLOCK.",
    "text": "SCENARIO · 4:31 a.m. · VOLTAGE COLLAPSE",
-   "from": 15396,
+   "from": 15274,
    "durationInFrames": 140,
    "beats": []
   },
@@ -1414,7 +1409,7 @@
    "type": "2D",
    "visual": "Most of the dark area relights over a two-day calendar.",
    "text": "MOST BACK WITHIN 2 DAYS",
-   "from": 15536,
+   "from": 15414,
    "durationInFrames": 64,
    "beats": []
   },
@@ -1425,7 +1420,7 @@
    "type": "2D",
    "visual": "A few dozen transformer icons marked damaged; three regions stay hatched as PATCHED GRID.",
    "text": "DOZENS OF TRANSFORMERS · MONTHS ON A PATCHED GRID",
-   "from": 15600,
+   "from": 15478,
    "durationInFrames": 151,
    "beats": []
   },
@@ -1436,7 +1431,7 @@
    "type": "2D kinetic",
    "visual": "Two lines of type, the second landing on its words; hold, music only.",
    "text": "NOT THE END OF THE WORLD · A VERY BAD YEAR",
-   "from": 15751,
+   "from": 15629,
    "durationInFrames": 148,
    "beats": []
   },
@@ -1447,7 +1442,7 @@
    "type": "2D",
    "visual": "Top view of Earth's orbit around the Sun, Earth on its path. REAL tag.",
    "text": "REAL · JULY 23, 2012",
-   "from": 15899,
+   "from": 15777,
    "durationInFrames": 141,
    "beats": []
   },
@@ -1458,7 +1453,7 @@
    "type": "2D",
    "visual": "A CLOUD leaves the Sun and sweeps across the orbit line.",
    "text": "AT LEAST AS STRONG AS 1859",
-   "from": 16041,
+   "from": 15919,
    "durationInFrames": 169,
    "beats": [
     {
@@ -1475,8 +1470,8 @@
    "type": "2D",
    "visual": "A small spacecraft on the orbit takes the hit; its readout spikes.",
    "text": "A NASA SPACECRAFT MEASURED IT",
-   "from": 16210,
-   "durationInFrames": 109,
+   "from": 16088,
+   "durationInFrames": 110,
    "beats": []
   },
   {
@@ -1486,7 +1481,7 @@
    "type": "2D",
    "visual": "Quote card with source line; the orbit rewinds one week so Earth sits in the path.",
    "text": "\"ONE WEEK EARLIER, EARTH WOULD HAVE BEEN IN THE LINE OF FIRE\" · D. Baker, via NASA (2014)",
-   "from": 16319,
+   "from": 16197,
    "durationInFrames": 222,
    "beats": []
   },
@@ -1497,7 +1492,7 @@
    "type": "2D",
    "visual": "A probability dial headed HOW OFTEN?; on the numbers it shades a band.",
    "text": "ESTIMATES: ABOUT 1% TO 12% PER DECADE",
-   "from": 16541,
+   "from": 16419,
    "durationInFrames": 280,
    "beats": [
     {
@@ -1514,8 +1509,8 @@
    "type": "2D",
    "visual": "A calendar invite card: SOLAR STORM · TOMORROW 4:00 a.m. · ACCEPT / DECLINE.",
    "text": "A DISASTER WITH A CALENDAR INVITE",
-   "from": 16822,
-   "durationInFrames": 146,
+   "from": 16700,
+   "durationInFrames": 147,
    "beats": []
   },
   {
@@ -1525,7 +1520,7 @@
    "type": "3D",
    "visual": "Headed 1 · WATCH THE SUN. A weather satellite with a coronagraph disk photographs a cloud leaving the Sun.",
    "text": "1 · WATCH THE SUN · A NEW CAMERA",
-   "from": 16968,
+   "from": 16846,
    "durationInFrames": 151,
    "beats": []
   },
@@ -1536,7 +1531,7 @@
    "type": "3D",
    "visual": "A new spacecraft holding station at the lookout point.",
    "text": "A NEW SPACECRAFT, A MILLION MILES OUT",
-   "from": 17119,
+   "from": 16997,
    "durationInFrames": 208,
    "beats": [
     {
@@ -1553,7 +1548,7 @@
    "type": "2D",
    "visual": "Headed 2 · HAVE THE PLAN. CONSOLE: the STORM PROCEDURE binder, and beside it a study report: 100-YEAR STORM vs OUR SYSTEM.",
    "text": "REQUIRED: STORM PROCEDURES + A ONCE-A-CENTURY STORM STUDY",
-   "from": 17327,
+   "from": 17205,
    "durationInFrames": 280,
    "beats": []
   },
@@ -1564,7 +1559,7 @@
    "type": "2D",
    "visual": "Headed 3 · BLOCK THE CURRENT. XFMR cutaway: a box on the neutral lead; the gold current stops at it while the blue AC is untouched.",
    "text": "A BLOCKER ON THE GROUND CONNECTION",
-   "from": 17607,
+   "from": 17485,
    "durationInFrames": 215,
    "beats": []
   },
@@ -1575,7 +1570,7 @@
    "type": "2D",
    "visual": "MAP: one pin in Wisconsin. REAL tag.",
    "text": "REAL · 2015 · WISCONSIN",
-   "from": 17822,
+   "from": 17700,
    "durationInFrames": 180,
    "beats": [
     {
@@ -1592,7 +1587,7 @@
    "type": "3D",
    "visual": "Headed 4 · KEEP SPARES. Three smaller transformers on road trailers arriving at a substation; a stopwatch. REAL tag.",
    "text": "REAL · 2012 · EMERGENCY TRANSFORMERS BY ROAD",
-   "from": 18002,
+   "from": 17880,
    "durationInFrames": 212,
    "beats": []
   },
@@ -1603,7 +1598,7 @@
    "type": "3D",
    "visual": "Close on the stopwatch as it stops; the units energize.",
    "text": "5 DAYS · 10 HOURS · 10 MINUTES",
-   "from": 18214,
+   "from": 18092,
    "durationInFrames": 90,
    "beats": []
   },
@@ -1614,7 +1609,7 @@
    "type": "2D",
    "visual": "Two bars: 5 DAYS vs 2 YEARS.",
    "text": "COMPARED WITH 2 YEARS",
-   "from": 18304,
+   "from": 18182,
    "durationInFrames": 70,
    "beats": []
   },
@@ -1625,7 +1620,7 @@
    "type": "2D",
    "visual": "MAP of Québec again; series-compensation symbols appear along the long lines.",
    "text": "REAL · AFTER 1989 · QUÉBEC REBUILT ITS PROTECTION",
-   "from": 18374,
+   "from": 18252,
    "durationInFrames": 227,
    "beats": [
     {
@@ -1642,7 +1637,7 @@
    "type": "2D",
    "visual": "The CLOCK rewinds to 10:04; a REPLAY tag joins the SCENARIO tag; the four fixes sit as small checked icons.",
    "text": "SCENARIO · REPLAY · WITH THE FIXES",
-   "from": 18601,
+   "from": 18479,
    "durationInFrames": 100,
    "beats": []
   },
@@ -1653,7 +1648,7 @@
    "type": "3D",
    "visual": "SUN3D flash again, quick.",
    "text": "10:04 a.m. · THE FLARE",
-   "from": 18701,
+   "from": 18579,
    "durationInFrames": 146,
    "beats": [
     {
@@ -1670,8 +1665,8 @@
    "type": "2D",
    "visual": "CONSOLE: binder open; GRID load bars lowered.",
    "text": "12:30 p.m. · FORECAST · MAINTENANCE CANCELED · SLACK ADDED",
-   "from": 18848,
-   "durationInFrames": 146,
+   "from": 18725,
+   "durationInFrames": 147,
    "beats": []
   },
   {
@@ -1681,7 +1676,7 @@
    "type": "2D",
    "visual": "The compass locks south; 15-minute bar.",
    "text": "3:40 a.m. · SOUTH · 15 MINUTES",
-   "from": 18994,
+   "from": 18872,
    "durationInFrames": 86,
    "beats": []
   },
@@ -1692,7 +1687,7 @@
    "type": "2D",
    "visual": "GRID: the long lines already gray and open; blockers on the transformer neutrals stop the gold current.",
    "text": "LONG LINES ALREADY OFF · BLOCKERS WORKING",
-   "from": 19080,
+   "from": 18958,
    "durationInFrames": 130,
    "beats": []
   },
@@ -1703,7 +1698,7 @@
    "type": "3D",
    "visual": "NIGHT3D: aurora over the town, every window and streetlight still on.",
    "text": "4:00 a.m. · RED AND GREEN FROM MAINE TO MEXICO",
-   "from": 19210,
+   "from": 19088,
    "durationInFrames": 131,
    "beats": []
   },
@@ -1714,11 +1709,11 @@
    "type": "3D",
    "visual": "Orbit dots climbing; a few end.",
    "text": "SATELLITES CLIMB · A FEW ARE LOST",
-   "from": 19342,
-   "durationInFrames": 152,
+   "from": 19220,
+   "durationInFrames": 153,
    "beats": [
     {
-     "at": 91,
+     "at": 92,
      "visual": "A tractor parked by a barn under the glow.",
      "text": "TRACTORS PARKED FOR A DAY"
     }
@@ -1731,7 +1726,7 @@
    "type": "3D",
    "visual": "Morning over the same town: lights on, a TV in a window showing aurora photos.",
    "text": "MORNING · THE NEWS IS THE PICTURES",
-   "from": 19494,
+   "from": 19372,
    "durationInFrames": 136,
    "beats": []
   },
@@ -1742,7 +1737,7 @@
    "type": "2D kinetic",
    "visual": "One line of type over the morning sky.",
    "text": "BORING IS THE GOAL",
-   "from": 19630,
+   "from": 19508,
    "durationInFrames": 89,
    "beats": []
   },
@@ -1753,7 +1748,7 @@
    "type": "3D",
    "visual": "SUN3D, calm, slowly turning; a faint new sunspot group rotating into view.",
    "text": "THE SUN WILL DO THIS AGAIN",
-   "from": 19719,
+   "from": 19597,
    "durationInFrames": 98,
    "beats": []
   },
@@ -1764,7 +1759,7 @@
    "type": "2D",
    "visual": "CONSOLE at dawn: empty chairs, a quiet wall display, a coffee cup.",
    "text": "THE PEOPLE WHOSE JOB IS THAT YOU NEVER HEAR ABOUT IT",
-   "from": 19817,
+   "from": 19695,
    "durationInFrames": 221,
    "beats": []
   },
@@ -1775,8 +1770,8 @@
    "type": "2D",
    "visual": "Like-and-subscribe card with the click demo.",
    "text": "LIKE & SUBSCRIBE",
-   "from": 20038,
-   "durationInFrames": 66,
+   "from": 19916,
+   "durationInFrames": 67,
    "beats": []
   },
   {
@@ -1786,7 +1781,7 @@
    "type": "2D",
    "visual": "Comment card (clip comment.mp3, 6.72 s): a comment box types itself and is posted.",
    "text": "QUESTION? IDEA FOR THE NEXT VIDEO? DROP ME A COMMENT",
-   "from": 20104,
+   "from": 19983,
    "durationInFrames": 231,
    "beats": []
   },
@@ -1797,7 +1792,7 @@
    "type": "End card",
    "visual": "The aurora over the town, then 20 s of plain end-screen space with the music fading.",
    "text": "WHAT IF A SOLAR SUPERSTORM HIT TOMORROW? · SCENARIO: EVERY STEP HAS A REAL DATE · THANKS FOR WATCHING",
-   "from": 20336,
+   "from": 20214,
    "durationInFrames": 649,
    "beats": []
   }

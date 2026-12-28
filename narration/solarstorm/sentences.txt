@@ -9,8 +9,8 @@ S8 But every single thing that goes wrong in it already has.
 S9 A blackout in under two minutes.
 S10 Satellites falling out of orbit.
 S11 Tractors that forgot where the field was.
-S12 I'm an engineer, and I like a failure I can study before it happens.
-S13 So let's run the whole storm, hour by hour, and put a real date on every step.
+S12 So let's run the whole storm,
+S13 hour by hour, and put a real date on every step.
 S14 A solar storm is really three deliveries, on three schedules.
 S15 First, light.
 S16 A flare is a burst of X-rays, and it gets here at the speed of light.
