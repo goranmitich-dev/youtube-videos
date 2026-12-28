@@ -3,16 +3,16 @@
 Copy to `narration/<video>/checklist.md` at the start and tick each box as it's done (`[x]`). Section numbers point to `VIDEO-PLAYBOOK.md`. Owner approvals are in **bold**: don't pass one without the owner's words in `approvals.md`.
 
 ## 1. Start
-- [ ] Topic chosen by the owner; add a row to `CHANNEL-LOG.md` (status: in production)
+- [x] Topic chosen by the owner; add a row to `CHANNEL-LOG.md` (status: in production)
 - [ ] Create `narration/<video>/`, `public/<video>/`, `src/<video>/`; copy this checklist
-- [ ] Machine checked at each session start (`hostname`, cores): desktop, laptop or cloud (§10a)
+- [x] Machine checked at each session start (`hostname`, cores): desktop, laptop or cloud (§10a) (2026-12-27: desktop, Mitich_Home)
 
 ## 2. Research and script (§4)
-- [ ] `research.md`: fact table from the main sources
-- [ ] Primary source read (the official final report); corrections recorded in `research.md`
-- [ ] `script.md`: hook, framing, chapters, syndrome chapter, two like-and-subscribe lines, the comment call to action (after the mid reminder and before the end card), end line; length at ~175–180 wpm
+- [x] `research.md`: fact table from the main sources
+- [x] Primary source read (the official final report); corrections recorded in `research.md` (no single report for a hypothetical: the primary pages per event are listed in research.md)
+- [x] `script.md`: hook, framing, chapters, syndrome chapter, two like-and-subscribe lines, the comment call to action (after the mid reminder and before the end card), end line; length at ~175–180 wpm
 - [ ] Sensitivity rules written in the script header, if people died (§12)
-- [ ] **Script approved**
+- [x] **Script approved** (standing: owner said to run autonomously and not to wait for script approval, 2026-12-27; script sent for notes)
 
 ## 3. Voiceover (§5)
 - [ ] `narration-full.txt`, `tts/part*.txt` and `tts/remind.txt` (numbers spelled as said)

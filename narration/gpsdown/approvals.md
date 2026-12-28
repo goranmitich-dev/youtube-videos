@@ -3,6 +3,8 @@
 - Topic and cause chosen 2026-12-27, by voice: "What if GPS went down worldwide for a week?", cause a software glitch (a bad upload from the GPS ground control system). Owner's words: "I like the software glitch. Let's move forward with that one."
 - Standing instruction 2026-12-27, by voice, to the video 17 session: "I want you to run this autonomously. This for this video 17." Read as, following the Titan, AI race and solar storm videos: research, script, voiceover and storyboard go ahead without separate approvals (the script is sent to the owner when written, and the owner can send notes on any step); all shots are built and self-checked without review rounds; the next owner decision is the full render. Spending stays inside the caps below, with the voiceover cost stated before recording; nothing is uploaded. (This reading is the session's; the owner was told it the same day.)
 
+- 2026-12-27, by voice: asked whether to keep a script approval step before any voiceover credits are spent, the owner said "No. Go ahead." So the voiceover is recorded once the script is written and its cost stated; the script still goes to the owner for notes.
+
 ## Caps
 - **Voiceover:** cap 12,000 credits (≈ $2.40).
 - **Music and sound effects:** cap 2,000 credits (≈ $0.40).
@@ -17,7 +19,7 @@
 - Sound effects (owner, by voice, 2026-12-27): standing approval for sound effects costing less than $1 (about 5,000 credits); log the spend here and stay under the caps.
 
 ## Approvals
-- (none yet)
+- 2026-12-27: research and script written and sent to the owner for notes (no approval stop, per the owner). Estimated voiceover cost stated: about 6,300 credits (≈ $1.26).
 
 ## Spend log
 | Date | Item | Credits | ≈ $ |
