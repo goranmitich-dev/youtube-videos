@@ -245,7 +245,7 @@ export const Receiver: React.FC<IconP & { mode?: "ok" | "ignored" | "wrong" | "f
       <circle cx={-72} cy={48} r={8} fill={c} stroke="none" />
       <path d="M 60 -70 V -104 M 44 -104 H 76" />
       {label ? (
-        <text x={0} y={-2} textAnchor="middle" fontFamily={MONO} fontWeight={600} fontSize={24} fill={c} stroke="none" letterSpacing={2}>
+        <text x={0} y={-2} textAnchor="middle" fontFamily={MONO} fontWeight={600} fontSize={20} fill={c} stroke="none" letterSpacing={1}>
           {mode === "ok" ? "POSITION OK" : mode === "ignored" ? "GPS: IGNORED" : mode === "wrong" ? "POSITION OK" : mode === "frozen" ? "- - - - -" : ""}
         </text>
       ) : null}
