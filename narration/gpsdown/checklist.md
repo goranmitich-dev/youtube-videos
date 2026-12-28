@@ -45,17 +45,17 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 - [x] Full render (one job at a time), run through `scripts/timed.mjs`; fixes re-render only the changed frames or the audio (2026-12-28: 10.1 min, 41.8 fps)
 - [x] flicker-check (hits only on cuts/beats), zfight-check, 4 s sweep sheets, photos and title cards spot-checked (164 jumps, all on cuts or beats except the three expected: all GLONASS satellites flipping at once in shot 43 and the two reminder-to-comment card changes; shimmer check on 28 3D shots: high scores are camera moves and signal rings, no flat-surface shimmer)
 - [x] Loudness steps ≤ 1.5 dB at chapter changes; `finish-audio.sh` → about -14 LUFS, peak ≤ -1 dBFS (-17.3 → -14.2 LUFS, peak -1.8 dBFS; steps at chapter changes not measured separately)
-- [ ] **Full video approved**
+- [x] **Full video approved** (2026-12-28, after the owner's two notes: the meeting joke and the factory arm; second render 14:04)
 
 ## 8. Publish (§11)
-- [ ] Description (chapters named for viewers, no "Hook"/"End"; sources, photo credits, music credit), titles, tags
+- [x] Description (chapters named for viewers, no "Hook"/"End"; sources, photo credits, music credit), titles, tags
 - [ ] Shorts cut (vertical), audio from the full video; **Shorts approved** (unless the owner said to skip review)
 - [ ] Upload file rendered **after** the last approved change to `src/<video>` (compare with `git log -1`); one version per video (playbook rule 15)
 - [ ] Release files on the desktop: full MP4 (after `finish-audio.sh`), `description.txt` (title, description, tags), vertical Shorts (playbook §11). **No uploads: the owner releases by hand; YouTube gets the full video only, Shorts go to other platforms**
 - [ ] Owner told the files are ready; once they've uploaded, record the YouTube ID in `CHANNEL-LOG.md`
 
 ## 9. Wrap-up (§15)
-- [ ] "Lessons from video N" in `PLAYBOOK-HISTORY.md`; each rule folded into its playbook topic
-- [ ] New reusable parts and sounds added to `ASSETS.md`
+- [x] "Lessons from video N" in `PLAYBOOK-HISTORY.md`; each rule folded into its playbook topic
+- [x] New reusable parts and sounds added to `ASSETS.md`
 - [ ] `timings.csv` compared with the speed table (§10a); table updated if a rate moved
 - [ ] At release, +7 and +28 days: `PERFORMANCE.md` refreshed with one line on what we learned

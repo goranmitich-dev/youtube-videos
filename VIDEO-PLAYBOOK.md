@@ -128,6 +128,7 @@ For a new video, create `narration/<video>/`, `public/<video>/` and `src/<video>
 - **Word timings:**
   - Transcribe: `./transcribe.sh public/<video>/voiceover.wav --model medium --initial_prompt "Vasa, Gustav Adolf, ..."` writes `voiceover.json` with `word_segments`.
   - Script-accurate captions: `.venv-whisperx/bin/python scripts/align-script.py narration/<video>/narration-full.txt public/<video>/voiceover.json public/<video>/voiceover.captions.json`. This uses the approved wording with whisperX timings, and lists differences: check them; mismatches usually mean a misread line to re-record.
+  - **Changing one line after the proof (video 17):** record only the passage (whole sentences, cut at paragraph pauses, with a sentence of context on each side inside the take), match its level, splice it into `voiceover.wav`, and rebuild the mp3 and `vo-level.json`. Patch the timings instead of re-transcribing: whisperX on the short take, replace those words in the captions and `voiceover.json`, shift every later time by the length change, and shift `caption-fixes.json` (indexes and times). Then `storyboard.py`, `check-cues.mjs`, full render. The session can't hear the join: ask the owner to listen there.
   - **Numbers break the timings.** whisperX writes spoken numbers as digits ("7,682", "1.77"), and its aligner can't place digits, so the words around them get squeezed into a fraction of a second. Whisper's segment windows can also end too early in number-heavy passages. Fix (Gimli video): spell the numbers back as words with `scripts/realign-words.py <wav> public/<video>/voiceover.json narration/<video>/numbers.json`, and where a sentence's timing is still too short, set its window from the real pauses (`ffmpeg -af silencedetect=n=-40dB:d=0.25`) in `narration/<video>/segment-fixes.json`. Then check words per second per sentence: anything over ~5 w/s or a gap over 2 s is suspect.
   - **`segment-fixes.json` matches by substring**, on every segment. Keep each `match` long enough to be unique: "three." also hits "twenty twenty-three." For a one-word sentence ("Three."), set its window directly in `voiceover.json` before realigning (Titan video).
   - **Speech text:** write numbers in the ElevenLabs prompt the way they should be said ("seven-sixty-seven", "Flight one forty-three", "nineteen eighty-three", "C, G, A, U, N"); captions keep the script's wording.
@@ -365,6 +366,7 @@ Steps: `transcribe`, `stills`, `chapter-render`, `full-render`, `audio-render`, 
 
 ## 13. Visual pitfalls (check stills for these)
 
+- **2D draw order (video 17):** in an SVG shot, whatever reaches into or over another object (a robot arm into a bin, a hand onto a desk) is drawn after it. Drawn before, it passes behind, and a single still can still look fine. Check the frame where the two overlap.
 - **3D staging:**
   - From a side view, a heel is invisible. Use a **bow-quarter chase camera** to show rolling.
   - A model rolled toward the camera shows its deck and hides its hull; roll it away, or move the camera.

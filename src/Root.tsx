@@ -51,6 +51,7 @@ import { SolarStormShortCompositions } from "./solarstorm/Shorts";
 import { SolarPreviews } from "./solarstorm/three/Preview";
 import { SolarKitPreviews } from "./solarstorm/shots/KitPreview";
 import { GpsDownCompositions } from "./gpsdown/GpsDownVideo";
+import { GpsDownShortCompositions } from "./gpsdown/Shorts";
 import { GpsKitPreviews } from "./gpsdown/shots/KitPreview";
 import { GpsPortPreviews } from "./gpsdown/three/PortPreview";
 
@@ -97,6 +98,7 @@ export const RemotionRoot: React.FC = () => {
       <SolarPreviews />
       <SolarKitPreviews />
       <GpsDownCompositions />
+      <GpsDownShortCompositions />
       <GpsKitPreviews />
       <GpsPortPreviews />
       <AiRaceCompositions />

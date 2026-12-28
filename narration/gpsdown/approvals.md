@@ -23,6 +23,7 @@
 - 2026-12-27: voiceover recorded (6,366 credits ≈ $1.27, stated before recording), timed and aligned; storyboard written: 189 shots, 14:02.
 - 2026-12-28: all 189 shots built and checked; sound cues from library sounds only (0 credits); full render done and checked (14:02). **Waiting for the owner: full video approval.** Nothing uploaded.
 - 2026-12-28: owner's notes on the full render: (1) the meeting joke at 2:45, new line chosen by the owner from five options: "I've sat in meetings that wasted a billion times that, and they could have been an email."; (2) the factory arm at 9:35 was drawn behind the parts bin. Both fixed; the passage was re-recorded for 280 credits (≈ $0.06, cost stated before recording; voiceover total 6,646 of 12,000). Full video re-rendered. **Still waiting for the owner: full video approval.** Nothing uploaded.
+- 2026-12-28: **owner approved the full video** (typed "Approved" after the second render, 14:04). Description written, five Shorts cut the same day.
 
 ## Spend log
 | Date | Item | Credits | ≈ $ |
