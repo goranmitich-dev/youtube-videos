@@ -37,15 +37,15 @@
  {
   "text": " it",
   "startMs": 1900,
-  "endMs": 1900,
-  "timestampMs": 1900,
+  "endMs": 1940,
+  "timestampMs": 1920,
   "confidence": null
  },
  {
   "text": " was",
-  "startMs": 1900,
+  "startMs": 1940,
   "endMs": 2160,
-  "timestampMs": 2030,
+  "timestampMs": 2050,
   "confidence": null
  },
  {
@@ -80,7 +80,7 @@
   "text": " hundred",
   "startMs": 3205,
   "endMs": 3490,
-  "timestampMs": 3348,
+  "timestampMs": 3347,
   "confidence": null
  },
  {
@@ -142,16 +142,16 @@
  {
   "text": " long.",
   "startMs": 6760,
-  "endMs": 7140,
-  "timestampMs": 6950,
+  "endMs": 7043,
+  "timestampMs": 6901,
   "confidence": null,
   "pageBreakAfter": true
  },
  {
   "text": " Not",
-  "startMs": 7600,
+  "startMs": 7571,
   "endMs": 7840,
-  "timestampMs": 7720,
+  "timestampMs": 7705,
   "confidence": null
  },
  {
@@ -185,16 +185,16 @@
  {
   "text": " rock.",
   "startMs": 8800,
-  "endMs": 9100,
-  "timestampMs": 8950,
+  "endMs": 9107,
+  "timestampMs": 8953,
   "confidence": null,
   "pageBreakAfter": true
  },
  {
   "text": " The",
-  "startMs": 9500,
+  "startMs": 9524,
   "endMs": 9740,
-  "timestampMs": 9620,
+  "timestampMs": 9632,
   "confidence": null
  },
  {
@@ -249,16 +249,16 @@
  {
   "text": " down.",
   "startMs": 11640,
-  "endMs": 12040,
-  "timestampMs": 11840,
+  "endMs": 12000,
+  "timestampMs": 11820,
   "confidence": null,
   "pageBreakAfter": true
  },
  {
   "text": " The",
-  "startMs": 12460,
+  "startMs": 12477,
   "endMs": 12660,
-  "timestampMs": 12560,
+  "timestampMs": 12568,
   "confidence": null
  },
  {
@@ -278,16 +278,16 @@
  {
   "text": " that.",
   "startMs": 13220,
-  "endMs": 13560,
-  "timestampMs": 13390,
+  "endMs": 13459,
+  "timestampMs": 13339,
   "confidence": null,
   "pageBreakAfter": true
  },
  {
   "text": " They",
-  "startMs": 13840,
+  "startMs": 13852,
   "endMs": 14060,
-  "timestampMs": 13950,
+  "timestampMs": 13956,
   "confidence": null
  },
  {
@@ -370,16 +370,16 @@
  {
   "text": " life.",
   "startMs": 17000,
-  "endMs": 17340,
-  "timestampMs": 17170,
+  "endMs": 17326,
+  "timestampMs": 17163,
   "confidence": null,
   "pageBreakAfter": true
  },
  {
   "text": " It",
-  "startMs": 17760,
+  "startMs": 17766,
   "endMs": 17940,
-  "timestampMs": 17850,
+  "timestampMs": 17853,
   "confidence": null
  },
  {
@@ -434,16 +434,16 @@
  {
   "text": " in.",
   "startMs": 20180,
-  "endMs": 20560,
-  "timestampMs": 20370,
+  "endMs": 20399,
+  "timestampMs": 20289,
   "confidence": null,
   "pageBreakAfter": true
  },
  {
   "text": " And",
-  "startMs": 20840,
+  "startMs": 20949,
   "endMs": 21100,
-  "timestampMs": 20970,
+  "timestampMs": 21024,
   "confidence": null
  },
  {
@@ -463,16 +463,16 @@
  {
   "text": " going.",
   "startMs": 21540,
-  "endMs": 21980,
-  "timestampMs": 21760,
+  "endMs": 21916,
+  "timestampMs": 21728,
   "confidence": null,
   "pageBreakAfter": true
  },
  {
   "text": " Sixteen",
-  "startMs": 22420,
+  "startMs": 22284,
   "endMs": 22900,
-  "timestampMs": 22660,
+  "timestampMs": 22592,
   "confidence": null
  },
  {
@@ -485,31 +485,31 @@
  {
   "text": " down.",
   "startMs": 23240,
-  "endMs": 23620,
-  "timestampMs": 23430,
+  "endMs": 23512,
+  "timestampMs": 23376,
   "confidence": null,
   "pageBreakAfter": true
  },
  {
   "text": " And",
-  "startMs": 23880,
+  "startMs": 23792,
   "endMs": 24160,
-  "timestampMs": 24020,
+  "timestampMs": 23976,
   "confidence": null
  },
  {
   "text": " leaning.",
   "startMs": 24160,
-  "endMs": 24440,
-  "timestampMs": 24300,
+  "endMs": 24468,
+  "timestampMs": 24314,
   "confidence": null,
   "pageBreakAfter": true
  },
  {
   "text": " Then",
-  "startMs": 24920,
+  "startMs": 24894,
   "endMs": 25240,
-  "timestampMs": 25080,
+  "timestampMs": 25067,
   "confidence": null
  },
  {
@@ -557,16 +557,16 @@
  {
   "text": " faster.",
   "startMs": 27640,
-  "endMs": 28160,
-  "timestampMs": 27900,
+  "endMs": 28182,
+  "timestampMs": 27911,
   "confidence": null,
   "pageBreakAfter": true
  },
  {
   "text": " The",
-  "startMs": 28550,
+  "startMs": 28713,
   "endMs": 28820,
-  "timestampMs": 28685,
+  "timestampMs": 28766,
   "confidence": null
  },
  {
@@ -635,16 +635,16 @@
  {
   "text": " hurt.",
   "startMs": 31560,
-  "endMs": 31780,
-  "timestampMs": 31670,
+  "endMs": 31664,
+  "timestampMs": 31612,
   "confidence": null,
   "pageBreakAfter": true
  },
  {
   "text": " But",
-  "startMs": 32180,
+  "startMs": 32220,
   "endMs": 32420,
-  "timestampMs": 32300,
+  "timestampMs": 32320,
   "confidence": null
  },
  {

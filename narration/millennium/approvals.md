@@ -15,7 +15,7 @@
 
 - **Shorts approved 2026-12-20** (five vertical Shorts). Owner: "Shorts approved".
 
-- **New opening 2026-12-28:** owner approved recording it ("Record Millennium"; draft in `narration/packaging-2026-12-28.md`). Recorded, not yet approved by ear, not yet in the video.
+- **New opening 2026-12-28:** owner approved recording it ("Record Millennium"; draft in `narration/packaging-2026-12-28.md`). Voice approved 2026-12-28 ("Approve, storyboard it"). Storyboard drafted (`storyboard-v2.md`), waiting for the owner's OK. Not yet in the video; steps in `opening-v2-handoff.md`.
 
 ## Spend log
 | Date | Item | Credits | ≈ $ |
