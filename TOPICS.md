@@ -25,6 +25,7 @@ Every topic idea for the channel in one place, so it doesn't live only in old ch
 | 13 | millennium | real | Millennium Tower, San Francisco |
 | 14 | max737 | real | Boeing 737 MAX / MCAS |
 | 15 | titan | real | Titan submersible (OceanGate), 2023 |
+| 16 | solarstorm | what-if | A solar superstorm hits tomorrow |
 
 ## List A: Real failures (documentaries)
 
@@ -47,7 +48,6 @@ Format rules (playbook): every step in the chain is a real event, any adversary 
 
 | Title idea | Real events to chain |
 |---|---|
-| **What If a Solar Superstorm Hit Tomorrow?** | Carrington Event (1859), Québec blackout (1989), 38 Starlink satellites lost (2022), May 2024 storm. No villain; auroras over Florida. |
 | **What If the Cloud Went Down for a Week?** | CrowdStrike outage (July 2024), AWS us-east-1 outages. Hospitals, airlines, payments, smart locks. |
 | **What If Every Computer's Clock Broke at Once?** | Year 2038 bug; Y2K, GPS week rollover (2019), Zune freeze (2008), Cloudflare leap second (2017). Built-in countdown. |
 | **What If GPS Went Dark for a Week?** | Galileo six-day outage (2019), 13-microsecond GPS timing error (2016), Baltic jamming. Banks, cell towers and grids run on GPS time. |
