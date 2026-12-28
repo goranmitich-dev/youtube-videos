@@ -391,7 +391,7 @@
    "text": "SCENARIO · 3:40 a.m. · T+17:36"
   },
   {
-   "cue": "S68",
+   "cue": "S68:there's",
    "type": "2D",
    "visual": "TRACK zoomed to the Earth end: the L1 point marked with a small spacecraft.",
    "text": "1 MILLION MILES SUNWARD · THE LOOKOUT POINT"
@@ -826,9 +826,8 @@
   {
    "cue": "S143",
    "type": "2D",
-   "visual": "Cost line.",
-   "text": "$0.6–2.6 TRILLION",
-   "beat": true
+   "visual": "Cost line lands under it.",
+   "text": "$0.6–2.6 TRILLION"
   },
   {
    "cue": "S144",
@@ -933,14 +932,8 @@
   {
    "cue": "S160",
    "type": "2D kinetic",
-   "visual": "Two lines of type.",
-   "text": "NOT THE END OF THE WORLD"
-  },
-  {
-   "cue": "S161",
-   "type": "2D kinetic",
-   "visual": "Second line lands; hold, music only.",
-   "text": "A VERY BAD YEAR",
+   "visual": "Two lines of type, the second landing on its words; hold, music only.",
+   "text": "NOT THE END OF THE WORLD · A VERY BAD YEAR",
    "hold_after": "S161",
    "hold_seconds": 2
   },
@@ -981,13 +974,7 @@
   {
    "cue": "S168",
    "type": "2D",
-   "visual": "A probability dial, empty.",
-   "text": "HOW OFTEN?"
-  },
-  {
-   "cue": "S169",
-   "type": "2D",
-   "visual": "The dial shades a band.",
+   "visual": "A probability dial headed HOW OFTEN?; on the numbers it shades a band.",
    "text": "ESTIMATES: ABOUT 1% TO 12% PER DECADE"
   },
   {
@@ -1008,15 +995,15 @@
   },
   {
    "cue": "S174",
-   "type": "2D kinetic",
-   "visual": "Checklist row 1.",
-   "text": "1 · WATCH THE SUN"
+   "type": "3D",
+   "visual": "Headed 1 · WATCH THE SUN. A weather satellite with a coronagraph disk photographs a cloud leaving the Sun.",
+   "text": "1 · WATCH THE SUN · A NEW CAMERA"
   },
   {
-   "cue": "S176",
+   "cue": "S176:and",
    "type": "3D",
-   "visual": "A weather satellite with a coronagraph disk, and a new spacecraft at the lookout point.",
-   "text": "A NEW CAMERA · A NEW SPACECRAFT AT THE LOOKOUT POINT"
+   "visual": "A new spacecraft holding station at the lookout point.",
+   "text": "A NEW SPACECRAFT, A MILLION MILES OUT"
   },
   {
    "cue": "S177",
@@ -1027,26 +1014,14 @@
   },
   {
    "cue": "S178",
-   "type": "2D kinetic",
-   "visual": "Checklist row 2.",
-   "text": "2 · HAVE THE PLAN"
-  },
-  {
-   "cue": "S180",
    "type": "2D",
-   "visual": "CONSOLE: the STORM PROCEDURE binder, and beside it a study report: 100-YEAR STORM vs OUR SYSTEM.",
+   "visual": "Headed 2 · HAVE THE PLAN. CONSOLE: the STORM PROCEDURE binder, and beside it a study report: 100-YEAR STORM vs OUR SYSTEM.",
    "text": "REQUIRED: STORM PROCEDURES + A ONCE-A-CENTURY STORM STUDY"
   },
   {
    "cue": "S181",
-   "type": "2D kinetic",
-   "visual": "Checklist row 3.",
-   "text": "3 · BLOCK THE CURRENT"
-  },
-  {
-   "cue": "S183",
    "type": "2D",
-   "visual": "XFMR cutaway: a box on the neutral lead; the gold current stops at it while the blue AC is untouched.",
+   "visual": "Headed 3 · BLOCK THE CURRENT. XFMR cutaway: a box on the neutral lead; the gold current stops at it while the blue AC is untouched.",
    "text": "A BLOCKER ON THE GROUND CONNECTION"
   },
   {
@@ -1064,22 +1039,15 @@
   },
   {
    "cue": "S186",
-   "type": "2D kinetic",
-   "visual": "Checklist row 4.",
-   "text": "4 · KEEP SPARES"
-  },
-  {
-   "cue": "S188",
    "type": "3D",
-   "visual": "Three smaller transformers on road trailers arriving at a substation; a stopwatch. REAL tag.",
+   "visual": "Headed 4 · KEEP SPARES. Three smaller transformers on road trailers arriving at a substation; a stopwatch. REAL tag.",
    "text": "REAL · 2012 · EMERGENCY TRANSFORMERS BY ROAD"
   },
   {
    "cue": "S188:five",
    "type": "3D",
-   "visual": "The stopwatch stops.",
-   "text": "5 DAYS · 10 HOURS · 10 MINUTES",
-   "beat": true
+   "visual": "Close on the stopwatch as it stops; the units energize.",
+   "text": "5 DAYS · 10 HOURS · 10 MINUTES"
   },
   {
    "cue": "S189",

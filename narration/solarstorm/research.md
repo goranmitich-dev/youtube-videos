@@ -4,6 +4,8 @@ Research date: 2026-12-28. For "What If a Solar Superstorm Hit Tomorrow?"
 
 ## Verification pass (2026-12-28)
 
+**Added after the pass (main session, 2026-12-28):** Lloyd's 2013 report opened at assets.lloyds.com and read: "20-40 million, with durations of 16 days to 1-2 years", "$0.6-2.6 trillion", Carrington-level return period "150 years" (primary read). SpaceX's own page (content.spacex.com) confirms "increased drag from a geomagnetic storm resulted in the premature deorbit of 38 satellites" (primary read). The National Academies 2008 report still returns a browser check (www.nap.edu 403), so its scenario figures were cut from the script.
+
 A second session opened the primary pages after more hosts were allowed. Rows now marked "primary read" were read on the agency's or publisher's own page or PDF. Nothing was deleted; changed rows say what was corrected.
 
 **Confirmed as written (now primary read)**

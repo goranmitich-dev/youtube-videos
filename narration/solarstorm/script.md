@@ -2,7 +2,7 @@
 
 **Story:** A hypothetical. Tomorrow morning the Sun throws a storm at Earth as strong as the one in 1859. We follow it hour by hour: the flare, the radiation, the eighteen-hour wait, the fifteen-minute warning, the satellites, the grid. Every step has already happened somewhere, and each one is stamped with its real year. Then the honest range of expert estimates, the fixes that exist, and the same storm replayed with the fixes in place.
 **Format:** the channel's "what if" variant (playbook §1). Marked SCENARIO on screen. No adversary: the cause is the Sun. Ends with the "boring is the goal" replay.
-**Length:** about 1,850 words of narration, about 10:30 at ~177 words per minute, plus the pauses, the reminder, the two comment clips and the 20 s end screen (about 11:30 in all).
+**Length:** about 1,850 words of narration, about 10:30 at ~177 words per minute, recorded at 10:50; with the pauses, the reminder, the two comment clips and the 20 s end screen the video runs 11:40.
 **Narrator:** first person, a 38-year-old engineer. Calm, dry humor, never preachy. Same voice (Davith).
 **Rules for this video:**
 - Every real event carries its year on screen ("REAL · 1989"). Everything else is marked SCENARIO.
