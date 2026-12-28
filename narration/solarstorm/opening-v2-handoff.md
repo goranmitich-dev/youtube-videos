@@ -11,7 +11,7 @@ Still 137 shots, so later shots keep their numbers: the tractor panel, once a be
 2. Copy `shots-v2.json` over `shots.json` and `storyboard-v2.md` over `storyboard.md`. `shots.py` is then out of date: don't run it. Don't rerun `build-opening-v2.py` either (it reads the old files).
 3. `git apply narration/solarstorm/opening-v2.patch` (add `--ignore-whitespace` if Windows line endings get in the way). It changes shots 6 and 7, removes the pen sound, finds the reminder's pause by its length instead of its old time, and updates the script files and the chapter times in `description.txt`.
 4. `npx tsc --noEmit` and `npx tsx scripts/check-cues.mjs solarstorm` (both passed here: 434 cues, 0 problems).
-5. Full render with the usual QA (playbook §10). Check the reminder and comment lines around 3:17.
+5. Full render with the usual QA (playbook §10). Check the reminder and comment lines around 3:19.
 6. Replace the full video and `description.txt` in the release folder and its Drive mirror.
 7. The Shorts use shots 87 and later, so they don't change.
 
