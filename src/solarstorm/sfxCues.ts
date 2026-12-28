@@ -19,8 +19,9 @@ const beat = (n: number, i: number) => sh(n).from + (sh(n).beats[i]?.at ?? 30);
 const len = (n: number) => sh(n).durationInFrames;
 
 /**
- * The sound-effects cue list, in video order. Library sounds only (nothing bought for this video yet: a low grid
- * hum and a soft aurora shimmer are proposed to the owner, not made). No alarm sounds anywhere, no stamp.mp3.
+ * The sound-effects cue list, in video order. Library sounds plus two made for this video (owner's yes, 2026-12-27):
+ * grid-hum (short, under the grid diagrams) and aurora-shimmer (one swell as the aurora arrives). Both are short
+ * effects, not beds. No alarm sounds anywhere, no stamp.mp3.
  * The title card (8), the aurora hold (56), "A VERY BAD YEAR" (108), "BORING IS THE GOAL" (132) and the end card are music only.
  */
 export const sfxCues = (): SfxCue[] => {
@@ -30,6 +31,8 @@ export const sfxCues = (): SfxCue[] => {
   const card = (n: number, name: string, off = 1, vol = 0.14) => add(`${name} (${n})`, "flap", sh(n).from + off, S, vol, { fadeOut: 8 });
   const paper = (n: number, name: string, off = 0, file = "pages") => add(`${name} (${n})`, file, sh(n).from + off, 2 * S, 0.14, { fadeOut: 12 });
   const room = (n: number, to = n) => add(`Control room (${n})`, "controlroom", sh(n).from, sh(to).from + len(to) - sh(n).from, 0.05, { fadeIn: 20, fadeOut: 25, loop: true });
+  const hum = (n: number, off = 6, dur = 105) => add(`Grid hum (${n})`, "grid-hum", sh(n).from + off, Math.min(dur, len(n) - off), 0.09, { fadeIn: 20, fadeOut: 40 });
+  const shimmer = (n: number, off = 0, vol = 0.13) => add(`Aurora shimmer (${n})`, "aurora-shimmer", sh(n).from + off, Math.min(200, len(n) - off), vol, { fadeIn: 10, fadeOut: 40 });
   const type = (n: number, name: string) => add(`${name} (${n})`, "typewriter", sh(n).from + 6, 36, 0.11, { fadeOut: 12 });
 
   // Tomorrow, a little after ten
@@ -51,6 +54,7 @@ export const sfxCues = (): SfxCue[] => {
   // The longest afternoon
   paper(35, "Binder opens", 4, "folder");
   room(35);
+  hum(36);
   add("Plants start (37)", "generator", sh(37).from + 8, 50, 0.05, { fadeIn: 12, fadeOut: 24 });
   add("Line opened (40)", "breaker", sh(40).from + 24, S, 0.16);
   add("Checklist ticks (41)", "pen", sh(41).from + 24, 50, 0.12, { fadeOut: 12 });
@@ -60,6 +64,8 @@ export const sfxCues = (): SfxCue[] => {
   add("Needle locks (47)", "click", beat(47, 0), S, 0.2);
   // The sky lights up
   add("Night wind (51-55)", "wind", sh(51).from, sh(56).from - sh(51).from, 0.05, { fadeIn: 30, fadeOut: 40, loop: true });
+  shimmer(52);
+  shimmer(55, 10);
   // Satellites and GPS
   add("Tracking smears (64)", "static", sh(64).from + 40, 50, 0.05, { fadeIn: 10, fadeOut: 24 });
   add("Safe mode (65)", "blips", beat(65, 0), 45, 0.06, { fadeOut: 20 });
@@ -73,6 +79,8 @@ export const sfxCues = (): SfxCue[] => {
   add("Lights go out (84)", "spooldown", sh(84).from + 10, 3 * S, 0.08, { fadeIn: 10, fadeOut: 40 });
   add("Stopwatch stops (84)", "click", beat(84, 0), S, 0.2);
   card(85, "File card");
+  hum(78, 20, 150);
+  hum(80, 6, 110);
   card(86, "File card");
   add("Calendar flips (91)", "pages", sh(91).from + 50, 2 * S, 0.13, { fadeOut: 14 });
   // How bad would it get?
@@ -91,6 +99,8 @@ export const sfxCues = (): SfxCue[] => {
   add("Clock rewinds (124)", "servo", sh(124).from + 4, 45, 0.08, { fadeIn: 4, fadeOut: 14 });
   room(126);
   add("Needle locks (127)", "click", sh(127).from + 24, S, 0.18);
+  hum(128);
+  shimmer(129, 6, 0.11);
   add("Night wind (129)", "wind", sh(129).from, len(129), 0.05, { fadeIn: 20, fadeOut: 30, loop: true });
   add("Morning (131)", "dawn", sh(131).from, Math.min(len(131), 175), 0.07, { fadeIn: 20, fadeOut: 40 });
   room(134);

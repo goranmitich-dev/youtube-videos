@@ -17,7 +17,10 @@
 - What-if format: marked SCENARIO on screen; every link is a real event listed in `research.md`; no adversary (the cause is the Sun); ends with the "boring is the goal" replay.
 - Comment call to action after the mid reminder and before the end card (standing, 2026-12-23): reuse the Titan clip.
 
+- Sound effects (owner, by voice, 2026-12-27): standing approval for any sound effects costing less than $1 (about 5,000 credits) — go ahead without asking; still log the spend here and stay under the caps.
+
 ## Spend log
 | Date | Item | Credits | ≈ $ |
 |---|---|---|---|
 | 2026-12-27 | Voiceover: part1–part4 (eleven_v4, one take each). Reminder and comment clips reused from Titan | 5,322 | 1.06 |
+| 2026-12-27 | Sound effects: grid-hum, aurora-shimmer (eleven_text_to_sound_v3, one take each; owner's yes by voice) | 16 | 0.003 |

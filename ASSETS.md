@@ -36,6 +36,8 @@ All files are in `public/<video>/sfx/`. Many are byte-identical copies, so each 
 | `public/gimli/sfx/cruise.mp3` | 10.03 | Jet cabin cruise hum | gimli | gimli |
 | `public/surfside/sfx/dawn.mp3` | 6.03 | Dawn ambience (birds, quiet) | hyatt (copy unused in surfside) | hyatt, surfside |
 | `public/titan/sfx/deep-hum.mp3` | 8.0 | Deep underwater hum: one slow low swell, not a steady bed (play once, don't loop) | titan | titan |
+| `public/solarstorm/sfx/grid-hum.mp3` | 8.0 | Low steady electrical hum of a power transformer (1 s fade-in); use a few seconds at about 0.09, not as a bed | solarstorm | solarstorm |
+| `public/solarstorm/sfx/aurora-shimmer.mp3` | 8.0 | Soft airy shimmer: one swell that peaks about 3 s in and fades (play once, don't loop) | solarstorm | solarstorm |
 | `public/aiteam/sfx/dominoes.mp3` | 6.03 | Dominoes tapping and falling in a chain | grid (copy unused in aiteam) | grid, aiteam |
 | `public/surfside/sfx/drawer.mp3` | 2.04 | Drawer sliding open | vasa, surfside | vasa, surfside |
 | `public/molasses-alt/sfx/drip-long.mp3` | 36.55 | Long drip / leak loop (36 s) | molasses | molasses |
