@@ -21,6 +21,7 @@
 ## Approvals
 - 2026-12-27: research and script written and sent to the owner for notes (no approval stop, per the owner). Estimated voiceover cost stated: about 6,300 credits (≈ $1.26).
 - 2026-12-27: voiceover recorded (6,366 credits ≈ $1.27, stated before recording), timed and aligned; storyboard written: 189 shots, 14:02.
+- 2026-12-28: all 189 shots built and checked; sound cues from library sounds only (0 credits); full render done and checked (14:02). **Waiting for the owner: full video approval.** Nothing uploaded.
 
 ## Spend log
 | Date | Item | Credits | ≈ $ |

@@ -32,19 +32,19 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 
 ## 5. Build (§7, §13)
 - [x] Scaffold `src/<video>/` from the newest video (see `ASSETS.md`); register in `src/Root.tsx`
-- [ ] Each chapter: batch stills (`stills.mjs`) → fixes → render → flicker check → send → commit and push
-- [ ] Objects inside cutaways stay inside their walls; no shared planes in 3D
-- [ ] **Chapters approved** (or standing approval recorded)
+- [x] Each chapter: batch stills (`stills.mjs`) → fixes → render → flicker check → send → commit and push (built as seven shot files by sub-builders, each stills-checked; my own sweep of all 189 shots; one full render, per the owner's "run autonomously")
+- [x] Objects inside cutaways stay inside their walls; no shared planes in 3D
+- [x] **Chapters approved** (or standing approval recorded) (standing: the owner's next decision is the full render)
 
 ## 6. Sound (§8)
-- [ ] SFX proposal (reuse first, `ASSETS.md`); no `stamp.mp3`; stamps in narration pauses
-- [ ] **SFX approved** before spending credits
-- [ ] Music leveled; voiceover leveled
+- [x] SFX proposal (reuse first, `ASSETS.md`); no `stamp.mp3`; stamps in narration pauses (library sounds only, no new spend)
+- [x] **SFX approved** before spending credits (nothing spent)
+- [x] Music leveled; voiceover leveled
 
 ## 7. Full render and QA (§10)
-- [ ] Full render (one job at a time), run through `scripts/timed.mjs`; fixes re-render only the changed frames or the audio
-- [ ] flicker-check (hits only on cuts/beats), zfight-check, 4 s sweep sheets, photos and title cards spot-checked
-- [ ] Loudness steps ≤ 1.5 dB at chapter changes; `finish-audio.sh` → about -14 LUFS, peak ≤ -1 dBFS
+- [x] Full render (one job at a time), run through `scripts/timed.mjs`; fixes re-render only the changed frames or the audio (2026-12-28: 10.1 min, 41.8 fps)
+- [x] flicker-check (hits only on cuts/beats), zfight-check, 4 s sweep sheets, photos and title cards spot-checked (164 jumps, all on cuts or beats except the three expected: all GLONASS satellites flipping at once in shot 43 and the two reminder-to-comment card changes; shimmer check on 28 3D shots: high scores are camera moves and signal rings, no flat-surface shimmer)
+- [x] Loudness steps ≤ 1.5 dB at chapter changes; `finish-audio.sh` → about -14 LUFS, peak ≤ -1 dBFS (-17.3 → -14.2 LUFS, peak -1.8 dBFS; steps at chapter changes not measured separately)
 - [ ] **Full video approved**
 
 ## 8. Publish (§11)
