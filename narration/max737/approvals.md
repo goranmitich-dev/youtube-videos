@@ -9,7 +9,7 @@
 - Full video approved 2026-12-21: "Approved" (out/max737-full.mp4, rendered 2026-12-21 16:52 from commit b187d34, finished to -14.1 LUFS).
 - Shorts approved 2026-12-21: "Approved" (five vertical Shorts, in the desktop release folder 14 737 MAX).
 
-- **New opening 2026-12-28:** owner approved recording it ("Record 737 MAX"; draft in `narration/packaging-2026-12-28.md`). Take 1 replaced ("Retake with sensor": "vane" sounds like "vein"). Take 2 approved 2026-12-28 ("Approve, storyboard it"). Storyboard drafted (`storyboard-v2.md`), waiting for the owner's OK. Not in the video; steps in `opening-v2-handoff.md`.
+- **New opening 2026-12-28:** owner approved recording it ("Record 737 MAX"; draft in `narration/packaging-2026-12-28.md`). Take 1 replaced ("Retake with sensor": "vane" sounds like "vein"). Take 2 approved 2026-12-28 ("Approve, storyboard it"). Storyboard approved 2026-12-28 ("Approve storyboard", `storyboard-v2.md`), for the build on the desktop. Not in the video; steps in `opening-v2-handoff.md`.
 
 ## Caps
 - **Voiceover:** cap 12,000 credits (≈ $2.40). Estimate for this draft: about 11,800 characters → about 5,900 credits (≈ $1.18), plus about 100 for the reminder clip.

@@ -1,6 +1,6 @@
 # New opening: hand-off to the desktop
 
-**Status 2026-12-28:** voice approved. Storyboard waiting for the owner's OK (see `approvals.md`). No video code changed.
+**Status 2026-12-28:** voice and storyboard approved (see `approvals.md`). Next: the build, on the desktop. No video code changed.
 
 **What changes:** shots 1–11 only (0:00–0:38). Everything from "In 2011, Boeing had a problem" is the same, 10.21 s earlier (306–307 frames, by rounding). Running time 12:11 (was 12:21).
 
