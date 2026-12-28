@@ -3,3 +3,8 @@ started,machine,host,cores,step,concurrency,seconds,units,unit,rate,status,comma
 2026-12-27 21:17,desktop,Mitich_Home,20,full-render,12,520.8,20984,frames,40.3 fps,ok,"npx remotion render SolarStorm out/solarstorm-full.mp4 --gl=angle --log=error --concurrency=12"
 2026-12-27 21:44,desktop,Mitich_Home,20,full-render,12,524.7,20984,frames,40.0 fps,ok,"npx remotion render SolarStorm out/solarstorm-full.mp4 --gl=angle --log=error --concurrency=12"
 2026-12-27 21:54,desktop,Mitich_Home,20,audio-render,12,342.0,,,,ok,"npx remotion render SolarStorm out/solarstorm-audio.wav --codec=wav --log=error --concurrency=12"
+2026-12-27 22:24,desktop,Mitich_Home,20,short-Satellites,12,24.6,,,,ok,"npx remotion render SolarStormShortSatellitesVertical out/solarstorm-shorts/raw/Satellites.mp4 --gl=angle --log=error --concurrency=12"
+2026-12-27 22:24,desktop,Mitich_Home,20,short-Tractors,12,20.5,,,,ok,"npx remotion render SolarStormShortTractorsVertical out/solarstorm-shorts/raw/Tractors.mp4 --gl=angle --log=error --concurrency=12"
+2026-12-27 22:25,desktop,Mitich_Home,20,short-Telegraph,12,18.9,,,,ok,"npx remotion render SolarStormShortTelegraphVertical out/solarstorm-shorts/raw/Telegraph.mp4 --gl=angle --log=error --concurrency=12"
+2026-12-27 22:25,desktop,Mitich_Home,20,short-Quebec,12,21.4,,,,ok,"npx remotion render SolarStormShortQuebecVertical out/solarstorm-shorts/raw/Quebec.mp4 --gl=angle --log=error --concurrency=12"
+2026-12-27 22:25,desktop,Mitich_Home,20,short-Missed,12,21.8,,,,ok,"npx remotion render SolarStormShortMissedVertical out/solarstorm-shorts/raw/Missed.mp4 --gl=angle --log=error --concurrency=12"

@@ -148,3 +148,16 @@ The record of what each video taught us, in order. **Every rule here has been fo
 - **Build:** 152 shots; full render 7.3 min at 50–52 fps on the desktop (concurrency 12), four full renders in all; five Shorts rendered in 22–33 s each.
 - **Spend:** 5,768 credits (≈ $1.15): voiceover 5,678, comment clip 58, sound effects 32.
 - **Release:** full video, description and five Shorts in `Videos\Engineered to Fail\15 Titan`, mirrored to Google Drive; the owner uploads by hand.
+
+## Lessons from video 16 (Solar superstorm, 11:40)
+
+- **First what-if about nature.** The cause is the Sun, so there is no adversary and nobody to blame. Every SCENARIO shot carries a scenario clock; every REAL shot carries a gold REAL tag and frame and never the clock. The pick for the damage is stated on screen ("OUR PICK: THE MIDDLE").
+- **Cloud to desktop handoff worked as planned.** The cloud session did research, script, voiceover, timing and the storyboard, and wrote `build-plan.md`. The desktop session started at the build with nothing to re-time.
+- **Six parts built in parallel.** After the scaffold, 3D scenes and 2D kit were committed, six subagents each wrote one shots file (`ChA`..`ChF`, 137 shots) from one shared brief. Stills went through a lock script so only one render ran at a time. The brief has to say which kit parts exist and their limits, or each part works around the same gap its own way (here: the clock had no fade, tags could not reveal text later).
+- **Owner caught z-fighting the script scored as normal.** The truck cab and its chassis had the same width, so their side faces shared a plane and strobed. zfight-check gave those shots middling scores because other things moved in them. New rule in §13: stacked boxes never share a width; make the lower one narrower.
+- **Proof files over 30 MB don't reach the phone.** The full render (221 MB) showed only in the desktop app. Send a 480p copy (about 28 MB for 11:40 at 255 kbit/s video) for proofing away from the desk.
+- **Fixes:** the picture fix was a full re-render (8.7 min); the sound change after it was a wav render (5.7 min) muxed onto the picture. A second `finish-audio.sh` pass was needed after the mux (peak -0.9 dBFS, then -1.2).
+- **Sound:** library sounds for the first proof, then two new ones on the owner's yes (grid-hum, aurora-shimmer; 16 credits). The owner gave a standing approval the same day: sound effects under $1 need no ask (§2).
+- **Build:** 137 shots; full render 8.7 min at 40 fps on the desktop (concurrency 12), two full renders; five Shorts in 19–25 s each.
+- **Spend:** 5,338 credits (≈ $1.07): voiceover 5,322, sound effects 16.
+- **Release:** full video, description and five Shorts in `Videos\Engineered to Fail\16 Solar Superstorm`, mirrored to Google Drive; the owner uploads by hand.

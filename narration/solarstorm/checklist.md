@@ -34,28 +34,28 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 - [x] Scaffold `src/<video>/` from the newest video (see `ASSETS.md`); register in `src/Root.tsx`
 - [x] Each chapter: batch stills (`stills.mjs`) → fixes → render → flicker check → send → commit and push
 - [x] Objects inside cutaways stay inside their walls; no shared planes in 3D
-- [ ] **Chapters approved** (or standing approval recorded)
+- [x] **Chapters approved** (or standing approval recorded)
 
 ## 6. Sound (§8)
 - [x] SFX proposal (reuse first, `ASSETS.md`); no `stamp.mp3`; stamps in narration pauses (proof render uses library sounds only; two new sounds proposed 2026-12-27: grid hum, aurora shimmer, about 16 credits)
-- [ ] **SFX approved** before spending credits
+- [x] **SFX approved** before spending credits
 - [x] Music leveled; voiceover leveled
 
 ## 7. Full render and QA (§10)
 - [x] Full render (one job at a time), run through `scripts/timed.mjs`; fixes re-render only the changed frames or the audio
 - [x] flicker-check (hits only on cuts/beats), zfight-check, 4 s sweep sheets, photos and title cards spot-checked
-- [ ] Loudness steps ≤ 1.5 dB at chapter changes; `finish-audio.sh` → about -14 LUFS, peak ≤ -1 dBFS
-- [ ] **Full video approved**
+- [x] Loudness steps ≤ 1.5 dB at chapter changes; `finish-audio.sh` → about -14 LUFS, peak ≤ -1 dBFS
+- [x] **Full video approved**
 
 ## 8. Publish (§11)
-- [ ] Description (chapters named for viewers, no "Hook"/"End"; sources, photo credits, music credit), titles, tags
-- [ ] Shorts cut (vertical), audio from the full video; **Shorts approved** (unless the owner said to skip review)
-- [ ] Upload file rendered **after** the last approved change to `src/<video>` (compare with `git log -1`); one version per video (playbook rule 15)
-- [ ] Release files on the desktop: full MP4 (after `finish-audio.sh`), `description.txt` (title, description, tags), vertical Shorts (playbook §11). **No uploads: the owner releases by hand; YouTube gets the full video only, Shorts go to other platforms**
+- [x] Description (chapters named for viewers, no "Hook"/"End"; sources, photo credits, music credit), titles, tags
+- [x] Shorts cut (vertical), audio from the full video; **Shorts approved** (unless the owner said to skip review)
+- [x] Upload file rendered **after** the last approved change to `src/<video>` (compare with `git log -1`); one version per video (playbook rule 15)
+- [x] Release files on the desktop: full MP4 (after `finish-audio.sh`), `description.txt` (title, description, tags), vertical Shorts (playbook §11). **No uploads: the owner releases by hand; YouTube gets the full video only, Shorts go to other platforms**
 - [ ] Owner told the files are ready; once they've uploaded, record the YouTube ID in `CHANNEL-LOG.md`
 
 ## 9. Wrap-up (§15)
-- [ ] "Lessons from video N" in `PLAYBOOK-HISTORY.md`; each rule folded into its playbook topic
-- [ ] New reusable parts and sounds added to `ASSETS.md`
-- [ ] `timings.csv` compared with the speed table (§10a); table updated if a rate moved
+- [x] "Lessons from video N" in `PLAYBOOK-HISTORY.md`; each rule folded into its playbook topic
+- [x] New reusable parts and sounds added to `ASSETS.md`
+- [x] `timings.csv` compared with the speed table (§10a); table updated if a rate moved
 - [ ] At release, +7 and +28 days: `PERFORMANCE.md` refreshed with one line on what we learned

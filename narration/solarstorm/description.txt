@@ -1,0 +1,60 @@
+TITLE
+What If a Solar Superstorm Hit Tomorrow?
+
+DESCRIPTION
+Tomorrow morning, a little after ten, a patch of the Sun flashes white. Eight minutes later, radios go quiet across the daylight side of the Earth. Behind the flash comes a cloud of charged gas, billions of tons of it, and we have about eighteen hours.
+
+This day hasn't happened. But every single thing that goes wrong in it already has. This video runs a Carrington-size solar storm hour by hour, as an engineer's pre-mortem, and puts a real date on every step: 1859, Quebec in 1989, the 2003 storms, the near miss of 2012, the satellites lost in 2022 and the big storm of May 2024. Then it runs the same night again with the fixes in place.
+
+Everything marked SCENARIO on screen is a what-if. Everything marked REAL happened.
+
+Chapters
+0:00 Tomorrow, a little after ten
+0:47 Three things leave the Sun
+1:56 Hour zero: the flare
+2:46 The longest afternoon
+3:37 Fifteen minutes of warning
+4:08 The sky lights up
+4:38 Satellites and GPS
+5:47 The current in the ground
+7:32 How bad would it get?
+8:49 The storm that missed, 2012
+9:20 Four fixes
+10:20 The same night, replayed
+
+Sources
+- Lloyd's and AER (2013), "Solar storm risk to the North American electric grid": https://www.lloyds.com/insights/risk-reports/solar-storm
+- NERC (2012), "Effects of Geomagnetic Disturbances on the Bulk Power System": https://www.nerc.com/pa/RAPA/ra/Reliability%20Assessments%20DL/2012GMD.pdf
+- Baker et al. (2013), "A major solar eruptive event in July 2012", Space Weather 11(10): https://ntrs.nasa.gov/citations/20180003269
+- NASA Science, "Near Miss: The Solar Superstorm of July 2012": https://science.nasa.gov/science-research/planetary-science/23jul_superstorm/
+- Boteler (2019), "A 21st Century View of the March 1989 Magnetic Storm", Space Weather 17(10)
+- Hydro-Quebec on the March 1989 blackout: https://www.hydroquebec.com/learning/notions-de-base/tempete-mars-1989.html
+- US NRC Information Notice 90-42: https://www.nrc.gov/reading-rm/doc-collections/gen-comm/info-notices/1990/in90042.html
+- Gaunt and Coetzee (2007), "Transformer failures in regions incorrectly considered to have low GIC-risk", IEEE Power Tech
+- Green et al. (2006), "Eyewitness reports of the great auroral storm of 1859", Adv. Space Res. 38
+- Hayakawa et al. (2024), "The Solar and Geomagnetic Storms in May 2024": https://arxiv.org/abs/2407.07665
+- Parker and Linares (2024), "Satellite Drag Analysis During the May 2024 Gannon Geomagnetic Storm": https://arxiv.org/abs/2406.08617
+- Transpower (New Zealand), May 2024: https://www.transpower.co.nz/news/transpower-managing-risks-power-system-solar-storm
+- 404 Media (2024), tractor GPS during the May 2024 storm: https://www.404media.co/solar-storm-knocks-out-tractor-gps-systems-during-peak-planting-season/
+- NOAA, on the February 2022 satellite losses: https://www.weather.gov/news/111522-starlink
+- USGS (2020), "A 100-year Geoelectric Hazard Analysis for the U.S. High-Voltage Power Grid": https://pubs.usgs.gov/publication/70209223
+- Riley (2012) and Riley and Love (2017) on the odds of an extreme storm: https://pubs.usgs.gov/publication/70191830
+- Wood Mackenzie (2024) on transformer lead times: https://www.woodmac.com/news/opinion/supply-shortages-and-an-inflexible-market-give-rise-to-high-power-transformer-lead-times/
+- DHS (2015), Recovery Transformer report: https://www.dhs.gov/science-and-technology/news/2015/06/17/dhs-st-releases-final-recovery-transformer-report
+- NOAA, SOLAR-1 at L1 (2026): https://www.nesdis.noaa.gov/news/swfo-l1-renamed-solar-1-reaches-final-destination-one-million-miles-earth
+- NERC standards TPL-007-4 and EOP-010-1
+
+The experts don't agree on how bad it would get. The scenario in this video picks the middle of the published range, and says so.
+
+All visuals are original diagrams and 3D illustrations, not footage or photos.
+
+Music: "Echoes of Time v2" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
+
+Narration voice is AI-generated.
+
+Have a question about this video, or an idea for the next one? Drop me a comment. I love to hear from viewers.
+
+#SolarStorm #SpaceWeather #EngineeringFailure
+
+TAGS
+Engineered to Fail, solar storm, solar superstorm, Carrington Event, geomagnetic storm, coronal mass ejection, solar flare, space weather, power grid, blackout, Quebec blackout 1989, transformers, northern lights, aurora, satellites, GPS, May 2024 solar storm, 2012 solar storm, what if, engineering failure, pre-mortem, NOAA

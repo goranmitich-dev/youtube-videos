@@ -12,7 +12,11 @@ import { fonts } from "./theme";
  * finished full video (out/solarstorm-full.mp4), with short fades.
  */
 export const SOLAR_SHORTS: { id: string; first: number; last: number; title: string[]; tail?: number }[] = [
-  // filled in after the full render is approved
+  { id: "Satellites", first: 87, last: 92, title: ["A \"minor\" storm", "took down 38 satellites"] },
+  { id: "Tractors", first: 100, last: 105, title: ["The night the Sun", "broke tractor GPS"] },
+  { id: "Telegraph", first: 111, last: 117, title: ["In 1859, the telegraph", "ran on a solar storm"] },
+  { id: "Quebec", first: 123, last: 132, title: ["A whole province", "went dark in 90 seconds"] },
+  { id: "Missed", first: 163, last: 171, title: ["In 2012, a superstorm", "missed Earth by a week"] },
 ];
 
 /** Clip span in video frames: a little before the first sentence, a little after the last (never into the next one). */
