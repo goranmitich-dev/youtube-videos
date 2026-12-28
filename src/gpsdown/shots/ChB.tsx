@@ -496,6 +496,9 @@ const S36: React.FC = () => {
   const z = 1 + f * 0.0006;
   // the second hand tries to tick and falls back
   const tick = 41 + 0.45 * Math.pow(Math.max(0, Math.sin((f / 30) * Math.PI * 2)), 6);
+  // "...could have been an email": one envelope drops onto the table
+  const mail = at(36, "S55:email") - 3;
+  const mp = ramp(f, mail, mail + 9);
   return (
     <AbsoluteFill style={{ background: "#141b30" }}>
       <Svg>
@@ -540,6 +543,15 @@ const S36: React.FC = () => {
               <path d="M -60 -10 H 40 M -60 6 H 56" stroke="#8a8371" strokeWidth={4} />
             </g>
           ))}
+          {mp > 0 ? (
+            <g transform={`translate(960 ${792 - (1 - mp) * 150}) rotate(${-5 + (1 - mp) * 14}) scale(${0.9 + 0.1 * mp})`} opacity={Math.min(1, mp * 3)}>
+              <ellipse cx={0} cy={50} rx={112} ry={12} fill="#3d2f20" opacity={0.5 * mp} />
+              <rect x={-104} y={-64} width={208} height={128} rx={8} fill="#f4efe2" stroke={OUT} strokeWidth={6} />
+              <path d="M -104 -58 L 0 14 L 104 -58" fill="none" stroke={OUT} strokeWidth={6} strokeLinejoin="round" />
+              <circle cx={104} cy={-64} r={26} fill={RED} stroke={OUT} strokeWidth={5} />
+              <text x={104} y={-52} textAnchor="middle" fontSize={34} fontFamily={MONO} fontWeight={700} fill="#fff">1</text>
+            </g>
+          ) : null}
           <Cup x={640} y={800} f={f} k={0} />
           <Cup x={1180} y={780} s={0.92} f={f} k={1} />
           <Cup x={1620} y={822} s={1.05} f={f} k={2} />

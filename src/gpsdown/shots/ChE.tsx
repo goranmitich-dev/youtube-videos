@@ -1496,11 +1496,6 @@ const Shot131: React.FC = () => {
           {/* overhead rail and the arm (no operator) */}
           <rect x={700} y={250} width={840} height={26} fill="#4e5850" stroke={OUT} strokeWidth={4} />
           <rect x={1080} y={262} width={80} height={50} rx={6} fill="#d9a02b" stroke={OUT} strokeWidth={5} />
-          <path d={`M 1120 310 L ${elbowX} ${elbowY} L ${tipX} ${tipY - 30}`} fill="none" stroke={OUT} strokeWidth={34} strokeLinecap="round" strokeLinejoin="round" />
-          <path d={`M 1120 310 L ${elbowX} ${elbowY} L ${tipX} ${tipY - 30}`} fill="none" stroke="#d9a02b" strokeWidth={24} strokeLinecap="round" strokeLinejoin="round" />
-          <circle cx={elbowX} cy={elbowY} r={13} fill="#39435f" stroke={OUT} strokeWidth={4} />
-          <path d={`M ${tipX - 22} ${tipY + 4} V ${tipY - 22} H ${tipX + 22} V ${tipY + 4}`} fill="none" stroke="#8a919a" strokeWidth={8} strokeLinejoin="round" />
-          {carrying ? <rect x={tipX - 16} y={tipY - 12} width={32} height={26} rx={4} fill={colors.gold} stroke={OUT} strokeWidth={4} /> : null}
           {/* the parts bin */}
           <rect x={1216} y={540} width={24} height={280} fill="#4e5850" stroke={OUT} strokeWidth={4} />
           <rect x={1414} y={540} width={24} height={280} fill="#4e5850" stroke={OUT} strokeWidth={4} />
@@ -1538,6 +1533,12 @@ const Shot131: React.FC = () => {
           {[200, 700, 1200, 1700].map((x) => (
             <path key={x} d={`M ${x} ${BY + 40} V 820 M ${x - 30} 820 H ${x + 30}`} stroke="#4e5850" strokeWidth={12} />
           ))}
+          {/* the arm, in front of the bin and the belt so its reach reads */}
+          <path d={`M 1120 310 L ${elbowX} ${elbowY} L ${tipX} ${tipY - 30}`} fill="none" stroke={OUT} strokeWidth={34} strokeLinecap="round" strokeLinejoin="round" />
+          <path d={`M 1120 310 L ${elbowX} ${elbowY} L ${tipX} ${tipY - 30}`} fill="none" stroke="#d9a02b" strokeWidth={24} strokeLinecap="round" strokeLinejoin="round" />
+          <circle cx={elbowX} cy={elbowY} r={13} fill="#39435f" stroke={OUT} strokeWidth={4} />
+          <path d={`M ${tipX - 22} ${tipY + 4} V ${tipY - 22} H ${tipX + 22} V ${tipY + 4}`} fill="none" stroke="#8a919a" strokeWidth={8} strokeLinejoin="round" />
+          {carrying ? <rect x={tipX - 16} y={tipY - 12} width={32} height={26} rx={4} fill={colors.gold} stroke={OUT} strokeWidth={4} /> : null}
           {/* the calendar */}
           <g opacity={cal} transform={`translate(0 ${(1 - cal) * -20})`}>
             <CalStrip x={1700} y={360} w={220} days={[{ top: "DAY", n: "1", color: "#b3261e" }]} />

@@ -72,7 +72,7 @@ sh("S51", "2D", "The same flow diagram with a REAL frame: the software box flags
 sh("S52", "2D", "A ring of 31 small satellites; 15 turn amber one by one while a clock runs to 8 h.", "REAL · 2016 · 15 SATELLITES · 8 HOURS")
 sh("S53", "2D", "A big number on a mono data card.", "THE ERROR: 13 MICROSECONDS")
 sh("S54", "2D", "Under it: 0.000013 s.", "13 MILLIONTHS OF A SECOND", beat=True)
-sh("S55", "2D", "A meeting-room wall clock and an empty conference table with coffee cups; the clock's second hand barely moves.", "")
+sh("S55", "2D", "A meeting-room wall clock and an empty conference table with coffee cups; the clock's second hand barely moves. On \"email\", one envelope lands on the table.", "")
 sh("S56", "2D", "A horizontal bar: a tiny green segment marked PROMISED: 40 BILLIONTHS OF A SECOND.", "REAL · THE PROMISE: 40 NANOSECONDS")
 sh("S57", "2D", "The bar zooms out and out; a red segment runs far past the green one.", "325 TIMES PAST THE LIMIT", beat=True)
 sh("S58", "2D", "CONSOLE: empty chairs, green screens; then a desk phone starts to blink.", "REAL · 2016 · THE OPERATORS DIDN'T CATCH IT")

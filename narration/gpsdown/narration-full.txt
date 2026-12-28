@@ -33,7 +33,7 @@ If that sounds invented, here's January 2016. The Air Force retired its oldest G
 
 The error was thirteen microseconds. Thirteen millionths of a second.
 
-I've sat in meetings that wasted more time than that. But GPS promised the time to within forty billionths of a second. This was more than three hundred times past the limit.
+I've sat in meetings that wasted a billion times that, and they could have been an email. But GPS promised the time to within forty billionths of a second. This was more than three hundred times past the limit.
 
 And the operators didn't catch it. The technical review says they were unaware of the problem until users started calling.
 

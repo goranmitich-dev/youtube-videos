@@ -61,7 +61,7 @@ If that sounds invented, here's January 2016. The Air Force retired its oldest G
 
 The error was thirteen microseconds. Thirteen millionths of a second.
 
-I've sat in meetings that wasted more time than that. But GPS promised the time to within forty billionths of a second. This was more than three hundred times past the limit.
+I've sat in meetings that wasted a billion times that, and they could have been an email. But GPS promised the time to within forty billionths of a second. This was more than three hundred times past the limit.
 
 And the operators didn't catch it. The technical review says they were unaware of the problem until users started calling.
 
@@ -232,6 +232,7 @@ If this was useful, please like and subscribe. Thanks for watching.
 | "ground software mishandled the change" | Air Force: "an issue in the Global Positioning System ground software" | A §1, secondary reproduction of the release |
 | Fifteen satellites over eight hours | Kovach et al. 2016 | A §1, primary read |
 | Thirteen microseconds | "approximately -13.0 usec"; Air Force: "13 microseconds" | A §1 |
+| "a billion times that" (the meeting joke) | 13 microseconds × 1,000,000,000 = 13,000 s, about 3.6 hours | our arithmetic |
 | "promised the time to within forty billionths"; "more than three hundred times" | 40 ns (95%) in the 2008 standard in force in 2016; 13,000 / 40 = 325 | A §6. Today's figure is 30 ns |
 | "unaware of the problem until users started calling" | "the operators were unaware of the problem until external user reports arrived at 2SOPS" | A §1, primary read |
 | "the positions stayed right" | "The flaws had no impact on GPS positioning and navigation." | A §1 |
@@ -279,7 +280,7 @@ If this was useful, please like and subscribe. Thanks for watching.
 | "a signal from the ground to keep them honest" (replay) | eLoran as a timing source (FCC 25-20; ATIS 2017 recommendation) | C b1; SCENARIO |
 
 ## Comedic lines (for the owner's eye)
-1. "I've sat in meetings that wasted more time than that." (thirteen microseconds)
+1. "I've sat in meetings that wasted a billion times that, and they could have been an email." (thirteen microseconds)
 2. "That's the trouble with a backup that's an exact copy. It's an exact copy."
 3. "The device you'd miss the most has four spares."
 4. "Anyone who has ever been on call knows that ratio." (fourteen hours of bad data, four days of alarms)

@@ -1,3 +1,4 @@
 started,machine,host,cores,step,concurrency,seconds,units,unit,rate,status,command
 2026-12-27 22:57,desktop,Mitich_Home,20,transcribe,,305.7,791,audio-s,2.59x realtime,ok,"powershell -ExecutionPolicy Bypass -File transcribe.ps1 public/gpsdown/voiceover.wav --model medium --initial_prompt GPS, GLONASS, Galileo, Loran, Space Force, FAA, Estonia, Colorado, microseconds, holdover, constellation, nine-one-one, just-in-time"
 2026-12-28 00:11,desktop,Mitich_Home,20,full-render,12,603.6,25248,frames,41.8 fps,ok,"npx remotion render GpsDown out/gpsdown-full.mp4 --concurrency=12 --gl=angle"
+2026-12-28 13:17,desktop,Mitich_Home,20,full-render-2,12,554.6,25321,frames,45.7 fps,ok,"npx remotion render GpsDown out/gpsdown-full.mp4 --concurrency=12 --gl=angle"
