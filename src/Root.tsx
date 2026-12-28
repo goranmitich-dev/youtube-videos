@@ -49,6 +49,7 @@ import { TitanShortCompositions } from "./titan/Shorts";
 import { SolarStormCompositions } from "./solarstorm/SolarStormVideo";
 import { SolarStormShortCompositions } from "./solarstorm/Shorts";
 import { SolarPreviews } from "./solarstorm/three/Preview";
+import { SolarKitPreviews } from "./solarstorm/shots/KitPreview";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -91,6 +92,7 @@ export const RemotionRoot: React.FC = () => {
       <SolarStormCompositions />
       <SolarStormShortCompositions />
       <SolarPreviews />
+      <SolarKitPreviews />
       <AiRaceCompositions />
       <RacePreviews />
       <KbPreviews />
