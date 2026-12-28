@@ -35,7 +35,7 @@
 
 ## 2. Solar superstorm
 
-**Opening: keep it.** It already starts on the strange event and a countdown. One cut, no recording: remove "I'm an engineer, and I like a failure I can study before it happens." and go straight to "So let's run the whole storm…".
+**Opening: keep it.** It already starts on the strange event and a countdown. One cut, no recording: remove "I'm an engineer, and I like a failure I can study before it happens." and go straight to "So let's run the whole storm…". Prepared 2026-12-28: `solarstorm/opening-v2-handoff.md`.
 
 **Title:** What If a Solar Superstorm Hit Tomorrow? (keep)
 **Backup:** We'd Get 18 Hours of Warning. Then the Grid Goes.

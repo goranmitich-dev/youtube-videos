@@ -1,0 +1,192 @@
+diff --git a/narration/solarstorm/description.txt b/narration/solarstorm/description.txt
+index 585ff43..378acb8 100644
+--- a/narration/solarstorm/description.txt
++++ b/narration/solarstorm/description.txt
+@@ -10,17 +10,17 @@ Everything marked SCENARIO on screen is a what-if. Everything marked REAL happen
+ 
+ Chapters
+ 0:00 Tomorrow, a little after ten
+-0:47 Three things leave the Sun
+-1:56 Hour zero: the flare
+-2:46 The longest afternoon
+-3:37 Fifteen minutes of warning
+-4:08 The sky lights up
+-4:38 Satellites and GPS
+-5:47 The current in the ground
+-7:32 How bad would it get?
+-8:49 The storm that missed, 2012
+-9:20 Four fixes
+-10:20 The same night, replayed
++0:43 Three things leave the Sun
++1:51 Hour zero: the flare
++2:42 The longest afternoon
++3:33 Fifteen minutes of warning
++4:04 The sky lights up
++4:34 Satellites and GPS
++5:43 The current in the ground
++7:28 How bad would it get?
++8:45 The storm that missed, 2012
++9:16 Four fixes
++10:15 The same night, replayed
+ 
+ Sources
+ - Lloyd's and AER (2013), "Solar storm risk to the North American electric grid": https://www.lloyds.com/insights/risk-reports/solar-storm
+diff --git a/narration/solarstorm/narration-full.txt b/narration/solarstorm/narration-full.txt
+index 91ded21..8699b53 100644
+--- a/narration/solarstorm/narration-full.txt
++++ b/narration/solarstorm/narration-full.txt
+@@ -8,7 +8,7 @@ We have about eighteen hours.
+ 
+ This day hasn't happened. But every single thing that goes wrong in it already has. A blackout in under two minutes. Satellites falling out of orbit. Tractors that forgot where the field was.
+ 
+-I'm an engineer, and I like a failure I can study before it happens. So let's run the whole storm, hour by hour, and put a real date on every step.
++So let's run the whole storm, hour by hour, and put a real date on every step.
+ 
+ A solar storm is really three deliveries, on three schedules.
+ 
+diff --git a/narration/solarstorm/script.md b/narration/solarstorm/script.md
+index ee2f488..75c09dd 100644
+--- a/narration/solarstorm/script.md
++++ b/narration/solarstorm/script.md
+@@ -32,7 +32,7 @@ We have about eighteen hours.
+ 
+ This day hasn't happened. But every single thing that goes wrong in it already has. A blackout in under two minutes. Satellites falling out of orbit. Tractors that forgot where the field was.
+ 
+-I'm an engineer, and I like a failure I can study before it happens. So let's run the whole storm, hour by hour, and put a real date on every step.
++So let's run the whole storm, hour by hour, and put a real date on every step.
+ 
+ *[Music-only pause, ~2 s: title card.]*
+ 
+diff --git a/narration/solarstorm/sentences.txt b/narration/solarstorm/sentences.txt
+index 942a455..6249b29 100644
+--- a/narration/solarstorm/sentences.txt
++++ b/narration/solarstorm/sentences.txt
+@@ -9,8 +9,8 @@ S8 But every single thing that goes wrong in it already has.
+ S9 A blackout in under two minutes.
+ S10 Satellites falling out of orbit.
+ S11 Tractors that forgot where the field was.
+-S12 I'm an engineer, and I like a failure I can study before it happens.
+-S13 So let's run the whole storm, hour by hour, and put a real date on every step.
++S12 So let's run the whole storm,
++S13 hour by hour, and put a real date on every step.
+ S14 A solar storm is really three deliveries, on three schedules.
+ S15 First, light.
+ S16 A flare is a burst of X-rays, and it gets here at the speed of light.
+diff --git a/src/solarstorm/remind.ts b/src/solarstorm/remind.ts
+index 3524dc6..26883ac 100644
+--- a/src/solarstorm/remind.ts
++++ b/src/solarstorm/remind.ts
+@@ -6,7 +6,7 @@ import { FPS, timeline } from "./data";
+  * The mid-video like-and-subscribe line (public/solarstorm/remind.mp3, 5.15 s) plays in the 13.2 s
+  * music-only hold after sentence 66 (shot 43), followed by the comment line.
+  */
+-const hold = timeline.pauses.find((p) => Math.abs(p.voiceoverAt - 201.342) < 0.01)!;
++const hold = timeline.pauses.find((p) => p.seconds === 13.2)!;
+ export const REMIND_FROM = Math.round(
+   (hold.voiceoverAt + timeline.pauses.filter((p) => p.voiceoverAt < hold.voiceoverAt).reduce((s, p) => s + p.seconds, 0)) * FPS,
+ );
+diff --git a/src/solarstorm/sfxCues.ts b/src/solarstorm/sfxCues.ts
+index 9a8fd65..1c6f77b 100644
+--- a/src/solarstorm/sfxCues.ts
++++ b/src/solarstorm/sfxCues.ts
+@@ -40,7 +40,6 @@ export const sfxCues = (): SfxCue[] => {
+   add("Radio fades (2)", "static", sh(2).from + 84, 45, 0.07, { fadeIn: 6, fadeOut: 20 });
+   card(5, "Scenario card");
+   card(6, "Panel 2", sh(6).beats[0]?.at ?? 59, 0.1);
+-  add("Pen: pre-mortem (7)", "pen", sh(7).from + 16, 2 * S, 0.16, { fadeOut: 10 });
+   // Three things leave the Sun
+   card(9, "Three lanes");
+   paper(19, "Forecast card", 4, "folder");
+diff --git a/src/solarstorm/shots/ChA.tsx b/src/solarstorm/shots/ChA.tsx
+index aae235b..5e66cf0 100644
+--- a/src/solarstorm/shots/ChA.tsx
++++ b/src/solarstorm/shots/ChA.tsx
+@@ -1,7 +1,7 @@
+ import { Line as Line3 } from "@react-three/drei";
+ import { geoAzimuthalEquidistant, geoPath } from "d3-geo";
+ import React, { useMemo } from "react";
+-import { AbsoluteFill, useCurrentFrame } from "remotion";
++import { AbsoluteFill, Sequence, useCurrentFrame } from "remotion";
+ import { feature } from "topojson-client";
+ import land110 from "world-atlas/land-110m.json";
+ import { toScreen } from "../../gimli/three/World";
+@@ -22,7 +22,6 @@ import {
+   Navy,
+   OUT,
+   PlaneIcon,
+-  PostMortem,
+   QUEBEC,
+   RadioIcon,
+   REAL,
+@@ -295,12 +294,15 @@ const qc = (lon: number, lat: number): [number, number] => [270 + (lon + 68.5) *
+ const QC_PATH = QUEBEC.map(([lo, la], i) => `${i ? "L" : "M"}${qc(lo, la).map((v) => v.toFixed(1)).join(" ")}`).join(" ") + " Z";
+ const QC_LIGHTS: [number, number][] = [[-73.6, 45.6], [-71.3, 46.9], [-72.6, 46.4], [-75.6, 45.6], [-71.1, 48.4], [-68.5, 48.5], [-77.8, 48.3], [-66.4, 50.3], [-74.0, 46.2], [-72.0, 45.5]];
+ 
+-/** 6: three panels fill in on the words: a province going dark, satellites arcing down, a tractor's wavy row. */
++/**
++ * 6: three panels fill in on the words: a province going dark, satellites arcing down, a tractor's wavy row.
++ * The third panel is shot 7, which carries straight on from this one with no visible cut.
++ */
+ const Shot6: React.FC = () => {
+   const f = useCurrentFrame();
+-  const L = shotLen(6);
+   const b1 = beatAt(6, 0);
+-  const b2 = beatAt(6, 1);
++  const b2 = shotLen(6);
++  const L = b2 + shotLen(7);
+   const dark = ramp(f, at(6, "S9:under") - 4, at(6, "S9:minutes") + 8);
+   const tr = ramp(f, b2 + 6, L - 4, 0, 1, lin);
+   const wave = (x: number) => 196 + (x - 60) * 0.02 + Math.sin((x - 60) / 26) * (6 + (x - 60) * 0.085);
+@@ -364,46 +366,12 @@ const Shot6: React.FC = () => {
+   );
+ };
+ 
+-/** 7: a blank incident form headed PRE-MORTEM; a pen writes the event and the date. */
+-const Shot7: React.FC = () => {
+-  const f = useCurrentFrame();
+-  const a1 = at(7, "S12:failure") - 4;
+-  const a2 = at(7, "S12:before") - 4;
+-  const p1 = ramp(f, a1, a1 + 26, 0, 1, lin);
+-  const p2 = ramp(f, a2, a2 + 16, 0, 1, lin);
+-  const W1 = 452;
+-  const W2 = 262;
+-  const writing = p1 > 0 && p1 < 1 ? 1 : p2 > 0 && p2 < 1 ? 1 : 0;
+-  const px = p2 > 0 ? 826 + W2 * p2 : 826 + W1 * p1;
+-  const py = (p2 > 0 ? 449 : 372) + (writing ? 5 * Math.sin(f * 1.9) : 0);
+-  const penIn = ramp(f, a1 - 12, a1 - 2) * (1 - ramp(f, a2 + 22, a2 + 34));
+-  const lift = (1 - penIn) * 60 + (p1 >= 1 && p2 <= 0 ? 22 * Math.sin(Math.PI * ramp(f, a1 + 26, a2)) : 0);
+-  return (
+-    <Navy>
+-      <PostMortem
+-        title="PRE-MORTEM"
+-        y={430}
+-        p={ramp(f, 0, 10)}
+-        underline={ramp(f, 6, 26)}
+-        fields={[
+-          { label: "EVENT", value: "SOLAR SUPERSTORM", p: (W1 / 1168) * p1 },
+-          { label: "DATE", value: "TOMORROW", p: (W2 / 1168) * p2 },
+-          { label: "WHAT FAILED" },
+-          { label: "WHAT WE'D FIX" },
+-        ]}
+-      />
+-      <Svg opacity={penIn}>
+-        <g transform={`translate(${px + lift * 0.5} ${py - lift}) rotate(34)`}>
+-          <path d="M 0 0 L -9 -26 L 9 -26 Z" fill="#2a2d36" stroke={OUT} strokeWidth={3} strokeLinejoin="round" />
+-          <rect x={-11} y={-218} width={22} height={192} rx={5} fill="#1d3a8a" stroke={OUT} strokeWidth={4} />
+-          <rect x={-11} y={-62} width={22} height={14} fill="#c9bd99" stroke={OUT} strokeWidth={3} />
+-          <rect x={-14} y={-232} width={28} height={22} rx={6} fill="#16233f" stroke={OUT} strokeWidth={4} />
+-        </g>
+-      </Svg>
+-      <Cap text="A FAILURE WE CAN STUDY FIRST" a={at(7, "S12:study")} y={62} />
+-    </Navy>
+-  );
+-};
++/** 7: the same three panels, carried on: the tractor's row draws in the third. */
++const Shot7: React.FC = () => (
++  <Sequence from={-shotLen(6)} layout="none">
++    <Shot6 />
++  </Sequence>
++);
+ 
+ /** 8: the title card over the Sun's limb (holds 2 s of music after the narration). */
+ const Shot8: React.FC = () => {
