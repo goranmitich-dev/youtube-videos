@@ -20,7 +20,8 @@
 - Sound effects (owner, by voice, 2026-12-27): standing approval for any sound effects costing less than $1 (about 5,000 credits) — go ahead without asking; still log the spend here and stay under the caps.
 
 ## Approvals
-- 2026-12-27: owner approved the full render by voice ("the new video is approved"), after the truck fix and the two new sounds. Shorts made the same day; not yet reviewed by the owner.
+- 2026-12-27: owner approved the full render by voice ("the new video is approved"), after the truck fix and the two new sounds. Shorts made the same day.
+- 2026-12-27: owner approved the five Shorts by voice ("the shorts all look great").
 
 ## Spend log
 | Date | Item | Credits | ≈ $ |
