@@ -1,6 +1,6 @@
 # Shorter opening: hand-off to the desktop
 
-**Status 2026-12-28:** the owner asked for the cut ("Prepare Solar cut"). Tested here and reverted, so the approved version still renders as it was. Waiting for the owner's OK on the test clip.
+**Status 2026-12-28:** the owner asked for the cut ("Prepare Solar cut"). Tested here and reverted, so the previous version still renders as it was. Test clip approved. Next: the full render, on the desktop.
 
 **What changes:** "I'm an engineer, and I like a failure I can study before it happens." is gone, with its shot (the PRE-MORTEM form). No new recording. The three REAL panels now run straight into the title card. Everything from the title card on is the same, 4.07 s earlier (121–123 frames, by rounding). Running time 11:35 (was 11:40).
 
