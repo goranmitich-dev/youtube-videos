@@ -1,6 +1,6 @@
 # New opening: hand-off to the desktop
 
-**Status 2026-12-28:** voice approved. Storyboard waiting for the owner's OK (see `approvals.md`). No video code changed: the approved version still renders as it was.
+**Status 2026-12-28:** voice and storyboard approved (see `approvals.md`). Next: the build, on the desktop. No video code changed: the approved version still renders as it was.
 
 **What changes:** shots 1–10 only (0:00–0:40). Everything from "To understand this building" is the same, 2.84 s earlier (85–86 frames, by rounding). Running time 11:29 (was 11:32).
 
