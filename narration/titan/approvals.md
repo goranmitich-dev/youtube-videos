@@ -32,7 +32,7 @@
 | 2026-12-28 | New opening (`hook-v2.mp3`, 34.5 s, eleven_v4, one take). Owner: "Record Titan" | 276 | 0.06 |
 
 ## Waiting for the owner
-- **New opening recorded 2026-12-28** ("Record Titan"; draft in `narration/packaging-2026-12-28.md`). Waiting for the owner's OK by ear, then the storyboard. Not in the video.
+- **New opening recorded 2026-12-28** ("Record Titan"; draft in `narration/packaging-2026-12-28.md`). Voice approved the same day ("Approve, storyboard it"). Storyboard drafted (`storyboard-v2.md`), waiting for the owner's OK. Not in the video; steps in `opening-v2-handoff.md`.
 - Full render `out/titan-full.mp4` (11:52.5) proofed 2026-12-23: "Looks great!"; the owner then asked for a comment CTA after the mid reminder and at the end.
 - CTA proof clip `out/titan-cta-proof.mp4` sent 2026-12-23; the owner approved it ("looks and sounds great") and asked for the full render, the description and the release files.
 - Standing rule from the owner, 2026-12-23: "Comment CTA every video" (now in the playbook, §1).
