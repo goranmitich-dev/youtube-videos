@@ -98,7 +98,7 @@
   {
    "cue": "S12:inside",
    "type": "Title card",
-   "visual": "Parchment title card. Names the building, which the new narration doesn't do until 1:59.",
+   "visual": "Parchment title card. Names the building, which the new narration doesn't do until 1:58.",
    "text": "THE MILLENNIUM TOWER · SAN FRANCISCO",
    "pause_after": "S12",
    "seconds": 2

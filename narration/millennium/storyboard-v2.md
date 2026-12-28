@@ -37,7 +37,7 @@ Times are video times (pauses included). Captions run bottom-center throughout; 
 | 8 | 0:28.7 | 3.5s | 2D | REWORK of old shot 6. Generic city review card (no real seal) with a SAFE ink stamp. | CITY ENGINEERS: SAFE | The city's engineers say it's safe, and nobody has been hurt. |
 | ↳ | 0:30.9 | +2.2s | beat | Same card: check mark. | NOBODY HURT | nobody has been hurt. |
 | 9 | 0:32.2 | 5.1s | 3D | NEW, mirrors shot 1. Dusk (at full night the ground goes black): the same cutaway, piles in the sand and the rock far below; slow pull back until the whole tower is in frame. On "people living inside" the windows light up floor by floor. | 58 STORIES | But how do you stop a fifty-eight-story building from sinking, with… |
-| 10 | 0:37.3 | 2.7s | Title card | Parchment title card. Names the building, which the new narration doesn't do until 1:59. | THE MILLENNIUM TOWER · SAN FRANCISCO | *(music only)* |
+| 10 | 0:37.3 | 2.7s | Title card | Parchment title card. Names the building, which the new narration doesn't do until 1:58. | THE MILLENNIUM TOWER · SAN FRANCISCO | *(music only)* |
 
 ## The ground under San Francisco
 

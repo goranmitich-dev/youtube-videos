@@ -57,7 +57,7 @@ sh("S10", "2D", "REWORK of old shot 8. $100 MILLION FIX tag; the sinking arrow s
 sh("S11", "2D", "REWORK of old shot 6. Generic city review card (no real seal) with a SAFE ink stamp.", "CITY ENGINEERS: SAFE")
 sh("S11:nobody", "2D", "Same card: check mark.", "NOBODY HURT", beat=True)
 sh("S12", "3D", "NEW, mirrors shot 1. Dusk (at full night the ground goes black): the same cutaway, piles in the sand and the rock far below; slow pull back until the whole tower is in frame. On \"people living inside\" the windows light up floor by floor.", "58 STORIES")
-sh("S12:inside", "Title card", "Parchment title card. Names the building, which the new narration doesn't do until 1:59.", "THE MILLENNIUM TOWER · SAN FRANCISCO", pause_after="S12", seconds=2)
+sh("S12:inside", "Title card", "Parchment title card. Names the building, which the new narration doesn't do until 1:58.", "THE MILLENNIUM TOWER · SAN FRANCISCO", pause_after="S12", seconds=2)
 
 d = json.load(open("narration/millennium/shots.json"))
 i = [k for k, s in enumerate(d["shots"]) if "chapter" in s][1]
