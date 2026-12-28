@@ -485,8 +485,8 @@ export const GridLine: React.FC<{ p?: number; frame?: number; ac?: number; gic?:
           <text x={plant} y={y + 76}>POWER PLANT</text>
           <text x={t1 + 250} y={wire - 96}>LONG TRANSMISSION LINE</text>
           <text x={town} y={y + 76}>TOWN</text>
-          <text x={t1 + 74} y={y + 84} textAnchor="start">TRANSFORMER</text>
-          <text x={t2 - 74} y={y + 84} textAnchor="end">TRANSFORMER</text>
+          <text x={t1 - 34} y={ground - 14} textAnchor="end" fontSize={22}>TRANSFORMER</text>
+          <text x={t2 + 34} y={ground - 14} textAnchor="start" fontSize={22}>TRANSFORMER</text>
         </g>
       ) : null}
       {children}
