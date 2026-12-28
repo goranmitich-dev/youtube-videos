@@ -40,3 +40,4 @@
 - Final render `out/titan-full.mp4` (12:07.3, 21,819 frames, -14.2 LUFS) and `description.txt` copied to the release folder `15 Titan` and mirrored to Google Drive 2026-12-23. Not uploaded.
 - Five vertical Shorts (owner: "Create the shorts and save the files locally and to Google Drive") rendered, sound from the final video, copied to `15 Titan\\shorts` and mirrored to Drive 2026-12-23. Not yet reviewed by the owner.
 - **New opening built, 0:00–0:45 approved 2026-12-28** for the full render (the new title was listed in the same message, not approved on its own). Owner: "Approve all four" (2026-12-28).
+- **Full video with the new opening approved 2026-12-28** (`out/titan-v2-full.mp4`, 11:57, -14.2 LUFS). Owner: "Approve all three". Full video and `description.txt` replaced in the release folder `15 Titan` and on Google Drive.

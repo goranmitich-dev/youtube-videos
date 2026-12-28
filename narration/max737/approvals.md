@@ -23,6 +23,7 @@
 
 ## New opening
 - Built on the desktop; 0:00–0:45 approved 2026-12-28 for the full render (the new title was listed in the same message, not approved on its own). Owner: "Approve all four" (2026-12-28).
+- **Full video with the new opening approved 2026-12-28** (`out/max737-v2-full.mp4`, 12:11, -14.2 LUFS). Owner: "Approve all three". Full video and `description.txt` replaced in the release folder `14 737 MAX` and on Google Drive.
 
 ## Spend log
 | Item | Credits |

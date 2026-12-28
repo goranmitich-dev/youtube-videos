@@ -18,6 +18,7 @@
 - **New opening 2026-12-28:** owner approved recording it ("Record Millennium"; draft in `narration/packaging-2026-12-28.md`). Voice approved 2026-12-28 ("Approve, storyboard it"). Storyboard approved 2026-12-28 ("Approve storyboard", `storyboard-v2.md`), for the build on the desktop. Not yet in the video; steps in `opening-v2-handoff.md`.
 
 - **New opening built, 0:00–0:45 approved 2026-12-28** for the full render (the new title was listed in the same message, not approved on its own). Owner: "Approve all four" (2026-12-28).
+- **Full video with the new opening approved 2026-12-28** (`out/millennium-v2-full.mp4`, 11:29, -14.1 LUFS). Owner: "Approve all three". Full video and `description.txt` replaced in the release folder `13 Millennium Tower` and on Google Drive.
 
 ## Spend log
 | Date | Item | Credits | ≈ $ |
