@@ -1,6 +1,6 @@
 # New opening: hand-off to the desktop
 
-**Status 2026-12-28:** voice approved. Storyboard waiting for the owner's OK (see `approvals.md`). No video code changed: the approved version still renders as it was.
+**Status 2026-12-28:** voice and storyboard approved (see `approvals.md`). Next: the build, on the desktop. No video code changed: the approved version still renders as it was.
 
 **What changes:** shots 1–9 only (0:00–0:35). The title card and everything from "Start with the physics" are the same, 10.3 s earlier (308–310 frames, by rounding). Running time 11:57 (was 12:07).
 
