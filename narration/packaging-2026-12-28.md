@@ -48,13 +48,13 @@
 
 **Opening (replaces everything up to "So let's do one.")**
 
-> This little vane is about the size of your hand. It sits on the side of an airliner's nose and measures the angle of the air.
+> This little sensor is about the size of your hand. It sits on the side of an airliner's nose and measures the angle of the air.
 >
-> In October 2018, one of them told a brand-new Boeing 737 that its nose was too high. It wasn't. So the plane's own software pushed the nose down. The pilots pulled it back up. And the software pushed again.
+> In October 2018, one of them told a brand-new Boeing 737 that its nose was too high. It wasn't. But the plane's own software believed it, and pushed the nose down. The pilots pulled it back up. And the software pushed again.
 >
 > A hundred and eighty-nine people died. Four and a half months later, in Ethiopia, it happened again.
 >
-> The plane carried two of those vanes. The software listened to one.
+> The plane carried two of those sensors. The software listened to one.
 >
 > This is how that got approved.
 
