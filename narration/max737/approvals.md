@@ -21,6 +21,9 @@
 - Thumbnails: none (the owner makes them).
 - Sensitivity (proposed, see the script header): humor only about paperwork, sales promises and software logic; no people on screen, flights as diagrams; no crash images, wreckage or crash/alarm sounds; pilots never blamed or named; no Boeing or FAA employee named (CEO by title only); criminal case only as the record has it; memorial line with the number of people, names only if the owner decides.
 
+## New opening
+- Built on the desktop; 0:00–0:45 approved 2026-12-28 for the full render (the new title was listed in the same message, not approved on its own). Owner: "Approve all four" (2026-12-28).
+
 ## Spend log
 | Item | Credits |
 |---|---|

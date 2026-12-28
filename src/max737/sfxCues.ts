@@ -27,7 +27,7 @@ const CLUNK = 44;
 /**
  * The sound-effects cue list, in video order (narration/max737/sfx-plan.md, approved 2026-12-21).
  * Library sounds plus three made for this video: jet-spool, trim-wheel, trim-stop.
- * Sensitivity: no crash, impact, alarm, siren or stick-shaker sounds. Shots 4, 86, 107 (where each
+ * Sensitivity: no crash, impact, alarm, siren or stick-shaker sounds. Shots 7, 8, 86, 107 (where each
  * flight's line ends), 87 and 108 (the people cards) and the stick-shaker shots 73 and 99 are music only.
  */
 export const sfxCues = (): SfxCue[] => {
@@ -35,10 +35,9 @@ export const sfxCues = (): SfxCue[] => {
   const add = (name: string, file: string, from: number, dur: number, vol: number, extra: Partial<SfxCue> = {}) =>
     c.push({ name, file, from: Math.max(0, from), dur, vol, ...extra });
 
-  // Two new airplanes
-  add("Dawn wind (1-3)", "wind", 0, sh(4).from, 0.08, { fadeIn: 30, fadeOut: 30, loop: true });
+  // A sensor the size of your hand
+  add("Dawn wind (3)", "wind", sh(3).from, len(3), 0.08, { fadeIn: 15, fadeOut: 30, loop: true });
   add("Climb-out engines (3)", "jet-spool", sh(3).from, len(3), 0.06, { fadeIn: 20, fadeOut: 30 });
-  add("Pen: PROJECT (10)", "pen", sh(10).from + 14, 2 * S, 0.2, { fadeOut: 10 });
   add("Order book (14)", "pages", sh(14).from, 2 * S, 0.2, { fadeOut: 10 });
   add("CHOSEN (16)", "ink-stamp", stampAt(beat(16, 0) + 4), S + 14, 0.28);
 

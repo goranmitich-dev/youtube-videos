@@ -1,8 +1,10 @@
-import React from "react";
+import React, { useMemo } from "react";
 import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
 import { ParchmentCard } from "../../grid/ui";
-import { MAXPTS } from "../three/Max737";
-import { camAt, fanAt, ON_GROUND, PlaneAt, World } from "../three/scenes";
+import * as THREE from "three";
+import { toonGradient } from "../../gimli/three/toon";
+import { MAXPTS, VANE_X } from "../three/Max737";
+import { camAt, fanAt, ON_GROUND, PlaneAt, type V3, World } from "../three/scenes";
 import { toScreen } from "../../gimli/three/World";
 import { colors, fonts } from "../theme";
 import { at, beatAt, ramp, shotLen, Typewriter } from "./common";
@@ -10,7 +12,7 @@ import {
   Arrow,
   BlackTag,
   C,
-  Checklist,
+  Chip,
   FadeIn,
   FlightLine,
   GeoMap,
@@ -29,18 +31,19 @@ import {
   PlaneSide,
   PostMortem,
   PriceTag,
+  type Pulse,
   serif,
   Simulator,
   Svg,
   Town,
-  VaneIcon,
+  TraceChart,
   VIEWS,
   Zoom,
 } from "./kit";
 import { Stamp } from "../../orbit/ui";
 
 /*
- * Chapter group A: shots 1–22 ("Two new airplanes", the title card, "The race with Airbus").
+ * Chapter group A: shots 1–22 ("A sensor the size of your hand", the title card, "The race with Airbus").
  * Sensitivity: flights end as map lines that stop and turn dashed; no aircraft, no impact.
  */
 
@@ -65,207 +68,325 @@ export const TagAt: React.FC<{ a: number; text: React.ReactNode; sub?: string; x
 };
 
 // =====================================================================
-// Two new airplanes
+// A sensor the size of your hand (opening v2, 2026-12-28)
 // =====================================================================
 
-/** 1: dawn over a calm sea; a white MAX climbs out from the right, small in frame. */
+/** Flight height of the opening's close-ups: the plane sits still at (0, NOSE_Y, 0), nose toward +x. */
+const NOSE_Y = 300;
+const VANE_AT: [number, number, number] = [VANE_X, NOSE_Y + 0.03, -1.875];
+
+/** Close-up model of the left angle-of-attack vane: a gold fin on a round, screwed-down mount. */
+const VaneClose: React.FC<{ deg?: number; k?: number }> = ({ deg = 0, k = 1 }) => {
+  const { fin, mat } = useMemo(() => {
+    const g = toonGradient();
+    const m = (c: string) => new THREE.MeshToonMaterial({ color: c, gradientMap: g });
+    // blade planform: x = forward, y = outward from the skin; swept back
+    const sh = new THREE.Shape([[0.07, 0.03], [-0.13, 0.03], [-0.25, 0.27], [-0.13, 0.29]].map(([x, y]) => new THREE.Vector2(x, y)));
+    return { fin: new THREE.ExtrudeGeometry(sh, { depth: 0.022, bevelEnabled: true, bevelSize: 0.012, bevelThickness: 0.012, bevelSegments: 3 }), mat: { base: m("#8f979f"), hub: m("#6d757d"), screw: m("#4a5159"), gold: m("#e0a92e") } };
+  }, []);
+  return (
+    <group position={VANE_AT} rotation={[-Math.PI / 2, 0, 0]} scale={k}>
+      <mesh material={mat.base}>
+        <cylinderGeometry args={[0.19, 0.19, 0.03, 48]} />
+      </mesh>
+      <mesh material={mat.hub} position={[0, 0.02, 0]}>
+        <cylinderGeometry args={[0.1, 0.12, 0.05, 40]} />
+      </mesh>
+      {Array.from({ length: 8 }, (_, i) => (
+        <mesh key={i} material={mat.screw} position={[Math.cos((i * Math.PI) / 4) * 0.155, 0.018, Math.sin((i * Math.PI) / 4) * 0.155]}>
+          <cylinderGeometry args={[0.014, 0.014, 0.012, 14]} />
+        </mesh>
+      ))}
+      <group rotation={[0, (deg * Math.PI) / 180, 0]}>
+        <mesh geometry={fin} material={mat.gold} position={[0, 0, -0.011]} />
+      </group>
+    </group>
+  );
+};
+
+type Cam = { position: V3; target: V3; fov: number };
+const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
+const camLerp = (a: Cam, b: Cam, t: number): Cam => {
+  const v = (p: V3, q: V3): V3 => [lerp(p[0], q[0], t), lerp(p[1], q[1], t), lerp(p[2], q[2], t)];
+  return { position: v(a.position, b.position), target: v(a.target, b.target), fov: lerp(a.fov, b.fov, t) };
+};
+const CLOSE0: Cam = { position: [VANE_X + 0.6, NOSE_Y + 1.02, -3.2], target: [VANE_X - 0.08, NOSE_Y, -1.98], fov: 34 };
+const CLOSE1: Cam = { position: [VANE_X + 0.55, NOSE_Y + 0.95, -3.05], target: [VANE_X - 0.1, NOSE_Y, -1.98], fov: 34 };
+const NOSE_CAM: Cam = { position: [23, NOSE_Y + 2.2, -13], target: [15, NOSE_Y + 0.3, 0], fov: 36 };
+
+/** 1: the left vane up close, a gold fin on its mount; a dashed hand outline draws beside it. */
 const Shot1: React.FC = () => {
   const f = useCurrentFrame();
-  const L = shotLen(1);
-  const t = f / L;
-  const cam = camAt({ position: [0, 14, 230], target: [30, 40, 0], fov: 36 }, { position: [-6, 15, 226], target: [22, 44, 0], fov: 35 }, L, f);
+  const cam = camLerp(CLOSE0, CLOSE1, ramp(f, 0, shotLen(1), 0, 1));
   return (
-    <FadeIn n={14}>
-      <World mood="dawn" ground="sea" camera={cam} frame={f}>
-        <PlaneAt position={[150 - 70 * t, 34 + 14 * t, -40]} yaw={Math.PI} pitch={0.14} gear={0} fan={fanAt(f)} />
+    <AbsoluteFill>
+      <World mood="day" ground="none" camera={cam} frame={f}>
+        <PlaneAt position={[0, NOSE_Y, 0]} gear={0} vaneLeft="none" />
+        <VaneClose />
       </World>
-      <DateType text="OCTOBER 29, 2018" from={6} />
-    </FadeIn>
+      <Svg>
+        <HandOutline x={385} y={590} s={2.45} p={ramp(f, at(1, "S1:your") - 4, at(1, "S1:hand") + 2)} color={OUTC} />
+      </Svg>
+      <TagAt a={at(1, "S1:size") - 2} text="THE SIZE OF YOUR HAND" />
+    </AbsoluteFill>
   );
 };
 
-/** 2: Java; a pin on Jakarta; clock tag. */
+/** 2: straight back from the vane until the whole nose is in frame; then the air tilts to come from below and the vane follows it. */
 const Shot2: React.FC = () => {
   const f = useCurrentFrame();
-  const v = mixView(VIEWS.java, { ...VIEWS.java, scale: 140, lon: 108.6 }, ramp(f, 0, shotLen(2)));
+  const b = beatAt(2, 0);
+  // the distance grows evenly in log space, so the pull-back reads smooth from 2 m to 16 m
+  const t = ramp(f, 0, at(2, "S2:nose"));
+  const k = (Math.pow(8, t) - 1) / 7;
+  const cam = camLerp(CLOSE1, NOSE_CAM, k);
+  const tilt = ramp(f, at(2, "S3:measures"), at(2, "S3:angle") + 8);
+  const [vx, vy] = toScreen(cam, VANE_AT);
+  const air = ramp(f, b - 4, b + 8);
   return (
-    <FadeIn n={8}>
-      <GeoMap view={v}>
-        {(vv) => (
-          <>
-            <Town v={vv} at={PLACES.jakarta} text="JAKARTA" p={ramp(f, 8, 20)} dy={-24} />
-            <text x={proj2(vv, 108.6, -4.6)[0]} y={proj2(vv, 108.6, -4.6)[1]} fontFamily="EB Garamond" fontStyle="italic" fontSize={42} fill={INKC} opacity={0.55 * ramp(f, 10, 30)} textAnchor="middle">
-              Java Sea
-            </text>
-          </>
-        )}
-      </GeoMap>
-      <TagAt a={at(2, "S2:twenty")} text="JAKARTA · 06:20" />
-    </FadeIn>
+    <AbsoluteFill>
+      <World mood="day" ground="none" camera={cam} frame={f}>
+        <PlaneAt position={[0, NOSE_Y, 0]} gear={0} vaneLeft="none" />
+        <VaneClose k={lerp(1, 1.6, k)} deg={20 * tilt} />
+      </World>
+      <Svg>
+        <g opacity={air} transform={`rotate(${-10 * tilt} ${vx} ${vy})`} stroke="#eef6ff" strokeWidth={5} strokeLinecap="round" fill="none">
+          {[-170, -85, 0, 85, 170].map((dy, i) => (
+            <line key={i} x1={vx - 980} x2={vx - 95 - Math.abs(dy) * 0.25} y1={vy + dy} y2={vy + dy} strokeDasharray="46 30" strokeDashoffset={-f * 11 + i * 23} opacity={0.75} />
+          ))}
+        </g>
+        <circle cx={vx} cy={vy} r={lerp(230, 76, k)} fill="none" stroke={colors.gold} strokeWidth={7} opacity={ramp(f, 26, 44)} />
+      </Svg>
+      {f < b ? <TagAt a={at(2, "S2:airliner's")} text="ON THE NOSE" /> : <TagAt a={at(2, "S3:measures") - 4} text="MEASURES THE ANGLE OF THE AIR" />}
+    </AbsoluteFill>
   );
 };
-const proj2 = (v: { lon: number; lat: number; scale: number }, lon: number, lat: number) => [960 + (lon - v.lon) * v.scale, 540 - (lat - v.lat) * v.scale];
 
-/** 3: tracking shot, side-on, climbing; data box. */
+/** 3: dawn over a calm sea; the white MAX climbs, side-on, flying left as in shot 2. */
 const Shot3: React.FC = () => {
   const f = useCurrentFrame();
   const L = shotLen(3);
   const x = f * 2.2;
   const y = 300 + f * 0.35;
-  const cam = camAt({ position: [x - 6, y + 3, 62], target: [x + 2, y + 1, 0], fov: 38 }, { position: [x + 4, y + 2, 56], target: [x + 1, y + 1.5, 0], fov: 37 }, L, f);
+  const cam = camAt({ position: [x - 6, y + 3, -62], target: [x + 2, y + 1, 0], fov: 38 }, { position: [x + 4, y + 2, -56], target: [x + 1, y + 1.5, 0], fov: 37 }, L, f);
   return (
     <FadeIn n={6}>
       <World mood="dawn" ground="sea" camera={cam} frame={f}>
         <PlaneAt position={[x, y, 0]} pitch={0.12} gear={0} fan={fanAt(f)} />
       </World>
-      <TagAt a={6} text="BRAND-NEW 737 MAX" />
-      <TagAt a={at(3, "S3:hundred")} text="189 ON BOARD" y={180} color={INKC} />
+      <DateType text="OCTOBER 2018" from={at(3, "S4:October")} />
+      <TagAt a={at(3, "S4:brand-new") - 2} text="A BRAND-NEW 737 MAX" y={180} color={INKC} />
     </FadeIn>
   );
 };
 
-/** 4: the flight line over the Java Sea stops and turns dashed. No aircraft, no impact. */
+/** 4: two needles, no scale: SENSOR SAYS swings up; then the dashed ACTUAL needle, 21° lower. */
 const Shot4: React.FC = () => {
   const f = useCurrentFrame();
-  const v = VIEWS.javaClose;
+  const b = beatAt(4, 0);
+  const O: [number, number] = [600, 730];
+  const R = 760;
+  const TRUE_DEG = 5;
+  const deg = TRUE_DEG + 21 * ramp(f, at(4, "S4:nose") - 6, at(4, "S4:high") + 4);
+  const pt = (d: number, r: number): [number, number] => [O[0] + r * Math.cos((d * Math.PI) / 180), O[1] - r * Math.sin((d * Math.PI) / 180)];
+  const real = ramp(f, b, b + 14);
+  const gap = ramp(f, b + 8, b + 20);
+  const [sx, sy] = pt(deg, R);
+  const [tx, ty] = pt(TRUE_DEG, R);
+  const w = pt(deg, 500), v = pt(TRUE_DEG, 500), m = pt(TRUE_DEG + 10.5, 585);
+  const label = { fontFamily: "IBM Plex Mono", fontWeight: 600, letterSpacing: 3 } as const;
   return (
     <FadeIn n={6}>
-      <GeoMap view={v}>
+      <Navy>
+        <Svg>
+          <path d={`M ${O[0]} ${O[1]} L ${w[0]} ${w[1]} A 500 500 0 0 1 ${v[0]} ${v[1]} Z`} fill={colors.redBright} opacity={0.28 * gap} />
+          <g opacity={real}>
+            <line x1={O[0]} y1={O[1]} x2={lerp(O[0], tx, real)} y2={lerp(O[1], ty, real)} stroke={colors.ok} strokeWidth={14} strokeDasharray="28 18" />
+            <text x={tx + 26} y={ty + 14} {...label} fontSize={42} fill={colors.ok}>
+              ACTUAL
+            </text>
+          </g>
+          <line x1={O[0]} y1={O[1]} x2={sx} y2={sy} stroke={colors.redBright} strokeWidth={18} strokeLinecap="round" />
+          <circle cx={O[0]} cy={O[1]} r={26} fill={colors.redBright} />
+          <text x={sx + 26} y={sy + 10} {...label} fontSize={42} fill="#ff8a7a">
+            SENSOR SAYS
+          </text>
+          <text x={m[0]} y={m[1] + 34} {...label} fontSize={100} letterSpacing={0} fill="#ff8a7a" opacity={gap}>
+            21°
+          </text>
+        </Svg>
+        <TagAt a={at(4, "S4:nose") - 2} text={'"NOSE TOO HIGH"'} red />
+        <TagAt a={at(4, "S5:wasn't") - 4} text="IT WASN'T" y={180} color={INKC} />
+      </Navy>
+    </FadeIn>
+  );
+};
+
+/** The plane's software as a glowing block of code. */
+const CodeBlock: React.FC<{ x: number; y: number; glow: number }> = ({ x, y, glow }) => {
+  const f = useCurrentFrame();
+  return (
+    <g transform={`translate(${x} ${y})`}>
+      <rect x={-170} y={-90} width={340} height={180} rx={18} fill={colors.gold} opacity={0.3 * glow * (0.8 + 0.2 * Math.sin(f / 6))} />
+      <rect x={-150} y={-70} width={300} height={140} rx={10} fill="#0a1020" stroke={colors.gold} strokeWidth={5} />
+      {[0, 1, 2, 3].map((i) => (
+        <rect key={i} x={-120 + (i % 2) * 30} y={-48 + i * 26} width={[180, 120, 200, 90][i]} height={10} rx={4} fill={colors.gold} opacity={0.4 + 0.6 * glow} />
+      ))}
+    </g>
+  );
+};
+
+/** 5: a pulse runs from the vane to the software, then to the tail; the tail tilts on "pushed" and the nose goes down. */
+const Shot5: React.FC = () => {
+  const f = useCurrentFrame();
+  const soft = at(5, "S6:software"), push = at(5, "S6:pushed");
+  const cx = 960, cy = 510, s = 1.6;
+  // nose to the left, as in the shots before
+  const vane: [number, number] = [cx - 466 * s, cy - 5 * s], tail: [number, number] = [cx + 432 * s, cy - 50 * s];
+  const bx = 640, by = 505;
+  const p1 = ramp(f, soft - 22, soft + 2, 0, 1, (t) => t);
+  const glow = ramp(f, soft, soft + 12);
+  const p2 = ramp(f, push - 22, push, 0, 1, (t) => t);
+  const stab = 16 * ramp(f, push - 2, push + 12);
+  const drop = ramp(f, push + 8, shotLen(5) + 8);
+  const wire = (a: [number, number], c: [number, number], p: number) =>
+    p > 0 ? (
+      <g>
+        <line x1={a[0]} y1={a[1]} x2={lerp(a[0], c[0], p)} y2={lerp(a[1], c[1], p)} stroke={colors.gold} strokeWidth={8} strokeLinecap="round" />
+        {p < 1 ? <circle cx={lerp(a[0], c[0], p)} cy={lerp(a[1], c[1], p)} r={17} fill="#ffe08a" stroke={colors.gold} strokeWidth={4} /> : null}
+      </g>
+    ) : null;
+  const arrow = ramp(f, at(5, "S6:nose") - 4, at(5, "S6:down") + 6);
+  return (
+    <Navy>
+      <Svg>
+        <g transform={`rotate(${-5 * drop} ${cx} ${cy})`} opacity={ramp(f, 0, 8)}>
+          <g transform={`translate(${2 * cx} 0) scale(-1 1)`}>
+            <PlaneSide x={cx} y={cy} s={s} vane stab={stab} gear={false} />
+          </g>
+          <circle cx={vane[0]} cy={vane[1]} r={44} fill="none" stroke={colors.gold} strokeWidth={6} opacity={ramp(f, 4, 14)} />
+          {wire([vane[0] + 44, vane[1]], [bx - 152, by], p1)}
+          {wire([bx + 152, by], [tail[0] - 70, tail[1] + 8], p2)}
+          <CodeBlock x={bx} y={by} glow={glow} />
+        </g>
+        <g opacity={arrow} fill="none" stroke={colors.redBright} strokeWidth={14} strokeLinecap="round">
+          <path d="M 250 330 Q 90 420 104 640" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - arrow} />
+          <path d="M 68 640 L 106 700 L 142 638 Z" fill={colors.redBright} stroke="none" opacity={ramp(arrow, 0.8, 1)} />
+        </g>
+      </Svg>
+      <TagAt a={at(5, "S6:believed") - 4} text="THE SOFTWARE BELIEVED IT" />
+    </Navy>
+  );
+};
+
+/** One push already drawn, the pilots' answer, then the software again, and again. A shape, not data. */
+const OPEN_PULSES: Pulse[] = [0, 1, 2].flatMap((i) => [
+  { t: 0.12 + i * 0.28, kind: "mcas" as const, len: 0.09, amt: 1.2 },
+  { t: 0.26 + i * 0.28, kind: "pilot" as const, len: 0.09, amt: 1.0 },
+]);
+
+/** 6: the trim trace: pilots up; beat: the software pushes again, and it keeps repeating. */
+const Shot6: React.FC = () => {
+  const f = useCurrentFrame();
+  const b = beatAt(6, 0);
+  const u = interpolate(f, [0, at(6, "S7:pulled") - 2, at(6, "S7:up") + 6, b + 4, at(6, "S8:again") + 4, shotLen(6)], [0.22, 0.255, 0.355, 0.395, 0.5, 0.72], C);
+  return (
+    <FadeIn n={6}>
+      <Navy>
+        <Svg>
+          <TraceChart pulses={OPEN_PULSES} u={u} k={2} y={585} h={510} />
+        </Svg>
+        <TagAt a={at(6, "S7:pulled") - 2} text="PILOTS: UP" color={colors.pilot} />
+        <TagAt a={at(6, "S8:software") - 2} text="SOFTWARE: DOWN, AGAIN" y={180} red />
+      </Navy>
+    </FadeIn>
+  );
+};
+
+/** 7: the flight line over the Java Sea stops and turns dashed. No aircraft, no impact, no sound. */
+const Shot7: React.FC = () => {
+  const f = useCurrentFrame();
+  return (
+    <FadeIn n={6}>
+      <GeoMap view={VIEWS.javaClose}>
         {(vv) => (
           <>
-            <FlightLine id="lni4" v={vv} pts={LNI_PATH} p={ramp(f, 0, 40)} dash={ramp(f, 48, 70)} />
+            <FlightLine id="lni7" v={vv} pts={LNI_PATH} p={ramp(f, -6, 30)} dash={ramp(f, 36, 56)} />
             <Town v={vv} at={PLACES.jakarta} text="JAKARTA" dy={44} dx={-20} anchor="end" />
           </>
         )}
       </GeoMap>
-      <TagAt a={4} text="11 MINUTES LATER" />
+      <TagAt a={at(7, "S9:hundred")} text="189 PEOPLE" color={INKC} />
     </FadeIn>
   );
 };
 
-/** 5: the map slides from Java to Ethiopia; a second line near Addis Ababa; beat: 6 MINUTES. */
-const Shot5: React.FC = () => {
+/** 8: the map slides from Java to Ethiopia; a second line stops and turns dashed. No sound. */
+const Shot8: React.FC = () => {
   const f = useCurrentFrame();
-  const b = beatAt(5, 0);
-  const t1 = ramp(f, 0, 60);
-  const t2 = ramp(f, 60, 120);
-  const v = f < 60 ? mixView(VIEWS.javaClose, VIEWS.wide, t1) : mixView(VIEWS.wide, VIEWS.addisClose, t2);
+  const v = f < 28 ? mixView(VIEWS.javaClose, VIEWS.wide, ramp(f, 0, 28)) : mixView(VIEWS.wide, VIEWS.addisClose, ramp(f, 28, 58));
   return (
-    <FadeIn n={4}>
+    <AbsoluteFill>
       <GeoMap view={v}>
         {(vv) => (
           <>
-            <FlightLine id="lni5" v={vv} pts={LNI_PATH} p={1} dash={1} w={vv.scale > 100 ? 7 : 4} />
-            <FlightLine id="et5" v={vv} pts={ET_PATH} p={ramp(f, 130, 175)} dash={ramp(f, 182, 205)} />
-            <Town v={vv} at={PLACES.addis} text="ADDIS ABABA" p={ramp(f, 112, 126)} dy={-26} dx={-20} anchor="end" />
+            <FlightLine id="lni8" v={vv} pts={LNI_PATH} p={1} dash={1} w={vv.scale > 100 ? 7 : 4} />
+            <FlightLine id="et8" v={vv} pts={ET_PATH} p={ramp(f, 56, 84)} dash={ramp(f, 88, 106)} />
+            <Town v={vv} at={PLACES.addis} text="ADDIS ABABA" p={ramp(f, 50, 60)} dy={-26} dx={-20} anchor="end" />
           </>
         )}
       </GeoMap>
-      <TagAt a={at(5, "S5:four")} text="4½ MONTHS LATER · ETHIOPIA" />
-      <TagAt a={b} text="6 MINUTES" y={180} color={INKC} />
+      <TagAt a={at(8, "S10:four")} text="4½ MONTHS LATER · ETHIOPIA" />
+    </AbsoluteFill>
+  );
+};
+
+/** 9: the nose from straight ahead: a sensor on each side, wired to the software; then only the plane's left one stays connected. */
+const Shot9: React.FC = () => {
+  const f = useCurrentFrame();
+  const cam: Cam = camLerp({ position: [31.5, NOSE_Y + 0.9, 0], target: [15, NOSE_Y - 0.95, 0], fov: 32 }, { position: [30, NOSE_Y + 0.9, 0], target: [15, NOSE_Y - 0.95, 0], fov: 32 }, ramp(f, 0, shotLen(9), 0, 1));
+  const [lx, ly] = toScreen(cam, [VANE_X, NOSE_Y + 0.1, -2.05]); // plane's left: right side of the frame
+  const [rx, ry] = toScreen(cam, [VANE_X, NOSE_Y + 0.1, 2.05]);
+  const two = at(9, "S11:two");
+  const on = ramp(f, two - 6, two + 6);
+  const draw = ramp(f, at(9, "S11:sensors") - 6, at(9, "S11:sensors") + 16);
+  const off = ramp(f, at(9, "S12:to"), at(9, "S12:one") + 2);
+  const mx = 960, my = 795;
+  const wire = (x: number, y: number, side: 1 | -1) => `M ${x} ${y + 48} L ${x} ${my} L ${mx + side * 86} ${my}`;
+  return (
+    <FadeIn n={6}>
+      <World mood="day" ground="none" camera={cam} frame={f}>
+        <PlaneAt position={[0, NOSE_Y, 0]} gear={0} fan={fanAt(f)} vaneLeft={colors.gold} vaneRight={off > 0.5 ? "#6b7280" : colors.gold} />
+      </World>
+      <Svg>
+        <g fill="none" strokeLinejoin="round">
+          <g opacity={on}>
+            <circle cx={lx} cy={ly} r={46} stroke={colors.gold} strokeWidth={8} />
+            <circle cx={rx} cy={ry} r={46} stroke={colors.gold} strokeWidth={8} opacity={1 - off} />
+            <circle cx={rx} cy={ry} r={46} stroke="#5b6474" strokeWidth={7} opacity={off} />
+          </g>
+          <path d={wire(lx, ly, 1)} stroke={colors.gold} strokeWidth={9} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - draw} />
+          <path d={wire(rx, ry, -1)} stroke={colors.gold} strokeWidth={9} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - draw} opacity={1 - off} />
+          <path d={wire(rx, ry, -1)} stroke="#5b6474" strokeWidth={7} strokeDasharray="6 16" opacity={off} />
+        </g>
+        <Chip x={mx} y={my} s={0.92} p={draw} text="MCAS" />
+      </Svg>
+      <TagAt a={two - 4} text="TWO SENSORS" />
+      <TagAt a={at(9, "S12:one") - 8} text="ONE CONNECTED" y={180} color={INKC} />
     </FadeIn>
   );
 };
 
-/** The MAX's nose as a line drawing with a glowing code block inside (6) */
-const CodeBlock: React.FC<{ x: number; y: number; glow: number; label: number }> = ({ x, y, glow, label }) => {
-  const f = useCurrentFrame();
-  return (
-    <g transform={`translate(${x} ${y})`}>
-      <rect x={-150} y={-70} width={300} height={140} rx={10} fill="#0a1020" stroke={colors.gold} strokeWidth={5} />
-      <rect x={-170} y={-90} width={340} height={180} rx={18} fill={colors.gold} opacity={0.15 * glow * (0.8 + 0.2 * Math.sin(f / 6))} />
-      {[0, 1, 2, 3].map((i) => (
-        <rect key={i} x={-120 + (i % 2) * 30} y={-48 + i * 26} width={[180, 120, 200, 90][i]} height={10} rx={4} fill={colors.gold} opacity={0.4 + 0.6 * glow} />
-      ))}
-      <text x={0} y={-110} textAnchor="middle" fontFamily="IBM Plex Mono" fontWeight={600} fontSize={64} fill={colors.gold} letterSpacing={8} opacity={label}>
-        MCAS
-      </text>
-    </g>
-  );
-};
-const Shot6: React.FC = () => {
-  const f = useCurrentFrame();
-  const b = beatAt(6, 0);
-  return (
-    <Navy>
-      <Zoom s={1 + 0.06 * ramp(f, 0, shotLen(6))} ox={1400} oy={600}>
-        <Svg>
-          <PlaneSide x={980} y={600} s={1.5} p={ramp(f, 0, 14)} />
-          <g opacity={ramp(f, 30, 50)}>
-            <CodeBlock x={1300} y={570} glow={ramp(f, 30, 70)} label={ramp(f, b, b + 12)} />
-          </g>
-        </Svg>
-      </Zoom>
-      <TagAt a={at(6, "S7:software")} text="A PIECE OF SOFTWARE" />
-      <TagAt a={at(6, "S7:never")} text="NEVER TOLD ABOUT" y={180} red />
-    </Navy>
-  );
-};
-
-/** 7: push in to the small vane on the nose skin; a hand outline beside it for scale. */
-const Shot7: React.FC = () => {
-  const f = useCurrentFrame();
-  const z = interpolate(ramp(f, 0, 50), [0, 1], [1, 3.2]);
-  return (
-    <Navy>
-      <Zoom s={z} ox={1660} oy={512}>
-        <Svg>
-          <PlaneSide x={900} y={520} s={1.6} vane vaneColor={colors.gold} />
-        </Svg>
-      </Zoom>
-      <Layer o={ramp(f, 46, 60)}>
-        <AbsoluteFill style={{ background: "rgba(7,11,24,0.82)" }} />
-        <Svg>
-          <path d="M 300 720 C 700 600 1300 600 1700 720" fill="none" stroke={INKC} strokeWidth={6} />
-          <VaneIcon x={820} y={650} s={1.3} deg={10} color={colors.gold} glow={ramp(f, 50, 70)} />
-          <HandOutline x={1260} y={560} s={1.05} p={ramp(f, at(7, "S9:size") - 6, at(7, "S9:size") + 6)} />
-        </Svg>
-      </Layer>
-      <TagAt a={at(7, "S9:one")} text="ONE SENSOR" />
-      <TagAt a={at(7, "S9:size")} text="ABOUT THE SIZE OF YOUR HAND" y={180} color={INKC} />
-    </Navy>
-  );
-};
-
-/** 8–9: the checklist of what it takes (8: the sensor; 9: deadline, promise, analysis). */
-const STORY_ROWS = (a: number, b: number, c: number, d: number) => [
-  { text: "A BAD SENSOR", at: a, mark: "check" as const },
-  { text: "A DEADLINE", at: b, mark: "check" as const },
-  { text: "A PROMISE TO THE CUSTOMER", at: c, mark: "check" as const },
-  { text: "AN ANALYSIS THAT STOPPED MATCHING", at: d, mark: "check" as const },
-];
-const Shot8: React.FC = () => {
-  const f = useCurrentFrame();
-  return (
-    <Navy>
-      <Checklist title="What it takes" rows={STORY_ROWS(8, 9999, 9999, 9999)} y={520} w={1300} p={ramp(f, 0, 10)} />
-      <TagAt a={at(8, "S10:never")} text="NEVER THE WHOLE STORY" />
-    </Navy>
-  );
-};
-const Shot9: React.FC = () => (
-  <Navy>
-    <Checklist title="What it takes" rows={STORY_ROWS(-30, at(9, "S11:deadline"), at(9, "S11:promise"), at(9, "S11:safety"))} y={520} w={1300} />
-  </Navy>
-);
-
-/** 10: the post-mortem form; PROJECT: 737 MAX writes in. */
+/** 10: a generic certification form (no seal, no names) gets its stamp. */
 const Shot10: React.FC = () => {
   const f = useCurrentFrame();
-  const w = at(10, "S12:post-mortem");
+  const s = at(10, "S13:approved") - 4;
   return (
     <Navy>
-      <PostMortem
-        p={ramp(f, 0, 12)}
-        underline={ramp(f, w, w + 16)}
-        y={500}
-        fields={[
-          { label: "PROJECT", value: "Boeing 737 MAX", p: ramp(f, 14, 40) },
-          { label: "SYSTEM", value: "MCAS", p: ramp(f, 34, 54) },
-          { label: "OUTCOME", value: "" },
-          { label: "ROOT CAUSE", value: "" },
-        ]}
-      />
+      <Zoom s={1 + 0.04 * ramp(f, 0, shotLen(10), 0, 1)}>
+        <Paper x={960} y={500} w={720} h={700} title="Certification Form" sub="FLIGHT CONTROLS" lines={11} rot={-1.5} p={ramp(f, 0, 8)} hi={[{ row: 4, text: "SYSTEM: MCAS", p: ramp(f, at(10, "S13:how"), at(10, "S13:how") + 10) }]} />
+        <Stamp text="APPROVED" at={s} x={1040} y={680} size={92} rot={-8} color={colors.redBright} />
+      </Zoom>
     </Navy>
   );
 };
