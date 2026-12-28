@@ -1,6 +1,6 @@
 # New packaging: four finished, unreleased videos (draft, 2026-12-28)
 
-**Status: draft for the owner. Nothing recorded, rendered or changed in the videos.** Based on the Studio export of 2026-12-28 (`PERFORMANCE.md`) and a comparison with small channels in the niche.
+**Status: draft for the owner. Millennium's opening was recorded 2026-12-28 (`millennium/voice.md`) and is waiting for the owner's OK; nothing else is recorded, and no video has changed.** Based on the Studio export of 2026-12-28 (`PERFORMANCE.md`) and a comparison with small channels in the niche.
 
 **The rules used here**
 - **Opening:** start on the object or the strange fact. No date-and-place first line, no "I'm an engineer… let's do one" in the first 40 seconds.
@@ -22,7 +22,7 @@
 >
 > It used up all six before anyone moved in. And it kept going.
 >
-> Sixteen inches down, and leaning. Then a hundred-million-dollar fix made it sink faster.
+> Sixteen inches down. And leaning. Then a hundred-million-dollar fix made it sink faster.
 >
 > The city's engineers say it's safe, and nobody has been hurt. But how do you stop a fifty-eight-story building from sinking, with people living inside?
 

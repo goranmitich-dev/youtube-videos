@@ -12,3 +12,7 @@
   - part4: sections 11–13, where it stands, the diagnosis, the end with the closing like-and-subscribe line (342 words), 124.0 s — 979 credits
 - **Cost:** 5,483 credits (≈ $1.10 at $0.20 per 1,000).
 - **Voiceover:** part1–part4 joined with 0.65 s gaps: `public/millennium/voiceover.wav` / `.mp3`, 662.35 s (11:02). Part starts: 0, 227.34, 377.46, 538.48 s. The reminder clip (`public/millennium/remind.mp3`, word timings in `remind.words.json`) is placed separately.
+- **New opening (2026-12-28, waiting for the owner's OK):** `public/millennium/tts/hook-v2.mp3`, 37.3 s, 298 credits; text `tts/hook-v2.txt`; draft word timings `public/millennium/tts/hook-v2.captions.json` (whisper medium without the alignment model; re-run whisperX on the joined file). Every word checked against the script.
+  - It replaces 0:00–40.47 s of `voiceover.mp3` (cut inside the pause before "To understand this building"). Leave about 0.3 s after "inside?". The narration gets about 2.9 s shorter.
+  - **Sentence numbers stay the same from S13 on:** the new opening is written as 12 sentences, like the old one ("Sixteen inches down. And leaning." is two). Only the shots cued on S1–S12 need rebuilding.
+  - `voiceover.mp3`, its captions and the timeline are unchanged until the hook shots are rebuilt.
