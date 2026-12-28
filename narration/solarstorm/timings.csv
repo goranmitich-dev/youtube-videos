@@ -1,2 +1,3 @@
 started,machine,host,cores,step,concurrency,seconds,units,unit,rate,status,command
 2026-12-28 02:17,cloud,vm,4,transcribe,,344.7,650,audio-s,1.89x realtime,ok,"./transcribe.sh public/solarstorm/voiceover.wav --model medium --initial_prompt solar superstorm, coronal mass ejection, Carrington, Starlink, Québec, Lloyd's, transformers, aurora, GPS, NASA, Nebraska, Wisconsin"
+2026-12-27 21:17,desktop,Mitich_Home,20,full-render,12,520.8,20984,frames,40.3 fps,ok,"npx remotion render SolarStorm out/solarstorm-full.mp4 --gl=angle --log=error --concurrency=12"
