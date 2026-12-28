@@ -1,0 +1,24 @@
+# Owner approvals (GPS down for a week)
+
+- Topic and cause chosen 2026-12-27, by voice: "What if GPS went down worldwide for a week?", cause a software glitch (a bad upload from the GPS ground control system). Owner's words: "I like the software glitch. Let's move forward with that one."
+- Standing instruction 2026-12-27, by voice, to the video 17 session: "I want you to run this autonomously. This for this video 17." Read as, following the Titan, AI race and solar storm videos: research, script, voiceover and storyboard go ahead without separate approvals (the script is sent to the owner when written, and the owner can send notes on any step); all shots are built and self-checked without review rounds; the next owner decision is the full render. Spending stays inside the caps below, with the voiceover cost stated before recording; nothing is uploaded. (This reading is the session's; the owner was told it the same day.)
+
+## Caps
+- **Voiceover:** cap 12,000 credits (≈ $2.40).
+- **Music and sound effects:** cap 2,000 credits (≈ $0.40).
+- **Total spend cap:** 15,000 ElevenLabs credits (≈ $3). Ask before going over.
+
+## Standing rules
+- Owner releases by hand; YouTube gets the full video only, Shorts go to other platforms. No uploads.
+- Thumbnails: none (the owner makes them).
+- What-if format: marked SCENARIO on screen; every link is a real, dated event listed in `research.md`; no adversary (the cause is a software mistake, not an attack); ends with the "boring is the goal" replay.
+- No people on screen, no death counts, no panic. Real organizations in plain type, no logos.
+- Comment call to action after the mid reminder and before the end card (standing, 2026-12-23): reuse the Titan clip.
+- Sound effects (owner, by voice, 2026-12-27): standing approval for sound effects costing less than $1 (about 5,000 credits); log the spend here and stay under the caps.
+
+## Approvals
+- (none yet)
+
+## Spend log
+| Date | Item | Credits | ≈ $ |
+|---|---|---|---|
