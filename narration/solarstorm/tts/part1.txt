@@ -1,0 +1,45 @@
+Tomorrow morning, a little after ten, a patch of the Sun flashes white.
+
+Eight minutes later, radios go quiet across the daylight side of the Earth.
+
+That's the warning shot. The real problem left the Sun at the same moment. It's a cloud of charged gas, billions of tons of it, and it's coming straight at us at five million miles an hour.
+
+We have about eighteen hours.
+
+This day hasn't happened. But every single thing that goes wrong in it already has. A blackout in under two minutes. Satellites falling out of orbit. Tractors that forgot where the field was.
+
+I'm an engineer, and I like a failure I can study before it happens. So let's run the whole storm, hour by hour, and put a real date on every step.
+
+A solar storm is really three deliveries, on three schedules.
+
+First, light. A flare is a burst of X-rays, and it gets here at the speed of light. Eight minutes. You can't warn anyone about it, because the warning travels at the same speed.
+
+Second, radiation. Fast protons, arriving within the hour. They're a problem for astronauts, for satellites, and for flights over the poles.
+
+Third, the big one. A coronal mass ejection. That's the cloud. A piece of the Sun's atmosphere with its own magnetic field, thrown into space. Most of them take two or three days to get here. The fast ones don't.
+
+In eighteen fifty-nine, an astronomer named Richard Carrington watched a flare through his telescope. The cloud behind it crossed ninety-three million miles in about seventeen hours. Ours is that kind of cloud.
+
+And here's the part that makes forecasters miserable. The damage depends on which way the cloud's magnetic field points. South, and it locks onto Earth's field and pours energy in. North, and most of it slides past.
+
+We can't measure that from here. Not until it's almost on top of us.
+
+So. Ten in the morning, Eastern time.
+
+The flare hits the upper atmosphere, and shortwave radio dies across the sunlit half of the planet. Planes over the Atlantic lose their long-range radio and switch to satellite links. This is routine. It happened several times in May twenty twenty-four.
+
+Within the hour, the protons arrive. Airlines pull flights off the polar routes and send them the long way, lower and farther south. Astronauts on the space station move to the best-shielded part of it. Both of those happened in two thousand three.
+
+Meanwhile, a camera in space is watching the cloud leave. For thirty years that job belonged to one spacecraft. It launched in nineteen ninety-five on a two-year mission. It's still up there. That is the best overtime in the space business.
+
+By lunch, the forecast is out. Severe storm, arriving around four in the morning.
+
+Now we wait. And this is where the real work happens.
+
+Grid operators have a written plan for this. They cancel maintenance, so every line and every transformer is available. They bring extra power plants online. They get ready to run the whole system gently, with more slack than usual.
+
+That's not a guess. In May twenty twenty-four, New Zealand's grid operator saw a storm coming and switched some of its long lines off on purpose, to protect the equipment at each end. Nobody lost power.
+
+Satellite operators get ready too. So do the airlines.
+
+And everyone watches one number that doesn't exist yet. North or south.
