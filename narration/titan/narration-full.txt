@@ -1,14 +1,12 @@
-June eighteenth, 2023. The North Atlantic, about four hundred miles off Newfoundland. A small submersible called Titan is diving to the wreck of the Titanic, with five people on board.
+In July 2022, a small submersible was on its way up from the wreck of the Titanic when the people inside heard a loud bang.
 
-At 10:47 in the morning, it sends a routine text to the ship above: dropping two weights.
+The sub had sensors built to listen to its hull. On that dive, the readings jumped.
 
-The ship answers. Titan never does.
+The CEO looked at the data and said, quote, "Let's dive again and see what happens."
 
-Four days later, the search found the pieces on the sea floor. The hull had failed, about eleven thousand feet down.
+Eleven months later, on the way down to the same wreck, the hull failed. Five people were on board.
 
-Here's the part that makes this a post-mortem and not a mystery. Almost every warning in this story was written down. In reports, in letters, in data files. Years before that dive.
-
-I'm an engineer, and to me this is a project post-mortem. So let's do one.
+The sub was called Titan. And that bang wasn't the first warning. The warnings went back years, and almost every one of them was written down.
 
 Start with the physics. The Titanic lies about twelve and a half thousand feet down. Nearly two and a half miles.
 

@@ -11,3 +11,4 @@ started,machine,host,cores,step,concurrency,seconds,units,unit,rate,status,comma
 2026-12-23 01:38,desktop,Mitich_Home,20,short-render,12,31.4,,,,ok,"npx remotion render TitanShortUntestedVertical out/titan-shorts/raw-Untested.mp4 --gl=angle --log=error --concurrency=12"
 2026-12-23 01:38,desktop,Mitich_Home,20,short-render,12,31.9,,,,ok,"npx remotion render TitanShortRenamedVertical out/titan-shorts/raw-Renamed.mp4 --gl=angle --log=error --concurrency=12"
 2026-12-23 01:39,desktop,Mitich_Home,20,short-render,12,33.2,,,,ok,"npx remotion render TitanShortGraphVertical out/titan-shorts/raw-Graph.mp4 --gl=angle --log=error --concurrency=12"
+2026-12-28 15:31,desktop,Mitich_Home,20,opening-render,12,32.0,1350,frames,42.2 fps,ok,"npx remotion render Titan out/titan-opening-v2.mp4 --gl=angle --log=error --concurrency=12 --frames=0-1349"
