@@ -1,0 +1,213 @@
+S1 Tomorrow morning, a little after ten, a patch of the Sun flashes white.
+S2 Eight minutes later, radios go quiet across the daylight side of the Earth.
+S3 That's the warning shot.
+S4 The real problem left the Sun at the same moment.
+S5 It's a cloud of charged gas, billions of tons of it, and it's coming straight at us at five million miles an hour.
+S6 We have about eighteen hours.
+S7 This day hasn't happened.
+S8 But every single thing that goes wrong in it already has.
+S9 A blackout in under two minutes.
+S10 Satellites falling out of orbit.
+S11 Tractors that forgot where the field was.
+S12 I'm an engineer, and I like a failure I can study before it happens.
+S13 So let's run the whole storm, hour by hour, and put a real date on every step.
+S14 A solar storm is really three deliveries, on three schedules.
+S15 First, light.
+S16 A flare is a burst of X-rays, and it gets here at the speed of light.
+S17 Eight minutes.
+S18 You can't warn anyone about it, because the warning travels at the same speed.
+S19 Second, radiation.
+S20 Fast protons, arriving within the hour.
+S21 They're a problem for astronauts, for satellites, and for flights over the poles.
+S22 Third, the big one.
+S23 A coronal mass ejection.
+S24 That's the cloud.
+S25 A piece of the Sun's atmosphere with its own magnetic field, thrown into space.
+S26 Most of them take two or three days to get here.
+S27 The fast ones don't.
+S28 In 1859, an astronomer named Richard Carrington watched a flare through his telescope.
+S29 The cloud behind it crossed ninety-three million miles in about seventeen hours.
+S30 Ours is that kind of cloud.
+S31 And here's the part that makes forecasters miserable.
+S32 The damage depends on which way the cloud's magnetic field points.
+S33 South, and it locks onto Earth's field and pours energy in.
+S34 North, and most of it slides past.
+S35 We can't measure that from here.
+S36 Not until it's almost on top of us.
+S37 So.
+S38 Ten in the morning, Eastern time.
+S39 The flare hits the upper atmosphere, and shortwave radio dies across the sunlit half of the planet.
+S40 Planes over the Atlantic lose their long-range radio and switch to satellite links.
+S41 This is routine.
+S42 It happened several times in May 2024.
+S43 Within the hour, the protons arrive.
+S44 Airlines pull flights off the polar routes and send them the long way, lower and farther south.
+S45 Astronauts on the space station move to the best-shielded part of it.
+S46 Both of those happened in 2003.
+S47 Meanwhile, a camera in space is watching the cloud leave.
+S48 For thirty years that job belonged to one spacecraft.
+S49 It launched in 1995 on a two-year mission.
+S50 It's still up there.
+S51 That is the best overtime in the space business.
+S52 By lunch, the forecast is out.
+S53 Severe storm, arriving around four in the morning.
+S54 Now we wait.
+S55 And this is where the real work happens.
+S56 Grid operators have a written plan for this.
+S57 They cancel maintenance, so every line and every transformer is available.
+S58 They bring extra power plants online.
+S59 They get ready to run the whole system gently, with more slack than usual.
+S60 That's not a guess.
+S61 In May 2024, New Zealand's grid operator saw a storm coming and switched some of its long lines off on purpose, to protect the equipment at each end.
+S62 Nobody lost power.
+S63 Satellite operators get ready too.
+S64 So do the airlines.
+S65 And everyone watches one number that doesn't exist yet.
+S66 North or south.
+S67 Three forty in the morning.
+S68 A million miles toward the Sun, there's a spot where a spacecraft can sit and take the hit first.
+S69 We keep a few there.
+S70 The cloud reaches them, and for the first time, we get a real measurement.
+S71 The field points south.
+S72 Hard south.
+S73 From that spot, a normal storm gives us up to an hour.
+S74 This one is moving too fast.
+S75 We get about fifteen minutes.
+S76 It's a strange kind of warning.
+S77 Eighteen hours to know it's coming.
+S78 Fifteen minutes to know it's bad.
+S79 The first thing anyone notices is beautiful.
+S80 The northern lights come south.
+S81 Way south.
+S82 In 1859, they woke up gold miners in the Rocky Mountains, who started making breakfast because they thought it was dawn.
+S83 In May 2024, people photographed them from the Florida Keys and from Mexico.
+S84 So at four in the morning, half the country is standing in the yard, looking up, taking pictures.
+S85 That's the right thing to do, by the way.
+S86 You can't fix the next part from your yard.
+S87 A few hundred miles up, the storm is heating the top of the atmosphere, and the atmosphere swells.
+S88 Satellites that were flying through almost nothing are suddenly flying through something.
+S89 In February 2022, forty-nine new Starlink satellites met a storm just after launch.
+S90 Thirty-eight of them fell back and burned up.
+S91 And that storm was rated minor.
+S92 The lowest step on the scale.
+S93 In May 2024, a much bigger storm did something nobody had seen before.
+S94 Nearly half of all the working satellites in low orbit fired their thrusters at about the same time, to climb back up.
+S95 Thousands of them.
+S96 For a while, the people who track everything in orbit were tracking a moving crowd.
+S97 Tonight is worse than both.
+S98 Some satellites go into safe mode.
+S99 Some are lost.
+S100 Positions get fuzzy.
+S101 And so does yours.
+S102 GPS signals have to cross that same disturbed air.
+S103 In May 2024, during planting season, farm dealers told customers their tractor guidance was, quote, "extremely compromised."
+S104 Some rows went in crooked.
+S105 Which may be the only time in history the Sun has ruined a straight line in Nebraska.
+S106 Now the part that matters most.
+S107 When Earth's magnetic field shakes, it pushes an electric current through the ground itself.
+S108 That current is looking for an easy path.
+S109 And we built it one.
+S110 Hundreds of miles of thick metal wire, connected to the ground at both ends.
+S111 In 1859, the wire was the telegraph.
+S112 Operators got shocks.
+S113 Paper caught fire.
+S114 And on the line between Boston and Portland, two operators unplugged their batteries and kept sending messages for about two hours on current from the storm.
+S115 One of them reported it worked better than the batteries.
+S116 Free electricity from space.
+S117 It has never been good news since.
+S118 Today, the wire is the power grid.
+S119 And the grid runs on alternating current.
+S120 This new current is steady.
+S121 It leaks in through the big transformers, and they are not built for it.
+S122 They overheat, they distort the power, and they start pulling on the grid's voltage like a leak in a tire.
+S123 March 1989.
+S124 Québec.
+S125 At two forty-four in the morning, that's exactly what happened.
+S126 Safety systems tripped, one after another.
+S127 In about a minute and a half, the whole province went dark.
+S128 Six million people.
+S129 Nine hours.
+S130 That's failure number one.
+S131 Fast, wide, and fixable.
+S132 You turn it back on.
+S133 Failure number two is slower.
+S134 In that same storm, a transformer at a nuclear plant in New Jersey cooked itself from the inside.
+S135 After the 2003 storms, several big transformers in South Africa failed, over the weeks that followed.
+S136 And a big transformer isn't a part you keep on a shelf.
+S137 Each one is custom built, and the largest weigh four hundred tons.
+S138 Right now, the average wait for a new one is more than two years.
+S139 So how bad does tonight get?
+S140 Honestly, the experts don't agree.
+S141 The insurer Lloyd's studied a storm this size hitting North America.
+S142 Its answer: twenty to forty million people without power, for anywhere from two weeks to two years.
+S143 The cost, up to two point six trillion dollars.
+S144 The long end of that range is all about transformers.
+S145 The grid's own reliability agency disagrees.
+S146 It says the likely failure is the Québec kind.
+S147 A wide blackout, back in hours or days, with few transformers lost.
+S148 And in May 2024, the strongest storm in twenty years, the North American grid stayed stable.
+S149 No blackout.
+S150 But May 2024 was less than half the size of 1859.
+S151 Nobody has run the real test on the modern grid.
+S152 It also depends on where you live.
+S153 The government's geologists mapped it.
+S154 The same storm pushes over a thousand times harder in parts of Maine than in parts of Idaho.
+S155 It's the rock underneath.
+S156 So I'll pick the middle, and I'll say that I'm picking.
+S157 Tonight, the voltage collapses across parts of the Northeast and the Upper Midwest.
+S158 Most of it is back within two days.
+S159 A few dozen transformers are damaged, and a few regions spend months on a patched-up grid.
+S160 Not the end of the world.
+S161 A very bad year.
+S162 If that sounds far-fetched, here's a date.
+S163 July 23rd, 2012.
+S164 A cloud at least as strong as Carrington's left the Sun and crossed Earth's orbit.
+S165 We weren't there.
+S166 A NASA spacecraft off to the side took the hit and measured it.
+S167 One of the scientists who studied it put it this way: if the eruption had happened one week earlier, Earth would have been in the line of fire.
+S168 How often does that happen?
+S169 The estimates run from about one percent to about twelve percent, per decade.
+S170 That's a wide range.
+S171 Neither end of it is zero.
+S172 Here's the good news.
+S173 This is one of the few disasters that sends a calendar invite.
+S174 One.
+S175 Watch the Sun.
+S176 There's a new camera that photographs every cloud as it leaves, and a new spacecraft a million miles out, built only for this job.
+S177 That one went into service in 2026.
+S178 Two.
+S179 Have the plan.
+S180 American grid operators are now required to have storm procedures, and to study what a once-a-century storm does to their own system.
+S181 Three.
+S182 Block the current.
+S183 There's a device that sits between a transformer and the ground and stops the steady current cold.
+S184 A utility in Wisconsin installed one in 2015.
+S185 For years, it was the only one in the country.
+S186 Four.
+S187 Keep spares.
+S188 In 2012, a team moved a set of emergency transformers by road and had them running in five days, ten hours and ten minutes.
+S189 Compared with two years, I'll take it.
+S190 And Québec?
+S191 After 1989, they rebuilt their protection.
+S192 In May 2024, the lights stayed on.
+S193 So run the night again, with all of it in place.
+S194 Ten in the morning: the flare.
+S195 Radios drop out.
+S196 Flights reroute.
+S197 Lunch: the forecast.
+S198 Operators cancel maintenance and add slack.
+S199 Three forty: south.
+S200 Fifteen minutes.
+S201 The long lines that matter are already off.
+S202 The blockers do their job.
+S203 Four o'clock: the sky turns red and green from Maine to Mexico.
+S204 Satellites climb.
+S205 A few don't make it.
+S206 Farmers park the tractors for a day.
+S207 And in the morning, the lights are on, and the story on the news is the pictures.
+S208 Boring is the goal.
+S209 The Sun is going to do this again.
+S210 It doesn't check our schedule.
+S211 What happens next is mostly up to us, and to a lot of people whose whole job is making sure you never hear about it.
+S212 If this was useful, please like and subscribe.
+S213 Thanks for watching.

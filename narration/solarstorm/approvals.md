@@ -2,6 +2,9 @@
 
 - Topic chosen 2026-12-27: "What If a Solar Superstorm Hit Tomorrow?, proceed autonomously".
 - Standing instruction 2026-12-27 (same message): proceed autonomously. Read as, following the Titan and AI race videos: research, script, voiceover and storyboard go ahead without separate approvals (the script is sent to the owner when written, and the owner can send notes on any step); all shots are built and self-checked without review rounds; the next owner decision is the full render. Spending stays inside the caps below; any new sound effect is still proposed with its cost first; nothing is uploaded.
+- Network: the owner approved adding the primary-source hosts (NOAA, NASA, USGS, NERC, Hydro-Québec, Lloyd's, SpaceX and others) to the environment, 2026-12-27.
+- Script written 2026-12-27 and sent to the owner (no approval step, per the standing instruction). One figure set was cut because its source could not be opened: the 2008 National Academies workshop scenario ($1–2 trillion, 130 million people, 4–10 years).
+- Voiceover recorded 2026-12-27 (5,322 credits).
 
 ## Caps
 - **Voiceover:** cap 12,000 credits (≈ $2.40).
@@ -17,3 +20,4 @@
 ## Spend log
 | Date | Item | Credits | ≈ $ |
 |---|---|---|---|
+| 2026-12-27 | Voiceover: part1–part4 (eleven_v4, one take each). Reminder and comment clips reused from Titan | 5,322 | 1.06 |
