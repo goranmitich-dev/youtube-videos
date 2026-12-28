@@ -18,7 +18,7 @@ The owner can change the title in YouTube Studio before scheduling.
 
 On October 29, 2018, a brand-new Boeing 737 MAX took off from Jakarta with 189 people on board. Eleven minutes later it was in the sea. Four and a half months later, in Ethiopia, another brand-new 737 MAX did almost the same thing, in six minutes.
 
-Both were pushed nose-down by MCAS, software the pilots had never been told about, reading a single angle-of-attack sensor. This video walks through it as an engineer's project post-mortem: the race with Airbus, a promise of no simulator training, bigger engines on a 1960s airframe, a fix that grew after its safety analysis was done, a manual that left it out, twenty months of grounding, and a criminal case that ended without a trial.
+Both were pushed nose-down by MCAS, software that acted on a single angle-of-attack sensor. The first crew had never been told it existed. This video walks through it as an engineer's project post-mortem: the race with Airbus, a promise of no simulator training, bigger engines on a 1960s airframe, a fix that grew after its safety analysis was done, a manual that left it out, twenty months of grounding, and a criminal case that ended without a trial.
 
 ## Chapters
 0:00 October 2018: two brand-new planes

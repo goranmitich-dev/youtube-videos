@@ -1,0 +1,2038 @@
+{
+ "fps": 30,
+ "durationInFrames": 21919,
+ "pauses": [
+  {
+   "voiceoverAt": 35.75,
+   "seconds": 2,
+   "videoFrame": 1072
+  },
+  {
+   "voiceoverAt": 279.049,
+   "seconds": 6.0,
+   "videoFrame": 8431
+  },
+  {
+   "voiceoverAt": 414.919,
+   "seconds": 2,
+   "videoFrame": 12688
+  },
+  {
+   "voiceoverAt": 506.484,
+   "seconds": 2,
+   "videoFrame": 15495
+  },
+  {
+   "voiceoverAt": 696.874,
+   "seconds": 22,
+   "videoFrame": 21266
+  }
+ ],
+ "shots": [
+  {
+   "n": 1,
+   "kind": "shot",
+   "chapter": "A sensor the size of your hand",
+   "type": "3D",
+   "visual": "NEW. First frame: the left angle-of-attack vane up close, a gold fin on its round, screwed-down mount, seen from above and ahead with sky below the fuselage. Needs the new close-up model (the existing one is a plain block). A dark dashed hand outline draws beside it on \"hand\".",
+   "text": "THE SIZE OF YOUR HAND",
+   "from": 0,
+   "durationInFrames": 92,
+   "beats": []
+  },
+  {
+   "n": 2,
+   "kind": "shot",
+   "chapter": "A sensor the size of your hand",
+   "type": "3D",
+   "visual": "NEW. The camera pulls straight back from the vane until the whole nose and cockpit windows are in frame, in flight, seen from the plane's left. The vane stays gold and ringed so the eye keeps it.",
+   "text": "ON THE NOSE",
+   "from": 92,
+   "durationInFrames": 134,
+   "beats": [
+    {
+     "at": 68,
+     "visual": "Same shot: thin airflow lines stream past; they tilt to come from below, and the vane turns to stay in line with them.",
+     "text": "MEASURES THE ANGLE OF THE AIR"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "shot",
+   "chapter": "A sensor the size of your hand",
+   "type": "3D",
+   "visual": "From old shots 1 and 3: the white MAX climbing over a calm sea at dawn, side-on, still flying left like shot 2. Generic livery.",
+   "text": "OCTOBER 2018 · A BRAND-NEW 737 MAX",
+   "from": 226,
+   "durationInFrames": 127,
+   "beats": []
+  },
+  {
+   "n": 4,
+   "kind": "shot",
+   "chapter": "A sensor the size of your hand",
+   "type": "2D",
+   "visual": "NEW. Two needles from one point, no scale: the red SENSOR SAYS needle swings up.",
+   "text": "\"NOSE TOO HIGH\"",
+   "from": 353,
+   "durationInFrames": 103,
+   "beats": [
+    {
+     "at": 72,
+     "visual": "Same drawing: a dashed green ACTUAL needle shows the true angle; the gap is marked 21°. Only the difference is sourced, so no other angles on screen.",
+     "text": "IT WASN'T"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "kind": "shot",
+   "chapter": "A sensor the size of your hand",
+   "type": "2D",
+   "visual": "REWORK of old shot 6. Line drawing of the plane: a pulse runs from the vane to the glowing software block, then on to the tail, which tilts on \"pushed\"; a short curved arrow points nose-down.",
+   "text": "THE SOFTWARE BELIEVED IT",
+   "from": 455,
+   "durationInFrames": 120,
+   "beats": []
+  },
+  {
+   "n": 6,
+   "kind": "shot",
+   "chapter": "A sensor the size of your hand",
+   "type": "2D",
+   "visual": "NEW, from the kit's trace chart: one MCAS push already drawn, then the pilots' correction in the other color.",
+   "text": "PILOTS: UP",
+   "from": 576,
+   "durationInFrames": 115,
+   "beats": [
+    {
+     "at": 55,
+     "visual": "Same chart: the software pushes again; the trace keeps repeating.",
+     "text": "SOFTWARE: DOWN, AGAIN"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "kind": "shot",
+   "chapter": "A sensor the size of your hand",
+   "type": "2D",
+   "visual": "REWORK of old shot 4. Map of the Java Sea: the flight line stops and turns dashed. No aircraft, no impact, no sound effect.",
+   "text": "189 PEOPLE",
+   "from": 691,
+   "durationInFrames": 79,
+   "beats": []
+  },
+  {
+   "n": 8,
+   "kind": "shot",
+   "chapter": "A sensor the size of your hand",
+   "type": "2D",
+   "visual": "REWORK of old shot 5, shorter: the map slides to Ethiopia and a second line stops and turns dashed. No sound effect.",
+   "text": "4½ MONTHS LATER · ETHIOPIA",
+   "from": 770,
+   "durationInFrames": 114,
+   "beats": []
+  },
+  {
+   "n": 9,
+   "kind": "shot",
+   "chapter": "A sensor the size of your hand",
+   "type": "3D",
+   "visual": "NEW. The nose from straight ahead: a sensor on each side, both ringed in gold, with a line from each down to the MCAS block.",
+   "text": "TWO SENSORS",
+   "from": 883,
+   "durationInFrames": 130,
+   "beats": [
+    {
+     "at": 71,
+     "visual": "Same shot: on \"one\", the plane's left sensor (right side of the frame) stays lit and the other goes gray. The left one was the bad one on both flights.",
+     "text": "ONE CONNECTED"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "kind": "shot",
+   "chapter": "A sensor the size of your hand",
+   "type": "2D",
+   "visual": "NEW, from the kit's paper page. A generic certification form (no agency seal, no names) gets an ink stamp on \"approved\".",
+   "text": "APPROVED",
+   "from": 1013,
+   "durationInFrames": 60,
+   "beats": []
+  },
+  {
+   "n": 11,
+   "kind": "pause",
+   "chapter": "A sensor the size of your hand",
+   "type": "Title card",
+   "visual": "Parchment title card, unchanged. It names the 737 MAX, which the new opening only calls a \"brand-new Boeing 737\".",
+   "text": "ONE SENSOR, TWO CRASHES: THE BOEING 737 MAX",
+   "from": 1072,
+   "durationInFrames": 79,
+   "beats": []
+  },
+  {
+   "n": 12,
+   "kind": "shot",
+   "chapter": "The race with Airbus",
+   "type": "2D",
+   "visual": "Date box 2011; a Boeing-style blue jet silhouette (generic, no logo) on navy.",
+   "text": "2011 · BOEING HAS A PROBLEM",
+   "from": 1151,
+   "durationInFrames": 78,
+   "beats": []
+  },
+  {
+   "n": 13,
+   "kind": "shot",
+   "chapter": "The race with Airbus",
+   "type": "2D",
+   "visual": "A rival narrowbody silhouette (generic) rolls in; a new-engine badge and a fuel gauge dropping.",
+   "text": "AIRBUS A320neo · ~15% LESS FUEL",
+   "from": 1229,
+   "durationInFrames": 223,
+   "beats": []
+  },
+  {
+   "n": 14,
+   "kind": "shot",
+   "chapter": "The race with Airbus",
+   "type": "2D",
+   "visual": "An order book flips open: AMERICAN AIRLINES, a stack of hundreds of jet icons sliding toward the rival.",
+   "text": "HUNDREDS OF JETS AT STAKE",
+   "from": 1452,
+   "durationInFrames": 153,
+   "beats": []
+  },
+  {
+   "n": 15,
+   "kind": "shot",
+   "chapter": "The race with Airbus",
+   "type": "2D",
+   "visual": "Two doors labeled A and B.",
+   "text": "TWO CHOICES",
+   "from": 1605,
+   "durationInFrames": 140,
+   "beats": [
+    {
+     "at": 49,
+     "visual": "Door A: a clean-sheet blueprint and a calendar spinning 10 years.",
+     "text": "A: NEW PLANE · ~10 YEARS"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "kind": "shot",
+   "chapter": "The race with Airbus",
+   "type": "3D",
+   "visual": "NG3D, the old 737 shape, turning slowly on a turntable; date tag.",
+   "text": "B: RE-ENGINE THE 737 · FIRST FLEW 1967",
+   "from": 1745,
+   "durationInFrames": 273,
+   "beats": [
+    {
+     "at": 172,
+     "visual": "A stamp hits door B.",
+     "text": "CHOSEN"
+    },
+    {
+     "at": 232,
+     "visual": "Card.",
+     "text": "A SECOND REASON"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "kind": "shot",
+   "chapter": "The race with Airbus",
+   "type": "2D",
+   "visual": "A grid of small pilot-cap icons, hundreds of them, all labeled 737.",
+   "text": "THOUSANDS OF 737 PILOTS",
+   "from": 2018,
+   "durationInFrames": 137,
+   "beats": []
+  },
+  {
+   "n": 18,
+   "kind": "shot",
+   "chapter": "The race with Airbus",
+   "type": "2D",
+   "visual": "A laptop with a short course progress bar filling quickly; 'SAME TYPE RATING' tag.",
+   "text": "SAME PLANE → A SHORT COMPUTER COURSE",
+   "from": 2155,
+   "durationInFrames": 211,
+   "beats": [
+    {
+     "at": 156,
+     "visual": "A full-motion simulator line drawing (box on six legs) with a crossing-out line.",
+     "text": "NO SIMULATOR"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "kind": "shot",
+   "chapter": "The race with Airbus",
+   "type": "2D",
+   "visual": "The simulator box with a price tag and a calendar: pilots off the line for days.",
+   "text": "DAYS OFF THE LINE · $ MILLIONS PER SIMULATOR",
+   "from": 2366,
+   "durationInFrames": 192,
+   "beats": []
+  },
+  {
+   "n": 20,
+   "kind": "shot",
+   "chapter": "The race with Airbus",
+   "type": "2D kinetic",
+   "visual": "Three lines stamp on a promise card.",
+   "text": "SAME PLANE · SAME PILOTS · NO SIMULATOR",
+   "from": 2558,
+   "durationInFrames": 145,
+   "beats": []
+  },
+  {
+   "n": 21,
+   "kind": "shot",
+   "chapter": "The race with Airbus",
+   "type": "2D",
+   "visual": "Contract page; a clause highlights: $1 MILLION PER PLANE if simulator training is required; source line.",
+   "text": "$1M PER PLANE · per House committee report (2020)",
+   "from": 2704,
+   "durationInFrames": 244,
+   "beats": []
+  },
+  {
+   "n": 22,
+   "kind": "shot",
+   "chapter": "The race with Airbus",
+   "type": "2D",
+   "visual": "FORM: REQUIREMENT field fills with the promise card.",
+   "text": "A PROJECT REQUIREMENT",
+   "from": 2947,
+   "durationInFrames": 157,
+   "beats": [
+    {
+     "at": 49,
+     "visual": "Arrows fan out from the REQUIREMENT field to blank boxes below.",
+     "text": "IT SHAPED EVERYTHING ELSE"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "kind": "shot",
+   "chapter": "Bigger engines, same short legs",
+   "type": "3D",
+   "visual": "NG3D on the ground, side view, low camera; the gap under the engine to the tarmac is small.",
+   "text": "THE PHYSICS",
+   "from": 3104,
+   "durationInFrames": 108,
+   "beats": [
+    {
+     "at": 52,
+     "visual": "Dimension line under the engine pops on.",
+     "text": "LOW TO THE GROUND"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "kind": "shot",
+   "chapter": "Bigger engines, same short legs",
+   "type": "2D",
+   "visual": "Archive-style line drawing: 1960s jet at a ramp with airstairs, skinny engines.",
+   "text": "DESIGNED IN THE 1960s · AIRSTAIRS, SKINNY ENGINES",
+   "from": 3212,
+   "durationInFrames": 136,
+   "beats": []
+  },
+  {
+   "n": 25,
+   "kind": "shot",
+   "chapter": "Bigger engines, same short legs",
+   "type": "2D",
+   "visual": "Engine fan circles compared: old (small) vs. LEAP-1B (much larger).",
+   "text": "NEW ENGINES: MUCH WIDER",
+   "from": 3348,
+   "durationInFrames": 118,
+   "beats": [
+    {
+     "at": 67,
+     "visual": "The big nacelle is placed under the old wing position and clips the ground (red outline).",
+     "text": "NO ROOM UNDER THE WING"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "kind": "shot",
+   "chapter": "Bigger engines, same short legs",
+   "type": "3D",
+   "visual": "The nacelle slides forward and up ahead of the wing.",
+   "text": "MOVED FORWARD AND UP",
+   "from": 3466,
+   "durationInFrames": 124,
+   "beats": [
+    {
+     "at": 80,
+     "visual": "Ground-clearance dimension turns green.",
+     "text": "CLEARANCE: FIXED"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "kind": "shot",
+   "chapter": "Bigger engines, same short legs",
+   "type": "3D",
+   "visual": "MAX3D in flight, side view; a small question mark over the tail.",
+   "text": "BUT THE HANDLING CHANGED",
+   "from": 3589,
+   "durationInFrames": 68,
+   "beats": []
+  },
+  {
+   "n": 28,
+   "kind": "shot",
+   "chapter": "Bigger engines, same short legs",
+   "type": "3D",
+   "visual": "MAX3D side view, flaps up, nose high (angle-of-attack arc drawn); small lift arrows appear on the nacelles, ahead of the wing.",
+   "text": "FLAPS UP · NOSE HIGH · HAND-FLOWN",
+   "from": 3657,
+   "durationInFrames": 253,
+   "beats": []
+  },
+  {
+   "n": 29,
+   "kind": "shot",
+   "chapter": "Bigger engines, same short legs",
+   "type": "3D",
+   "visual": "Callout on the nacelle lift arrows, ahead of the wing's center of lift.",
+   "text": "LIFT AHEAD OF THE WING",
+   "from": 3909,
+   "durationInFrames": 112,
+   "beats": [
+    {
+     "at": 42,
+     "visual": "A curved arrow at the nose: pitch-up tendency.",
+     "text": "THE NOSE KEEPS COMING UP"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "kind": "shot",
+   "chapter": "Bigger engines, same short legs",
+   "type": "2D",
+   "visual": "Chart: column force vs. pull; the required line rises steadily.",
+   "text": "THE RULE: PULL MORE, FEEL MORE",
+   "from": 4021,
+   "durationInFrames": 250,
+   "beats": [
+    {
+     "at": 156,
+     "visual": "On the same chart, the MAX curve flattens and dips at the top (red).",
+     "text": "THE MAX, IN THAT CORNER: LIGHTER"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "kind": "shot",
+   "chapter": "Bigger engines, same short legs",
+   "type": "2D",
+   "visual": "Fix card A: airframe blueprint with $$$ and calendar.",
+   "text": "FIX A: CHANGE THE AIRFRAME",
+   "from": 4271,
+   "durationInFrames": 167,
+   "beats": [
+    {
+     "at": 100,
+     "visual": "Fix card B: a small chip icon, $; B gets the check.",
+     "text": "FIX B: SOFTWARE"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "kind": "shot",
+   "chapter": "Bigger engines, same short legs",
+   "type": "2D",
+   "visual": "Name types on letter by letter.",
+   "text": "MANEUVERING CHARACTERISTICS AUGMENTATION SYSTEM",
+   "from": 4438,
+   "durationInFrames": 153,
+   "beats": [
+    {
+     "at": 123,
+     "visual": "The long name collapses into four letters.",
+     "text": "MCAS"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "kind": "shot",
+   "chapter": "Bigger engines, same short legs",
+   "type": "3D",
+   "visual": "MAX3D side view, nose high: the horizontal tail rotates leading-edge-up (nose-down trim), the nose eases down; TRIM gauge inset ticks nose-down.",
+   "text": "MCAS MOVES THE TAIL → NOSE DOWN",
+   "from": 4591,
+   "durationInFrames": 188,
+   "beats": []
+  },
+  {
+   "n": 34,
+   "kind": "shot",
+   "chapter": "Bigger engines, same short legs",
+   "type": "2D",
+   "visual": "Column-force chart: the MAX curve now matches the required line.",
+   "text": "FEELS LIKE A NORMAL 737",
+   "from": 4779,
+   "durationInFrames": 88,
+   "beats": []
+  },
+  {
+   "n": 35,
+   "kind": "shot",
+   "chapter": "Bigger engines, same short legs",
+   "type": "3D",
+   "visual": "Camera pushes in to the nose; two small vanes, one each side.",
+   "text": "HOW DID IT KNOW?",
+   "from": 4867,
+   "durationInFrames": 154,
+   "beats": [
+    {
+     "at": 76,
+     "visual": "VANE close-up with its needle readout.",
+     "text": "ANGLE-OF-ATTACK VANE"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "kind": "shot",
+   "chapter": "Bigger engines, same short legs",
+   "type": "2D",
+   "visual": "Top view of the nose: LEFT VANE and RIGHT VANE labeled.",
+   "text": "TWO VANES",
+   "from": 5021,
+   "durationInFrames": 142,
+   "beats": [
+    {
+     "at": 89,
+     "visual": "A wire draws from the left vane only to the MCAS box; the right vane stays gray.",
+     "text": "MCAS READ ONLY ONE"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "kind": "shot",
+   "chapter": "The fix that grew",
+   "type": "2D",
+   "visual": "TRIM gauge with a small authority wedge.",
+   "text": "MCAS v1: A SMALL THING",
+   "from": 5164,
+   "durationInFrames": 241,
+   "beats": [
+    {
+     "at": 88,
+     "visual": "Wedge labeled; speed tag HIGH SPEED ONLY.",
+     "text": "HIGH SPEED ONLY · ~0.6° PER ACTIVATION"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "kind": "shot",
+   "chapter": "The fix that grew",
+   "type": "2D",
+   "visual": "Date box MARCH 2016; flight-test clipboard; LOW SPEED: PROBLEM.",
+   "text": "MARCH 2016 · LOW-SPEED PROBLEM",
+   "from": 5405,
+   "durationInFrames": 152,
+   "beats": []
+  },
+  {
+   "n": 39,
+   "kind": "shot",
+   "chapter": "The fix that grew",
+   "type": "2D kinetic",
+   "visual": "Version tag flips v1 → v2.",
+   "text": "MCAS CHANGED",
+   "from": 5557,
+   "durationInFrames": 263,
+   "beats": [
+    {
+     "at": 59,
+     "visual": "The wedge grows to 2.5°; LOW SPEED tag added.",
+     "text": "LOW SPEED TOO · 2.5° PER ACTIVATION"
+    },
+    {
+     "at": 217,
+     "visual": "Side-by-side wedges, 0.6° vs 2.5°, ×4.",
+     "text": "~4× AS MUCH"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "kind": "shot",
+   "chapter": "The fix that grew",
+   "type": "2D",
+   "visual": "A repeat arrow loops around the wedge; a counter starts.",
+   "text": "AND IT COULD REPEAT",
+   "from": 5820,
+   "durationInFrames": 133,
+   "beats": [
+    {
+     "at": 101,
+     "visual": "The counter ticks up again.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 41,
+   "kind": "shot",
+   "chapter": "The fix that grew",
+   "type": "2D",
+   "visual": "Two documents side by side: DESIGN (v2, big wedge) and SAFETY ANALYSIS.",
+   "text": "THE PART ENGINEERS WINCE AT",
+   "from": 5953,
+   "durationInFrames": 211,
+   "beats": [
+    {
+     "at": 102,
+     "visual": "The SAFETY ANALYSIS page stays stamped v1.",
+     "text": "THE ANALYSIS WAS NEVER REDONE"
+    }
+   ]
+  },
+  {
+   "n": 42,
+   "kind": "shot",
+   "chapter": "The fix that grew",
+   "type": "2D",
+   "visual": "Analysis page shows the small wedge; design shows the big one; a mismatch line in red.",
+   "text": "IT STILL DESCRIBED THE SMALL MCAS",
+   "from": 6164,
+   "durationInFrames": 95,
+   "beats": []
+  },
+  {
+   "n": 43,
+   "kind": "shot",
+   "chapter": "The fix that grew",
+   "type": "2D",
+   "visual": "Severity ladder: MINOR · MAJOR · HAZARDOUS · CATASTROPHIC; the marker sits on MAJOR; a FAULT TREE box below grays out.",
+   "text": "RATED 'MAJOR' → NO DEEP ANALYSIS REQUIRED",
+   "from": 6259,
+   "durationInFrames": 245,
+   "beats": []
+  },
+  {
+   "n": 44,
+   "kind": "shot",
+   "chapter": "The fix that grew",
+   "type": "2D",
+   "visual": "Simulator test list: '0.6° push' ticked; '2.5° push' and 'REPEATED' unticked.",
+   "text": "NEVER TESTED: FULL 2.5° · REPEATING",
+   "from": 6504,
+   "durationInFrames": 174,
+   "beats": []
+  },
+  {
+   "n": 45,
+   "kind": "shot",
+   "chapter": "The fix that grew",
+   "type": "2D",
+   "visual": "A stopwatch: 3 SECONDS, with a pilot-cap icon.",
+   "text": "ASSUMED: PILOTS REACT IN ~3 S",
+   "from": 6677,
+   "durationInFrames": 197,
+   "beats": []
+  },
+  {
+   "n": 46,
+   "kind": "shot",
+   "chapter": "The fix that grew",
+   "type": "2D kinetic",
+   "visual": "Card.",
+   "text": "NOT AN ASSUMPTION ABOUT PILOTS",
+   "from": 6875,
+   "durationInFrames": 130,
+   "beats": [
+    {
+     "at": 60,
+     "visual": "The pilot-cap icon flips to a small robot icon.",
+     "text": "AN ASSUMPTION ABOUT ROBOTS"
+    }
+   ]
+  },
+  {
+   "n": 47,
+   "kind": "shot",
+   "chapter": "The fix that grew",
+   "type": "2D",
+   "visual": "Pilot manual (thick binder); the MCAS page slides out.",
+   "text": "MCAS: LEFT OUT OF THE PILOT MANUAL",
+   "from": 7005,
+   "durationInFrames": 224,
+   "beats": [
+    {
+     "at": 176,
+     "visual": "Approval stamp, no names.",
+     "text": "THE REGULATOR AGREED"
+    }
+   ]
+  },
+  {
+   "n": 48,
+   "kind": "shot",
+   "chapter": "The fix that grew",
+   "type": "2D",
+   "visual": "The binder's glossary page; one line highlighted: MCAS.",
+   "text": "ONE MENTION · IN THE GLOSSARY",
+   "from": 7229,
+   "durationInFrames": 140,
+   "beats": []
+  },
+  {
+   "n": 49,
+   "kind": "shot",
+   "chapter": "The fix that grew",
+   "type": "2D",
+   "visual": "Cockpit display line drawing (primary flight display), empty message area.",
+   "text": "ONE MORE SAFETY NET",
+   "from": 7370,
+   "durationInFrames": 255,
+   "beats": [
+    {
+     "at": 57,
+     "visual": "The amber message appears on the display.",
+     "text": "AOA DISAGREE"
+    }
+   ]
+  },
+  {
+   "n": 50,
+   "kind": "shot",
+   "chapter": "The fix that grew",
+   "type": "2D",
+   "visual": "Arrow from the message to the left vane: 'LYING' tag.",
+   "text": "TELLS PILOTS AND MECHANICS",
+   "from": 7624,
+   "durationInFrames": 133,
+   "beats": []
+  },
+  {
+   "n": 51,
+   "kind": "shot",
+   "chapter": "The fix that grew",
+   "type": "2D",
+   "visual": "The message flickers off; a gray X.",
+   "text": "ON MOST MAXes: IT DIDN'T WORK",
+   "from": 7757,
+   "durationInFrames": 86,
+   "beats": []
+  },
+  {
+   "n": 52,
+   "kind": "shot",
+   "chapter": "The fix that grew",
+   "type": "2D",
+   "visual": "Wiring line from the alert into an 'OPTIONAL AOA INDICATOR' box with a price tag.",
+   "text": "TIED TO A PAID OPTION",
+   "from": 7843,
+   "durationInFrames": 175,
+   "beats": [
+    {
+     "at": 129,
+     "visual": "Option checklist: AOA INDICATOR ☐ (unticked) for most airlines.",
+     "text": "MOST DIDN'T BUY IT"
+    }
+   ]
+  },
+  {
+   "n": 53,
+   "kind": "shot",
+   "chapter": "The fix that grew",
+   "type": "2D",
+   "visual": "Date box 2017; a ticket marked 'FIX IN A LATER SOFTWARE UPDATE'.",
+   "text": "FOUND IN 2017 · 'IT CAN WAIT'",
+   "from": 8018,
+   "durationInFrames": 212,
+   "beats": []
+  },
+  {
+   "n": 54,
+   "kind": "shot",
+   "chapter": "The fix that grew",
+   "type": "2D",
+   "visual": "Slow push-in on the ticket.",
+   "text": "",
+   "from": 8230,
+   "durationInFrames": 70,
+   "beats": []
+  },
+  {
+   "n": 55,
+   "kind": "shot",
+   "chapter": "The fix that grew",
+   "type": "2D",
+   "visual": "An option brochure: 'ALARM FOR THE SENSOR' as a line item with a price.",
+   "text": "THE ONE ALARM, SOLD AS AN OPTION",
+   "from": 8300,
+   "durationInFrames": 132,
+   "beats": []
+  },
+  {
+   "n": 56,
+   "kind": "pause",
+   "chapter": "The night before Flight 610",
+   "type": "2D",
+   "visual": "Like-and-subscribe card (separate clip remind.mp3, 5.2 s, starts 0.4 s in) with the LIKE / SUBSCRIBE / bell click demo.",
+   "text": "LIKING THIS VIDEO?",
+   "from": 8432,
+   "durationInFrames": 203,
+   "beats": []
+  },
+  {
+   "n": 57,
+   "kind": "shot",
+   "chapter": "The night before Flight 610",
+   "type": "3D",
+   "visual": "MAX3D in a generic red-and-white livery (no logo) parked at a gate; date tag.",
+   "text": "IN SERVICE: 2017",
+   "from": 8634,
+   "durationInFrames": 82,
+   "beats": []
+  },
+  {
+   "n": 58,
+   "kind": "shot",
+   "chapter": "The night before Flight 610",
+   "type": "2D",
+   "visual": "MAP: Indonesia; tag on the aircraft icon.",
+   "text": "LION AIR · 2 MONTHS OLD",
+   "from": 8716,
+   "durationInFrames": 148,
+   "beats": []
+  },
+  {
+   "n": 59,
+   "kind": "shot",
+   "chapter": "The night before Flight 610",
+   "type": "2D",
+   "visual": "Display drawing: SPD and ALT flags; date box.",
+   "text": "OCT 26, 2018 · SPEED AND ALTITUDE FLAGS",
+   "from": 8864,
+   "durationInFrames": 168,
+   "beats": []
+  },
+  {
+   "n": 60,
+   "kind": "shot",
+   "chapter": "The night before Flight 610",
+   "type": "2D",
+   "visual": "MAP pin on Bali (Denpasar); a wrench icon; the left vane swaps out.",
+   "text": "BALI · LEFT VANE REPLACED",
+   "from": 9031,
+   "durationInFrames": 169,
+   "beats": []
+  },
+  {
+   "n": 61,
+   "kind": "shot",
+   "chapter": "The night before Flight 610",
+   "type": "2D",
+   "visual": "The replacement vane in a parts box with a repair tag.",
+   "text": "A REPAIRED SPARE",
+   "from": 9200,
+   "durationInFrames": 124,
+   "beats": [
+    {
+     "at": 73,
+     "visual": "Calibration dial set wrong.",
+     "text": "CALIBRATED WRONG"
+    }
+   ]
+  },
+  {
+   "n": 62,
+   "kind": "shot",
+   "chapter": "The night before Flight 610",
+   "type": "2D",
+   "visual": "VANE needle reads 21° high vs. the true value.",
+   "text": "+21° TOO HIGH",
+   "from": 9323,
+   "durationInFrames": 81,
+   "beats": []
+  },
+  {
+   "n": 63,
+   "kind": "shot",
+   "chapter": "The night before Flight 610",
+   "type": "2D",
+   "visual": "Installation test checklist; the box is ticked but the values field is blank.",
+   "text": "THE TEST DIDN'T CATCH IT",
+   "from": 9404,
+   "durationInFrames": 94,
+   "beats": []
+  },
+  {
+   "n": 64,
+   "kind": "shot",
+   "chapter": "The night before Flight 610",
+   "type": "2D",
+   "visual": "MAP: evening, flight line Bali → Jakarta.",
+   "text": "BALI → JAKARTA",
+   "from": 9499,
+   "durationInFrames": 100,
+   "beats": []
+  },
+  {
+   "n": 65,
+   "kind": "shot",
+   "chapter": "The night before Flight 610",
+   "type": "2D",
+   "visual": "TRACE: red nose-down pulses start repeating.",
+   "text": "MCAS, AGAIN AND AGAIN",
+   "from": 9598,
+   "durationInFrames": 94,
+   "beats": []
+  },
+  {
+   "n": 66,
+   "kind": "shot",
+   "chapter": "The night before Flight 610",
+   "type": "2D",
+   "visual": "Line drawing of the center console: two STAB TRIM CUTOUT switches flip to CUTOUT; a third pilot-cap icon in the jump seat.",
+   "text": "STAB TRIM: CUTOUT",
+   "from": 9692,
+   "durationInFrames": 238,
+   "beats": []
+  },
+  {
+   "n": 67,
+   "kind": "shot",
+   "chapter": "The night before Flight 610",
+   "type": "2D",
+   "visual": "Trim wheel icon turning by hand; the flight line reaches Jakarta.",
+   "text": "HAND TRIM · LANDED",
+   "from": 9930,
+   "durationInFrames": 108,
+   "beats": []
+  },
+  {
+   "n": 68,
+   "kind": "shot",
+   "chapter": "The night before Flight 610",
+   "type": "2D",
+   "visual": "Logbook page: 'IAS / ALT DISAGREE' written in.",
+   "text": "THE LOGBOOK",
+   "from": 10038,
+   "durationInFrames": 103,
+   "beats": []
+  },
+  {
+   "n": 69,
+   "kind": "shot",
+   "chapter": "The night before Flight 610",
+   "type": "2D",
+   "visual": "Two missing lines appear as empty, dashed: STICK SHAKER ALL FLIGHT · TRIM CUT OUT.",
+   "text": "NOT WRITTEN DOWN",
+   "from": 10141,
+   "durationInFrames": 189,
+   "beats": []
+  },
+  {
+   "n": 70,
+   "kind": "shot",
+   "chapter": "The night before Flight 610",
+   "type": "2D",
+   "visual": "The display's message area stays blank; dashed 'AOA DISAGREE' ghost text.",
+   "text": "AOA DISAGREE: NEVER APPEARED",
+   "from": 10330,
+   "durationInFrames": 218,
+   "beats": [
+    {
+     "at": 160,
+     "visual": "Gray X on the message area.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 71,
+   "kind": "shot",
+   "chapter": "The night before Flight 610",
+   "type": "2D",
+   "visual": "Night hangar line drawing; wrenches work on the two written items only.",
+   "text": "FIXED WHAT WAS WRITTEN DOWN",
+   "from": 10547,
+   "durationInFrames": 86,
+   "beats": []
+  },
+  {
+   "n": 72,
+   "kind": "shot",
+   "chapter": "Flight 610",
+   "type": "3D",
+   "visual": "Dawn, MAX3D on the runway at Jakarta, rolling. Tag.",
+   "text": "LION AIR FLIGHT 610 · JAKARTA",
+   "from": 10633,
+   "durationInFrames": 154,
+   "beats": []
+  },
+  {
+   "n": 73,
+   "kind": "shot",
+   "chapter": "Flight 610",
+   "type": "2D",
+   "visual": "Control column line drawing vibrating (the stick shaker); a shake icon.",
+   "text": "STICK SHAKER",
+   "from": 10787,
+   "durationInFrames": 110,
+   "beats": []
+  },
+  {
+   "n": 74,
+   "kind": "shot",
+   "chapter": "Flight 610",
+   "type": "2D",
+   "visual": "Two airspeed/altitude readouts side by side, different numbers.",
+   "text": "IAS DISAGREE · ALT DISAGREE",
+   "from": 10898,
+   "durationInFrames": 160,
+   "beats": [
+    {
+     "at": 83,
+     "visual": "Left and right numbers flicker apart.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 75,
+   "kind": "shot",
+   "chapter": "Flight 610",
+   "type": "3D",
+   "visual": "MAX3D climbing; the flaps retract (camera on the wing).",
+   "text": "FLAPS UP",
+   "from": 11057,
+   "durationInFrames": 88,
+   "beats": [
+    {
+     "at": 37,
+     "visual": "The MCAS box lights red; the TRACE begins.",
+     "text": "MCAS WAKES UP"
+    }
+   ]
+  },
+  {
+   "n": 76,
+   "kind": "shot",
+   "chapter": "Flight 610",
+   "type": "2D",
+   "visual": "TRACE: first red nose-down pulse; TRIM gauge needle moves nose-down.",
+   "text": "NOSE DOWN",
+   "from": 11146,
+   "durationInFrames": 72,
+   "beats": []
+  },
+  {
+   "n": 77,
+   "kind": "shot",
+   "chapter": "Flight 610",
+   "type": "2D",
+   "visual": "TRACE: a gold nose-up pulse answers; a thumb-switch icon on the control wheel.",
+   "text": "CAPTAIN: TRIM BACK UP",
+   "from": 11218,
+   "durationInFrames": 239,
+   "beats": [
+    {
+     "at": 135,
+     "visual": "TRIM needle returns.",
+     "text": "IT WORKED"
+    },
+    {
+     "at": 163,
+     "visual": "The MCAS box shows a RESET icon.",
+     "text": "IT ALSO RESET MCAS"
+    }
+   ]
+  },
+  {
+   "n": 78,
+   "kind": "shot",
+   "chapter": "Flight 610",
+   "type": "2D",
+   "visual": "5-second countdown; the next red pulse.",
+   "text": "5 S LATER: AGAIN",
+   "from": 11457,
+   "durationInFrames": 72,
+   "beats": []
+  },
+  {
+   "n": 79,
+   "kind": "shot",
+   "chapter": "Flight 610",
+   "type": "2D",
+   "visual": "TRACE scrolls: red and gold pulses alternate; counter climbs past 20.",
+   "text": "MORE THAN 20 TIMES",
+   "from": 11529,
+   "durationInFrames": 76,
+   "beats": []
+  },
+  {
+   "n": 80,
+   "kind": "shot",
+   "chapter": "Flight 610",
+   "type": "2D",
+   "visual": "The pitch-trim line holds level across the chart; a checklist icon flips pages beside it.",
+   "text": "THE CAPTAIN HELD IT LEVEL",
+   "from": 11605,
+   "durationInFrames": 157,
+   "beats": []
+  },
+  {
+   "n": 81,
+   "kind": "shot",
+   "chapter": "Flight 610",
+   "type": "2D",
+   "visual": "The word MCAS with a crossed-out speech bubble.",
+   "text": "NOBODY IN THE COCKPIT HAD HEARD OF IT",
+   "from": 11762,
+   "durationInFrames": 111,
+   "beats": []
+  },
+  {
+   "n": 82,
+   "kind": "shot",
+   "chapter": "Flight 610",
+   "type": "2D",
+   "visual": "Two pilot-cap icons, the control icon moves from left to right seat.",
+   "text": "CONTROLS HANDED OVER",
+   "from": 11873,
+   "durationInFrames": 212,
+   "beats": [
+    {
+     "at": 142,
+     "visual": "Column force bar grows.",
+     "text": "PULLING HARD"
+    }
+   ]
+  },
+  {
+   "n": 83,
+   "kind": "shot",
+   "chapter": "Flight 610",
+   "type": "2D",
+   "visual": "TRACE: gold pulses get shorter.",
+   "text": "SHORTER TRIM BURSTS",
+   "from": 12086,
+   "durationInFrames": 58,
+   "beats": []
+  },
+  {
+   "n": 84,
+   "kind": "shot",
+   "chapter": "Flight 610",
+   "type": "2D",
+   "visual": "TRACE: the trim line steps down, each red pulse bigger than the gold one after it.",
+   "text": "MCAS TAKES A LITTLE MORE EACH TIME",
+   "from": 12144,
+   "durationInFrames": 106,
+   "beats": []
+  },
+  {
+   "n": 85,
+   "kind": "shot",
+   "chapter": "Flight 610",
+   "type": "2D",
+   "visual": "Column-force gauge passes 100 lb.",
+   "text": "> 100 LB ON THE COLUMN",
+   "from": 12249,
+   "durationInFrames": 173,
+   "beats": [
+    {
+     "at": 100,
+     "visual": "A limit line at 75 lb on the same gauge.",
+     "text": "RULE: 75 LB"
+    }
+   ]
+  },
+  {
+   "n": 86,
+   "kind": "shot",
+   "chapter": "Flight 610",
+   "type": "2D",
+   "visual": "MAP: the flight line over the Java Sea stops and fades to a dashed line; clock tag. No aircraft, no impact.",
+   "text": "06:31 · 11 MINUTES AFTER TAKEOFF",
+   "from": 12422,
+   "durationInFrames": 265,
+   "beats": []
+  },
+  {
+   "n": 87,
+   "kind": "pause",
+   "chapter": "Flight 610",
+   "type": "2D",
+   "visual": "Plain navy; a single line of text fades up and holds.",
+   "text": "189 PEOPLE",
+   "from": 12688,
+   "durationInFrames": 78,
+   "beats": []
+  },
+  {
+   "n": 88,
+   "kind": "shot",
+   "chapter": "The warning that came too late",
+   "type": "2D",
+   "visual": "A bulletin document slides out to a world map with dots for every MAX operator.",
+   "text": "NOV 2018 · BULLETIN TO EVERY MAX PILOT",
+   "from": 12766,
+   "durationInFrames": 220,
+   "beats": [
+    {
+     "at": 156,
+     "visual": "The word MCAS highlighted in the bulletin.",
+     "text": "MCAS NAMED"
+    }
+   ]
+  },
+  {
+   "n": 89,
+   "kind": "shot",
+   "chapter": "The warning that came too late",
+   "type": "2D",
+   "visual": "Procedure card: 1. CUTOUT SWITCHES → 2. TRIM BY HAND.",
+   "text": "RUNAWAY TRIM: CUT OUT, TRIM BY HAND",
+   "from": 12986,
+   "durationInFrames": 172,
+   "beats": []
+  },
+  {
+   "n": 90,
+   "kind": "shot",
+   "chapter": "The warning that came too late",
+   "type": "2D",
+   "visual": "A software-update progress bar, stuck at 'IN WORK'.",
+   "text": "SOFTWARE FIX: IN WORK",
+   "from": 13159,
+   "durationInFrames": 122,
+   "beats": [
+    {
+     "at": 70,
+     "visual": "MAX icons keep moving on the world map.",
+     "text": "THE PLANES KEPT FLYING"
+    }
+   ]
+  },
+  {
+   "n": 91,
+   "kind": "shot",
+   "chapter": "The warning that came too late",
+   "type": "2D kinetic",
+   "visual": "Card.",
+   "text": "THE HARD TRUTH",
+   "from": 13280,
+   "durationInFrames": 83,
+   "beats": []
+  },
+  {
+   "n": 92,
+   "kind": "shot",
+   "chapter": "The warning that came too late",
+   "type": "2D",
+   "visual": "Cutaway of the tail: trim wheel in the cockpit → cable → jackscrew → stabilizer.",
+   "text": "TRIM WHEEL → LONG SCREW → TAIL",
+   "from": 13363,
+   "durationInFrames": 115,
+   "beats": []
+  },
+  {
+   "n": 93,
+   "kind": "shot",
+   "chapter": "The warning that came too late",
+   "type": "2D",
+   "visual": "Air-load arrows pile onto the stabilizer; force arrows on the jackscrew grow; speed tag rising.",
+   "text": "HIGH SPEED + NOSE-DOWN TRIM = HUGE LOAD",
+   "from": 13478,
+   "durationInFrames": 241,
+   "beats": []
+  },
+  {
+   "n": 94,
+   "kind": "shot",
+   "chapter": "The warning that came too late",
+   "type": "2D",
+   "visual": "The trim wheel icon strains and stops; lock icon.",
+   "text": "ALMOST IMPOSSIBLE BY HAND",
+   "from": 13719,
+   "durationInFrames": 116,
+   "beats": []
+  },
+  {
+   "n": 95,
+   "kind": "shot",
+   "chapter": "Flight 302",
+   "type": "3D",
+   "visual": "Morning, high plateau airport, MAX3D in a generic green-yellow-red-striped livery (no logo) lining up; date tag.",
+   "text": "MARCH 10, 2019",
+   "from": 13835,
+   "durationInFrames": 104,
+   "beats": [
+    {
+     "at": 68,
+     "visual": "MAP: Ethiopia; pin on Addis Ababa.",
+     "text": "ADDIS ABABA"
+    }
+   ]
+  },
+  {
+   "n": 96,
+   "kind": "shot",
+   "chapter": "Flight 302",
+   "type": "3D",
+   "visual": "MAX3D takeoff roll and liftoff. Data box.",
+   "text": "ETHIOPIAN 302 · 4 MONTHS OLD · 157 ON BOARD",
+   "from": 13940,
+   "durationInFrames": 239,
+   "beats": []
+  },
+  {
+   "n": 97,
+   "kind": "shot",
+   "chapter": "Flight 302",
+   "type": "2D",
+   "visual": "VANE needle spins up to 74.5°; red.",
+   "text": "LEFT VANE: 74.5°",
+   "from": 14179,
+   "durationInFrames": 149,
+   "beats": []
+  },
+  {
+   "n": 98,
+   "kind": "shot",
+   "chapter": "Flight 302",
+   "type": "2D kinetic",
+   "visual": "Card.",
+   "text": "THAT'S NOT AN AIRPLANE",
+   "from": 14328,
+   "durationInFrames": 107,
+   "beats": [
+    {
+     "at": 41,
+     "visual": "Tiny line-drawing fridge tumbling off a flatbed truck; small, deadpan.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 99,
+   "kind": "shot",
+   "chapter": "Flight 302",
+   "type": "2D",
+   "visual": "Column line drawing vibrating.",
+   "text": "STICK SHAKER",
+   "from": 14435,
+   "durationInFrames": 146,
+   "beats": [
+    {
+     "at": 43,
+     "visual": "Flap indicator to UP.",
+     "text": "FLAPS UP"
+    },
+    {
+     "at": 81,
+     "visual": "TRACE: red nose-down pulse.",
+     "text": "MCAS: NOSE DOWN"
+    }
+   ]
+  },
+  {
+   "n": 100,
+   "kind": "shot",
+   "chapter": "Flight 302",
+   "type": "2D",
+   "visual": "The November bulletin card returns, in the cockpit.",
+   "text": "THEY KNEW THE BULLETIN",
+   "from": 14581,
+   "durationInFrames": 60,
+   "beats": []
+  },
+  {
+   "n": 101,
+   "kind": "shot",
+   "chapter": "Flight 302",
+   "type": "2D",
+   "visual": "TRACE: two red pulses, then a mark.",
+   "text": "AFTER TWO PUSHES",
+   "from": 14641,
+   "durationInFrames": 120,
+   "beats": [
+    {
+     "at": 67,
+     "visual": "Console drawing: CUTOUT switches flip.",
+     "text": "ELECTRIC TRIM: CUT OUT"
+    }
+   ]
+  },
+  {
+   "n": 102,
+   "kind": "shot",
+   "chapter": "Flight 302",
+   "type": "2D",
+   "visual": "Speed tape climbing past the red overspeed band; TRIM gauge needle stuck well nose-down.",
+   "text": "VERY FAST · NOSE TRIMMED DOWN",
+   "from": 14761,
+   "durationInFrames": 122,
+   "beats": []
+  },
+  {
+   "n": 103,
+   "kind": "shot",
+   "chapter": "Flight 302",
+   "type": "2D",
+   "visual": "Trim wheel icon; arrow tries to turn it.",
+   "text": "THE TRIM WHEEL",
+   "from": 14883,
+   "durationInFrames": 97,
+   "beats": [
+    {
+     "at": 59,
+     "visual": "Lock icon on the wheel.",
+     "text": "IT WOULDN'T MOVE"
+    }
+   ]
+  },
+  {
+   "n": 104,
+   "kind": "shot",
+   "chapter": "Flight 302",
+   "type": "2D",
+   "visual": "Two column-force bars, both high; a timer runs 2+ minutes.",
+   "text": "BOTH PILOTS PULLING · > 2 MINUTES",
+   "from": 14980,
+   "durationInFrames": 131,
+   "beats": []
+  },
+  {
+   "n": 105,
+   "kind": "shot",
+   "chapter": "Flight 302",
+   "type": "2D",
+   "visual": "CUTOUT switches flip back to NORMAL.",
+   "text": "ELECTRIC TRIM BACK ON",
+   "from": 15111,
+   "durationInFrames": 98,
+   "beats": []
+  },
+  {
+   "n": 106,
+   "kind": "shot",
+   "chapter": "Flight 302",
+   "type": "2D",
+   "visual": "5-second countdown; one more red pulse on the TRACE.",
+   "text": "5 S LATER: MCAS AGAIN",
+   "from": 15210,
+   "durationInFrames": 85,
+   "beats": []
+  },
+  {
+   "n": 107,
+   "kind": "shot",
+   "chapter": "Flight 302",
+   "type": "2D",
+   "visual": "MAP: the flight line near Addis Ababa stops and fades to dashed. No aircraft, no impact.",
+   "text": "~5 MINUTES AFTER LIFTOFF",
+   "from": 15295,
+   "durationInFrames": 200,
+   "beats": []
+  },
+  {
+   "n": 108,
+   "kind": "pause",
+   "chapter": "Flight 302",
+   "type": "2D",
+   "visual": "Plain navy; a single line of text fades up and holds.",
+   "text": "157 PEOPLE",
+   "from": 15494,
+   "durationInFrames": 82,
+   "beats": []
+  },
+  {
+   "n": 109,
+   "kind": "shot",
+   "chapter": "Flight 302",
+   "type": "2D",
+   "visual": "Two report covers (EAIB, comments from NTSB/BEA) side by side; a balance scale tips slightly.",
+   "text": "INVESTIGATORS DISAGREE ON THE CREW'S HANDLING",
+   "from": 15577,
+   "durationInFrames": 217,
+   "beats": [
+    {
+     "at": 140,
+     "visual": "Both covers share one highlighted line: ERRONEOUS AOA → MCAS.",
+     "text": "NOT ON WHAT STARTED IT"
+    }
+   ]
+  },
+  {
+   "n": 110,
+   "kind": "shot",
+   "chapter": "Grounded",
+   "type": "2D",
+   "visual": "World map: China turns red first; MAX icons drop to the ground.",
+   "text": "MARCH 11, 2019 · CHINA GROUNDS THE MAX",
+   "from": 15794,
+   "durationInFrames": 155,
+   "beats": [
+    {
+     "at": 77,
+     "visual": "Europe and most countries turn red.",
+     "text": "THEN EUROPE · THEN ALMOST EVERYONE"
+    }
+   ]
+  },
+  {
+   "n": 111,
+   "kind": "shot",
+   "chapter": "Grounded",
+   "type": "2D",
+   "visual": "The U.S. turns red last; date tag.",
+   "text": "MARCH 13 · FAA, ONE OF THE LAST",
+   "from": 15949,
+   "durationInFrames": 135,
+   "beats": []
+  },
+  {
+   "n": 112,
+   "kind": "shot",
+   "chapter": "Grounded",
+   "type": "3D",
+   "visual": "Rows of parked MAX3D on a desert storage apron, engine covers on; slow aerial drift.",
+   "text": "387 MAXes · ALL ON THE GROUND",
+   "from": 16084,
+   "durationInFrames": 203,
+   "beats": [
+    {
+     "at": 131,
+     "visual": "Same shot, calendar tag counts months.",
+     "text": "20 MONTHS"
+    }
+   ]
+  },
+  {
+   "n": 113,
+   "kind": "shot",
+   "chapter": "Grounded",
+   "type": "2D",
+   "visual": "FORM: FINDINGS field, four lines.",
+   "text": "WHAT THE INVESTIGATIONS FOUND",
+   "from": 16287,
+   "durationInFrames": 133,
+   "beats": [
+    {
+     "at": 79,
+     "visual": "Finding 1 with the severity ladder icon.",
+     "text": "A HAZARD RATED TOO LOW"
+    }
+   ]
+  },
+  {
+   "n": 114,
+   "kind": "shot",
+   "chapter": "Grounded",
+   "type": "2D",
+   "visual": "Finding 2 with the v1/v2 mismatch icon.",
+   "text": "PAPERWORK DIDN'T FOLLOW THE DESIGN",
+   "from": 16420,
+   "durationInFrames": 191,
+   "beats": [
+    {
+     "at": 86,
+     "visual": "Finding 3: a stamp passed from a regulator hand to a manufacturer hand (generic icons, no logos).",
+     "text": "A REGULATOR THAT LEFT CHECKING TO BOEING"
+    }
+   ]
+  },
+  {
+   "n": 115,
+   "kind": "shot",
+   "chapter": "Grounded",
+   "type": "2D",
+   "visual": "Finding 4: a pilot-cap icon in shadow.",
+   "text": "PILOTS KEPT IN THE DARK",
+   "from": 16611,
+   "durationInFrames": 95,
+   "beats": []
+  },
+  {
+   "n": 116,
+   "kind": "shot",
+   "chapter": "Grounded",
+   "type": "2D",
+   "visual": "Org chart: the top box goes gray; date tag. No name, no face.",
+   "text": "DEC 2019 · CEO FIRED",
+   "from": 16706,
+   "durationInFrames": 97,
+   "beats": []
+  },
+  {
+   "n": 117,
+   "kind": "shot",
+   "chapter": "Grounded",
+   "type": "2D",
+   "visual": "Court building line drawing; money card: $2.5 BILLION; 'TWO EMPLOYEES MISLED THE REGULATOR'.",
+   "text": "2021 · CRIMINAL FRAUD CHARGE SETTLED · $2.5B",
+   "from": 16804,
+   "durationInFrames": 293,
+   "beats": []
+  },
+  {
+   "n": 118,
+   "kind": "shot",
+   "chapter": "Grounded",
+   "type": "2D",
+   "visual": "Pie of the $2.5B: big slice AIRLINES ($1.77B), fine, and FAMILIES.",
+   "text": "MOST → AIRLINES",
+   "from": 17097,
+   "durationInFrames": 124,
+   "beats": [
+    {
+     "at": 54,
+     "visual": "The FAMILIES slice highlights.",
+     "text": "$500M → THE FAMILIES"
+    }
+   ]
+  },
+  {
+   "n": 119,
+   "kind": "shot",
+   "chapter": "Grounded",
+   "type": "2D",
+   "visual": "Date box 2024; a small door-plug diagram on a different MAX (MAX 9) outline; map tag Oregon.",
+   "text": "2024 · DOOR PLUG · A DIFFERENT MAX",
+   "from": 17221,
+   "durationInFrames": 144,
+   "beats": []
+  },
+  {
+   "n": 120,
+   "kind": "shot",
+   "chapter": "Grounded",
+   "type": "2D",
+   "visual": "The 2021 settlement page gets a red 'BREACHED?' tag.",
+   "text": "PROSECUTORS: SETTLEMENT BROKEN",
+   "from": 17365,
+   "durationInFrames": 77,
+   "beats": []
+  },
+  {
+   "n": 121,
+   "kind": "shot",
+   "chapter": "Grounded",
+   "type": "2D",
+   "visual": "Timeline: GUILTY PLEA (2024) → REJECTED → NEW DEAL (2025).",
+   "text": "PLEA · REJECTED · NEW DEAL",
+   "from": 17441,
+   "durationInFrames": 112,
+   "beats": []
+  },
+  {
+   "n": 122,
+   "kind": "shot",
+   "chapter": "Grounded",
+   "type": "2D",
+   "visual": "Timeline: NOV 2025 · CASE DISMISSED.",
+   "text": "NOV 2025 · DISMISSED",
+   "from": 17554,
+   "durationInFrames": 112,
+   "beats": []
+  },
+  {
+   "n": 123,
+   "kind": "shot",
+   "chapter": "Grounded",
+   "type": "2D",
+   "visual": "Quote card (paraphrased) under the court drawing.",
+   "text": "JUDGE: NOT IN THE PUBLIC INTEREST, BUT NO POWER TO STOP IT (paraphrased)",
+   "from": 17666,
+   "durationInFrames": 116,
+   "beats": []
+  },
+  {
+   "n": 124,
+   "kind": "shot",
+   "chapter": "Grounded",
+   "type": "2D",
+   "visual": "Timeline: 2026 · APPEAL DENIED.",
+   "text": "2026 · APPEALS COURT: FAMILIES' BID DENIED",
+   "from": 17781,
+   "durationInFrames": 127,
+   "beats": []
+  },
+  {
+   "n": 125,
+   "kind": "shot",
+   "chapter": "The fix",
+   "type": "3D",
+   "visual": "MAX3D taxiing out in daylight, engine covers off; date tag.",
+   "text": "BACK IN SERVICE · END OF 2020",
+   "from": 17908,
+   "durationInFrames": 145,
+   "beats": [
+    {
+     "at": 106,
+     "visual": "Card: four-item fix list appears.",
+     "text": "WHAT CHANGED"
+    }
+   ]
+  },
+  {
+   "n": 126,
+   "kind": "shot",
+   "chapter": "The fix",
+   "type": "2D",
+   "visual": "Both vanes wire into MCAS now; a comparator symbol between them.",
+   "text": "1 · READS BOTH VANES",
+   "from": 18053,
+   "durationInFrames": 132,
+   "beats": [
+    {
+     "at": 67,
+     "visual": "The vanes disagree → MCAS box grays out, OFF.",
+     "text": "DISAGREE → DOES NOTHING"
+    }
+   ]
+  },
+  {
+   "n": 127,
+   "kind": "shot",
+   "chapter": "The fix",
+   "type": "2D",
+   "visual": "TRACE: one red pulse, then flat.",
+   "text": "2 · ONCE PER EVENT",
+   "from": 18185,
+   "durationInFrames": 92,
+   "beats": []
+  },
+  {
+   "n": 128,
+   "kind": "shot",
+   "chapter": "The fix",
+   "type": "2D",
+   "visual": "Column force bar vs. MCAS bar: the MCAS bar is capped below the pilot's.",
+   "text": "3 · NEVER STRONGER THAN THE PILOT",
+   "from": 18277,
+   "durationInFrames": 83,
+   "beats": []
+  },
+  {
+   "n": 129,
+   "kind": "shot",
+   "chapter": "The fix",
+   "type": "2D",
+   "visual": "The AOA DISAGREE message lights amber; price tag crossed out.",
+   "text": "4 · AOA DISAGREE: STANDARD, FREE",
+   "from": 18360,
+   "durationInFrames": 118,
+   "beats": []
+  },
+  {
+   "n": 130,
+   "kind": "shot",
+   "chapter": "The fix",
+   "type": "2D",
+   "visual": "Simulator box returns, now with a green check.",
+   "text": "SIMULATOR TRAINING: REQUIRED",
+   "from": 18478,
+   "durationInFrames": 86,
+   "beats": []
+  },
+  {
+   "n": 131,
+   "kind": "shot",
+   "chapter": "The fix",
+   "type": "2D",
+   "visual": "The four fixes with small $ tags.",
+   "text": "EVERY FIX WAS CHEAP",
+   "from": 18565,
+   "durationInFrames": 69,
+   "beats": []
+  },
+  {
+   "n": 132,
+   "kind": "shot",
+   "chapter": "The fix",
+   "type": "2D",
+   "visual": "Dates slide back to before 2017; the fix cards sit on the earlier side.",
+   "text": "ON THE TABLE BEFORE THE FIRST FLIGHT",
+   "from": 18634,
+   "durationInFrames": 122,
+   "beats": []
+  },
+  {
+   "n": 133,
+   "kind": "shot",
+   "chapter": "The single-sensor syndrome",
+   "type": "2D",
+   "visual": "FORM: DIAGNOSIS field.",
+   "text": "DIAGNOSIS",
+   "from": 18755,
+   "durationInFrames": 167,
+   "beats": [
+    {
+     "at": 49,
+     "visual": "Diagnosis title written in.",
+     "text": "THE SINGLE-SENSOR SYNDROME"
+    },
+    {
+     "at": 127,
+     "visual": "Five numbered blank lines.",
+     "text": "5 SYMPTOMS"
+    }
+   ]
+  },
+  {
+   "n": 134,
+   "kind": "shot",
+   "chapter": "The single-sensor syndrome",
+   "type": "2D",
+   "visual": "Symptom 1 tag.",
+   "text": "1",
+   "from": 18922,
+   "durationInFrames": 85,
+   "beats": [
+    {
+     "at": 16,
+     "visual": "The promise card writes into a blueprint.",
+     "text": "THE REQUIREMENT WROTE THE DESIGN"
+    }
+   ]
+  },
+  {
+   "n": 135,
+   "kind": "shot",
+   "chapter": "The single-sensor syndrome",
+   "type": "2D",
+   "visual": "Sales brochure line 'NO SIMULATOR TRAINING'.",
+   "text": "'NO SIMULATOR' — A SALES LINE",
+   "from": 19007,
+   "durationInFrames": 155,
+   "beats": [
+    {
+     "at": 82,
+     "visual": "The line turns into an engineering spec stamp.",
+     "text": "→ AN ENGINEERING CONSTRAINT"
+    }
+   ]
+  },
+  {
+   "n": 136,
+   "kind": "shot",
+   "chapter": "The single-sensor syndrome",
+   "type": "2D",
+   "visual": "Arrows from the stamp to: MCAS hidden, alert skipped.",
+   "text": "EVERY CHOICE PROTECTED THE PROMISE",
+   "from": 19162,
+   "durationInFrames": 162,
+   "beats": []
+  },
+  {
+   "n": 137,
+   "kind": "shot",
+   "chapter": "The single-sensor syndrome",
+   "type": "2D",
+   "visual": "Symptom 2 tag.",
+   "text": "2",
+   "from": 19324,
+   "durationInFrames": 100,
+   "beats": [
+    {
+     "at": 20,
+     "visual": "Wedge grows 0.6° → 2.5°; the analysis page stays small.",
+     "text": "THE FIX GREW, THE PAPERWORK DIDN'T"
+    }
+   ]
+  },
+  {
+   "n": 138,
+   "kind": "shot",
+   "chapter": "The single-sensor syndrome",
+   "type": "2D",
+   "visual": "Repeat loop arrow around the big wedge.",
+   "text": "SMALL PATCH → POWERFUL, REPEATING",
+   "from": 19425,
+   "durationInFrames": 131,
+   "beats": []
+  },
+  {
+   "n": 139,
+   "kind": "shot",
+   "chapter": "The single-sensor syndrome",
+   "type": "2D",
+   "visual": "The analysis page, still v1.",
+   "text": "ANALYSIS: STILL THE SMALL ONE",
+   "from": 19556,
+   "durationInFrames": 89,
+   "beats": []
+  },
+  {
+   "n": 140,
+   "kind": "shot",
+   "chapter": "The single-sensor syndrome",
+   "type": "2D",
+   "visual": "The analysis page slides into a frame.",
+   "text": "DESIGN CHANGES, RISK ASSESSMENT DOESN'T",
+   "from": 19645,
+   "durationInFrames": 194,
+   "beats": [
+    {
+     "at": 149,
+     "visual": "The framed page gets a souvenir-shop price tag.",
+     "text": "A SOUVENIR"
+    }
+   ]
+  },
+  {
+   "n": 141,
+   "kind": "shot",
+   "chapter": "The single-sensor syndrome",
+   "type": "2D",
+   "visual": "Symptom 3 tag.",
+   "text": "3",
+   "from": 19839,
+   "durationInFrames": 123,
+   "beats": [
+    {
+     "at": 20,
+     "visual": "The 3-second stopwatch and pilot cap.",
+     "text": "THE HUMAN AS BACKUP · 3-SECOND TIMER"
+    }
+   ]
+  },
+  {
+   "n": 142,
+   "kind": "shot",
+   "chapter": "The single-sensor syndrome",
+   "type": "2D",
+   "visual": "The pilot cap with a blank manual.",
+   "text": "A FAILURE THEY'D NEVER BEEN TOLD ABOUT",
+   "from": 19962,
+   "durationInFrames": 140,
+   "beats": []
+  },
+  {
+   "n": 143,
+   "kind": "shot",
+   "chapter": "The single-sensor syndrome",
+   "type": "2D",
+   "visual": "Symptom 4 tag.",
+   "text": "4",
+   "from": 20102,
+   "durationInFrames": 103,
+   "beats": [
+    {
+     "at": 21,
+     "visual": "A troubleshooting flowchart with a missing box.",
+     "text": "YOU CAN'T TROUBLESHOOT WHAT YOU DON'T KNOW EXISTS"
+    }
+   ]
+  },
+  {
+   "n": 144,
+   "kind": "shot",
+   "chapter": "The single-sensor syndrome",
+   "type": "2D",
+   "visual": "Pilot cap and wrench icons, both beside the blank box; the logbook page.",
+   "text": "NOT THE PILOTS · NOT THE MECHANICS",
+   "from": 20205,
+   "durationInFrames": 125,
+   "beats": []
+  },
+  {
+   "n": 145,
+   "kind": "shot",
+   "chapter": "The single-sensor syndrome",
+   "type": "2D",
+   "visual": "Symptom 5 tag.",
+   "text": "5",
+   "from": 20330,
+   "durationInFrames": 83,
+   "beats": [
+    {
+     "at": 19,
+     "visual": "A checklist signed by the same hand twice.",
+     "text": "THE CHECKER TRUSTED THE CHECKED"
+    }
+   ]
+  },
+  {
+   "n": 146,
+   "kind": "shot",
+   "chapter": "The single-sensor syndrome",
+   "type": "2D",
+   "visual": "Boeing reviews Boeing (two identical generic boxes); a question about the vane goes unasked.",
+   "text": "WHAT IF ONE VANE LIES?",
+   "from": 20412,
+   "durationInFrames": 211,
+   "beats": []
+  },
+  {
+   "n": 147,
+   "kind": "shot",
+   "chapter": "The single-sensor syndrome",
+   "type": "2D",
+   "visual": "Summary strip 1: two airplane outlines.",
+   "text": "TWO NEW AIRPLANES",
+   "from": 20623,
+   "durationInFrames": 237,
+   "beats": [
+    {
+     "at": 40,
+     "visual": "Strip 2: the number.",
+     "text": "346 PEOPLE"
+    },
+    {
+     "at": 105,
+     "visual": "Strip 3: the vane, small, glowing, with the hand outline.",
+     "text": "ONE SENSOR, NEVER DOUBLE-CHECKED"
+    }
+   ]
+  },
+  {
+   "n": 148,
+   "kind": "shot",
+   "chapter": "The single-sensor syndrome",
+   "type": "2D",
+   "visual": "Like-and-subscribe card with the click demo.",
+   "text": "LIKE & SUBSCRIBE",
+   "from": 20860,
+   "durationInFrames": 153,
+   "beats": []
+  },
+  {
+   "n": 149,
+   "kind": "shot",
+   "chapter": "The single-sensor syndrome",
+   "type": "End card",
+   "visual": "Calm toon sky at dawn, an empty horizon over still water; text fades up, then 20 s of plain end-screen space with the music fading.",
+   "text": "LION AIR 610 · ETHIOPIAN 302 · IN MEMORY OF THE 346 PEOPLE ON BOARD",
+   "from": 21013,
+   "durationInFrames": 905,
+   "beats": []
+  }
+ ]
+}
