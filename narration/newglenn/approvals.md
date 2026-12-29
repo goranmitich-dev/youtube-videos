@@ -42,6 +42,7 @@
 
 - 2026-12-28: model table sheet (24 views) and desk sheet (20 views) sent. No answer yet on the table.
 - 2026-12-28, owner, typed, on the desk sheet: **"the desk set looks too old fashioned.... try something more modern and more brightly lit"**. Desk set being reworked: modern bright room in daylight, contemporary desk, clean white paper props; all wording and prop names kept.
+- 2026-12-28: engine sheet (18 views) and launch pad sheet (12 views) sent; the pad was sent as not ready for approval (fireball, hotfire, hangar and daytime look still weak). Reworked desk sheet sent (bright modern office in daylight, light oak desk, sans-serif paper props). **Waiting for the owner: approval of the engine, model table and desk sets; the launch pad follows.**
 
 ## Standing approval: RunPod pod starts (video 18)
 
