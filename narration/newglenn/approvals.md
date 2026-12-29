@@ -54,6 +54,7 @@
 ## Previs (chapter by chapter)
 
 - 2026-12-29: **chapter 4 ("The engine: elegant and slightly terrifying", 19 shots, 101 s) previs sent** to the owner: `out/newglenn/newglenn-previs-ch04-engine.mp4` (quarter-size Blender frames enlarged, real narration and captions). Built by `blender/newglenn/ch04.py` with the shared `seq.py`; `bash blender/newglenn/previs.sh ch04`. Measured: 33.6 min for 3,044 frames on the desktop (0.66 s/frame), 1.1 min to assemble. flicker-check: 12 hits, all camera cuts. Narration sync checked against the voiceover (0.0 s offset). Waiting for the owner: notes or approval of this chapter.
+- 2026-12-29: **owner approved the chapter 4 previs** (reply: "Approve chapter 4", to "Do you approve the engine chapter previs?"). Flagged to the owner with it, to be touched up as previs before any pod render: the cramped "HOT, HIGH-PRESSURE GAS" label, the pale main-chamber burn, the weak Texas explosion, the too-small "PRESS REPORTS" tag, plain dials. Changed shots go back to the owner before their frames go to the pod.
 
 ## Standing approval: RunPod pod starts (video 18)
 
