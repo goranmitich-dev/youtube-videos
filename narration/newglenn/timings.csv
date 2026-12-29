@@ -52,3 +52,8 @@ started,machine,host,cores,step,concurrency,seconds,units,unit,rate,status,comma
 2026-12-29 09:01,desktop,Mitich_Home,20,previs-ch10-pad_after-2,,1201.2,251,frames,0.2 fps,exit 1,"C:\Program Files\Git\bin\bash.exe blender/newglenn/previs.sh ch10 --scene pad_after --jobs 1"
 2026-12-29 09:24,desktop,Mitich_Home,20,previs-ch10-pad_hangar,,523.3,205,frames,0.4 fps,exit 1,"C:\Program Files\Git\bin\bash.exe blender/newglenn/previs.sh ch10 --scene pad_hangar --jobs 1"
 2026-12-29 09:24,desktop,Mitich_Home,20,assemble-previs-ch08,6,651.0,4098,frames,6.3 fps,ok,"npx remotion render NewGlennPrevis-ch08 out/newglenn/previs-ch08.mp4 --concurrency=6 --timeout=240000 --offthreadvideo-cache-size-in-bytes=1073741824 --log=error"
+2026-12-29 09:34,desktop,Mitich_Home,20,previs-ch10-pad_night-156,,532.3,151,frames,0.3 fps,ok,"C:\Program Files\Git\bin\bash.exe C:/Users/goran/AppData/Local/Temp/claude/s/470672975384/scratchpad/ch10tools/render156.sh"
+2026-12-29 09:22,desktop,Mitich_Home,20,previs-ch10-pad_night-149-150,,1865.6,269,frames,0.1 fps,exit 1,"C:\Program Files\Git\bin\bash.exe blender/newglenn/previs.sh ch10 --shot 149-150 --jobs 1"
+2026-12-29 09:46,desktop,Mitich_Home,20,previs-ch10-pad_hangar-2,,542.3,205,frames,0.4 fps,ok,"C:\Program Files\Git\bin\bash.exe blender/newglenn/previs.sh ch10 --scene pad_hangar --jobs 1"
+2026-12-29 09:53,desktop,Mitich_Home,20,previs-ch07-shot83,,520.4,190,frames,0.4 fps,ok,"C:\Program Files\Git\bin\bash.exe blender/newglenn/previs.sh ch07 --shot 83 --no-build --jobs 1"
+2026-12-29 10:03,desktop,Mitich_Home,20,assemble-previs-ch07-v2,8,175.6,1701,frames,9.7 fps,ok,"npx remotion render NewGlennPrevis-ch07 out/newglenn/previs-ch07.mp4 --concurrency=8 --timeout=240000 --offthreadvideo-cache-size-in-bytes=1073741824 --log=error"

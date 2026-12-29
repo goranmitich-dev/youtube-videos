@@ -261,6 +261,13 @@ def padlab():
     return dict(follow=True, depth=3.0, edge=0.06, mat=seq.label_mat(1.0))
 
 
+def skylab(bright=2.0, rim=0.12):
+    """Label settings for words that stand over the pale morning sky (shot 83, a trial for the other daytime pad
+    shots): as padlab(), but the letters are thin plates (no fat sides when they sit far off the lens axis), they
+    glow brighter than the sky, and the dark rim is twice as wide, so it reads as a dark outline at 480 x 270."""
+    return dict(follow=True, depth=3.0, edge=rim, thick=0.03, mat=seq.label_mat(bright))
+
+
 def telescope(name, col, mat, stages=4, r0=0.80, r1=0.42):
     """A telescoping cylinder one unit long along +Y, `stages` tubes each thinner than the last with a collar at its
     end. A Stretch To constraint pulls it out to its target: every stage grows with it."""
@@ -427,20 +434,31 @@ def scene_pad_gone(scene):
     seq.set_linear(car, {s.a}, "location")               # at speed from the cut, easing to a stop
     seq.keys(arm, "rotation_euler", [(s.a, (0, rad(90), 0)), (f_lift, (0, rad(90), 0)), (f_up, (0, 0, 0))])
     vkeys([g_te, gw_te, g_ram, gw_lt], "fade", [(f_fade, 1.0), (f_gone, 0.0)])
-    # the camera: one move from the roadside. It travels with the machine, lets it come to rest at the table, then
-    # pulls back and tilts up with the rising rocket. The key before the cut keeps it moving at the cut.
-    cam = seq.Cam(scene, "cam_83", lens=35, clip=PAD_CLIP).cut(s.a)
+    # the camera: one move, and no floodlight mast or shed between it and the machine at any frame. It flies along
+    # behind the rocket's nose INSIDE the row of masts (they stand 75 m off the road; the camera keeps 60-76 m off it),
+    # the pad and its tower ahead, and high enough that the masts across the road stand clear above the rocket; as
+    # the machine stops it slips out of the row just west of the mast at (95, -75), so that mast is never between the
+    # lens and the outline, then backs away to the south and climbs while the rocket is stood up. Checked frame by
+    # frame against the masts' and sheds' positions in pad.py and pad_fx.py; a wide lens (24 mm) because the row of
+    # masts keeps the camera close. The key before the cut keeps it moving at the cut.
+    L = 24
+    cam = seq.Cam(scene, "cam_83", lens=L, clip=PAD_CLIP).cut(s.a)
     cam.path([
-        (s.a - 30, look((262.0, -140.0, 20.0), (X0 + 96.0, 0.0, 13.0), lens=35)),
-        (f_roll, look((152.0, -152.0, 24.0), (X1 + 52.0, 0.0, 14.0))),
-        (f_stop, look((114.0, -168.0, 28.0), (44.0, 0.0, 18.0))),
-        (f_up, look((128.0, -236.0, 40.0), (-14.0, 0.0, 62.0))),
-        (s.last, look((131.0, -246.0, 42.0), (-16.0, 0.0, 64.0))),
+        (s.a - 30, look((334.0, -60.0, 36.0), (X0 + 112.0, 0.0, 15.6), lens=L)),
+        (s.a, look((286.0, -60.0, 36.0), (X0 + 64.0, 0.0, 15.6), lens=L)),
+        (f_roll, look((188.0, -61.0, 36.0), (X1 + 66.0, 0.0, 15.6), lens=L)),
+        (f_roll + 26, look((144.0, -66.0, 37.0), (84.0, 0.0, 16.0), lens=L)),
+        (f_stop - 4, look((86.0, -76.0, 40.0), (64.0, 0.0, 20.0), lens=L)),       # abeam: the whole machine, at rest
+        (f_lift + 6, look((79.0, -100.0, 49.0), (60.0, 0.0, 29.0), lens=L)),
+        (f_lift + 21, look((73.0, -148.0, 61.0), (63.0, 0.0, 47.0), lens=L)),     # the rocket half way up
+        (f_up, look((70.0, -168.0, 74.0), (44.0, 0.0, 54.0), lens=L)),
+        (s.last, look((68.0, -180.0, 79.0), (40.0, 0.0, 54.0), lens=L)),
     ])
-    kw = dict(align="LEFT", col=col, **padlab())
-    seq.labels(cam, s.a + 20, s.text, s.a + 3, hide=s.b, cut=True, x=-0.845, y=0.405, size=0.054, name="erector", **kw)
-    seq.labels(cam, b_carry.f + 10, b_carry.text, b_carry.f - 2, hide=b_stand.f - 3, x=-0.845, y=0.328, size=0.050, name="carries", **kw)
-    seq.labels(cam, b_stand.f + 10, b_stand.text, b_stand.f - 1, hide=s.b, cut=True, x=-0.845, y=0.328, size=0.050, name="stands", **kw)
+    # the words stand top right, over the open sky above the machine; the rising rocket passes left of them
+    kw = dict(align="RIGHT", col=col, **skylab())
+    seq.labels(cam, s.a + 20, s.text, s.a + 3, hide=s.b, cut=True, x=0.845, y=0.400, size=0.066, name="erector", **kw)
+    seq.labels(cam, b_carry.f + 10, b_carry.text, b_carry.f - 2, hide=b_stand.f - 3, x=0.845, y=0.312, size=0.058, name="carries", **kw)
+    seq.labels(cam, b_stand.f + 10, b_stand.text, b_stand.f - 1, hide=s.b, cut=True, x=0.845, y=0.312, size=0.058, name="stands", **kw)
 
 
 # ============================================================================= pad_left: shots 84, 85, 86, 92
