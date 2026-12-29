@@ -95,6 +95,7 @@
   - Measured: table shots 3.8–5.1 s/frame at previs quality with nine chapters rendering at once; rendering took from 12:34 to about 13:35; assemblies 2–36 min each depending on load.
   - Left as they are and told to the owner: chapter 6 shot 70 (the new desk at night, dark on purpose) and the engine-set shots with dark backgrounds (ch04, ch07 shot 91, ch08 shots 105–109, ch09), which are the approved engine set. Waiting for the owner: approval of the ten clips.
 - 2026-12-29: **previs approved by the owner, all ten chapters**, on the list of the ten current clips (ch01 v2, ch02 v2, ch03, ch04 v3, ch05 v3, ch06 v2, ch07 v4, ch08 v3, ch09 v2, ch10 v3): "Approve all ten". Full-size frames of every chapter may now go to a pod under the standing approval below.
+- 2026-12-29: **title card built and sent** (it was black in the approved previs): chapter 1's last shot (shot 10, frames 1310–1416, 3.6 s, music only) is now the night pad from farther back with a slow push (`ch01.py`, scene `pad_title`, 107 new frames) under 2D lettering "NEW GLENN / ONE VALVE, ONE LAUNCH PAD" (`src/newglenn/shots/Title.tsx`, the channel's title style). Still `out/newglenn/sets/title_card_previs.png` and clip `out/newglenn/newglenn-previs-ch01-opening-v3.mp4` sent. Waiting for the owner; these 107 frames stay off the pod until then.
 
 ## Standing approval: RunPod pod starts (video 18)
 
@@ -105,3 +106,4 @@
 | Date | Pod | Price/hr | Minutes | Cost | Running total |
 |---|---|---|---|---|---|
 | 2026-12-29 01:21–01:31 | RTX 4090 ×1, "render-ch04" (PyTorch template, 50 GB disk): chapter 4 frames 0–378 (shots 31–33, approved previs) at full size; stopped and terminated, Pods page empty | $0.90 | 10 | $0.11 (balance $9.86 → $9.75) | $0.11 |
+| 2026-12-29 14:06– | RTX 4090 ×1, "render-newglenn" (id lrgocg2rzvan3i, Secure cloud, PyTorch template, 100 GB disk): all ten chapters at full size, previs approved ("Approve all ten"); the new title shot (chapter 1 frames 1310–1416) held back until its previs is approved. Started under the standing approval after the 4090 was out of capacity for about 25 minutes. RunPod balance before the start: $9.73 | $0.90 | running | | |

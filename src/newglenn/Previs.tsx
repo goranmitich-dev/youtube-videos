@@ -4,6 +4,7 @@ import { Audio } from "@remotion/media";
 import { NewGlennCaptions } from "./Captions";
 import { chapters, FPS, segments } from "./data";
 import { NewGlennCardAudio, NewGlennCards } from "./shots/Cards";
+import { NewGlennTitle } from "./shots/Title";
 
 /**
  * Previs of one chapter: the Blender scenes rendered small on the desktop (blender/newglenn/previs.sh chNN),
@@ -12,6 +13,7 @@ import { NewGlennCardAudio, NewGlennCards } from "./shots/Cards";
  *
  * The 2D card shots (like and subscribe, the comment card) are not in the Blender clips, which are black
  * there: they are drawn here by src/newglenn/shots/Cards.tsx, over the clip's last frame before the card.
+ * The title (src/newglenn/shots/Title.tsx) is 2D lettering over the clip's own night-pad shot.
  */
 export const Voiceover: React.FC = () => (
   <>
@@ -41,6 +43,7 @@ const Previs: React.FC<{ chapter: number }> = ({ chapter }) => {
             </Freeze>
           )}
         />
+        <NewGlennTitle from={c.from} to={to} />
       </Sequence>
       <Sequence from={-c.from} layout="none">
         <NewGlennCaptions />

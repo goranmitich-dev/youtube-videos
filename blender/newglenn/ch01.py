@@ -602,14 +602,22 @@ def scene_desk_report(scene):
     ])
 
 
-# ============================================================================= black: shot 10 (the 2D title card)
+# ============================================================================= pad at night again: shot 10 (under the 2D title)
 
 
-def scene_black(scene):
-    """Nothing to render: Remotion lays the title card over these frames. An empty scene with a black sky."""
-    e2f.world(scene, (0.0, 0.0, 0.0), 0.0)
-    scene.cycles.samples = 1
-    seq.shot_cam(scene, S(10), pose((0.0, 0.0, 0.0), 90.0, 5.0, 0.0, lens=35))
+def scene_pad_title(scene):
+    """Shot 10, music only: the night pad from farther back, the rocket in its floodlights in the right third of the
+    picture, and a slow push. Remotion lays the 2D title over the dark sky on the left (src/newglenn/shots/Title.tsx),
+    so nothing bright may stand there and the scene has no letters of its own."""
+    pad_scene(scene, "NIGHT")
+    s = S(10)
+    drift_noise(bpy.data.materials["vapor"], s.a, s.b, (-2.7, 0.4, -0.5))
+    drift_noise(bpy.data.materials["vapor_vent"], s.a, s.b, (-3.6, 0.6, -0.6))
+    T = TITLE_TARGET
+    seq.shot_cam(scene, s, pose(T, -66.0, 262.0, -44.0, lens=24), pose(T, -68.0, 244.0, -44.2), clip=PAD_CLIP)
+
+
+TITLE_TARGET = (84.0, -37.0, 50.0)   # left of the rocket as the camera sees it, so the rocket stands right of center
 
 
 # ============================================================================= the scenes
@@ -621,7 +629,7 @@ SCENES = [
     seq.Scene("table_coast", (6,), scene_table_coast, "TABLE"),
     seq.Scene("desk_story", (7, 8), scene_desk_story, "DESK"),
     seq.Scene("desk_report", (9,), scene_desk_report, "DESK"),
-    seq.Scene("black", (10,), scene_black, "BLACK"),
+    seq.Scene("pad_title", (10,), scene_pad_title, "PAD"),
 ]
 
 if __name__ == "__main__":
