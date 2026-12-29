@@ -1,0 +1,52 @@
+TITLE
+New Glenn Was Cleared to Fly. Six Days Later It Blew Up Its Only Launch Pad.
+
+TITLE ALTERNATIVES
+- Six Days After It Was Cleared to Fly, New Glenn Exploded on the Pad
+- One Valve, One Launch Pad: The New Glenn Explosion, an Engineer's Post-Mortem
+
+DESCRIPTION
+On the evening of May 28, 2026, a rocket as tall as a thirty-story building stood on a launch pad at Cape Canaveral. It wasn't going anywhere. This was a test: light the seven engines briefly, with the rocket held down, then shut them off. The engines lit. Then the whole rocket exploded.
+
+Nobody was hurt. But six days earlier that rocket had been cleared to fly again, and the pad under it was the only one the company had.
+
+This is an engineer's post-mortem of the project around the explosion: how the engine works, what the company says started the failure (one valve, on one of seven engines), why a test was run on equipment that couldn't be replaced, and what happens to a schedule when the date is promised before the cause is known.
+
+One warning: this case isn't closed. There is no official report. The cause given here is Blue Origin's own finding, and the video says plainly what is still not public. Facts are as of the end of 2026.
+
+Chapters
+0:00 May 28, 2026: the rocket explodes on the pad
+0:47 Three flights, one of them clean
+1:57 Cleared to fly again
+2:21 How the BE-4 engine works
+4:03 The hotfire: a rehearsal with real fire
+5:14 Nine p.m.: the "anomaly"
+6:21 One launch pad: what was lost
+7:17 "Before the end of this year"
+9:34 What we still don't know
+10:31 The one-pad syndrome
+
+Sources
+- Blue Origin, "GS1-3 Hotfire Updates" (updates from May 28 to November 10, 2026): https://www.blueorigin.com/news/gs1-3-hotfire-updates
+- Blue Origin, "New Glenn Return to Flight" (June 30, 2026): https://www.blueorigin.com/news/new-glenn-return-to-flight
+- Dave Limp (Blue Origin CEO) on X, June 1, 2026: https://x.com/davill/status/2061655383610114124
+- Dave Limp on X, August 5, 2026: https://x.com/davill/status/2085074404627915059
+- Jared Isaacman (NASA Administrator) on X, May 29, 2026: https://x.com/NASAAdmin/status/2060186268772835475
+- Spaceflight Now, May 29, 2026: https://spaceflightnow.com/2026/05/29/blue-origins-new-glenn-rocket-explodes-during-prelaunch-testing-at-cape-canaveral/
+- Spaceflight Now, August 6, 2026: https://spaceflightnow.com/2026/08/06/blue-origin-identifies-engine-issue-behind-new-glenn-explosion/
+- CBS News, May 29, 2026: https://www.cbsnews.com/news/blue-origin-explosion-threatens-delays-for-nasas-moon-program/
+- AP via PBS NewsHour, May 29, 2026: https://www.pbs.org/newshour/science/blue-origin-rocket-explodes-on-the-launch-pad-during-an-engine-firing-test
+- The FAA's statements are as quoted in the coverage above. The FAA said the test was not a licensed activity, so the investigation is the company's own.
+
+All visuals are original 3D animation. The rocket, the pad and the engine on screen are our own models, not footage or photos, and they are simplified.
+
+Music: "Echoes of Time v2" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
+
+Narration voice is AI-generated.
+
+Have a question about this video, or an idea for the next one? Drop me a comment. I love to hear from viewers.
+
+#NewGlenn #BlueOrigin #EngineeringFailure
+
+TAGS
+Engineered to Fail, New Glenn, Blue Origin, New Glenn explosion, rocket explosion, launch pad explosion, BE-4 engine, hotfire test, rocket engine test, Launch Complex 36, Cape Canaveral, rocket engine, oxygen valve, post-mortem, engineering failure, Jeff Bezos, Moon lander, Amazon satellites, FAA, space launch, rocket science, what went wrong

@@ -19,11 +19,13 @@ import { cueVolume, MUSIC_FILE, MUSIC_FRAMES, musicPasses, musicPassVolume, SFX_
  * "final": the full-size GPU renders (public/newglenn/r3d/chNN.mp4). Switch to "final" when all ten exist.
  */
 export const CLIPS = "previs" as "previs" | "final";
+/** While the full-size clips arrive: the chapters whose final clip is already in place (used when CLIPS is "previs"). */
+const FINAL_SO_FAR: readonly number[] = [3];
 
 /** The clip of a chapter (1–10). Frame 0 of the clip is the chapter's first video frame. */
 export const chapterClip = (chapter: number): string => {
   const id = `ch${String(chapter).padStart(2, "0")}`;
-  return staticFile(`newglenn/r3d/${CLIPS === "final" ? id : `previs-${id}`}.mp4`);
+  return staticFile(`newglenn/r3d/${CLIPS === "final" || FINAL_SO_FAR.includes(chapter) ? id : `previs-${id}`}.mp4`);
 };
 
 /** Index of the chapter a video frame belongs to. */
