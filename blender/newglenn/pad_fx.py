@@ -141,9 +141,10 @@ def glow_ball(name, loc, radius, mat, col, squash=1.0):
     return o
 
 
-def mat_flame(name, x0, x1, hot=(0.75, 0.86, 1.0), cool=(1.0, 0.45, 0.12), strength=60.0, power=1.6, diamonds=0.0):
+def mat_flame(name, x0, x1, hot=(0.75, 0.86, 1.0), cool=(1.0, 0.45, 0.12), strength=60.0, power=1.6, diamonds=0.0, streak=0.0):
     """An exhaust plume on a lathe (object X runs along it from x0 to x1): hot at the nozzle, cooler and thinner
-    toward the end, see-through at the edge. diamonds > 0 adds shock diamonds at that spacing in meters."""
+    toward the end, see-through at the edge. diamonds > 0 adds shock diamonds at that spacing in meters; streak
+    (0..1) tears it into separate tongues of flame with gaps between them."""
     mat, nd, out = _bare(name)
     sep = P._sep(nd, e2f.object_coords(nd))
     t = nd.math("DIVIDE", nd.math("SUBTRACT", sep["X"], x0), x1 - x0, clamp=True)
@@ -155,6 +156,9 @@ def mat_flame(name, x0, x1, hot=(0.75, 0.86, 1.0), cool=(1.0, 0.45, 0.12), stren
         s = nd.math("MULTIPLY", s, nd.math("ADD", 0.6, nd.math("MULTIPLY", nd.math("POWER", nd.math("ABSOLUTE", nd.math("SINE", nd.math("MULTIPLY", sep["X"], math.pi / diamonds))), 3.0), 1.4)))
     wisp = nd.noise(1.0, 4.0, 0.6, P._map(nd, e2f.object_coords(nd), (0.25, 1.6, 1.6)))
     k = nd.math("MULTIPLY", k, nd.math("ADD", 0.65, nd.math("MULTIPLY", wisp, 0.7)), clamp=True)
+    if streak:
+        tong = nd.ramp(nd.noise(0.35, 5.0, 0.65, P._map(nd, e2f.object_coords(nd), (0.2, 1.0, 1.0))), [(0.40, e2f.gray(0)), (0.70, e2f.gray(1))])
+        k = nd.math("MULTIPLY", k, nd.math("ADD", 1.0 - streak, nd.math("MULTIPLY", tong, streak)))
     em = nd.new("ShaderNodeEmission")
     nd.l.new(nd.mix(nd.math("POWER", t, 0.7), e2f.rgba(*hot), e2f.rgba(*cool)), em.inputs["Color"])
     nd.l.new(s, em.inputs["Strength"])
@@ -432,8 +436,8 @@ def ghosts(pad, te_angle=14.0, color=(0.45, 0.85, 1.0), strength=1.0):
     moved, turned and faded by a sequence."""
     col = e2f.collection("ghosts")
     M = pad["M"]
-    g = mat_ghost("ghost", color, 5.0 * strength)
-    gw = mat_ghost_wire("ghost_wire", color, 2.6 * strength)
+    g = mat_ghost("ghost", color, 8.0 * strength)
+    gw = mat_ghost_wire("ghost_wire", color, 4.2 * strength)
     rk = P.build_rocket(col, M)
     rk.name = "ghost_rocket"
     ghostify([rk], g)
@@ -619,10 +623,10 @@ def hotfire(pad, power=1.0):
         P.vlathe(f"flame_{i}", [(-2.4, 0.0), (-2.4, 0.90), (-3.4, 1.05), (-5.0, 0.95), (-7.0, 1.10), (ze - 2.3, 1.5), (ze - 2.3, 0.0)], 32, col, [flame], loc=(x, y, DECK_Z - 0.25)).visible_shadow = False
         P.vlathe(f"flame_core_{i}", [(-2.2, 0.0), (-2.2, 0.50), (-5.0, 0.34), (-8.5, 0.16), (-8.5, 0.0)], 24, col, [core], loc=(x, y, DECK_Z - 0.25)).visible_shadow = False
     # the jet along the trench: a lathe lying along -Y, climbing the ramp and leaving it
-    jet = mat_flame("flame_jet", 0.0, 120.0, hot=(1.0, 0.52, 0.18), cool=(1.0, 0.28, 0.05), strength=1.7 * power, power=1.2)
-    j = e2f.lathe("flame_jet", [(0.0, 0.0), (0.0, 3.2), (10.0, 4.6), (40.0, 5.6), (80.0, 9.0), (120.0, 13.0), (120.0, 0.0)], 40, col, [jet])
-    j.location = (0, -4.0, -3.6)
-    j.rotation_euler = (0, math.radians(-7.0), math.radians(-90))
+    jet = mat_flame("flame_jet", 0.0, 120.0, hot=(1.0, 0.52, 0.18), cool=(1.0, 0.28, 0.05), strength=4.0 * power, power=1.2, streak=0.92)
+    j = e2f.lathe("flame_jet", [(0.0, 0.0), (0.0, 2.6), (10.0, 3.0), (40.0, 3.4), (80.0, 7.5), (120.0, 12.0), (120.0, 0.0)], 40, col, [jet])
+    j.location = (0, -4.0, -4.3)
+    j.rotation_euler = (0, math.radians(-3.0), math.radians(-90))
     j.visible_shadow = False
     for name, loc, pw, color, rad in (("fire_key", (0, 0, -3.0), 1.5e4, (1.0, 0.74, 0.46), 3.0), ("fire_trench", (0, -24, -1.0), 1.2e4, (1.0, 0.62, 0.30), 4.0),
                                      ("fire_far", (0, -110, 14.0), 7.0e5, (1.0, 0.60, 0.30), 10.0)):
@@ -793,9 +797,9 @@ def fireball(pad, power=1.0, center=(0.0, 0.0, 0.0)):
     glow_ball("fire_halo_a", (cx, cy, cz + 110), 330, mat_glow("fire_halo_a", (1.0, 0.36, 0.08), 0.14 * power, 3.2), col, 1.0)
     glow_ball("fire_halo_b", (cx, cy, cz + 100), 620, mat_glow("fire_halo_b", (1.0, 0.30, 0.07), 0.022 * power, 3.0), col, 0.8)
     # burning scraps thrown out on arcs, each with a bright head
-    spark, _ = e2f.mat_emission("spark", (1.0, 0.42, 0.10), 6.0 * power)
+    spark, _ = e2f.mat_emission("spark", (1.0, 0.42, 0.10), 3.0 * power)
     g = Geo()
-    for k in range(16):
+    for k in range(7):
         az = rng.uniform(0, 2 * np.pi)
         el = rng.uniform(0.35, 1.3)
         v = rng.uniform(70, 120)
