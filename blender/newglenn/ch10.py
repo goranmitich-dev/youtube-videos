@@ -126,6 +126,38 @@ def table_words(col):
     return dict(col=col, edge=0.05, mat=seq.label_mat(0.9))
 
 
+def ink_words(col):
+    """Options for seq.labels over the bright table room's light wall and light oak: near-black letters, no rim
+    (white letters do not read there). The same ink as shot 150's hall."""
+    return dict(col=col, mat=bpy.data.materials.get("label_ink") or e2f.mat_plain("label_ink", HALL_INK, rough=0.9))
+
+
+def ground_ring(col, name, at, radius, width, height, mat, seg=96):
+    """A flat ring lying on a model's ground around `at` (x, y): height(x, y) gives each point's z. Its origin is at
+    the middle, so a scale from 0 grows it outward from there."""
+    import bmesh
+    cx, cy = at
+    z0 = height(cx, cy)
+    bm = bmesh.new()
+    inner, outer = [], []
+    for i in range(seg):
+        a = 2.0 * math.pi * i / seg
+        for r, ring in ((radius - width / 2, inner), (radius + width / 2, outer)):
+            x, y = r * math.cos(a), r * math.sin(a)
+            ring.append(bm.verts.new((x, y, height(cx + x, cy + y) - z0)))
+    for i in range(seg):
+        j = (i + 1) % seg
+        bm.faces.new((inner[i], outer[i], outer[j], inner[j]))
+    me = bpy.data.meshes.new(name)
+    bm.to_mesh(me)
+    bm.free()
+    me.materials.append(mat)
+    ob = bpy.data.objects.new(name, me)
+    ob.location = (cx, cy, z0)
+    col.objects.link(ob)
+    return ob
+
+
 def padlab():
     """Label settings on the pad: letters riding with the camera, bright, with a dark rim. As in ch08."""
     return dict(follow=True, depth=3.0, edge=0.08, mat=seq.label_mat(1.0))
@@ -584,6 +616,7 @@ def scene_table_coast(scene):
     col = bpy.data.collections["table"]
     px, py, pz = coast["pad_xyz"]
     s135, s153 = S(135), S(153)
+    coast["lamp"]["light"].visible_glossy = False         # the little lamp's own light mirrored in the model's sea as a white blob (shot 153's first frames)
 
     # ---- shot 135: the brass marker numbered 1 is set down on the island beside the pad
     s = s135
@@ -596,26 +629,34 @@ def scene_table_coast(scene):
     seq.slide(mk, s.a - 8, s.a + 14, (0.0, -0.02, 0.36))
     seq.cut_off(mk, s.b)
     cam = seq.shot_cam(scene, s, pose((px - 0.050, py - 0.006, 0.048), 83.0, 0.68, 0.25, lens=50, fstop=4.0), pose((px - 0.052, py - 0.008, 0.052), 79.0, 0.58, 0.21, lens=50, fstop=4.0))
-    lab = seq.labels(cam, s.a + 30, words, W("one", s.a + 10) - 4, hide=s.b, cut=True, x=0.0, y=0.375, size=0.058, near=0.03, name="everything", follow=True, **table_words(col))
+    lab = seq.labels(cam, s.a + 30, words, W("one", s.a + 10) - 4, hide=s.b, cut=True, x=0.0, y=0.375, size=0.058, near=0.03, name="everything", follow=True, **ink_words(col))     # over the light wall: ink letters
     no_mirror(lab)
     ride_focus(cam, lab, s.a, s.last, name="everything_dolly")
 
-    # ---- shot 153: the same model, one pad, one pin; the camera rises and the room's light goes down, until the
-    #      pad's little lamp is a single point of light on a long dark shore
+    # ---- shot 153: the same model, one pad, one pin, in the bright room; the camera rises until the whole long shore
+    #      is in view with the pad in the middle of it. Nothing is dimmed: the pad is the one marked point because a
+    #      thin red ring (the pin's red) grows on the ground around it and its own little lamp warms up, the only
+    #      warm light on the shore.
     s = s153
-    assert s.text == "THE ONE PAD IS STILL ONE PAD"
+    two = said(["THE ONE PAD", "IS STILL ONE PAD"], s.text)
     cam = seq.Cam(scene, "cam_153", lens=35, fstop=5.6).cut(s.a)
     low = pose((px - 0.010, py - 0.010, 0.020), 86.0, 0.56, 0.40, lens=35, fstop=5.6)
-    high = pose((0.03, -0.03, 0.0), 89.0, 0.26, 1.50, lens=35, fstop=5.6)
+    high = pose((px - 0.02, py - 0.05, 0.0), 89.0, 0.26, 1.62, lens=35, fstop=5.6)
     cam.path([(s.a - 14, seq.nudge(low, push=0.06)), (s.a, low), (s.last, high)])
-    for name in ("fill", "rim", "soft"):
-        li = bpy.data.objects[name].data
-        e = li.energy
-        seq.keys(li, "energy", [(s.a - 1, e), (s.a, e * 0.60), (s.last - 6, e * 0.13)])
-        seq.set_linear(li, {s.a - 1}, "energy")
-    lab = seq.labels(cam, s.a + 30, s.text, W("the", s.a) + 4, hide=None, x=0.0, y=0.385, size=0.056, near=0.03, name="stillone", follow=True, **table_words(col))
+    ground = lambda x, y: max(tm._coast_height(x, y), tm.SEA_Z + 0.0046) + 0.0030      # over the land, the road and the water's edge
+    ring = ground_ring(col, "one_pad_ring", (px, py), RING_R, RING_W, ground, tm.mats()["pin_red"])
+    e2f.visible(ring, s.a + 10, None)
+    seq.keys(ring, "scale", [(s.a + 10, (0.0, 0.0, 1.0)), (s.a + 30, (1.0, 1.0, 1.0))])
+    li = coast["lamp"]["light"].data
+    seq.keys(li, "energy", [(s.a - 1, li.energy), (s.a + 8, li.energy), (s.last - 8, li.energy * LAMP_UP)])
+    lab = seq.labels(cam, s.last, two, [W("the", s.a) + 4, W("still", s.a) - 4], hide=None, x=-0.34, y=0.385, size=0.058, small=1.0, gap=1.25, near=0.03, name="stillone", follow=True,
+                     **ink_words(col))
     no_mirror(lab)
     ride_focus(cam, lab, s.a, s.last, name="stillone_dolly")
+
+
+RING_R, RING_W = 0.085, 0.0090     # shot 153: the red ring around the pad, meters on the model
+LAMP_UP = 1.5              # shot 153: how much the pad's own lamp warms up over the shot
 
 
 # ============================================================================= table_two: shot 137

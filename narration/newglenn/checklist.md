@@ -36,7 +36,7 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 - [ ] Each chapter: batch stills (`stills.mjs`) → fixes → render → flicker check → send → commit and push
 - [ ] Objects inside cutaways stay inside their walls; no shared planes in 3D
 - [x] Photoreal video (§7a): each set built by script, stills sheet sent, **sets approved** (2026-12-28: engine, model table and desk, "Approve all three"; 2026-12-29: launch pad, "Approve the new pad")
-- [ ] Photoreal video: each chapter as a **previs video** (quarter size, on the desktop, with narration and captions) → sent → notes fixed in previs → **previs approved** (all ten chapters sent 2026-12-29; approved so far: chapter 4, 2026-12-29, since touched up; label fixes on chapters 5, 7 and 8 done and re-sent the same day)
+- [ ] Photoreal video: each chapter as a **previs video** (quarter size, on the desktop, with narration and captions) → sent → notes fixed in previs → **previs approved** (all ten chapters sent 2026-12-29; approved so far: chapter 4, 2026-12-29, since touched up; label fixes on chapters 5, 7 and 8 done; owner's notes of 2026-12-29 done: model-table set restyled bright ("Looks good"), all table shots redone, comment and like/subscribe cards added to chapters 5 and 10, nine chapters re-sent)
 - [ ] Photoreal video: full-size frames rendered on the pod only after the previs is approved; pod and price shown to the owner first; pod stopped and terminated after the download
 - [ ] **Chapters approved** (or standing approval recorded)
 

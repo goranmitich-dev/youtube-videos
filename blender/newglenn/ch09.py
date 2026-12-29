@@ -17,7 +17,7 @@ Frames here are chapter-local (0 = video frame 17236; see seq.py). Eight scenes,
   bash blender/newglenn/previs.sh ch09 --shot 124      # rebuild that shot's scene and render the shot again
 
 On-screen words are the storyboard's `text` fields, word for word (" · " starts a new line or label). On the DESK they
-are printed or written on paper props; in the ENGINE room, on the TABLE and on the PAD they are 3D letters, except
+are printed or written on paper props; in the ENGINE room, on the TABLE (dark ink: the model room is bright) and on the PAD they are 3D letters, except
 in shot 122, where the amber tag and the green pin's paper flag carry them. The corner line the visuals of shots
 125 and 126 name rides small in the top right corner, as chapter 8 sets it. Nothing here says why the valve failed,
 which engine it was or how the failure spread: the unknowns are an amber tag, a ring that never settles, blank
@@ -92,9 +92,14 @@ def curly(text):
     return "".join(out)
 
 
-def table_words(col):
-    """Options for seq.labels on the table: a little brighter than the sets' label, with a dark rim. As in ch02."""
-    return dict(col=col, edge=0.05, mat=seq.label_mat(0.9))
+LABEL_INK = (0.006, 0.006, 0.008)     # letters over the bright model-table room (white letters do not read on its light wall)
+HOW_INK = (0.62, 0.20, 0.0)           # shot 124: the amber of the unknowns, deep enough to read on the light wall
+
+
+def table_ink(col, color=LABEL_INK, name="label_ink"):
+    """Options for seq.labels on the model table: the room is light and bright all over, so the letters are dark,
+    matte ink with no rim (chapter 10's recipe for its bright hall)."""
+    return dict(col=col, mat=bpy.data.materials.get(name) or e2f.mat_plain(name, color, rough=0.9))
 
 
 def focus_rider(cam, a, b, name, step=2):
@@ -392,12 +397,11 @@ def scene_table_dominoes(scene):
     a, rest = s.text.split(" \u2192 ")
     b, c = rest.split(": ")
     assert (a, b, c) == ("ONE VALVE", "THE ENTIRE ROCKET", "HOW?")
-    LW = table_words(col)
+    LW = table_ink(col)
     f = s.a + 60
     seq.labels(cam, f, [a + " \u2192", b + ":"], [W("one", s.a) - 4, W("entire", s.a) - 8], hide=s.b, cut=True, x=-0.15, y=0.380, size=0.078, small=1.0, gap=1.25, near=0.0,
                name="one_valve", **LW)
-    amber = e2f.mat_plain("label_amber", (0.92, 0.44, 0.04), rough=0.55, emission=1.3)
-    seq.labels(cam, f, c, W("rocket", s.a) - 10, hide=s.b, cut=True, x=-0.27, y=0.060, size=0.125, near=0.0, col=col, name="how", edge=0.05, mat=amber)
+    seq.labels(cam, f, c, W("rocket", s.a) - 10, hide=s.b, cut=True, x=-0.27, y=0.060, size=0.125, near=0.0, name="how", **table_ink(col, HOW_INK, "label_ink_amber"))
 
 
 # ============================================================================= desk_case: shots 125, 126, 127
@@ -733,7 +737,7 @@ def scene_desk_end(scene):
 # ============================================================================= table_rocket: shot 131
 
 BELL_GLOW = (3.0, 5.0)     # the bells' amber emission: it breathes between these
-BELL_LAMP = 3.0            # watts of the small amber light under the bells
+BELL_LAMP = 5.0            # watts of the small amber light under the bells
 
 
 def scene_table_rocket(scene):
@@ -774,7 +778,7 @@ def scene_table_rocket(scene):
     assert len(bells) == 7, [o.name for o in big["rocket"]["stage1"].children]
     for o in bells:
         o.data.materials[0] = glow
-    lamp = P.point("bell_lamp", (AX, AY, base_z - 0.012), BELL_LAMP, (1.0, 0.50, 0.12), 0.02, col, shadow=False)
+    lamp = P.point("bell_lamp", (AX, AY, base_z - 0.012), BELL_LAMP, (1.0, 0.42, 0.08), 0.02, col, shadow=False)
     pts, f, hi = [], s.a - 20, False
     while f <= s.last + 30:
         pts.append((f, BELL_GLOW[1] if hi else BELL_GLOW[0]))
@@ -795,7 +799,7 @@ def scene_table_rocket(scene):
         (s.last, seq.nudge(wide, push=0.03, orbit=-2.0)),
     ])
     rider = focus_rider(cam, s.a, s.b, "rider_131")
-    LW = table_words(col)
+    LW = table_ink(col)
     one = ["FOR THE", "UPPER STAGE"]
     two = ["A DIFFERENT PART", "OF THE ROCKET"]
     assert " ".join(one) == s.text and " ".join(two) == b.text

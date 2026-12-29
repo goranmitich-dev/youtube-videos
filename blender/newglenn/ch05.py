@@ -871,7 +871,8 @@ def scene_table_glass(scene):
     import table_models as tm
     from table import build_table
     t = build_table(lamp_head=(-0.52, -0.30, 0.42), lamp_aim=(0.0, -0.22, 0.02), lamp_power=20.0, key=26.0, key_from=(-1.6, -2.0, 1.7), key_aim=(0, 0, 0.4),
-                    rim=2.0, rim_aim=(0, 0.05, 0.5))       # as table.state_bolted(), without its bolts and tag
+                    rim=2.0, rim_aim=(0, 0.05, 0.5), back=("jars", "cup", "chest", "books", "rolls"))       # as table.state_bolted(), without its bolts and tag;
+                                                           # the back row without the set's own magnifier: this shot has its own, over the engines
     col = t["col"]
     s = S(56)
     tm.big_rocket(col, (0.0, 0.0, 0.0), 0.9, None, plinth=False)
@@ -929,7 +930,7 @@ def scene_table_stands(scene):
     tent = tm.tent_label(col, "TEST STAND", tuple(p0), w=0.125, h=0.044, yaw=3.0, name="tent")
     root = tent["root"]
     bpy.context.view_layer.update()
-    tag_lamp(tm, col, root, tuple(p0 + Vector((0, 0, 0.022))), 0.8, 20)
+    tag_lamp(tm, col, root, tuple(p0 + Vector((0, 0, 0.022))), 0.3, 20)      # the room is bright now: a touch of warmth, no more (white card)
     f0, air, up = HOP
     f1 = f0 + air
     lift = Vector((0, 0, up))
@@ -1309,7 +1310,7 @@ def scene_table_2016(scene):
 
     # ---- the camera: both pads on the shore, then along it and close in on the plain one for the flash; it eases
     #      back to make room for the tags, and drifts to the end
-    tm.spot("pad2_lamp", (qx + 0.05, qy - 0.55, qz + 0.24), (qx, qy, qz + 0.012), 0.5, angle=7, blend=0.8, color=(1.0, 0.95, 0.86), col=col, radius=0.01)     # the plain rocket is 24 mm tall: its own small light
+    tm.spot("pad2_lamp", (qx + 0.05, qy - 0.55, qz + 0.24), (qx, qy, qz + 0.012), 0.2, angle=7, blend=0.8, color=(1.0, 0.95, 0.86), col=col, radius=0.01)     # the plain rocket is 24 mm tall: its own small light (low: the room is bright, the model is white)
     cam = seq.Cam(scene, "cam_61", lens=50, fstop=4.0, clip=(0.03, 60.0)).cut(s.a)
     T0 = (qx - 0.012, qy - 0.008, qz + 0.036)             # high enough to keep the 2016 tag whole
     T = (qx, qy - 0.012, qz + 0.030)

@@ -40,6 +40,7 @@ from seq import pose  # noqa: E402
 
 CH = seq.chapter(1)
 S = CH.shot
+PAD_LAMP = 2.0                  # shot 6: the coast model's own lamp, times its set value (bright room)
 PAD_CLIP = (0.5, 40000.0)       # the pad is hundreds of meters across (pad.camera uses the same)
 rad = math.radians
 
@@ -453,13 +454,19 @@ def scene_table_coast(scene):
     import table_models as tm
     coast = table.state_coast("lit")                      # the room, the coast model, one lit pad, one pin
     col = bpy.data.collections["table"]
+    # the room is bright now: the little lamp over the pad was set for a dark room and its pool hardly shows in
+    # daylight. A stronger, still warm pool keeps "lit by a single lamp" (checked: the white rocket stays below white)
+    lamp = coast["lamp"]["light"].data
+    print("PAD LAMP", lamp.energy, flush=True)
+    lamp.energy *= PAD_LAMP
     s = S(6)
     px, py, pz = coast["pad_xyz"]
     assert s.text == "THE ONLY PAD THE COMPANY HAD"
     at = (px - 0.150, py - 0.022, pz - 0.0025)
-    tg = tm.tag_on_stand(col, "THE ONLY PAD\nTHE COMPANY HAD", at, 0.085, 0.150, 0.058, "paper", 5.0, 6.0, name="tag_only")
+    th, tw, tt = 0.080, 0.172, 0.066                      # a little larger than in the dark room: reads at 480 x 270
+    tg = tm.tag_on_stand(col, "THE ONLY PAD\nTHE COMPANY HAD", at, th, tw, tt, "paper", 5.0, 6.0, name="tag_only")
     bpy.context.view_layer.update()
-    mid = (at[0], at[1], at[2] + 0.085 + 0.029)
+    mid = (at[0], at[1], at[2] + th + tt / 2)
     li = tm.spot("tag_only_lamp", (mid[0] - 0.05, mid[1] - 0.70, mid[2] + 0.24), mid, 1.5, angle=20, blend=0.7, color=(1.0, 0.93, 0.82), col=col, radius=0.02)
     li.parent = tg["root"]
     li.matrix_parent_inverse = tg["root"].matrix_world.inverted()

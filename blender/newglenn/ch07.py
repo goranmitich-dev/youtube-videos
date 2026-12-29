@@ -156,9 +156,20 @@ def no_mirror(objs):
 
 
 def mark_mat(kind):
+    """The check mark's green and the cross's red. The model table's room is bright and its walls are light, so
+    the marks are deep, barely glowing colors that stand on the light wall (a bright glow washed out to pastel)."""
     name = "mark_" + kind
-    color = (0.14, 0.78, 0.28) if kind == "tick" else (0.95, 0.15, 0.09)
-    return bpy.data.materials.get(name) or e2f.mat_plain(name, color, rough=0.5, emission=1.5)
+    color = (0.010, 0.24, 0.045) if kind == "tick" else (0.62, 0.025, 0.015)
+    return bpy.data.materials.get(name) or e2f.mat_plain(name, color, rough=0.5, emission=0.2 if kind == "tick" else 0.35)
+
+
+TABLE_INK = (0.006, 0.006, 0.008)      # the letters' color over the model table's light room (ch10's HALL_INK recipe)
+
+
+def ink_mat():
+    """Near-black letters for labels that stand over the bright room of the model table (white letters do not
+    read on its light wall and white sideboard)."""
+    return bpy.data.materials.get("label_ink") or e2f.mat_plain("label_ink", TABLE_INK, rough=0.9)
 
 
 def stroke(name, pts, r, mat, parent, col):
@@ -188,7 +199,7 @@ def mark_after(lab, kind, frame, col, hide=None, dur=7):
     c = 0.72 * size                                   # the capitals' height
     x0 = x1 + 0.42 * size
     z = lab.data.extrude
-    r = 0.075 * size
+    r = 0.095 * size
     if kind == "tick":
         strokes = [[(x0, 0.45 * c, z), (x0 + 0.32 * c, 0.03 * c, z), (x0 + 0.98 * c, 1.04 * c, z)]]
     else:
@@ -691,9 +702,10 @@ def factory_model(col, tm, loc, parent=None, name="factory"):
 def scene_table_stock(scene):
     import table_models as tm
     from table import build_table
-    # the room and its light as table.state_flights() (a row of models), the soft key moved along the row
+    # the room and its light as table.state_flights() (a row of models), the soft key moved along the row; the back
+    # row is without the pen cup: it stood right behind the rockets, its red pencil between their white bodies
     t = build_table(lamp_head=(-0.80, -0.06, 0.66), lamp_aim=(-0.22, -0.02, 0.12), lamp_power=34.0, key=30.0, key_from=(-0.6, -1.9, 1.4), key_aim=(0.25, 0, 0.14),
-                    rim=1.6, rim_aim=(0.2, 0, 0.2), back=("jars", "cup", "rolls", "offcuts"))
+                    rim=1.6, rim_aim=(0.2, 0, 0.2), back=("jars", "rolls", "offcuts"))
     col = t["col"]
     m = tm.mats()
     s = S(88)
@@ -702,7 +714,7 @@ def scene_table_stock(scene):
     words = [w[:-2] for w in words]                      # the check marks are drawn (mark_after)
     Y = 0.0
 
-    # rockets: three models on brass rings on a walnut base, there from the cut
+    # rockets: three models on brass rings on a gray enamel base (the set's "walnut" key), there from the cut
     rockets = tm.root_at("stock_rockets", (-0.27, Y + 0.01, 0.0), 0.0, col)
     tm.P(e2f.box("stock_rockets_base", (0.27, 0.085, 0.012), (0, 0, 0.006), col, m["walnut"], bevel=0.002), rockets)
     k = 0.30 / tm.ROCKET_H
@@ -736,7 +748,8 @@ def scene_table_stock(scene):
     ticks = [W("rockets", s.a) + 1] + [b.f + 9 for b in s.beats]
     for grp, b in zip((engines, factory, crates), s.beats):          # each slides in from beyond the right edge as it is named
         seq.slide(grp, b.f - 19, b.f - 1, (1.35, 0.0, 0.0))
-    labs = seq.labels(cam, s.last, words, shows, hide=None, x=0.02, y=0.392, size=0.052, small=1.0, gap=1.5, near=0.03, col=col, name="stock", align="LEFT", follow=True)
+    labs = seq.labels(cam, s.last, words, shows, hide=None, x=0.02, y=0.392, size=0.052, small=1.0, gap=1.5, near=0.03, col=col, name="stock", align="LEFT", follow=True,
+                      mat=ink_mat())               # ink letters: they stand over the white sideboard and the light wall
     for lab, f in zip(labs, ticks):
         mark_after(lab, "tick", f, col)
     no_mirror(labs)
@@ -760,7 +773,8 @@ def scene_table_coast(scene):
     s = S(89)
     assert s.text == "ANYWHERE TO LAUNCH FROM ✗"
     cam = seq.shot_cam(scene, s, pose((PADX - 0.012, PADY, 0.035), 81.0, 0.64, 0.28, lens=50, fstop=4.0), pose((PADX - 0.012, PADY, 0.035), 76.0, 0.53, 0.235, lens=50, fstop=4.0))
-    lab = seq.labels(cam, s.a + 50, s.text[:-2], W("anywhere", s.a) - 3, hide=s.b, cut=True, x=-0.035, y=0.375, size=0.058, near=0.03, col=col, name="anywhere", follow=True)[0]
+    lab = seq.labels(cam, s.a + 50, s.text[:-2], W("anywhere", s.a) - 3, hide=s.b, cut=True, x=-0.035, y=0.375, size=0.058, near=0.03, col=col, name="anywhere", follow=True,
+                     mat=ink_mat())[0]             # ink letters over the light table top and wall behind the model
     mark_after(lab, "cross", W("launch", s.a) + 1, col, hide=s.b)
     no_mirror([lab])
     ride_focus(cam, [lab], s.a, s.last, name="anywhere_dolly")
@@ -769,7 +783,8 @@ def scene_table_coast(scene):
     s = S(90)
     assert s.text == "NO SECOND PAD TO MOVE TO"
     cam = seq.shot_cam(scene, s, pose((0.04, -0.04, 0.0), 86.0, 1.04, 0.50, lens=35, fstop=2.8), pose((0.04, -0.04, 0.0), 82.0, 1.19, 0.57, lens=35, fstop=2.8))
-    no_mirror(seq.labels(cam, s.a + 40, s.text, W("no", s.a) - 2, hide=None, x=0.0, y=0.385, size=0.060, near=0.03, col=col, name="nosecond", follow=True))
+    # ink letters on the white sideboard, a little right of the middle: clear of the pen cup's pencils, over the mark
+    no_mirror(seq.labels(cam, s.a + 40, s.text, W("no", s.a) - 2, hide=None, x=0.09, y=0.385, size=0.060, near=0.03, col=col, name="nosecond", follow=True, mat=ink_mat()))
 
 
 # ============================================================================= eng_chain: shot 91

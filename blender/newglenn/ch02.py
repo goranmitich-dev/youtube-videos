@@ -3,7 +3,7 @@
 Frames here are chapter-local (0 = video frame 1417; see seq.py). Nine scenes, one .blend each:
   table_hero     TABLE, the large model on its turntable     shots 11 (hero, two plates), 12 (height gauge), 13 (stages part, the booster lands on a ship)
   desk_strip     DESK, the paper timeline strip              shot 14
-  table_flights  TABLE, three numbered models and the ship   shots 15, 16, 17 (the lamp goes from 1 to 3) and 19 (all three)
+  table_flights  TABLE, three numbered models and the ship   shots 15, 16, 17 (one model each, its tag arrives) and 19 (all three; flight 2 steps forward)
   desk_globe     DESK, the globe with its two rings          shot 18
   desk_slide     DESK, the printed bar-chart slide           shot 20
   table_crates   TABLE, the line of customer crates          shots 21 (the line), 22 (two crates open, the count)
@@ -23,6 +23,10 @@ On-screen words are the storyboard's `text` fields, word for word; " · " in a t
 set has a prop for the words (the plinth's brass plate, the gauge's plate, the flight tags, the crate label, the
 lander's tag, the paper strip, the slide) they are on that prop; the rest are 3D letters standing in the scene
 (seq.labels) on the table and the pad, and folded cards on the desk.
+
+The TABLE set is the bright room (light walls, a window, light oak; daylight is the same in every build): no table
+shot goes dark, the floating letters over the room are near-black ink (table_words), and the small accent lamps
+are low so that nothing on a white model clips.
 """
 import math
 import os
@@ -92,16 +96,23 @@ def bigger_text(name, k):
     bpy.data.objects[name].data.size *= k
 
 
+TABLE_INK = (0.006, 0.006, 0.008)      # the letters' color over the bright room (ch10's HALL_INK recipe)
+
+
 def table_words(col):
-    """Options for seq.labels on the table: a little brighter than the sets' label, with a dark rim."""
-    return dict(col=col, edge=0.05, mat=seq.label_mat(0.9))
+    """Options for seq.labels on the table: near-black ink letters. The model table's room is light and bright
+    (walls, shelves, sideboard), and warm-white letters do not read over it."""
+    ink = bpy.data.materials.get("label_ink") or e2f.mat_plain("label_ink", TABLE_INK, rough=0.9)
+    return dict(col=col, mat=ink)
 
 
 # ============================================================================= table_hero: shots 11, 12, 13
 
+BELL_W = 3.0               # shot 13: watts of the small warm lamp on the seven bells (an accent in a bright room)
+
 
 def name_block(col, tm, text, loc, w=0.34, name="name_block"):
-    """A walnut wedge with an engraved brass plate on its sloped front, the same section as the turntable's plinth,
+    """A wedge (the plinth's own material) with an engraved brass plate on its sloped front, the same section as the turntable's plinth,
     so it can stand flush against it. Returns the root (origin: the middle of its footprint's flat part)."""
     m = tm.mats()
     root = tm.root_at(name, loc, 0.0, col)
@@ -116,8 +127,8 @@ def name_block(col, tm, text, loc, w=0.34, name="name_block"):
 def scene_table_hero(scene):
     import table_models as tm
     from table import MAT_T, build_table
-    t = build_table(lamp_head=(-0.50, -0.14, 0.50), lamp_aim=(-0.02, -0.14, 0.04), lamp_power=42.0, key=52.0, key_from=(-1.9, -2.1, 1.9), key_aim=(0, 0.05, 0.55),
-                    rim=3.2, rim_from=(1.7, 1.5, 1.6), rim_aim=(0, 0.05, 0.6), mat_at=(-0.62, -0.26))          # as table.state_hero()
+    t = build_table(lamp_head=(-0.52, -0.14, 0.57), lamp_aim=(-0.02, -0.14, 0.04), lamp_power=42.0, key=52.0, key_from=(-1.9, -2.1, 1.9), key_aim=(0, 0.05, 0.55),
+                    rim=3.2, rim_from=(1.7, 1.5, 1.6), rim_aim=(0, 0.05, 0.6), mat_at=(-0.62, -0.26))          # as table.state_hero(), the lamp's head higher
     col = t["col"]
     m = tm.mats()
     AX, AY = 0.0, 0.10                                   # the turntable's axis
@@ -179,7 +190,7 @@ def scene_table_hero(scene):
                                         (f_stop + 12, tuple(d_stand + Vector(up(0.10)))), (f_stop + 21, tuple(d_stand))])
     # the bells catch the light: a small warm lamp low at the front comes up as the camera arrives
     glint = tm.spot("bell_glint", (AX + 0.30, AY - 0.75, 0.07), (AX, AY, base_z - 0.012), 0.0, angle=16, blend=0.6, color=(1.0, 0.86, 0.66), col=col, radius=0.02)
-    seq.keys(glint.data, "energy", [(s.a + 34, 0.0), (s.a + 58, 9.0), (b1 - 8, 9.0), (b1 + 10, 2.0)])
+    seq.keys(glint.data, "energy", [(s.a + 34, 0.0), (s.a + 58, BELL_W), (b1 - 8, BELL_W), (b1 + 10, BELL_W * 0.25)])
     # the ship (a ring on its deck for the bells) slides in from the right
     ship = tm.ship_model(col, (0.66, -0.02, 0.0), 0.70, 10.0, name="hero_ship")
     bpy.context.view_layer.update()
@@ -209,7 +220,7 @@ def scene_table_hero(scene):
     seq.labels(cam, s.a + 20, a, s.a + 6, hide=b1 - 14, x=0.46, y=-0.03, size=0.062, near=0.0, name="first_stage", **LW)
     seq.labels(cam, s.a + 62, b, W("seven", s.a) - 2, hide=b1 - 10, x=0.42, y=0.27, size=0.062, near=0.0, name="seven_engines", **LW)
     a, b = s.beats[0].text.split(" · ")
-    seq.labels(cam, b1 + 30, [a, b], [W("ship", b1) - 6, W("fly", b1) - 2], hide=s.b, cut=True, x=0.30, y=0.37, size=0.064, small=1.0, near=0.0, align="LEFT", name="lands", **LW)
+    seq.labels(cam, b1 + 30, [a, b], [W("ship", b1) - 6, W("fly", b1) - 2], hide=s.b, cut=True, x=0.34, y=0.37, size=0.064, small=1.0, near=0.0, align="LEFT", name="lands", **LW)
 
 
 # ============================================================================= desk_strip: shot 14
@@ -267,6 +278,11 @@ def scene_desk_strip(scene):
 # ============================================================================= table_flights: shots 15, 16, 17, 19
 
 
+STEP_Y = 0.085             # shot 19: how far flight 2 comes forward out of the row (m)
+PICK_W = 20.0              # shots 15-17 and 19: watts of the soft warm accent that goes from model to model
+DECK_W = 2.5               # shots 16-17: watts of the small lamp on the ship's deck
+
+
 def scene_table_flights(scene):
     import table_models as tm
     from table import MAT_T, build_table
@@ -285,19 +301,20 @@ def scene_table_flights(scene):
     seq.slide(models[2]["tag"]["root"], s16.a + 3, s16.a + 24, (-0.45, -0.90, 0.0))
     seq.slide(models[3]["tag"]["root"], s17.a + 3, s17.a + 24, (0.85, 0.0, 0.0))
 
-    # the lamp: the room is turned down for shots 15-17 and one pool of light goes from model to model
-    key, lamp = t["key"].data, t["lamp"]["light"].data
-    seq.step(key, "energy", s19.a, 2.5, key.energy)
-    seq.step(lamp, "energy", s19.a, 3.0, lamp.energy)
-    pick, aim = aimed_spot("pick", (-0.45, -0.80, 0.72), 44.0, 20, col)
-    at = lambda n: (X[n] + 0.04, -0.04, 0.20)  # noqa: E731
+    # The room stays bright in every shot. Shots 15-17 are each on one model as its tag arrives (the camera goes from
+    # model to model, and a soft warm accent with it: on 1, over to 2 as shot 16 starts, over to 3 as shot 17 starts);
+    # in shot 19, on "one", flight 2 (the clean one) comes forward out of the row with its tag, and the accent comes
+    # up on it.
     f_one = W("one", s19.a)
-    seq.keys(aim, "location", [(s15.a, at(1)), (s16.a + 2, at(1)), (s16.a + 22, at(2)), (s17.a + 2, at(2)), (s17.a + 24, at(3)), (s17.last, at(3)), (s19.a, at(2))])
+    r2 = models[2]["root"]
+    x2, y2, z2 = r2.location
+    seq.keys(r2, "location", [(f_one - 10, (x2, y2, z2)), (f_one + 14, (x2, y2 - STEP_Y, z2))])
+    pick, aim = aimed_spot("pick", (-0.45, -0.80, 0.72), PICK_W, 20, col)
+    at = lambda n, dy=0.0: (X[n] + 0.04, -0.04 - dy, 0.20)  # noqa: E731
+    seq.keys(aim, "location", [(s15.a, at(1)), (s16.a + 2, at(1)), (s16.a + 22, at(2)), (s17.a + 2, at(2)), (s17.a + 24, at(3)), (s17.last, at(3)), (s19.a, at(2, STEP_Y))])
     seq.set_linear(aim, {s17.last}, "location")
-    seq.keys(pick.data, "energy", [(s17.last, 44.0), (s19.a, 0.0), (f_one - 10, 0.0), (f_one + 10, 30.0)])
+    seq.keys(pick.data, "energy", [(s17.last, PICK_W), (s19.a, 0.0), (f_one - 10, 0.0), (f_one + 14, PICK_W)])
     seq.set_linear(pick.data, {s17.last}, "energy")
-    seq.keys(key, "energy", [(f_one - 10, 24.0), (f_one + 10, 11.0)])
-    seq.keys(lamp, "energy", [(f_one - 10, 34.0), (f_one + 10, 14.0)])
 
     # the ship behind them, and the booster: it lands in shot 16, leaves and lands again (sootier) in shot 17
     ship = tm.ship_model(col, (0.20, 0.36, 0.0), 0.42, 8.0)
@@ -308,8 +325,8 @@ def scene_table_flights(scene):
     high = home + Vector((0, 0, 1.0))
     clean = tm.rocket_model(col, tuple(home), 0.3, "booster", soot=0.30, upper=False)
     sooty = tm.rocket_model(col, tuple(home), 0.3, "booster_again", soot=0.70, upper=False)
-    deck_lamp = tm.spot("deck_lamp", (home.x - 0.25, home.y - 0.70, 0.62), (home.x, home.y, home.z + 0.09), 9.0, angle=13, blend=0.7, color=(1.0, 0.82, 0.60), col=col, radius=0.02)
-    seq.step(deck_lamp.data, "energy", s19.a, 9.0, 3.0)
+    deck_lamp = tm.spot("deck_lamp", (home.x - 0.25, home.y - 0.70, 0.62), (home.x, home.y, home.z + 0.09), DECK_W, angle=13, blend=0.7, color=(1.0, 0.82, 0.60), col=col, radius=0.02)
+    seq.step(deck_lamp.data, "energy", s19.a, DECK_W, DECK_W * 0.4)
     f_land = W("landing", s16.a)
     f_reuse, f_again = W("reused", s17.a), W("landed", s17.a)
     e2f.visible(clean["root"], s16.a, f_reuse + 34)
@@ -472,10 +489,13 @@ def scene_table_crates(scene):
         (s.last, pose((-0.37, -0.06, 0.045), 101, 0.93, 0.33, lens=50, fstop=4.0)),
     ])
     a, b = s.beats[0].text.split(" · ")
-    seq.labels(cam, b1 + 40, [a, b], [f_first - 6, W("Florida", b1) - 6], hide=s.b, cut=True, x=-0.53, y=0.40, size=0.060, small=1.0, near=0.0, name="first_48", follow=True, **LW)
+    seq.labels(cam, b1 + 40, [a, b], [f_first - 6, W("Florida", b1) - 6], hide=s.b, cut=True, x=0.47, y=0.40, size=0.060, small=1.0, near=0.0, name="first_48", follow=True, **LW)
 
 
 # ============================================================================= table_lander: shot 23
+
+
+NOSE_W = 4.0               # shot 23: watts of the warm accent on the clear nose cone
 
 
 def scene_table_lander(scene):
@@ -489,6 +509,9 @@ def scene_table_lander(scene):
     LW = table_words(col)
     L = tm.moon_lander(col, (0.0, 0.0, 0.0), plate_text=lines_of(s.text))
     seq.slide(L["tag"]["root"], s.a + 3, s.a + 24, (0.75, 0.0, 0.0))
+    for o in bpy.data.objects:                           # the tag's lettering, larger (it has to read at 480 x 270)
+        if o.type == "FONT" and o.name.startswith(L["tag"]["root"].name):
+            o.data.size *= 1.22
     # the rocket stands behind the lander, its nose cone clear and empty
     RX, RY = -0.34, 0.24
     big = tm.big_rocket(col, (RX, RY, 0.0), 0.9, None, plinth=False, clear_nose=True, name="carrier")
@@ -505,7 +528,7 @@ def scene_table_lander(scene):
     small = tm.moon_lander(col, tuple(seat), 0.16, base=False, name="lander_small")
     fly(small["root"], [(f_in, tuple(seat + Vector((0.36, -0.02, 0.030)))), (f_in + 16, tuple(seat + Vector((0.0, 0.0, 0.012)))), (f_in + 22, tuple(seat))], show=f_in)
     nose_key = tm.spot("nose_key", (RX - 0.55, RY - 1.1, 1.25), (RX, RY, seat.z + 0.05), 0.0, angle=14, blend=0.7, color=(1.0, 0.86, 0.66), col=col, radius=0.03)
-    seq.keys(nose_key.data, "energy", [(f_up - 34, 0.0), (f_up - 6, 14.0)])
+    seq.keys(nose_key.data, "energy", [(f_up - 34, 0.0), (f_up - 6, NOSE_W)])
     cam = seq.Cam(scene, "cam_23", lens=60, fstop=2.8).cut(s.a)
     TOP = (RX - 0.035, RY, seat.z + 0.012)
     cam.path([
@@ -531,7 +554,7 @@ def scene_table_strings(scene):
     LW = table_words(col)
     coast = tm.coast_model(col, (0.0, 0.18, 0.0), lamp=False)
     line = tm.crate_line(col, (0.0, -0.38, 0.0), 6, (0, 1), 0.33, tag_text=None)
-    strs = tm.strings(col, line["tops"], coast["pin_head"], sag=0.004, r=0.0012)
+    strs = tm.strings(col, line["tops"], coast["pin_head"], sag=0.004, r=0.0016)
     # the strings are drawn one after another, from the outer crates inward, each from its crate to the pin
     f_end = W("same", s.a) - 4
     for n, i in enumerate((0, 5, 1, 4, 2, 3)):

@@ -761,7 +761,7 @@ def scene_pad_far(scene):
 
 def scene_table_florida(scene):
     import table
-    fl = table.state_florida()                             # the dark room, the relief, the point of light at the Cape
+    fl = table.state_florida()                             # the bright room, the relief on its dark board, the point of light at the Cape
     col = bpy.data.collections["table"]
     s = S(69)
     ring, (g_sea, g_land, bead), cape = fl["ring"], fl["glows"], fl["light"]
@@ -775,8 +775,8 @@ def scene_table_florida(scene):
     cam = seq.shot_cam(scene, s, pose((0.04, -0.12, 0.0), 90.0, 0.97, 1.24, lens=32, fstop=2.8), pose((0.06, -0.10, 0.0), 88.0, 0.88, 1.13))
     lines = ["SEEN ACROSS", "A WIDE STRETCH", "OF FLORIDA"]
     assert " ".join(lines) == s.text
-    seq.labels(cam, s.a + 50, lines, [W("seen", s.a) - 3, W("wide", s.a) - 5, W("Florida", s.a) - 5], hide=s.b, cut=True, x=-0.38, y=0.08, size=0.060, small=1.0, near=0.10,
-               col=col, name="seen", thick=0.06, follow=True, mat=seq.label_mat(0.9))
+    seq.labels(cam, s.a + 50, lines, [W("seen", s.a) - 3, W("wide", s.a) - 5, W("Florida", s.a) - 5], hide=s.b, cut=True, x=-0.27, y=0.08, size=0.058, small=1.0, near=0.10,
+               col=col, name="seen", thick=0.06, follow=True, mat=seq.label_mat(0.9))   # warm white, and all of it over the board's dark sea (the room around it is bright)
 
 
 # ============================================================================= desk_night: shot 70

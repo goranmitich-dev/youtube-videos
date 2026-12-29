@@ -717,7 +717,7 @@ def timer_stand(col, tm, text, loc, height, yaw=0.0, name="timer"):
     return root, hand
 
 
-TEST = (1.6, 3.0, 0.14)                  # shot 45: strengths of the test flame and its core, watts of its light
+TEST = (2.4, 4.5, 0.60)                  # shot 45: strengths of the test flame and its core, watts of its light
 BOOM = (0.30, 25.0, 0.5)                 # shot 46: the fireball's glow, watts of its light at the peak, strength of the flash
 LOST_Z = 0.075                           # shots 48-49: height of the LOST tags' lower edge above the ground
 
@@ -768,11 +768,11 @@ def scene_table_desert(scene):
     # stand (pad_fx's flame, built in millimeters and scaled down so its texture keeps its grain)
     F0 = FLASH - 5                                        # the fireball starts to grow
     bell = (sx, sy, 0.0195 + 0.150 - 0.014 - 0.056)
-    fmat = fx.mat_flame("test_flame", 0.0, 72.0, hot=(0.12, 0.36, 1.0), cool=(1.0, 0.34, 0.05), strength=TEST[0], power=1.3, diamonds=15.0)
+    fmat = fx.mat_flame("test_flame", 0.0, 72.0, hot=(0.05, 0.22, 1.0), cool=(1.0, 0.25, 0.02), strength=TEST[0], power=1.1, diamonds=15.0)
     flame = e2f.lathe("test_flame", [(0.0, 0.0), (0.0, 10.5), (7.0, 12.5), (20.0, 11.0), (40.0, 7.5), (58.0, 4.0), (72.0, 0.0)], 32, col, [fmat])
     flame.location, flame.rotation_euler, flame.visible_shadow = bell, (0, math.pi / 2, 0), False
-    core_m = fx.mat_flame("test_core", 0.0, 40.0, hot=(0.62, 0.82, 1.0), cool=(0.25, 0.50, 1.0), strength=TEST[1], power=1.6, diamonds=15.0)
-    core = e2f.lathe("test_core", [(0.0, 0.0), (0.0, 5.0), (8.0, 5.5), (24.0, 3.2), (40.0, 0.0)], 24, col, [core_m])
+    core_m = fx.mat_flame("test_core", 0.0, 30.0, hot=(0.55, 0.80, 1.0), cool=(0.10, 0.35, 1.0), strength=TEST[1], power=1.6, diamonds=15.0)
+    core = e2f.lathe("test_core", [(0.0, 0.0), (0.0, 5.0), (7.0, 5.5), (19.0, 3.0), (30.0, 0.0)], 24, col, [core_m])
     core.parent, core.visible_shadow = flame, False
     for o in (flame, core):                               # the flame itself lights nothing (it would bleach the chute behind it): the lamp does
         o.visible_diffuse = o.visible_glossy = False

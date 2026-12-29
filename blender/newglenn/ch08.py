@@ -8,7 +8,7 @@ Frames here are chapter-local (0 = video frame 13138; see seq.py). One .blend pe
   desk_board    DESK: the plan drawing unrolls; the evidence board                           shots 98, 103
   pad_new       PAD, REBUILD: the simpler way (showpieces, each one unbroken move)           shots 100, 101
   table_replace TABLE: the burnt pad piece out of the coast model, a new one in              shot 102
-  table_rocket  TABLE: the band of light down the big rocket model                           shot 104
+  table_rocket  TABLE: the marker hoop down the big rocket model (bright room)                     shot 104
   eng_cluster   ENGINE: seven bells from below, the ring of light that never settles         shot 105
   eng_cut       ENGINE: the glass engine: along the oxygen line to the valve; it comes apart shots 106, 107 (showpieces)
   eng_air       ENGINE: the valve in the air, cut open; frost; the gate snaps open           shots 108, 109 (showpieces)
@@ -278,9 +278,31 @@ def stretch_to(obj, target):
     return con
 
 
-def table_words(col):
-    """Options for seq.labels on the table: a little brighter than the sets' label, with a dark rim. As ch02."""
+TABLE_INK = (0.006, 0.006, 0.008)      # the letters' color over the bright model room (as ch10's HALL_INK)
+
+
+def table_words(col, dark=True):
+    """Options for seq.labels on the model table. The room is bright (light walls, daylight), so the letters are
+    near-black ink there (dark=True; white letters do not read on the light wall). dark=False: the warm-white
+    letters with a dark rim, for words that stand over a dark part of a model (the sea, a dusk backdrop)."""
+    if dark:
+        return dict(col=col, edge=0.0, mat=bpy.data.materials.get("label_ink") or e2f.mat_plain("label_ink", TABLE_INK, rough=0.9))
     return dict(col=col, edge=0.05, mat=seq.label_mat(0.9))
+
+
+def ink_labels(*args, rim=0.10, **kw):
+    """seq.labels in ink for the bright model room (give it table_words(col)), with a rim in the wall's own pale
+    color: over the light wall the rim does not show, and where the camera carries a word across something dark
+    (a crate's lid, the black aft end of a model) it keeps the dark letters apart from it."""
+    ts = seq.labels(*args, **dict(kw, edge=rim))
+    pale = bpy.data.materials.get("label_ink_rim") or e2f.mat_plain("label_ink_rim", (0.86, 0.86, 0.84), rough=0.9)
+    for t in ts:
+        for r in [c for c in t.children if c.type == "FONT" and c.data.offset > 0.0]:
+            r.data.materials.clear()
+            r.data.materials.append(pale)
+            r.visible_shadow = False
+        t.visible_shadow = False
+    return round_rim(ts)
 
 
 def padlab():
@@ -1244,8 +1266,9 @@ def scene_table_replace(scene):
     cam = seq.shot_cam(scene, s, pose((PX - 0.05, PY - 0.035, 0.020), 87, 0.66, 0.40, lens=50, fstop=4.0), pose((PX - 0.045, PY - 0.035, 0.020), 82, 0.57, 0.35))
     rider = focus_rider(cam, s.a, s.b, "rider_102")
     LW = dict(depth=1.0, follow=True, thick=0.04, **table_words(col))
-    no_mirror(ride(seq.labels(cam, s.a, [s.text], f0 - 2, hide=b.f - 4, x=0.0, y=0.365, size=0.060, name="crisis", **LW), rider))
-    no_mirror(ride(seq.labels(cam, s.a, [b.text], b.f, hide=s.b, cut=True, x=0.0, y=0.365, size=0.056, name="dont", **LW), rider))
+    # (ink over the pale table top behind the model; a little higher than before, clear of the small box in the back row)
+    no_mirror(ride(ink_labels(cam, s.a, [s.text], f0 - 2, hide=b.f - 4, x=0.0, y=0.420, size=0.068, name="crisis", **LW), rider))
+    no_mirror(ride(ink_labels(cam, s.a, [b.text], b.f, hide=s.b, cut=True, x=0.0, y=0.420, size=0.064, name="dont", **LW), rider))
 
 
 # ============================================================================= table_rocket: shot 104
@@ -1265,16 +1288,17 @@ def scene_table_rocket(scene):
     date, q = s.text.split(" · ")
     assert date == "JUNE 30" and q == '"THE AFT SECTION OF THE FIRST STAGE"' and b.text == "WHERE THE ENGINES ARE"
 
-    # ---- the room's lamps go down and a band of light slides down the model, from the nose to the aft end
-    f_dim = s.a + 26
-    for key in ("key", "lamp", "fill", "soft", "rim"):
-        o = t.get(key)
-        if o is not None and hasattr(o, "data") and hasattr(o.data, "energy"):
-            seq.keys(o.data, "energy", [(s.a + 2, o.data.energy), (f_dim, o.data.energy * 0.30)])
-    band, aim = aimed_spot("band", (AX - 0.25, AY - 1.75, base_z + 0.50), 0.0, 5.2, col, color=(1.0, 0.90, 0.74), blend=0.35, radius=0.01)
+    # ---- the room stays bright (it used to go dark around a band of light). What points now is a marker: an orange
+    #      hoop around the model that slides down it with the camera, from the nose to the aft end, and stays there;
+    #      a soft warm band of light goes down with it, weak enough that the white model never clips
     f_top, f_bot = s.a + 10, W("stage", s.a) - 2
+    R = tm.ROCKET_R * big["rocket"]["scale"]
+    hoop = marker_hoop("aft_hoop", 2.1 * R, 0.0035, col)
+    z_top, z_aft = base_z + 0.84, base_z + HOOP_AFT
+    seq.keys(hoop, "location", [(s.a, (AX, AY, z_top)), (f_top + 14, (AX, AY, z_top)), (f_bot, (AX, AY, z_aft))])
+    band, aim = aimed_spot("band", (AX - 0.25, AY - 1.75, base_z + 0.50), 0.0, 5.2, col, color=(1.0, 0.86, 0.66), blend=0.35, radius=0.01)
     seq.keys(band.data, "energy", [(s.a + 2, 0.0), (f_top + 12, BAND_W)])
-    seq.keys(aim, "location", [(s.a, (AX, AY, base_z + 0.84)), (f_top + 14, (AX, AY, base_z + 0.84)), (f_bot, (AX, AY, base_z + 0.045))])
+    seq.keys(aim, "location", [(s.a, (AX, AY, z_top)), (f_top + 14, (AX, AY, z_top)), (f_bot, (AX, AY, base_z + 0.045))])
 
     # ---- the seven bells glow (their own copy of the model's bell paint, with a glow added) and light the ring
     bells = [o for o in big["rocket"]["stage1"].children if o.name.startswith("bell_")]
@@ -1284,10 +1308,10 @@ def scene_table_rocket(scene):
         o.data.materials[0] = gm
     bsdf = next(n for n in gm.node_tree.nodes if n.type == "BSDF_PRINCIPLED")
     bsdf.inputs["Emission Color"].default_value = (1.0, 0.40, 0.05, 1.0)
-    seq.socket_keys(bsdf.inputs["Emission Strength"], [(b.f - 3, 0.0), (b.f + 9, 16.0), (b.f + 30, 11.0)])
+    seq.socket_keys(bsdf.inputs["Emission Strength"], [(b.f - 3, 0.0), (b.f + 9, BELL_GLOW), (b.f + 30, BELL_GLOW * 0.7)])
     import pad as P
     lamp = P.point("bell_lamp", (AX, AY, base_z - 0.012), 0.0, (1.0, 0.50, 0.12), 0.02, col, shadow=False)
-    seq.keys(lamp.data, "energy", [(b.f - 3, 0.0), (b.f + 9, 9.0), (b.f + 30, 6.5)])
+    seq.keys(lamp.data, "energy", [(b.f - 3, 0.0), (b.f + 9, BELL_LAMP), (b.f + 30, BELL_LAMP * 0.7)])
 
     # ---- the camera comes down the model with the band and ends on the aft end
     cam = seq.Cam(scene, "cam_104", lens=50, fstop=2.8, clip=(0.02, 60.0)).cut(s.a)
@@ -1295,15 +1319,38 @@ def scene_table_rocket(scene):
     low = pose((AX + 0.125, AY, base_z + 0.070), 97, 0.92, 0.09, lens=50, fstop=2.8)
     cam.path([(s.a, high), (f_top + 10, seq.nudge(high, push=0.03)), (f_bot + 6, low), (s.last, seq.nudge(low, push=0.05, orbit=-2.0))])
     rider = focus_rider(cam, s.a, s.b, "rider_104")
-    LW = dict(depth=1.0, follow=True, thick=0.04, align="LEFT", **table_words(col))
-    ride(seq.labels(cam, s.a, [date], W("June", s.a) - 3, hide=s.b, cut=True, x=-0.06, y=0.355, size=0.066, name="june30", **LW), rider)
+    LW = dict(depth=1.0, follow=True, thick=0.04, align="LEFT", **table_words(col))     # ink, over the light wall and shelves
+    ride(ink_labels(cam, s.a, [date], W("June", s.a) - 3, hide=s.b, cut=True, x=LX104, y=0.365, size=0.074, name="june30", **LW), rider)
     lines = ['"THE AFT SECTION OF', 'THE FIRST STAGE"']
     assert " ".join(lines) == q
-    ride(seq.labels(cam, s.a, lines, [W("pointed", s.a) - 2, W("first", s.a) - 6], hide=s.b, cut=True, x=-0.06, y=0.265, size=0.050, small=1.0, gap=1.3, name="aft", **LW), rider)
-    ride(seq.labels(cam, s.a, [b.text], b.f, hide=s.b, cut=True, x=-0.06, y=0.085, size=0.054, name="engines_are", **LW), rider)
+    ride(ink_labels(cam, s.a, lines, [W("pointed", s.a) - 2, W("first", s.a) - 6], hide=s.b, cut=True, x=LX104, y=0.265, size=0.062, small=1.0, gap=1.3, name="aft", **LW), rider)
+    ride(ink_labels(cam, s.a, [b.text], b.f, hide=s.b, cut=True, x=LX104, y=0.060, size=0.064, name="engines_are", **LW), rider)
 
 
-BAND_W = 420.0         # shot 104: watts of the narrow lamp that makes the band of light
+BAND_W = 110.0         # shot 104: watts of the narrow warm lamp that goes down the model with the hoop (the room is bright: an accent)
+HOOP_AFT = 0.042       # where the hoop stops, above the turntable's top: around the gray aft section
+BELL_GLOW = 4.0        # the bells' own glow at the last beat, and
+BELL_LAMP = 1.8        # the watts of the small lamp that lights the ring under them (more clips to white in the bright room)
+LX104 = 0.02           # the left edge of shot 104's words, right of the hoop
+
+
+def marker_hoop(name, radius, wire, col):
+    """A thin orange hoop lying flat (its axis is +Z), glowing a little so it keeps its color in any light: a marker
+    that can be slid along a model."""
+    cu = bpy.data.curves.new(name, "CURVE")
+    cu.dimensions = "3D"
+    sp = cu.splines.new("POLY")
+    n = 72
+    sp.points.add(n - 1)
+    for i, pt in enumerate(sp.points):
+        a = 2.0 * math.pi * i / n
+        pt.co = (radius * math.cos(a), radius * math.sin(a), 0.0, 1.0)
+    sp.use_cyclic_u = True
+    cu.bevel_depth, cu.bevel_resolution = wire, 4
+    cu.materials.append(bpy.data.materials.get("marker_orange") or e2f.mat_plain("marker_orange", (0.90, 0.22, 0.02), rough=0.35, emission=0.8))
+    o = e2f.link(bpy.data.objects.new(name, cu), col)
+    o.visible_shadow = False
+    return o
 
 
 # ============================================================================= table_crates: shots 117, 118
@@ -1334,8 +1381,11 @@ def scene_table_crates(scene):
     cam.path([(s.a, p0), (b.f - 10, seq.nudge(p0, push=0.03, orbit=-1.5)), (b.f + 34, p1), (s.last, seq.nudge(p1, push=0.03, orbit=-1.5))])
     rider = focus_rider(cam, s.a, s.b, "rider_117")
     LW = dict(depth=1.0, follow=True, thick=0.04, **table_words(col))
-    ride(seq.labels(cam, s.a, [s.text], W("customers", s.a) - 6, hide=b.f - 12, x=0.0, y=0.37, size=0.064, name="customers", **LW), rider)
-    ride(seq.labels(cam, s.a, [month, order], [W("December", s.a) - 2, b.f], hide=s.b, cut=True, x=0.0, y=0.385, size=0.058, small=0.95, gap=1.3, name="amazon", **LW), rider)
+    # (ink; left of the middle, clear of the black aft end of the model that stands behind the crates. The question
+    #  is gone before DECEMBER comes: the two used to share a few frames)
+    f_dec = W("December", s.a) - 2
+    ride(ink_labels(cam, s.a, [s.text], W("customers", s.a) - 6, hide=min(b.f - 12, f_dec), x=-0.14, y=0.385, size=0.068, name="customers", **LW), rider)
+    ride(ink_labels(cam, s.a, [month, order], [f_dec, b.f], hide=s.b, cut=True, x=-0.14, y=0.395, size=0.064, small=0.95, gap=1.3, name="amazon", **LW), rider)
 
     # ---- shot 118: a heavy stack of bank-wrapped paper bricks comes down onto the table in front of the crates
     s = s118
@@ -1351,7 +1401,7 @@ def scene_table_crates(scene):
     seq.only([money], s.a, s.b)
     cam = seq.shot_cam(scene, s, pose((MX + 0.10, MY + 0.06, 0.0), 104, 1.42, 0.46, lens=50, fstop=2.8), pose((MX + 0.06, MY + 0.03, 0.0), 98, 1.18, 0.40))
     rider = focus_rider(cam, s.a, s.b, "rider_118")
-    ride(seq.labels(cam, s.a, [a_, b_], [W("more", s.a) - 4, W("outside", s.a) - 4], hide=s.b, cut=True, x=0.0, y=0.385, size=0.066, small=0.85, gap=1.3, name="billion", **LW), rider)
+    ride(ink_labels(cam, s.a, [a_, b_], [W("more", s.a) - 4, W("outside", s.a) - 4], hide=s.b, cut=True, x=0.0, y=0.405, size=0.070, small=0.88, gap=1.25, name="billion", **LW), rider)
 
 
 # ============================================================================= the pad: what the scenes share
