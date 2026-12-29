@@ -262,10 +262,37 @@ def padlab():
 
 
 def skylab(bright=2.0, rim=0.12):
-    """Label settings for words that stand over the pale morning sky (shot 83, a trial for the other daytime pad
-    shots): as padlab(), but the letters are thin plates (no fat sides when they sit far off the lens axis), they
-    glow brighter than the sky, and the dark rim is twice as wide, so it reads as a dark outline at 480 x 270."""
+    """Label settings for words that stand over the pale morning sky (shots 81, 82, 83, 86): as padlab(), but the
+    letters are thin plates (no fat sides when they sit far off the lens axis), they glow brighter than the sky,
+    and the dark rim is twice as wide, so it reads as a dark outline at 480 x 270. Use with SKY_BIG for a shot's
+    first line and SKY_SMALL for the lines after it."""
     return dict(follow=True, depth=3.0, edge=rim, thick=0.03, mat=seq.label_mat(bright))
+
+
+def round_rim(labs, n=16):
+    """seq.labels(edge=...) makes the dark rim by pushing the letter outlines outward, and with a rim as wide as
+    skylab()'s that leaves a thin spike hanging under the middle of every M. Draw the rim instead as n flat copies
+    of the letters standing on a small circle of the rim's width: the same outline with rounded corners and no
+    spikes. Give it the objects seq.labels() returned; it returns them."""
+    for t in labs:
+        for r in [c for c in t.children if c.name.endswith("_edge")]:
+            width = r.data.offset
+            if width <= 0.0:
+                continue
+            r.data.offset = 0.0
+            base = Vector(r.location)
+            for k in range(n):
+                c = r if k == 0 else r.copy()          # the copies share the letters and the show/hide keys
+                if k:
+                    for coll in r.users_collection:
+                        coll.objects.link(c)
+                a = 2.0 * math.pi * k / n
+                c.location = base + Vector((width * math.cos(a), width * math.sin(a), 0.0))
+    return labs
+
+
+SKY_BIG, SKY_SMALL = 0.066, 0.058      # letter heights (fractions of the frame height) that go with skylab()
+SKY_GAP = 1.42                         # line pitch for seq.labels(gap=...): 0.088 of the frame height
 
 
 def telescope(name, col, mat, stages=4, r0=0.80, r1=0.42):
@@ -380,7 +407,7 @@ def scene_pad_gone(scene):
     # ---- shot 81 (showpiece): first light, the camera circles high over the blackened pad while the smoke thins
     s = s81
     cam = seq.shot_cam(scene, s, pose((0, 0, 40), -132, 480, 196, lens=35), pose((0, 0, 42), -116, 452, 182), clip=PAD_CLIP)
-    seq.labels(cam, s.a + 40, s.text, s.a + 3, hide=s.b, cut=True, x=0.845, y=0.395, size=0.062, align="RIGHT", col=col, name="cleared", **padlab())
+    round_rim(seq.labels(cam, s.a + 40, s.text, s.a + 3, hide=s.b, cut=True, x=0.845, y=0.400, size=SKY_BIG, align="RIGHT", col=col, name="cleared", **skylab()))
 
     # ---- shot 82: where the rocket stood, its outline draws itself up from the table; the top half brightens;
     #      the lightning tower's outline rises beside the pad
@@ -408,12 +435,16 @@ def scene_pad_gone(scene):
     lt.visible_shadow = False
     seq.only([lt], b_lt.f - 6, CH.frames)
     seq.val_keys(gw_lt, "rise", [(b_lt.f - 6, -6.0), (b_lt.f + 30, LH + 22.0)], linear=True)
-    p0 = pose((-8, 4, 58), -108, 300, -48, lens=32)       # from the north-west: tower, lightning tower and water tower stand apart
-    p1 = pose((-20, 10, 70), -98, 400, -60, lens=32)
+    # from due north, starting closer and pulling back: the outline rocket is larger while it rises, and no mast
+    # stands in front of it or of the lightning tower's outline at any frame (from the north-west the mast at
+    # (-25, 132) slid across the rocket's foot). Left to right: rocket, tower, a mast, lightning tower, water tower.
+    p0 = pose((0, 4, 54), -92, 250, -44, lens=32)
+    p1 = pose((-3, 10, 70), -90, 400, -60, lens=32)
     cam = seq.shot_cam(scene, s, p0, p1, clip=PAD_CLIP)
-    seq.labels(cam, s.a + 60, [s.text, b_up.text], [s.a + 4, b_up.f - 2], hide=s.b, cut=True, x=-0.845, y=0.40, size=0.056, small=0.86, align="LEFT", col=col,
-               name="gone", **padlab())
-    seq.labels(cam, s.last, b_lt.text, b_lt.f - 2, hide=s.b, cut=True, x=0.845, y=0.30, size=0.050, align="RIGHT", col=col, name="lightning", **padlab())
+    round_rim(seq.labels(cam, s.a + 60, [s.text, b_up.text], [s.a + 4, b_up.f - 2], hide=s.b, cut=True, x=-0.845, y=0.400, size=SKY_BIG,
+                         small=SKY_SMALL / SKY_BIG, gap=SKY_GAP, align="LEFT", col=col, name="gone", **skylab()))
+    round_rim(seq.labels(cam, s.last, b_lt.text, b_lt.f - 2, hide=s.b, cut=True, x=0.845, y=0.300, size=SKY_SMALL, align="RIGHT", col=col, name="lightning",
+                         **skylab()))
 
     # ---- shot 83 (showpiece): the replay. The outline of the transporter-erector comes down the road with an
     #      outline rocket lying on it, stops with its hinge at the table, its two cylinders push the arm up and the
@@ -456,9 +487,9 @@ def scene_pad_gone(scene):
     ])
     # the words stand top right, over the open sky above the machine; the rising rocket passes left of them
     kw = dict(align="RIGHT", col=col, **skylab())
-    seq.labels(cam, s.a + 20, s.text, s.a + 3, hide=s.b, cut=True, x=0.845, y=0.400, size=0.066, name="erector", **kw)
-    seq.labels(cam, b_carry.f + 10, b_carry.text, b_carry.f - 2, hide=b_stand.f - 3, x=0.845, y=0.312, size=0.058, name="carries", **kw)
-    seq.labels(cam, b_stand.f + 10, b_stand.text, b_stand.f - 1, hide=s.b, cut=True, x=0.845, y=0.312, size=0.058, name="stands", **kw)
+    seq.labels(cam, s.a + 20, s.text, s.a + 3, hide=s.b, cut=True, x=0.845, y=0.400, size=SKY_BIG, name="erector", **kw)
+    seq.labels(cam, b_carry.f + 10, b_carry.text, b_carry.f - 2, hide=b_stand.f - 3, x=0.845, y=0.312, size=SKY_SMALL, name="carries", **kw)
+    seq.labels(cam, b_stand.f + 10, b_stand.text, b_stand.f - 1, hide=s.b, cut=True, x=0.845, y=0.312, size=SKY_SMALL, name="stands", **kw)
 
 
 # ============================================================================= pad_left: shots 84, 85, 86, 92
@@ -568,10 +599,10 @@ def scene_pad_left(scene):
         (f_on, look((-33.0, -297.0, 24.0), (-17.0, 0.0, 48.0))),
         (s.last + 20, look((-28.0, -280.0, 22.0), (-17.0, 0.0, 38.0))),
     ])
-    seq.labels(cam, s.a + 12, s.text, s.a + 2, hide=beat.f - 3, x=-0.845, y=0.40, size=0.058, align="LEFT", col=col, name="water", **padlab())
+    round_rim(seq.labels(cam, s.a + 12, s.text, s.a + 2, hide=beat.f - 3, x=-0.845, y=0.400, size=SKY_BIG, align="LEFT", col=col, name="water", **skylab()))
     a_, b_ = beat.text.split(": ")
-    seq.labels(cam, s.last, [a_ + ":", b_], [beat.f - 1, W("damaged", s.a) - 3], hide=s.b, cut=True, x=0.845, y=0.40, size=0.054, small=1.0, align="RIGHT", col=col,
-               name="support", **padlab())
+    round_rim(seq.labels(cam, s.last, [a_ + ":", b_], [beat.f - 1, W("damaged", s.a) - 3], hide=s.b, cut=True, x=0.845, y=0.400, size=SKY_BIG,
+                         small=SKY_SMALL / SKY_BIG, gap=SKY_GAP, align="RIGHT", col=col, name="support", **skylab()))
 
     # ---- shot 92: straight down on the whole burnt pad from high above, turning slowly; hold
     s = s92
