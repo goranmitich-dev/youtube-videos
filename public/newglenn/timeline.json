@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "durationInFrames": 22358,
+ "durationInFrames": 22449,
  "pauses": [
   {
    "voiceoverAt": 43.684,
@@ -28,24 +28,24 @@
    "videoFrame": 13053
   },
   {
-   "voiceoverAt": 550.193,
+   "voiceoverAt": 550.274,
    "seconds": 1.5,
-   "videoFrame": 17172
+   "videoFrame": 17174
   },
   {
-   "voiceoverAt": 604.824,
+   "voiceoverAt": 605.121,
    "seconds": 1.5,
-   "videoFrame": 18856
+   "videoFrame": 18865
   },
   {
-   "voiceoverAt": 683.227,
+   "voiceoverAt": 686.248,
    "seconds": 8.5,
-   "videoFrame": 21253
+   "videoFrame": 21343
   },
   {
-   "voiceoverAt": 690.804,
+   "voiceoverAt": 693.845,
    "seconds": 21,
-   "videoFrame": 21735
+   "videoFrame": 21826
   }
  ],
  "shots": [
@@ -1660,7 +1660,7 @@
    "visual": "PAD, REBUILD. Gray light, wet concrete, standing water; the cranes are still.",
    "text": "REPORTED REASON: A SUMMER OF BAD WEATHER",
    "from": 16031,
-   "durationInFrames": 122,
+   "durationInFrames": 118,
    "beats": []
   },
   {
@@ -1668,14 +1668,19 @@
    "kind": "shot",
    "chapter": "\"Before the end of this year\"",
    "type": "3D",
-   "visual": "DESK. The calendar at December 2026, the last days ringed.",
-   "text": "LATE DECEMBER 2026 · LAST FLIGHT: APRIL",
-   "from": 16152,
-   "durationInFrames": 244,
+   "visual": "DESK. The calendar's last page, December 2026: the 31st is ringed, and there is no launch pin anywhere on the page. Corner line: AS OF DECEMBER 31, 2026.",
+   "text": "THE YEAR ENDED WITHOUT THAT FLIGHT",
+   "from": 16149,
+   "durationInFrames": 258,
    "beats": [
     {
-     "at": 186,
-     "visual": "The amber tag on January.",
+     "at": 73,
+     "visual": "",
+     "text": "END OF 2026 · LAST FLIGHT: APRIL"
+    },
+    {
+     "at": 195,
+     "visual": "The amber tag on the January page behind it.",
      "text": "LAUNCH DATE: NOT ANNOUNCED"
     }
    ]
@@ -1685,10 +1690,10 @@
    "kind": "shot",
    "chapter": "\"Before the end of this year\"",
    "type": "3D",
-   "visual": "PAD, REBUILD. SHOWPIECE. Sunset: a crane lifts a huge steel section toward the top of the tower.",
+   "visual": "PAD, REBUILD. SHOWPIECE. Sunset: a crane lifts a huge steel section toward the top of the tower. Corner line: AS OF DECEMBER 31, 2026.",
    "text": "AT THE PAD: NEW TOWER SECTIONS GOING UP",
-   "from": 16397,
-   "durationInFrames": 142,
+   "from": 16407,
+   "durationInFrames": 135,
    "beats": []
   },
   {
@@ -1696,9 +1701,9 @@
    "kind": "shot",
    "chapter": "\"Before the end of this year\"",
    "type": "3D",
-   "visual": "PAD, REBUILD. Wide on the half-rebuilt pad in evening light.",
+   "visual": "PAD, REBUILD. Wide on the half-rebuilt pad in evening light. Corner line: AS OF DECEMBER 31, 2026.",
    "text": "SEVEN MONTHS",
-   "from": 16539,
+   "from": 16542,
    "durationInFrames": 208,
    "beats": [
     {
@@ -1720,8 +1725,8 @@
    "type": "3D",
    "visual": "TABLE. The line of customer crates again; a long tray of small rocket tokens slides in beside them.",
    "text": "AND THE CUSTOMERS?",
-   "from": 16748,
-   "durationInFrames": 158,
+   "from": 16750,
+   "durationInFrames": 157,
    "beats": [
     {
      "at": 67,
@@ -1737,7 +1742,7 @@
    "type": "3D",
    "visual": "TABLE. A heavy stack of bank-wrapped paper bricks is set on the table.",
    "text": "MORE THAN $10 BILLION · OUTSIDE INVESTORS",
-   "from": 16905,
+   "from": 16907,
    "durationInFrames": 172,
    "beats": []
   },
@@ -1748,7 +1753,7 @@
    "type": "3D",
    "visual": "DESK. Our thin post-mortem folder on a shelf between much fatter, more battered ones. Hold, music only.",
    "text": "THE MARKET HAS READ WORSE",
-   "from": 17077,
+   "from": 17080,
    "durationInFrames": 157,
    "beats": []
   },
@@ -1759,7 +1764,7 @@
    "type": "3D",
    "visual": "DESK. A clean sheet under the lamp; a pen writes a heading.",
    "text": "",
-   "from": 17234,
+   "from": 17236,
    "durationInFrames": 130,
    "beats": [
     {
@@ -1776,7 +1781,7 @@
    "type": "3D",
    "visual": "ENGINE. The valve on the bench under one lamp, the amber tag wired to it.",
    "text": "WHY THE VALVE FAILED",
-   "from": 17364,
+   "from": 17366,
    "durationInFrames": 68,
    "beats": []
   },
@@ -1787,7 +1792,7 @@
    "type": "3D",
    "visual": "ENGINE. The same valve, closer: a green pin on one side.",
    "text": "WHERE IT STARTED: SAID",
-   "from": 17432,
+   "from": 17434,
    "durationInFrames": 165,
    "beats": [
     {
@@ -1804,7 +1809,7 @@
    "type": "3D",
    "visual": "ENGINE. The seven-engine cluster, the ring of light still moving from bell to bell.",
    "text": "WHICH ENGINE",
-   "from": 17597,
+   "from": 17600,
    "durationInFrames": 59,
    "beats": []
   },
@@ -1815,8 +1820,8 @@
    "type": "3D",
    "visual": "TABLE. A row of dominoes from a tiny valve to the tall rocket model; the middle dominoes are blank.",
    "text": "ONE VALVE → THE ENTIRE ROCKET: HOW?",
-   "from": 17656,
-   "durationInFrames": 102,
+   "from": 17659,
+   "durationInFrames": 107,
    "beats": []
   },
   {
@@ -1824,10 +1829,10 @@
    "kind": "shot",
    "chapter": "What we still don't know",
    "type": "3D",
-   "visual": "DESK. The case folder: its status line is empty.",
+   "visual": "DESK. The case folder: its status line is empty. Corner line: AS OF DECEMBER 31, 2026.",
    "text": "IS THE INVESTIGATION FINISHED?",
-   "from": 17758,
-   "durationInFrames": 152,
+   "from": 17765,
+   "durationInFrames": 154,
    "beats": [
     {
      "at": 76,
@@ -1841,9 +1846,9 @@
    "kind": "shot",
    "chapter": "What we still don't know",
    "type": "3D",
-   "visual": "DESK. An empty paper tray under the lamp, the amber tag clipped to it.",
-   "text": "A FINAL WORD: NOT PUBLISHED",
-   "from": 17911,
+   "visual": "DESK. An empty paper tray under the lamp, the amber tag clipped to it. Corner line: AS OF DECEMBER 31, 2026.",
+   "text": "BY THE END OF 2026: NO FINAL WORD PUBLISHED",
+   "from": 17920,
    "durationInFrames": 98,
    "beats": []
   },
@@ -1854,7 +1859,7 @@
    "type": "3D",
    "visual": "DESK. The camera glides over every quote card on the desk; each carries the same source line.",
    "text": "EVERYTHING WE KNOW: FROM THE COMPANY",
-   "from": 18009,
+   "from": 18018,
    "durationInFrames": 117,
    "beats": []
   },
@@ -1865,7 +1870,7 @@
    "type": "3D",
    "visual": "PAD, REBUILD. In the hangar, the next rocket lies waiting.",
    "text": "THAT DOESN'T MAKE IT WRONG",
-   "from": 18126,
+   "from": 18135,
    "durationInFrames": 205,
    "beats": [
     {
@@ -1882,7 +1887,7 @@
    "type": "3D",
    "visual": "DESK. The last page of a report: one signed line, and under it an empty line for a second reader.",
    "text": "\"WE INVESTIGATED OURSELVES\"",
-   "from": 18331,
+   "from": 18340,
    "durationInFrames": 167,
    "beats": []
   },
@@ -1893,8 +1898,8 @@
    "type": "3D",
    "visual": "DESK. The nine-box checklist from April is laid on the desk again.",
    "text": "ONE MORE THING",
-   "from": 18498,
-   "durationInFrames": 98,
+   "from": 18506,
+   "durationInFrames": 99,
    "beats": [
     {
      "at": 27,
@@ -1910,7 +1915,7 @@
    "type": "3D",
    "visual": "TABLE. The big rocket model: the checklist is clipped beside the upper stage, high up; far below, the engines glow amber.",
    "text": "FOR THE UPPER STAGE",
-   "from": 18596,
+   "from": 18605,
    "durationInFrames": 123,
    "beats": [
     {
@@ -1927,7 +1932,7 @@
    "type": "3D",
    "visual": "DESK. The stamped letter from May 22 again. Hold, music only, after the next line.",
    "text": "THE PAPERWORK WAS CORRECT",
-   "from": 18719,
+   "from": 18728,
    "durationInFrames": 209,
    "beats": [
     {
@@ -1944,7 +1949,7 @@
    "type": "3D",
    "visual": "DESK. A clipboard with a form headed DIAGNOSIS; the line under it is blank.",
    "text": "THE DIAGNOSIS?",
-   "from": 18928,
+   "from": 18937,
    "durationInFrames": 59,
    "beats": []
   },
@@ -1955,7 +1960,7 @@
    "type": "3D",
    "visual": "DESK. The pen fills in the line.",
    "text": "THE ONE PAD SYNDROME",
-   "from": 18988,
+   "from": 18997,
    "durationInFrames": 108,
    "beats": [
     {
@@ -1972,7 +1977,7 @@
    "type": "3D",
    "visual": "TABLE. A numbered brass marker is set on the coast model.",
    "text": "1 · ONE OF EVERYTHING",
-   "from": 19096,
+   "from": 19105,
    "durationInFrames": 122,
    "beats": [
     {
@@ -1989,7 +1994,7 @@
    "type": "3D",
    "visual": "TABLE. The coast model from above: the pad, a single machine, a single line running out to sea.",
    "text": "THE BUSINESS: ONE PAD",
-   "from": 19218,
+   "from": 19226,
    "durationInFrames": 130,
    "beats": [
     {
@@ -2011,7 +2016,7 @@
    "type": "3D",
    "visual": "TABLE. A second brass marker, between the desert diorama and the coast model.",
    "text": "2 · TESTING IN PRODUCTION",
-   "from": 19347,
+   "from": 19356,
    "durationInFrames": 71,
    "beats": []
   },
@@ -2022,7 +2027,7 @@
    "type": "3D",
    "visual": "TABLE. The desert test stand, whole again, under a clear light.",
    "text": "A TEST IS ALLOWED TO FAIL",
-   "from": 19419,
+   "from": 19428,
    "durationInFrames": 115,
    "beats": [
     {
@@ -2039,7 +2044,7 @@
    "type": "3D",
    "visual": "TABLE. The desert diorama: a price tag tied to the scorched stand.",
    "text": "TEXAS: IT COST A TEST STAND",
-   "from": 19534,
+   "from": 19543,
    "durationInFrames": 102,
    "beats": []
   },
@@ -2050,8 +2055,8 @@
    "type": "3D",
    "visual": "TABLE. The coast model: the same kind of price tag tied to the burnt pad.",
    "text": "FLORIDA: IT COST THE LAUNCH SITE",
-   "from": 19636,
-   "durationInFrames": 95,
+   "from": 19645,
+   "durationInFrames": 96,
    "beats": []
   },
   {
@@ -2061,7 +2066,7 @@
    "type": "3D",
    "visual": "PAD, AFTER. The burnt pad from above, slowly turning.",
    "text": "IF A TEST CAN DESTROY THE ONE THING YOU CAN'T REPLACE, IT ISN'T ONLY A TEST",
-   "from": 19732,
+   "from": 19741,
    "durationInFrames": 147,
    "beats": []
   },
@@ -2072,7 +2077,7 @@
    "type": "3D",
    "visual": "DESK. A third brass marker on a tray labeled CLOSED; the stamped letter lies in it.",
    "text": "3 · THE CLOSED TICKET",
-   "from": 19879,
+   "from": 19888,
    "durationInFrames": 107,
    "beats": [
     {
@@ -2089,7 +2094,7 @@
    "type": "3D",
    "visual": "DESK. Two trays side by side: one holds the letter, the other is empty.",
    "text": "CLOSED: THE LAST FAILURE",
-   "from": 19986,
+   "from": 19995,
    "durationInFrames": 113,
    "beats": [
     {
@@ -2106,7 +2111,7 @@
    "type": "3D",
    "visual": "DESK. A two-column sheet: the left column is full of ticks, the right column is blank.",
    "text": "WHAT WAS CHECKED",
-   "from": 20099,
+   "from": 20108,
    "durationInFrames": 124,
    "beats": [
     {
@@ -2123,7 +2128,7 @@
    "type": "3D",
    "visual": "DESK. A fourth brass marker on the year planner.",
    "text": "4 · THE DATE BEFORE THE DIAGNOSIS",
-   "from": 20223,
+   "from": 20232,
    "durationInFrames": 88,
    "beats": []
   },
@@ -2134,11 +2139,11 @@
    "type": "3D",
    "visual": "DESK. The planner in close-up: a pin at June 1, a pin at August 5, a bracket between them.",
    "text": "PROMISED JUNE 1 · VALVE NAMED AUGUST 5",
-   "from": 20311,
+   "from": 20320,
    "durationInFrames": 135,
    "beats": [
     {
-     "at": 59,
+     "at": 60,
      "visual": "",
      "text": "NINE WEEKS APART"
     }
@@ -2151,8 +2156,8 @@
    "type": "3D",
    "visual": "DESK. A calendar page with a paper star pinned to December 31.",
    "text": "A HOPE WITH A CALENDAR ATTACHED",
-   "from": 20446,
-   "durationInFrames": 135,
+   "from": 20455,
+   "durationInFrames": 134,
    "beats": []
   },
   {
@@ -2162,8 +2167,8 @@
    "type": "3D",
    "visual": "DESK. A green sheet is laid on top of the others.",
    "text": "ONE THING THAT WENT RIGHT",
-   "from": 20580,
-   "durationInFrames": 113,
+   "from": 20589,
+   "durationInFrames": 114,
    "beats": []
   },
   {
@@ -2173,7 +2178,7 @@
    "type": "3D",
    "visual": "PAD, NIGHT. The closed gate and the empty road again, before the test.",
    "text": "NOBODY WAS NEAR THE PAD",
-   "from": 20694,
+   "from": 20703,
    "durationInFrames": 72,
    "beats": []
   },
@@ -2184,7 +2189,7 @@
    "type": "3D",
    "visual": "PAD, NIGHT. SHOWPIECE. Inside the processing building: the rows of satellites, whole and quiet under warm light.",
    "text": "48 SATELLITES · SAFE IN ANOTHER BUILDING",
-   "from": 20766,
+   "from": 20775,
    "durationInFrames": 197,
    "beats": [
     {
@@ -2201,8 +2206,8 @@
    "type": "3D",
    "visual": "PAD, AFTER. The burnt pad at first light.",
    "text": "THE EXPLOSION TOOK HARDWARE",
-   "from": 20962,
-   "durationInFrames": 105,
+   "from": 20972,
+   "durationInFrames": 104,
    "beats": [
     {
      "at": 56,
@@ -2218,11 +2223,16 @@
    "type": "3D",
    "visual": "PAD, REBUILD. In the hangar, the next rocket; a small green-tagged valve sits on a stand in front of it.",
    "text": "VERY LIKELY TO FLY AGAIN",
-   "from": 21067,
-   "durationInFrames": 116,
+   "from": 21076,
+   "durationInFrames": 205,
    "beats": [
     {
-     "at": 70,
+     "at": 75,
+     "visual": "",
+     "text": "BY THE TIME YOU WATCH THIS: MAYBE IT ALREADY HAS"
+    },
+    {
+     "at": 156,
      "visual": "",
      "text": "THE VALVE HAS A FIX"
     }
@@ -2235,8 +2245,8 @@
    "type": "3D",
    "visual": "TABLE. The coast model: one pad, one pin; the camera rises until it is a single point of light on a long dark shore.",
    "text": "THE ONE PAD IS STILL ONE PAD",
-   "from": 21183,
-   "durationInFrames": 70,
+   "from": 21281,
+   "durationInFrames": 63,
    "beats": []
   },
   {
@@ -2246,8 +2256,8 @@
    "type": "2D",
    "visual": "A short breath on the dark shore, then the comment card (clip comment.mp3, 6.72 s): a comment box types itself and is posted.",
    "text": "QUESTION? IDEA FOR THE NEXT VIDEO? DROP ME A COMMENT",
-   "from": 21253,
-   "durationInFrames": 265,
+   "from": 21344,
+   "durationInFrames": 266,
    "beats": []
   },
   {
@@ -2257,7 +2267,7 @@
    "type": "2D",
    "visual": "Like-and-subscribe card with the click demo.",
    "text": "LIKE & SUBSCRIBE",
-   "from": 21518,
+   "from": 21609,
    "durationInFrames": 131,
    "beats": []
   },
@@ -2268,7 +2278,7 @@
    "type": "End card",
    "visual": "The night pad, empty, one floodlight; then 20 s of plain end-screen space with the music fading.",
    "text": "NEW GLENN · 2026 · THANKS FOR WATCHING",
-   "from": 21649,
+   "from": 21740,
    "durationInFrames": 709,
    "beats": []
   }

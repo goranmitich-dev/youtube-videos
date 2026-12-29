@@ -1,6 +1,6 @@
 # Storyboard: New Glenn: One Valve, One Launch Pad (working title)
 
-**Running time:** 12:25.3 (745.3 s) · **Shots:** 156 (+ 81 beats inside shots) · **Music-only pauses:** 3 (54.7 s)
+**Running time:** 12:28.3 (748.3 s) · **Shots:** 156 (+ 83 beats inside shots) · **Music-only pauses:** 3 (54.7 s)
 **Average shot length:** 4.7 s (reference video: 3–7 s)
 
 Times are video times (pauses included). Captions run bottom-center throughout; labels and data boxes stay in the top two-thirds.
@@ -16,7 +16,7 @@ Times are video times (pauses included). Captions run bottom-center throughout; 
 6:21 One pad: what was gone, what survived
 7:17 "Before the end of this year"
 9:34 What we still don't know
-10:30 The one pad syndrome
+10:31 The one pad syndrome
 
 ## May 28, 2026: a rocket that wasn't going anywhere
 
@@ -230,17 +230,18 @@ Times are video times (pauses included). Captions run bottom-center throughout; 
 | 114 | 8:42.1 | 4.4s | 3D | ENGINE. The tagged valve on a test rig; a green pass tag is tied on. | NOVEMBER 10 · QUALIFICATION TESTS PASSED | By November 10, the modified valve had passed its qualification tests. |
 | 115 | 8:46.5 | 7.8s | 3D | DESK. The year planner: the red string's far pin, at December 31. | AND THE PROMISE? | And the promise? |
 | ↳ | 8:52.4 | +5.9s | beat | The pin is pulled and moved onto a new page: January 2027. | REPORTED: AN INTERNAL MEMO · RETURN IN JANUARY 2027 | January 2027. |
-| 116 | 8:54.4 | 4.0s | 3D | PAD, REBUILD. Gray light, wet concrete, standing water; the cranes are still. | REPORTED REASON: A SUMMER OF BAD WEATHER | The reported reason was a summer of bad weather at the pad. |
-| 117 | 8:58.4 | 8.2s | 3D | DESK. The calendar at December 2026, the last days ringed. | LATE DECEMBER 2026 · LAST FLIGHT: APRIL | As I record this, in the last days of December 2026, New Glenn hasn… |
-| ↳ | 9:04.6 | +6.2s | beat | The amber tag on January. | LAUNCH DATE: NOT ANNOUNCED | No launch date has been announced. |
-| 118 | 9:06.6 | 4.8s | 3D | PAD, REBUILD. SHOWPIECE. Sunset: a crane lifts a huge steel section toward the top of the tower. | AT THE PAD: NEW TOWER SECTIONS GOING UP | At the pad, crews are still lifting sections of a new tower into pl… |
-| 119 | 9:11.3 | 6.9s | 3D | PAD, REBUILD. Wide on the half-rebuilt pad in evening light. | SEVEN MONTHS | Seven months. |
-| ↳ | 9:15.0 | +3.7s | beat |  | FOR A WRECKED PAD: FAST | fast. |
-| ↳ | 9:15.9 | +4.6s | beat |  | NOT WHAT WAS PROMISED | It just isn't what was promised. |
-| 120 | 9:18.2 | 5.2s | 3D | TABLE. The line of customer crates again; a long tray of small rocket tokens slides in beside them. | AND THE CUSTOMERS? | And the customers? |
-| ↳ | 9:20.5 | +2.2s | beat |  | DECEMBER · AMAZON: 120 MORE LAUNCHES | Amazon ordered a hundred and twenty more launches. |
-| 121 | 9:23.5 | 5.7s | 3D | TABLE. A heavy stack of bank-wrapped paper bricks is set on the table. | MORE THAN $10 BILLION · OUTSIDE INVESTORS | The same month, Blue Origin said it had raised more than ten billio… |
-| 122 | 9:29.2 | 5.2s | 3D | DESK. Our thin post-mortem folder on a shelf between much fatter, more battered ones. Hold, music only. | THE MARKET HAS READ WORSE | The market, apparently, has read worse post-mortems. |
+| 116 | 8:54.4 | 3.9s | 3D | PAD, REBUILD. Gray light, wet concrete, standing water; the cranes are still. | REPORTED REASON: A SUMMER OF BAD WEATHER | The reported reason was a summer of bad weather at the pad. |
+| 117 | 8:58.3 | 8.6s | 3D | DESK. The calendar's last page, December 2026: the 31st is ringed, and there is no launch pin anywhere on the page. Corner line: AS OF DECEMBER 31, 2026. | THE YEAR ENDED WITHOUT THAT FLIGHT | The year ended without that flight. |
+| ↳ | 9:00.7 | +2.4s | beat |  | END OF 2026 · LAST FLIGHT: APRIL | At the end of 2026, New Glenn had not flown since April, and no lau… |
+| ↳ | 9:04.8 | +6.5s | beat | The amber tag on the January page behind it. | LAUNCH DATE: NOT ANNOUNCED | no launch date had been announced. |
+| 118 | 9:06.9 | 4.5s | 3D | PAD, REBUILD. SHOWPIECE. Sunset: a crane lifts a huge steel section toward the top of the tower. Corner line: AS OF DECEMBER 31, 2026. | AT THE PAD: NEW TOWER SECTIONS GOING UP | At the pad, crews were still lifting sections of a new tower into p… |
+| 119 | 9:11.4 | 7.0s | 3D | PAD, REBUILD. Wide on the half-rebuilt pad in evening light. Corner line: AS OF DECEMBER 31, 2026. | SEVEN MONTHS | Seven months. |
+| ↳ | 9:15.1 | +3.7s | beat |  | FOR A WRECKED PAD: FAST | fast. |
+| ↳ | 9:16.0 | +4.6s | beat |  | NOT WHAT WAS PROMISED | It just isn't what was promised. |
+| 120 | 9:18.3 | 5.2s | 3D | TABLE. The line of customer crates again; a long tray of small rocket tokens slides in beside them. | AND THE CUSTOMERS? | And the customers? |
+| ↳ | 9:20.6 | +2.2s | beat |  | DECEMBER · AMAZON: 120 MORE LAUNCHES | Amazon ordered a hundred and twenty more launches. |
+| 121 | 9:23.6 | 5.7s | 3D | TABLE. A heavy stack of bank-wrapped paper bricks is set on the table. | MORE THAN $10 BILLION · OUTSIDE INVESTORS | The same month, Blue Origin said it had raised more than ten billio… |
+| 122 | 9:29.3 | 5.2s | 3D | DESK. Our thin post-mortem folder on a shelf between much fatter, more battered ones. Hold, music only. | THE MARKET HAS READ WORSE | The market, apparently, has read worse post-mortems. |
 
 ## What we still don't know
 
@@ -248,69 +249,70 @@ Times are video times (pauses included). Captions run bottom-center throughout; 
 |---|---|---|---|---|---|---|
 | 123 | 9:34.5 | 4.3s | 3D | DESK. A clean sheet under the lamp; a pen writes a heading. |  | Now the part every honest post-mortem needs. |
 | ↳ | 9:37.3 | +2.8s | beat |  | WHAT WE DON'T KNOW | What we don't know. |
-| 124 | 9:38.8 | 2.3s | 3D | ENGINE. The valve on the bench under one lamp, the amber tag wired to it. | WHY THE VALVE FAILED | We don't know why the valve failed. |
+| 124 | 9:38.9 | 2.3s | 3D | ENGINE. The valve on the bench under one lamp, the amber tag wired to it. | WHY THE VALVE FAILED | We don't know why the valve failed. |
 | 125 | 9:41.1 | 5.5s | 3D | ENGINE. The same valve, closer: a green pin on one side. | WHERE IT STARTED: SAID | The company has said where the failure started. |
-| ↳ | 9:43.5 | +2.4s | beat | The amber tag turns to face the camera. | WHAT THE VALVE DID, AND WHY: NOT SAID | It hasn't said what the valve did, or why. |
+| ↳ | 9:43.6 | +2.4s | beat | The amber tag turns to face the camera. | WHAT THE VALVE DID, AND WHY: NOT SAID | It hasn't said what the valve did, or why. |
 | 126 | 9:46.6 | 2.0s | 3D | ENGINE. The seven-engine cluster, the ring of light still moving from bell to bell. | WHICH ENGINE | We don't know which engine it was. |
-| 127 | 9:48.5 | 3.4s | 3D | TABLE. A row of dominoes from a tiny valve to the tall rocket model; the middle dominoes are blank. | ONE VALVE → THE ENTIRE ROCKET: HOW? | Or how one valve became the loss of the entire rocket. |
-| 128 | 9:52.0 | 5.1s | 3D | DESK. The case folder: its status line is empty. | IS THE INVESTIGATION FINISHED? | We don't know if the investigation is finished. |
-| ↳ | 9:54.5 | +2.5s | beat |  | EXPECTED TO CLOSE: NOVEMBER | The company expected to close it in November. |
-| 129 | 9:57.0 | 3.3s | 3D | DESK. An empty paper tray under the lamp, the amber tag clipped to it. | A FINAL WORD: NOT PUBLISHED | As I record this, it hasn't published a final word. |
-| 130 | 10:00.3 | 3.9s | 3D | DESK. The camera glides over every quote card on the desk; each carries the same source line. | EVERYTHING WE KNOW: FROM THE COMPANY | And everything we do know comes from the company that owns the rocket. |
-| 131 | 10:04.2 | 6.8s | 3D | PAD, REBUILD. In the hangar, the next rocket lies waiting. | THAT DOESN'T MAKE IT WRONG | That doesn't make it wrong. |
-| ↳ | 10:08.2 | +4.0s | beat |  | ITS NEXT ROCKET DEPENDS ON THE ANSWER | because its next rocket depends on the answer. |
-| 132 | 10:11.0 | 5.6s | 3D | DESK. The last page of a report: one signed line, and under it an empty line for a second reader. | "WE INVESTIGATED OURSELVES" | But "we investigated ourselves" is a sentence that always deserves… |
-| 133 | 10:16.6 | 3.3s | 3D | DESK. The nine-box checklist from April is laid on the desk again. | ONE MORE THING | One more thing. |
-| ↳ | 10:17.5 | +0.9s | beat |  | THE 9 CORRECTIVE ACTIONS | Those nine corrective actions from April? |
-| 134 | 10:19.9 | 4.1s | 3D | TABLE. The big rocket model: the checklist is clipped beside the upper stage, high up; far below, the engines glow amber. | FOR THE UPPER STAGE | They were for the upper stage. |
-| ↳ | 10:21.6 | +1.7s | beat |  | A DIFFERENT PART OF THE ROCKET | A different part of the rocket entirely. |
-| 135 | 10:24.0 | 7.0s | 3D | DESK. The stamped letter from May 22 again. Hold, music only, after the next line. | THE PAPERWORK WAS CORRECT | The paperwork that cleared New Glenn to fly was correct. |
-| ↳ | 10:27.2 | +3.2s | beat | The camera tilts from the letter to the photo of the white sky. | IT JUST WASN'T ABOUT THIS | It just wasn't about this. |
+| 127 | 9:48.6 | 3.6s | 3D | TABLE. A row of dominoes from a tiny valve to the tall rocket model; the middle dominoes are blank. | ONE VALVE → THE ENTIRE ROCKET: HOW? | Or how one valve became the loss of the entire rocket. |
+| 128 | 9:52.2 | 5.2s | 3D | DESK. The case folder: its status line is empty. Corner line: AS OF DECEMBER 31, 2026. | IS THE INVESTIGATION FINISHED? | We don't know if the investigation is finished. |
+| ↳ | 9:54.7 | +2.5s | beat |  | EXPECTED TO CLOSE: NOVEMBER | The company expected to close it in November. |
+| 129 | 9:57.3 | 3.3s | 3D | DESK. An empty paper tray under the lamp, the amber tag clipped to it. Corner line: AS OF DECEMBER 31, 2026. | BY THE END OF 2026: NO FINAL WORD PUBLISHED | By the end of the year, it hadn't published a final word. |
+| 130 | 10:00.6 | 3.9s | 3D | DESK. The camera glides over every quote card on the desk; each carries the same source line. | EVERYTHING WE KNOW: FROM THE COMPANY | And everything we do know comes from the company that owns the rocket. |
+| 131 | 10:04.5 | 6.8s | 3D | PAD, REBUILD. In the hangar, the next rocket lies waiting. | THAT DOESN'T MAKE IT WRONG | That doesn't make it wrong. |
+| ↳ | 10:08.5 | +4.0s | beat |  | ITS NEXT ROCKET DEPENDS ON THE ANSWER | because its next rocket depends on the answer. |
+| 132 | 10:11.3 | 5.6s | 3D | DESK. The last page of a report: one signed line, and under it an empty line for a second reader. | "WE INVESTIGATED OURSELVES" | But "we investigated ourselves" is a sentence that always deserves… |
+| 133 | 10:16.9 | 3.3s | 3D | DESK. The nine-box checklist from April is laid on the desk again. | ONE MORE THING | One more thing. |
+| ↳ | 10:17.8 | +0.9s | beat |  | THE 9 CORRECTIVE ACTIONS | Those nine corrective actions from April? |
+| 134 | 10:20.2 | 4.1s | 3D | TABLE. The big rocket model: the checklist is clipped beside the upper stage, high up; far below, the engines glow amber. | FOR THE UPPER STAGE | They were for the upper stage. |
+| ↳ | 10:21.9 | +1.7s | beat |  | A DIFFERENT PART OF THE ROCKET | A different part of the rocket entirely. |
+| 135 | 10:24.3 | 7.0s | 3D | DESK. The stamped letter from May 22 again. Hold, music only, after the next line. | THE PAPERWORK WAS CORRECT | The paperwork that cleared New Glenn to fly was correct. |
+| ↳ | 10:27.5 | +3.2s | beat | The camera tilts from the letter to the photo of the white sky. | IT JUST WASN'T ABOUT THIS | It just wasn't about this. |
 
 ## The one pad syndrome
 
 | # | Time | Len | Type | What we see | On-screen text | Narration starts |
 |---|---|---|---|---|---|---|
-| 136 | 10:30.9 | 2.0s | 3D | DESK. A clipboard with a form headed DIAGNOSIS; the line under it is blank. | THE DIAGNOSIS? | So what's the diagnosis? |
-| 137 | 10:32.9 | 3.6s | 3D | DESK. The pen fills in the line. | THE ONE PAD SYNDROME | I call it the one pad syndrome. |
-| ↳ | 10:35.3 | +2.4s | beat |  | FOUR SYMPTOMS | Four symptoms. |
-| 138 | 10:36.5 | 4.1s | 3D | TABLE. A numbered brass marker is set on the coast model. | 1 · ONE OF EVERYTHING | One: one of everything. |
-| ↳ | 10:38.7 | +2.1s | beat | The big model's seven engine bells. | THE ROCKET: SEVEN ENGINES | The rocket had seven engines. |
-| 139 | 10:40.6 | 4.3s | 3D | TABLE. The coast model from above: the pad, a single machine, a single line running out to sea. | THE BUSINESS: ONE PAD | The business had one pad, one transporter, and one road to orbit. |
-| ↳ | 10:42.5 | +1.9s | beat |  | ONE TRANSPORTER | transporter, and one road to orbit. |
-| ↳ | 10:43.7 | +3.1s | beat |  | ONE ROAD TO ORBIT | road to orbit. |
-| 140 | 10:44.9 | 2.4s | 3D | TABLE. A second brass marker, between the desert diorama and the coast model. | 2 · TESTING IN PRODUCTION | Two: testing in production. |
-| 141 | 10:47.3 | 3.8s | 3D | TABLE. The desert test stand, whole again, under a clear light. | A TEST IS ALLOWED TO FAIL | A test is supposed to be allowed to fail. |
-| ↳ | 10:49.6 | +2.4s | beat |  | THAT'S THE POINT | That's the point of a test. |
-| 142 | 10:51.1 | 3.4s | 3D | TABLE. The desert diorama: a price tag tied to the scorched stand. | TEXAS: IT COST A TEST STAND | When a BE-4 blew up in Texas, it cost a test stand. |
-| 143 | 10:54.5 | 3.2s | 3D | TABLE. The coast model: the same kind of price tag tied to the burnt pad. | FLORIDA: IT COST THE LAUNCH SITE | In Florida, the same kind of engine cost the launch site. |
-| 144 | 10:57.7 | 4.9s | 3D | PAD, AFTER. The burnt pad from above, slowly turning. | IF A TEST CAN DESTROY THE ONE THING YOU CAN'T REPLACE, IT ISN'T ONLY A TEST | If your test can destroy the one thing you can't replace, it isn't… |
-| 145 | 11:02.6 | 3.6s | 3D | DESK. A third brass marker on a tray labeled CLOSED; the stamped letter lies in it. | 3 · THE CLOSED TICKET | Three: the closed ticket. |
-| ↳ | 11:04.7 | +2.1s | beat |  | THE SIGN-OFF WAS REAL | The sign-off was real. |
-| 146 | 11:06.2 | 3.8s | 3D | DESK. Two trays side by side: one holds the letter, the other is empty. | CLOSED: THE LAST FAILURE | It closed the last failure. |
-| ↳ | 11:08.0 | +1.8s | beat |  | THE NEXT ONE: NOTHING | It said nothing about the next one. |
-| 147 | 11:10.0 | 4.1s | 3D | DESK. A two-column sheet: the left column is full of ticks, the right column is blank. | WHAT WAS CHECKED | A sign-off tells you what was checked. |
-| ↳ | 11:12.0 | +2.0s | beat |  | WHAT'S SAFE | It never tells you what's safe. |
-| 148 | 11:14.1 | 2.9s | 3D | DESK. A fourth brass marker on the year planner. | 4 · THE DATE BEFORE THE DIAGNOSIS | Four: the date before the diagnosis. |
-| 149 | 11:17.0 | 4.5s | 3D | DESK. The planner in close-up: a pin at June 1, a pin at August 5, a bracket between them. | PROMISED JUNE 1 · VALVE NAMED AUGUST 5 | "Before the end of this year" was promised nine weeks before the co… |
-| ↳ | 11:19.0 | +2.0s | beat |  | NINE WEEKS APART | nine weeks before the company named the valve. |
-| 150 | 11:21.5 | 4.5s | 3D | DESK. A calendar page with a paper star pinned to December 31. | A HOPE WITH A CALENDAR ATTACHED | A deadline set before the root cause is a hope with a calendar atta… |
-| 151 | 11:26.0 | 3.8s | 3D | DESK. A green sheet is laid on top of the others. | ONE THING THAT WENT RIGHT | And one thing that went right, because a post-mortem should list th… |
-| 152 | 11:29.8 | 2.4s | 3D | PAD, NIGHT. The closed gate and the empty road again, before the test. | NOBODY WAS NEAR THE PAD | That night, nobody was near the pad. |
-| 153 | 11:32.2 | 6.6s | 3D | PAD, NIGHT. SHOWPIECE. Inside the processing building: the rows of satellites, whole and quiet under warm light. | 48 SATELLITES · SAFE IN ANOTHER BUILDING | And forty-eight satellites sat safe in another building, because so… |
-| ↳ | 11:36.4 | +4.2s | beat |  | THE CARGO DOESN'T RIDE ALONG FOR THE TEST | cargo doesn't ride along for the test. |
-| 154 | 11:38.8 | 3.5s | 3D | PAD, AFTER. The burnt pad at first light. | THE EXPLOSION TOOK HARDWARE | The explosion took hardware. |
-| ↳ | 11:40.6 | +1.9s | beat | The light sweeps forward to evening: cranes and new steel stand on the pad. | HARDWARE CAN BE REBUILT | Hardware can be rebuilt. |
-| 155 | 11:42.2 | 3.9s | 3D | PAD, REBUILD. In the hangar, the next rocket; a small green-tagged valve sits on a stand in front of it. | VERY LIKELY TO FLY AGAIN | New Glenn will very likely fly again. |
-| ↳ | 11:44.6 | +2.4s | beat |  | THE VALVE HAS A FIX | The valve has a fix. |
-| 156 | 11:46.1 | 2.3s | 3D | TABLE. The coast model: one pad, one pin; the camera rises until it is a single point of light on a long dark shore. | THE ONE PAD IS STILL ONE PAD | The one pad is still one pad. |
-| 157 | 11:48.4 | 8.8s | 2D | A short breath on the dark shore, then the comment card (clip comment.mp3, 6.72 s): a comment box types itself and is posted. | QUESTION? IDEA FOR THE NEXT VIDEO? DROP ME A COMMENT | *(music only)* |
-| 158 | 11:57.3 | 4.4s | 2D | Like-and-subscribe card with the click demo. | LIKE & SUBSCRIBE | If this was worth your time, please like and subscribe. |
-| 159 | 12:01.6 | 23.6s | End card | The night pad, empty, one floodlight; then 20 s of plain end-screen space with the music fading. | NEW GLENN · 2026 · THANKS FOR WATCHING | New Glenn, 2026. |
+| 136 | 10:31.2 | 2.0s | 3D | DESK. A clipboard with a form headed DIAGNOSIS; the line under it is blank. | THE DIAGNOSIS? | So what's the diagnosis? |
+| 137 | 10:33.2 | 3.6s | 3D | DESK. The pen fills in the line. | THE ONE PAD SYNDROME | I call it the one pad syndrome. |
+| ↳ | 10:35.6 | +2.4s | beat |  | FOUR SYMPTOMS | Four symptoms. |
+| 138 | 10:36.8 | 4.1s | 3D | TABLE. A numbered brass marker is set on the coast model. | 1 · ONE OF EVERYTHING | One: one of everything. |
+| ↳ | 10:39.0 | +2.1s | beat | The big model's seven engine bells. | THE ROCKET: SEVEN ENGINES | The rocket had seven engines. |
+| 139 | 10:40.9 | 4.3s | 3D | TABLE. The coast model from above: the pad, a single machine, a single line running out to sea. | THE BUSINESS: ONE PAD | The business had one pad, one transporter, and one road to orbit. |
+| ↳ | 10:42.8 | +1.9s | beat |  | ONE TRANSPORTER | transporter, and one road to orbit. |
+| ↳ | 10:44.0 | +3.1s | beat |  | ONE ROAD TO ORBIT | road to orbit. |
+| 140 | 10:45.2 | 2.4s | 3D | TABLE. A second brass marker, between the desert diorama and the coast model. | 2 · TESTING IN PRODUCTION | Two: testing in production. |
+| 141 | 10:47.6 | 3.8s | 3D | TABLE. The desert test stand, whole again, under a clear light. | A TEST IS ALLOWED TO FAIL | A test is supposed to be allowed to fail. |
+| ↳ | 10:50.0 | +2.4s | beat |  | THAT'S THE POINT | That's the point of a test. |
+| 142 | 10:51.4 | 3.4s | 3D | TABLE. The desert diorama: a price tag tied to the scorched stand. | TEXAS: IT COST A TEST STAND | When a BE-4 blew up in Texas, it cost a test stand. |
+| 143 | 10:54.8 | 3.2s | 3D | TABLE. The coast model: the same kind of price tag tied to the burnt pad. | FLORIDA: IT COST THE LAUNCH SITE | In Florida, the same kind of engine cost the launch site. |
+| 144 | 10:58.0 | 4.9s | 3D | PAD, AFTER. The burnt pad from above, slowly turning. | IF A TEST CAN DESTROY THE ONE THING YOU CAN'T REPLACE, IT ISN'T ONLY A TEST | If your test can destroy the one thing you can't replace, it isn't… |
+| 145 | 11:02.9 | 3.6s | 3D | DESK. A third brass marker on a tray labeled CLOSED; the stamped letter lies in it. | 3 · THE CLOSED TICKET | Three: the closed ticket. |
+| ↳ | 11:05.0 | +2.1s | beat |  | THE SIGN-OFF WAS REAL | The sign-off was real. |
+| 146 | 11:06.5 | 3.8s | 3D | DESK. Two trays side by side: one holds the letter, the other is empty. | CLOSED: THE LAST FAILURE | It closed the last failure. |
+| ↳ | 11:08.4 | +1.8s | beat |  | THE NEXT ONE: NOTHING | It said nothing about the next one. |
+| 147 | 11:10.3 | 4.1s | 3D | DESK. A two-column sheet: the left column is full of ticks, the right column is blank. | WHAT WAS CHECKED | A sign-off tells you what was checked. |
+| ↳ | 11:12.3 | +2.0s | beat |  | WHAT'S SAFE | It never tells you what's safe. |
+| 148 | 11:14.4 | 2.9s | 3D | DESK. A fourth brass marker on the year planner. | 4 · THE DATE BEFORE THE DIAGNOSIS | Four: the date before the diagnosis. |
+| 149 | 11:17.3 | 4.5s | 3D | DESK. The planner in close-up: a pin at June 1, a pin at August 5, a bracket between them. | PROMISED JUNE 1 · VALVE NAMED AUGUST 5 | "Before the end of this year" was promised nine weeks before the co… |
+| ↳ | 11:19.3 | +2.0s | beat |  | NINE WEEKS APART | nine weeks before the company named the valve. |
+| 150 | 11:21.8 | 4.5s | 3D | DESK. A calendar page with a paper star pinned to December 31. | A HOPE WITH A CALENDAR ATTACHED | A deadline set before the root cause is a hope with a calendar atta… |
+| 151 | 11:26.3 | 3.8s | 3D | DESK. A green sheet is laid on top of the others. | ONE THING THAT WENT RIGHT | And one thing that went right, because a post-mortem should list th… |
+| 152 | 11:30.1 | 2.4s | 3D | PAD, NIGHT. The closed gate and the empty road again, before the test. | NOBODY WAS NEAR THE PAD | That night, nobody was near the pad. |
+| 153 | 11:32.5 | 6.6s | 3D | PAD, NIGHT. SHOWPIECE. Inside the processing building: the rows of satellites, whole and quiet under warm light. | 48 SATELLITES · SAFE IN ANOTHER BUILDING | And forty-eight satellites sat safe in another building, because so… |
+| ↳ | 11:36.7 | +4.2s | beat |  | THE CARGO DOESN'T RIDE ALONG FOR THE TEST | cargo doesn't ride along for the test. |
+| 154 | 11:39.0 | 3.5s | 3D | PAD, AFTER. The burnt pad at first light. | THE EXPLOSION TOOK HARDWARE | The explosion took hardware. |
+| ↳ | 11:40.9 | +1.9s | beat | The light sweeps forward to evening: cranes and new steel stand on the pad. | HARDWARE CAN BE REBUILT | Hardware can be rebuilt. |
+| 155 | 11:42.5 | 6.8s | 3D | PAD, REBUILD. In the hangar, the next rocket; a small green-tagged valve sits on a stand in front of it. | VERY LIKELY TO FLY AGAIN | New Glenn will very likely fly again. |
+| ↳ | 11:45.0 | +2.5s | beat |  | BY THE TIME YOU WATCH THIS: MAYBE IT ALREADY HAS | By the time you watch this, it may already have. |
+| ↳ | 11:47.7 | +5.2s | beat |  | THE VALVE HAS A FIX | The valve has a fix. |
+| 156 | 11:49.4 | 2.1s | 3D | TABLE. The coast model: one pad, one pin; the camera rises until it is a single point of light on a long dark shore. | THE ONE PAD IS STILL ONE PAD | The one pad is still one pad. |
+| 157 | 11:51.5 | 8.8s | 2D | A short breath on the dark shore, then the comment card (clip comment.mp3, 6.72 s): a comment box types itself and is posted. | QUESTION? IDEA FOR THE NEXT VIDEO? DROP ME A COMMENT | *(music only)* |
+| 158 | 12:00.3 | 4.4s | 2D | Like-and-subscribe card with the click demo. | LIKE & SUBSCRIBE | If this was worth your time, please like and subscribe. |
+| 159 | 12:04.7 | 23.6s | End card | The night pad, empty, one floodlight; then 20 s of plain end-screen space with the music fading. | NEW GLENN · 2026 · THANKS FOR WATCHING | New Glenn, 2026. |
 
 ## Shots outside 2–10 s
 
 - #126 at 9:46.6: 2.0s
-- #136 at 10:30.9: 2.0s
-- #159 at 12:01.6: 23.6s
+- #136 at 10:31.2: 2.0s
+- #159 at 12:04.7: 23.6s
 

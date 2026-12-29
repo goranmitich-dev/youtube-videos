@@ -11,7 +11,7 @@
 - **We don't say why the valve failed.** No source does. The script says plainly what is still unknown (section 11).
 - Real people appear only through their own public statements, quoted or closely paraphrased: the company's CEO (Dave Limp), Jeff Bezos, the FAA. Nobody is blamed by name.
 - No logos. Company names in plain type. The rocket, pad and engine on screen are our own models, not footage.
-- The status line ("as I record this, in the last days of December 2026") dates the video. If New Glenn flies or the company publishes a final finding before release, that paragraph and section 11 get re-recorded.
+- Release is in early 2027 (owner, 2026-12-28), so nothing is said "as I record this". The status lines are pinned to a fixed date, the end of 2026, and the close allows that New Glenn may have flown by the time the video is watched. Check the news before the final render: if New Glenn flew before December 31, or the company publishes a final finding before release, sections 10 and 11 get re-recorded.
 
 **Sources:** Blue Origin's own pages ("GS1-3 Hotfire Updates", "New Glenn Return to Flight") and Dave Limp's posts, read at the source on 2026-12-28; news coverage for the night itself and for the FAA's statements. Details and every correction in `research.md`.
 
@@ -169,7 +169,7 @@ The fix, the company said, was "small modifications to the valve." By November 1
 
 And the promise? In early November, news outlets reported an internal memo that moved the return to January 2027. The reported reason was a summer of bad weather at the pad.
 
-As I record this, in the last days of December 2026, New Glenn hasn't flown since April. No launch date has been announced. At the pad, crews are still lifting sections of a new tower into place.
+The year ended without that flight. At the end of 2026, New Glenn had not flown since April, and no launch date had been announced. At the pad, crews were still lifting sections of a new tower into place.
 
 Seven months. For a wrecked launch pad, honestly, that's fast. It just isn't what was promised.
 
@@ -187,7 +187,7 @@ We don't know why the valve failed. The company has said where the failure start
 
 We don't know which engine it was. Or how one valve became the loss of the entire rocket.
 
-We don't know if the investigation is finished. The company expected to close it in November. As I record this, it hasn't published a final word.
+We don't know if the investigation is finished. The company expected to close it in November. By the end of the year, it hadn't published a final word.
 
 And everything we do know comes from the company that owns the rocket. That doesn't make it wrong. Blue Origin has every reason to get this right, because its next rocket depends on the answer. But "we investigated ourselves" is a sentence that always deserves a second reader.
 
@@ -211,7 +211,7 @@ And one thing that went right, because a post-mortem should list those too. That
 
 The explosion took hardware. Hardware can be rebuilt.
 
-New Glenn will very likely fly again. The valve has a fix. The one pad is still one pad.
+New Glenn will very likely fly again. By the time you watch this, it may already have. The valve has a fix. The one pad is still one pad.
 
 *[Fact check: June 1 to August 5 is nine weeks and two days. "Very likely" is the narrator's judgment: the company has rockets, a modified valve, orders and funding; no date is announced.]*
 
@@ -245,4 +245,4 @@ New Glenn, 2026. Thanks for watching.
 - "Cleared to fly again" (hook) is shorthand for: Blue Origin announced on May 22 that the FAA had accepted its report on the April failure. The FAA's own statement, dated May 27 in Spaceflight Now's report, added that it would verify the corrective actions before the next launch. Section 4 gives the exact version.
 - The 2016 pad explosion is described without naming SpaceX. Say the word if you'd rather name it.
 - Left out on purpose: the "biggest rocket explosion since the Soviet N1" line (a journalist's headline, not a measurement); "seen from 100 miles away" (not in the article Wikipedia cites for it); the third booster's reported name; a reported first internal estimate of mid-2028 for the return (secondhand); the November 2026 failure of a Vulcan rocket, which also uses BE-4 engines (ULA's preliminary finding: a fuel supply problem in the rocket, not the engines).
-- "As I record this" appears twice (sections 10 and 11). Both paragraphs are short and stand at paragraph breaks, so they can be re-recorded cheaply if New Glenn flies or a final finding is published before release.
+- "As I record this" (sections 10 and 11) was replaced on 2026-12-28 with "the end of 2026" / "the end of the year", and "By the time you watch this, it may already have." was added to the close, at the owner's request ("Record all three"). The three passages were recorded as patches and spliced in.

@@ -1140,26 +1140,33 @@
   {
    "cue": "S161",
    "type": "3D",
-   "visual": "DESK. The calendar at December 2026, the last days ringed.",
-   "text": "LATE DECEMBER 2026 · LAST FLIGHT: APRIL"
+   "visual": "DESK. The calendar's last page, December 2026: the 31st is ringed, and there is no launch pin anywhere on the page. Corner line: AS OF DECEMBER 31, 2026.",
+   "text": "THE YEAR ENDED WITHOUT THAT FLIGHT"
   },
   {
    "cue": "S162",
    "type": "3D",
-   "visual": "The amber tag on January.",
+   "visual": "",
+   "text": "END OF 2026 · LAST FLIGHT: APRIL",
+   "beat": true
+  },
+  {
+   "cue": "S162:no",
+   "type": "3D",
+   "visual": "The amber tag on the January page behind it.",
    "text": "LAUNCH DATE: NOT ANNOUNCED",
    "beat": true
   },
   {
    "cue": "S163",
    "type": "3D",
-   "visual": "PAD, REBUILD. SHOWPIECE. Sunset: a crane lifts a huge steel section toward the top of the tower.",
+   "visual": "PAD, REBUILD. SHOWPIECE. Sunset: a crane lifts a huge steel section toward the top of the tower. Corner line: AS OF DECEMBER 31, 2026.",
    "text": "AT THE PAD: NEW TOWER SECTIONS GOING UP"
   },
   {
    "cue": "S164",
    "type": "3D",
-   "visual": "PAD, REBUILD. Wide on the half-rebuilt pad in evening light.",
+   "visual": "PAD, REBUILD. Wide on the half-rebuilt pad in evening light. Corner line: AS OF DECEMBER 31, 2026.",
    "text": "SEVEN MONTHS"
   },
   {
@@ -1253,7 +1260,7 @@
   {
    "cue": "S178",
    "type": "3D",
-   "visual": "DESK. The case folder: its status line is empty.",
+   "visual": "DESK. The case folder: its status line is empty. Corner line: AS OF DECEMBER 31, 2026.",
    "text": "IS THE INVESTIGATION FINISHED?"
   },
   {
@@ -1266,8 +1273,8 @@
   {
    "cue": "S180",
    "type": "3D",
-   "visual": "DESK. An empty paper tray under the lamp, the amber tag clipped to it.",
-   "text": "A FINAL WORD: NOT PUBLISHED"
+   "visual": "DESK. An empty paper tray under the lamp, the amber tag clipped to it. Corner line: AS OF DECEMBER 31, 2026.",
+   "text": "BY THE END OF 2026: NO FINAL WORD PUBLISHED"
   },
   {
    "cue": "S181",
@@ -1539,34 +1546,41 @@
    "cue": "S218",
    "type": "3D",
    "visual": "",
-   "text": "THE VALVE HAS A FIX",
+   "text": "BY THE TIME YOU WATCH THIS: MAYBE IT ALREADY HAS",
    "beat": true
   },
   {
    "cue": "S219",
    "type": "3D",
+   "visual": "",
+   "text": "THE VALVE HAS A FIX",
+   "beat": true
+  },
+  {
+   "cue": "S220",
+   "type": "3D",
    "visual": "TABLE. The coast model: one pad, one pin; the camera rises until it is a single point of light on a long dark shore.",
    "text": "THE ONE PAD IS STILL ONE PAD"
   },
   {
-   "pause_after": "S219",
+   "pause_after": "S220",
    "seconds": 8.5,
    "type": "2D",
    "visual": "A short breath on the dark shore, then the comment card (clip comment.mp3, 6.72 s): a comment box types itself and is posted.",
    "text": "QUESTION? IDEA FOR THE NEXT VIDEO? DROP ME A COMMENT"
   },
   {
-   "cue": "S220",
+   "cue": "S221",
    "type": "2D",
    "visual": "Like-and-subscribe card with the click demo.",
    "text": "LIKE & SUBSCRIBE"
   },
   {
-   "cue": "S222",
+   "cue": "S223",
    "type": "End card",
    "visual": "The night pad, empty, one floodlight; then 20 s of plain end-screen space with the music fading.",
    "text": "NEW GLENN · 2026 · THANKS FOR WATCHING",
-   "hold_after": "S223",
+   "hold_after": "S224",
    "hold_seconds": 21
   }
  ]

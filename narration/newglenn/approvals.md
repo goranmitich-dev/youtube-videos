@@ -24,9 +24,12 @@
 - 2026-12-28: **owner approved the script** (button reply: "Approve the script"). The voiceover cost had been stated with the script (about 5,400 credits ≈ $1.08, "once you approve"), so recording goes ahead.
 - 2026-12-28: voiceover recorded (5,620 credits ≈ $1.12; about 5,400 was stated), joined (11:31), timed and aligned to the script. **Waiting for the owner: voiceover approval.**
 - 2026-12-28: storyboard drafted on this voiceover while it waits for approval: 156 shots + 81 beats, 12:25, four sets (PAD 40 shots, DESK 52, TABLE 37, ENGINE 25), 17 showpiece shots marked SHOWPIECE. It is re-timed if the voiceover changes. **Waiting for the owner: storyboard approval** (after the voiceover).
+- 2026-12-28, owner by voice, after listening: "The voiceover sounds good, but we have an issue with the dates. I am going to be releasing this in early 2027. So saying as I record this in the last days of December 2026 is going to be dated by the time we release this in a couple weeks. Recommend how to fix this, and let's change the voiceover to match." Recommendation sent: replace the moving "as I record this" with a fixed date, "the end of 2026", in three short passages (sections 10, 11 and 12), recorded as patches of about 500 credits (≈ $0.10) in all. The rest of the voiceover is good as it is.
+- 2026-12-28: **owner approved the new wording and the patch cost** (reply: "Record all three"; the ask was "Record the three patches with this wording, for about 500 credits (about $0.10)?"). Recorded (452 credits), spliced in, captions and storyboard re-timed (voiceover 11:34, video 12:28). The storyboard shows a small "AS OF DECEMBER 31, 2026" line on the status shots. Before the final render: check that New Glenn did not fly before December 31 and whether a final finding was published. **Waiting for the owner: a listen to the three joins, then voiceover approval.**
 
 ## Spend log
 | Date | Item | Credits | ≈ $ |
 |---|---|---|---|
 | 2026-12-28 | Voiceover, four parts (Davith, eleven_v4; flow `mIGr82bPKCC4ZeRdm4bw`) | 5,620 | 1.12 |
-| | **Total (cap 15,000; voiceover cap 12,000)** | **5,620** | **1.12** |
+| 2026-12-28 | Voiceover date patches, three short takes (171 + 157 + 124) | 452 | 0.09 |
+| | **Total (cap 15,000; voiceover cap 12,000)** | **6,072** | **1.21** |

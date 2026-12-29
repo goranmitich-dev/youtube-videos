@@ -1,0 +1,421 @@
+[
+ {
+  "text": "We",
+  "startMs": 51,
+  "endMs": 151,
+  "timestampMs": 101,
+  "confidence": null
+ },
+ {
+  "text": " don't",
+  "startMs": 191,
+  "endMs": 372,
+  "timestampMs": 282,
+  "confidence": null
+ },
+ {
+  "text": " know",
+  "startMs": 412,
+  "endMs": 572,
+  "timestampMs": 492,
+  "confidence": null
+ },
+ {
+  "text": " which",
+  "startMs": 752,
+  "endMs": 973,
+  "timestampMs": 862,
+  "confidence": null
+ },
+ {
+  "text": " engine",
+  "startMs": 1133,
+  "endMs": 1394,
+  "timestampMs": 1264,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 1414,
+  "endMs": 1474,
+  "timestampMs": 1444,
+  "confidence": null
+ },
+ {
+  "text": " was.",
+  "startMs": 1534,
+  "endMs": 1774,
+  "timestampMs": 1654,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Or",
+  "startMs": 2395,
+  "endMs": 2556,
+  "timestampMs": 2476,
+  "confidence": null
+ },
+ {
+  "text": " how",
+  "startMs": 2676,
+  "endMs": 2836,
+  "timestampMs": 2756,
+  "confidence": null
+ },
+ {
+  "text": " one",
+  "startMs": 3057,
+  "endMs": 3197,
+  "timestampMs": 3127,
+  "confidence": null
+ },
+ {
+  "text": " valve",
+  "startMs": 3257,
+  "endMs": 3578,
+  "timestampMs": 3418,
+  "confidence": null
+ },
+ {
+  "text": " became",
+  "startMs": 3618,
+  "endMs": 3878,
+  "timestampMs": 3748,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 3918,
+  "endMs": 3998,
+  "timestampMs": 3958,
+  "confidence": null
+ },
+ {
+  "text": " loss",
+  "startMs": 4078,
+  "endMs": 4339,
+  "timestampMs": 4209,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 4399,
+  "endMs": 4459,
+  "timestampMs": 4429,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 4499,
+  "endMs": 4579,
+  "timestampMs": 4539,
+  "confidence": null
+ },
+ {
+  "text": " entire",
+  "startMs": 4640,
+  "endMs": 5201,
+  "timestampMs": 4920,
+  "confidence": null
+ },
+ {
+  "text": " rocket.",
+  "startMs": 5301,
+  "endMs": 5722,
+  "timestampMs": 5512,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " We",
+  "startMs": 6303,
+  "endMs": 6383,
+  "timestampMs": 6343,
+  "confidence": null
+ },
+ {
+  "text": " don't",
+  "startMs": 6423,
+  "endMs": 6583,
+  "timestampMs": 6503,
+  "confidence": null
+ },
+ {
+  "text": " know",
+  "startMs": 6663,
+  "endMs": 6804,
+  "timestampMs": 6734,
+  "confidence": null
+ },
+ {
+  "text": " if",
+  "startMs": 6884,
+  "endMs": 6944,
+  "timestampMs": 6914,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 6984,
+  "endMs": 7044,
+  "timestampMs": 7014,
+  "confidence": null
+ },
+ {
+  "text": " investigation",
+  "startMs": 7084,
+  "endMs": 7725,
+  "timestampMs": 7404,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 7785,
+  "endMs": 7865,
+  "timestampMs": 7825,
+  "confidence": null
+ },
+ {
+  "text": " finished.",
+  "startMs": 7926,
+  "endMs": 8306,
+  "timestampMs": 8116,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " The",
+  "startMs": 8847,
+  "endMs": 8927,
+  "timestampMs": 8887,
+  "confidence": null
+ },
+ {
+  "text": " company",
+  "startMs": 8968,
+  "endMs": 9308,
+  "timestampMs": 9138,
+  "confidence": null
+ },
+ {
+  "text": " expected",
+  "startMs": 9368,
+  "endMs": 9789,
+  "timestampMs": 9578,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 9829,
+  "endMs": 9909,
+  "timestampMs": 9869,
+  "confidence": null
+ },
+ {
+  "text": " close",
+  "startMs": 9989,
+  "endMs": 10290,
+  "timestampMs": 10140,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 10310,
+  "endMs": 10390,
+  "timestampMs": 10350,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 10450,
+  "endMs": 10510,
+  "timestampMs": 10480,
+  "confidence": null
+ },
+ {
+  "text": " November.",
+  "startMs": 10570,
+  "endMs": 11051,
+  "timestampMs": 10811,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " By",
+  "startMs": 11452,
+  "endMs": 11572,
+  "timestampMs": 11512,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 11592,
+  "endMs": 11673,
+  "timestampMs": 11632,
+  "confidence": null
+ },
+ {
+  "text": " end",
+  "startMs": 11693,
+  "endMs": 11793,
+  "timestampMs": 11743,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 11813,
+  "endMs": 11873,
+  "timestampMs": 11843,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 11913,
+  "endMs": 11993,
+  "timestampMs": 11953,
+  "confidence": null
+ },
+ {
+  "text": " year,",
+  "startMs": 12033,
+  "endMs": 12294,
+  "timestampMs": 12164,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 12574,
+  "endMs": 12654,
+  "timestampMs": 12614,
+  "confidence": null
+ },
+ {
+  "text": " hadn't",
+  "startMs": 12755,
+  "endMs": 13055,
+  "timestampMs": 12905,
+  "confidence": null
+ },
+ {
+  "text": " published",
+  "startMs": 13115,
+  "endMs": 13496,
+  "timestampMs": 13306,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 13536,
+  "endMs": 13576,
+  "timestampMs": 13556,
+  "confidence": null
+ },
+ {
+  "text": " final",
+  "startMs": 13616,
+  "endMs": 13897,
+  "timestampMs": 13756,
+  "confidence": null
+ },
+ {
+  "text": " word.",
+  "startMs": 13937,
+  "endMs": 14217,
+  "timestampMs": 14077,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " And",
+  "startMs": 14718,
+  "endMs": 14818,
+  "timestampMs": 14768,
+  "confidence": null
+ },
+ {
+  "text": " everything",
+  "startMs": 14919,
+  "endMs": 15279,
+  "timestampMs": 15099,
+  "confidence": null
+ },
+ {
+  "text": " we",
+  "startMs": 15339,
+  "endMs": 15460,
+  "timestampMs": 15400,
+  "confidence": null
+ },
+ {
+  "text": " do",
+  "startMs": 15580,
+  "endMs": 15800,
+  "timestampMs": 15690,
+  "confidence": null
+ },
+ {
+  "text": " know",
+  "startMs": 15860,
+  "endMs": 16081,
+  "timestampMs": 15970,
+  "confidence": null
+ },
+ {
+  "text": " comes",
+  "startMs": 16221,
+  "endMs": 16441,
+  "timestampMs": 16331,
+  "confidence": null
+ },
+ {
+  "text": " from",
+  "startMs": 16461,
+  "endMs": 16582,
+  "timestampMs": 16522,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 16602,
+  "endMs": 16682,
+  "timestampMs": 16642,
+  "confidence": null
+ },
+ {
+  "text": " company",
+  "startMs": 16742,
+  "endMs": 17103,
+  "timestampMs": 16922,
+  "confidence": null
+ },
+ {
+  "text": " that",
+  "startMs": 17143,
+  "endMs": 17263,
+  "timestampMs": 17203,
+  "confidence": null
+ },
+ {
+  "text": " owns",
+  "startMs": 17423,
+  "endMs": 17644,
+  "timestampMs": 17533,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 17684,
+  "endMs": 17764,
+  "timestampMs": 17724,
+  "confidence": null
+ },
+ {
+  "text": " rocket.",
+  "startMs": 17804,
+  "endMs": 18165,
+  "timestampMs": 17984,
+  "confidence": null,
+  "pageBreakAfter": true
+ }
+]

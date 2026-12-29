@@ -158,66 +158,67 @@ S157 499.9 By November 10, the modified valve had passed its qualification tests
 S158 504.3 And the promise?
 S159 505.6 In early November, news outlets reported an internal memo that moved the return to January 2027.
 S160 512.2 The reported reason was a summer of bad weather at the pad.
-S161 516.2 As I record this, in the last days of December 2026, New Glenn hasn't flown since April.
-S162 522.4 No launch date has been announced.
-S163 524.4 At the pad, crews are still lifting sections of a new tower into place.
-S164 529.1 Seven months.
-S165 530.4 For a wrecked launch pad, honestly, that's fast.
-S166 533.7 It just isn't what was promised.
+S161 516.1 The year ended without that flight.
+S162 518.5 At the end of 2026, New Glenn had not flown since April, and no launch date had been announced.
+S163 524.7 At the pad, crews were still lifting sections of a new tower into place.
+S164 529.2 Seven months.
+S165 530.5 For a wrecked launch pad, honestly, that's fast.
+S166 533.8 It just isn't what was promised.
 S167 536.1 And the customers?
 S168 537.4 In December, Amazon ordered a hundred and twenty more launches.
-S169 541.3 The same month, Blue Origin said it had raised more than ten billion dollars from outside investors.
-S170 547.0 The market, apparently, has read worse post-mortems.
+S169 541.4 The same month, Blue Origin said it had raised more than ten billion dollars from outside investors.
+S170 547.1 The market, apparently, has read worse post-mortems.
 S171 550.8 Now the part every honest post-mortem needs.
 S172 553.6 What we don't know.
-S173 555.1 We don't know why the valve failed.
+S173 555.2 We don't know why the valve failed.
 S174 557.4 The company has said where the failure started.
-S175 559.8 It hasn't said what the valve did, or why.
+S175 559.9 It hasn't said what the valve did, or why.
 S176 562.9 We don't know which engine it was.
-S177 564.8 Or how one valve became the loss of the entire rocket.
-S178 568.3 We don't know if the investigation is finished.
-S179 570.8 The company expected to close it in November.
-S180 573.3 As I record this, it hasn't published a final word.
-S181 576.6 And everything we do know comes from the company that owns the rocket.
-S182 580.5 That doesn't make it wrong.
-S183 581.9 Blue Origin has every reason to get this right, because its next rocket depends on the answer.
-S184 587.3 But "we investigated ourselves" is a sentence that always deserves a second reader.
-S185 592.9 One more thing.
-S186 593.8 Those nine corrective actions from April?
-S187 596.2 They were for the upper stage.
-S188 597.9 A different part of the rocket entirely.
-S189 600.3 The paperwork that cleared New Glenn to fly was correct.
-S190 603.5 It just wasn't about this.
-S191 605.7 So what's the diagnosis?
-S192 607.7 I call it the one pad syndrome.
-S193 610.1 Four symptoms.
-S194 611.3 One: one of everything.
-S195 613.5 The rocket had seven engines.
-S196 615.4 The business had one pad, one transporter, and one road to orbit.
-S197 619.7 Two: testing in production.
-S198 622.1 A test is supposed to be allowed to fail.
-S199 624.5 That's the point of a test.
-S200 625.9 When a BE-4 blew up in Texas, it cost a test stand.
-S201 629.3 In Florida, the same kind of engine cost the launch site.
-S202 632.5 If your test can destroy the one thing you can't replace, it isn't only a test.
-S203 637.4 Three: the closed ticket.
-S204 639.5 The sign-off was real.
-S205 641.0 It closed the last failure.
-S206 642.9 It said nothing about the next one.
-S207 644.8 A sign-off tells you what was checked.
-S208 646.8 It never tells you what's safe.
-S209 648.9 Four: the date before the diagnosis.
-S210 651.8 "Before the end of this year" was promised nine weeks before the company named the valve.
-S211 656.3 A deadline set before the root cause is a hope with a calendar attached.
-S212 660.8 And one thing that went right, because a post-mortem should list those too.
-S213 664.6 That night, nobody was near the pad.
-S214 667.0 And forty-eight satellites sat safe in another building, because somebody decided the cargo doesn't ride along for the test.
-S215 673.6 The explosion took hardware.
-S216 675.4 Hardware can be rebuilt.
-S217 677.0 New Glenn will very likely fly again.
-S218 679.4 The valve has a fix.
-S219 680.9 The one pad is still one pad.
-S220 683.6 If this was worth your time, please like and subscribe.
-S221 686.2 It helps more than you'd think.
-S222 687.9 New Glenn, 2026.
-S223 689.9 Thanks for watching.
+S177 564.9 Or how one valve became the loss of the entire rocket.
+S178 568.5 We don't know if the investigation is finished.
+S179 571.0 The company expected to close it in November.
+S180 573.6 By the end of the year, it hadn't published a final word.
+S181 576.9 And everything we do know comes from the company that owns the rocket.
+S182 580.8 That doesn't make it wrong.
+S183 582.2 Blue Origin has every reason to get this right, because its next rocket depends on the answer.
+S184 587.6 But "we investigated ourselves" is a sentence that always deserves a second reader.
+S185 593.2 One more thing.
+S186 594.1 Those nine corrective actions from April?
+S187 596.5 They were for the upper stage.
+S188 598.2 A different part of the rocket entirely.
+S189 600.6 The paperwork that cleared New Glenn to fly was correct.
+S190 603.8 It just wasn't about this.
+S191 606.0 So what's the diagnosis?
+S192 608.0 I call it the one pad syndrome.
+S193 610.4 Four symptoms.
+S194 611.6 One: one of everything.
+S195 613.8 The rocket had seven engines.
+S196 615.7 The business had one pad, one transporter, and one road to orbit.
+S197 620.0 Two: testing in production.
+S198 622.4 A test is supposed to be allowed to fail.
+S199 624.8 That's the point of a test.
+S200 626.2 When a BE-4 blew up in Texas, it cost a test stand.
+S201 629.6 In Florida, the same kind of engine cost the launch site.
+S202 632.8 If your test can destroy the one thing you can't replace, it isn't only a test.
+S203 637.7 Three: the closed ticket.
+S204 639.8 The sign-off was real.
+S205 641.3 It closed the last failure.
+S206 643.1 It said nothing about the next one.
+S207 645.1 A sign-off tells you what was checked.
+S208 647.1 It never tells you what's safe.
+S209 649.2 Four: the date before the diagnosis.
+S210 652.1 "Before the end of this year" was promised nine weeks before the company named the valve.
+S211 656.6 A deadline set before the root cause is a hope with a calendar attached.
+S212 661.1 And one thing that went right, because a post-mortem should list those too.
+S213 664.9 That night, nobody was near the pad.
+S214 667.3 And forty-eight satellites sat safe in another building, because somebody decided the cargo doesn't ride along for the test.
+S215 673.9 The explosion took hardware.
+S216 675.7 Hardware can be rebuilt.
+S217 677.3 New Glenn will very likely fly again.
+S218 679.8 By the time you watch this, it may already have.
+S219 682.5 The valve has a fix.
+S220 684.2 The one pad is still one pad.
+S221 686.6 If this was worth your time, please like and subscribe.
+S222 689.3 It helps more than you'd think.
+S223 691.0 New Glenn, 2026.
+S224 693.0 Thanks for watching.

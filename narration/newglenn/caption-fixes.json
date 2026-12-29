@@ -1,6 +1,6 @@
 [
  {"index": 943, "text": "Anomaly.", "startMs": 327100, "endMs": 327780, "why": "not transcribed; spoken between two pauses (silencedetect: 326.40-327.10 and 327.78-328.27)"},
  {"index": 1356, "text": "Quote:", "startMs": 476180, "endMs": 476470, "why": "not transcribed; spoken between two pauses (475.85-476.18 and 476.47-476.97)"},
- {"index": 1543, "text": "billion", "startMs": 544510, "endMs": 544900, "why": "whisperX wrote '$10 billion'; its 'billion' covers 'billion dollars', split by hand"},
- {"index": 1544, "text": "dollars", "startMs": 544900, "endMs": 545340, "why": "see index 1543"}
+ {"index": 1545, "text": "billion", "startMs": 544591, "endMs": 544981, "why": "whisperX wrote '$10 billion'; its 'billion' covers 'billion dollars', split by hand"},
+ {"index": 1546, "text": "dollars", "startMs": 544981, "endMs": 545421, "why": "see index 1543"}
 ]

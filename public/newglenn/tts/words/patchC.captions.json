@@ -1,0 +1,338 @@
+[
+ {
+  "text": "The",
+  "startMs": 71,
+  "endMs": 151,
+  "timestampMs": 111,
+  "confidence": null
+ },
+ {
+  "text": " explosion",
+  "startMs": 211,
+  "endMs": 771,
+  "timestampMs": 491,
+  "confidence": null
+ },
+ {
+  "text": " took",
+  "startMs": 851,
+  "endMs": 1071,
+  "timestampMs": 961,
+  "confidence": null
+ },
+ {
+  "text": " hardware.",
+  "startMs": 1192,
+  "endMs": 1692,
+  "timestampMs": 1442,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Hardware",
+  "startMs": 2232,
+  "endMs": 2692,
+  "timestampMs": 2462,
+  "confidence": null
+ },
+ {
+  "text": " can",
+  "startMs": 2832,
+  "endMs": 2952,
+  "timestampMs": 2892,
+  "confidence": null
+ },
+ {
+  "text": " be",
+  "startMs": 2992,
+  "endMs": 3092,
+  "timestampMs": 3042,
+  "confidence": null
+ },
+ {
+  "text": " rebuilt.",
+  "startMs": 3132,
+  "endMs": 3553,
+  "timestampMs": 3343,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " New",
+  "startMs": 4113,
+  "endMs": 4273,
+  "timestampMs": 4193,
+  "confidence": null
+ },
+ {
+  "text": " Glenn",
+  "startMs": 4313,
+  "endMs": 4573,
+  "timestampMs": 4443,
+  "confidence": null
+ },
+ {
+  "text": " will",
+  "startMs": 4593,
+  "endMs": 4773,
+  "timestampMs": 4683,
+  "confidence": null
+ },
+ {
+  "text": " very",
+  "startMs": 4893,
+  "endMs": 5153,
+  "timestampMs": 5023,
+  "confidence": null
+ },
+ {
+  "text": " likely",
+  "startMs": 5213,
+  "endMs": 5533,
+  "timestampMs": 5373,
+  "confidence": null
+ },
+ {
+  "text": " fly",
+  "startMs": 5613,
+  "endMs": 5854,
+  "timestampMs": 5734,
+  "confidence": null
+ },
+ {
+  "text": " again.",
+  "startMs": 5894,
+  "endMs": 6154,
+  "timestampMs": 6024,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " By",
+  "startMs": 6614,
+  "endMs": 6694,
+  "timestampMs": 6654,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 6734,
+  "endMs": 6814,
+  "timestampMs": 6774,
+  "confidence": null
+ },
+ {
+  "text": " time",
+  "startMs": 6854,
+  "endMs": 6994,
+  "timestampMs": 6924,
+  "confidence": null
+ },
+ {
+  "text": " you",
+  "startMs": 7014,
+  "endMs": 7134,
+  "timestampMs": 7074,
+  "confidence": null
+ },
+ {
+  "text": " watch",
+  "startMs": 7154,
+  "endMs": 7394,
+  "timestampMs": 7274,
+  "confidence": null
+ },
+ {
+  "text": " this,",
+  "startMs": 7434,
+  "endMs": 7614,
+  "timestampMs": 7524,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 7934,
+  "endMs": 7994,
+  "timestampMs": 7964,
+  "confidence": null
+ },
+ {
+  "text": " may",
+  "startMs": 8035,
+  "endMs": 8175,
+  "timestampMs": 8105,
+  "confidence": null
+ },
+ {
+  "text": " already",
+  "startMs": 8215,
+  "endMs": 8475,
+  "timestampMs": 8345,
+  "confidence": null
+ },
+ {
+  "text": " have.",
+  "startMs": 8515,
+  "endMs": 8795,
+  "timestampMs": 8655,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " The",
+  "startMs": 9315,
+  "endMs": 9415,
+  "timestampMs": 9365,
+  "confidence": null
+ },
+ {
+  "text": " valve",
+  "startMs": 9475,
+  "endMs": 9795,
+  "timestampMs": 9635,
+  "confidence": null
+ },
+ {
+  "text": " has",
+  "startMs": 9915,
+  "endMs": 10115,
+  "timestampMs": 10015,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 10175,
+  "endMs": 10195,
+  "timestampMs": 10185,
+  "confidence": null
+ },
+ {
+  "text": " fix.",
+  "startMs": 10275,
+  "endMs": 10556,
+  "timestampMs": 10416,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " The",
+  "startMs": 10936,
+  "endMs": 11036,
+  "timestampMs": 10986,
+  "confidence": null
+ },
+ {
+  "text": " one",
+  "startMs": 11116,
+  "endMs": 11216,
+  "timestampMs": 11166,
+  "confidence": null
+ },
+ {
+  "text": " pad",
+  "startMs": 11276,
+  "endMs": 11536,
+  "timestampMs": 11406,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 11756,
+  "endMs": 11836,
+  "timestampMs": 11796,
+  "confidence": null
+ },
+ {
+  "text": " still",
+  "startMs": 11916,
+  "endMs": 12196,
+  "timestampMs": 12056,
+  "confidence": null
+ },
+ {
+  "text": " one",
+  "startMs": 12316,
+  "endMs": 12436,
+  "timestampMs": 12376,
+  "confidence": null
+ },
+ {
+  "text": " pad.",
+  "startMs": 12496,
+  "endMs": 12777,
+  "timestampMs": 12636,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " If",
+  "startMs": 13377,
+  "endMs": 13437,
+  "timestampMs": 13407,
+  "confidence": null
+ },
+ {
+  "text": " this",
+  "startMs": 13477,
+  "endMs": 13597,
+  "timestampMs": 13537,
+  "confidence": null
+ },
+ {
+  "text": " was",
+  "startMs": 13637,
+  "endMs": 13757,
+  "timestampMs": 13697,
+  "confidence": null
+ },
+ {
+  "text": " worth",
+  "startMs": 13777,
+  "endMs": 13957,
+  "timestampMs": 13867,
+  "confidence": null
+ },
+ {
+  "text": " your",
+  "startMs": 13977,
+  "endMs": 14117,
+  "timestampMs": 14047,
+  "confidence": null
+ },
+ {
+  "text": " time,",
+  "startMs": 14137,
+  "endMs": 14417,
+  "timestampMs": 14277,
+  "confidence": null
+ },
+ {
+  "text": " please",
+  "startMs": 14717,
+  "endMs": 14958,
+  "timestampMs": 14838,
+  "confidence": null
+ },
+ {
+  "text": " like",
+  "startMs": 15018,
+  "endMs": 15198,
+  "timestampMs": 15108,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 15258,
+  "endMs": 15338,
+  "timestampMs": 15298,
+  "confidence": null
+ },
+ {
+  "text": " subscribe.",
+  "startMs": 15358,
+  "endMs": 15818,
+  "timestampMs": 15588,
+  "confidence": null,
+  "pageBreakAfter": true
+ }
+]
