@@ -683,36 +683,40 @@ def build_valve(name, col, M, loc=(0, 0, 0), scale=1.0, rot=None, explode=0.0, c
 
 
 def build_bench(col, M, loc, name="bench", size=(2.8, 0.95), top_z=0.92, lamp=True, lamp_power=220.0, vise=False):
-    """A heavy steel workbench with a dark wooden top and a hanging lamp. Returns {"top": height of the top, "lamp"}."""
+    """A modern lab bench: a white top with a dark ESD mat on a slim steel frame, a drawer unit under one end, and a
+    slim LED task light hanging over it (vise=True adds a small bench vise). Returns {"top": height of the top, "lamp"}."""
     x0, y0 = loc[0], loc[1]
     P = Parts()
     L, W = size
-    P.box("bench_top", (L, W, 0.06), (x0, y0, top_z - 0.03))
+    P.box("lab_white", (L, W, 0.031), (x0, y0, top_z - 0.0195))
+    P.box("esd", (L - 0.08, W - 0.08, 0.005), (x0, y0, top_z - 0.0025))
     for sx in (-1, 1):
         for sy in (-1, 1):
-            P.box("stand", (0.07, 0.07, top_z - 0.06), (x0 + sx * (L / 2 - 0.12), y0 + sy * (W / 2 - 0.09), (top_z - 0.06) / 2))
-        P.box("stand", (0.05, W - 0.2, 0.05), (x0 + sx * (L / 2 - 0.12), y0, 0.22))
-    for sy in (-1, 1):
-        P.box("stand", (L - 0.24, 0.05, 0.08), (x0, y0 + sy * (W / 2 - 0.09), top_z - 0.10))
-    P.box("stand", (L - 0.3, W - 0.25, 0.025), (x0, y0, 0.24))
+            P.box("lab_white", (0.04, 0.04, top_z - 0.035), (x0 + sx * (L / 2 - 0.06), y0 + sy * (W / 2 - 0.06), (top_z - 0.035) / 2))
+        P.box("lab_white", (0.03, W - 0.16, 0.03), (x0 + sx * (L / 2 - 0.06), y0, 0.14))
+    P.box("lab_white", (L - 0.16, 0.03, 0.03), (x0, y0 + W / 2 - 0.06, 0.14))
+    dx = x0 + L / 2 - 0.34
+    P.box("lab_white", (0.44, W - 0.20, 0.52), (dx, y0 + 0.01, top_z - 0.035 - 0.26))
+    for i in range(3):
+        P.box("trim", (0.38, 0.006, 0.008), (dx, y0 - W / 2 + 0.108, top_z - 0.07 - i * 0.165))
+        P.box("bright", (0.14, 0.012, 0.010), (dx, y0 - W / 2 + 0.102, top_z - 0.12 - i * 0.165))
     if vise:
         vx = x0 + L / 2 - 0.35
         P.box("steel", (0.16, 0.12, 0.10), (vx, y0 + 0.18, top_z + 0.05))
         P.box("steel", (0.03, 0.16, 0.08), (vx - 0.10, y0 + 0.18, top_z + 0.13))
         P.box("steel", (0.03, 0.16, 0.08), (vx + 0.02, y0 + 0.18, top_z + 0.13))
         P.cyl("bright", (vx - 0.30, y0 + 0.18, top_z + 0.07), (vx - 0.08, y0 + 0.18, top_z + 0.07), 0.012, 12)
-    P.box("crate", (0.5, 0.4, 0.3), (x0 - 0.6, y0, 0.40))
-    P.box("cart", (0.42, 0.26, 0.18), (x0 + 0.5, y0 + 0.1, 0.345))
-    objs = P.finish(name, col, M, bevel={"bench_top": 0.006, "stand": 0.004, "steel": 0.003})
+    objs = P.finish(name, col, M, bevel={"lab_white": 0.004, "steel": 0.003})
     out = {"top": top_z, "objs": objs}
     if lamp:
         lz = top_z + 2.3
         P = Parts()
-        P.lathe("lamp_shade", [(0.0, 0.03), (0.02, 0.05), (0.16, 0.20), (0.165, 0.20), (0.03, 0.045), (0.03, 0.03)], (x0, y0, lz), (0, 0, -1), 48)
-        P.cyl("steel", (x0, y0, lz), (x0, y0, lz + 5.0), 0.006, 8)
-        P.sphere("lamp_bulb", (x0, y0, lz - 0.08), 0.04, 16)
+        P.box("lab_dark", (1.50, 0.10, 0.045), (x0, y0, lz + 0.0225))
+        P.box("led", (1.40, 0.06, 0.008), (x0, y0, lz - 0.004))
+        for sx in (-1, 1):
+            P.cyl("bright", (x0 + sx * 0.6, y0, lz + 0.045), (x0 + sx * 0.6, y0, lz + 5.0), 0.003, 6)
         P.finish(name + "_lamp", col, M)
-        out["lamp"] = spot(name + "_lamp_light", (x0, y0, lz - 0.10), (x0, y0, top_z), lamp_power, angle=70, blend=0.7, color=(1.0, 0.86, 0.66), col=col, radius=0.06)
+        out["lamp"] = spot(name + "_lamp_light", (x0, y0, lz - 0.05), (x0, y0, top_z), lamp_power, angle=70, blend=0.7, color=(1.0, 0.95, 0.88), col=col, radius=0.10)
     return out
 
 
@@ -843,7 +847,7 @@ def build_bay(col, M, loc, name="bay", frost=0.8, leak=True, flame=True):
         P.box("steel", (0.014, 0.16, 0.016), (x, -0.105, -0.345))
         P.box("steel", (0.014, 0.016, 0.03), (x, -0.105, -0.365))
     for x in (-0.45, 0.25):       # cradles on the bench
-        P.box("crate", (0.07, 0.50, 0.07), (x, 0.0, -R - 0.03))
+        P.box("lab_mid", (0.07, 0.50, 0.07), (x, 0.0, -R - 0.03))
     P.finish(name, col, BM, parent=root)
     out = {"root": root, "mats": BM, "engine": eng}
     if leak:

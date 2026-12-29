@@ -1,4 +1,4 @@
-"""New Glenn (video 18), set ENGINE: a dark workshop with one rocket engine on a stand. Sizes are in meters.
+"""New Glenn (video 18), set ENGINE: a modern engine test lab with one rocket engine on a test fixture. Sizes are in meters.
 
 Build one state and render its stills (desktop, Git Bash, from the repo root):
   B="/c/Program Files/Blender Foundation/Blender 5.3/blender.exe"
@@ -14,8 +14,8 @@ Every state, with the frames it has (the .blend and the stills folder are named 
 The sheet of all stills (3 columns, 1920 wide): see the ffmpeg line at the bottom of this docstring.
 
 States (each saves a .blend with one camera per frame, so a stills sheet is just those frames; see VIEWS):
-  HERO          the engine on its stand: 0 three-quarter, 1 the powerhead closer
-  FIRING        the same with the plume lit: 0 three-quarter
+  HERO          the engine on its test fixture: 0 three-quarter, 1 the powerhead closer
+  FIRING        the same with the plume lit and the thrust indicator full: 0 three-quarter
   CUTAWAY       glass shell, glowing flow paths: 0 whole engine, 1 inside the preburner, 2 turbine, shaft and pumps,
                 3 the oxygen line and its valve
   CLUSTER       seven bells from below, lit: 0        CLUSTER_DARK: the same unlit, an amber ring on one bell
@@ -31,7 +31,11 @@ Flow colors: fuel green, liquid oxygen blue, hot oxygen-rich gas orange-white.
 
 For the sequence builds: import build_room, light_room, build_stand, build_engine, build_plume, build_cluster and
 materials from this file, and build_valve, paper_tag, build_bench, build_bolt_jet, build_chain, build_bay, label from
-engine_parts.py (this set does not import pad.py).
+engine_parts.py (this set does not import pad.py). The room is a clean lab: light epoxy floor with safety lines, paneled
+walls, LED lines, cable trays, and running test equipment (racks, benches, a pressure rig, a data cart, a glazed
+control room) from engine_lab.py; build_room(old_engines=True) adds the row of old engines (the PROPS state only).
+  - running screens: keyframe the Value node "phase" in the scr_* materials; "power" dims them
+  - thrust indicator: build_stand()["needle"].scale.z, 0.06 idle to 1 full
   - glass shell: materials(glass=True), or keyframe the Value node "glass" in the materials listed in SHELL_KEYS
   - moving beads: keyframe the Value node "phase" (meters) in the flow_fuel / flow_lox / flow_hot / flow_valve materials
   - frost: keyframe the Value node "frost" in the valve's and the bay's materials ("mats" in what they return)
@@ -59,6 +63,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "lib"))
 sys.path.insert(0, HERE)
 import e2f  # noqa: E402
+import engine_lab as lab  # noqa: E402
 import engine_parts as ep  # noqa: E402
 from engine_parts import PI, Parts, axis_lathe, circle, fillet, flow_tube, point_light, spot  # noqa: E402
 
@@ -94,34 +99,17 @@ def materials(glass=False):
     em = lambda name, color, s: e2f.mat_emission(name, color, s)[0]  # noqa: E731
     M = {
         # the room
-        "floor": e2f.mat_concrete(),
-        "wall": e2f.mat_plain("wall", (0.018, 0.026, 0.050), rough=0.65),
-        "band": e2f.mat_plain("band", (0.05, 0.05, 0.055), rough=0.5),
-        "ceiling": e2f.mat_plain("ceiling", (0.02, 0.02, 0.022), rough=0.8),
         "pit": e2f.mat_plain("pit", (0.022, 0.021, 0.020), rough=0.9),
-        "fixture": e2f.mat_plain("fixture", (0.6, 0.6, 0.58), rough=0.5),
-        "tube_light": em("tube_light", (1.0, 0.97, 0.92), 5.0),
-        "tube_dim": em("tube_dim", (1.0, 0.97, 0.92), 0.5),
         "steel": e2f.mat_metal("steel", (0.25, 0.25, 0.26), rough=0.38, aniso=0.0),
         "bright": e2f.mat_metal("bright", (0.56, 0.56, 0.57), rough=0.24, aniso=0.0),
         "bolt": e2f.mat_metal("bolt", (0.44, 0.44, 0.45), rough=0.3, aniso=0.0),
         "alu": e2f.mat_metal("alu", (0.60, 0.60, 0.61), rough=0.36, aniso=0.0),
         "tube": e2f.mat_metal("tube", (0.50, 0.33, 0.16), rough=0.3, aniso=0.0),
         "boxgray": e2f.mat_paint("boxgray", (0.10, 0.11, 0.115), rough=0.45, wear=0.6),
-        "stand": ep.mat_struct("stand", (0.030, 0.050, 0.085)),
+        "stand": ep.mat_struct("stand", (0.34, 0.35, 0.36), rough=0.42),
         "yellow": ep.mat_struct("yellow", (0.40, 0.235, 0.015)),
-        "cart": e2f.mat_paint("cart", (0.30, 0.03, 0.02), wear=0.3),
-        "drum_blue": e2f.mat_paint("drum_blue", (0.03, 0.10, 0.28), wear=0.8),
-        "drum_orange": e2f.mat_paint("drum_orange", (0.62, 0.13, 0.008)),
-        "crate": e2f.mat_plain("crate", (0.17, 0.11, 0.06), rough=0.7),
-        "bench_top": ep.mat_wood("bench_top"),
         "rubber": e2f.mat_plain("rubber", (0.012, 0.012, 0.012), rough=0.8),
         "pipe_fac": e2f.mat_metal("pipe_fac", (0.40, 0.40, 0.41), rough=0.3, aniso=0.0),
-        "gauge_face": e2f.mat_plain("gauge_face", (0.50, 0.49, 0.45), rough=0.5),
-        "gauge_ink": e2f.mat_plain("gauge_ink", (0.01, 0.01, 0.01), rough=0.5),
-        "needle": e2f.mat_plain("needle", (0.55, 0.03, 0.02), rough=0.4, emission=0.3),
-        "lamp_shade": e2f.mat_paint("lamp_shade", (0.02, 0.07, 0.05), wear=0.5),
-        "lamp_bulb": em("lamp_bulb", (1.0, 0.85, 0.62), 40.0),
         # the engine (the shell keys turn to glass)
         "nozzle": ep.ghostable(ep.mat_ribbed("nozzle", (0.58, 0.29, 0.14)), g),
         "nozzle_ext": ep.ghostable(ep.mat_ribbed("nozzle_ext", (0.21, 0.18, 0.16), rough=0.38, bump=0.45), g),
@@ -169,6 +157,7 @@ def materials(glass=False):
         "old_stand": ep.mat_dusty("old_stand", (0.035, 0.05, 0.04), rough=0.6, metallic=0.0, dust=0.4),
         "aft_dark": e2f.mat_plain("aft_dark", (0.030, 0.032, 0.036), rough=0.5, metallic=0.3),
     }
+    M.update(lab.lab_materials())      # the modern lab: floor, walls, equipment, screens
     return M
 
 
@@ -414,9 +403,9 @@ def build_plume(col, M, loc=(0, 0, EXIT_Z), length=5.8, lam=0.80, name="plume", 
 
 
 def build_stand(col, M, name="stand"):
-    """A steel test stand over a flame pit: two A-frames (left and right, so the front is open to the camera) carry a
-    pair of thrust beams that the engine hangs from; a service platform behind, the facility's feed pipes, and a dial
-    gauge on the front right leg. Returns {"needle": the gauge's needle (turn its rotation_euler.y), "gauge_at"}."""
+    """A painted steel test fixture over a flame pit: two A-frames (left and right, so the front is open to the camera) carry a
+    pair of thrust beams that the engine hangs from on load cells; a service platform behind, the feed pipes, and a digital
+    thrust indicator on the front right leg. Returns {"needle": the indicator bar (scale.z 0.06 idle to 1 full), ...}."""
     SX, SY = 3.2, 1.7
     za = EXIT_Z + Z_TOP                # top of the engine's mount plate
     zt = za + 0.25 + 0.13              # middle of the thrust beams
@@ -440,8 +429,12 @@ def build_stand(col, M, name="stand"):
         P.beam("stand", (-SX - 0.25, sy * 0.2, zt), (SX + 0.25, sy * 0.2, zt), 0.16, 0.26)
     for x in (-1.6, -0.5, 0.5, 1.6):
         P.box("stand", (0.10, 0.24, 0.20), (x, 0, zt))
-    P.box("steel", (0.50, 0.56, 0.25), (0, 0, za + 0.125))                               # adapter under the beams
-    P.bolts("bolt", (0, 0, za + 0.25), Z, 0.30, 8, size=0.02, h=0.03)
+    P.box("steel", (0.50, 0.56, 0.13), (0, 0, za + 0.065))                               # adapter under the beams
+    for sx in (-1, 1):                                                                   # on four load cells
+        for sy in (-1, 1):
+            P.cyl("bright", (sx * 0.16, sy * 0.2, za + 0.13), (sx * 0.16, sy * 0.2, za + 0.25), 0.075, 24)
+            P.cyl("cable_gray", (sx * 0.16, sy * 0.275, za + 0.19), (sx * 0.16, sy * 0.36, za + 0.19), 0.012, 8)
+    P.bolts("bolt", (0, 0, za + 0.13), Z, 0.30, 8, size=0.02, h=0.03)
     # cross bracing between the two back legs
     for s in (-1, 1):
         P.beam("stand", (s * SX, leg_y(0.4, 1), 0.4), (-s * SX, leg_y(4.3, 1), 4.3), 0.07)
@@ -465,52 +458,43 @@ def build_stand(col, M, name="stand"):
     lo, fu = LOX_FEED[0], FUEL_FEED[0]
     P.pipe("pipe_fac", [(lo[0], lo[1], EXIT_Z + lo[2]), (lo[0], lo[1], 6.95), (lo[0], 3.35, 6.95), (lo[0], 3.35, 0.0)], 0.09, rb=0.2, flanges=(0.0, 0.1, 0.6))
     P.pipe("pipe_fac", [(fu[0], fu[1], EXIT_Z + fu[2]), (fu[0], fu[1], 7.2), (fu[0], 3.35, 7.2), (fu[0], 3.35, 0.0)], 0.085, rb=0.2, flanges=(0.0, 0.1, 0.62))
-    # the dial gauge on the front right leg (no lettering)
+    # the thrust indicator on the front right leg: a digital panel whose bar rises (plain shapes, no lettering)
     gdir = Vector((0.30, -0.95, 0)).normalized()
     post = Vector((SX, leg_y(1.7, -1), 1.7))
     gc = post + gdir * 0.24
-    up, right, _ = ep.frame(gdir, Z)
-    P.cyl("steel", post, gc - gdir * 0.05, 0.05, 12)
-    P.lathe("steel", [(-0.06, 0), (-0.06, 0.27), (0.035, 0.27), (0.035, 0.245), (0.0, 0.245), (0.0, 0)], gc, gdir, 56)
-    P.lathe("gauge_face", [(0.002, 0), (0.002, 0.244)], gc, gdir, 56, closed=False)
-    for k in range(13):
-        a = math.radians(-120 + 20 * k)
-        d = up * math.cos(a) - right * math.sin(a)
-        P.beam("gauge_ink", gc + gdir * 0.004 + d * (0.17 if k % 3 == 0 else 0.195), gc + gdir * 0.004 + d * 0.225, 0.012 if k % 3 == 0 else 0.007, 0.003)
-    P.cyl("steel", gc, gc + gdir * 0.02, 0.022, 16)
+    P.cyl("steel", post, gc - gdir * 0.03, 0.04, 12)
+    # a conduit up the leg from the panel, and a junction box on the other front leg
+    P.sweep("cable_gray", [(SX - 0.125, leg_y(z, -1) - 0.02, z) for z in (1.75, 3.0, 4.3, zt - 0.3)], 0.014, 8)
+    P.box("lab_face", (0.20, 0.08, 0.26), (-SX, leg_y(1.5, -1) - 0.15, 1.5))
+    P.box("led_green", (0.018, 0.006, 0.018), (-SX + 0.06, leg_y(1.5, -1) - 0.192, 1.58))
+    P.sweep("cable_gray", [(-SX + 0.125, leg_y(z, -1) - 0.02, z) for z in (1.6, 3.0, 4.3, zt - 0.3)], 0.014, 8)
     objs = P.finish(name, col, M, bevel={"stand": 0.008})
-    pivot = e2f.empty(name + "_gauge_pivot", gc + gdir * 0.012, col)
-    pivot.rotation_euler = Matrix((gdir.cross(up), gdir, up)).transposed().to_euler()
-    needle = e2f.empty(name + "_gauge_needle", (0, 0, 0), col)
+    pivot = e2f.empty(name + "_readout", gc, col)
+    pivot.rotation_euler = (0, 0, math.atan2(gdir.x, -gdir.y))        # its front (-Y) turned to face along gdir
+
+    def part(nm, size, loc, key):
+        o = e2f.box(f"{name}_readout_{nm}", size, loc, col, M[key], bevel=0)
+        o.parent = pivot
+        return o
+
+    part("case", (0.52, 0.07, 0.74), (0, 0, 0), "lab_dark")
+    part("glass", (0.46, 0.006, 0.68), (0, -0.037, 0), "scr_off")
+    for k in range(11):
+        part(f"tick{k}", (0.06 if k % 5 == 0 else 0.035, 0.004, 0.007), (-0.02 + (0.0125 if k % 5 == 0 else 0.0), -0.041, -0.27 + k * 0.054), "bar_tick")
+    for i in range(4):
+        part(f"digit{i}", (0.030, 0.004, 0.052), (0.075 + i * 0.040, -0.041, 0.235), "digit_c")
+    for i, w in enumerate((0.15, 0.10, 0.13)):
+        part(f"row{i}", (w, 0.004, 0.014), (0.06 + w / 2, -0.041, 0.10 - i * 0.07), "digit_g")
+    part("led", (0.022, 0.006, 0.022), (0.19, -0.041, -0.28), "led_green")
+    needle = e2f.empty(name + "_thrust_bar", (-0.13, -0.041, -0.27), col)
     needle.parent = pivot
-    needle.rotation_euler = (0, math.radians(-110), 0)
-    nb = e2f.box(name + "_gauge_needle_mesh", (0.014, 0.004, 0.24), (0, 0, 0.085), col, M["needle"], bevel=0)
-    nb.parent = needle
-    return {"objs": objs, "needle": needle, "gauge_at": gc}
+    needle.scale = (1, 1, 0.06)
+    bar = e2f.box(name + "_thrust_bar_mesh", (0.10, 0.004, 0.54), (0, 0, 0.27), col, M["bar_on"], bevel=0)
+    bar.parent = needle
+    return {"objs": objs, "needle": needle, "readout": pivot, "gauge_at": gc}
 
 
 # ----------------------------------------------------------------------------- the workshop
-
-
-DRUM = [(0, 0), (0, 0.285), (0.015, 0.295), (0.28, 0.295), (0.29, 0.305), (0.30, 0.295), (0.58, 0.295), (0.59, 0.305), (0.60, 0.295), (0.865, 0.295), (0.88, 0.285), (0.88, 0.27), (0.865, 0.27), (0.865, 0)]
-
-
-def _rack(P, x, y, w=2.4, d=0.6, h=2.8, seed=1):
-    rnd = random.Random(seed)
-    for sx in (-1, 1):
-        for sy in (-1, 1):
-            P.box("stand", (0.05, 0.05, h), (x + sx * w / 2, y + sy * d / 2, h / 2))
-    for z in (0.15, 0.9, 1.65, 2.4):
-        P.box("steel", (w, d, 0.03), (x, y, z))
-        px = x - w / 2 + 0.2
-        while px < x + w / 2 - 0.25:
-            bw, bh = rnd.uniform(0.25, 0.55), rnd.uniform(0.18, 0.5)
-            kind = rnd.choice(["crate", "boxgray", "boxgray", "cart", "drum_blue", "skip"])
-            if kind == "drum_blue":
-                P.cyl(kind, (px + 0.14, y, z + 0.015), (px + 0.14, y, z + 0.015 + bh), 0.13, 20)
-            elif kind != "skip":
-                P.box(kind, (bw, d * 0.7, bh), (px + bw / 2, y + rnd.uniform(-0.04, 0.04), z + 0.015 + bh / 2))
-            px += bw + rnd.uniform(0.05, 0.25)
 
 
 def _ladder(P, x, y, h=3.1, w=0.55, yaw=0.0, spread=1.35):
@@ -530,30 +514,7 @@ def _ladder(P, x, y, h=3.1, w=0.55, yaw=0.0, spread=1.35):
         P.beam("alu", p(-hw, -spread / 2 * (1 - t), h * t), p(hw, -spread / 2 * (1 - t), h * t), 0.08, 0.025)
     for t in (0.3, 0.6):
         P.beam("alu", p(-w * 0.4, spread / 2 * (1 - t), h * t), p(w * 0.4, spread / 2 * (1 - t), h * t), 0.03, 0.02)
-    P.box("cart", (w * 0.8, 0.14, 0.05), p(0, 0, h + 0.02), rot=(0, 0, yaw))
-
-
-def _cart(P, x, y, yaw=0.0):
-    R = Matrix.Rotation(yaw, 3, "Z")
-    o = Vector((x, y, 0))
-
-    def p(dx, dy, dz):
-        return o + R @ Vector((dx, dy, dz))
-
-    rot = (0, 0, yaw)
-    P.box("cart", (0.78, 0.46, 0.70), p(0, 0, 0.53), rot)
-    P.box("steel", (0.82, 0.50, 0.025), p(0, 0, 0.895), rot)
-    for i in range(5):
-        P.box("steel", (0.70, 0.006, 0.012), p(0, -0.232, 0.26 + i * 0.13), rot)
-        P.box("bright", (0.30, 0.012, 0.012), p(0, -0.24, 0.30 + i * 0.13), rot)
-    for sx in (-1, 1):
-        for sy in (-1, 1):
-            P.cyl("rubber", p(sx * 0.32 - 0.02, sy * 0.19, 0.07), p(sx * 0.32 + 0.02, sy * 0.19, 0.07), 0.07, 16)
-            P.box("steel", (0.05, 0.05, 0.08), p(sx * 0.32, sy * 0.19, 0.15), rot)
-    P.beam("bright", p(0.42, -0.2, 0.86), p(0.42, 0.2, 0.86), 0.02)
-    P.box("boxgray", (0.30, 0.20, 0.09), p(-0.18, 0.05, 0.95), rot)
-    P.cyl("bright", p(0.05, -0.12, 0.92), p(0.33, 0.02, 0.92), 0.012, 8)
-    P.cyl("cart", p(0.20, 0.12, 0.908), p(0.20, 0.12, 1.06), 0.035, 12)
+    P.box("lab_dark", (w * 0.8, 0.14, 0.05), p(0, 0, h + 0.02), rot=(0, 0, yaw))
 
 
 def build_old_engine(col, M, loc, variant=0, name="old"):
@@ -609,12 +570,14 @@ def build_old_engine(col, M, loc, variant=0, name="old"):
 
 
 def build_room(col, M, pit=True, old_engines=True, chain_glow=None, dressing=True):
-    """The dark workshop: floor with a flame pit at the origin, walls, rows of tube lights (dark toward the far -X end),
-    an overhead crane with a hanging chain, benches, racks, drums, a ladder and a tool cart, the row of old engines."""
+    """The test and integration lab: a smooth light-gray floor with painted safety lines and a flame pit at the
+    origin, paneled walls (light below, dark above), lines of LED light (dim toward the far -X end), cable trays, an
+    overhead crane with a hanging chain, and the running test equipment from engine_lab.dress_lab (dressing=True).
+    old_engines=True adds the row of older dusty engines at the dark far end (the PROPS state only)."""
     X0, X1, Y0, Y1, H = ROOM
     cx, cy = (X0 + X1) / 2, (Y0 + Y1) / 2
     out = {}
-    # floor (one mesh at the origin, so the concrete pattern is in room coordinates), with a round hole for the pit
+    # floor (one mesh at the origin, so its pattern is in room coordinates), with a round hole for the pit
     r_pit, n = 1.55, 72
     bm = bmesh.new()
     angs = sorted(set([2 * PI * k / n for k in range(n)] + [math.atan2(y, x) % (2 * PI) for x in (X0, X1) for y in (Y0, Y1)]))
@@ -642,51 +605,56 @@ def build_room(col, M, pit=True, old_engines=True, chain_glow=None, dressing=Tru
     e2f.box("wall_front", (X1 - X0, 0.2, H), (cx, Y0 - 0.1, H / 2), col, M["wall"], bevel=0)
     e2f.box("wall_left", (0.2, Y1 - Y0, H), (X0 - 0.1, cy, H / 2), col, M["wall"], bevel=0)
     e2f.box("wall_right", (0.2, Y1 - Y0, H), (X1 + 0.1, cy, H / 2), col, M["wall"], bevel=0)
-    e2f.box("wall_band", (X1 - X0, 0.02, 1.1), (cx, Y1 - 0.01, 0.55), col, M["band"], bevel=0)
-    e2f.box("wall_band_r", (0.02, Y1 - Y0, 1.1), (X1 - 0.01, cy, 0.55), col, M["band"], bevel=0)
-    # wall columns and pipe runs, so the walls are not blank cards
+    # light wall panels up to 3 m, with seams, a cap rail and a skirting; slim dark ribs above them
+    WL = 3.0
+    for size, loc in (((X1 - X0, 0.02, WL), (cx, Y1 - 0.01, WL / 2)), ((X1 - X0, 0.02, WL), (cx, Y0 + 0.01, WL / 2)),
+                      ((0.02, Y1 - Y0, WL), (X1 - 0.01, cy, WL / 2)), ((0.02, Y1 - Y0, WL), (X0 + 0.01, cy, WL / 2))):
+        P.box("wall_lo", size, loc)
+    P.box("trim", (X1 - X0, 0.035, 0.05), (cx, Y1 - 0.03, WL))
+    P.box("trim", (X1 - X0, 0.03, 0.12), (cx, Y1 - 0.03, 0.06))
+    P.box("trim", (0.035, Y1 - Y0, 0.05), (X1 - 0.03, cy, WL))
+    P.box("trim", (0.03, Y1 - Y0, 0.12), (X1 - 0.03, cy, 0.06))
+    P.box("trim", (0.035, Y1 - Y0, 0.05), (X0 + 0.03, cy, WL))
+    x = X0 + 1.2
+    while x < X1:
+        P.box("trim", (0.012, 0.006, WL - 0.14), (x, Y1 - 0.022, WL / 2 + 0.05))
+        x += 2.4
+    y = Y0 + 1.2
+    while y < Y1:
+        P.box("trim", (0.006, 0.012, WL - 0.14), (X1 - 0.022, y, WL / 2 + 0.05))
+        y += 2.4
     x = X0 + 3.0
     while x < X1:
-        P.box("band", (0.35, 0.25, H), (x, Y1 - 0.125, H / 2))
+        P.box("band", (0.30, 0.16, H - WL - 0.03), (x, Y1 - 0.08, (H + WL) / 2 + 0.015))
         x += 5.75
-    for z, r in ((3.1, 0.06), (3.35, 0.04), (5.6, 0.09)):
-        P.cyl("steel", (X0, Y1 - 0.38, z), (X1, Y1 - 0.38, z), r, 16)
-    # tube lights: bright near the engine, off toward the far end
-    ix = 0
-    x = X1 - 2.0
-    while x > X0 + 1.0:
+    # two clean process lines and one duct along the back wall
+    for z, r, key in ((3.22, 0.045, "pipe_fac"), (3.40, 0.03, "pipe_fac"), (5.6, 0.09, "steel")):
+        P.cyl(key, (X0, Y1 - 0.38, z), (X1, Y1 - 0.38, z), r, 16)
+    x = X0 + 2.0
+    while x < X1:
+        P.box("trim", (0.04, 0.38, 0.03), (x, Y1 - 0.19, 3.31))
+        x += 3.0
+    # linear LED lights: bright near the engine, almost off toward the far end
+    x = X1 - 3.0
+    while x > X0 + 2.0:
         for iy in range(4):
             y = -8.0 + iy * 4.6
-            P.box("fixture", (1.6, 0.28, 0.06), (x, y, H - 0.05))
-            P.box("tube_light" if x > -11.5 else "tube_dim", (1.4, 0.08, 0.04), (x, y, H - 0.10))
-        x -= 4.5
-        ix += 1
+            P.box("trim", (3.7, 0.12, 0.05), (x, y, H - 0.025))
+            P.box("led" if x > -11.5 else "led_dim", (3.6, 0.07, 0.012), (x, y, H - 0.056))
+        x -= 4.0
+    # painted safety lines: around the stand, along the aisle in front, along the equipment at the back wall
+    for size, loc in (((9.3, 0.10, 0.004), (0, -3.4, 0.002)), ((9.3, 0.10, 0.004), (0, 4.5, 0.002)), ((0.10, 7.8, 0.004), (-4.6, 0.55, 0.002)), ((0.10, 7.8, 0.004), (4.6, 0.55, 0.002)),
+                      ((X1 - X0 - 2.0, 0.10, 0.004), (cx, -5.2, 0.002)), ((X1 - X0 - 2.0, 0.10, 0.004), (cx, -6.9, 0.002)), ((X1 - X0 - 2.0, 0.10, 0.004), (cx, 5.9, 0.002))):
+        P.box("line_yellow", size, loc)
     # overhead crane beam with a trolley; the chain hangs from it
-    P.box("yellow", (X1 - X0, 0.30, 0.62), (cx, CHAIN_TOP[1], H - 0.75))
-    P.box("boxgray", (0.9, 0.7, 0.55), (CHAIN_TOP[0], CHAIN_TOP[1], H - 1.3))
+    P.box("band", (X1 - X0, 0.30, 0.62), (cx, CHAIN_TOP[1], H - 0.75))
+    P.box("lab_dark", (0.9, 0.7, 0.55), (CHAIN_TOP[0], CHAIN_TOP[1], H - 1.3))
     P.cyl("steel", (CHAIN_TOP[0], CHAIN_TOP[1], CHAIN_TOP[2]), (CHAIN_TOP[0], CHAIN_TOP[1], H - 1.3), 0.06, 12)
     if dressing:
-        _rack(P, 6.2, Y1 - 0.75, seed=3)
-        _rack(P, -11.5, Y1 - 0.75, seed=5)
-        _rack(P, 11.0, Y1 - 0.75, w=2.0, seed=8)
         _ladder(P, -5.2, 0.6, yaw=0.35)
-        _cart(P, 4.5, -0.2, yaw=-0.5)
-        _cart(P, -6.6, 6.6, yaw=0.2)
-        for x, y, s in ((8.6, 6.9, 0.9), (2.2, 7.1, 1.2), (-4.0, 6.9, 0.8), (-15.5, 7.0, 1.1), (12.5, -3.0, 1.0), (12.6, 1.5, 0.7)):
-            P.box("crate", (1.2 * s, 0.9 * s, 0.8 * s), (x, y, 0.4 * s))
-        for i in range(4):      # gas bottles chained to the right wall
-            bx, by = X1 - 0.45, 4.0 + i * 0.36
-            P.lathe("drum_blue" if i % 2 else "boxgray", [(0, 0), (0, 0.115), (1.25, 0.115), (1.38, 0.06), (1.42, 0.035), (1.52, 0.035), (1.52, 0)], (bx, by, 0), Z, 20)
-        P.beam("steel", (X1 - 0.45, 3.8, 1.0), (X1 - 0.45, 5.3, 1.0), 0.02)
-        ep.build_bench(col, M, (-1.0, Y1 - 0.75), name="bench_back", lamp=False)
-        ep.build_bench(col, M, (9.5, -6.5), name="bench_side", lamp=False)
     P.finish("room", col, M)
     if dressing:
-        for i, (x, y, m) in enumerate([(3.6, 7.2, "drum_blue"), (4.3, 7.35, "drum_orange"), (4.0, 6.6, "drum_blue"), (-8.6, 7.3, "drum_blue"), (-9.3, 7.1, "drum_orange"), (13.2, 6.9, "drum_blue"),
-                                       (13.3, -0.6, "drum_blue"), (13.2, 0.2, "drum_orange"), (-5.2, -9.9, "drum_blue"), (-18.0, 7.2, "drum_blue")]):
-            d = e2f.lathe(f"drum_{i}", DRUM, 40, col, [M[m]], bevel=0.004)
-            d.location = (x, y, 0)
-            d.rotation_euler = (0, -PI / 2, 0)
+        out["lab"] = lab.dress_lab(col, M, ROOM, BENCH, BENCH_TOP)
     out["chain"] = ep.build_chain(col, M, CHAIN_TOP, glow=chain_glow)
     if old_engines:
         out["old"] = [build_old_engine(col, M, (-14.0 - 3.7 * i, 4.3, 0), i, f"old_{i}") for i in range(5)]
@@ -805,7 +773,7 @@ def build_set(state):
         e2f.area_light("under", (3.5, -4.0, 0.5), c, (6.0, 6.0), 500 if lit else 2600, (0.72, 0.84, 1.0), col)
         e2f.area_light("side", (-9.0, 5.0, 4.0), c, (5.0, 2.0), 500 if lit else 3000, (1.0, 0.88, 0.74), col)
         return out
-    out["room"] = build_room(col, M, chain_glow=20 if state == "PROPS" else None)
+    out["room"] = build_room(col, M, old_engines=(state == "PROPS"), chain_glow=20 if state == "PROPS" else None)
     light_room(col, state)
     bench = ep.build_bench(col, M, BENCH)
     bt = Vector((BENCH[0], BENCH[1], BENCH_TOP))
@@ -814,7 +782,7 @@ def build_set(state):
         out["engine"] = build_engine(col, M, glass=glass)
         if state == "FIRING":
             out["plume"] = build_plume(col, M)
-            out["stand"]["needle"].rotation_euler = (0, math.radians(95), 0)
+            out["stand"]["needle"].scale = (1, 1, 0.94)       # the thrust bar, full
         if glass:
             out["flame"] = build_plume(col, M, length=3.0, lights=False, name="tail")
             for o in (out["flame"]["inside"], out["flame"]["core"]):
@@ -876,7 +844,7 @@ VIEWS = {
         ("firing", (0.3, 0.0, 3.3), 62, 13.5, -1.6, 32, 5.6, ("640,000 POUNDS OF THRUST", 0.062, 0.37, 0.45)),
     ],
     "CUTAWAY": [
-        ("glass", (0.45, 0.0, 3.75), 60, 12.5, -1.0, 40, 5.6, ("ENORMOUS PRESSURE", 0.055, 0.385, 0.45)),
+        ("glass", (0.45, 0.0, 4.3), 60, 12.5, -1.4, 40, 5.6, ("ENORMOUS PRESSURE", 0.055, 0.425, 0.45)),
         ("preburner", (TPX, 0.0, EXIT_Z + 3.70), 40, 1.25, 0.30, 35, 2.8, ("PREBURNER", 0.062, 0.37, 0.12)),
         ("turbopump", (TPX, 0.0, EXIT_Z + 2.84), 66, 3.7, 0.35, 50, 4.0, ("THE TURBINE DRIVES THE PUMPS", 0.052, 0.40, 0.12, -0.30)),
         ("oxygen_valve", (TPX + 0.45, -0.1, EXIT_Z + 3.36), 50, 1.9, 0.15, 50, 2.8, None),
@@ -884,17 +852,17 @@ VIEWS = {
     "CLUSTER": [("below", (0.0, 0.0, 8.5), 75, 2.8, -8.6, 24, None, None)],
     "CLUSTER_DARK": [("below", (0.0, 0.0, 8.5), 75, 2.8, -8.6, 24, None, None)],
     "VALVE": [
-        ("whole", (_BT[0], _BT[1], _BT[2] + 0.33), 118, 2.5, 0.50, 50, 2.8, None),
+        ("whole", (_BT[0], _BT[1], _BT[2] + 0.33), 118, 2.5, 0.50, 50, 2.0, None),
         ("exploded", (_BT[0] + 0.02, _BT[1], _BT[2] + 0.84), 92, 3.6, 0.25, 50, 1.4, ("MAIN OXYGEN VALVE", 0.062, 0.30, 0.0)),
-        ("cut", (_BT[0], _BT[1], _BT[2] + 0.50), 100, 2.6, 0.45, 50, 2.8, ("THE GATE FOR LIQUID OXYGEN", 0.055, 0.40, 0.0)),
-        ("frost", (_BT[0] + 0.14, _BT[1] - 0.1, _BT[2] + 0.22), 97, 1.85, 0.32, 50, 4.0, None),
+        ("cut", (_BT[0], _BT[1], _BT[2] + 0.50), 100, 2.6, 0.45, 50, 2.0, ("THE GATE FOR LIQUID OXYGEN", 0.055, 0.40, 0.0)),
+        ("frost", (_BT[0] + 0.14, _BT[1] - 0.1, _BT[2] + 0.22), 97, 1.85, 0.32, 50, 2.8, None),
     ],
     "PROPS": [
         ("bolt", (_BT[0] + 0.16, _BT[1] - 0.1, _BT[2] + 0.17), 104, 1.0, 0.14, 50, 2.8, None),
         ("chain", (CHAIN_TOP[0], CHAIN_TOP[1], 4.15), 96, 4.6, -0.5, 50, 2.0, ("A SINGLE POINT OF FAILURE", 0.050, 0.34, 0.0, 0.47)),
         ("old_engines", (-18.5, 4.3, 2.0), 20, 12.0, 0.2, 40, 4.0, None),
-        ("bay", (_BT[0] + 0.04, _BT[1], _BT[2] + 0.40), 98, 2.75, 0.95, 50, 4.0, None),
-        ("two_valves", (_BT[0], _BT[1], _BT[2] + 0.22), 96, 2.5, 0.45, 50, 4.0, None),
+        ("bay", (_BT[0] + 0.04, _BT[1], _BT[2] + 0.40), 98, 2.75, 0.95, 50, 2.8, None),
+        ("two_valves", (_BT[0], _BT[1], _BT[2] + 0.22), 96, 2.5, 0.45, 50, 2.8, None),
     ],
 }
 
