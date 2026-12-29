@@ -27,6 +27,7 @@ Every topic idea for the channel in one place, so it doesn't live only in old ch
 | 15 | titan | real | Titan submersible (OceanGate), 2023 |
 | 16 | solarstorm | what-if | A solar superstorm hits tomorrow |
 | 17 | gpsdown | what-if | GPS goes down worldwide for a week (cause: a bad upload from the ground control system) |
+| 18 | newglenn | real failure | Blue Origin New Glenn explodes on the pad during a static fire, May 28, 2026 (owner's pick) |
 
 ## List A: Real failures (documentaries)
 
