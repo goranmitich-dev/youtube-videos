@@ -3,16 +3,38 @@ import React, { useMemo } from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
 import { fonts } from "../grid/theme";
 import { FPS, sentences } from "./data";
+import { COMMENT_STARTS, COMMENT_WORDS, REMIND_FROM, REMIND_VO_DELAY, REMIND_WORDS } from "./remind";
 
 type Page = { words: Caption[]; startMs: number; endMs: number };
 
 const MAX_WORDS = 7;
 const MAX_CHARS = 42;
 
+type ClipWords = [string, number, number][];
+
+/** The recorded clips (the mid-video reminder, and the comment line both times) as sentences on the video's clock. */
+const clipSentences = (): Caption[][] => {
+  const clips: [number, ClipWords][] = [[REMIND_FROM + REMIND_VO_DELAY, REMIND_WORDS], ...COMMENT_STARTS.map((k): [number, ClipWords] => [k, COMMENT_WORDS])];
+  const out: Caption[][] = [];
+  for (const [from, words] of clips) {
+    const t0 = (from / FPS) * 1000;
+    let s: Caption[] = [];
+    for (const [w, a, b] of words) {
+      s.push({ text: " " + w, startMs: t0 + a * 1000, endMs: t0 + b * 1000, timestampMs: null, confidence: null });
+      if (/[.?!]$/.test(w)) {
+        out.push(s);
+        s = [];
+      }
+    }
+    if (s.length) out.push(s);
+  }
+  return out;
+};
+
 /** Split each sentence into short caption pages (≤7 words, ≤42 characters). */
 const buildPages = (): Page[] => {
   const pages: Page[] = [];
-  for (const s of sentences) {
+  for (const s of [...sentences, ...clipSentences()].sort((a, b) => a[0].startMs - b[0].startMs)) {
     const chars = s.reduce((n, w) => n + w.text.length, 0);
     const count = Math.max(Math.ceil(s.length / MAX_WORDS), Math.ceil(chars / MAX_CHARS));
     const per = Math.ceil(s.length / count);
