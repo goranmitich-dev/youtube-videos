@@ -1,4 +1,7 @@
-"""New Glenn (video 18), set TABLE: a model-maker's table in a dark workshop, with scale models and dioramas.
+"""New Glenn (video 18), set TABLE: a model table in a bright modern room, with scale models and dioramas.
+It is the same room as the DESK set (desk.py): daylight, light walls and floor, light oak, slim black steel, white
+shelves with a few tidy boxes. Nothing in it is dark wood or dark green (the first version was a dark workshop;
+its sheet is kept as out/newglenn/sets/table_sheet_v1_dark.png).
 Sizes are real, in meters: the table top is z = 0, its front edge is at y = -0.6, cameras stand on the -Y side.
 
 Build one state and render its stills (desktop, Git Bash):
@@ -20,8 +23,8 @@ States (each saves a .blend with one camera per frame 0, 1, ...; the views are l
   BURN      the coast model, the pad a dark burn mark                               burn, empty_shore
   PAD2016   the coast model with a second, plain pad along the shore                pad2016
   REPLACE   the burnt pad piece lifted out, a new piece on its way in               replace
-  FLORIDA   the relief model of Florida in the dark, a point and a ring of light    florida
-  DESERT    the desert diorama at dusk, the engine in the test stand                stand, wide
+  FLORIDA   the relief model of Florida (dark sea), a point and a ring of light     florida
+  DESERT    the desert diorama with its dusk backdrop, the engine in the stand      stand, wide
   SCORCHED  the same after the explosion, with a price tag                          scorched
   DOMINOES  dominoes from a tiny valve to the tall rocket model                     dominoes
   PROPS     brass markers 1-4, the TEST STAND label, the paper bricks, the tokens   props
@@ -40,13 +43,16 @@ All states, then the sheet (3 columns, 1920 px wide):
 The models are functions in table_models.py (rocket_model, big_rocket, turntable, height_gauge, numbered_model,
 ship_model, crate, crate_line, strings, moon_lander, coast_model, pad_piece, map_pin, florida_relief,
 desert_diorama, test_stand, domino_row, valve, brass_marker, tag, tag_on_stand, tent_label, brass_plate,
-money_stack, token_tray, base_bolts, desk_lamp, magnifier). A sequence build imports build_table() and the models
-it needs:  from table import build_table, camera;  import table_models as tm
+money_stack, token_tray, base_bolts, desk_lamp, magnifier, and the room's tidy dressing: storage_box, binder_row,
+book_stack, pen_cup, drawer_unit, drawing_tubes, potted_plant, shelf_rocket, shelf_globe). A sequence build imports
+build_table() and the models it needs:  from table import build_table, camera;  import table_models as tm
+Light: daylight is the key and is the same in every build (the constants DAYLIGHT_*, WORLD, WASH_W below); the
+arguments of build_table() that used to light the dark workshop (lamp_power, key, fill, rim, soft, practicals,
+world) are accents on top of it. Scenes use e2f.cycles()'s view (AgX, exposure 0), as the DESK set does.
 Everything is our own generic design: no logos, no people. Text on plates and tags is the storyboard's wording.
 """
 import math
 import os
-import random
 import sys
 
 import bpy
@@ -60,11 +66,24 @@ import table_models as tm  # noqa: E402
 from table_models import *  # noqa: E402,F401,F403
 
 TABLE_W, TABLE_D, FLOOR_Z = 2.4, 1.2, -0.86
-WALL_Y = 3.8          # the back wall, with shelves: far enough behind the table to go soft
-SIDE_X = 3.6          # the side walls, each with a shelf unit
+WALL_Y = 3.8          # the back wall, with its shelves: far enough behind the table to go soft
+SIDE_X = 3.6          # the side walls
 MAT_T = 0.003         # thickness of the cutting mat
-WARM = (1.0, 0.72, 0.46)
-COOL = (0.62, 0.76, 1.0)
+WARM = (1.0, 0.86, 0.70)   # the lamp and the extra key: a little warmer than the daylight
+COOL = (0.82, 0.89, 1.0)   # the top fill and the back light: a little cooler
+
+# The daylight, the same in every build (it does not depend on build_table's arguments):
+DAYLIGHT_AT = (-2.3, -2.1, 2.1)        # a big soft light that stands in for a window behind the camera's left
+DAYLIGHT_W = 215.0                     # its watts (desk.py: 240 at about the same distance)
+WORLD = ((0.80, 0.86, 0.95), 0.14)     # sky-colored ambient light (color, strength), as desk.WORLD
+WASH_W = dict(back=90.0, left=36.0, right=42.0)   # soft light on the three walls, as from the windows and the ceiling
+# The old dark-room lights are accents on top of it. Watts per unit of the old arguments:
+LAMP_K = 0.20         # the desk lamp: lamp_power x this
+KEY_K = 0.35          # the extra key: key x this
+FILL_W = 12.0         # the soft top light: this x fill
+RIM_W = 4.0           # the cool light from behind: this x rim
+SOFT_W = 16.0         # the big panel behind the camera: this x soft
+LED_W = 3.0           # the glow of the LED strips under the wall shelves: this x practicals
 
 
 # ----------------------------------------------------------------------------- the room and the table
@@ -72,152 +91,167 @@ COOL = (0.62, 0.76, 1.0)
 ALL_BACK = ("jars", "cup", "chest", "glue", "books", "rolls", "offcuts", "magnifier")
 
 
-def _shelf_unit(col, m, rnd, name, origin, yaw, length, mats_):
-    """Shelves full of boxes, jars, books and rolled plans along local X; its back (local +Y) goes to a wall."""
-    tones, shiny = mats_
-    before = set(col.objects)
-    half = length / 2
-    for zi, z in enumerate((-0.38, 0.08, 0.54, 1.00, 1.46)):
-        e2f.box(f"{name}_{zi}", (length, 0.34, 0.028), (0, 0, z - 0.014), col, m["frame"], bevel=0.002)
-        x = -half + 0.1
-        while x < half - 0.3:
-            kind = rnd.choice("bbbbjjcr_")
-            w = rnd.uniform(0.14, 0.42)
-            if kind == "b":
-                h = rnd.uniform(0.09, 0.32)
-                e2f.box(f"{name}_box_{zi}_{x:.2f}", (w, rnd.uniform(0.18, 0.30), h), (x + w / 2, rnd.uniform(-0.02, 0.02), z + h / 2), col, rnd.choice(tones), bevel=0.003).rotation_euler = (0, 0, math.radians(rnd.uniform(-4, 4)))
-            elif kind == "j":
-                n = rnd.randint(2, 5)
-                for k in range(n):
-                    r, h = rnd.uniform(0.028, 0.048), rnd.uniform(0.07, 0.19)
-                    tm.cyl(f"{name}_jar_{zi}_{x:.2f}_{k}", r, 0.0, h, col, rnd.choice(shiny + tones), loc=(x + (k + 0.5) * w / n, -0.05 + rnd.uniform(-0.03, 0.05), z), seg=20)
-            elif kind == "c":
-                zz = z
-                for k in range(rnd.randint(3, 7)):
-                    h = rnd.uniform(0.018, 0.045)
-                    e2f.box(f"{name}_book_{zi}_{x:.2f}_{k}", (rnd.uniform(0.22, 0.30), rnd.uniform(0.16, 0.22), h), (x + w / 2 + rnd.uniform(-0.02, 0.02), -0.02, zz + h / 2), col, rnd.choice(tones), bevel=0.002).rotation_euler = (0, 0, math.radians(rnd.uniform(-6, 6)))
-                    zz += h
-            elif kind == "r":
-                for k in range(rnd.randint(2, 4)):
-                    roll = e2f.lathe(f"{name}_roll_{zi}_{x:.2f}_{k}", [(0, 0.012), (0, 0.022), (0.30, 0.022), (0.30, 0.012)], 16, col, [m["white_paper"]])
-                    roll.location = (x + 0.03 + k * 0.05, -0.16, z + 0.023)
-                    roll.rotation_euler = (0, 0, math.radians(90 + rnd.uniform(-8, 8)))
-            x += w + rnd.uniform(0.03, 0.16)
-    n = max(2, round(length / 1.5) + 1)
-    for i in range(n):
-        e2f.box(f"{name}_post_{i}", (0.04, 0.34, 2.9), (-half + length * i / (n - 1), 0, 0.6), col, m["frame"], bevel=0.002)
-    root = e2f.empty(name, origin, col)
-    root.rotation_euler = (0, 0, math.radians(yaw))
-    for o in set(col.objects) - before:
-        if o.parent is None and o is not root:
-            o.parent = root
-    return root
+def _window(col, m, x0=-3.25, x1=-2.25, z0=0.05, z1=1.60):
+    """A window on the back wall at the left edge of the wide views, as in the DESK set: bright sky, a white
+    frame, a roller blind drawn a quarter of the way down."""
+    sky, _ = e2f.mat_emission("window_sky", (0.80, 0.88, 1.0), 5.0)
+    y = WALL_Y
+    cx, cz, w, h = (x0 + x1) / 2, (z0 + z1) / 2, x1 - x0, z1 - z0
+    e2f.box("window_sky", (w, 0.002, h), (cx, y - 0.003, cz), col, sky, bevel=0)
+    f = 0.05
+    for name, size, loc in [("l", (f, 0.06, h + 2 * f), (x0 - f / 2, y - 0.02, cz)), ("r", (f, 0.06, h + 2 * f), (x1 + f / 2, y - 0.02, cz)),
+                            ("t", (w, 0.06, f), (cx, y - 0.02, z1 + f / 2)), ("b", (w + 2 * f + 0.04, 0.11, 0.03), (cx, y - 0.04, z0 - 0.015)),
+                            ("m", (0.026, 0.03, h), (cx, y - 0.02, cz))]:
+        e2f.box("window_" + name, size, loc, col, m["white_coat"], bevel=0.002)
+    e2f.box("blind_fabric", (w - 0.008, 0.002, h * 0.26), (cx, y - 0.036, z1 - h * 0.13), col, m["white_coat"], bevel=0)
+    e2f.box("blind_bar", (w - 0.008, 0.012, 0.016), (cx, y - 0.036, z1 - h * 0.26), col, m["white_coat"], bevel=0.002)
 
 
-def _dressing(col, m, rnd, back=ALL_BACK, front=True):
-    """Tools and jars on the table: a back row that goes soft behind the models, a few things at the front edge."""
-    if "jars" in back:
-        jars = [(0.30, 0.03, 0.02), (0.02, 0.08, 0.20), (0.30, 0.20, 0.02), (0.03, 0.14, 0.06), (0.32, 0.31, 0.28), (0.012, 0.012, 0.014), (0.26, 0.09, 0.02)]
-        for i, c in enumerate(jars):
-            tm.paint_jar(col, (-0.70 + (i % 4) * 0.043 + rnd.uniform(-0.004, 0.004), 0.44 + (i // 4) * 0.046 + rnd.uniform(-0.004, 0.004), 0), c, name=f"jar{i}")
-        tm.paint_jar(col, (-0.665, 0.455, 0.0365), (0.30, 0.03, 0.02), name="jar_top")
+def _wall_shelf(col, m, name, x0, x1, z, led):
+    """A slim white floating shelf on the back wall (its top is at z), with an LED strip under its front edge."""
+    w, d = x1 - x0, 0.30
+    e2f.box(name, (w, d, 0.030), ((x0 + x1) / 2, WALL_Y - d / 2, z - 0.015), col, m["white_coat"], bevel=0.003)
+    e2f.box(name + "_led", (w - 0.10, 0.012, 0.003), ((x0 + x1) / 2, WALL_Y - d + 0.03, z - 0.0318), col, led, bevel=0)
+    return WALL_Y - d + 0.02    # y of the front of the things that stand on it
+
+
+def _backdrop(col, m, led):
+    """The calm back of the room: a low white sideboard with an oak top along the back wall, two floating shelves
+    above it and a white bookcase on the right wall, with a few tidy boxes, binders and two models."""
+    top = -0.12                                           # the sideboard's top, a little below the table's
+    x0, x1, d = -1.75, 2.75, 0.46
+    cx, cy = (x0 + x1) / 2, WALL_Y - d / 2
+    e2f.box("sideboard", (x1 - x0, d, top - 0.030 - (FLOOR_Z + 0.10)), (cx, cy, (top - 0.030 + FLOOR_Z + 0.10) / 2), col, m["white_coat"], bevel=0.004)
+    e2f.box("sideboard_top", (x1 - x0 + 0.03, d + 0.02, 0.030), (cx, cy - 0.01, top - 0.015), col, m["oak"], bevel=0.003)
+    e2f.box("sideboard_plinth", (x1 - x0 - 0.10, d - 0.08, 0.10), (cx, cy, FLOOR_Z + 0.05), col, m["leg_steel"], bevel=0)
+    n = 6
+    for i in range(1, n):                                 # the gaps between its doors
+        e2f.box(f"sideboard_gap{i}", (0.006, 0.004, top - 0.07 - (FLOOR_Z + 0.12)), (x0 + (x1 - x0) * i / n, WALL_Y - d - 0.001, (top - 0.07 + FLOOR_Z + 0.12) / 2), col, m["box_dark"], bevel=0)
+    y = WALL_Y - d + 0.16
+    tm.potted_plant(col, (-1.35, y, top), 1.5, name="room_plant")
+    tm.storage_box(col, (-0.62, y, top), (0.42, 0.30, 0.20), "box_gray", name="room_box0")
+    tm.storage_box(col, (-0.62, y, top + 0.20), (0.36, 0.28, 0.14), "white_coat", name="room_box1")
+    tm.book_stack(col, (0.30, y, top), name="room_books")
+    tm.shelf_rocket(col, (1.05, y + 0.02, top), 0.56, name="room_rocket0")
+    tm.storage_box(col, (2.10, y, top), (0.44, 0.30, 0.24), "white_coat", name="room_box2")
+    # two floating shelves
+    ya = _wall_shelf(col, m, "wall_shelf_a", -1.30, 1.50, 0.62, led)
+    tm.binder_row(col, (-1.18, ya, 0.62), 5, name="room_binders0")
+    tm.shelf_globe(col, (-0.38, ya + 0.14, 0.62), 0.12, name="room_globe")
+    # (the shelf is left bare from x = 0.1 to 0.6: that is where the big model's nose stands in the wide views)
+    tm.storage_box(col, (0.86, ya + 0.14, 0.62), (0.40, 0.26, 0.16), "white_coat", name="room_box3")
+    tm.storage_box(col, (0.86, ya + 0.14, 0.78), (0.34, 0.24, 0.12), "box_blue", name="room_box4")
+    tm.binder_row(col, (1.16, ya, 0.62), 4, ("white_coat", "box_gray", "box_gray"), name="room_binders1")
+    yb = _wall_shelf(col, m, "wall_shelf_b", -0.10, 2.70, 1.24, led)
+    tm.storage_box(col, (0.22, yb + 0.14, 1.24), (0.42, 0.26, 0.22), "box_gray", name="room_box5")
+    tm.shelf_rocket(col, (0.80, yb + 0.14, 1.24), 0.40, name="room_rocket1")
+    tm.binder_row(col, (1.28, yb, 1.24), 5, ("box_gray", "white_coat", "box_blue"), name="room_binders2")
+    tm.storage_box(col, (2.30, yb + 0.14, 1.24), (0.40, 0.26, 0.16), "white_coat", name="room_box6")
+    # a white bookcase on the right wall, sparsely filled
+    bx, y0, y1, bd = SIDE_X - 0.10, 1.75, 3.35, 0.34      # toward the back corner: the wall beside the table stays plain
+    zs = (-0.80, -0.36, 0.08, 0.52, 0.96, 1.40)
+    for i, z in enumerate(zs):
+        e2f.box(f"bookcase_{i}", (bd, y1 - y0, 0.026), (bx - bd / 2, (y0 + y1) / 2, z - 0.013), col, m["white_coat"], bevel=0.002)
+    for i, yy in enumerate((y0, (y0 + y1) / 2, y1)):
+        e2f.box(f"bookcase_side{i}", (bd, 0.026, zs[-1] - FLOOR_Z), (bx - bd / 2, yy, (zs[-1] + FLOOR_Z) / 2), col, m["white_coat"], bevel=0.002)
+    things = [(1, 0.22, 0.52, 0.20, "box_gray"), (1, 1.12, 0.46, 0.24, "white_coat"), (2, 0.20, 0.40, 0.16, "white_coat"), (2, 1.05, 0.56, 0.22, "box_blue"),
+              (3, 0.16, 0.60, 0.26, "white_coat"), (3, 1.18, 0.40, 0.18, "box_gray"), (4, 0.24, 0.44, 0.20, "box_gray"), (4, 1.02, 0.50, 0.14, "white_coat")]
+    for i, (zi, yy, w, h, c) in enumerate(things):
+        e2f.box(f"bookcase_box{i}", (0.26, w, h), (bx - bd / 2 - 0.02, y0 + yy + w / 2, zs[zi] + h / 2), col, m[c], bevel=0.003)
+
+
+def _dressing(col, m, back=ALL_BACK, front=True):
+    """A few tidy things on the table: a back row that goes soft behind the models, and a steel rule, a pencil and
+    a craft knife at the front edge. Every name of ALL_BACK is accepted; 'glue' and 'offcuts' (the old workshop
+    clutter) now add nothing."""
+    if "jars" in back:      # where the paint jars stood: two small storage boxes
+        tm.storage_box(col, (-0.66, 0.48, 0), (0.20, 0.14, 0.075), "white_coat", name="back_box0")
+        tm.storage_box(col, (-0.66, 0.48, 0.075), (0.17, 0.12, 0.055), "box_gray", name="back_box1")
     if "cup" in back:
-        tm.brush_cup(col, (-0.36, 0.50, 0), name="brush_cup", seed=3)
-    if "chest" in back:  # a small chest of drawers
-        e2f.box("chest", (0.30, 0.18, 0.16), (0.30, 0.49, 0.08), col, m["beech"], bevel=0.003)
-        for i in range(3):
-            e2f.box(f"chest_drawer{i}", (0.27, 0.004, 0.042), (0.30, 0.398, 0.03 + i * 0.05), col, m["pine"], bevel=0.001)
-            tm.ball(f"chest_knob{i}", 0.006, (0.30, 0.392, 0.03 + i * 0.05), col, m["brass"], 12)
-    if "glue" in back:
-        tm.vlathe("glue", [(0, 0), (0, 0.022), (0.075, 0.022), (0.095, 0.008), (0.125, 0.004), (0.125, 0)], 24, col, [m["white"]], loc=(0.07, 0.47, 0))
+        tm.pen_cup(col, (-0.36, 0.50, 0), name="pen_cup")
+    if "chest" in back:
+        tm.drawer_unit(col, (0.30, 0.49, 0), name="chest")
     if "books" in back:
-        zz = 0.0
-        for i, (w, d, h, c) in enumerate(((0.27, 0.20, 0.035, "navy"), (0.25, 0.19, 0.028, "oxide"), (0.22, 0.16, 0.022, "card"))):
-            e2f.box(f"book{i}", (w, d, h), (-0.12 + rnd.uniform(-0.01, 0.01), 0.48, zz + h / 2), col, m[c], bevel=0.002).rotation_euler = (0, 0, math.radians(rnd.uniform(-7, 7)))
-            zz += h
+        tm.book_stack(col, (-0.12, 0.48, 0), yaw=2.0, name="back_books")
     if "rolls" in back:
-        for i in range(3):
-            roll = e2f.lathe(f"plan_roll{i}", [(0, 0.011), (0, 0.019), (0.42, 0.019), (0.42, 0.011)], 16, col, [m["white_paper"]])
-            roll.location = (0.62 + i * 0.02, 0.53 - i * 0.042, 0.02 + (0.034 if i == 2 else 0))
-            roll.rotation_euler = (0, 0, math.radians(4 - i * 3))
-    if "offcuts" in back:
-        for i in range(5):
-            e2f.box(f"offcut{i}", (rnd.uniform(0.06, 0.16), rnd.uniform(0.02, 0.04), rnd.uniform(0.012, 0.03)), (-1.02 + rnd.uniform(-0.08, 0.08), 0.12 + i * 0.05, 0.012), col, m["pine"] if i % 2 else m["beech"], bevel=0.001).rotation_euler = (0, 0, math.radians(rnd.uniform(-40, 40)))
+        tm.drawing_tubes(col, (0.72, 0.53, 0), 2, name="plan_tubes")
     if "magnifier" in back:
         tm.magnifier(col, (0.98, 0.42, 0), (0.80, 0.22, 0.30), (0.74, 0.12, 0.0), name="bench_magnifier")
     if front:
-        # a steel rule, a pencil and a craft knife near the front edge
-        e2f.box("rule", (0.32, 0.028, 0.0012), (0.62, -0.47, 0.0006), col, m["steel"], bevel=0.0002).rotation_euler = (0, 0, math.radians(7))
-        tm.rod("pencil", (-0.83, -0.50, 0.004), (-0.66, -0.46, 0.004), 0.0037, col, m["amber"], seg=6)
-        tm.rod("pencil_tip", (-0.66, -0.46, 0.004), (-0.645, -0.4565, 0.004), 0.0020, col, m["ink"], seg=6)
-        tm.rod("knife", (0.90, -0.40, 0.005), (1.03, -0.45, 0.005), 0.0045, col, m["alu"], seg=10)
-        e2f.box("knife_blade", (0.03, 0.008, 0.0006), (0.888, -0.3955, 0.005), col, m["steel"], bevel=0).rotation_euler = (0, 0, math.radians(-21))
+        e2f.box("rule", (0.32, 0.028, 0.0012), (0.62, -0.47, 0.0006), col, m["steel"], bevel=0.0002).rotation_euler = (0, 0, math.radians(4))
+        tm.rod("pencil", (-0.83, -0.49, 0.004), (-0.66, -0.47, 0.004), 0.0037, col, m["matte_black"], seg=6)
+        tm.rod("pencil_tip", (-0.66, -0.47, 0.004), (-0.645, -0.4682, 0.004), 0.0020, col, m["alu"], seg=6)
+        tm.rod("knife", (0.90, -0.40, 0.005), (1.03, -0.43, 0.005), 0.0045, col, m["alu"], seg=10)
+        e2f.box("knife_blade", (0.03, 0.008, 0.0006), (0.888, -0.3972, 0.005), col, m["steel"], bevel=0).rotation_euler = (0, 0, math.radians(-13))
 
 
 def build_table(lamp=True, lamp_base=(-0.98, 0.36), lamp_head=(-0.50, 0.02, 0.62), lamp_aim=(0.0, 0.0, 0.05), lamp_power=22.0, lamp_angle=100.0,
                 key=0.0, key_from=(-1.7, -1.9, 2.0), key_aim=(0.0, 0.0, 0.4), key_size=0.9, key_color=WARM,
                 fill=1.0, rim=1.0, rim_from=(1.5, 1.4, 1.5), rim_aim=None, soft=1.0, practicals=1.0, world=1.0,
                 mat_at=None, back=ALL_BACK, front=True):
-    """Build the dark workshop and the worn wooden table into the current scene, with its lights.
+    """Build the bright modern room and the light oak model table into the current scene, with its lights.
 
-    lamp: the adjustable desk lamp (a real spot light inside its shade): foot at lamp_base, shade at lamp_head,
-    pointing at lamp_aim. key: watts of a soft warm light from off-frame, for tall subjects the lamp cannot cover.
-    fill / rim / soft / practicals / world: multipliers on the dim cool top light, the cool back light, the big
-    dim panel behind the camera (it is what brass plates reflect), the small bulbs on the far shelves and the
-    room's base darkness. mat_at = (x, y) puts the green cutting mat there (its top is z = MAT_T).
-    back: which things stand in the back row of the table (see ALL_BACK); front: the rule, pencil and knife.
-    Returns dict(col, lamp, key, fill, rim, soft, bulbs)."""
+    The room is the DESK set's room seen from a model table: light walls and floor, a window at the left, a low
+    white sideboard and two floating shelves on the back wall, a light oak table on slim black steel legs.
+    Daylight is the key light and is the same whatever the arguments: the sky-colored ambient world, one big soft
+    'window' light from behind the camera's left (DAYLIGHT_AT) and a soft wash on each wall.
+
+    The arguments are the old dark workshop's, kept so every caller still works; each is now an accent on top of
+    the daylight. lamp: the adjustable desk lamp (a real spot light inside its head): foot at lamp_base, head at
+    lamp_head, pointing at lamp_aim; its light is lamp_power x LAMP_K watts. key: an extra soft light from
+    off-frame for tall subjects (key x KEY_K watts). fill / rim / soft: multipliers on the soft top light, the
+    cool light from behind and the big panel behind the camera (it is what brass plates reflect). practicals:
+    the glow of the LED strips under the wall shelves. world: nudges the ambient light (0 to 2 gives 80% to 120%).
+    mat_at = (x, y) puts the pale gray cutting mat there (its top is z = MAT_T). back: which things stand in the
+    back row of the table (see ALL_BACK); front: the rule, pencil and knife.
+    Returns dict(col, lamp, key, fill, rim, soft, bulbs) as before (lamp = tm.desk_lamp's dict or None; key and
+    soft = None when they are 0; bulbs = the LED strips' strength socket), plus daylight (the window light) and
+    washes (the three wall lights), for a shot that has to turn the room down."""
     col = e2f.collection("table")
     m = tm.mats()
-    rnd = random.Random(18)
     scene = bpy.context.scene
-    e2f.world(scene, (0.004 * world, 0.005 * world, 0.008 * world))
-    # room
-    e2f.box("floor", (10, 9, 0.2), (0, 0.6, FLOOR_Z - 0.1), col, e2f.mat_concrete(), bevel=0)
-    wall = e2f.mat_plain("wall", (0.022, 0.028, 0.040), rough=0.7)
-    e2f.box("wall_back", (10, 0.2, 5), (0, WALL_Y + 0.1, 1.2), col, wall, bevel=0)
+    e2f.world(scene, WORLD[0], WORLD[1] * (0.8 + 0.2 * min(2.0, max(0.0, world))))
+    # room: light walls and floor, white baseboards, a window at the left of the back wall
+    e2f.box("floor", (10, 9, 0.2), (0, 0.6, FLOOR_Z - 0.1), col, m["floor"], bevel=0)
+    e2f.box("wall_back", (10, 0.2, 5), (0, WALL_Y + 0.1, 1.2), col, m["wall"], bevel=0)
+    e2f.box("baseboard_back", (2 * SIDE_X, 0.014, 0.09), (0, WALL_Y - 0.007, FLOOR_Z + 0.045), col, m["white_coat"], bevel=0.002)
     for sx in (-1, 1):
-        e2f.box(f"wall_side{sx}", (0.2, 9, 5), (sx * SIDE_X, 0.6, 1.2), col, wall, bevel=0)
-    shelf_mats = ([e2f.mat_plain(f"shelf_tone{i}", c, rough=0.7) for i, c in enumerate(
-        [(0.16, 0.11, 0.06), (0.10, 0.07, 0.04), (0.05, 0.065, 0.09), (0.11, 0.025, 0.018), (0.06, 0.075, 0.04), (0.20, 0.18, 0.13), (0.03, 0.03, 0.035), (0.13, 0.09, 0.03)])],
-        [e2f.mat_plain(f"shelf_jar{i}", c, rough=0.15, **{"Coat Weight": 1.0}) for i, c in enumerate(
-            [(0.20, 0.03, 0.02), (0.02, 0.07, 0.16), (0.22, 0.15, 0.02), (0.03, 0.12, 0.06), (0.18, 0.18, 0.17)])])
-    _shelf_unit(col, m, rnd, "shelf_back", (0, WALL_Y - 0.18, 0), 0, 7.6, shelf_mats)
-    _shelf_unit(col, m, rnd, "shelf_right", (SIDE_X - 0.28, 1.5, 0), -90, 4.2, shelf_mats)
-    _shelf_unit(col, m, rnd, "shelf_left", (-SIDE_X + 0.28, 1.5, 0), 90, 4.2, shelf_mats)
-    # table: a thick plank top on a frame
-    e2f.box("table_top", (TABLE_W, TABLE_D, 0.05), (0, 0, -0.025), col, m["table"], bevel=0.004)
+        e2f.box(f"wall_side{sx}", (0.2, 9, 5), (sx * SIDE_X, 0.6, 1.2), col, m["wall"], bevel=0)
+        e2f.box(f"baseboard_side{sx}", (0.014, 9, 0.09), (sx * (SIDE_X - 0.107), 0.6, FLOOR_Z + 0.045), col, m["white_coat"], bevel=0.002)
+    _window(col, m)
+    led, led_strength = e2f.mat_emission("shelf_led", (1.0, 0.93, 0.82), LED_W * practicals)
+    _backdrop(col, m, led)
+    # table: a light oak top on a slim black steel frame
+    tt, leg = 0.032, 0.045
+    lx, ly = TABLE_W / 2 - 0.10, TABLE_D / 2 - 0.09
+    e2f.box("table_top", (TABLE_W, TABLE_D, tt), (0, 0, -tt / 2), col, m["table"], bevel=0.003)
     for sx in (-1, 1):
         for sy in (-1, 1):
-            e2f.box(f"table_leg{sx}{sy}", (0.09, 0.09, -FLOOR_Z - 0.05), (sx * (TABLE_W / 2 - 0.10), sy * (TABLE_D / 2 - 0.09), (FLOOR_Z - 0.05) / 2), col, m["frame"], bevel=0.004)
-        e2f.box(f"table_apron_y{sx}", (0.03, TABLE_D - 0.27, 0.11), (sx * (TABLE_W / 2 - 0.10), 0, -0.105), col, m["frame"], bevel=0.002)
-    for sy in (-1, 1):
-        e2f.box(f"table_apron_x{sy}", (TABLE_W - 0.29, 0.03, 0.11), (0, sy * (TABLE_D / 2 - 0.09), -0.105), col, m["frame"], bevel=0.002)
+            e2f.box(f"table_leg{sx}{sy}", (leg, leg, -FLOOR_Z - tt), (sx * lx, sy * ly, (FLOOR_Z - tt) / 2), col, m["leg_steel"], bevel=0.002)
+        e2f.box(f"table_foot{sx}", (leg, 2 * ly, leg), (sx * lx, 0, FLOOR_Z + leg / 2), col, m["leg_steel"], bevel=0.002)
+        e2f.box(f"table_rail{sx}", (leg, 2 * ly, 0.030), (sx * lx, 0, -tt - 0.015), col, m["leg_steel"], bevel=0.002)
+    e2f.box("table_stretcher", (2 * lx, 0.020, 0.05), (0, ly, -tt - 0.045), col, m["leg_steel"], bevel=0.002)
     if mat_at:
         e2f.box("cutting_mat", (0.90, 0.60, MAT_T), (mat_at[0], mat_at[1], MAT_T / 2), col, tm.mat_cutting_mat(), bevel=0.0008)
-    _dressing(col, m, rnd, back or (), front)
+    _dressing(col, m, back or (), front)
+    # daylight: always the same
     out = {"col": col, "lamp": None, "key": None, "soft": None}
+    out["daylight"] = e2f.area_light("daylight", DAYLIGHT_AT, (0.0, 0.05, 0.25), (2.0, 1.6), DAYLIGHT_W, (1.0, 0.97, 0.93), col)
+    out["washes"] = [
+        e2f.area_light("wash_back", (0.4, 1.5, 1.9), (0.4, WALL_Y, 1.0), (5.0, 1.0), WASH_W["back"], (1.0, 0.98, 0.95), col),
+        e2f.area_light("wash_left", (-1.7, 1.0, 1.9), (-SIDE_X, 1.4, 1.2), (3.0, 1.0), WASH_W["left"], (1.0, 0.98, 0.95), col),
+        e2f.area_light("wash_right", (1.7, 1.0, 1.9), (SIDE_X, 1.4, 1.2), (3.0, 1.0), WASH_W["right"], (1.0, 0.98, 0.95), col),
+    ]
+    # the old lights, as accents
     if lamp:
-        out["lamp"] = tm.desk_lamp(col, (lamp_base[0], lamp_base[1], 0.0), lamp_head, lamp_aim, lamp_power, 1.0, WARM, lamp_angle, name="desk_lamp")
+        out["lamp"] = tm.desk_lamp(col, (lamp_base[0], lamp_base[1], 0.0), lamp_head, lamp_aim, lamp_power * LAMP_K, 1.0, WARM, lamp_angle, name="desk_lamp")
     if key:
-        out["key"] = e2f.area_light("key", key_from, key_aim, (key_size, key_size), key, key_color, col)
-    out["fill"] = e2f.area_light("fill", (0.0, -0.4, 2.6), (0, 0, 0), (3.0, 2.0), 7.0 * fill, COOL, col)
-    out["rim"] = e2f.area_light("rim", rim_from, rim_aim or lamp_aim, (0.7, 0.35), 16.0 * rim, COOL, col)
+        out["key"] = e2f.area_light("key", key_from, key_aim, (key_size, key_size), key * KEY_K, key_color, col)
+    out["fill"] = e2f.area_light("fill", (0.0, -0.4, 2.6), (0, 0, 0), (3.0, 2.0), FILL_W * fill, COOL, col)
+    out["rim"] = e2f.area_light("rim", rim_from, rim_aim or lamp_aim, (0.7, 0.35), RIM_W * rim, COOL, col)
     if soft:
-        out["soft"] = e2f.area_light("soft", (0.4, -3.3, 1.5), (0, 0, 0.3), (3.2, 1.8), 24.0 * soft, (1.0, 0.90, 0.78), col)
-    # a few small bulbs on the shelves: they light the back of the room a little and make soft discs
-    bulb_mat, bulb_strength = e2f.mat_emission("shelf_bulb", (1.0, 0.62, 0.30), 9.0 * practicals)
-    out["bulbs"] = bulb_strength
-    spots = [(x, WALL_Y - 0.36, z) for x, z in ((-2.35, 0.86), (-0.55, 1.33), (1.05, 0.40), (2.6, 1.30), (-1.35, -0.05), (0.2, 0.42))]
-    spots += [(sx * (SIDE_X - 0.46), y, z) for sx, y, z in ((1, 0.6, 0.86), (1, 2.3, 0.40), (-1, 1.0, 1.30), (-1, 2.5, 0.42))]
-    for i, p in enumerate(spots):
-        tm.ball(f"shelf_bulb{i}", 0.016, p, col, bulb_mat, 12)
-        li = bpy.data.lights.new(f"shelf_light{i}", "POINT")
-        li.energy = 3.0 * practicals
-        li.color = (1.0, 0.70, 0.40)
-        li.shadow_soft_size = 0.05
-        q = Vector(p) + (Vector((0, -0.06, 0)) if i < 6 else Vector((-0.06 if p[0] > 0 else 0.06, 0, 0)))
-        e2f.link(bpy.data.objects.new(f"shelf_light{i}", li), col).location = q
+        out["soft"] = e2f.area_light("soft", (0.4, -3.3, 1.5), (0, 0, 0.3), (3.2, 1.8), SOFT_W * soft, (1.0, 0.96, 0.90), col)
+    out["bulbs"] = led_strength
     return out
 
 

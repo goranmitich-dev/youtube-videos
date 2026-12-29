@@ -1,10 +1,14 @@
-"""New Glenn (video 18), set TABLE: the scale models, dioramas and small props that stand on the model-maker's table.
+"""New Glenn (video 18), set TABLE: the scale models, dioramas and small props that stand on the model table (a
+light oak table in the same bright modern room as the DESK set).
 
 Every model is a function that builds under a root empty (so a sequence can place, move or hide it) and returns
 a dict with that root and the parts a shot may want to animate. Sizes are real: meters, tabletop scale.
 All designs are our own and generic. Text is real geometry (thin extruded letters) on brass plates or paper tags.
 
 The room, the lights, the states and the stills are in table.py, which imports everything from here.
+The look is the DESK set's: light oak, white and light gray, slim black steel, daylight. The models keep their own
+colors (flight tags, pins and strings, brass plates and markers, the sea and the land, the dusk backdrop); the
+stands, frames, the lamp, the turntable and the cutting mat are light neutrals or matte black, never dark wood or green.
 """
 import math
 import os
@@ -19,6 +23,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "lib"))
 sys.path.insert(0, HERE)
 import e2f  # noqa: E402
+import desk_props as dp  # noqa: E402  (only its wood and plaster shaders: the same oak, wall and floor as the DESK set)
 from pad import bars, build_rocket, lattice, spot, vlathe  # noqa: E402
 
 ROCKET_H = 98.0   # the rocket in pad.py, meters
@@ -290,8 +295,9 @@ def mat_coast_land(name="coast_land"):
 
 
 def mat_coast_sea(name="coast_sea"):
-    """Poured-resin sea: mask.r = depth of the bed below the surface (0..1 = 0..8 mm)."""
-    mat, nd, bsdf = e2f.material(name, Roughness=0.07, **{"Coat Weight": 1.0, "Coat Roughness": 0.03})
+    """Poured-resin sea: mask.r = depth of the bed below the surface (0..1 = 0..8 mm). The gloss is held down, so
+    in the bright room the water stays blue and does not turn into a mirror of the light walls."""
+    mat, nd, bsdf = e2f.material(name, Roughness=0.10, **{"Coat Weight": 0.22, "Coat Roughness": 0.05, "Specular IOR Level": 0.25})
     co = e2f.object_coords(nd)
     r, g, b = mat_mask_nodes(nd)
     n = nd.noise(120.0, 4.0, 0.6, co)
@@ -367,7 +373,12 @@ def mat_solar(name="solar", cell=0.012):
     return mat
 
 
+CUTTING_MAT = (0.36, 0.40, 0.44)        # pale blue-gray
+CUTTING_MAT_LINE = (0.60, 0.63, 0.66)   # its printed grid, lighter
+
+
 def mat_cutting_mat(name="cutting_mat"):
+    """A pale blue-gray cutting mat with a fine grid (1 cm lines, heavier every 5 cm)."""
     mat, nd, bsdf = e2f.material(name, Roughness=0.55)
     co = e2f.object_coords(nd)
     sep = nd.new("ShaderNodeSeparateXYZ")
@@ -380,12 +391,11 @@ def mat_cutting_mat(name="cutting_mat"):
     thin = nd.math("MAXIMUM", line("X", 0.01, 0.00025), line("Y", 0.01, 0.00025))
     thick = nd.math("MAXIMUM", line("X", 0.05, 0.0005), line("Y", 0.05, 0.0005))
     n = nd.noise(9.0, 6.0, 0.6, co)
-    base = nd.mix(nd.math("MULTIPLY", n, 0.5), e2f.rgba(0.012, 0.055, 0.040), e2f.rgba(0.006, 0.030, 0.024))
-    base = nd.mix(nd.math("MULTIPLY", thin, 0.35), base, e2f.rgba(0.10, 0.22, 0.16))
-    base = nd.mix(nd.math("MULTIPLY", thick, 0.6), base, e2f.rgba(0.14, 0.28, 0.20))
-    scr = nd.ramp(nd.noise(300.0, 2.0, 0.5, co), [(0.70, e2f.gray(0)), (0.72, e2f.gray(1))])
-    nd.set(bsdf, "Base Color", nd.mix(nd.math("MULTIPLY", scr, 0.25), base, e2f.rgba(0.08, 0.12, 0.10)))
-    nd.set(bsdf, "Roughness", nd.math("ADD", 0.45, nd.math("MULTIPLY", n, 0.25)))
+    base = nd.mix(nd.math("MULTIPLY", n, 0.35), e2f.rgba(*CUTTING_MAT), e2f.rgba(CUTTING_MAT[0] * 0.90, CUTTING_MAT[1] * 0.90, CUTTING_MAT[2] * 0.91))
+    base = nd.mix(nd.math("MULTIPLY", thin, 0.45), base, e2f.rgba(*CUTTING_MAT_LINE))
+    base = nd.mix(nd.math("MULTIPLY", thick, 0.80), base, e2f.rgba(*CUTTING_MAT_LINE))
+    nd.set(bsdf, "Base Color", base)
+    nd.set(bsdf, "Roughness", nd.math("ADD", 0.55, nd.math("MULTIPLY", n, 0.15)))
     return mat
 
 
@@ -435,6 +445,11 @@ def mat_ring(name, base, rough, ctrl, bump=0.0, emit=(1.0, 0.60, 0.24), width=0.
     return mat, glow.outputs[0]
 
 
+OAK = ((0.56, 0.42, 0.27), (0.42, 0.30, 0.18))   # light oak (light, dark), as the desk in desk.py
+WALL = (0.46, 0.46, 0.445)                        # as the DESK set's wall: a touch darker than the white models (0.60)
+FLOOR = (0.40, 0.40, 0.385)
+
+
 def mats():
     """The shared materials, made on first use."""
     m = _cache.get("M")
@@ -445,24 +460,29 @@ def mats():
         except ReferenceError:
             pass
     m = {}
-    m["table"] = mat_wood("table_wood", (0.030, 0.017, 0.009), (0.135, 0.078, 0.040), plank=0.2, wear=1.0, rough=0.52)
-    m["walnut"] = mat_wood("walnut", (0.018, 0.010, 0.006), (0.070, 0.037, 0.018), rough=0.34, coat=0.5, grain=1.6)
-    m["beech"] = mat_wood("beech", (0.17, 0.105, 0.055), (0.30, 0.205, 0.115), rough=0.45, coat=0.2, grain=2.0)
+    # The room's own surfaces are the DESK set's (desk.build_desk): the same oak, and light neutrals in place of the
+    # old dark woods and greens. The keys keep their old names, because the chapter builds ask for them by name:
+    # "table" = the oak top, "walnut" = stands and plinths (a mid gray lacquer), "frame" = the frames around the
+    # dioramas (white), "iron" = turned bases (satin light gray), "felt" = the turntable's top (light gray),
+    # "lamp_paint" = the lamp (matte black).
+    m["table"] = dp.mat_wood("table_oak", OAK[0], OAK[1], scale=1.0, coat=0.0, rough=0.55)
+    m["walnut"] = mat_enamel("stand_gray", (0.25, 0.26, 0.275), rough=0.50, coat=0.10)
+    m["beech"] = mat_wood("beech", (0.27, 0.185, 0.105), (0.44, 0.32, 0.195), rough=0.45, coat=0.2, grain=2.0)     # lightened: a pale tray, not brown
     m["pine"] = mat_wood("pine", (0.19, 0.12, 0.060), (0.34, 0.245, 0.135), rough=0.72, grain=1.4)
     m["pine_z"] = mat_wood("pine_z", (0.19, 0.12, 0.060), (0.34, 0.245, 0.135), rough=0.72, grain=1.4, along="Z")
-    m["frame"] = mat_wood("frame_wood", (0.045, 0.026, 0.013), (0.13, 0.078, 0.040), rough=0.45, coat=0.25, grain=1.8)
+    m["frame"] = e2f.mat_plain("frame_white", (0.60, 0.60, 0.585), rough=0.5)
     m["brass"] = e2f.mat_metal("brass", (0.66, 0.46, 0.19), rough=0.27, aniso=0.0)
     m["brass_plate"] = e2f.mat_metal("brass_plate", (0.62, 0.44, 0.19), rough=0.36, aniso=0.0)
     m["steel"] = e2f.mat_metal("steel_t", (0.36, 0.36, 0.37), rough=0.34, aniso=0.0)
     m["dark_steel"] = e2f.mat_metal("dark_steel_t", (0.10, 0.10, 0.11), rough=0.45, aniso=0.0)
     m["copper"] = e2f.mat_metal("copper", (0.60, 0.33, 0.20), rough=0.30, aniso=0.0)
-    m["iron"] = mat_enamel("cast_iron", (0.022, 0.028, 0.032), rough=0.40, coat=0.2)
+    m["iron"] = mat_enamel("satin_gray", (0.40, 0.41, 0.42), rough=0.42, coat=0.15)
     m["ink"] = e2f.mat_plain("ink", (0.010, 0.009, 0.008), rough=0.55)
     m["red_ink"] = e2f.mat_plain("red_ink", (0.30, 0.012, 0.010), rough=0.55)
     m["paper"] = mat_paper("paper_manila", (0.56, 0.45, 0.27))
     m["white_paper"] = mat_paper("paper_white", (0.62, 0.60, 0.54))
-    m["green"] = mat_paper("paper_green", (0.13, 0.36, 0.12))
-    m["amber"] = mat_paper("paper_amber", (0.66, 0.34, 0.035))
+    m["green"] = mat_paper("paper_green", (0.10, 0.31, 0.09))      # the flight tags: a little deeper than in the dark
+    m["amber"] = mat_paper("paper_amber", (0.62, 0.28, 0.022))     # room, so daylight does not wash them out
     m["card"] = mat_paper("cardboard", (0.24, 0.17, 0.10), rough=0.9)
     m["string"] = e2f.mat_plain("string", (0.34, 0.27, 0.17), rough=0.9)
     m["red_string"] = e2f.mat_plain("red_string", (0.42, 0.012, 0.012), rough=0.75)
@@ -473,7 +493,7 @@ def mats():
     m["navy"] = mat_enamel("enamel_navy", (0.016, 0.028, 0.060), rough=0.35)
     m["oxide"] = mat_enamel("enamel_oxide", (0.21, 0.045, 0.028), rough=0.5, coat=0.1)
     m["deck"] = mat_enamel("enamel_deck", (0.10, 0.105, 0.11), rough=0.6, coat=0.0)
-    m["lamp_paint"] = mat_enamel("lamp_green", (0.022, 0.075, 0.055), rough=0.28, coat=0.6)
+    m["lamp_paint"] = e2f.mat_plain("lamp_black", (0.014, 0.014, 0.015), rough=0.62)
     m["shade_in"] = e2f.mat_plain("shade_inside", (0.62, 0.60, 0.55), rough=0.5)
     m["concrete"] = mat_flock("model_concrete", [(0.3, e2f.gray(0.13)), (0.5, e2f.gray(0.19)), (0.7, e2f.gray(0.25))], scale=90.0, rough=0.85, bump=0.04)
     m["concrete_new"] = mat_flock("model_concrete_new", [(0.3, e2f.gray(0.26)), (0.5, e2f.gray(0.33)), (0.7, e2f.gray(0.40))], scale=90.0, rough=0.85, bump=0.1)
@@ -489,7 +509,19 @@ def mats():
     m["money"] = mat_paper("money_paper", (0.36, 0.42, 0.33))
     m["band"] = mat_paper("band_paper", (0.60, 0.56, 0.46))
     m["band_stripe"] = mat_paper("band_stripe", (0.50, 0.30, 0.06))
-    m["felt"] = mat_flock("felt", [(0.3, e2f.rgba(0.012, 0.040, 0.022)), (0.7, e2f.rgba(0.03, 0.085, 0.045))], scale=300.0, rough=1.0, bump=0.1)
+    m["felt"] = mat_flock("felt", [(0.3, e2f.rgba(0.36, 0.37, 0.38)), (0.7, e2f.rgba(0.44, 0.45, 0.46))], scale=300.0, rough=1.0, bump=0.1)
+    # the room and the tidy things in it (table.py)
+    m["wall"] = dp.mat_mottled("wall", WALL, rough=0.88, scale=160.0, contrast=0.035, bump=0.04)
+    m["floor"] = dp.mat_mottled("floor", FLOOR, rough=0.55, scale=14.0, contrast=0.10, bump=0.02)
+    m["oak"] = m["table"]
+    m["white_coat"] = e2f.mat_plain("white_coat", (0.64, 0.64, 0.63), rough=0.45)
+    m["box_gray"] = e2f.mat_plain("box_gray", (0.50, 0.51, 0.52), rough=0.6)
+    m["box_dark"] = e2f.mat_plain("box_dark", (0.30, 0.31, 0.33), rough=0.6)
+    m["box_blue"] = e2f.mat_plain("box_blue", (0.44, 0.52, 0.60), rough=0.6)
+    m["matte_black"] = e2f.mat_plain("matte_black", (0.014, 0.014, 0.015), rough=0.62)
+    m["leg_steel"] = e2f.mat_plain("table_steel", (0.016, 0.016, 0.018), rough=0.5)
+    m["cup_gray"] = dp.mat_mottled("cup_concrete", (0.30, 0.31, 0.32), rough=0.8, scale=500.0, contrast=0.15, bump=0.08)
+    m["leaf"] = dp.mat_mottled("leaf", (0.050, 0.170, 0.060), rough=0.42, scale=45.0, contrast=0.35, bump=0.03)
     m["sea_paint"] = mat_enamel("sea_paint", (0.010, 0.030, 0.055), rough=0.18, coat=0.9)
     _cache["M"] = m
     return m
@@ -959,29 +991,30 @@ def moon_lander(col, loc=(0, 0, 0), size=1.0, yaw=0.0, base=True, plate_text=Non
 
 
 def desk_lamp(col, base, head, aim, power=25.0, size=1.0, color=(1.0, 0.72, 0.46), angle=100.0, gooseneck=False, paint="lamp_paint", parent=None, name="lamp", bulb=10.0):
-    """An adjustable lamp: a round foot at `base`, the shade at `head`, pointing at `aim`; the light is a spot
-    inside the shade. Returns dict(light, bulb_strength socket, shade)."""
+    """A modern adjustable task lamp in matte black: a flat round foot at `base`, slim arms, and a small tapered
+    head at `head` pointing at `aim`; the light is a spot inside the head. In the daylit room it is an accent.
+    Returns dict(light, bulb_strength socket, shade)."""
     m = mats()
     base, head, aim = Vector(base), Vector(head), Vector(aim)
     d = (aim - head).normalized()
     k = size
-    cyl(name + "_foot", 0.085 * k, 0.0, 0.016 * k, col, m[paint], loc=base, seg=48, r1=0.078 * k, parent=parent)
-    p0 = base + Vector((0, 0, 0.016 * k))
+    cyl(name + "_foot", 0.080 * k, 0.0, 0.010 * k, col, m[paint], loc=base, seg=48, r1=0.077 * k, parent=parent)
+    p0 = base + Vector((0, 0, 0.010 * k))
     neck = head - d * 0.028 * k
     if gooseneck:
         up = Vector((0, 0, max(0.05, (head.z - p0.z) * 0.9)))
-        wire(name + "_neck", [p0, p0 + up * 0.55, p0 + up + (neck - p0 - up) * 0.25, neck - d * 0.05 * k + Vector((0, 0, 0.02 * k)), neck], 0.0045 * k, col, m["dark_steel"], parent)
+        wire(name + "_neck", [p0, p0 + up * 0.55, p0 + up + (neck - p0 - up) * 0.25, neck - d * 0.05 * k + Vector((0, 0, 0.02 * k)), neck], 0.0045 * k, col, m[paint], parent)
     else:
         flat = Vector((head.x - base.x, head.y - base.y, 0))
         elbow = p0 + flat * 0.22 + Vector((0, 0, max(0.2 * k, (head.z - p0.z) + 0.16 * k)))
         for i, off in enumerate((-0.012 * k, 0.012 * k)):
             side = flat.normalized().cross(Vector((0, 0, 1))) * off if flat.length > 1e-6 else Vector((off, 0, 0))
-            rod(f"{name}_arm_a{i}", p0 + side, elbow + side, 0.0035 * k, col, m["steel"], parent, seg=10)
-            rod(f"{name}_arm_b{i}", elbow + side, neck + side, 0.0035 * k, col, m["steel"], parent, seg=10)
-        ball(name + "_elbow", 0.013 * k, elbow, col, m["dark_steel"], 16, parent)
-        ball(name + "_knuckle", 0.012 * k, neck, col, m["dark_steel"], 16, parent)
-        ball(name + "_pivot", 0.014 * k, p0, col, m["dark_steel"], 16, parent)
-    prof = [(-0.03, 0.0), (-0.03, 0.022), (0.0, 0.034), (0.115, 0.082), (0.115, 0.079), (0.0, 0.031), (-0.027, 0.019), (-0.027, 0.0)]
+            rod(f"{name}_arm_a{i}", p0 + side, elbow + side, 0.0035 * k, col, m[paint], parent, seg=10)
+            rod(f"{name}_arm_b{i}", elbow + side, neck + side, 0.0035 * k, col, m[paint], parent, seg=10)
+        ball(name + "_elbow", 0.011 * k, elbow, col, m[paint], 16, parent)
+        ball(name + "_knuckle", 0.011 * k, neck, col, m[paint], 16, parent)
+        ball(name + "_pivot", 0.012 * k, p0, col, m[paint], 16, parent)
+    prof = [(-0.03, 0.0), (-0.03, 0.034), (-0.026, 0.038), (0.105, 0.052), (0.105, 0.049), (-0.024, 0.035), (-0.027, 0.031), (-0.027, 0.0)]
     shade = e2f.lathe(name + "_shade", [(x * k, r * k) for x, r in prof], 64, col, [m[paint], m["shade_in"]], edge_mats=[0, 0, 0, 0, 1, 1, 1, 1])
     shade.location = head
     shade.rotation_euler = d.to_track_quat("X", "Z").to_euler()
@@ -1006,9 +1039,9 @@ def magnifier(col, base, head, look, r=0.055, parent=None, name="magnifier"):
     elbow = p0.lerp(rim, 0.5) + Vector((0, 0, 0.5 * (rim - p0).length))
     rod(name + "_arm_a", p0, elbow, 0.004, col, m["steel"], parent, seg=10)
     rod(name + "_arm_b", elbow, rim, 0.004, col, m["steel"], parent, seg=10)
-    ball(name + "_elbow", 0.010, elbow, col, m["brass"], 16, parent)
-    ball(name + "_knuckle", 0.009, rim, col, m["brass"], 16, parent)
-    ring = e2f.lathe(name + "_ring", [(-0.005, r - 0.001), (-0.005, r + 0.006), (0.005, r + 0.006), (0.005, r - 0.001)], 64, col, [m["brass"]], bevel=0.0008)
+    ball(name + "_elbow", 0.010, elbow, col, m["dark_steel"], 16, parent)
+    ball(name + "_knuckle", 0.009, rim, col, m["dark_steel"], 16, parent)
+    ring = e2f.lathe(name + "_ring", [(-0.005, r - 0.001), (-0.005, r + 0.006), (0.005, r + 0.006), (0.005, r - 0.001)], 64, col, [m["alu"]], bevel=0.0008)
     n = 10
     prof = [(-0.007 * math.cos(math.pi / 2 * i / n), r * math.sin(math.pi / 2 * i / n)) for i in range(n + 1)]
     prof += [(0.007 * math.cos(math.pi / 2 * i / n), r * math.sin(math.pi / 2 * i / n)) for i in range(n - 1, -1, -1)]
@@ -1536,7 +1569,131 @@ def base_bolts(col, loc=(0, 0, 0), radius=0.19, n=4, tag_text=None, parent=None,
     return out
 
 
-# ----------------------------------------------------------------------------- workshop dressing
+# ----------------------------------------------------------------------------- dressing: the tidy things on the table and in the room
+# (paint_jar and brush_cup are the old workshop dressing; table.py no longer uses them)
+
+
+def storage_box(col, loc, size=(0.30, 0.22, 0.12), mat="white_coat", lid=True, yaw=0.0, parent=None, name="box"):
+    """A plain lidded storage box standing on `loc` (the middle of its underside)."""
+    m = mats()
+    w, d, h = size
+    r = root_at(name, loc, yaw, col, parent)
+    P(e2f.box(name + "_body", (w, d, h), (0, 0, h / 2), col, m[mat], bevel=0.003), r)
+    if lid:
+        P(e2f.box(name + "_lid", (w + 0.008, d + 0.008, 0.022), (0, 0, h - 0.011), col, m[mat], bevel=0.003), r)
+        P(e2f.box(name + "_label", (min(0.09, w * 0.4), 0.0008, 0.030), (0, -d / 2 - 0.0005, h * 0.45), col, m["white_paper"], bevel=0), r)
+    return r
+
+
+def binder_row(col, loc, n=4, mats_=("box_gray", "box_blue", "white_coat"), size=(0.068, 0.26, 0.31), parent=None, name="binders"):
+    """A row of upright binders along +X starting at `loc` (the front left corner of the first one's underside)."""
+    m = mats()
+    w, d, h = size
+    r = root_at(name, loc, 0.0, col, parent)
+    for i in range(n):
+        P(e2f.box(f"{name}_{i}", (w - 0.004, d, h), (w * (i + 0.5), d / 2, h / 2), col, m[mats_[i % len(mats_)]], bevel=0.002), r)
+        P(e2f.box(f"{name}_{i}_label", (w * 0.55, 0.0008, 0.085), (w * (i + 0.5), -0.0005, h * 0.66), col, m["white_paper"], bevel=0), r)
+    return r
+
+
+def book_stack(col, loc, yaw=0.0, parent=None, name="books"):
+    """Three light books lying squared on top of each other."""
+    m = mats()
+    r = root_at(name, loc, yaw, col, parent)
+    z = 0.0
+    for i, (w, d, h, c) in enumerate(((0.27, 0.20, 0.032, "box_gray"), (0.26, 0.195, 0.024, "box_blue"), (0.24, 0.18, 0.020, "white_coat"))):
+        P(e2f.box(f"{name}_{i}", (w, d, h), (0, 0, z + h / 2), col, m[c], bevel=0.002), r)
+        z += h
+    return r
+
+
+def pen_cup(col, loc, parent=None, name="pen_cup"):
+    """A gray concrete cup with four pens (as on the desk of the DESK set)."""
+    m = mats()
+    loc = Vector(loc)
+    vlathe(name + "_body", [(0.0, 0.0), (0.0, 0.040), (0.100, 0.040), (0.100, 0.037), (0.004, 0.037), (0.004, 0.0)], 32, col, [m["cup_gray"]], loc=loc, parent=parent)
+    for i, (a, lean, c) in enumerate(((20, 0.022, "matte_black"), (140, 0.026, "alu"), (250, 0.020, "pin_red"), (320, 0.028, "white_coat"))):
+        dx, dy = math.cos(rad(a)), math.sin(rad(a))
+        rod(f"{name}_pen{i}", loc + Vector((-dx * 0.012, -dy * 0.012, 0.006)), loc + Vector((dx * lean, dy * lean, 0.150 + 0.01 * i)), 0.0038, col, m[c], parent, seg=8)
+
+
+def drawer_unit(col, loc, size=(0.30, 0.18, 0.16), parent=None, name="chest"):
+    """A small white desktop drawer unit with three flat fronts and slim black pulls."""
+    m = mats()
+    w, d, h = size
+    r = root_at(name, loc, 0.0, col, parent)
+    P(e2f.box(name, (w, d, h), (0, 0, h / 2), col, m["white_coat"], bevel=0.003), r)
+    for i in range(3):
+        z = h * (i + 0.5) / 3
+        P(e2f.box(f"{name}_drawer{i}", (w - 0.016, 0.004, h / 3 - 0.008), (0, -d / 2 - 0.002, z), col, m["white_coat"], bevel=0.001), r)
+        P(e2f.box(f"{name}_pull{i}", (0.07, 0.006, 0.004), (0, -d / 2 - 0.007, z + 0.012), col, m["matte_black"], bevel=0.001), r)
+    return r
+
+
+def drawing_tubes(col, loc, n=2, length=0.42, parent=None, name="tubes"):
+    """White drawing tubes lying side by side, parallel to the table's back edge, with black end caps."""
+    m = mats()
+    r = root_at(name, loc, 0.0, col, parent)
+    for i in range(n):
+        y = -i * 0.062
+        t = e2f.lathe(f"{name}_{i}", [(0, 0), (0, 0.028), (length, 0.028), (length, 0)], 24, col, [m["white_coat"]])
+        t.location = (-length / 2, y, 0.028)
+        P(t, r)
+        for sx in (-1, 1):
+            c = e2f.lathe(f"{name}_{i}_cap{sx}", [(0, 0), (0, 0.0295), (0.022, 0.0295), (0.022, 0)], 24, col, [m["matte_black"]])
+            c.location = (sx * length / 2 - (0.022 if sx > 0 else 0.0), y, 0.028)
+            P(c, r)
+    return r
+
+
+def potted_plant(col, loc, size=1.0, seed=3, parent=None, name="plant"):
+    """A small plant with upright leaves in a white pot (as on the desk of the DESK set); about 0.3 m tall at size 1."""
+    m = mats()
+    rnd = random.Random(seed)
+    r = root_at(name, loc, 0.0, col, parent)
+    r.scale = (size, size, size)
+    vlathe(name + "_pot", [(0.0, 0.0), (0.0, 0.040), (0.004, 0.043), (0.090, 0.052), (0.090, 0.047), (0.078, 0.0465), (0.078, 0.0)], 48, col, [m["white_coat"]], parent=r)
+    cyl(name + "_soil", 0.0468, 0.070, 0.0785, col, m["card"], parent=r, seg=32)
+    for i in range(11):
+        a = rad(i * 137.5)
+        rr = 0.006 + 0.0030 * i
+        h, wl, lean = rnd.uniform(0.13, 0.25) * (1.0 - 0.03 * i), rnd.uniform(0.024, 0.034), 4.0 + 2.6 * i + rnd.uniform(-3, 3)
+        outline = [(-wl * 0.30, 0.0), (-wl * 0.50, h * 0.30), (-wl * 0.42, h * 0.70), (-wl * 0.16, h * 0.94), (0.0, h),
+                   (wl * 0.16, h * 0.94), (wl * 0.42, h * 0.70), (wl * 0.50, h * 0.30), (wl * 0.30, 0.0)]
+        e = root_at(f"{name}_leaf{i}", (rr * math.cos(a), rr * math.sin(a), 0.076), 0.0, col, r)
+        e.rotation_euler = (rad(90 - lean), 0, a - math.pi / 2)
+        slab(f"{name}_blade{i}", outline, 0.0, 0.0012, col, m["leaf"], 0.0, e)
+    return r
+
+
+def shelf_rocket(col, loc, height=0.45, parent=None, name="shelf_rocket"):
+    """A plain white display rocket on a small gray foot, for the shelves at the back of the room (it goes soft)."""
+    m = mats()
+    r = root_at(name, loc, 0.0, col, parent)
+    h, rr = height, height * 0.040
+    cyl(name + "_foot", rr * 2.6, 0.0, 0.014, col, m["walnut"], parent=r, seg=32)
+    vlathe(name + "_body", [(0.014, 0), (0.014, rr), (h * 0.62, rr), (h * 0.64, rr * 1.12), (h * 0.80, rr * 1.12), (h * 0.93, rr * 0.75), (h, 0)], 32, col, [m["white"]], parent=r)
+    tube(name + "_band", rr * 1.01, rr * 1.03, h * 0.10, h * 0.16, col, m["box_dark"], parent=r, seg=32)
+    return r
+
+
+def shelf_globe(col, loc, radius=0.12, parent=None, name="shelf_globe"):
+    """A matte desk globe on a short aluminum stem (made-up continents, as the DESK set's globe)."""
+    m = mats()
+    g = _cache.get("globe")
+    try:
+        g.name
+    except (AttributeError, ReferenceError):
+        g = _cache["globe"] = dp.mat_globe("table_globe")
+    r = root_at(name, loc, 0.0, col, parent)
+    cyl(name + "_foot", radius * 0.55, 0.0, 0.012, col, m["alu"], parent=r, seg=32, r1=radius * 0.45)
+    cyl(name + "_stem", 0.008, 0.012, radius * 0.5, col, m["alu"], parent=r, seg=12)
+    b = ball(name + "_ball", radius, (0, 0, radius * 1.45), col, g, 48, r)
+    b.rotation_euler = (0, rad(66), rad(20))
+    return r
+
+
+# ----------------------------------------------------------------------------- the old workshop dressing
 
 
 def paint_jar(col, loc, color, parent=None, name="jar", r=0.016, h=0.036):
