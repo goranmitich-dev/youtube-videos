@@ -12,3 +12,4 @@ started,machine,host,cores,step,concurrency,seconds,units,unit,rate,status,comma
 2026-12-29 03:38,desktop,Mitich_Home,20,assemble-previs-ch03,4,191.7,720,frames,3.8 fps,ok,"npx remotion render NewGlennPrevis-ch03 out/newglenn/previs-ch03.mp4 --concurrency=4 --timeout=240000 --log=error"
 2026-12-29 03:45,desktop,Mitich_Home,20,assemble-previs-ch02,4,558.4,2122,frames,3.8 fps,ok,"npx remotion render NewGlennPrevis-ch02 out/newglenn/previs-ch02.mp4 --concurrency=4 --timeout=240000 --log=error"
 2026-12-29 03:56,desktop,Mitich_Home,20,assemble-previs-ch01,4,79.2,1417,frames,17.9 fps,ok,"npx remotion render NewGlennPrevis-ch01 out/newglenn/previs-ch01.mp4 --concurrency=4 --timeout=240000 --log=error"
+2026-12-29 03:58,desktop,Mitich_Home,20,assemble-previs-ch04-touchups,4,91.4,3044,frames,33.3 fps,ok,"npx remotion render NewGlennPrevis-ch04 out/newglenn/previs-ch04.mp4 --concurrency=4 --timeout=240000 --log=error"
