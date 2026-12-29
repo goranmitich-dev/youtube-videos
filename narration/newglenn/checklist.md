@@ -28,8 +28,8 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 - [x] On-screen numbers checked against `research.md`
 - [x] Archival photos found (§9): none used; every picture is our own 3D render
 - [x] Photoreal video (§7a): every shot's visual line names its set (PAD, ENGINE, DESK, TABLE)
-- [ ] **Storyboard approved**
-- [ ] In a cloud session: committed and pushed, `build-plan.md` written, owner asked to start a desktop session for the build (unless the desktop is off) (§10a)
+- [x] **Storyboard approved** (2026-12-28: "Approve the storyboard", the reworked version with 33 showpiece shots)
+- [x] In a cloud session: not applicable, this session is on the desktop
 
 ## 5. Build (§7, §13)
 - [ ] Scaffold `src/<video>/` from the newest video (see `ASSETS.md`); register in `src/Root.tsx`
