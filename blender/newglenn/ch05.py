@@ -489,9 +489,9 @@ SEG_OF = {0: "abcdef", 1: "bc", 2: "abged", 3: "abgcd", 4: "fgbc", 5: "afgcd", 6
 
 def countdown_clock(col, at, toward, mid_z, value, a, b, glow=None, name="clock"):
     """A countdown clock on two legs standing at `at` (x, y), its face turned toward the point `toward`, the middle
-    of its board `mid_z` above the ground: six seven-segment digits in three pairs (minutes, seconds, hundredths)
-    with two colons, digits only. value(f) gives the hundredths of a second left at frame f; the lit segments are
-    keyed for frames a..b. Returns its root."""
+    of its board `mid_z` above the ground: six seven-segment digits in three pairs (hours, minutes, seconds: HH:MM:SS)
+    with two colons, digits only. value(f) gives the whole seconds left at frame f; the lit segments are keyed for
+    frames a..b. Minutes and seconds never pass 59, so every frame shows a valid time. Returns its root."""
     import pad as P
     glow = CLOCK[0] if glow is None else glow
     root = e2f.empty(name, (at[0], at[1], 0.0), col)
@@ -537,9 +537,10 @@ def countdown_clock(col, at, toward, mid_z, value, a, b, glow=None, name="clock"
             segs[(i, key)] = o
     state = {}
     for f in range(a, b + 1):
-        cs = max(0, int(round(value(f))))
-        mm, ss, cc = cs // 6000, (cs // 100) % 60, cs % 100
-        digits = (mm // 10 % 10, mm % 10, ss // 10, ss % 10, cc // 10, cc % 10)
+        t = max(0, int(value(f)))
+        hh, mm, ss = (t // 3600) % 100, (t // 60) % 60, t % 60
+        assert mm < 60 and ss < 60
+        digits = (hh // 10, hh % 10, mm // 10, mm % 10, ss // 10, ss % 10)
         for i, dgt in enumerate(digits):
             for key in "abcdefg":
                 on = key in SEG_OF[dgt]
@@ -552,11 +553,19 @@ def countdown_clock(col, at, toward, mid_z, value, a, b, glow=None, name="clock"
 
 # ============================================================================= pad_raise: shots 50, 51, 52
 
+def sky_label():
+    """Label settings for words over a bright sky or a floodlit tower (chapter 7's skylab(), shot 83): the letters
+    are thin plates (no fat sides when they sit far off the lens axis), they glow brighter than the sky, and the
+    dark rim is twice as wide as usual, so it reads as a dark outline at 480 x 270."""
+    return dict(edge=0.12, thick=0.03, mat=seq.label_mat(2.0))
+
+
 FROST = (0.66, 0.82, 1.0)        # shot 52: the frost's color ...
 FROST_GLOW = 0.16                # ... a little light of its own, so it reads in the dusk
 FROST_RUN = (190, 252)           # ... and the frames in which it climbs the tank
 VENT = (0.30, 0.9)               # shot 52: the vent vapor's own glow, and its density
-CLOCK = (7.0, 60000.0)           # shot 52: the digits' glow; what the clock stands at before it runs (hundredths of a second: 10:00:00)
+CLOCK = (7.0, 600, 3)            # shot 52: the digits' glow; the seconds the clock stands at before it runs (00:10:00, ten minutes
+                                 # to go, as HH:MM:SS); frames per second counted off (the scene is a time-lapse: ten a second)
 WORK_W = 5000.0                  # shot 51: watts of the work light on the hold-down ring
 JAW_OPEN = 62.0                  # shot 51: degrees the hold-down jaws stand open while the rocket comes down
 JAWS_SHUT = 174                  # ... and the frame the first one starts to close
@@ -615,27 +624,27 @@ def scene_pad_raise(scene):
     out = Vector((math.cos(va), math.sin(va), 0.0))
     vent_puffs(col, puff, tuple(out * (R + 0.3) + Vector((0, 0, DZ + 30.7))), (1.0, 0.12, 0.0), s52.a + 6, END + 1, rnd, reach=9.0, wind=(2.5, -1.5), sink=0.5, size=0.8)   # it blows along +X, across the picture, and sinks
 
-    # ---- the countdown clock: it stands at 10:00:00 through the lift and starts to run at the beat
+    # ---- the countdown clock (HH:MM:SS): it stands at 00:10:00 through the lift and starts to run at the beat
     at, fh, m = cam.point(END, -0.42, -0.15, 24.0)
     eye = m.translation
-    countdown_clock(col, (at.x, at.y), (eye.x, eye.y), at.z, lambda f: CLOCK[1] - max(0, f - bt.f) * 100.0 / 30.0, 0, END)
+    countdown_clock(col, (at.x, at.y), (eye.x, eye.y), at.z, lambda f: CLOCK[1] - max(0, f - bt.f) // CLOCK[2], 0, END)
     print("CLOCK at", tuple(round(v, 1) for v in at))
 
     # ---- the words: letters that ride with the camera (ride_zoom holds them still while the lens changes)
-    lm = seq.label_mat(0.9)
+    sky = dict(follow=True, depth=4.0, col=col, **sky_label())
     assert s50.text == "THE LAST STEP: A HOTFIRE"
-    t = seq.labels(cam, 20, s50.text, W("last", s50.a), hide=s50.b + 8, x=0.36, y=0.405, size=0.058, depth=4.0, col=col, name="last_step", follow=True, edge=0.06, mat=lm)
+    t = seq.labels(cam, 20, s50.text, W("last", s50.a), hide=s50.b + 8, x=0.36, y=0.400, size=0.068, name="last_step", **sky)
     ride_zoom(cam, t, 20, 0, s50.b + 9, "ride_last_step")
     assert s51.text == "THE WHOLE ROCKET · BOTH STAGES"
-    t = seq.labels(cam, f_wide, s51.text, [W("whole", s51.a) - 4, W("both", s51.a) - 2], hide=s52.a + 6, x=-0.53, y=0.15, size=0.060, small=1.0, depth=4.0, col=col,
-                   name="whole_rocket", follow=True, edge=0.06, mat=lm)
+    t = seq.labels(cam, f_wide, s51.text, [W("whole", s51.a) - 4, W("both", s51.a) - 2], hide=s52.a + 6, x=-0.50, y=0.15, size=0.068, small=1.0,
+                   name="whole_rocket", **sky)
     ride_zoom(cam, t, f_wide, s51.a, s52.a + 7, "ride_whole_rocket")
     assert s52.text == "PROPELLANT LOADED"
     f_p = W("propellant", s52.a) - 2
-    t = seq.labels(cam, f_p + 20, s52.text, f_p, hide=bt.f + 10, x=-0.50, y=0.385, size=0.058, depth=4.0, col=col, name="propellant", follow=True, edge=0.06, mat=lm)
+    t = seq.labels(cam, f_p + 20, s52.text, f_p, hide=bt.f + 10, x=-0.50, y=0.385, size=0.068, name="propellant", **sky)
     ride_zoom(cam, t, f_p + 20, f_p - 1, bt.f + 11, "ride_propellant")
     f_c = W("real", bt.f) - 8
-    t = seq.labels(cam, END, bt.text, f_c, x=-0.50, y=0.385, size=0.056, depth=4.0, col=col, name="countdown", follow=True, edge=0.06, mat=lm)
+    t = seq.labels(cam, END, bt.text, f_c, x=-0.50, y=0.385, size=0.066, name="countdown", **sky)
     ride_zoom(cam, t, END, f_c - 1, END, "ride_countdown")
 
 
@@ -716,8 +725,8 @@ def scene_pad_fire(scene):
     ])
     lines = s.text.split(" · ")
     assert lines == ["ALL SEVEN ENGINES", "WELL UNDER A MINUTE", "HELD DOWN"]
-    seq.labels(cam, s.a + 60, lines, [W("all", s.a) - 4, W("well", s.a) - 4, W("holds", s.a) - 4], hide=s.b, cut=True, x=-0.52, y=0.40, size=0.058, small=1.0, depth=3.0,
-               col=col, name="seven", follow=True, edge=0.10, mat=seq.label_mat(1.8))     # over the floodlit tower: whiter letters, a heavier dark edge
+    seq.labels(cam, s.a + 60, lines, [W("all", s.a) - 4, W("well", s.a) - 4, W("holds", s.a) - 4], hide=s.b, cut=True, x=-0.50, y=0.40, size=0.068, small=1.0, depth=3.0,
+               col=col, name="seven", follow=True, **sky_label())     # over the floodlit tower
 
     # ---- shot 54: wide from the land side (the set's own HOTFIRE view): the rocket fires and does not move, the
     #      steam cloud rolls out over the sea, lit from inside; a slow push
@@ -726,8 +735,8 @@ def scene_pad_fire(scene):
     cam = seq.shot_cam(scene, s, pose(T, -62.0, 336.0, -44.0, lens=28), pose(T, -61.0, 312.0, -44.0), clip=PAD_CLIP)
     lines = ["A DRESS REHEARSAL", "WITH REAL FIRE"]
     assert " ".join(lines) == s.text
-    seq.labels(cam, s.a + 30, lines, [W("dress", s.a) - 3, W("with", s.a) - 3], hide=s.b, cut=True, x=0.53, y=0.385, size=0.062, small=1.0, near=0.90,
-               col=col, name="rehearsal", follow=True, edge=0.06, mat=seq.label_mat(0.9))
+    seq.labels(cam, s.a + 30, lines, [W("dress", s.a) - 3, W("with", s.a) - 3], hide=s.b, cut=True, x=0.50, y=0.385, size=0.068, small=1.0, near=0.90,
+               col=col, name="rehearsal", follow=True, **sky_label())
 
 
 # ============================================================================= desk_prints: shot 55
