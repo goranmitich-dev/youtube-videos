@@ -143,13 +143,48 @@ def steady(objs, frame):
         e2f.key(t, "scale", frame, (1.0, 1.0, 1.0))
 
 
-def corner_line(cam, text, a, b, col, depth=1.0, dark=False, right=False, size=0.034, name="corner", rider=None):
-    """The small tag or line a visual names for a top corner: letters riding with the camera through frames a..b-1.
-    dark=True: dark ink for a bright wall; otherwise the label letters with a dark rim. depth: meters from the lens
-    (in a shot with depth of field, just in front of what is in focus)."""
-    mat = (bpy.data.materials.get("corner_ink") or e2f.mat_plain("corner_ink", (0.012, 0.012, 0.014), rough=0.8)) if dark else seq.label_mat(0.9)
-    ts = seq.labels(cam, a, [text], a, hide=b, cut=True, x=0.845 if right else -0.845, y=0.438, size=size, depth=depth, align="RIGHT" if right else "LEFT",
-                    col=col, name=name, mat=mat, follow=True, edge=0.0 if dark else 0.06, thick=0.04)
+def round_rim(ts, n=16):
+    """seq.labels makes a letter's dark rim by pushing the letter's outline outward, and Blender pushes a sharp
+    point (the foot of this font's M) out into a long spike: with the wide rim of the pad labels it hangs under
+    every M. Here each rim is made again as a ring of n plain copies of its letters, every copy moved sideways by
+    the rim's width: a round outline, no spike. The copies take the rim's place in the label (same parent, same
+    hide keys, same shadow setting). ts: what seq.labels returned; returns it."""
+    for t in ts:
+        for r in [c for c in t.children if c.type == "FONT" and c.data.offset > 0.0]:
+            w = r.data.offset
+            r.data.offset = 0.0
+            hides = [(fc.data_path, [(int(round(k.co.x)), k.co.y > 0.5) for k in fc.keyframe_points]) for fc in seq.fcurves(r) if fc.data_path in ("hide_render", "hide_viewport")]
+            for k in range(n):
+                a = 2.0 * math.pi * k / n
+                c = bpy.data.objects.new(f"{r.name}_{k}", r.data)
+                for coll in r.users_collection:
+                    coll.objects.link(c)
+                c.parent = t
+                c.location = (r.location.x + w * math.cos(a), r.location.y + w * math.sin(a), r.location.z - 0.002 * (k + 1) * r.data.size)
+                c.rotation_euler = (0, 0, 0)
+                c.visible_shadow = r.visible_shadow
+                for path, pts in hides:
+                    for f, v in pts:
+                        e2f.key(c, path, f, v)
+    return ts
+
+
+def rim_labels(*args, **kw):
+    """seq.labels with round rims (round_rim): for labels with a wide rim."""
+    return round_rim(seq.labels(*args, **kw))
+
+
+def corner_line(cam, text, a, b, col, depth=1.0, dark=False, right=False, size=0.070, y=0.418, name="corner", rider=None, bright=2.0, rim=0.12):
+    """The tag or line a visual names for a top corner: letters riding with the camera through frames a..b-1, big
+    enough to read in the 480 x 270 previs (capitals 10 px tall there). text: the words, or a list of lines
+    that break them (the words stay the same). dark=True: dark ink for a bright wall; otherwise bright thin letter
+    plates with a wide dark rim, as the pad labels (padlab). depth: meters from the lens (in a shot with depth of
+    field, just in front of what is in focus)."""
+    lines = list(text) if isinstance(text, (list, tuple)) else [text]
+    mat = (bpy.data.materials.get("corner_ink") or e2f.mat_plain("corner_ink", (0.012, 0.012, 0.014), rough=0.8)) if dark else seq.label_mat(bright)
+    ts = seq.labels(cam, a, lines, a, hide=b, cut=True, x=0.845 if right else -0.845, y=y, size=size, small=1.0, gap=1.12, depth=depth,
+                    align="RIGHT" if right else "LEFT", col=col, name=name, mat=mat, follow=True, edge=0.0 if dark else rim, thick=0.03)
+    round_rim(ts)
     steady(ts, a)
     if rider is not None:                                  # (made with depth=1.0: the rider keeps it in focus)
         ride(ts, rider)
@@ -249,9 +284,10 @@ def table_words(col):
 
 
 def padlab():
-    """Label settings on the pad: letters riding with the camera, bright, with a dark rim (as ch07, the rim thicker:
-    most of these words stand over a bright sky)."""
-    return dict(follow=True, depth=3.0, edge=0.08, mat=seq.label_mat(1.0))
+    """Label settings on the pad: letters riding with the camera. As ch07's skylab(): most of these words stand
+    over a bright sky or a light wall, so the letters are thin plates (no fat sides off the lens axis) that glow
+    brighter than the sky, with a wide dark rim that reads as an outline at 480 x 270."""
+    return dict(follow=True, depth=3.0, edge=0.12, thick=0.03, mat=seq.label_mat(2.0))
 
 
 # ----------------------------------------------------------------------------- paper on the desk's wall
@@ -889,7 +925,11 @@ def scene_eng_cut(scene):
         (s.last, seq.nudge(there, push=0.03, orbit=4.0)),
     ])
     seq.labels(cam, s.last, [s.text], f1 - 2, hide=s.b, cut=True, x=-0.10, y=0.345, size=0.074, near=0.0, col=col, name="mov", edge=0.05, mat=seq.label_mat(0.9))
-    corner_line(cam, CORNER_VALVE, s.a, s.b, col, right=True, rider=focus_rider(cam, s.a, s.b, "rider_107"))
+    # three short lines in the corner, dimmer than the label: a note, well clear of the label's end (in one line it
+    # lay right over the label like a heading; in two, its long second line ran on from the label's own row)
+    tag_lines = ["GENERIC VALVE,", "NOT THE REAL", "DESIGN"]
+    assert " ".join(tag_lines) == CORNER_VALVE
+    corner_line(cam, tag_lines, s.a, s.b, col, right=True, rider=focus_rider(cam, s.a, s.b, "rider_107"), bright=0.5)
 
 
 # ============================================================================= eng_air: shots 108, 109
@@ -1668,7 +1708,9 @@ def scene_pad_after(scene):
     s = s96
     assert s.text == "THE WRECKAGE: STILL ON THE PAD"
     cam = seq.shot_cam(scene, s, pose((40, 2, 9), -25, 88, -3.0, lens=28), pose((38, 2, 9), -20, 78, -3.6), clip=PAD_CLIP)
-    seq.labels(cam, s.a + 20, s.text, s.a + 3, hide=s.b, cut=True, x=-0.845, y=0.40, size=0.050, align="LEFT", col=col, name="wreck", **padlab())
+    lines = ["THE WRECKAGE:", "STILL ON THE PAD"]          # two lines: one line at this size would run into the water tower
+    assert " ".join(lines) == s.text
+    rim_labels(cam, s.a + 20, lines, s.a + 3, hide=s.b, cut=True, x=-0.845, y=0.40, size=0.060, small=1.0, gap=1.35, align="LEFT", col=col, name="wreck", **padlab())
 
     # ---- shot 99: the lost machine's outline stands where it stood, is struck through, and fades
     s = s99
@@ -1693,7 +1735,7 @@ def scene_pad_after(scene):
     vkeys([gw, g, g_ram], "fade", [(f_fade, 1.0), (f_gone, 0.0)])
     seq.socket_keys(red_strength, [(f_fade, 16.0), (f_gone, 0.0)])
     cam = seq.shot_cam(scene, s, pose((44, 0, 26), -86, 240, -12, lens=35), pose((42, 0, 27), -79, 226, -13), clip=PAD_CLIP)
-    seq.labels(cam, s.a + 40, s.text, W("not", s.a) - 3, hide=s.b, cut=True, x=-0.845, y=0.40, size=0.056, align="LEFT", col=col, name="notrebuild", **padlab())
+    rim_labels(cam, s.a + 40, s.text, W("not", s.a) - 3, hide=s.b, cut=True, x=-0.845, y=0.40, size=0.064, align="LEFT", col=col, name="notrebuild", **padlab())
 
 
 # ============================================================================= pad_new: shots 100, 101 (showpieces)
@@ -1800,19 +1842,19 @@ def scene_pad_new(scene):
         (A + 56, look((HX + 36.0, -19.0, 19.0), (HX + 72.0, 1.0, 6.5))),
         (f_s1, look((HX + 47.0, -11.0, 15.5), (HX + 72.0, 0.0, 6.5))),
     ] + [(f, beside(f)) for f in list(range(f_r0, f_x, 3)) + [f_x]] + [
-        (b_roll.f + 28, look((98.0, 80.0, 30.0), (rocket_at(b_roll.f + 28)[2] + 30.0, 0.0, 8.0))),
-        (f_r1, look((93.0, 118.0, 14.0), (38.0, 2.0, 24.0))),
+        (b_roll.f + 28, look((75.0, 80.0, 30.0), (rocket_at(b_roll.f + 28)[2] + 30.0, 0.0, 8.0))),     # (inside the floodlight mast
+        (f_r1, look((75.0, 118.0, 14.0), (38.0, 2.0, 24.0))),                                           #  at (95, 75): it stays out of the picture)
         (f_l1, look((73.0, 134.0, 7.0), (26.0, 4.0, 44.0))),
         (f_c1, look((67.0, 136.0, 6.0), (16.0, 6.0, 50.0))),
         (s.last, look((60.0, 138.0, 5.0), (8.0, 6.0, 54.0))),
     ]))
-    kw = dict(align="LEFT", col=col, follow=True, depth=2.0, edge=0.08, mat=seq.label_mat(1.0))
-    Y1, Y2 = 0.400, 0.312
-    seq.labels(cam, A, [title], W("simpler", A) - 3, hide=s.b, cut=True, x=-0.845, y=Y1, size=0.066, name="simpler", **kw)
-    seq.labels(cam, A, [step1], W("join", A) - 2, hide=b_roll.f - 4, x=-0.845, y=Y2, size=0.056, name="step1", **kw)
-    seq.labels(cam, A, [b_roll.text], b_roll.f, hide=b_crane.f - 4, x=-0.845, y=Y2, size=0.056, name="step2", **kw)
-    seq.labels(cam, A, [b_crane.text], b_crane.f, hide=b_none.f - 4, x=-0.845, y=Y2, size=0.056, name="step3", **kw)
-    seq.labels(cam, A, [b_none.text], b_none.f, hide=s.b, cut=True, x=-0.845, y=Y2, size=0.056, name="none", **kw)
+    kw = dict(align="LEFT", col=col, **dict(padlab(), depth=2.0))
+    Y1, Y2 = 0.400, 0.305
+    rim_labels(cam, A, [title], W("simpler", A) - 3, hide=s.b, cut=True, x=-0.845, y=Y1, size=0.070, name="simpler", **kw)
+    rim_labels(cam, A, [step1], W("join", A) - 2, hide=b_roll.f - 4, x=-0.845, y=Y2, size=0.062, name="step1", **kw)
+    rim_labels(cam, A, [b_roll.text], b_roll.f, hide=b_crane.f - 4, x=-0.845, y=Y2, size=0.062, name="step2", **kw)
+    rim_labels(cam, A, [b_crane.text], b_crane.f, hide=b_none.f - 4, x=-0.845, y=Y2, size=0.062, name="step3", **kw)
+    rim_labels(cam, A, [b_none.text], b_none.f, hide=s.b, cut=True, x=-0.845, y=Y2, size=0.062, name="none", **kw)
     corner_line(cam, CORNER_ILLUSTRATION, s.a, s.b, col, depth=2.0, right=True, name="corner_100")
 
     # ---- shot 101: one frame, two ways. Left: the old machine as an outline, with its old paper tag. Right: the
@@ -1871,8 +1913,8 @@ def scene_pad_new(scene):
         tag.keyframe_insert("rotation_euler", index=2, frame=f)
     seq.only([tag], s.a, f_gone)
     no_shadow([tag])
-    seq.labels(cam, s.a, [s.text], W("machine", s.a) - 4, hide=b.f - 6, x=-0.845, y=0.405, size=0.052, align="LEFT", col=col, name="retire", **padlab())
-    seq.labels(cam, s.a, [b.text], b.f, hide=s.b, cut=True, x=-0.845, y=0.405, size=0.060, align="LEFT", col=col, name="skipped", **padlab())
+    rim_labels(cam, s.a, [s.text], W("machine", s.a) - 4, hide=b.f - 6, x=-0.845, y=0.405, size=0.060, align="LEFT", col=col, name="retire", **padlab())
+    rim_labels(cam, s.a, [b.text], b.f, hide=s.b, cut=True, x=-0.845, y=0.405, size=0.068, align="LEFT", col=col, name="skipped", **padlab())
 
 
 # ============================================================================= pad_wet: shot 113
@@ -1892,7 +1934,7 @@ def scene_pad_wet(scene):
     lines = ["REPORTED REASON:", "A SUMMER OF BAD WEATHER"]
     assert " ".join(lines) == s.text
     cam = seq.shot_cam(scene, s, pose((16, 18, 34), -60, 158, -30.5, lens=28), pose((16, 18, 35), -55, 146, -31.5), clip=PAD_CLIP)
-    seq.labels(cam, s.a + 30, lines, [W("reported", s.a) - 1, W("summer", s.a) - 4], hide=s.b, cut=True, x=-0.845, y=0.405, size=0.054, small=1.0, gap=1.35, align="LEFT",
+    rim_labels(cam, s.a + 30, lines, [W("reported", s.a) - 1, W("summer", s.a) - 4], hide=s.b, cut=True, x=-0.845, y=0.405, size=0.062, small=1.0, gap=1.35, align="LEFT",
                col=col, name="weather", **padlab())
 
 
@@ -1928,7 +1970,7 @@ def scene_pad_sunset(scene):
     cam = seq.shot_cam(scene, s, pose((LX, LY, 72), 150, 106, -62, lens=28), pose((LX, LY, 75), 156, 99, -65), clip=PAD_CLIP)
     lines_ = ["AT THE PAD:", "NEW TOWER SECTIONS GOING UP"]
     assert " ".join(lines_) == s.text
-    seq.labels(cam, s.a + 30, lines_, [W("pad", s.a) - 6, W("lifting", s.a) - 4], hide=s.b, cut=True, x=-0.845, y=0.405, size=0.054, small=1.0, gap=1.35, align="LEFT",
+    rim_labels(cam, s.a + 30, lines_, [W("pad", s.a) - 6, W("lifting", s.a) - 4], hide=s.b, cut=True, x=-0.845, y=0.405, size=0.062, small=1.0, gap=1.35, align="LEFT",
                col=col, name="sections", **padlab())
     corner_line(cam, CORNER_ASOF, s.a, s.b, col, depth=3.0, right=True, name="asof_115")
 
@@ -1937,8 +1979,8 @@ def scene_pad_sunset(scene):
     b_fast, b_not = s.beats
     assert s.text == "SEVEN MONTHS" and b_fast.text == "FOR A WRECKED PAD: FAST" and b_not.text == "NOT WHAT WAS PROMISED"
     cam = seq.shot_cam(scene, s, pose((-6, 14, 12), -121, 440, 154, lens=35), pose((-6, 14, 12), -106, 405, 140), clip=PAD_CLIP)
-    seq.labels(cam, s.a + 60, [s.text, b_fast.text, b_not.text], [W("seven", s.a) - 1, b_fast.f - 2, b_not.f - 1], hide=s.b, cut=True, x=-0.845, y=0.395, size=0.074,
-               small=0.70, gap=1.4, align="LEFT", col=col, name="months", **padlab())
+    rim_labels(cam, s.a + 60, [s.text, b_fast.text, b_not.text], [W("seven", s.a) - 1, b_fast.f - 2, b_not.f - 1], hide=s.b, cut=True, x=-0.845, y=0.395, size=0.080,
+               small=0.74, gap=1.4, align="LEFT", col=col, name="months", **padlab())
     corner_line(cam, CORNER_ASOF, s.a, s.b, col, depth=3.0, right=True, name="asof_116")
 
 
