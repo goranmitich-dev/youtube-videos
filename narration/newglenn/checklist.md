@@ -35,7 +35,7 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 - [ ] Scaffold `src/<video>/` from the newest video (see `ASSETS.md`); register in `src/Root.tsx`
 - [ ] Each chapter: batch stills (`stills.mjs`) → fixes → render → flicker check → send → commit and push
 - [ ] Objects inside cutaways stay inside their walls; no shared planes in 3D
-- [ ] Photoreal video (§7a): each set built by script, stills sheet sent, **sets approved**
+- [ ] Photoreal video (§7a): each set built by script, stills sheet sent, **sets approved** (2026-12-28: engine, model table and desk approved, "Approve all three"; launch pad still open)
 - [ ] Photoreal video: each chapter as a **previs video** (quarter size, on the desktop, with narration and captions) → sent → notes fixed in previs → **previs approved**
 - [ ] Photoreal video: full-size frames rendered on the pod only after the previs is approved; pod and price shown to the owner first; pod stopped and terminated after the download
 - [ ] **Chapters approved** (or standing approval recorded)
