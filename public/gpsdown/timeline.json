@@ -1,0 +1,2331 @@
+{
+ "fps": 30,
+ "durationInFrames": 25321,
+ "pauses": [
+  {
+   "voiceoverAt": 52.632,
+   "seconds": 3.5,
+   "videoFrame": 1579
+  },
+  {
+   "voiceoverAt": 306.89,
+   "seconds": 13.2,
+   "videoFrame": 9312
+  },
+  {
+   "voiceoverAt": 566.203,
+   "seconds": 2,
+   "videoFrame": 17487
+  },
+  {
+   "voiceoverAt": 661.496,
+   "seconds": 2,
+   "videoFrame": 20406
+  },
+  {
+   "voiceoverAt": 779.234,
+   "seconds": 1.5,
+   "videoFrame": 23998
+  },
+  {
+   "voiceoverAt": 792.495,
+   "seconds": 7.5,
+   "videoFrame": 24441
+  },
+  {
+   "voiceoverAt": 793.586,
+   "seconds": 21,
+   "videoFrame": 24699
+  }
+ ],
+ "shots": [
+  {
+   "n": 1,
+   "kind": "shot",
+   "chapter": "Monday, 4:30 p.m.: a routine upload",
+   "type": "2D",
+   "visual": "Dusk over a low building with a big dish antenna beside it, Colorado foothills behind (flat toon side view). DAYBAR appears: DAY 0 · MONDAY.",
+   "text": "SCENARIO · MONDAY, 4:30 p.m. · COLORADO",
+   "from": 0,
+   "durationInFrames": 142,
+   "beats": []
+  },
+  {
+   "n": 2,
+   "kind": "shot",
+   "chapter": "Monday, 4:30 p.m.: a routine upload",
+   "type": "3D",
+   "visual": "ORBIT3D: from the dish, a thin beam climbs to one satellite high above the Earth; small number packets ride up the beam.",
+   "text": "ROUTINE UPLOAD · 12,550 MILES UP",
+   "from": 142,
+   "durationInFrames": 136,
+   "beats": []
+  },
+  {
+   "n": 3,
+   "kind": "shot",
+   "chapter": "Monday, 4:30 p.m.: a routine upload",
+   "type": "2D",
+   "visual": "UPLOAD card: the rows of numbers look normal; one row quietly turns amber.",
+   "text": "THE UPDATE IS WRONG",
+   "from": 278,
+   "durationInFrames": 61,
+   "beats": []
+  },
+  {
+   "n": 4,
+   "kind": "shot",
+   "chapter": "Monday, 4:30 p.m.: a routine upload",
+   "type": "2D",
+   "visual": "CONSOLE: empty chairs, every screen green.",
+   "text": "NOBODY KNOWS",
+   "from": 339,
+   "durationInFrames": 107,
+   "beats": [
+    {
+     "at": 68,
+     "visual": "SAT close up, calmly broadcasting; a faint amber tint creeps into its ping.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "kind": "shot",
+   "chapter": "Monday, 4:30 p.m.: a routine upload",
+   "type": "3D",
+   "visual": "ORBIT3D wide: the amber spreads from that one satellite around the rings until all of them are amber; DAYBAR ticks to DAY 1.",
+   "text": "BY TOMORROW: EVERY GPS SATELLITE",
+   "from": 446,
+   "durationInFrames": 165,
+   "beats": []
+  },
+  {
+   "n": 6,
+   "kind": "shot",
+   "chapter": "Monday, 4:30 p.m.: a routine upload",
+   "type": "2D kinetic",
+   "visual": "The SCENARIO tag enlarges to fill a card; under it a row of empty gold REAL tags waits.",
+   "text": "THIS WEEK HASN'T HAPPENED",
+   "from": 611,
+   "durationInFrames": 126,
+   "beats": [
+    {
+     "at": 55,
+     "visual": "The REAL tags fill with years one by one: 2014, 2016, 2018, 2019, 2022, 2024.",
+     "text": "EVERY PIECE OF IT HAS"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "kind": "shot",
+   "chapter": "Monday, 4:30 p.m.: a routine upload",
+   "type": "2D",
+   "visual": "Four small panels fill in on the words. Panel 1: a ring of satellites, half of them amber.",
+   "text": "REAL · 2016 · HALF THE CONSTELLATION",
+   "from": 737,
+   "durationInFrames": 472,
+   "beats": [
+    {
+     "at": 121,
+     "visual": "Panel 2: a satellite icon with a ghost copy of itself far off to the side, a dashed line between them.",
+     "text": "REAL · 2014 · OFF BY 100 MILES"
+    },
+    {
+     "at": 283,
+     "visual": "Panel 3: two identical control boxes, A and B; both show the same error mark.",
+     "text": "REAL · 2018 · THE BACKUP FAILED TOO"
+    },
+    {
+     "at": 388,
+     "visual": "Panel 4: a week strip of seven blank days.",
+     "text": "REAL · 2019 · A WEEK OF SILENCE"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "kind": "shot",
+   "chapter": "Monday, 4:30 p.m.: a routine upload",
+   "type": "2D",
+   "visual": "A blank incident form headed PRE-MORTEM; a pen writes EVENT: GPS OUTAGE, CAUSE: BAD UPLOAD, LENGTH: ONE WEEK.",
+   "text": "A FAILURE WE CAN STUDY FIRST",
+   "from": 1209,
+   "durationInFrames": 118,
+   "beats": []
+  },
+  {
+   "n": 9,
+   "kind": "shot",
+   "chapter": "Monday, 4:30 p.m.: a routine upload",
+   "type": "2D",
+   "visual": "A week strip, MON to MON, eight boxes; a small gold REAL tag with a year drops onto each day in turn.",
+   "text": "DAY BY DAY · A REAL DATE ON EVERY STEP",
+   "from": 1327,
+   "durationInFrames": 138,
+   "beats": []
+  },
+  {
+   "n": 10,
+   "kind": "shot",
+   "chapter": "Monday, 4:30 p.m.: a routine upload",
+   "type": "2D",
+   "visual": "Two columns of icons: WHAT YOU'D GUESS (power plant, stock ticker) and WHAT BREAKS (covered with question marks).",
+   "text": "NOT THE THINGS YOU'D GUESS",
+   "from": 1465,
+   "durationInFrames": 114,
+   "beats": []
+  },
+  {
+   "n": 11,
+   "kind": "pause",
+   "chapter": "Monday, 4:30 p.m.: a routine upload",
+   "type": "Title card",
+   "visual": "Title card over the Earth and its ring of satellites, music only.",
+   "text": "WHAT IF GPS WENT DOWN FOR A WEEK?",
+   "from": 1579,
+   "durationInFrames": 128,
+   "beats": []
+  },
+  {
+   "n": 12,
+   "kind": "shot",
+   "chapter": "How GPS really works",
+   "type": "3D",
+   "visual": "ORBIT3D, slow orbit of the camera: six rings, about thirty satellites. A height bar to the side.",
+   "text": "ABOUT 30 SATELLITES · 12,550 MILES UP",
+   "from": 1706,
+   "durationInFrames": 132,
+   "beats": []
+  },
+  {
+   "n": 13,
+   "kind": "shot",
+   "chapter": "How GPS really works",
+   "type": "3D",
+   "visual": "SAT close up; a cutaway window shows a small glowing clock inside.",
+   "text": "ATOMIC CLOCKS ON BOARD",
+   "from": 1838,
+   "durationInFrames": 125,
+   "beats": []
+  },
+  {
+   "n": 14,
+   "kind": "shot",
+   "chapter": "How GPS really works",
+   "type": "3D",
+   "visual": "The satellite sends rings of signal toward Earth; each ring carries a small two-line message.",
+   "text": "\"HERE I AM\" · \"THIS IS THE TIME\"",
+   "from": 1964,
+   "durationInFrames": 155,
+   "beats": []
+  },
+  {
+   "n": 15,
+   "kind": "shot",
+   "chapter": "How GPS really works",
+   "type": "2D",
+   "visual": "PHONE at the bottom; four satellites above; four signal lines arrive at slightly different times, each with a tiny stopwatch; four circles cross at one point.",
+   "text": "FOUR SATELLITES · FOUR ARRIVAL TIMES · ONE POSITION",
+   "from": 2118,
+   "durationInFrames": 192,
+   "beats": []
+  },
+  {
+   "n": 16,
+   "kind": "shot",
+   "chapter": "How GPS really works",
+   "type": "2D",
+   "visual": "A ruler one foot long; a pulse of light crosses it while a counter shows 0.000000001 s.",
+   "text": "1 BILLIONTH OF A SECOND = ABOUT 1 FOOT",
+   "from": 2311,
+   "durationInFrames": 89,
+   "beats": []
+  },
+  {
+   "n": 17,
+   "kind": "shot",
+   "chapter": "How GPS really works",
+   "type": "2D",
+   "visual": "The four-circle diagram again: one satellite's clock is nudged, its circle grows, and the crossing point slides off the street.",
+   "text": "1 MILLIONTH OF A SECOND = 1,000 FEET OFF",
+   "from": 2399,
+   "durationInFrames": 181,
+   "beats": []
+  },
+  {
+   "n": 18,
+   "kind": "shot",
+   "chapter": "How GPS really works",
+   "type": "3D",
+   "visual": "SAT close up, turning; a question mark over it.",
+   "text": "THE PART NOBODY TELLS YOU",
+   "from": 2580,
+   "durationInFrames": 199,
+   "beats": [
+    {
+     "at": 159,
+     "visual": "ORBIT3D: the dish in Colorado lights up; a beam reaches the satellite.",
+     "text": "THEY'RE TOLD"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "kind": "shot",
+   "chapter": "How GPS really works",
+   "type": "2D",
+   "visual": "CONSOLE wall display: a world map with tracking stations as dots, a predicted orbit curve, and a clock-drift line; then the UPLOAD card assembles from them.",
+   "text": "TRACK · PREDICT · UPLOAD",
+   "from": 2779,
+   "durationInFrames": 212,
+   "beats": []
+  },
+  {
+   "n": 20,
+   "kind": "shot",
+   "chapter": "How GPS really works",
+   "type": "2D",
+   "visual": "A 24-hour dial; a tick mark per satellite goes around it once.",
+   "text": "ONCE A DAY, EACH SATELLITE",
+   "from": 2990,
+   "durationInFrames": 77,
+   "beats": []
+  },
+  {
+   "n": 21,
+   "kind": "shot",
+   "chapter": "How GPS really works",
+   "type": "3D",
+   "visual": "ORBIT3D: under each satellite hangs a small sheet of paper.",
+   "text": "30 SATELLITES READING FROM A SCRIPT",
+   "from": 3068,
+   "durationInFrames": 189,
+   "beats": []
+  },
+  {
+   "n": 22,
+   "kind": "shot",
+   "chapter": "How GPS really works",
+   "type": "2D",
+   "visual": "The sheets trace back down thin lines to the one building with the dish.",
+   "text": "THE SCRIPT IS WRITTEN ON THE GROUND",
+   "from": 3257,
+   "durationInFrames": 91,
+   "beats": []
+  },
+  {
+   "n": 23,
+   "kind": "shot",
+   "chapter": "How GPS really works",
+   "type": "2D",
+   "visual": "A satellite icon; out of it comes a clock face instead of a map pin.",
+   "text": "ONE MORE THING: THE TIME",
+   "from": 3347,
+   "durationInFrames": 205,
+   "beats": []
+  },
+  {
+   "n": 24,
+   "kind": "shot",
+   "chapter": "How GPS really works",
+   "type": "2D",
+   "visual": "Three icons light in turn, each with a small clock wired to a GPS puck: TOWER.",
+   "text": "CELL TOWERS",
+   "from": 3553,
+   "durationInFrames": 122,
+   "beats": [
+    {
+     "at": 33,
+     "visual": "A substation icon.",
+     "text": "POWER COMPANIES"
+    },
+    {
+     "at": 74,
+     "visual": "A trading-floor ticker board.",
+     "text": "STOCK EXCHANGES"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "kind": "shot",
+   "chapter": "How GPS really works",
+   "type": "2D",
+   "visual": "A map pin shrinks to the corner; the clock grows to fill the card.",
+   "text": "MOSTLY NOT ABOUT THE MAP",
+   "from": 3675,
+   "durationInFrames": 122,
+   "beats": []
+  },
+  {
+   "n": 26,
+   "kind": "shot",
+   "chapter": "Day 0: the upload nobody caught",
+   "type": "2D",
+   "visual": "DAYBAR full width for a moment: DAY 0 · MONDAY lit.",
+   "text": "SCENARIO · DAY 0 · MONDAY",
+   "from": 3796,
+   "durationInFrames": 55,
+   "beats": []
+  },
+  {
+   "n": 27,
+   "kind": "shot",
+   "chapter": "Day 0: the upload nobody caught",
+   "type": "3D",
+   "visual": "ORBIT3D: one old satellite, drawn a little weathered, gets a RETIRED tag and its ping stops.",
+   "text": "AN OLD SATELLITE IS RETIRED",
+   "from": 3851,
+   "durationInFrames": 106,
+   "beats": []
+  },
+  {
+   "n": 28,
+   "kind": "shot",
+   "chapter": "Day 0: the upload nobody caught",
+   "type": "2D",
+   "visual": "A flow diagram: CONSTELLATION LIST (one row struck out) feeds GROUND SOFTWARE, which feeds UPLOAD. The software box stumbles (a small jolt) and the UPLOAD card's rows turn amber.",
+   "text": "THE GROUND SOFTWARE TRIPS",
+   "from": 3957,
+   "durationInFrames": 143,
+   "beats": []
+  },
+  {
+   "n": 29,
+   "kind": "shot",
+   "chapter": "Day 0: the upload nobody caught",
+   "type": "2D",
+   "visual": "A graph: error against time. The line starts on zero and curves slowly upward past a dashed limit.",
+   "text": "STARTS SMALL · GROWS",
+   "from": 4100,
+   "durationInFrames": 146,
+   "beats": []
+  },
+  {
+   "n": 30,
+   "kind": "shot",
+   "chapter": "Day 0: the upload nobody caught",
+   "type": "3D",
+   "visual": "ORBIT3D: the dish beams to one satellite (it turns amber), then the next, then the next; a counter of satellites uploaded.",
+   "text": "UPLOADS GO OUT ON SCHEDULE",
+   "from": 4246,
+   "durationInFrames": 124,
+   "beats": []
+  },
+  {
+   "n": 31,
+   "kind": "shot",
+   "chapter": "Day 0: the upload nobody caught",
+   "type": "2D",
+   "visual": "A gold REAL card slides in over a dimmed orbit view.",
+   "text": "REAL · JANUARY 2016",
+   "from": 4369,
+   "durationInFrames": 109,
+   "beats": []
+  },
+  {
+   "n": 32,
+   "kind": "shot",
+   "chapter": "Day 0: the upload nobody caught",
+   "type": "3D",
+   "visual": "SAT close up, older and weathered, its ping fading out.",
+   "text": "REAL · 2016 · THE OLDEST GPS SATELLITE IS RETIRED · 25 YEARS OLD",
+   "from": 4478,
+   "durationInFrames": 152,
+   "beats": []
+  },
+  {
+   "n": 33,
+   "kind": "shot",
+   "chapter": "Day 0: the upload nobody caught",
+   "type": "2D",
+   "visual": "The same flow diagram with a REAL frame: the software box flags, the upload turns amber. A quote line under it.",
+   "text": "REAL · 2016 · \"AN ISSUE IN THE ... GROUND SOFTWARE\" (U.S. AIR FORCE)",
+   "from": 4629,
+   "durationInFrames": 175,
+   "beats": []
+  },
+  {
+   "n": 34,
+   "kind": "shot",
+   "chapter": "Day 0: the upload nobody caught",
+   "type": "2D",
+   "visual": "A ring of 31 small satellites; 15 turn amber one by one while a clock runs to 8 h.",
+   "text": "REAL · 2016 · 15 SATELLITES · 8 HOURS",
+   "from": 4804,
+   "durationInFrames": 94,
+   "beats": []
+  },
+  {
+   "n": 35,
+   "kind": "shot",
+   "chapter": "Day 0: the upload nobody caught",
+   "type": "2D",
+   "visual": "A big number on a mono data card.",
+   "text": "THE ERROR: 13 MICROSECONDS",
+   "from": 4898,
+   "durationInFrames": 154,
+   "beats": [
+    {
+     "at": 84,
+     "visual": "Under it: 0.000013 s.",
+     "text": "13 MILLIONTHS OF A SECOND"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "kind": "shot",
+   "chapter": "Day 0: the upload nobody caught",
+   "type": "2D",
+   "visual": "A meeting-room wall clock and an empty conference table with coffee cups; the clock's second hand barely moves. On \"email\", one envelope lands on the table.",
+   "text": "",
+   "from": 5052,
+   "durationInFrames": 142,
+   "beats": []
+  },
+  {
+   "n": 37,
+   "kind": "shot",
+   "chapter": "Day 0: the upload nobody caught",
+   "type": "2D",
+   "visual": "A horizontal bar: a tiny green segment marked PROMISED: 40 BILLIONTHS OF A SECOND.",
+   "text": "REAL · THE PROMISE: 40 NANOSECONDS",
+   "from": 5194,
+   "durationInFrames": 224,
+   "beats": [
+    {
+     "at": 129,
+     "visual": "The bar zooms out and out; a red segment runs far past the green one.",
+     "text": "325 TIMES PAST THE LIMIT"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "kind": "shot",
+   "chapter": "Day 0: the upload nobody caught",
+   "type": "2D",
+   "visual": "CONSOLE: empty chairs, green screens; then a desk phone starts to blink.",
+   "text": "REAL · 2016 · THE OPERATORS DIDN'T CATCH IT",
+   "from": 5418,
+   "durationInFrames": 59,
+   "beats": []
+  },
+  {
+   "n": 39,
+   "kind": "shot",
+   "chapter": "Day 0: the upload nobody caught",
+   "type": "2D",
+   "visual": "A report page with one sentence highlighted.",
+   "text": "\"UNAWARE OF THE PROBLEM UNTIL EXTERNAL USER REPORTS ARRIVED\" · TECHNICAL REVIEW, 2016",
+   "from": 5478,
+   "durationInFrames": 139,
+   "beats": []
+  },
+  {
+   "n": 40,
+   "kind": "shot",
+   "chapter": "Day 0: the upload nobody caught",
+   "type": "2D",
+   "visual": "Split card. Left: a map pin, steady, green check. Right: a clock, amber.",
+   "text": "2016: POSITIONS RIGHT · TIME WRONG",
+   "from": 5617,
+   "durationInFrames": 180,
+   "beats": [
+    {
+     "at": 129,
+     "visual": "The two sides swap: the pin turns amber and starts to slide.",
+     "text": "OURS: THE OTHER KIND"
+    }
+   ]
+  },
+  {
+   "n": 41,
+   "kind": "shot",
+   "chapter": "Day 0: the upload nobody caught",
+   "type": "2D",
+   "visual": "A gold REAL card.",
+   "text": "REAL · APRIL 2014",
+   "from": 5797,
+   "durationInFrames": 88,
+   "beats": []
+  },
+  {
+   "n": 42,
+   "kind": "shot",
+   "chapter": "Day 0: the upload nobody caught",
+   "type": "3D",
+   "visual": "ORBIT3D redrawn with a different, 24-satellite constellation on three rings (so it doesn't read as GPS).",
+   "text": "REAL · 2014 · RUSSIA'S SYSTEM: GLONASS",
+   "from": 5884,
+   "durationInFrames": 69,
+   "beats": []
+  },
+  {
+   "n": 43,
+   "kind": "shot",
+   "chapter": "Day 0: the upload nobody caught",
+   "type": "3D",
+   "visual": "All of its satellites turn amber in the same instant.",
+   "text": "EVERY SATELLITE · THE SAME MOMENT",
+   "from": 5954,
+   "durationInFrames": 124,
+   "beats": []
+  },
+  {
+   "n": 44,
+   "kind": "shot",
+   "chapter": "Day 0: the upload nobody caught",
+   "type": "3D",
+   "visual": "Each satellite grows a ghost copy displaced along its orbit, with a dashed measure line.",
+   "text": "WRONG BY UP TO 120 MILES",
+   "from": 6077,
+   "durationInFrames": 133,
+   "beats": []
+  },
+  {
+   "n": 45,
+   "kind": "shot",
+   "chapter": "Day 0: the upload nobody caught",
+   "type": "2D",
+   "visual": "A clock runs 10 hours; the ring returns to white.",
+   "text": "REAL · 2014 · ABOUT 10 HOURS",
+   "from": 6210,
+   "durationInFrames": 56,
+   "beats": []
+  },
+  {
+   "n": 46,
+   "kind": "shot",
+   "chapter": "Day 0: the upload nobody caught",
+   "type": "2D",
+   "visual": "A press-statement page, blank, with an empty signature line.",
+   "text": "NO OFFICIAL EXPLANATION",
+   "from": 6266,
+   "durationInFrames": 62,
+   "beats": []
+  },
+  {
+   "n": 47,
+   "kind": "shot",
+   "chapter": "Day 0: the upload nobody caught",
+   "type": "2D",
+   "visual": "A slide from a briefing with one line.",
+   "text": "\"PROBABLY CAUSED BY A SOFTWARE UPDATE\" · IGS BRIEFING, JUNE 2014",
+   "from": 6328,
+   "durationInFrames": 102,
+   "beats": []
+  },
+  {
+   "n": 48,
+   "kind": "shot",
+   "chapter": "Day 1: GPS is switched off",
+   "type": "2D",
+   "visual": "DAYBAR big in the center for a moment (DAY 1 · TUESDAY), then it settles top left over the error graph from before: the curve crosses the dashed limit and keeps going.",
+   "text": "SCENARIO · DAY 1 · TUESDAY MORNING · PAST WHAT A RECEIVER CAN HIDE",
+   "from": 6430,
+   "durationInFrames": 136,
+   "beats": []
+  },
+  {
+   "n": 49,
+   "kind": "shot",
+   "chapter": "Day 1: GPS is switched off",
+   "type": "2D",
+   "visual": "PHONE: the blue dot slides off the road and across a river.",
+   "text": "MAPS DRIFT",
+   "from": 6566,
+   "durationInFrames": 40,
+   "beats": []
+  },
+  {
+   "n": 50,
+   "kind": "shot",
+   "chapter": "Day 1: GPS is switched off",
+   "type": "2D",
+   "visual": "Three receiver boxes side by side. The first shows GPS: IGNORED (green).",
+   "text": "SOME NOTICE",
+   "from": 6607,
+   "durationInFrames": 186,
+   "beats": [
+    {
+     "at": 92,
+     "visual": "The second keeps showing a wrong position, unaware.",
+     "text": "SOME DON'T"
+    },
+    {
+     "at": 129,
+     "visual": "The third freezes: its display stops, a small padlock appears.",
+     "text": "SOME LOCK UP"
+    }
+   ]
+  },
+  {
+   "n": 51,
+   "kind": "shot",
+   "chapter": "Day 1: GPS is switched off",
+   "type": "2D",
+   "visual": "A grid of 60 small receiver boxes; 24 of them freeze, and a hand-reset arrow appears on each.",
+   "text": "REAL · 2014 · ABOUT 40% OF ONE NETWORK'S RECEIVERS FROZE",
+   "from": 6793,
+   "durationInFrames": 228,
+   "beats": []
+  },
+  {
+   "n": 52,
+   "kind": "shot",
+   "chapter": "Day 1: GPS is switched off",
+   "type": "2D",
+   "visual": "CONSOLE: the wall display is amber now; phones blink on every desk.",
+   "text": "THE OPERATORS KNOW",
+   "from": 7021,
+   "durationInFrames": 101,
+   "beats": []
+  },
+  {
+   "n": 53,
+   "kind": "shot",
+   "chapter": "Day 1: GPS is switched off",
+   "type": "3D",
+   "visual": "SAT close up: a small red flag clicks up on it (UNHEALTHY); on the ground a receiver icon turns its dish away from it.",
+   "text": "FLAG: UNHEALTHY · RECEIVERS IGNORE IT",
+   "from": 7122,
+   "durationInFrames": 171,
+   "beats": []
+  },
+  {
+   "n": 54,
+   "kind": "shot",
+   "chapter": "Day 1: GPS is switched off",
+   "type": "3D",
+   "visual": "ORBIT3D wide: flags go up around the rings, one after another, until every satellite is gray.",
+   "text": "THEY FLAG ALL OF THEM",
+   "from": 7294,
+   "durationInFrames": 71,
+   "beats": []
+  },
+  {
+   "n": 55,
+   "kind": "shot",
+   "chapter": "Day 1: GPS is switched off",
+   "type": "2D kinetic",
+   "visual": "Two lines of type over the gray constellation.",
+   "text": "NOT BROKEN · SWITCHED OFF, ON PURPOSE",
+   "from": 7365,
+   "durationInFrames": 171,
+   "beats": []
+  },
+  {
+   "n": 56,
+   "kind": "shot",
+   "chapter": "Day 1: GPS is switched off",
+   "type": "2D",
+   "visual": "Two road signs: one pointing confidently the wrong way, one blank. The blank one gets the check mark.",
+   "text": "WRONG IS WORSE THAN NOTHING",
+   "from": 7536,
+   "durationInFrames": 139,
+   "beats": []
+  },
+  {
+   "n": 57,
+   "kind": "shot",
+   "chapter": "Day 1: GPS is switched off",
+   "type": "2D",
+   "visual": "A US map: a pin in Colorado (MAIN) and a pin in California (BACKUP); a switch flips from one to the other.",
+   "text": "THE BACKUP STATION",
+   "from": 7675,
+   "durationInFrames": 134,
+   "beats": []
+  },
+  {
+   "n": 58,
+   "kind": "shot",
+   "chapter": "Day 1: GPS is switched off",
+   "type": "2D",
+   "visual": "Two identical flow diagrams, A and B. B runs: the same stumble, the same amber upload.",
+   "text": "SCENARIO · SAME SOFTWARE · SAME MISTAKE",
+   "from": 7809,
+   "durationInFrames": 134,
+   "beats": []
+  },
+  {
+   "n": 59,
+   "kind": "shot",
+   "chapter": "Day 1: GPS is switched off",
+   "type": "2D",
+   "visual": "A gold REAL card over a map of Europe.",
+   "text": "REAL · NOVEMBER 2018 · EUROPE'S SYSTEM",
+   "from": 7943,
+   "durationInFrames": 115,
+   "beats": []
+  },
+  {
+   "n": 60,
+   "kind": "shot",
+   "chapter": "Day 1: GPS is switched off",
+   "type": "2D",
+   "visual": "An equipment rack restarts; its date display spins and settles on 1994.",
+   "text": "REAL · 2018 · CLOCK SET TO 1994",
+   "from": 8058,
+   "durationInFrames": 134,
+   "beats": []
+  },
+  {
+   "n": 61,
+   "kind": "shot",
+   "chapter": "Day 1: GPS is switched off",
+   "type": "2D",
+   "visual": "A switch flips to the spare rack; its date display also settles on 1994.",
+   "text": "THE SPARE: SAME MALFUNCTION",
+   "from": 8192,
+   "durationInFrames": 82,
+   "beats": []
+  },
+  {
+   "n": 62,
+   "kind": "shot",
+   "chapter": "Day 1: GPS is switched off",
+   "type": "2D",
+   "visual": "Two identical boxes labeled ORIGINAL and COPY, with the same crack in the same place.",
+   "text": "AN EXACT COPY",
+   "from": 8274,
+   "durationInFrames": 145,
+   "beats": []
+  },
+  {
+   "n": 63,
+   "kind": "shot",
+   "chapter": "Day 1: GPS is switched off",
+   "type": "2D",
+   "visual": "The week strip from the opening, empty, with a question mark.",
+   "text": "HOW LONG IS GPS OFF?",
+   "from": 8419,
+   "durationInFrames": 113,
+   "beats": []
+  },
+  {
+   "n": 64,
+   "kind": "shot",
+   "chapter": "Day 1: GPS is switched off",
+   "type": "2D",
+   "visual": "A bar chart with one short bar.",
+   "text": "REAL GPS RECORD: UNDER 14 HOURS (2016)",
+   "from": 8532,
+   "durationInFrames": 89,
+   "beats": []
+  },
+  {
+   "n": 65,
+   "kind": "shot",
+   "chapter": "Day 1: GPS is switched off",
+   "type": "2D",
+   "visual": "Next to it a tall dashed bar labeled A WEEK, with a stack of three bad-luck blocks needed to reach it.",
+   "text": "TO GET A WEEK: STACK THE BAD LUCK",
+   "from": 8621,
+   "durationInFrames": 82,
+   "beats": []
+  },
+  {
+   "n": 66,
+   "kind": "shot",
+   "chapter": "Day 1: GPS is switched off",
+   "type": "2D",
+   "visual": "A gold REAL card over the map of Europe.",
+   "text": "REAL · JULY 2019 · GALILEO",
+   "from": 8703,
+   "durationInFrames": 103,
+   "beats": []
+  },
+  {
+   "n": 67,
+   "kind": "shot",
+   "chapter": "Day 1: GPS is switched off",
+   "type": "3D",
+   "visual": "A different constellation again (three rings); all of its satellites go gray during a progress bar labeled UPGRADE.",
+   "text": "REAL · 2019 · DOWN IN THE MIDDLE OF AN UPGRADE",
+   "from": 8806,
+   "durationInFrames": 104,
+   "beats": []
+  },
+  {
+   "n": 68,
+   "kind": "shot",
+   "chapter": "Day 1: GPS is switched off",
+   "type": "2D",
+   "visual": "Three blocks drop into a row: 1, 2, 3.",
+   "text": "THREE SEPARATE FAILURES",
+   "from": 8911,
+   "durationInFrames": 89,
+   "beats": []
+  },
+  {
+   "n": 69,
+   "kind": "shot",
+   "chapter": "Day 1: GPS is switched off",
+   "type": "2D",
+   "visual": "A switch to BACKUP EQUIPMENT flips and springs back.",
+   "text": "THE SWITCH TO BACKUP DIDN'T WORK",
+   "from": 9000,
+   "durationInFrames": 67,
+   "beats": []
+  },
+  {
+   "n": 70,
+   "kind": "shot",
+   "chapter": "Day 1: GPS is switched off",
+   "type": "2D",
+   "visual": "A progress bar labeled REBUILDING THE SYSTEM'S TIME restarts from zero.",
+   "text": "BROUGHT BACK UP FROM SCRATCH",
+   "from": 9067,
+   "durationInFrames": 144,
+   "beats": []
+  },
+  {
+   "n": 71,
+   "kind": "shot",
+   "chapter": "Day 1: GPS is switched off",
+   "type": "2D",
+   "visual": "The week strip: six days fill in gold.",
+   "text": "REAL · 2019 · SIX DAYS",
+   "from": 9211,
+   "durationInFrames": 38,
+   "beats": []
+  },
+  {
+   "n": 72,
+   "kind": "shot",
+   "chapter": "Day 1: GPS is switched off",
+   "type": "2D",
+   "visual": "The same strip slides under DAYBAR and becomes the scenario's eight pips.",
+   "text": "SCENARIO · CALL IT A WEEK",
+   "from": 9248,
+   "durationInFrames": 63,
+   "beats": []
+  },
+  {
+   "n": 73,
+   "kind": "pause",
+   "chapter": "Day 1: GPS is switched off",
+   "type": "2D",
+   "visual": "Like-and-subscribe card (clip remind.mp3, 5.15 s) with the LIKE / SUBSCRIBE / bell click demo; then the comment card (clip comment.mp3, 6.72 s): a comment box types itself and is posted.",
+   "text": "ENJOYING THE STORY? LIKE · SUBSCRIBE · THEN: QUESTION? IDEA FOR THE NEXT VIDEO? DROP ME A COMMENT",
+   "from": 9312,
+   "durationInFrames": 420,
+   "beats": []
+  },
+  {
+   "n": 74,
+   "kind": "shot",
+   "chapter": "Day 1: where am I?",
+   "type": "2D",
+   "visual": "DAYBAR: DAY 1 · TUESDAY. A dark phone on a table.",
+   "text": "SCENARIO · DAY 1 · WHERE AM I?",
+   "from": 9732,
+   "durationInFrames": 146,
+   "beats": [
+    {
+     "at": 101,
+     "visual": "PHONE lights up: the blue dot sits exactly on the road.",
+     "text": "YOUR PHONE IS FINE"
+    }
+   ]
+  },
+  {
+   "n": 75,
+   "kind": "shot",
+   "chapter": "Day 1: where am I?",
+   "type": "2D",
+   "visual": "Above the phone, five small constellations as five colored arcs of dots; five bars on the phone.",
+   "text": "ONE PHONE · FIVE SATELLITE SYSTEMS",
+   "from": 9878,
+   "durationInFrames": 146,
+   "beats": []
+  },
+  {
+   "n": 76,
+   "kind": "shot",
+   "chapter": "Day 1: where am I?",
+   "type": "2D",
+   "visual": "One arc (GPS) goes gray; four bars stay; the blue dot's halo widens a little and settles.",
+   "text": "GPS GONE · FOUR LEFT",
+   "from": 10023,
+   "durationInFrames": 104,
+   "beats": []
+  },
+  {
+   "n": 77,
+   "kind": "shot",
+   "chapter": "Day 1: where am I?",
+   "type": "2D kinetic",
+   "visual": "",
+   "text": "SURPRISE No. 1: FOUR SPARES",
+   "from": 10127,
+   "durationInFrames": 149,
+   "beats": []
+  },
+  {
+   "n": 78,
+   "kind": "shot",
+   "chapter": "Day 1: where am I?",
+   "type": "2D",
+   "visual": "An airliner in side view cruising over clouds.",
+   "text": "AIRLINERS: STILL FLYING",
+   "from": 10276,
+   "durationInFrames": 64,
+   "beats": []
+  },
+  {
+   "n": 79,
+   "kind": "shot",
+   "chapter": "Day 1: where am I?",
+   "type": "2D",
+   "visual": "Below it on the ground: a radio beacon (a round white hut with antenna), a radar dish turning, their signals reaching up to the airplane.",
+   "text": "OLD RADIO BEACONS + RADAR, KEPT ON PURPOSE",
+   "from": 10340,
+   "durationInFrames": 140,
+   "beats": []
+  },
+  {
+   "n": 80,
+   "kind": "shot",
+   "chapter": "Day 1: where am I?",
+   "type": "2D",
+   "visual": "A map of Colorado with a pin on Denver and a shaded circle around it; a small transmitter icon inside; a clock runs to 33 h.",
+   "text": "REAL · JANUARY 2022 · DENVER · 33 HOURS",
+   "from": 10480,
+   "durationInFrames": 203,
+   "beats": []
+  },
+  {
+   "n": 81,
+   "kind": "shot",
+   "chapter": "Day 1: where am I?",
+   "type": "2D",
+   "visual": "An arrivals board: every row ON TIME.",
+   "text": "REAL · 2022 · NO EFFECT FOUND ON FLIGHTS",
+   "from": 10682,
+   "durationInFrames": 94,
+   "beats": []
+  },
+  {
+   "n": 82,
+   "kind": "shot",
+   "chapter": "Day 1: where am I?",
+   "type": "2D",
+   "visual": "A small airfield from above: one runway, a windsock, a few parked planes.",
+   "text": "THE TROUBLE: SMALL AIRPORTS",
+   "from": 10777,
+   "durationInFrames": 73,
+   "beats": []
+  },
+  {
+   "n": 83,
+   "kind": "shot",
+   "chapter": "Day 1: where am I?",
+   "type": "2D",
+   "visual": "Two stacks of approach-chart cards: a tall one (GPS) and a short one (RADIO).",
+   "text": "REAL · U.S. APPROACHES: 4,985 NEED GPS · 1,290 OLD RADIO KIND",
+   "from": 10850,
+   "durationInFrames": 270,
+   "beats": [
+    {
+     "at": 193,
+     "visual": "The small airfield again with one card over it, marked GPS ONLY.",
+     "text": "NOTHING ELSE"
+    }
+   ]
+  },
+  {
+   "n": 84,
+   "kind": "shot",
+   "chapter": "Day 1: where am I?",
+   "type": "2D",
+   "visual": "Map of the Baltic: a route line from Helsinki to Tartu, Estonia, turns dashed; a calendar shows APR 29 to JUN 1.",
+   "text": "REAL · 2024 · ESTONIA · ROUTE SUSPENDED FOR A MONTH",
+   "from": 11120,
+   "durationInFrames": 149,
+   "beats": []
+  },
+  {
+   "n": 85,
+   "kind": "shot",
+   "chapter": "Day 1: where am I?",
+   "type": "2D",
+   "visual": "The runway at Tartu with an approach path; interference ripples cross it and the path breaks up.",
+   "text": "REAL · 2024 · GPS JAMMED · EVERY APPROACH NEEDED IT",
+   "from": 11269,
+   "durationInFrames": 137,
+   "beats": []
+  },
+  {
+   "n": 86,
+   "kind": "shot",
+   "chapter": "Day 1: where am I?",
+   "type": "2D",
+   "visual": "The small airfield in sun: a plane lands.",
+   "text": "SCENARIO · CLEAR DAY: OPEN",
+   "from": 11406,
+   "durationInFrames": 154,
+   "beats": [
+    {
+     "at": 92,
+     "visual": "The same airfield under low cloud: the plane circles and leaves.",
+     "text": "CLOUDY DAY: CLOSED"
+    }
+   ]
+  },
+  {
+   "n": 87,
+   "kind": "shot",
+   "chapter": "Day 1: where am I?",
+   "type": "2D",
+   "visual": "A ship at sea in side view; on the bridge window, a radar sweep, a compass and a paper chart with dividers.",
+   "text": "SHIPS AT SEA: FINE",
+   "from": 11560,
+   "durationInFrames": 111,
+   "beats": []
+  },
+  {
+   "n": 88,
+   "kind": "shot",
+   "chapter": "Day 1: where am I?",
+   "type": "3D",
+   "visual": "PORT3D wide: cranes working, yard trucks moving, DAYBAR.",
+   "text": "THE PORTS ARE THE PROBLEM",
+   "from": 11672,
+   "durationInFrames": 241,
+   "beats": [
+    {
+     "at": 56,
+     "visual": "The camera rises to look down on the yard: every container stack has a small position tick; each crane has a position ring.",
+     "text": "GPS KNOWS WHERE EVERY BOX IS"
+    }
+   ]
+  },
+  {
+   "n": 89,
+   "kind": "shot",
+   "chapter": "Day 1: where am I?",
+   "type": "3D",
+   "visual": "PORT3D with a REAL tag: two cranes stop (red), two slow (amber); a clock runs to 7 h.",
+   "text": "REAL · REPORTED 2015 · EAST COAST TERMINAL · 2 CRANES STOPPED, 2 DEGRADED · 7 HOURS",
+   "from": 11913,
+   "durationInFrames": 234,
+   "beats": []
+  },
+  {
+   "n": 90,
+   "kind": "shot",
+   "chapter": "Day 1: where am I?",
+   "type": "2D",
+   "visual": "US map with dots on the biggest container ports; all turn amber.",
+   "text": "SCENARIO · EVERY BIG PORT, ALL WEEK",
+   "from": 12146,
+   "durationInFrames": 88,
+   "beats": []
+  },
+  {
+   "n": 91,
+   "kind": "shot",
+   "chapter": "Day 1: where am I?",
+   "type": "3D",
+   "visual": "PORT3D: the position ticks vanish; a clipboard appears on a stack; the cranes move at half pace.",
+   "text": "THEY GO MANUAL",
+   "from": 12235,
+   "durationInFrames": 70,
+   "beats": []
+  },
+  {
+   "n": 92,
+   "kind": "shot",
+   "chapter": "Day 1: where am I?",
+   "type": "2D",
+   "visual": "A gauge needle drops from 100% to 50%.",
+   "text": "ONE EXPERT'S ESTIMATE: HALF SPEED",
+   "from": 12304,
+   "durationInFrames": 76,
+   "beats": []
+  },
+  {
+   "n": 93,
+   "kind": "shot",
+   "chapter": "Day 1: where am I?",
+   "type": "2D",
+   "visual": "A field from above in spring: bare soil, a tractor drawing perfectly straight rows.",
+   "text": "SCENARIO · IT'S APRIL",
+   "from": 12380,
+   "durationInFrames": 75,
+   "beats": []
+  },
+  {
+   "n": 94,
+   "kind": "shot",
+   "chapter": "Day 1: where am I?",
+   "type": "2D",
+   "visual": "A bar fills to 58%.",
+   "text": "REAL · 58% OF U.S. CORN ACRES: AUTO-STEER OR GUIDANCE (USDA)",
+   "from": 12455,
+   "durationInFrames": 164,
+   "beats": []
+  },
+  {
+   "n": 95,
+   "kind": "shot",
+   "chapter": "Day 1: where am I?",
+   "type": "2D",
+   "visual": "Two tractors: one keeps straight rows; the other's steering-wheel icon appears and its rows start to overlap.",
+   "text": "SOME SWITCH SYSTEMS · THE REST: BY HAND",
+   "from": 12619,
+   "durationInFrames": 116,
+   "beats": []
+  },
+  {
+   "n": 96,
+   "kind": "shot",
+   "chapter": "Day 1: where am I?",
+   "type": "2D",
+   "visual": "A planting calendar: the green window labeled PLANTING shrinks as a slow progress line crawls across it.",
+   "text": "PLANTING SLOWS IN THE WEEKS THAT MATTER",
+   "from": 12735,
+   "durationInFrames": 155,
+   "beats": []
+  },
+  {
+   "n": 97,
+   "kind": "shot",
+   "chapter": "Day 1: where am I?",
+   "type": "2D",
+   "visual": "A dispatch desk without people: headset, a large wall map with moving vehicle dots.",
+   "text": "9-1-1",
+   "from": 12890,
+   "durationInFrames": 85,
+   "beats": [
+    {
+     "at": 43,
+     "visual": "An incoming-call card pops up on the desk screen: CALL CONNECTED, green.",
+     "text": "THE CALL STILL CONNECTS"
+    }
+   ]
+  },
+  {
+   "n": 98,
+   "kind": "shot",
+   "chapter": "Day 1: where am I?",
+   "type": "2D",
+   "visual": "On the wall map the caller's small circle widens to a large one; the vehicle dots fade out one by one.",
+   "text": "LOCATION ROUGHER · NO MOVING DOTS",
+   "from": 12975,
+   "durationInFrames": 173,
+   "beats": []
+  },
+  {
+   "n": 99,
+   "kind": "shot",
+   "chapter": "Day 1: where am I?",
+   "type": "2D",
+   "visual": "The headset on the desk; a text field: ADDRESS?",
+   "text": "\"WHERE ARE YOU?\"",
+   "from": 13148,
+   "durationInFrames": 147,
+   "beats": []
+  },
+  {
+   "n": 100,
+   "kind": "shot",
+   "chapter": "Day 2: what time is it?",
+   "type": "2D",
+   "visual": "DAYBAR big in the center for a moment (DAY 2 · WEDNESDAY), then it settles top left; a map pin shrinks away and a clock face takes the center.",
+   "text": "SCENARIO · DAY 2 · WEDNESDAY · THE REAL PROBLEM: TIME",
+   "from": 13295,
+   "durationInFrames": 160,
+   "beats": []
+  },
+  {
+   "n": 101,
+   "kind": "shot",
+   "chapter": "Day 2: what time is it?",
+   "type": "2D",
+   "visual": "Three TOWERS in a row, each with a clock; the three second hands tick in perfect step.",
+   "text": "TOWERS AGREE TO ABOUT 1 MILLIONTH OF A SECOND",
+   "from": 13455,
+   "durationInFrames": 148,
+   "beats": []
+  },
+  {
+   "n": 102,
+   "kind": "shot",
+   "chapter": "Day 2: what time is it?",
+   "type": "2D",
+   "visual": "Between the towers, phones' transmissions as colored blocks in neat alternating time slots, never overlapping.",
+   "text": "TAKING TURNS ON THE AIRWAVES",
+   "from": 13603,
+   "durationInFrames": 132,
+   "beats": []
+  },
+  {
+   "n": 103,
+   "kind": "shot",
+   "chapter": "Day 2: what time is it?",
+   "type": "2D",
+   "visual": "TOWER close: a line from the GPS puck on the cabinet to the clock.",
+   "text": "THE TIME COMES FROM A GPS ANTENNA",
+   "from": 13735,
+   "durationInFrames": 92,
+   "beats": []
+  },
+  {
+   "n": 104,
+   "kind": "shot",
+   "chapter": "Day 2: what time is it?",
+   "type": "2D",
+   "visual": "The line from the puck goes gray; the clock keeps ticking on its own, with a small label.",
+   "text": "SCENARIO · COASTING: HOLDOVER",
+   "from": 13827,
+   "durationInFrames": 183,
+   "beats": []
+  },
+  {
+   "n": 105,
+   "kind": "shot",
+   "chapter": "Day 2: what time is it?",
+   "type": "2D",
+   "visual": "Two clocks side by side: a heavy lab clock (ATOMIC) with a long bar, WEEKS.",
+   "text": "A GOOD CLOCK: WEEKS",
+   "from": 14010,
+   "durationInFrames": 167,
+   "beats": [
+    {
+     "at": 67,
+     "visual": "A small cheap crystal (a tiny metal can) with a short bar, ABOUT A DAY.",
+     "text": "MOST TOWERS: A CHEAP ONE"
+    }
+   ]
+  },
+  {
+   "n": 106,
+   "kind": "shot",
+   "chapter": "Day 2: what time is it?",
+   "type": "2D",
+   "visual": "A report cover in plain type.",
+   "text": "REAL · 2019 · STUDY FOR THE U.S. STANDARDS INSTITUTE (RTI / NIST)",
+   "from": 14177,
+   "durationInFrames": 67,
+   "beats": []
+  },
+  {
+   "n": 107,
+   "kind": "shot",
+   "chapter": "Day 2: what time is it?",
+   "type": "2D",
+   "visual": "A timeline of days 1 to 30. Day 1: green.",
+   "text": "DAY 1: NOTHING HAPPENS",
+   "from": 14244,
+   "durationInFrames": 64,
+   "beats": []
+  },
+  {
+   "n": 108,
+   "kind": "shot",
+   "chapter": "Day 2: what time is it?",
+   "type": "2D",
+   "visual": "Day 2 onward: amber. Inset: a phone moving between two towers, the handoff line breaking; a download bar slowing.",
+   "text": "FROM DAY 2: DROPPED HANDOFFS · SLOW DATA",
+   "from": 14307,
+   "durationInFrames": 178,
+   "beats": []
+  },
+  {
+   "n": 109,
+   "kind": "shot",
+   "chapter": "Day 2: what time is it?",
+   "type": "2D",
+   "visual": "The timeline forks into two branches.",
+   "text": "THEN THE EXPERTS SPLIT",
+   "from": 14486,
+   "durationInFrames": 263,
+   "beats": [
+    {
+     "at": 66,
+     "visual": "Upper branch ends in red at two weeks.",
+     "text": "ONE: TOTAL FAILURE IN ABOUT 2 WEEKS"
+    },
+    {
+     "at": 170,
+     "visual": "Lower branch stays amber to day 30.",
+     "text": "OTHERS: STILL SOMETHING AFTER A MONTH"
+    }
+   ]
+  },
+  {
+   "n": 110,
+   "kind": "shot",
+   "chapter": "Day 2: what time is it?",
+   "type": "2D",
+   "visual": "The report page with one line highlighted.",
+   "text": "\"SUCH A CATASTROPHIC FAILURE HAS NEVER HAPPENED BEFORE, MAKING THE OUTCOME UNPREDICTABLE\"",
+   "from": 14749,
+   "durationInFrames": 167,
+   "beats": []
+  },
+  {
+   "n": 111,
+   "kind": "shot",
+   "chapter": "Day 2: what time is it?",
+   "type": "2D",
+   "visual": "A gold REAL card.",
+   "text": "REAL · JANUARY 2016, AGAIN",
+   "from": 14916,
+   "durationInFrames": 83,
+   "beats": []
+  },
+  {
+   "n": 112,
+   "kind": "shot",
+   "chapter": "Day 2: what time is it?",
+   "type": "2D",
+   "visual": "A network control wall (no people): a map of Britain with site dots; alarm lights come on in hundreds.",
+   "text": "REAL · 2016 · HUNDREDS OF ALARMS · ONE BRITISH PHONE COMPANY",
+   "from": 14999,
+   "durationInFrames": 142,
+   "beats": []
+  },
+  {
+   "n": 113,
+   "kind": "shot",
+   "chapter": "Day 2: what time is it?",
+   "type": "2D",
+   "visual": "A rack with a backup clock module glowing steady green.",
+   "text": "BACKUP CLOCKS CARRIED THE NETWORK",
+   "from": 15141,
+   "durationInFrames": 64,
+   "beats": []
+  },
+  {
+   "n": 114,
+   "kind": "shot",
+   "chapter": "Day 2: what time is it?",
+   "type": "2D",
+   "visual": "Two bars. Short: BAD DATA, UNDER 14 HOURS.",
+   "text": "BAD DATA: UNDER 14 HOURS",
+   "from": 15205,
+   "durationInFrames": 165,
+   "beats": [
+    {
+     "at": 86,
+     "visual": "Long: CLEARING THE ALARMS, 4 DAYS.",
+     "text": "CLEARING THE ALARMS: 4 DAYS"
+    }
+   ]
+  },
+  {
+   "n": 115,
+   "kind": "shot",
+   "chapter": "Day 2: what time is it?",
+   "type": "2D",
+   "visual": "A pager on a nightstand, buzzing.",
+   "text": "",
+   "from": 15369,
+   "durationInFrames": 99,
+   "beats": []
+  },
+  {
+   "n": 116,
+   "kind": "shot",
+   "chapter": "Days 3 and 4: what doesn't break",
+   "type": "2D",
+   "visual": "DAYBAR: DAY 3 · THURSDAY. The two guess icons from the opening (power plant, stock ticker).",
+   "text": "SCENARIO · DAY 3 · SURPRISE No. 2",
+   "from": 15468,
+   "durationInFrames": 149,
+   "beats": [
+    {
+     "at": 46,
+     "visual": "Both icons get a green check.",
+     "text": "THE TWO PREDICTED DISASTERS NEVER ARRIVE"
+    }
+   ]
+  },
+  {
+   "n": 117,
+   "kind": "shot",
+   "chapter": "Days 3 and 4: what doesn't break",
+   "type": "2D",
+   "visual": "A town at night in side view, windows lit; a transmission line behind.",
+   "text": "THE POWER GRID STAYS ON",
+   "from": 15617,
+   "durationInFrames": 59,
+   "beats": []
+  },
+  {
+   "n": 118,
+   "kind": "shot",
+   "chapter": "Days 3 and 4: what doesn't break",
+   "type": "2D",
+   "visual": "Two report covers side by side in plain type.",
+   "text": "REAL · 2020 · DEPARTMENT OF ENERGY · HOMELAND SECURITY",
+   "from": 15676,
+   "durationInFrames": 161,
+   "beats": []
+  },
+  {
+   "n": 119,
+   "kind": "shot",
+   "chapter": "Days 3 and 4: what doesn't break",
+   "type": "2D",
+   "visual": "A quote card.",
+   "text": "\"THE ELECTRIC GRID WILL CONTINUE TO OPERATE\" · DHS, 2020",
+   "from": 15837,
+   "durationInFrames": 73,
+   "beats": []
+  },
+  {
+   "n": 120,
+   "kind": "shot",
+   "chapter": "Days 3 and 4: what doesn't break",
+   "type": "2D",
+   "visual": "A generator turbine spinning, a smooth sine wave coming off it.",
+   "text": "A GENERATOR DOESN'T NEED A SATELLITE",
+   "from": 15910,
+   "durationInFrames": 80,
+   "beats": []
+  },
+  {
+   "n": 121,
+   "kind": "shot",
+   "chapter": "Days 3 and 4: what doesn't break",
+   "type": "2D",
+   "visual": "An instrument panel: several gauges go dark, the lights stay on.",
+   "text": "IT LOSES ITS BEST INSTRUMENTS",
+   "from": 15990,
+   "durationInFrames": 86,
+   "beats": []
+  },
+  {
+   "n": 122,
+   "kind": "shot",
+   "chapter": "Days 3 and 4: what doesn't break",
+   "type": "2D",
+   "visual": "A long power line across hills with a break somewhere; a FAULT LOCATED pin flickers out; a utility truck drives along the line with its searchlight.",
+   "text": "FAULT LOCATOR OFF · A CREW GOES LOOKING",
+   "from": 16076,
+   "durationInFrames": 182,
+   "beats": []
+  },
+  {
+   "n": 123,
+   "kind": "shot",
+   "chapter": "Days 3 and 4: what doesn't break",
+   "type": "2D",
+   "visual": "The lit town again; the truck still driving the line in the distance.",
+   "text": "LIGHTS ON · REPAIRS SLOWER",
+   "from": 16258,
+   "durationInFrames": 98,
+   "beats": []
+  },
+  {
+   "n": 124,
+   "kind": "shot",
+   "chapter": "Days 3 and 4: what doesn't break",
+   "type": "2D",
+   "visual": "A ticker board, numbers flowing.",
+   "text": "THE STOCK MARKET KEEPS TRADING",
+   "from": 16356,
+   "durationInFrames": 64,
+   "beats": []
+  },
+  {
+   "n": 125,
+   "kind": "shot",
+   "chapter": "Days 3 and 4: what doesn't break",
+   "type": "2D",
+   "visual": "A trade slip gets a time stamp with many decimal places.",
+   "text": "EVERY TRADE STAMPED TO A FRACTION OF A SECOND",
+   "from": 16420,
+   "durationInFrames": 125,
+   "beats": []
+  },
+  {
+   "n": 126,
+   "kind": "shot",
+   "chapter": "Days 3 and 4: what doesn't break",
+   "type": "2D",
+   "visual": "A rack-mounted atomic clock slides into a server rack and glows.",
+   "text": "SO THEY BOUGHT ATOMIC CLOCKS",
+   "from": 16546,
+   "durationInFrames": 62,
+   "beats": []
+  },
+  {
+   "n": 127,
+   "kind": "shot",
+   "chapter": "Days 3 and 4: what doesn't break",
+   "type": "2D",
+   "visual": "The report cover again with one line.",
+   "text": "REAL · 2019 · \"TRADING ... COULD CONTINUE LARGELY UNINTERRUPTED\"",
+   "from": 16608,
+   "durationInFrames": 84,
+   "beats": []
+  },
+  {
+   "n": 128,
+   "kind": "shot",
+   "chapter": "Days 3 and 4: what doesn't break",
+   "type": "2D",
+   "visual": "A rule page: the timestamp limit is crossed out and a looser one penciled in; the market bell stays untouched.",
+   "text": "RELAX THE RULE BEFORE CLOSING THE MARKET",
+   "from": 16693,
+   "durationInFrames": 173,
+   "beats": []
+  },
+  {
+   "n": 129,
+   "kind": "shot",
+   "chapter": "Days 3 and 4: what doesn't break",
+   "type": "2D",
+   "visual": "Split card. Left: a letter headed REQUIREMENT, and an atomic clock.",
+   "text": "TOLD IN WRITING: BOUGHT A CLOCK",
+   "from": 16866,
+   "durationInFrames": 302,
+   "beats": [
+    {
+     "at": 186,
+     "visual": "Right: an antenna puck with a FREE price tag, and no clock.",
+     "text": "GOT IT FREE: DIDN'T"
+    }
+   ]
+  },
+  {
+   "n": 130,
+   "kind": "shot",
+   "chapter": "Days 3 and 4: what doesn't break",
+   "type": "3D",
+   "visual": "PORT3D on DAY 4: the stacks are taller, ships wait offshore in a line.",
+   "text": "SCENARIO · DAY 4 · THE SLOW STUFF PILES UP",
+   "from": 17168,
+   "durationInFrames": 140,
+   "beats": []
+  },
+  {
+   "n": 131,
+   "kind": "shot",
+   "chapter": "Days 3 and 4: what doesn't break",
+   "type": "2D",
+   "visual": "A factory line in side view: the parts bin on a conveyor runs empty; a calendar shows DAY 1. Hold, music only.",
+   "text": "REAL · U.K. STUDY, 2017 · JUST-IN-TIME FACTORIES: SHORT ON DAY ONE",
+   "from": 17308,
+   "durationInFrames": 260,
+   "beats": []
+  },
+  {
+   "n": 132,
+   "kind": "shot",
+   "chapter": "Days 5 to 7: the fix, and the tail",
+   "type": "2D",
+   "visual": "DAYBAR: DAY 6 · SUNDAY. CONSOLE: one screen shows a single highlighted line in a long listing.",
+   "text": "SCENARIO · DAY 6 · SUNDAY · THEY'VE FOUND IT",
+   "from": 17568,
+   "durationInFrames": 85,
+   "beats": []
+  },
+  {
+   "n": 133,
+   "kind": "shot",
+   "chapter": "Days 5 to 7: the fix, and the tail",
+   "type": "2D",
+   "visual": "Close on the listing: one small value changes.",
+   "text": "THE FIX IS SMALL",
+   "from": 17653,
+   "durationInFrames": 73,
+   "beats": []
+  },
+  {
+   "n": 134,
+   "kind": "shot",
+   "chapter": "Days 5 to 7: the fix, and the tail",
+   "type": "3D",
+   "visual": "ORBIT3D: the dish sends beam after beam, quickly; satellites turn from gray to white around the rings.",
+   "text": "SENDING IT IS FAST",
+   "from": 17725,
+   "durationInFrames": 59,
+   "beats": []
+  },
+  {
+   "n": 135,
+   "kind": "shot",
+   "chapter": "Days 5 to 7: the fix, and the tail",
+   "type": "2D",
+   "visual": "A stopwatch and a ring of 15 satellites turning white.",
+   "text": "REAL · 2016 · 15 SATELLITES RE-UPLOADED IN 1.5 HOURS",
+   "from": 17784,
+   "durationInFrames": 198,
+   "beats": []
+  },
+  {
+   "n": 136,
+   "kind": "shot",
+   "chapter": "Days 5 to 7: the fix, and the tail",
+   "type": "3D",
+   "visual": "ORBIT3D: the last gray satellites turn white.",
+   "text": "AN AFTERNOON'S WORK",
+   "from": 17982,
+   "durationInFrames": 85,
+   "beats": []
+  },
+  {
+   "n": 137,
+   "kind": "shot",
+   "chapter": "Days 5 to 7: the fix, and the tail",
+   "type": "3D",
+   "visual": "The red flags drop all around the rings; pings resume. DAYBAR: DAY 7 · MONDAY.",
+   "text": "SCENARIO · DAY 7 · MONDAY · GPS IS BACK",
+   "from": 18068,
+   "durationInFrames": 179,
+   "beats": [
+    {
+     "at": 115,
+     "visual": "DAYBAR full width: all eight pips lit.",
+     "text": "ONE WEEK"
+    }
+   ]
+  },
+  {
+   "n": 138,
+   "kind": "shot",
+   "chapter": "Days 5 to 7: the fix, and the tail",
+   "type": "2D",
+   "visual": "The grid of receiver boxes from Day 1: most light up green, but the frozen ones stay dark.",
+   "text": "EXCEPT IT ISN'T OVER",
+   "from": 18246,
+   "durationInFrames": 140,
+   "beats": []
+  },
+  {
+   "n": 139,
+   "kind": "shot",
+   "chapter": "Days 5 to 7: the fix, and the tail",
+   "type": "2D",
+   "visual": "One frozen receiver close up: padlock, a blinking error code.",
+   "text": "THEY CHOKED ON IT",
+   "from": 18386,
+   "durationInFrames": 49,
+   "beats": []
+  },
+  {
+   "n": 140,
+   "kind": "shot",
+   "chapter": "Days 5 to 7: the fix, and the tail",
+   "type": "2D",
+   "visual": "The gold REAL tag lands (APRIL 2019); a mechanical counter labeled GPS WEEK sits at 1023, then rolls to 0000 on the words.",
+   "text": "REAL · APRIL 2019 · THE WEEK COUNTER ROLLED OVER",
+   "from": 18435,
+   "durationInFrames": 158,
+   "beats": []
+  },
+  {
+   "n": 141,
+   "kind": "shot",
+   "chapter": "Days 5 to 7: the fix, and the tail",
+   "type": "2D",
+   "visual": "A calendar with the date circled years earlier.",
+   "text": "ON SCHEDULE · ANNOUNCED YEARS AHEAD",
+   "from": 18593,
+   "durationInFrames": 80,
+   "beats": []
+  },
+  {
+   "n": 142,
+   "kind": "shot",
+   "chapter": "Days 5 to 7: the fix, and the tail",
+   "type": "2D",
+   "visual": "Night skyline of a big city in silhouette (generic, no landmarks named); a web of wireless links between rooftops goes dark.",
+   "text": "REAL · 2019 · NEW YORK CITY'S WIRELESS NETWORK WENT DOWN",
+   "from": 18673,
+   "durationInFrames": 99,
+   "beats": []
+  },
+  {
+   "n": 143,
+   "kind": "shot",
+   "chapter": "Days 5 to 7: the fix, and the tail",
+   "type": "2D",
+   "visual": "Ten small office-building icons lose their link lines.",
+   "text": "ABOUT 10 CITY AGENCIES",
+   "from": 18772,
+   "durationInFrames": 74,
+   "beats": []
+  },
+  {
+   "n": 144,
+   "kind": "shot",
+   "chapter": "Days 5 to 7: the fix, and the tail",
+   "type": "2D",
+   "visual": "A calendar: April 6 to April 17, eleven days marked.",
+   "text": "REAL · 2019 · OUT FOR 11 DAYS",
+   "from": 18847,
+   "durationInFrames": 61,
+   "beats": []
+  },
+  {
+   "n": 145,
+   "kind": "shot",
+   "chapter": "Days 5 to 7: the fix, and the tail",
+   "type": "2D",
+   "visual": "A review page with one line highlighted.",
+   "text": "\"COULD HAVE BEEN PREVENTED BY THE TIMELY UPDATE OF THE GPS COMPONENT FIRMWARE\" · CITY'S REVIEW, 2019",
+   "from": 18908,
+   "durationInFrames": 119,
+   "beats": []
+  },
+  {
+   "n": 146,
+   "kind": "shot",
+   "chapter": "Days 5 to 7: the fix, and the tail",
+   "type": "2D",
+   "visual": "ORBIT view small in the corner, all white; in front, a roadside equipment cabinet still dark.",
+   "text": "SCENARIO · THE SIGNAL IS BACK",
+   "from": 19027,
+   "durationInFrames": 65,
+   "beats": []
+  },
+  {
+   "n": 147,
+   "kind": "shot",
+   "chapter": "Days 5 to 7: the fix, and the tail",
+   "type": "2D",
+   "visual": "A service van parked by the cabinet; an open laptop on the cabinet, cable plugged in; the cabinet light turns green.",
+   "text": "THE LAST RECEIVER: WHEN SOMEONE DRIVES OUT",
+   "from": 19092,
+   "durationInFrames": 121,
+   "beats": []
+  },
+  {
+   "n": 148,
+   "kind": "shot",
+   "chapter": "What a week costs",
+   "type": "2D",
+   "visual": "A blank invoice headed ONE WEEK WITHOUT GPS.",
+   "text": "THE BILL",
+   "from": 19213,
+   "durationInFrames": 60,
+   "beats": []
+  },
+  {
+   "n": 149,
+   "kind": "shot",
+   "chapter": "What a week costs",
+   "type": "2D",
+   "visual": "Invoice line 1 fills in.",
+   "text": "REAL · 2019 ESTIMATE · ABOUT $1 BILLION A DAY",
+   "from": 19273,
+   "durationInFrames": 189,
+   "beats": [
+    {
+     "at": 113,
+     "visual": "A small seedling icon adds a second line under it.",
+     "text": "UP TO 50% MORE IN PLANTING SEASON"
+    }
+   ]
+  },
+  {
+   "n": 150,
+   "kind": "shot",
+   "chapter": "What a week costs",
+   "type": "2D",
+   "visual": "A magnifying glass moves down to three lines of small print.",
+   "text": "THE FINE PRINT",
+   "from": 19462,
+   "durationInFrames": 338,
+   "beats": [
+    {
+     "at": 47,
+     "visual": "Fine print 1: five constellation arcs, all gray.",
+     "text": "ASSUMED EVERY SATELLITE SYSTEM FAILED"
+    },
+    {
+     "at": 179,
+     "visual": "Fine print 2: a 30-day strip with an average line.",
+     "text": "AN AVERAGE OVER 30 DAYS"
+    },
+    {
+     "at": 231,
+     "visual": "Fine print 3: the quote.",
+     "text": "\"A ROUGH ORDER OF MAGNITUDE\""
+    }
+   ]
+  },
+  {
+   "n": 151,
+   "kind": "shot",
+   "chapter": "What a week costs",
+   "type": "2D",
+   "visual": "Invoice line 2 with a map of Britain.",
+   "text": "REAL · U.K. ESTIMATE, 2023 · SEVEN DAYS",
+   "from": 19800,
+   "durationInFrames": 140,
+   "beats": [
+    {
+     "at": 69,
+     "visual": "The figure types on.",
+     "text": "£7.6 BILLION"
+    }
+   ]
+  },
+  {
+   "n": 152,
+   "kind": "shot",
+   "chapter": "What a week costs",
+   "type": "2D",
+   "visual": "Three icons with shares: a road, a container crane, an ambulance light bar (no people).",
+   "text": "ROADS · PORTS · EMERGENCY SERVICES: 88% OF IT",
+   "from": 19940,
+   "durationInFrames": 121,
+   "beats": []
+  },
+  {
+   "n": 153,
+   "kind": "shot",
+   "chapter": "What a week costs",
+   "type": "2D",
+   "visual": "Invoice line 3, OURS: four constellation arcs still lit; the amount field is written in pencil.",
+   "text": "SCENARIO · OURS: MILDER",
+   "from": 20060,
+   "durationInFrames": 198,
+   "beats": [
+    {
+     "at": 104,
+     "visual": "The pencil writes BILLIONS, with a small (A GUESS) beside it.",
+     "text": "BILLIONS · AND THAT'S A GUESS"
+    }
+   ]
+  },
+  {
+   "n": 154,
+   "kind": "shot",
+   "chapter": "What a week costs",
+   "type": "2D kinetic",
+   "visual": "Two lines of type; hold, music only.",
+   "text": "NOT A CATASTROPHE · A VERY EXPENSIVE WEEK",
+   "from": 20258,
+   "durationInFrames": 222,
+   "beats": []
+  },
+  {
+   "n": 155,
+   "kind": "shot",
+   "chapter": "Five fixes",
+   "type": "2D",
+   "visual": "A checklist card headed THE FIXES with five empty boxes.",
+   "text": "NONE OF THIS NEEDS NEW SCIENCE",
+   "from": 20480,
+   "durationInFrames": 130,
+   "beats": []
+  },
+  {
+   "n": 156,
+   "kind": "shot",
+   "chapter": "Five fixes",
+   "type": "2D",
+   "visual": "Row 1 ticks. The flow diagram again, now with a new box between SOFTWARE and UPLOAD: CHECK.",
+   "text": "1 · CHECK THE UPLOAD BEFORE IT GOES",
+   "from": 20610,
+   "durationInFrames": 88,
+   "beats": []
+  },
+  {
+   "n": 157,
+   "kind": "shot",
+   "chapter": "Five fixes",
+   "type": "2D",
+   "visual": "A report page with the recommendation highlighted.",
+   "text": "REAL · 2016 REVIEW · CHECK THE DATA \"PRIOR TO THE MOMENT THE DATA ARE UPLOADED\"",
+   "from": 20697,
+   "durationInFrames": 74,
+   "beats": []
+  },
+  {
+   "n": 158,
+   "kind": "shot",
+   "chapter": "Five fixes",
+   "type": "2D",
+   "visual": "The CHECK box catches an amber upload and holds it; a green one passes.",
+   "text": "TEST ON THE GROUND FIRST",
+   "from": 20771,
+   "durationInFrames": 109,
+   "beats": []
+  },
+  {
+   "n": 159,
+   "kind": "shot",
+   "chapter": "Five fixes",
+   "type": "2D",
+   "visual": "CONSOLE with visibly old equipment: beige cabinets, a tape reel.",
+   "text": "THE GROUND SYSTEM IS OLD",
+   "from": 20880,
+   "durationInFrames": 66,
+   "beats": []
+  },
+  {
+   "n": 160,
+   "kind": "shot",
+   "chapter": "Five fixes",
+   "type": "2D",
+   "visual": "A project binder labeled REPLACEMENT GROUND SYSTEM gets a CANCELED mark (in a narration pause); a cost counter stops.",
+   "text": "REAL · APRIL 2026 · REPLACEMENT CANCELED · ABOUT $6.27 BILLION SPENT",
+   "from": 20946,
+   "durationInFrames": 204,
+   "beats": []
+  },
+  {
+   "n": 161,
+   "kind": "shot",
+   "chapter": "Five fixes",
+   "type": "2D",
+   "visual": "Row 2 ticks. A receiver with four inputs.",
+   "text": "2 · DON'T TRUST ONE VOICE",
+   "from": 21151,
+   "durationInFrames": 79,
+   "beats": []
+  },
+  {
+   "n": 162,
+   "kind": "shot",
+   "chapter": "Five fixes",
+   "type": "2D",
+   "visual": "Four position pins from four systems: three agree, one sits far away and is crossed out.",
+   "text": "FOUR SYSTEMS: THE LIAR STANDS OUT",
+   "from": 21229,
+   "durationInFrames": 115,
+   "beats": []
+  },
+  {
+   "n": 163,
+   "kind": "shot",
+   "chapter": "Five fixes",
+   "type": "2D",
+   "visual": "PHONE with five bars.",
+   "text": "YOUR PHONE: FIVE",
+   "from": 21344,
+   "durationInFrames": 150,
+   "beats": [
+    {
+     "at": 68,
+     "visual": "An equipment cabinet with one bar.",
+     "text": "CRITICAL EQUIPMENT: OFTEN ONE"
+    }
+   ]
+  },
+  {
+   "n": 164,
+   "kind": "shot",
+   "chapter": "Five fixes",
+   "type": "2D",
+   "visual": "Row 3 ticks. TOWER: the cheap crystal is swapped for a better clock module.",
+   "text": "3 · BUY THE CLOCK",
+   "from": 21495,
+   "durationInFrames": 62,
+   "beats": []
+  },
+  {
+   "n": 165,
+   "kind": "shot",
+   "chapter": "Five fixes",
+   "type": "2D",
+   "visual": "Two bars: 1 DAY becomes 1 MONTH.",
+   "text": "A ONE-DAY PROBLEM BECOMES A ONE-MONTH PROBLEM",
+   "from": 21557,
+   "durationInFrames": 146,
+   "beats": []
+  },
+  {
+   "n": 166,
+   "kind": "shot",
+   "chapter": "Five fixes",
+   "type": "2D",
+   "visual": "Row 4 ticks. A tall guyed radio mast on the ground with rings of long waves spreading over a map.",
+   "text": "4 · A BACKUP THAT ISN'T A SATELLITE",
+   "from": 21703,
+   "durationInFrames": 92,
+   "beats": []
+  },
+  {
+   "n": 167,
+   "kind": "shot",
+   "chapter": "Five fixes",
+   "type": "2D",
+   "visual": "US map with a chain of mast icons along the coasts and across the interior.",
+   "text": "REAL · AMERICA HAD ONE: LORAN",
+   "from": 21794,
+   "durationInFrames": 138,
+   "beats": []
+  },
+  {
+   "n": 168,
+   "kind": "shot",
+   "chapter": "Five fixes",
+   "type": "2D",
+   "visual": "The masts switch off one by one; a date tag.",
+   "text": "REAL · SWITCHED OFF FEBRUARY 8, 2010",
+   "from": 21932,
+   "durationInFrames": 105,
+   "beats": []
+  },
+  {
+   "n": 169,
+   "kind": "shot",
+   "chapter": "Five fixes",
+   "type": "2D",
+   "visual": "A law page in plain type with a two-year deadline bar.",
+   "text": "REAL · 2018 LAW · A GROUND-BASED BACKUP WITHIN 2 YEARS",
+   "from": 22037,
+   "durationInFrames": 162,
+   "beats": []
+  },
+  {
+   "n": 170,
+   "kind": "shot",
+   "chapter": "Five fixes",
+   "type": "2D",
+   "visual": "Close on the page's first line, six words highlighted one by one.",
+   "text": "\"SUBJECT TO THE AVAILABILITY OF APPROPRIATIONS\"",
+   "from": 22199,
+   "durationInFrames": 143,
+   "beats": []
+  },
+  {
+   "n": 171,
+   "kind": "shot",
+   "chapter": "Five fixes",
+   "type": "2D",
+   "visual": "The deadline bar runs past 2020 to 2026; the mast site is an empty field with survey stakes.",
+   "text": "NOT BUILT",
+   "from": 22342,
+   "durationInFrames": 50,
+   "beats": []
+  },
+  {
+   "n": 172,
+   "kind": "shot",
+   "chapter": "Five fixes",
+   "type": "2D",
+   "visual": "Map of Britain with a mast icon and a figure.",
+   "text": "REAL · U.K., NOVEMBER 2025 · £71 MILLION FOR ITS OWN",
+   "from": 22393,
+   "durationInFrames": 176,
+   "beats": []
+  },
+  {
+   "n": 173,
+   "kind": "shot",
+   "chapter": "Five fixes",
+   "type": "2D",
+   "visual": "Row 5 ticks. The radio beacon hut from the airliner shot.",
+   "text": "5 · KEEP THE OLD STUFF",
+   "from": 22569,
+   "durationInFrames": 68,
+   "beats": []
+  },
+  {
+   "n": 174,
+   "kind": "shot",
+   "chapter": "Five fixes",
+   "type": "2D",
+   "visual": "The Tartu runway: a small beacon mast is installed beside it and the route line on the Baltic map turns solid again.",
+   "text": "REAL · JUNE 2024 · ESTONIA: FLIGHTS BACK WITH A RADIO BEACON",
+   "from": 22636,
+   "durationInFrames": 197,
+   "beats": [
+    {
+     "at": 141,
+     "visual": "The calendar from before: APR 29 to JUN 1.",
+     "text": "ABOUT A MONTH"
+    }
+   ]
+  },
+  {
+   "n": 175,
+   "kind": "shot",
+   "chapter": "The same week, with the fixes",
+   "type": "2D",
+   "visual": "DAYBAR rewinds to DAY 0 with a REPLAY tag; the five fix rows sit ticked at the side.",
+   "text": "REPLAY · ALL FIVE FIXES IN PLACE",
+   "from": 22833,
+   "durationInFrames": 94,
+   "beats": []
+  },
+  {
+   "n": 176,
+   "kind": "shot",
+   "chapter": "The same week, with the fixes",
+   "type": "2D",
+   "visual": "The dusk building and dish from the opening.",
+   "text": "REPLAY · MONDAY, 4:30 p.m.",
+   "from": 22927,
+   "durationInFrames": 198,
+   "beats": [
+    {
+     "at": 52,
+     "visual": "The flow diagram: the list row is struck out, the software stumbles, the upload turns amber.",
+     "text": "THE SAME MISTAKE"
+    }
+   ]
+  },
+  {
+   "n": 177,
+   "kind": "shot",
+   "chapter": "The same week, with the fixes",
+   "type": "2D",
+   "visual": "The CHECK box compares the amber upload with yesterday's, flashes, and holds it. The beam never leaves the dish.",
+   "text": "CHECK: DOESN'T FIT · NOT SENT",
+   "from": 23125,
+   "durationInFrames": 207,
+   "beats": [
+    {
+     "at": 168,
+     "visual": "An inset pops in at the corner: the pager on the nightstand buzzes once.",
+     "text": "SOMEBODY GETS PAGED"
+    }
+   ]
+  },
+  {
+   "n": 178,
+   "kind": "shot",
+   "chapter": "The same week, with the fixes",
+   "type": "3D",
+   "visual": "ORBIT3D: suppose it got out: the satellites turn amber.",
+   "text": "REPLAY · SAY IT SLIPS THROUGH",
+   "from": 23332,
+   "durationInFrames": 63,
+   "beats": []
+  },
+  {
+   "n": 179,
+   "kind": "shot",
+   "chapter": "The same week, with the fixes",
+   "type": "2D",
+   "visual": "The four-pin diagram: three agree, GPS is crossed out; the receiver grid stays green.",
+   "text": "TUESDAY: RECEIVERS STOP LISTENING TO IT",
+   "from": 23395,
+   "durationInFrames": 179,
+   "beats": []
+  },
+  {
+   "n": 180,
+   "kind": "shot",
+   "chapter": "The same week, with the fixes",
+   "type": "2D",
+   "visual": "TOWERS ticking in step, each with the better clock, and long waves from the ground mast reaching them.",
+   "text": "BETTER CLOCKS + A GROUND SIGNAL",
+   "from": 23574,
+   "durationInFrames": 128,
+   "beats": []
+  },
+  {
+   "n": 181,
+   "kind": "shot",
+   "chapter": "The same week, with the fixes",
+   "type": "2D",
+   "visual": "The airliner over the beacon hut; the small airfield under cloud, a plane landing.",
+   "text": "PLANES FLY THE OLD BEACONS",
+   "from": 23702,
+   "durationInFrames": 116,
+   "beats": [
+    {
+     "at": 60,
+     "visual": "PORT3D at full pace, position ticks on.",
+     "text": "THE PORTS NEVER NOTICE"
+    }
+   ]
+  },
+  {
+   "n": 182,
+   "kind": "shot",
+   "chapter": "The same week, with the fixes",
+   "type": "3D",
+   "visual": "ORBIT3D: satellites turn white again; DAYBAR shows only DAY 3.",
+   "text": "A FEW DAYS LATER: GPS IS BACK",
+   "from": 23818,
+   "durationInFrames": 75,
+   "beats": []
+  },
+  {
+   "n": 183,
+   "kind": "shot",
+   "chapter": "The same week, with the fixes",
+   "type": "2D",
+   "visual": "PHONE on a table, blue dot steady; a coffee cup beside it.",
+   "text": "MOST PEOPLE NEVER KNEW",
+   "from": 23894,
+   "durationInFrames": 64,
+   "beats": []
+  },
+  {
+   "n": 184,
+   "kind": "shot",
+   "chapter": "The same week, with the fixes",
+   "type": "2D kinetic",
+   "visual": "One line of type over the calm ring of satellites.",
+   "text": "BORING IS THE GOAL",
+   "from": 23957,
+   "durationInFrames": 93,
+   "beats": []
+  },
+  {
+   "n": 185,
+   "kind": "shot",
+   "chapter": "Thanks for watching",
+   "type": "3D",
+   "visual": "ORBIT3D, calm, slowly turning, all white.",
+   "text": "FREE · EVERYWHERE",
+   "from": 24050,
+   "durationInFrames": 131,
+   "beats": []
+  },
+  {
+   "n": 186,
+   "kind": "shot",
+   "chapter": "Thanks for watching",
+   "type": "2D",
+   "visual": "A long row of everyday icons (phone, tower, tractor, crane, airplane, ambulance light bar), each with a thin thread up to one satellite.",
+   "text": "NOBODY DECIDED TO DEPEND ON IT",
+   "from": 24181,
+   "durationInFrames": 190,
+   "beats": []
+  },
+  {
+   "n": 187,
+   "kind": "shot",
+   "chapter": "Thanks for watching",
+   "type": "2D",
+   "visual": "Like-and-subscribe card with the click demo.",
+   "text": "LIKE & SUBSCRIBE",
+   "from": 24371,
+   "durationInFrames": 70,
+   "beats": []
+  },
+  {
+   "n": 188,
+   "kind": "pause",
+   "chapter": "Thanks for watching",
+   "type": "2D",
+   "visual": "Comment card (clip comment.mp3, 6.72 s): a comment box types itself and is posted.",
+   "text": "QUESTION? IDEA FOR THE NEXT VIDEO? DROP ME A COMMENT",
+   "from": 24441,
+   "durationInFrames": 232,
+   "beats": []
+  },
+  {
+   "n": 189,
+   "kind": "shot",
+   "chapter": "Thanks for watching",
+   "type": "End card",
+   "visual": "The Earth and its ring of satellites, then 20 s of plain end-screen space with the music fading.",
+   "text": "WHAT IF GPS WENT DOWN FOR A WEEK? · SCENARIO: EVERY STEP HAS A REAL DATE · THANKS FOR WATCHING",
+   "from": 24673,
+   "durationInFrames": 648,
+   "beats": []
+  }
+ ]
+}

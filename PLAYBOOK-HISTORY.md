@@ -161,3 +161,16 @@ The record of what each video taught us, in order. **Every rule here has been fo
 - **Build:** 137 shots; full render 8.7 min at 40 fps on the desktop (concurrency 12), two full renders; five Shorts in 19–25 s each.
 - **Spend:** 5,338 credits (≈ $1.07): voiceover 5,322, sound effects 16.
 - **Release:** full video, description and five Shorts in `Videos\Engineered to Fail\16 Solar Superstorm`, mirrored to Google Drive; the owner uploads by hand.
+
+## Lessons from video 17 (GPS down for a week, 14:04)
+
+- **Second what-if, first with a software cause.** A bad upload from the ground system, no adversary. A day bar (DAY 0 to DAY 7) marks every SCENARIO shot; REAL shots carry the gold tag and never the day bar. The script says out loud where it stacks bad luck ("the record is hours").
+- **Run from start to full render without approval stops** (owner, by voice): research, script, voiceover, storyboard and build went ahead; the first owner decision was the full render. Costs were stated before each recording.
+- **Seven parts built in parallel** (`ChA`..`ChG`, 189 shots) from one brief. The 5-hour usage limit stopped all seven mid-run; after the reset each was resumed with a message and finished. Before going on, check which shot files and stills really exist.
+- **One line re-recorded, not the whole part.** The owner rewrote a joke after the proof. The passage (five sentences, cut at paragraph pauses) was recorded alone, two takes, 280 credits, and spliced into `voiceover.wav`. Timings were patched, not re-transcribed: whisperX on the 17 s take, then every later word shifted by the length change (captions, `voiceover.json`, `caption-fixes.json` indexes and times). About 15 minutes instead of a new part and a full re-time. New rule in §5.
+- **Check a joke's arithmetic.** "Tens of thousands of times" thirteen microseconds is still under a second; a billion times is three and a half hours. The owner picked from five options with the numbers worked out.
+- **Owner caught a 2D layering error the stills check passed.** A robot arm was drawn before the parts bin, so it reached behind it. Each still looked plausible alone. New rule in §13: whatever reaches into or over another object is drawn after it.
+- **Sound:** library sounds only, about 130 cues, no new effects.
+- **Build:** 189 shots; full render 9.2–10.1 min at 42–46 fps on the desktop (concurrency 12), two full renders; five Shorts.
+- **Spend:** 6,646 credits (≈ $1.33): voiceover 6,366, the re-recorded passage 280.
+- **Release:** full video, description and five Shorts in `Videos\Engineered to Fail\17 GPS Down`; the owner uploads by hand.

@@ -1,0 +1,285 @@
+S1 Monday afternoon, four thirty, on a Space Force base in Colorado.
+S2 A computer sends a routine update to a satellite twelve thousand miles up.
+S3 The update is wrong.
+S4 Nobody knows.
+S5 Not the operators.
+S6 Not the satellite.
+S7 And by this time tomorrow, the same mistake will be on every GPS satellite there is.
+S8 This week hasn't happened.
+S9 But every piece of it has.
+S10 A bad upload that reached half the constellation before anyone noticed.
+S11 A navigation system that told the world its satellites were a hundred miles from where they really were.
+S12 A backup that failed exactly the way the original did.
+S13 And a full week of silence.
+S14 I'm an engineer, and I like a failure I can study before it happens.
+S15 So let's run the week, day by day, and put a real date on every step.
+S16 And I'll warn you now.
+S17 The things that break are not the things you'd guess.
+S18 GPS is about thirty satellites, twelve and a half thousand miles up.
+S19 Each one carries atomic clocks, and each one does a single job.
+S20 It says: this is where I am, and this is what time it is.
+S21 Over and over.
+S22 Your phone hears at least four of them, compares when each message arrived, and works out where it must be standing.
+S23 Light covers about a foot in a billionth of a second.
+S24 So if one satellite's clock is off by a millionth of a second, you're off by a thousand feet.
+S25 Now here's the part most people never hear.
+S26 The satellites don't know where they are.
+S27 They're told.
+S28 A control station in Colorado tracks every one of them, predicts its orbit and its clock, and sends up a fresh set of numbers.
+S29 About once a day, for each satellite.
+S30 So GPS isn't really thirty satellites.
+S31 It's thirty satellites reading out loud from a script.
+S32 And the script is written on the ground.
+S33 One more thing.
+S34 Because every satellite carries the time, GPS became the world's cheapest good clock.
+S35 Cell towers use it.
+S36 Power companies use it.
+S37 Stock exchanges use it.
+S38 Most of what GPS does for you has nothing to do with a map.
+S39 So.
+S40 Monday.
+S41 The operators retire an old satellite.
+S42 It's routine.
+S43 But the ground software trips over it, and the next batch of numbers comes out wrong.
+S44 Not wildly wrong.
+S45 Wrong in a way that starts small and grows.
+S46 The uploads go out on schedule.
+S47 One satellite, then the next.
+S48 If that sounds invented, here's January 2016.
+S49 The Air Force retired its oldest GPS satellite.
+S50 It was twenty-five years old.
+S51 The ground software mishandled the change, and bad timing data started going up with the routine uploads.
+S52 Fifteen satellites got it, over eight hours.
+S53 The error was thirteen microseconds.
+S54 Thirteen millionths of a second.
+S55 I've sat in meetings that wasted a billion times that, and they could have been an email.
+S56 But GPS promised the time to within forty billionths of a second.
+S57 This was more than three hundred times past the limit.
+S58 And the operators didn't catch it.
+S59 The technical review says they were unaware of the problem until users started calling.
+S60 In 2016, the positions stayed right.
+S61 Only the time was off.
+S62 Ours is the other kind.
+S63 That has happened too.
+S64 April 2014.
+S65 Russia's system, called GLONASS.
+S66 Every satellite started broadcasting bad orbit data at the same moment.
+S67 The positions they announced were wrong by as much as a hundred and twenty miles.
+S68 It lasted about ten hours.
+S69 There was never an official explanation.
+S70 The outside experts' best guess was a software update.
+S71 Tuesday morning.
+S72 The errors have grown past anything a receiver can shrug off.
+S73 Maps drift.
+S74 Some receivers notice and stop listening to GPS.
+S75 Some don't notice.
+S76 And some just lock up.
+S77 In 2014, in one network of about sixty professional receivers, forty percent froze and had to be reset by hand.
+S78 By now the operators know.
+S79 And they have a tool for this.
+S80 Every satellite can be flagged unhealthy, and receivers are built to ignore a satellite that carries the flag.
+S81 So they flag them.
+S82 All of them.
+S83 Think about what that means.
+S84 GPS isn't broken.
+S85 It's switched off, on purpose.
+S86 Because a navigation signal you can't trust is worse than no signal at all.
+S87 Next, they try the backup.
+S88 There's a second control station, in California.
+S89 In our story it runs the same software.
+S90 So it makes the same mistake.
+S91 Europe's system had that exact day, in November 2018.
+S92 A piece of ground equipment restarted with its clock set to 1994.
+S93 They switched to the spare.
+S94 Same malfunction.
+S95 That's the trouble with a backup that's an exact copy.
+S96 It's an exact copy.
+S97 So how long is GPS off?
+S98 I have to be honest here.
+S99 For the real GPS, the record is hours.
+S100 To get a week, I have to stack up bad luck.
+S101 But Europe did that for me.
+S102 July 2019.
+S103 Their system, Galileo, went down in the middle of an upgrade.
+S104 It took three separate failures, all at once.
+S105 Switching to the backup equipment didn't work.
+S106 And by the time they understood the cause, the system had to be brought back up from scratch.
+S107 Six days.
+S108 So that's our number.
+S109 Call it a week.
+S110 Start with the thing everyone expects.
+S111 Your phone.
+S112 Your phone is fine.
+S113 A modern phone doesn't listen to one satellite system.
+S114 It listens to five.
+S115 Take GPS away, and the blue dot barely notices.
+S116 That's the first surprise.
+S117 The device you'd miss the most has four spares.
+S118 Airliners?
+S119 Still flying.
+S120 The FAA kept the old radio beacons and the radar for exactly this.
+S121 In January 2022, a stray transmitter jammed GPS around Denver's airport for thirty-three hours.
+S122 A later study couldn't find any effect on the flights.
+S123 The trouble is the small airports.
+S124 In America, landing approaches that need GPS now outnumber the old radio kind by about four to one.
+S125 A lot of small fields have nothing else.
+S126 In 2024, an airline suspended its route to a city in Estonia for a month.
+S127 GPS there kept getting jammed, and every approach to that runway needed it.
+S128 So on a clear day, the small airports are open.
+S129 On a cloudy day, they're not.
+S130 Ships at sea do fine.
+S131 Navigators still know how to navigate.
+S132 The ports are the problem.
+S133 A big container terminal uses GPS to know where every box is, and the cranes use it to know where they are.
+S134 In one reported case, a GPS problem at an East Coast terminal stopped two cranes and hobbled two more, for seven hours.
+S135 Now it's every big port, for a week.
+S136 They don't close.
+S137 They go manual.
+S138 One expert's estimate: half speed.
+S139 Then the farms.
+S140 It's April.
+S141 More than half of America's corn acres are planted by tractors that steer themselves by satellite.
+S142 Some of them can use the other systems.
+S143 The rest get steered by hand.
+S144 The rows overlap, and planting slows down, in the weeks when it matters most.
+S145 And nine-one-one.
+S146 The call still connects.
+S147 But the location that comes with it can get rougher, and the map in the dispatch center loses its moving dots.
+S148 So dispatchers go back to the oldest question in the business.
+S149 Where are you?
+S150 Wednesday.
+S151 Now the real problem shows up.
+S152 And it has nothing to do with maps.
+S153 A cell tower has to agree with its neighbors on the time, to about a millionth of a second.
+S154 That's how thousands of phones share the same airwaves without talking over each other.
+S155 And the tower gets that time from a GPS antenna.
+S156 When GPS goes quiet, the tower coasts on its own clock.
+S157 Engineers call that holdover.
+S158 A good clock can coast for weeks.
+S159 Most towers don't have a good clock.
+S160 They have a cheap one.
+S161 The best study we have says this.
+S162 For about a day, nothing happens.
+S163 From the second day, calls start to drop when you move from one tower to the next, and data slows down.
+S164 After that, the experts split.
+S165 One said the networks would fail completely in about two weeks.
+S166 Others said something would still be working after a month.
+S167 And the study adds a line I respect.
+S168 This has never happened, so nobody really knows.
+S169 What we do have is 2016 again.
+S170 Those thirteen microseconds set off hundreds of alarms at one British phone company.
+S171 Backup clocks carried the network.
+S172 The bad data was gone in under fourteen hours.
+S173 Clearing the alarms took four days.
+S174 Anyone who has ever been on call knows that ratio.
+S175 Here's the second surprise.
+S176 The two disasters everyone predicts never arrive.
+S177 The power grid stays on.
+S178 The Department of Energy and Homeland Security both said so in 2020, in plain words.
+S179 The grid will continue to operate.
+S180 A generator doesn't need a satellite to spin.
+S181 What the grid loses is its best instruments.
+S182 When a power line fails, the system that pinpoints the break stops working, and a crew has to go and find it.
+S183 The lights stay on.
+S184 The repairs get slower.
+S185 And the stock market keeps trading.
+S186 The exchanges have to stamp every trade to a tiny fraction of a second.
+S187 So they bought atomic clocks.
+S188 The experts agreed: trading goes on.
+S189 And if the clocks ever drifted too far, the regulators would relax the rule before they'd close the market.
+S190 Notice the pattern.
+S191 The people who were told, in writing, that time mattered went out and bought a clock.
+S192 The people who got the time for free, with the antenna, didn't.
+S193 Meanwhile, the slow stuff piles up.
+S194 Containers.
+S195 Deliveries.
+S196 A British study found that factories running on just-in-time deliveries start running out of parts on day one.
+S197 Sunday.
+S198 In Colorado, they've found it.
+S199 The fix is small.
+S200 They usually are.
+S201 And sending it is fast.
+S202 In 2016, once the operators had good data, they re-uploaded fifteen satellites in an hour and a half.
+S203 The whole constellation is an afternoon's work.
+S204 Monday, the flags come off.
+S205 GPS is back.
+S206 One week, almost to the hour.
+S207 Except it isn't over.
+S208 Because some receivers didn't just lose the signal.
+S209 They choked on it.
+S210 April 2019.
+S211 The week counter inside the GPS signal rolled over to zero.
+S212 On schedule.
+S213 Announced years ahead.
+S214 That night, New York City's wireless network went down.
+S215 About ten city agencies depended on it.
+S216 It was out for eleven days.
+S217 And the city's own review said a firmware update would have prevented it.
+S218 So the signal comes back on Monday.
+S219 The last receiver comes back whenever somebody drives out to it with a laptop.
+S220 What does a week like that cost?
+S221 The best American estimate is about a billion dollars a day, and up to half again as much during spring planting.
+S222 But read the fine print.
+S223 That study assumed every satellite system failed, not just GPS.
+S224 It's an average over a month.
+S225 And its own authors call it a rough order of magnitude.
+S226 Britain ran the numbers for seven days.
+S227 Seven point six billion pounds.
+S228 Most of it on the roads, in the ports, and in the emergency services.
+S229 Ours is milder than both, because the other systems stayed up.
+S230 So I'll say billions, and I'll say that I'm guessing.
+S231 Not a catastrophe.
+S232 A very expensive week, caused by a handful of wrong numbers.
+S233 Here's what bothers me.
+S234 Almost none of this needs new science.
+S235 One.
+S236 Check the upload before it goes.
+S237 That was the recommendation after 2016.
+S238 Test the numbers on the ground, before they're sent to a satellite.
+S239 And the ground system itself is old.
+S240 Its replacement was canceled in April 2026, after years of delays and more than six billion dollars.
+S241 Two.
+S242 Don't trust one voice.
+S243 A receiver that hears four systems can notice when one of them is lying.
+S244 Your phone already listens to five.
+S245 A lot of critical equipment listens to one.
+S246 Three.
+S247 Buy the clock.
+S248 A better clock in a cell tower turns a one-day problem into a one-month problem.
+S249 Four.
+S250 Build a backup that isn't a satellite.
+S251 America had one.
+S252 It was called Loran, a chain of radio towers on the ground.
+S253 The Coast Guard switched it off on February eighth, 2010.
+S254 In 2018, Congress passed a law ordering a new ground-based backup within two years.
+S255 It came with six words attached.
+S256 Subject to the availability of appropriations.
+S257 It hasn't been built.
+S258 Britain, meanwhile, put seventy-one million pounds into its own version in 2025.
+S259 Five.
+S260 Keep the old stuff.
+S261 That airport in Estonia got its flights back with an old-fashioned radio beacon.
+S262 It took about a month.
+S263 So run the week again, with all of it in place.
+S264 Monday, four thirty.
+S265 The old satellite is retired.
+S266 The software trips.
+S267 The bad numbers come out.
+S268 And a checker on the ground compares them with yesterday's, sees they don't fit, and refuses to send them.
+S269 Somebody gets paged.
+S270 But say it slips through anyway.
+S271 Tuesday morning, receivers notice that one system disagrees with three others, and they stop listening to it.
+S272 Towers coast on better clocks, with a signal from the ground to keep them honest.
+S273 Planes fly the old beacons.
+S274 The ports never notice.
+S275 A few days later, GPS comes back.
+S276 Most people never knew it left.
+S277 Boring is the goal.
+S278 GPS is free.
+S279 It's everywhere.
+S280 And it almost never fails.
+S281 That's exactly what makes it risky.
+S282 Nobody decided to depend on it.
+S283 It was just always there.
+S284 If this was useful, please like and subscribe.
+S285 Thanks for watching.

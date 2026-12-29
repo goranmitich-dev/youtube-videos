@@ -1,0 +1,57 @@
+TITLE
+What If GPS Went Down for a Week?
+
+DESCRIPTION
+Monday afternoon, on a Space Force base in Colorado, a computer sends a routine update to a GPS satellite. The update is wrong, and nobody knows. By this time tomorrow, the same mistake is on every GPS satellite there is.
+
+This week hasn't happened. But every piece of it has: a bad upload that reached fifteen satellites in 2016, a system that put its satellites a hundred miles off in 2014, a backup that failed the same way as the original in 2018, and six days of silence from Europe's Galileo in 2019. This video runs the week day by day, as an engineer's pre-mortem, and puts a real date on every step. The things that break are not the things you'd guess. Then it runs the same week again with five fixes in place.
+
+Everything marked SCENARIO on screen is a what-if. Everything marked REAL happened.
+
+Chapters
+0:00 Monday, 4:30 p.m.
+0:56 How GPS really works
+2:06 The upload nobody caught
+3:34 Day 1: GPS is switched off
+5:24 Phones, planes, ports and farms
+7:23 The real problem: time
+8:35 What doesn't break
+9:45 The fix, and the long tail
+10:40 What a week costs
+11:22 Five fixes
+12:41 The same week, replayed
+
+Sources
+- Kovach et al. (2016), the January 2016 GPS timing anomaly: https://archive.gps.gov/systems/gps/performance/2016-UTC-offset-anomaly-impact.pdf
+- Chronos Technology, "The 26 January 2016 GPS Event": https://rntfnd.org/wp-content/uploads/26-January-2016-GPS-Event.pdf
+- GPS World on GLONASS, April 2014: https://www.gpsworld.com/the-system-glonass-in-april-what-went-wrong/
+- EUSPA on the July 2019 Galileo outage: https://www.euspa.europa.eu/newsroom-events/news-archive/galileo-initial-services-have-now-been-restored
+- RTI International for NIST (2019), "Economic Benefits of the Global Positioning System": https://www.rti.org/publication/economic-benefits-global-positioning-system-gps
+- London Economics (2023), the cost to the UK of losing satellite navigation: https://assets.publishing.service.gov.uk/media/652eb0446b6fbf000db7584e/20231018_London_Economics_Report_GNSS.pdf
+- UK Government Office for Science (2018), "Satellite-derived Time and Position" (Blackett review): https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/676675/satellite-derived-time-and-position-blackett-review.pdf
+- DHS (2020), report to Congress on backups to GPS: https://www.cisa.gov/sites/default/files/publications/report-on-pnt-backup-complementary-capabilities-to-gps_508.pdf
+- CISA (2022), GPS interference at Denver: https://www.cisa.gov/sites/default/files/2023-02/CISA-Insights_GPS-Interference_508.pdf
+- New York City, NYCWiN incident assessment (2019): https://www.nyc.gov/assets/home/downloads/pdf/office-of-the-mayor/nycwin-incident-assessment.pdf
+- gps.gov on the 2019 week number rollover: https://www.gps.gov/news/gps-week-number-rollover
+- USDA (2023) on self-steering tractors: https://ers.usda.gov/amber-waves/2023/april/most-row-crop-acreage-managed-using-auto-steer-and-guidance-systems
+- Finnair (2024) on the Tartu flights: https://www.finnair.com/in-en/flight-information/travel-updates/finnair-suspends-flights-to-tartu-for-a-month-3383256
+- US Space Force (2026) on ending the new GPS ground system: https://www.spaceforce.mil/News/Article-Display/Article/4465024/ussf-terminates-program-for-the-global-positioning-system-next-generation-opera/
+- GAO-27-107676 (2026): https://www.gao.gov/products/gao-27-107676
+- Loran-C shut down (Federal Register, 2010): https://www.govinfo.gov/content/pkg/FR-2010-01-07/html/2010-84.htm
+- 49 U.S. Code 312, the 2018 backup timing law: https://www.law.cornell.edu/uscode/text/49/312
+- UK government (2025) on its ground-based backup: https://www.gov.uk/government/news/landmark-government-investment-to-safeguard-the-essential-signals-we-all-rely-on
+
+The real GPS has never been down for more than hours. To get a week, the scenario stacks up bad luck, and says so. The experts don't agree on how long cell networks would last, and the cost figures are rough.
+
+All visuals are original diagrams and 3D illustrations, not footage or photos.
+
+Music: "Echoes of Time v2" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
+
+Narration voice is AI-generated.
+
+Have a question about this video, or an idea for the next one? Drop me a comment. I love to hear from viewers.
+
+#GPS #WhatIf #EngineeringFailure
+
+TAGS
+Engineered to Fail, GPS, GPS outage, what if GPS failed, GPS down, satellite navigation, GNSS, Galileo outage 2019, GLONASS 2014, GPS 2016 anomaly, atomic clocks, cell towers, timing, holdover, Loran, eLoran, Space Force, week number rollover, what if, engineering failure, pre-mortem, software bug, single point of failure

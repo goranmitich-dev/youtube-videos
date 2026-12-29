@@ -26,6 +26,7 @@ Every topic idea for the channel in one place, so it doesn't live only in old ch
 | 14 | max737 | real | Boeing 737 MAX / MCAS |
 | 15 | titan | real | Titan submersible (OceanGate), 2023 |
 | 16 | solarstorm | what-if | A solar superstorm hits tomorrow |
+| 17 | gpsdown | what-if | GPS goes down worldwide for a week (cause: a bad upload from the ground control system) |
 
 ## List A: Real failures (documentaries)
 
@@ -50,7 +51,6 @@ Format rules (playbook): every step in the chain is a real event, any adversary 
 |---|---|
 | **What If the Cloud Went Down for a Week?** | CrowdStrike outage (July 2024), AWS us-east-1 outages. Hospitals, airlines, payments, smart locks. |
 | **What If Every Computer's Clock Broke at Once?** | Year 2038 bug; Y2K, GPS week rollover (2019), Zune freeze (2008), Cloudflare leap second (2017). Built-in countdown. |
-| **What If GPS Went Dark for a Week?** | Galileo six-day outage (2019), 13-microsecond GPS timing error (2016), Baltic jamming. Banks, cell towers and grids run on GPS time. |
 | **What If a Major Dam Failed Above a City?** | Oroville (2017), Derna (2023), Banqiao (1975). An accident, not an attack. |
 | **What If One Software Glitch Grounded Every Plane in America?** | FAA NOTAM outage (Jan 2023), Southwest meltdown (Dec 2022). |
 | **What If the Internet's Undersea Cables Were Cut?** | Tonga eruption (2022), Red Sea and Baltic cable breaks. Cause natural or unnamed. |
