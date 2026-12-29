@@ -169,6 +169,18 @@ The shared base is `src/gimli/three/World.tsx` (Scene3D, CameraSpec, toScreen) a
 
 2D "scene" art (SVG, not 3D) in grid: `Street`, `Car`, `ControlRoom`, `Kitchen`, `WallClock`, `Snow` (src/grid/scenes.tsx:57, :172, :208, :297, :280, :17); `Room`, `Thermostat`, `LightSwitch`, appliances (src/grid/interiors.tsx:15, :219, :242); `DominoRow`, `DominoField` (src/grid/dominoes.tsx:13, :94). Hyatt: `HotelExterior`, `CityMap`, `Memorial` (src/hyatt/scenes.tsx:32, :174, :218).
 
+### Photoreal 3D (Blender), from the Titan pilot (2026-12-28)
+
+Built by script; see playbook §7a.
+
+| Part | Where | Notes |
+|---|---|---|
+| Helper library | `blender/lib/e2f.py` | Cycles setup, `lathe`/`box`/`prism`/`text` meshes, materials (`mat_carbon`, `mat_cutface`, `mat_metal`, `mat_paint`, `mat_concrete`, `mat_glass`, `mat_emission`), `area_light`, orbit camera `Rig`, `pop`/`pop_out`/`visible`/`move` animation helpers |
+| Render helper | `blender/render.py` | `--frames` or `--range`, `--scale`, `--samples`, `--device GPU`; frame files use the video's frame numbers |
+| Pod render script | `blender/cloud/pod_render.sh` | One command on a rented Linux GPU pod: install, build, render, encode, log |
+| Workshop set | `blender/titan_pilot/build.py` | Concrete floor, navy walls, tube lights, drums, crate, painted steel cradles; the Titan hull (carbon cylinder, titanium rings and domes, 18 bolts per end, window, inspection tag) and a layered wall slice that buckles |
+| Assembly example | `src/pilot/TitanPilot.tsx` | Plays a Blender clip under the video's captions and sound; includes a side-by-side composition for comparing old and new |
+
 ## 4. 2D components
 
 Newest and best to copy: `grid/ui.tsx` (superset of vasa/gimli ui.tsx and the one later videos import), `soyuz11/shots/common.tsx` and `kit.tsx` (identical in molasses), `soyuz11/shots/parts.tsx`, `surfside/shots/cards.tsx`.

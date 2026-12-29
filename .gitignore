@@ -11,3 +11,5 @@ public/*/voiceover.wav
 review/
 out/grid-stills*/
 scripts/tmp/
+# Blender renders (remade from blender/<video>/build.py)
+public/*/r3d/

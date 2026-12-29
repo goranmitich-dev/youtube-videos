@@ -30,6 +30,7 @@ The ones that cost us a redo when forgotten. Details are in the sections below.
 13. **Keep the notes current:** update `CHANNEL-LOG.md` at each milestone, and fold each video's lessons into this playbook when it wraps (§15).
 14. **Chapter titles are for viewers:** name what happens in each chapter; never production labels such as "Hook", "What we're doing" or "End" (§11).
 15. **One version per video, and upload only the latest:** one session builds a video. Before any upload, check that the file was rendered after the last approved change to `src/<video>`; never send a draft prepared before the owner's notes (§11).
+16. **Photoreal 3D hero shots are built in Blender and rendered on a rented GPU** (owner approved the look 2026-12-28). Stills and previews run on the desktop; full-size frames go to a RunPod RTX 4090. **Ask the owner before starting a pod** (it spends their balance), and terminate it when the clip is downloaded (§7a).
 
 ## 1. The channel: what we make
 
@@ -187,6 +188,32 @@ The full guide is `narration/vasa/style-guide.md`. In short:
 - **Don't leave an empty hole.** A see-through cutaway of an empty space reads as a blank pit; put something in it, and make the thing the narration names appear on its word.
 - **Redesigns: mock-ups first.** For a diagram the owner calls plain, build 2–3 labeled options (OPTION A/B/C banners) as full-size stills (`--scale=1`), with start and end frames.
 
+## 7a. Photoreal 3D hero shots (Blender)
+
+**Approved by the owner on 2026-12-28** ("Approve the look") after a pilot of Titan shots 27–30. The reference for the look is Tivano's "The Deadly Rooms Under the World's Great Bridges" (YouTube `Id0A5zC_t90`): photoreal materials, soft lighting, shallow depth of field, labels standing in the scene. The owner's condition: **scripts, approvals and the rest of the workflow stay as they are**; only the animation changes. The approval covers 3D hero shots. Which shots of a video get this treatment is decided at the storyboard, with the owner.
+
+- **How it fits:** Remotion still assembles the video (captions, sound, 2D shots, timeline). Blender renders the photoreal shots to a clip, and the shot plays that clip with `OffthreadVideo` under the usual captions (`src/pilot/TitanPilot.tsx` is the example).
+- **Scenes are built by script, never by hand.** Each sequence has a folder `blender/<video>_<name>/` with `build.py` (builds the whole scene and saves a `.blend` in `out/`) and `cues.json` (the word frames it animates to, exported from the video's `data.ts`). Frame numbers are the video's own, minus `cues.first`, so a move lands on its word exactly as in Remotion.
+- **Shared parts:** `blender/lib/e2f.py` (Cycles settings, lathe/box/prism/text meshes, procedural carbon, metal, paint, concrete and glass materials, lights, the orbit camera rig, pop-in helpers) and `blender/render.py` (frames or a range, scale, samples, CPU or GPU; skips frames that exist).
+- **Commands (desktop, Git Bash):**
+  - `B="/c/Program Files/Blender Foundation/Blender 5.3/blender.exe"`
+  - Build: `"$B" -b --factory-startup -P blender/<seq>/build.py -- out/<seq>/<seq>.blend`
+  - Stills: `"$B" -b out/<seq>/<seq>.blend -P blender/render.py -- --out out/<seq>/stills --frames 20,120,300 --scale 50 --samples 16 --overwrite`
+- **Work in this order:** (1) stills at half size, tiled into one sheet, until the look is right (about 3–6 s each on the desktop); (2) stills at every animation key moment, because a wrong pose only shows there; (3) the full range on a GPU pod; (4) flicker-check on the assembled clip. The only jumps should be cuts.
+- **Rendering:** the desktop has no graphics card, so Cycles runs on the CPU there: 5.0 s per half-size frame, 18.7 s per full-size frame. A RunPod RTX 4090 pod renders the same full-size frame in **0.61 s** (24 samples, OptiX) at $0.90 an hour: the 670-frame pilot took 6 min 52 s and cost $0.13 with setup.
+- **Running a pod:** `blender/cloud/pod_render.sh <seq> <range>` does everything on the pod (installs Blender, builds, renders, encodes an mp4, logs times). Upload only the `blender/` folder (a few small files), and download the mp4 and logs. The SSH key is `~/.ssh/runpod_ed25519` on the desktop; its public half is saved in the owner's RunPod account. Connect with the "SSH over exposed TCP" line from the pod's Connect tab.
+- **Pods spend the owner's money.** Before deploying, show the owner the exact pod and hourly price and wait for a yes. When the clip is downloaded, **Stop** the pod and then **Terminate** it (a running pod has no Terminate button), and check that the Pods page is empty. The owner signs in to RunPod themselves; never type their password or payment details.
+- **Look rules learned on the pilot:**
+  - Everything is procedural: no downloaded models or textures so far. Ask before adding an asset library.
+  - Keep exposure moody: a dark floor (albedo about 0.03–0.09) and modest light power. The first pass clipped to white and looked like plastic.
+  - Floor joints are straight saw cuts. Voronoi cracks read as giant tiles.
+  - Carbon weave must be fine and low-contrast, or it reads as a checkerboard.
+  - Labels are 3D text standing in the scene, in the top part of the frame (captions own the bottom), with the script's wording only. Small print works better as a physical object, such as the inspection tag on the Titan window, than as floating letters.
+  - Parts enter from outside the frame. A part that appears in view is a one-frame pop, and flicker-check flags it.
+  - Put out-of-focus set dressing behind the subject so the background isn't empty.
+  - Fonts: Arial Bold on Windows and Liberation Sans Bold on the pod (same letter widths). The sensitivity rules in §12 apply as always.
+- **Not decided yet:** buying a graphics card for the desktop. An RTX 5060 was estimated (not measured) at 2–3 s per frame, and Dell allows at most a 165 W card and only with the 360 W power supply.
+
 ## 8. Sound
 
 - **Music:**
@@ -277,6 +304,7 @@ A Claude session runs every step on the machine it was started on: a cloud sessi
 | Transcription and alignment | Anywhere: the cloud is about as fast | whisperX medium (`transcribe.sh`; on the desktop through `scripts/nosk-run.py`, `transcribe.ps1`) | desktop: 9.5 min of voice in 4.9 min (≈ 1.9× realtime); AI race 11.2 min in 4.5 min (2.5×). Cloud (4 cores): Titan 11.4 min in 6.1 min (1.85×) |
 | Storyboard and timeline | Anywhere | `storyboard.py` | seconds |
 | 3D/2D build | Desktop | Batch stills after each chapter (`stills.mjs`) | ≈ 2.4 s per still (Key Bridge: 3.6 s) |
+| Photoreal 3D shots (Blender, §7a) | Stills and previews: desktop. Full-size frames: **RunPod RTX 4090 pod** (ask the owner first) | `blender/render.py`; `blender/cloud/pod_render.sh` on the pod | desktop CPU: 5.0 s/frame at half size, 18.7 s at full size; RTX 4090 pod: 0.61 s/frame at full size ($0.90/hr; 670 frames in 6 min 52 s for $0.13) |
 | Chapter and full renders | **Desktop** | `--concurrency=12`, one job at a time | 36–41 fps; 737 MAX and Titan (light toon 3D, mostly 2D) 50–52 fps; heavy 3D (AI race track and region) 26 fps (cloud: 4.8–11.5 fps) |
 | Fixes after review | Desktop | Re-render only the changed `--frames` range; audio-only changes as `--codec=wav` + mux | wav for a whole video: 3 min 49 s (cloud: 5–6 min) |
 | QA scripts | Where the render is | flicker-check and zfight-check on the render; zfight test on 96 frames before a full re-render | 19 heat maps in ≈ 40 s |

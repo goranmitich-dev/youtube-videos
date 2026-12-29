@@ -50,6 +50,7 @@ import { SolarStormCompositions } from "./solarstorm/SolarStormVideo";
 import { SolarStormShortCompositions } from "./solarstorm/Shorts";
 import { SolarPreviews } from "./solarstorm/three/Preview";
 import { SolarKitPreviews } from "./solarstorm/shots/KitPreview";
+import { PilotCompositions } from "./pilot/TitanPilot";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -108,6 +109,7 @@ export const RemotionRoot: React.FC = () => {
       <MolShortCompositions />
       <KbShortCompositions />
       <RaceShortCompositions />
+      <PilotCompositions />
     </>
   );
 };
