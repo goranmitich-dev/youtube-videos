@@ -51,6 +51,10 @@
 - 2026-12-29: polished launch pad sheet (18 views) sent beside the earlier one (12 views). **Owner approved the new launch pad set** (reply: "Approve the new pad", to "Do you approve the new launch pad set?"). **All four sets are now approved.** Flagged to the owner and still to tone down in the build: streaks around the fireball, lumpy hotfire steam, faint outlines of the lost machines. Next gate: a previs video per chapter.
 - 2026-12-29, after the approval: the pad job finished with touch-ups in five places (final sheet `out/newglenn/sets/pad_sheet_v6.png`, sent to the owner): fireball streaks cut from 16 to 7 and dimmed; outlines of the lost machines brighter; hotfire close view now looks along the trench with the flame in tongues; crane view turned to drop a flood mast and two vans; denser scrub. The first two are items flagged to the owner at approval. Not a new gate: the owner sees every pad shot again in the previs. Still weak (to work on in the previs shots): lumpy hotfire steam, a dark lobe in the fireball, the heavy foot of the main smoke column.
 
+## Previs (chapter by chapter)
+
+- 2026-12-29: **chapter 4 ("The engine: elegant and slightly terrifying", 19 shots, 101 s) previs sent** to the owner: `out/newglenn/newglenn-previs-ch04-engine.mp4` (quarter-size Blender frames enlarged, real narration and captions). Built by `blender/newglenn/ch04.py` with the shared `seq.py`; `bash blender/newglenn/previs.sh ch04`. Measured: 33.6 min for 3,044 frames on the desktop (0.66 s/frame), 1.1 min to assemble. flicker-check: 12 hits, all camera cuts. Narration sync checked against the voiceover (0.0 s offset). Waiting for the owner: notes or approval of this chapter.
+
 ## Standing approval: RunPod pod starts (video 18)
 
 - 2026-12-28, owner, typed, in answer to "Do you want to give a standing approval for pod starts, and if so, at what hourly price and total cap?": **"RTX 4090 pods up to $1.00 an hour, $10 total"**
