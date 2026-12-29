@@ -37,3 +37,12 @@
 | 2026-12-28 | Voiceover, four parts (Davith, eleven_v4; flow `mIGr82bPKCC4ZeRdm4bw`) | 5,620 | 1.12 |
 | 2026-12-28 | Voiceover date patches, three short takes (171 + 157 + 124) | 452 | 0.09 |
 | | **Total (cap 15,000; voiceover cap 12,000)** | **6,072** | **1.21** |
+
+## Standing approval: RunPod pod starts (video 18)
+
+- 2026-12-28, owner, typed, in answer to "Do you want to give a standing approval for pod starts, and if so, at what hourly price and total cap?": **"RTX 4090 pods up to $1.00 an hour, $10 total"**
+- What it covers (my reading): for this video, RTX 4090 pods priced at $1.00 an hour or less may be started without asking each time, until the pod spend for the video reaches $10 in total. Anything else (another GPU, a higher price, past $10) needs a new yes.
+- Unchanged: nothing goes to a pod until the owner has approved the previs for those frames; the owner signs in to RunPod themselves; every pod is stopped and terminated when its clip is downloaded; each start and its cost is reported and logged below.
+
+| Date | Pod | Price/hr | Minutes | Cost | Running total |
+|---|---|---|---|---|---|
