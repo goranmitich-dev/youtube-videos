@@ -36,7 +36,8 @@
 |---|---|---|---|
 | 2026-12-28 | Voiceover, four parts (Davith, eleven_v4; flow `mIGr82bPKCC4ZeRdm4bw`) | 5,620 | 1.12 |
 | 2026-12-28 | Voiceover date patches, three short takes (171 + 157 + 124) | 452 | 0.09 |
-| | **Total (cap 15,000; voiceover cap 12,000)** | **6,072** | **1.21** |
+| 2026-12-29 | Sound effects, seven, one take each (eleven_text_to_sound_v3, 8 credits each; under the standing approval for sound effects under $1): night coast ambience, static-fire roar from a distance, explosion across water, window rattle, cryogenic vent hiss, hydraulic transporter, brass marker tap | 56 | 0.011 |
+| | **Total (cap 15,000; voiceover cap 12,000; music and sound effects 56 of 2,000)** | **6,128** | **1.22** |
 
 ## Sets (stills sheets)
 
@@ -97,6 +98,8 @@
 - 2026-12-29: **previs approved by the owner, all ten chapters**, on the list of the ten current clips (ch01 v2, ch02 v2, ch03, ch04 v3, ch05 v3, ch06 v2, ch07 v4, ch08 v3, ch09 v2, ch10 v3): "Approve all ten". Full-size frames of every chapter may now go to a pod under the standing approval below.
 - 2026-12-29: **title card built and sent** (it was black in the approved previs): chapter 1's last shot (shot 10, frames 1310–1416, 3.6 s, music only) is now the night pad from farther back with a slow push (`ch01.py`, scene `pad_title`, 107 new frames) under 2D lettering "NEW GLENN / ONE VALVE, ONE LAUNCH PAD" (`src/newglenn/shots/Title.tsx`, the channel's title style). Still `out/newglenn/sets/title_card_previs.png` and clip `out/newglenn/newglenn-previs-ch01-opening-v3.mp4` sent. Waiting for the owner; these 107 frames stay off the pod until then.
 - 2026-12-29: **title card approved by the owner**, on the still and the chapter 1 version 3 clip: "Approve the title". Its 107 frames (chapter 1, 1310–1416) may go to the pod.
+- 2026-12-29: **facts checked again before the final render** (two web searches): New Glenn has not flown since the explosion; the newest reports still give January 2027 (one unofficial planning date, no earlier than January 22); nothing newer than Blue Origin's August update on the cause (the main oxygen valve on one BE-4; the rest of the fault tree still open). The script already says this and quotes no date, so no line changes.
+- 2026-12-29: **sound built** (`src/newglenn/sound.ts`, `Video.tsx`): music "Echoes of Time v2" (Kevin MacLeod) looped and leveled, 101 sound cues. 26 library sounds reused; seven made new for the moments the library did not fit (night coast, static-fire roar, far blast, window rattle, cryogenic vent, transporter, brass tap; 56 credits, in the spend log). Explosion sounds are used because nobody was hurt (playbook: none at a deadly accident). The two recorded card lines were 2 dB louder than the narration and are turned down to match. Not judged by ear: the owner hears it in the full video.
 
 ## Standing approval: RunPod pod starts (video 18)
 
@@ -108,3 +111,4 @@
 |---|---|---|---|---|---|
 | 2026-12-29 01:21–01:31 | RTX 4090 ×1, "render-ch04" (PyTorch template, 50 GB disk): chapter 4 frames 0–378 (shots 31–33, approved previs) at full size; stopped and terminated, Pods page empty | $0.90 | 10 | $0.11 (balance $9.86 → $9.75) | $0.11 |
 | 2026-12-29 14:06– | RTX 4090 ×1, "render-newglenn" (id lrgocg2rzvan3i, Secure cloud, PyTorch template, 100 GB disk): all ten chapters at full size, previs approved ("Approve all ten"); the new title shot (chapter 1 frames 1310–1416) held back until its previs is approved. Started under the standing approval after the 4090 was out of capacity for about 25 minutes. RunPod balance before the start: $9.73 | $0.90 | running | | |
+| 2026-12-29 14:45– | RTX 4090 ×1, "render-newglenn-2" (id s5joeinj3cyxez, Secure cloud, PyTorch template, 100 GB disk): chapters 8, 10 and 1 (with the approved title shot), so the two pods share the work and the render ends about 2.5 hours sooner for the same pod-hours. Started under the standing approval (my reading: it prices each pod, and the $10 total is the cap). The first pod keeps chapters 4, 9, 2, 6, 7 and 5 (its jobs for 8, 10 and 1 were reserved so it skips them). RunPod balance at this start: $9.22 | $0.90 | running | | |

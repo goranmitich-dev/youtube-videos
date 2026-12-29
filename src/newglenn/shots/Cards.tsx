@@ -127,6 +127,8 @@ export const NewGlennCards: React.FC<{ from?: number; to?: number; backdrop?: (h
 );
 
 const CLICK_FRAMES = 30;
+/** The recorded card lines measure about 2 dB louder than the narration (-14.8 against -16.7 LUFS in the mix); this brings them level. */
+const CARD_VOICE = 0.8;
 
 /** The sound of the card shots, on the video's clock: the two recorded clips and the cursor clicks. */
 export const NewGlennCardAudio: React.FC<{ from?: number; to?: number }> = ({ from = 0, to = Infinity }) => {
@@ -135,12 +137,12 @@ export const NewGlennCardAudio: React.FC<{ from?: number; to?: number }> = ({ fr
     <>
       {inRange(REMIND_FROM + REMIND_VO_DELAY, REMIND_FRAMES) ? (
         <Sequence name="Voiceover: like and subscribe" from={REMIND_FROM + REMIND_VO_DELAY} durationInFrames={REMIND_FRAMES} layout="none">
-          <Audio src={staticFile("newglenn/remind.mp3")} />
+          <Audio src={staticFile("newglenn/remind.mp3")} volume={CARD_VOICE} />
         </Sequence>
       ) : null}
       {COMMENT_STARTS.filter((k) => inRange(k, COMMENT_FRAMES)).map((k) => (
         <Sequence key={k} name="Voiceover: drop me a comment" from={k} durationInFrames={COMMENT_FRAMES} layout="none">
-          <Audio src={staticFile("newglenn/comment.mp3")} />
+          <Audio src={staticFile("newglenn/comment.mp3")} volume={CARD_VOICE} />
         </Sequence>
       ))}
       {cardClicks()
