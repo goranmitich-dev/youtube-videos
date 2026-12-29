@@ -15,12 +15,17 @@
 - Nobody was hurt, so the deaths rules (playbook §12) don't apply. Real companies and people appear only through their own statements. No logos.
 - The owner releases by hand; YouTube gets the full video only. No uploads. No thumbnails unless asked.
 - Comment call to action after the mid reminder and before the end card: reuse the Titan clip (no cost).
+- **Storyboard (owner, by voice, 2026-12-28):** "Since this is our first video being created with our new 3D capabilities, I would really like to lean in on some visually appealing and interesting portions that we can do in the storyboard." Plan the storyboard around a few showpiece 3D sequences (for example the engine cutaway, the hotfire, the pad before and after) and point them out when the storyboard goes for approval.
 - Sound effects under $1 (about 5,000 credits) need no ask (owner, 2026-12-27); log the spend here; the 2,000-credit cap still applies.
 
 ## Approvals
 - 2026-12-28: research checked at the primary sources (Blue Origin's two news pages, Dave Limp's posts); 13 corrections recorded in `research.md`. Script written (about 1,950 words, about 11:00 of narration) and fact-checked. **Waiting for the owner: script approval.** Estimated voiceover cost, stated with the script: about 5,400 credits (≈ $1.08). Nothing recorded, no credits spent.
 
+- 2026-12-28: **owner approved the script** (button reply: "Approve the script"). The voiceover cost had been stated with the script (about 5,400 credits ≈ $1.08, "once you approve"), so recording goes ahead.
+- 2026-12-28: voiceover recorded (5,620 credits ≈ $1.12; about 5,400 was stated), joined (11:31), timed and aligned to the script. **Waiting for the owner: voiceover approval.**
+
 ## Spend log
 | Date | Item | Credits | ≈ $ |
 |---|---|---|---|
-| — | nothing spent yet | 0 | 0 |
+| 2026-12-28 | Voiceover, four parts (Davith, eleven_v4; flow `mIGr82bPKCC4ZeRdm4bw`) | 5,620 | 1.12 |
+| | **Total (cap 15,000; voiceover cap 12,000)** | **5,620** | **1.12** |

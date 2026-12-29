@@ -12,14 +12,14 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 - [x] Primary source read (no official report exists: Blue Origin's own pages and its CEO's posts, read 2026-12-28); corrections recorded in `research.md`
 - [x] `script.md`: hook, framing, chapters, syndrome chapter, two like-and-subscribe lines, the comment call to action (after the mid reminder and before the end card), end line; length at ~175–180 wpm
 - [x] Sensitivity rules written in the script header, if people died (§12): nobody was hurt; the video's own rules are in the header
-- [ ] **Script approved**
+- [x] **Script approved** (2026-12-28: "Approve the script")
 
 ## 3. Voiceover (§5)
-- [ ] `narration-full.txt`, `tts/part*.txt` and `tts/remind.txt` (numbers spelled as said)
-- [ ] Cost estimate given in credits and dollars (~0.5 credit per character)
-- [ ] Recorded (Davith, eleven_v4, one flow), downloaded, joined with 0.65 s gaps
-- [ ] Transcribed (desktop if available, through `timed.mjs`), numbers realigned, aligned to the script; differences checked
-- [ ] `voice.md`, spend log in `approvals.md`, `CHANNEL-LOG.md` updated
+- [x] `narration-full.txt`, `tts/part*.txt` and `tts/remind.txt` (numbers spelled as said)
+- [x] Cost estimate given in credits and dollars (~0.5 credit per character): about 5,400 stated; 5,620 spent
+- [x] Recorded (Davith, eleven_v4, one flow), downloaded, joined with 0.65 s gaps (11:31)
+- [x] Transcribed (desktop if available, through `timed.mjs`), numbers realigned, aligned to the script; differences checked (three words timed by hand, `caption-fixes.json`)
+- [x] `voice.md`, spend log in `approvals.md`, `CHANNEL-LOG.md` updated
 - [ ] **Voiceover approved**
 
 ## 4. Storyboard (§6)

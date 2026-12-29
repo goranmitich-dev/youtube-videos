@@ -1,0 +1,38 @@
+Four days after the explosion, the CEO made a promise in public. Quote: "We will fly again before the end of this year."
+
+Look at the calendar. Four days in, nobody knew the cause. The wreckage was still on the pad. And the last time a rocket wrecked a pad on that coast, in twenty sixteen, the pad took about fifteen months to come back.
+
+To be fair, the plan behind the promise was clever. Blue Origin decided not to rebuild what it had lost. It was already designing a simpler way to work: join the stages lying down in the hangar, roll the rocket out, and let a crane stand it up. No transporter-erector at all.
+
+So the explosion destroyed a machine they were planning to retire anyway. They skipped ahead. That's good crisis management. Don't rebuild the old thing if you already know what the new thing is.
+
+Meanwhile, the investigation moved. On June thirtieth, the company said early analysis pointed to the bottom of the first stage. That's where the engines are.
+
+On August fifth, it named the spot. Quote: "The anomaly originated at the main oxygen valve on one of the B E four engines."
+
+A main oxygen valve does what the name says. It's the gate that lets liquid oxygen into the engine. It works at about three hundred degrees below zero, it has to move exactly on cue, and startup is when it moves.
+
+The fix, the company said, was "small modifications to the valve." By November tenth, the modified valve had passed its qualification tests.
+
+And the promise? In early November, news outlets reported an internal memo that moved the return to January twenty twenty-seven. The reported reason was a summer of bad weather at the pad.
+
+As I record this, in the last days of December twenty twenty-six, New Glenn hasn't flown since April. No launch date has been announced. At the pad, crews are still lifting sections of a new tower into place.
+
+Seven months. For a wrecked launch pad, honestly, that's fast. It just isn't what was promised.
+
+And the customers? In December, Amazon ordered a hundred and twenty more launches. The same month, Blue Origin said it had raised more than ten billion dollars from outside investors.
+
+The market, apparently, has read worse post-mortems.
+
+Now the part every honest post-mortem needs. What we don't know.
+
+We don't know why the valve failed. The company has said where the failure started. It hasn't said what the valve did, or why.
+
+We don't know which engine it was. Or how one valve became the loss of the entire rocket.
+
+We don't know if the investigation is finished. The company expected to close it in November. As I record this, it hasn't published a final word.
+
+And everything we do know comes from the company that owns the rocket. That doesn't make it wrong. Blue Origin has every reason to get this right, because its next rocket depends on the answer. But "we investigated ourselves" is a sentence that always deserves a second reader.
+
+One more thing. Those nine corrective actions from April? They were for the upper stage. A different part of the rocket entirely. The paperwork that cleared New Glenn to fly was correct. It just wasn't about this.
+

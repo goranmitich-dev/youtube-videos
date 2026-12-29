@@ -1,5 +1,7 @@
 # New Glenn: One Valve, One Launch Pad (working title)
 
+**Approved by the owner on 2026-12-28** ("Approve the script"). After approval, only the layout of the two reminder sections changed, to match the earlier videos: the mid-video reminder and both comment lines are reused recordings (notes in brackets), and the closing reminder is read with the narration. The only wording change is "please" added to the closing reminder.
+
 **Story:** In May 2026 Blue Origin's New Glenn rocket is cleared to fly again after a failed launch. Six days later it explodes on the pad during a routine engine test. Nobody is hurt, but the pad is the company's only one. The company traces the start of the failure to one valve on one of seven engines, promises to fly again "before the end of this year", and doesn't. The post-mortem is about the project around the valve: one pad, a test run on equipment that couldn't be replaced, a sign-off that covered the last failure, and a date promised before the cause was known.
 **Length:** about 1,950 words of narration, about 11:00 at ~177 words per minute; with the short pauses, both reminders and both comment clips about 11:45, then the 20 s end screen (about 12:05 in all).
 **Narrator:** first person, a 38-year-old engineer. Calm, dry humor, never preachy. Same voice (Davith).
@@ -109,9 +111,7 @@ Blue Origin kept the cargo off. That might be the best engineering decision in t
 
 ## 7. First reminder (5:14 – 5:28)
 
-*[Own clip, with the like-and-subscribe demo.]* If you're liking this video, please hit like and subscribe. It's a free way to support this channel.
-
-*[Comment clip, with the comment card: "Have a question about this video, or an idea for our next video? Drop me a comment! I love to hear from our viewers!" Reused recording, no cost.]*
+*[Like-and-subscribe reminder clip, with the demo: "If you're liking this video, please hit like and subscribe. It's a free way to support this channel." Then the comment clip, with the comment card: "Have a question about this video, or an idea for our next video? Drop me a comment! I love to hear from our viewers!" Both are reused recordings, played in a hold after section 6, at no cost.]*
 
 ## 8. Nine p.m. (5:28 – 6:30)
 
@@ -217,9 +217,9 @@ New Glenn will very likely fly again. The valve has a fix. The one pad is still 
 
 ## 13. End (11:22 – 11:45, then 20 s end screen)
 
-*[Second reminder, own clip:]* If this was worth your time, like and subscribe. It helps more than you'd think.
+*[Comment clip again, with the comment card, in a hold after section 12. Then:]*
 
-*[Comment clip again, with the comment card.]*
+If this was worth your time, please like and subscribe. It helps more than you'd think.
 
 New Glenn, 2026. Thanks for watching.
 
