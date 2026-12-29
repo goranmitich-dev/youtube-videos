@@ -96,6 +96,7 @@
   - Left as they are and told to the owner: chapter 6 shot 70 (the new desk at night, dark on purpose) and the engine-set shots with dark backgrounds (ch04, ch07 shot 91, ch08 shots 105–109, ch09), which are the approved engine set. Waiting for the owner: approval of the ten clips.
 - 2026-12-29: **previs approved by the owner, all ten chapters**, on the list of the ten current clips (ch01 v2, ch02 v2, ch03, ch04 v3, ch05 v3, ch06 v2, ch07 v4, ch08 v3, ch09 v2, ch10 v3): "Approve all ten". Full-size frames of every chapter may now go to a pod under the standing approval below.
 - 2026-12-29: **title card built and sent** (it was black in the approved previs): chapter 1's last shot (shot 10, frames 1310–1416, 3.6 s, music only) is now the night pad from farther back with a slow push (`ch01.py`, scene `pad_title`, 107 new frames) under 2D lettering "NEW GLENN / ONE VALVE, ONE LAUNCH PAD" (`src/newglenn/shots/Title.tsx`, the channel's title style). Still `out/newglenn/sets/title_card_previs.png` and clip `out/newglenn/newglenn-previs-ch01-opening-v3.mp4` sent. Waiting for the owner; these 107 frames stay off the pod until then.
+- 2026-12-29: **title card approved by the owner**, on the still and the chapter 1 version 3 clip: "Approve the title". Its 107 frames (chapter 1, 1310–1416) may go to the pod.
 
 ## Standing approval: RunPod pod starts (video 18)
 
