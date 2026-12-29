@@ -94,6 +94,7 @@
   - ch10 `newglenn-previs-ch10-one-pad-syndrome-v3.mp4`: shots 135, 137–140, 153; shot 153's "single point of light on a long dark shore" re-staged as the camera rise with a red ring around the one pad; comment and like/subscribe cards over its held last frame.
   - Measured: table shots 3.8–5.1 s/frame at previs quality with nine chapters rendering at once; rendering took from 12:34 to about 13:35; assemblies 2–36 min each depending on load.
   - Left as they are and told to the owner: chapter 6 shot 70 (the new desk at night, dark on purpose) and the engine-set shots with dark backgrounds (ch04, ch07 shot 91, ch08 shots 105–109, ch09), which are the approved engine set. Waiting for the owner: approval of the ten clips.
+- 2026-12-29: **previs approved by the owner, all ten chapters**, on the list of the ten current clips (ch01 v2, ch02 v2, ch03, ch04 v3, ch05 v3, ch06 v2, ch07 v4, ch08 v3, ch09 v2, ch10 v3): "Approve all ten". Full-size frames of every chapter may now go to a pod under the standing approval below.
 
 ## Standing approval: RunPod pod starts (video 18)
 
