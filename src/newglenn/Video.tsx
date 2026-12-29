@@ -18,7 +18,7 @@ import { cueVolume, MUSIC_FILE, MUSIC_FRAMES, musicPasses, musicPassVolume, SFX_
  * WHICH CLIPS PLAY. "previs": the quarter-size previs clips (public/newglenn/r3d/previs-chNN.mp4).
  * "final": the full-size GPU renders (public/newglenn/r3d/chNN.mp4). Switch to "final" when all ten exist.
  */
-export const CLIPS = "previs" as "previs" | "final";
+export const CLIPS = "final" as "previs" | "final";
 /** While the full-size clips arrive: the chapters whose final clip is already in place (used when CLIPS is "previs"). */
 const FINAL_SO_FAR: readonly number[] = [3];
 
