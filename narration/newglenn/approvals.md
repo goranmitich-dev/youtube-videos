@@ -43,6 +43,9 @@
 - 2026-12-28: model table sheet (24 views) and desk sheet (20 views) sent. No answer yet on the table.
 - 2026-12-28, owner, typed, on the desk sheet: **"the desk set looks too old fashioned.... try something more modern and more brightly lit"**. Desk set being reworked: modern bright room in daylight, contemporary desk, clean white paper props; all wording and prop names kept.
 - 2026-12-28: engine sheet (18 views) and launch pad sheet (12 views) sent; the pad was sent as not ready for approval (fireball, hotfire, hangar and daytime look still weak). Reworked desk sheet sent (bright modern office in daylight, light oak desk, sans-serif paper props). **Waiting for the owner: approval of the engine, model table and desk sets; the launch pad follows.**
+- 2026-12-28, owner by voice (speech-recognized, so wording is approximate), after all four sheets: **"I think most of these sets look great. The pad all looks excellent. However, inside, when we're doing bench testing of the engine parts, that could use some work. I would like that shop to look a little bit more modern. The blue and the orange garbage pails in the background need to go. And the cluttered shelf for storage needs to go. Put some modern looking test equipment in the background and some benches showing that test equipment that's running... Get rid of the old timey cluttered look and make it more modern and sophisticated."**
+  - Engine shop being reworked as a modern test lab (drums, storage shelving and clutter removed; instrument racks, benches with running test equipment, screens). Engine, valve, cutaway and wording unchanged.
+  - My reading: praise for the table, desk and pad, but not yet the recorded "sets approved" for the gate; I will ask once the engine sheet is redone. The pad was already being polished when this came in; the version the owner called excellent is commit f30b6eb.
 
 ## Standing approval: RunPod pod starts (video 18)
 
