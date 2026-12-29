@@ -55,6 +55,7 @@ import { GpsDownShortCompositions } from "./gpsdown/Shorts";
 import { GpsKitPreviews } from "./gpsdown/shots/KitPreview";
 import { GpsPortPreviews } from "./gpsdown/three/PortPreview";
 import { PilotCompositions } from "./pilot/TitanPilot";
+import { NewGlennPrevisCompositions } from "./newglenn/Previs";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -118,6 +119,7 @@ export const RemotionRoot: React.FC = () => {
       <KbShortCompositions />
       <RaceShortCompositions />
       <PilotCompositions />
+      <NewGlennPrevisCompositions />
     </>
   );
 };
