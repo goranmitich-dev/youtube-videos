@@ -23,11 +23,11 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 - [ ] **Voiceover approved**
 
 ## 4. Storyboard (§6)
-- [ ] `shots.py` → `shots.json` → `storyboard.md` + `timeline.json`; shots 2–10 s, average 3–7 s
-- [ ] Title pause, reminder hold, any key pauses, 20 s end screen
-- [ ] On-screen numbers checked against `research.md`
-- [ ] Archival photos found (§9): licenses checked, `photos/CREDITS.md`, no identifiable victims
-- [ ] Photoreal video (§7a): every shot's visual line names its set
+- [x] `shots.py` → `shots.json` → `storyboard.md` + `timeline.json`; shots 2–10 s, average 3–7 s (156 shots + 81 beats, average 4.7 s, 12:25)
+- [x] Title pause, reminder hold, any key pauses, 20 s end screen
+- [x] On-screen numbers checked against `research.md`
+- [x] Archival photos found (§9): none used; every picture is our own 3D render
+- [x] Photoreal video (§7a): every shot's visual line names its set (PAD, ENGINE, DESK, TABLE)
 - [ ] **Storyboard approved**
 - [ ] In a cloud session: committed and pushed, `build-plan.md` written, owner asked to start a desktop session for the build (unless the desktop is off) (§10a)
 

@@ -23,6 +23,7 @@
 
 - 2026-12-28: **owner approved the script** (button reply: "Approve the script"). The voiceover cost had been stated with the script (about 5,400 credits ≈ $1.08, "once you approve"), so recording goes ahead.
 - 2026-12-28: voiceover recorded (5,620 credits ≈ $1.12; about 5,400 was stated), joined (11:31), timed and aligned to the script. **Waiting for the owner: voiceover approval.**
+- 2026-12-28: storyboard drafted on this voiceover while it waits for approval: 156 shots + 81 beats, 12:25, four sets (PAD 40 shots, DESK 52, TABLE 37, ENGINE 25), 17 showpiece shots marked SHOWPIECE. It is re-timed if the voiceover changes. **Waiting for the owner: storyboard approval** (after the voiceover).
 
 ## Spend log
 | Date | Item | Credits | ≈ $ |
