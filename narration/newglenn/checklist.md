@@ -20,7 +20,7 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 - [x] Recorded (Davith, eleven_v4, one flow), downloaded, joined with 0.65 s gaps (11:31)
 - [x] Transcribed (desktop if available, through `timed.mjs`), numbers realigned, aligned to the script; differences checked (three words timed by hand, `caption-fixes.json`)
 - [x] `voice.md`, spend log in `approvals.md`, `CHANNEL-LOG.md` updated
-- [ ] **Voiceover approved**
+- [x] **Voiceover approved** (2026-12-28: "Approve the voiceover", after the three date patches)
 
 ## 4. Storyboard (§6)
 - [x] `shots.py` → `shots.json` → `storyboard.md` + `timeline.json`; shots 2–10 s, average 3–7 s (156 shots + 81 beats, average 4.7 s, 12:25)
