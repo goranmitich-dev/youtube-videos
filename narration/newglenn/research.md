@@ -1,10 +1,51 @@
 # Video 18: New Glenn pad explosion (May 28, 2026): research
 
-**Status: first pass, 2026-12-28. Built from news coverage and Wikipedia through sub-agent page reads. NOT yet checked at the primary sources.** Before the script goes for approval, read the primary sources listed at the end and record every correction here (playbook §4).
+**Status: checked at the primary sources on 2026-12-28 (see "Primary-source check" below; its table lists every correction). The tables further down are the first pass from news coverage and Wikipedia; where they differ from the check, the check wins.**
 
 **No official final report exists.** The FAA said the test "was not within the scope of FAA licensed activities", and CBS reported that neither the FAA nor the NTSB planned to oversee the failure analysis. The investigation is Blue Origin's own. So the primary sources are Blue Origin's news pages and CEO Dave Limp's posts on X, and the script must word the cause as the company's finding, not an independent one. Nothing published says why the valve failed.
 
 Source keys: **SFN1** Spaceflight Now 2026-05-29 · **SFN2** Spaceflight Now 2026-08-06 · **CBS** CBS News 2026-05-29 (W. Harwood) · **AP** AP via PBS 2026-05-29 · **TC** The Conversation 2026-05-29 (opinion) · **WX** Wikipedia "2026 New Glenn rocket explosion" (last edited 2026-11-26) · **WL** Wikipedia "List of New Glenn launches" · **SR** The Space Road year in review 2026-12-28 · **CN** cislunar.news 2026-04-22, updated May.
+
+
+## Primary-source check (2026-12-28, desktop session)
+
+Read at the source, in the app's browser: Blue Origin's "GS1-3 Hotfire Updates" (page dated Nov 10, 2026, with every update back to May 28) and "New Glenn Return to Flight" (June 30); Blue Origin's news list, engines page, missions page, the Dec 27, 2024 hotfire page and the Dec 3, 2026 Amazon page; Dave Limp's posts of June 1 and Aug 5 and his five newest posts (Dec 4–28; older ones need an X sign-in); Jared Isaacman's post of May 28. Also read: Space.com Aug 6 and Nov 18, and through page readers Scientific American, Gizmodo, Fox 35, CNBC (2023), Wikipedia (BE-4, staged combustion, the explosion article), The Space Road (Nov 14) and Starlust (Dec 18). **Could not be opened:** Ars Technica (both readers refused), Reuters and the Financial Times (Nov 5), Jeff Bezos's own post (quotes taken from four outlets that agree).
+
+### Corrections to the first pass
+
+| # | First pass said | Source says | Effect on the script |
+|---|---|---|---|
+| 1 | June 1: transporter-erector "heavily damaged"; "launch tower repairable" | Limp, June 1: "The big support tower is damaged, but it can be repaired in place"; no damage report on the transporter-erector in that post, only that they'd "go directly" to a design without one. June 30: "we lost the lightning tower, the transporter-erector, and the hydraulic cylinders" | Losses quoted from June 30; survivors from June 1 |
+| 2 | June 25: all debris cleared, "recovered in nine days" | Not on Blue Origin's pages. June 30: "Hardware recovery and debris removal operations are complete" | Date and "nine days" dropped |
+| 3 | Lightning tower: "at least one" versus "the" | Limp: "the lightning tower" | One tower |
+| 4 | Nov 5: return to flight "moved to January 2027" | Not announced by Blue Origin. An internal memo from Limp, reported Nov 5 (Financial Times first; Reuters, CNBC, Bloomberg), blamed summer weather for slow pad work; the company declined to comment. Its public pages still say "by the end of this year" | Worded as "news outlets reported an internal memo" |
+| 5 | Nov 10 valve news: source "SR" only | It's on Blue Origin's own page: the modified valve "has successfully completed qualification testing"; "We expect to complete the anomaly investigation later this month" | Quoted as the company's statement |
+| 6 | Investigation closed? | No public statement after Nov 10 as of Dec 28. Starlust (Dec 18) quotes an internal update, "found and fixed the issue that caused the anomaly": secondhand, undated | Script says the company "hasn't published a final word" |
+| 7 | Launch date | None announced by Blue Origin; its missions page still ends at NG-3. Starlust (Dec 18): an air-traffic planning presentation ("CADENA") lists no earlier than Jan 22, 2027 (before: Jan 8), and a second flight Feb 20. Unofficial | Script: "No launch date has been announced"; no date quoted |
+| 8 | FAA cleared New Glenn "on Friday, May 22" | Blue Origin announced on May 22 that the FAA had accepted its NG-3 report (Aviation Week, Spaceflight Now, Fox 35). The FAA statement Spaceflight Now quotes is dated May 27: "a cryogenic leak that froze a hydraulic line and led to a thrust anomaly during the second stage engine burn"; "nine corrective actions"; the FAA "will verify" them "prior to the launch of the next New Glenn mission" | "Six days" counts from Blue Origin's May 22 announcement; section 4 says so |
+| 9 | Fully fueled? | No source gives quantities. CBS: "fully loaded with explosive propellants"; Wikipedia: "attached and fueled second stage". Blue Origin's 2024 hotfire page describes the procedure: both stages tanked, a full terminal count, then the seven-engine run (24 s in 2024; about 40 s before NG-2) | Script says "you load the propellant"; no amounts |
+| 10 | "Most powerful rocket explosion since the N1" | An Ars Technica headline (Eric Berger, May 29), cited by Wikipedia. A journalist's judgment; no measurement found | Not used |
+| 11 | "Seen up to 100 miles away" | Wikipedia cites Space.com Aug 6 for it; that article doesn't say it. CBS: "seen across a wide swath of Florida" | CBS wording used |
+| 12 | Booster name "No, It's Necessary" | Wikipedia and secondary reports only; Blue Origin's pages say GS1-3 | Not used |
+| 13 | Thrust "4.5 million lbf together" | Blue Origin: 640,000 lbf each (7 × 640,000 = 4.48 million). Its 2024 page says "over 3.8 million" (the older 550,000 rating) | "About four and a half million" |
+
+### New findings
+
+- **The test's official name:** "New Glenn Integrated Launch Vehicle hotfire test" (Limp, June 30). First statement, May 28: "We experienced an anomaly during today's hotfire test. All personnel have been accounted for."
+- **June 1 promise, exact words:** "We will fly again before the end of this year." June 30: "We will return to flight by the end of this year." The tanks: "This is good luck because these are very long lead items."
+- **The new pad plan (June 30):** not rebuilding the same pad; stages mated horizontally in the Integration Facility, rolled out, raised by crane ("vertical breakover") onto a refurbished launch table; payload added once vertical. Already in development for the larger 9x4 New Glenn at 36B.
+- **June 30:** "Early analysis points to the aft section of the first stage." "The vehicle is highly instrumented with extensive data from multiple camera angles and sensors."
+- **Aug 5, in full:** valve named; "Extensive component-level and engine hotfire tests have been conducted to understand the failure mode better and inform mitigations"; "small modifications to the valve that can be quickly retrofitted to existing engines"; remaining fault tree analysis in parallel. The failure mode itself has never been described.
+- **December 2026 (Blue Origin and Limp):** Dec 3, Amazon Leo orders 120 more New Glenn launches from 2029; Dec 4, first second-stage hotfire on NASA's Stennis B-2 test stand; Dec 7, more than $10 billion raised in a first external funding round; Dec 9, stage simulators used to practice the new handling process; Dec 15, NASA selects New Glenn for Moon Base missions; Dec 17 and Dec 28, the Vehicle Access Tower Extension (nine sections) going up at LC-36A, second section being placed on Dec 28.
+- **BE-4 (Blue Origin, Wikipedia):** "the first oxygen-rich staged combustion engine made in the U.S."; liquid oxygen and liquefied natural gas; one oxygen-rich preburner and one turbine driving both pumps; chamber pressure about 2,000 psi; development from 2011, "ready for flight" promised for 2017, first full-power test August 2019, first flight Jan 8, 2024 on Vulcan. Nothing published describes its main oxygen valve; the script's one-line description (the gate for liquid oxygen, −297 °F, moves at startup) is general engineering background.
+- **June 30, 2023 (CNBC, July 11, 2023):** a BE-4 "detonated about 10 seconds into the test" in West Texas; unnamed sources said it destroyed the engine and heavily damaged the test stand. Blue Origin: an issue "while testing Vulcan's Flight Engine 3", no injuries, "we already have proximate cause". Cause never published. (Wikipedia also lists a 2015 powerpack test explosion; not used.)
+- **Vulcan, Nov 15, 2026 (Space.com, Nov 18):** ULA's Vulcan, which uses two BE-4s, failed and lost 40 Amazon Leo satellites. ULA's preliminary finding: "inadequate fuel supply from the vehicle to the BE-4 engines, not from the performance of the engines". Left out of the script.
+- **Reported, not confirmed (not used):** Limp told staff the first post-explosion estimate for the return was mid-2028 (The Space Road, from coverage of the memo).
+- **The 2016 precedent:** a SpaceX Falcon 9 and its satellite were destroyed at nearby SLC-40 in September 2016 before a static fire; that pad returned in December 2017 (Spaceflight Now, CBS).
+
+### Still unknown (said plainly in script section 11)
+
+Why the valve failed; which engine; how the failure spread to the whole vehicle; whether the investigation has closed; the launch date. No independent body reviewed the finding.
 
 ## The night
 
@@ -72,7 +113,7 @@ Source keys: **SFN1** Spaceflight Now 2026-05-29 · **SFN2** Spaceflight Now 202
 6. Lightning tower: "at least one" (SFN1) versus "the" tower (CBS, SR).
 7. NG-3 final orbit differs between sources; not needed unless the script quotes it.
 
-## Primary sources still to read (the pages blocked automated reading on 2026-12-28; open them in the browser)
+## Primary sources (read in the browser on 2026-12-28, except the last line: the FAA statement is known only as quoted by Spaceflight Now)
 
 - Blue Origin: https://www.blueorigin.com/news/gs1-3-hotfire-updates (updates from May 28 to Nov 10, 2026)
 - Blue Origin: https://www.blueorigin.com/news/new-glenn-return-to-flight (June 30, 2026)

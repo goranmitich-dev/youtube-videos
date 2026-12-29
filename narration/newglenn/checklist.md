@@ -4,14 +4,14 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 
 ## 1. Start
 - [x] Topic chosen by the owner; add a row to `CHANNEL-LOG.md` (status: in production)
-- [ ] Create `narration/<video>/`, `public/<video>/`, `src/<video>/`; copy this checklist
-- [ ] Machine checked at each session start (`hostname`, cores): desktop, laptop or cloud (§10a)
+- [ ] Create `narration/<video>/`, `public/<video>/`, `src/<video>/`; copy this checklist (`narration/newglenn/` done; the other two are made with their first files)
+- [x] Machine checked at each session start (`hostname`, cores): desktop, laptop or cloud (§10a): 2026-12-28 desktop (`Mitich_Home`, 20 cores)
 
 ## 2. Research and script (§4)
-- [ ] `research.md`: fact table from the main sources
-- [ ] Primary source read (the official final report); corrections recorded in `research.md`
-- [ ] `script.md`: hook, framing, chapters, syndrome chapter, two like-and-subscribe lines, the comment call to action (after the mid reminder and before the end card), end line; length at ~175–180 wpm
-- [ ] Sensitivity rules written in the script header, if people died (§12)
+- [x] `research.md`: fact table from the main sources
+- [x] Primary source read (no official report exists: Blue Origin's own pages and its CEO's posts, read 2026-12-28); corrections recorded in `research.md`
+- [x] `script.md`: hook, framing, chapters, syndrome chapter, two like-and-subscribe lines, the comment call to action (after the mid reminder and before the end card), end line; length at ~175–180 wpm
+- [x] Sensitivity rules written in the script header, if people died (§12): nobody was hurt; the video's own rules are in the header
 - [ ] **Script approved**
 
 ## 3. Voiceover (§5)

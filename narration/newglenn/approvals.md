@@ -1,0 +1,26 @@
+# Owner approvals (New Glenn pad explosion)
+
+- Topic chosen 2026-12-28, by voice: "I would like to do a postmortem on the Blue Origin explosion from May... and do a full video on that."
+- Style (owner, by voice, 2026-12-28): this video is built entirely in the photoreal Blender style (playbook §7a), with a previs video the owner approves before any full-size render on a rented GPU. Scripts and approvals work as before; only the animation changes.
+
+## Caps
+- **Voiceover:** cap 12,000 credits (≈ $2.40).
+- **Music and sound effects:** cap 2,000 credits (≈ $0.40).
+- **Total ElevenLabs cap:** 15,000 credits (≈ $3). Ask before going over.
+- **RunPod:** no standing approval. Every pod start needs the owner's yes, with the pod and its hourly price shown first.
+
+## Standing rules
+- Approval gates, in order: script → voiceover → storyboard → sets (stills sheets) → previs (chapter by chapter) → final render. Each is recorded below with the owner's words.
+- No official report exists: the cause (a main oxygen valve on one BE-4 engine) is stated as Blue Origin's own finding; why the valve failed is not stated; the script says what is still unknown.
+- Nobody was hurt, so the deaths rules (playbook §12) don't apply. Real companies and people appear only through their own statements. No logos.
+- The owner releases by hand; YouTube gets the full video only. No uploads. No thumbnails unless asked.
+- Comment call to action after the mid reminder and before the end card: reuse the Titan clip (no cost).
+- Sound effects under $1 (about 5,000 credits) need no ask (owner, 2026-12-27); log the spend here; the 2,000-credit cap still applies.
+
+## Approvals
+- 2026-12-28: research checked at the primary sources (Blue Origin's two news pages, Dave Limp's posts); 13 corrections recorded in `research.md`. Script written (about 1,950 words, about 11:00 of narration) and fact-checked. **Waiting for the owner: script approval.** Estimated voiceover cost, stated with the script: about 5,400 credits (≈ $1.08). Nothing recorded, no credits spent.
+
+## Spend log
+| Date | Item | Credits | ≈ $ |
+|---|---|---|---|
+| — | nothing spent yet | 0 | 0 |
