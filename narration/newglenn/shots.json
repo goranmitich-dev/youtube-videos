@@ -277,13 +277,13 @@
   {
    "cue": "S40",
    "type": "3D",
-   "visual": "ENGINE. A bench mock-up of upper-stage plumbing: frost creeps from a cold pipe onto a thin hydraulic line beside it.",
+   "visual": "ENGINE. SHOWPIECE. A cutaway of an upper stage's engine bay on the bench: a cold pipe leaks white vapor, and frost creeps along a thin hydraulic line beside it until the line is solid white.",
    "text": "AS THE FAA DESCRIBED IT: A SUPER-COLD LEAK FROZE A HYDRAULIC LINE"
   },
   {
    "cue": "S40:engine",
    "type": "3D",
-   "visual": "A thrust gauge on the bench sags.",
+   "visual": "The small engine's nozzle stops swiveling and its flame shrinks.",
    "text": "AN ENGINE LOST THRUST",
    "beat": true
   },
@@ -325,7 +325,7 @@
   {
    "cue": "S46",
    "type": "3D",
-   "visual": "ENGINE. SHOWPIECE. The dark workshop: one engine on its stand under a soft overhead light; the camera glides in.",
+   "visual": "ENGINE. SHOWPIECE. The dark workshop: one engine on its stand under a soft overhead light, a ladder and a tool cart beside it for scale; the camera glides in and around it.",
    "text": ""
   },
   {
@@ -338,26 +338,27 @@
   {
    "cue": "S48",
    "type": "3D",
-   "visual": "ENGINE. Side view of the engine; a long arrow grows out of the nozzle.",
+   "visual": "ENGINE. SHOWPIECE. The engine fires on its stand: a blue-white plume with shock diamonds lights the whole workshop, and a thrust gauge on the stand swings over.",
    "text": "640,000 POUNDS OF THRUST"
   },
   {
    "cue": "S49",
    "type": "3D",
-   "visual": "ENGINE. The seven-engine cluster from below, all seven bells in a ring of light.",
+   "visual": "ENGINE. SHOWPIECE. The seven-engine cluster from below, all seven lit; the camera rises through the middle of the ring.",
    "text": "× 7 ≈ 4.5 MILLION POUNDS"
   },
   {
    "cue": "S50",
    "type": "3D",
-   "visual": "ENGINE. SHOWPIECE. The engine's shell fades to a cutaway: pipes run into the combustion chamber, and a pressure gauge on the stand climbs hard.",
+   "visual": "ENGINE. SHOWPIECE, one unbroken camera move from here to \"Nothing is thrown away\". The engine's shell turns to glass: inside, green fuel and blue liquid oxygen run as glowing beads through the pipes toward the chamber, and a pressure gauge on the stand climbs hard.",
    "text": "ENORMOUS PRESSURE"
   },
   {
    "cue": "S51",
    "type": "3D",
-   "visual": "ENGINE. Cutaway: the two pumps light up and spin.",
-   "text": "PUMPS"
+   "visual": "The camera swings to the two pumps; their impellers spin up behind the glass.",
+   "text": "PUMPS",
+   "beat": true
   },
   {
    "cue": "S52",
@@ -369,37 +370,37 @@
   {
    "cue": "S54",
    "type": "3D",
-   "visual": "ENGINE. The camera travels up and into the top of the engine; something starts to glow inside.",
+   "visual": "ENGINE. SHOWPIECE (same move). The camera climbs to the top of the engine and pushes in through the glass toward a small chamber that starts to glow.",
    "text": ""
   },
   {
    "cue": "S55",
    "type": "3D",
-   "visual": "ENGINE. Cutaway of a small chamber: a thin green stream of fuel meets a thick blue stream of oxygen and ignites.",
+   "visual": "ENGINE. SHOWPIECE (same move). Inside the small chamber: a thin green stream of fuel meets a thick blue stream of oxygen and ignites.",
    "text": "PREBURNER · A LITTLE FUEL, A GREAT DEAL OF OXYGEN"
   },
   {
    "cue": "S56",
    "type": "3D",
-   "visual": "ENGINE. An orange-white stream pours out of the small chamber down a duct.",
+   "visual": "ENGINE. SHOWPIECE (same move). The camera rides the orange-white stream out of the chamber and down a duct.",
    "text": "HOT, HIGH-PRESSURE GAS · MOSTLY OXYGEN"
   },
   {
    "cue": "S57",
    "type": "3D",
-   "visual": "ENGINE. The stream hits a turbine wheel; one shaft spins both pumps.",
+   "visual": "ENGINE. SHOWPIECE (same move). The stream hits a turbine wheel and spins it; the camera follows the one shaft out to both pumps.",
    "text": "THE TURBINE DRIVES THE PUMPS"
   },
   {
    "cue": "S58",
    "type": "3D",
-   "visual": "ENGINE. The stream flows on into the main chamber, meets the rest of the fuel, and the nozzle lights.",
+   "visual": "ENGINE. SHOWPIECE (same move). The camera dives with the stream into the main chamber, where it meets the rest of the fuel; the flame runs out through the nozzle.",
    "text": "THEN IT BURNS IN THE MAIN CHAMBER"
   },
   {
    "cue": "S59",
    "type": "3D",
-   "visual": "The whole flow path glows as one closed loop.",
+   "visual": "The camera pulls back out through the glass: the whole flow path glows as one closed loop.",
    "text": "NOTHING IS THROWN AWAY",
    "beat": true
   },
@@ -439,7 +440,7 @@
   {
    "cue": "S62",
    "type": "3D",
-   "visual": "DESK. Old engine drawings spread on the desk, yellowed, with hand-drawn turbine sections.",
+   "visual": "ENGINE. A row of older engines on stands recedes into the dark end of the workshop, dusty, each a little different (generic shapes).",
    "text": "SOVIET ENGINEERS · DECADES OF WORK"
   },
   {
@@ -534,14 +535,21 @@
   {
    "cue": "S76",
    "type": "3D",
-   "visual": "PAD, DUSK. SHOWPIECE. The transporter-erector tilts the rocket up from lying flat toward vertical against an orange sky.",
+   "visual": "PAD, DUSK. SHOWPIECE, one unbroken camera move to \"the real countdown\". Close on the transporter-erector's hinge at the launch table: two big hydraulic cylinders extend, and the long arm starts to lift the rocket off its back.",
    "text": "THE LAST STEP: A HOTFIRE"
   },
   {
    "cue": "S77",
    "type": "3D",
-   "visual": "PAD, DUSK. The rocket settles upright on the launch table; the erector's arm leans back.",
+   "visual": "PAD, DUSK. SHOWPIECE (same move). The camera pulls back as the arm swings the whole rocket up to vertical against an orange sky and sets it on the launch table; the hold-down clamps close.",
    "text": "THE WHOLE ROCKET · BOTH STAGES"
+  },
+  {
+   "cue": "S77:both",
+   "type": "3D",
+   "visual": "The arm lets go of the rocket and leans back.",
+   "text": "",
+   "beat": true
   },
   {
    "cue": "S78",
@@ -722,13 +730,13 @@
   {
    "cue": "S104",
    "type": "3D",
-   "visual": "DESK. A printed statement card slides under the lamp.",
+   "visual": "PAD, NIGHT. Across the water, the smoke column in moonlight; the statement stands along the far shore as a row of lit letters.",
    "text": "\"We experienced an anomaly during today's hotfire test.\" · BLUE ORIGIN, MAY 28"
   },
   {
    "cue": "S105",
    "type": "3D",
-   "visual": "DESK. Macro on the card: one word under a highlighter stroke.",
+   "visual": "PAD, NIGHT. Every letter goes dark except one word, lit orange by the fire behind it.",
    "text": "ANOMALY"
   },
   {
@@ -741,7 +749,7 @@
   {
    "cue": "S107",
    "type": "3D",
-   "visual": "DESK. A long ruler across the desk: a tiny sensor at one end, the photo of the white sky at the other, the same highlighted word above both.",
+   "visual": "DESK. A long ruler across the desk: a tiny sensor at one end, a photo print of the smoke column at the other, the same word on a paper tag above both.",
    "text": "FROM A STICKY SENSOR … TO THIS"
   },
   {
@@ -825,8 +833,22 @@
   {
    "cue": "S119",
    "type": "3D",
-   "visual": "PAD, AFTER. A third outline: the long transporter-erector; a small ghost of it carries a ghost rocket out and stands it up.",
+   "visual": "PAD, AFTER. SHOWPIECE. A glowing outline replays what the lost machine did: it carries an outline rocket along the road, its two cylinders push the arm up, and it stands the rocket on the table. Then the outline fades to nothing.",
    "text": "THE TRANSPORTER-ERECTOR"
+  },
+  {
+   "cue": "S119:carries",
+   "type": "3D",
+   "visual": "",
+   "text": "CARRIES THE ROCKET OUT",
+   "beat": true
+  },
+  {
+   "cue": "S119:stands",
+   "type": "3D",
+   "visual": "",
+   "text": "STANDS IT UPRIGHT",
+   "beat": true
   },
   {
    "cue": "S120",
@@ -989,44 +1011,46 @@
   {
    "cue": "S141",
    "type": "3D",
-   "visual": "DESK. On the drawing, the old layout is struck through with one pencil line.",
+   "visual": "PAD, AFTER. The glowing outline of the lost transporter-erector stands over the burnt pad, is struck through, and fades.",
    "text": "NOT REBUILDING WHAT WAS LOST"
   },
   {
    "cue": "S142",
    "type": "3D",
-   "visual": "PAD, REBUILD. SHOWPIECE. Inside the hangar, the two stages are joined lying down.",
-   "text": "A SIMPLER WAY: JOIN THE STAGES LYING DOWN"
+   "visual": "PAD, REBUILD. SHOWPIECE, one unbroken camera move to \"No transporter-erector at all\". Corner tag: ILLUSTRATION. Inside the hangar, roof cut away: the two stages lie on cradles and slide together, and the joint closes.",
+   "text": "A SIMPLER WAY · 1: JOIN THE STAGES LYING DOWN"
   },
   {
    "cue": "S142:roll",
    "type": "3D",
-   "visual": "PAD, REBUILD. SHOWPIECE. The joined rocket rolls out on a low transporter; at the pad, a tall crane takes it by the nose and stands it up.",
-   "text": "ROLL IT OUT"
+   "visual": "The camera flies out through the hangar door beside the joined rocket as it rolls down the road on a low wheeled transporter.",
+   "text": "2: ROLL IT OUT",
+   "beat": true
   },
   {
    "cue": "S142:crane",
    "type": "3D",
-   "visual": "",
-   "text": "A CRANE STANDS IT UP",
+   "visual": "At the pad, a tall crane hooks the rocket near its top and lifts; the tail pivots on its cradle and the rocket swings up toward vertical.",
+   "text": "3: A CRANE STANDS IT UP",
    "beat": true
   },
   {
    "cue": "S143",
    "type": "3D",
-   "visual": "PAD, REBUILD. The rocket upright on the launch table, the crane swinging clear; nothing beside it but the tower.",
-   "text": "NO TRANSPORTER-ERECTOR AT ALL"
+   "visual": "The rocket reaches vertical and is lowered onto the launch table; the crane lets go, then lowers the nose cone onto the top.",
+   "text": "NO TRANSPORTER-ERECTOR AT ALL",
+   "beat": true
   },
   {
    "cue": "S144",
    "type": "3D",
-   "visual": "DESK. The plan drawing: beside the old machine, an older pencil note already reads TO BE RETIRED; a scorch mark crosses it.",
+   "visual": "PAD, REBUILD. SHOWPIECE. One frame, two ways: on the left the old machine as a glowing outline (carriage, arm, cylinders) with an old paper tag reading TO BE RETIRED; on the right the new way in solid steel (crane, low transporter).",
    "text": "A MACHINE THEY PLANNED TO RETIRE ANYWAY"
   },
   {
    "cue": "S145",
    "type": "3D",
-   "visual": "",
+   "visual": "The outline blows away like smoke; the solid side slides to the middle of the frame.",
    "text": "THEY SKIPPED AHEAD",
    "beat": true
   },
@@ -1077,19 +1101,19 @@
   {
    "cue": "S153",
    "type": "3D",
-   "visual": "ENGINE. Macro: the valve body, white with frost, a paper tag wired to it.",
+   "visual": "ENGINE. SHOWPIECE. Corner tag: GENERIC VALVE, NOT THE REAL DESIGN. The valve floats free of the engine and comes apart in the air: body, gate, stem, seals and actuator hang in a line.",
    "text": "MAIN OXYGEN VALVE"
   },
   {
    "cue": "S154",
    "type": "3D",
-   "visual": "ENGINE. The valve cut open: its gate turns, and blue liquid oxygen runs through.",
+   "visual": "ENGINE. SHOWPIECE. The parts close back together, cut open on one side: the gate turns, and blue liquid oxygen runs through.",
    "text": "THE GATE FOR LIQUID OXYGEN"
   },
   {
    "cue": "S155",
    "type": "3D",
-   "visual": "ENGINE. Macro on the frosted valve; a thermometer tag beside it.",
+   "visual": "ENGINE. SHOWPIECE. Frost races over the valve body until it is white; a thermometer tag hangs beside it.",
    "text": "ABOUT 300 DEGREES BELOW ZERO (°F)"
   },
   {
@@ -1102,7 +1126,7 @@
   {
    "cue": "S155:startup",
    "type": "3D",
-   "visual": "The gate turns again.",
+   "visual": "The gate snaps open, and the seven bells behind it light.",
    "text": "IT MOVES AT STARTUP",
    "beat": true
   },
@@ -1373,15 +1397,15 @@
   {
    "cue": "S195",
    "type": "3D",
-   "visual": "The big model's seven engine bells.",
-   "text": "THE ROCKET: SEVEN ENGINES",
-   "beat": true
+   "visual": "PAD, DAY. SHOWPIECE, one unbroken pull-back. Under the rocket, looking up at the seven engine bells.",
+   "text": "THE ROCKET: SEVEN ENGINES"
   },
   {
    "cue": "S196",
    "type": "3D",
-   "visual": "TABLE. The coast model from above: the pad, a single machine, a single line running out to sea.",
-   "text": "THE BUSINESS: ONE PAD"
+   "visual": "The camera drops back out from under the rocket and climbs: the one pad, the one machine beside it, the one road, and at last the whole coast with a single pin in it.",
+   "text": "THE BUSINESS: ONE PAD",
+   "beat": true
   },
   {
    "cue": "S196:transporter",
@@ -1526,13 +1550,13 @@
   {
    "cue": "S215",
    "type": "3D",
-   "visual": "PAD, AFTER. The burnt pad at first light.",
+   "visual": "PAD, AFTER. SHOWPIECE, a time-lapse from one fixed camera. The burnt pad at first light.",
    "text": "THE EXPLOSION TOOK HARDWARE"
   },
   {
    "cue": "S216",
    "type": "3D",
-   "visual": "The light sweeps forward to evening: cranes and new steel stand on the pad.",
+   "visual": "Days race past: the wreckage is cleared, cranes arrive, new steel climbs section by section.",
    "text": "HARDWARE CAN BE REBUILT",
    "beat": true
   },
