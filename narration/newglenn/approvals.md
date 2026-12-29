@@ -48,6 +48,7 @@
   - My reading: praise for the table, desk and pad, but not yet the recorded "sets approved" for the gate; I will ask once the engine sheet is redone. The pad was already being polished when this came in; the version the owner called excellent is commit f30b6eb.
 - 2026-12-28: reworked engine sheet sent (modern test lab: drums, shelving and clutter removed; instrument racks, benches with running scopes and monitors, control-room window; `engine_lab.py`). **Waiting for the owner: approval of the sets.**
 - 2026-12-28: **owner approved the engine, model table and desk sets** (reply: "Approve all three", to "Do you approve the engine, model table and desk sets?"). Engine = the modern test lab (commit 2eab17a); desk = the bright modern office (b7af7df); model table as first sent (f30b6eb). **Launch pad: not yet formally approved**; the owner said by voice "The pad all looks excellent" of the f30b6eb version, and a polish pass is running, to be shown beside it.
+- 2026-12-29: polished launch pad sheet (18 views) sent beside the earlier one (12 views). **Owner approved the new launch pad set** (reply: "Approve the new pad", to "Do you approve the new launch pad set?"). **All four sets are now approved.** Flagged to the owner and still to tone down in the build: streaks around the fireball, lumpy hotfire steam, faint outlines of the lost machines. Next gate: a previs video per chapter.
 
 ## Standing approval: RunPod pod starts (video 18)
 
