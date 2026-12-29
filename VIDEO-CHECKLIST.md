@@ -27,6 +27,7 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 - [ ] Title pause, reminder hold, any key pauses, 20 s end screen
 - [ ] On-screen numbers checked against `research.md`
 - [ ] Archival photos found (§9): licenses checked, `photos/CREDITS.md`, no identifiable victims
+- [ ] Photoreal video (§7a): every shot's visual line names its set
 - [ ] **Storyboard approved**
 - [ ] In a cloud session: committed and pushed, `build-plan.md` written, owner asked to start a desktop session for the build (unless the desktop is off) (§10a)
 
@@ -34,6 +35,9 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 - [ ] Scaffold `src/<video>/` from the newest video (see `ASSETS.md`); register in `src/Root.tsx`
 - [ ] Each chapter: batch stills (`stills.mjs`) → fixes → render → flicker check → send → commit and push
 - [ ] Objects inside cutaways stay inside their walls; no shared planes in 3D
+- [ ] Photoreal video (§7a): each set built by script, stills sheet sent, **sets approved**
+- [ ] Photoreal video: each chapter as a **previs video** (quarter size, on the desktop, with narration and captions) → sent → notes fixed in previs → **previs approved**
+- [ ] Photoreal video: full-size frames rendered on the pod only after the previs is approved; pod and price shown to the owner first; pod stopped and terminated after the download
 - [ ] **Chapters approved** (or standing approval recorded)
 
 ## 6. Sound (§8)
