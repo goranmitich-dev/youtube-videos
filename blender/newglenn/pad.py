@@ -210,15 +210,16 @@ def mat_hull(name, color, rough=0.34, soot=0.0):
 # ----------------------------------------------------------------------------- the rocket
 
 
-def build_rocket(col, M):
-    """Two stages, seven engines, 98 m. Returns the root empty (base of the aft skirt, axis up)."""
+def build_rocket(col, M, fairing=True):
+    """Two stages, seven engines, 98 m. Returns the root empty (base of the aft skirt, axis up).
+    fairing=False leaves the nose cone off (the two stages end flat at 74 m)."""
     root = e2f.empty("rocket", (0, 0, DECK_Z), col)
     # first stage: dark aft section, white tank, dark interstage
     vlathe("stage1", [(0.0, 0.0), (0.0, R + 0.25), (1.2, R + 0.25), (2.2, R), (7.0, R), (52.0, R), (57.6, R), (57.6, 0.0)],
            96, col, [M["white"], M["dark"]], [1, 1, 1, 1, 0, 1, 1, 1], parent=root)
     # upper stage and fairing
     nose = [(74.0 + 24.0 * t, R * math.cos(t * math.pi / 2) ** 0.62) for t in [i / 14 for i in range(15)]]
-    prof = [(57.6, 0.0), (57.6, R - 0.03), (58.0, R), (74.0, R)] + nose[1:-1] + [(ROCKET_H, 0.0)]
+    prof = [(57.6, 0.0), (57.6, R - 0.03), (58.0, R), (74.0, R)] + (nose[1:-1] + [(ROCKET_H, 0.0)] if fairing else [(74.0, 0.0)])
     vlathe("stage2", prof, 96, col, [M["white"], M["dark"]], [1, 1, 0] + [0] * (len(prof) - 3), parent=root)
     vlathe("fairing_seam", [(74.0, R + 0.02), (74.0, R + 0.05), (74.35, R + 0.05), (74.35, R + 0.02)], 96, col, [M["dark"]], parent=root)
     # seven engines: one in the middle, six around it
@@ -261,10 +262,10 @@ def build_pad(state="DAY", te="upright", rocket=True, lightning=True, erector=Tr
         "dark": mat_hull("hull_dark", (0.035, 0.037, 0.042), rough=0.42),
         "bell": e2f.mat_metal("bell", (0.33, 0.27, 0.23), rough=0.38, aniso=0.3),
         "steel": e2f.mat_metal("steel", (0.30, 0.30, 0.31), rough=0.45, aniso=0.0),
-        "tower": e2f.mat_plain("tower_paint", (0.07, 0.07, 0.075) if after else (0.33, 0.35, 0.37), rough=0.6, metallic=0.2),
+        "tower": e2f.mat_plain("tower_paint", (0.05, 0.05, 0.055) if after else (0.15, 0.16, 0.18), rough=0.6, metallic=0.35),
         "erector": e2f.mat_plain("erector_paint", (0.20, 0.25, 0.32), rough=0.55, metallic=0.2),
-        "mast": e2f.mat_plain("mast_paint", (0.42, 0.42, 0.40), rough=0.55, metallic=0.3),
-        "tank": e2f.mat_plain("tank_white", (0.74, 0.75, 0.75), rough=0.38, **{"Coat Weight": 0.2}),
+        "mast": e2f.mat_plain("mast_paint", (0.20, 0.20, 0.19), rough=0.55, metallic=0.4),
+        "tank": e2f.mat_plain("tank_white", (0.52, 0.53, 0.54), rough=0.38, **{"Coat Weight": 0.2}),
         "apron": mat_pad_concrete("apron", scorch=1.0 if after else 0.0),
         "road": mat_pad_concrete("road", joint=12.0, tone=0.15),
         "mount": mat_pad_concrete("mount", scorch=1.0 if after else 0.0, joint=5.0, tone=0.17),
@@ -360,6 +361,17 @@ def build_pad(state="DAY", te="upright", rocket=True, lightning=True, erector=Tr
         g = bars("te_grips", grips, col, M["erector"])
         g.parent = arm
         e2f.box("te_head", (4.6, 6.0, 2.0), (-3.0, 0, 81.0), col, M["erector"], bevel=0.05).parent = arm
+        th = math.radians(angle)
+        cyl = []
+        for sy in (-3.6, 3.6):
+            foot = Vector((HINGE.x + 27.0, sy, 1.4))
+            # the point on the arm 24 m up from the hinge, on its road-side face
+            top = HINGE + Vector((-1.0 * math.cos(th) + 24.0 * math.sin(th), sy, 1.0 * math.sin(th) + 24.0 * math.cos(th)))
+            mid = foot + (top - foot) * 0.55
+            cyl.append((foot, mid, 1.5))
+            cyl.append((mid, top, 0.8))
+        hc = bars("te_cylinders", cyl, col, M["steel"])
+        hc.parent = car
         out["te_carriage"], out["te_arm"] = car, arm
 
     if rocket:
@@ -397,10 +409,17 @@ def build_pad(state="DAY", te="upright", rocket=True, lightning=True, erector=Tr
 
     # hangar (integration building) at the end of the road, and the far processing building
     HX = 470.0
-    e2f.box("hangar_walls", (130, 78, 34), (HX + 65, 0, 17), col, M["hangar"], bevel=0)
+    e2f.box("hangar_wall_n", (130, 1.0, 34), (HX + 65, 39, 17), col, M["hangar"], bevel=0)
+    e2f.box("hangar_wall_s", (130, 1.0, 34), (HX + 65, -39, 17), col, M["hangar"], bevel=0)
+    e2f.box("hangar_wall_e", (1.0, 78, 34), (HX + 130, 0, 17), col, M["hangar"], bevel=0)
+    for sy in (-1, 1):
+        e2f.box(f"hangar_wall_w{sy}", (1.0, 29, 34), (HX, sy * 24.5, 17), col, M["hangar"], bevel=0)
+    e2f.box("hangar_wall_w_top", (1.0, 20, 6), (HX, 0, 31), col, M["hangar"], bevel=0)
+    e2f.box("hangar_floor", (129, 77, 0.4), (HX + 65, 0, 0.1), col, M["road"], bevel=0)
     if hangar_roof:
         e2f.box("hangar_roof", (134, 82, 1.5), (HX + 65, 0, 34.7), col, M["roof"], bevel=0)
-    e2f.box("hangar_door", (0.6, 20, 28), (HX - 0.2, 0, 14), col, M["door"], bevel=0)
+    if hangar_roof:
+        e2f.box("hangar_door", (0.6, 20, 28), (HX - 0.2, 0, 14), col, M["door"], bevel=0)
     e2f.box("annex", (60, 40, 14), (HX + 40, 62, 7), col, M["hangar"], bevel=0)
     e2f.box("processing", (90, 60, 26), (980, 520, 13), col, mat_siding("processing_siding", (0.55, 0.55, 0.52)), bevel=0)
     e2f.box("processing_roof", (94, 64, 1.2), (980, 520, 26.6), col, M["roof"], bevel=0)

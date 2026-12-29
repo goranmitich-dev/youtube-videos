@@ -38,6 +38,11 @@
 | 2026-12-28 | Voiceover date patches, three short takes (171 + 157 + 124) | 452 | 0.09 |
 | | **Total (cap 15,000; voiceover cap 12,000)** | **6,072** | **1.21** |
 
+## Sets (stills sheets)
+
+- 2026-12-28: model table sheet (24 views) and desk sheet (20 views) sent. No answer yet on the table.
+- 2026-12-28, owner, typed, on the desk sheet: **"the desk set looks too old fashioned.... try something more modern and more brightly lit"**. Desk set being reworked: modern bright room in daylight, contemporary desk, clean white paper props; all wording and prop names kept.
+
 ## Standing approval: RunPod pod starts (video 18)
 
 - 2026-12-28, owner, typed, in answer to "Do you want to give a standing approval for pod starts, and if so, at what hourly price and total cap?": **"RTX 4090 pods up to $1.00 an hour, $10 total"**
