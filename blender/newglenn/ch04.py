@@ -25,6 +25,7 @@ import random
 import sys
 
 import bpy
+import numpy as np
 from mathutils import Vector
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -138,26 +139,132 @@ def scene_eng_cluster(scene):
 # ============================================================================= eng_glass: shots 34-39 and 40
 
 
+def arc_band(name, r0, r1, a0, a1, z, col, mat, parent=None, step=3.0):
+    """A flat band of a ring in the XY plane, from angle a0 to a1 (degrees), between radii r0 and r1."""
+    n = max(2, int(abs(a1 - a0) / step) + 1)
+    verts, faces = [], []
+    for i in range(n):
+        t = math.radians(a0 + (a1 - a0) * i / (n - 1))
+        verts += [(r0 * math.cos(t), r0 * math.sin(t), z), (r1 * math.cos(t), r1 * math.sin(t), z)]
+    for i in range(n - 1):
+        faces.append((2 * i, 2 * i + 1, 2 * i + 3, 2 * i + 2))
+    me = bpy.data.meshes.new(name)
+    me.from_pydata(verts, [], faces)
+    me.materials.append(mat)
+    o = e2f.link(bpy.data.objects.new(name, me), col)
+    o.visible_shadow = False
+    if parent is not None:
+        o.parent = parent
+    return o
+
+
 def power_dial(col, M, r, name="dial"):
-    """A plain round dial (ticks, an amber top of the scale, a glowing needle; no lettering). It lies in its own XY
-    plane facing +Z, like the label letters. Returns (root, needle); the needle rests at 210 degrees."""
+    """A round gauge without lettering: a dark face in a bright rim, long and short tick marks round a 240 degree
+    scale, a green band under most of it and a red zone at the top end that the needle swings into. It lies in
+    its own XY plane facing +Z, like the label letters. Returns (root, needle); the needle rests at 210 degrees."""
     import engine_parts as ep
     root = e2f.empty(name, (0, 0, 0), col)
     P = ep.Parts()
     P.lathe("lab_dark", [(-0.25 * r, 0.0), (-0.25 * r, r), (0.0, r), (0.0, 0.0)], seg=64)
-    P.torus("bright", (0, 0, 0), Z, r, 0.06 * r, 64, 10)
-    for k in range(11):
-        a = math.radians(210.0 - k * 24.0)
-        P.box("led_amber" if k >= 8 else "bar_tick", (0.17 * r, 0.04 * r, 0.02 * r), (0.78 * r * math.cos(a), 0.78 * r * math.sin(a), 0.01 * r), rot=(0, 0, a))
-    P.lathe("bright", [(0.0, 0.0), (0.0, 0.09 * r), (0.06 * r, 0.09 * r), (0.06 * r, 0.0)], seg=24)
+    P.torus("bright", (0, 0, 0), Z, r, 0.07 * r, 64, 10)
+    P.lathe("bright", [(0.0, 0.0), (0.0, 0.10 * r), (0.06 * r, 0.10 * r), (0.06 * r, 0.0)], seg=24)
     for o in P.finish(name, col, M, parent=root).values():
         o.parent = root
-    needle = e2f.empty(name + "_needle", (0, 0, 0.03 * r), col)
+    tick, _ = e2f.mat_emission(name + "_tick", (0.82, 0.90, 1.0), 1.5)
+    green, _ = e2f.mat_emission(name + "_green", (0.10, 0.80, 0.32), 0.8)
+    red, _ = e2f.mat_emission(name + "_red", (1.0, 0.08, 0.03), 3.2)
+    arc_band(name + "_ok", 0.50 * r, 0.60 * r, 210.0, 34.0, 0.012 * r, col, green, root)
+    arc_band(name + "_zone", 0.44 * r, 0.66 * r, 30.0, -30.0, 0.012 * r, col, red, root)
+    for k in range(21):                                   # a tick every 12 degrees, every second one long
+        a = math.radians(210.0 - k * 12.0)
+        ln, wd = (0.20 * r, 0.05 * r) if k % 2 == 0 else (0.10 * r, 0.03 * r)
+        rr = 0.90 * r - ln / 2
+        t = e2f.box(f"{name}_tick{k}", (ln, wd, 0.02 * r), (rr * math.cos(a), rr * math.sin(a), 0.02 * r), col, tick, bevel=0)
+        t.rotation_euler = (0, 0, a)
+        t.parent = root
+    needle = e2f.empty(name + "_needle", (0, 0, 0.04 * r), col)
     needle.parent = root
-    bar = e2f.box(name + "_needle_bar", (0.74 * r, 0.05 * r, 0.02 * r), (0.30 * r, 0, 0), col, M["bar_on"], bevel=0)
+    bar = e2f.box(name + "_needle_bar", (0.80 * r, 0.07 * r, 0.02 * r), (0.32 * r, 0, 0), col, M["bar_on"], bevel=0)
     bar.parent = needle
     needle.rotation_euler = (0, 0, math.radians(210))
     return root, needle
+
+
+def revolve(name, prof, col, mat, seg=48, parent=None):
+    """A surface of revolution about the object's Z axis from [(z, r), ...] (smooth, casts no shadow)."""
+    verts, faces = [], []
+    for z, r in prof:
+        for k in range(seg):
+            t = 2 * math.pi * k / seg
+            verts.append((r * math.cos(t), r * math.sin(t), z))
+    for i in range(len(prof) - 1):
+        for k in range(seg):
+            k1 = (k + 1) % seg
+            faces.append((i * seg + k, i * seg + k1, (i + 1) * seg + k1, (i + 1) * seg + k))
+    me = bpy.data.meshes.new(name)
+    me.from_pydata(verts, [], faces)
+    for poly in me.polygons:
+        poly.use_smooth = True
+    me.materials.append(mat)
+    o = e2f.link(bpy.data.objects.new(name, me), col)
+    o.visible_shadow = False
+    if parent is not None:
+        o.parent = parent
+    return o
+
+
+def mat_fire(name, stops, strength, z_top, scale=(7.0, 7.0, 1.6), face_pow=1.2, streak=0.7, seed=0.0, soft=0.14, fall=None):
+    """Fire as a see-through surface with structure: tongues (noise stretched along object Z) that run down when the
+    Mapping node "scroll" is keyed (its Location Z), colored through `stops` from dark red where the flame is thin
+    to pale yellow in its thick, hot middle. The flame exists only above the Value node "front" (an object Z), so
+    keying "front" downward makes it run down its surface. Value node "power" scales it.
+    fall=(z0, z1): the brightness falls to 70% from z1 down to z0 (the gas cools as the nozzle widens)."""
+    import engine_parts as ep
+    mat = bpy.data.materials.new(name)
+    mat.use_nodes = True
+    nd = e2f.Nodes(mat.node_tree)
+    for n in list(nd.n):
+        if n.type == "BSDF_PRINCIPLED":
+            nd.n.remove(n)
+    out = next(n for n in nd.n if n.type == "OUTPUT_MATERIAL")
+    co = e2f.object_coords(nd)
+    mp = nd.new("ShaderNodeMapping")
+    mp.name = mp.label = "scroll"
+    mp.inputs["Scale"].default_value = scale
+    mp.inputs["Location"].default_value = (seed, 0.7 * seed, 0.0)
+    nd.l.new(co, mp.inputs["Vector"])
+    tongues = nd.noise(1.0, 4.0, 0.6, mp.outputs["Vector"])
+    lw = nd.new("ShaderNodeLayerWeight", inputs={"Blend": 0.5})
+    core = nd.math("POWER", nd.math("SUBTRACT", 1.0, lw.outputs["Facing"], clamp=True), face_pow)
+    st = nd.ramp(tongues, [(0.36, e2f.gray(0)), (0.62, e2f.gray(1))])
+    body = nd.math("MULTIPLY", core, nd.math("ADD", 1.0 - streak, nd.math("MULTIPLY", st, streak)))
+    sep = nd.new("ShaderNodeSeparateXYZ")
+    nd.l.new(co, sep.inputs[0])
+    z = sep.outputs["Z"]
+    power = ep._value(nd, "power", 1.0)
+    reach = nd.math("DIVIDE", nd.math("SUBTRACT", z, ep._value(nd, "front", z_top)), soft, clamp=True)
+    alpha = nd.math("MULTIPLY", nd.math("MULTIPLY", nd.math("MULTIPLY", body, 1.6), reach), power, clamp=True)
+    heat = nd.math("MULTIPLY", core, nd.math("ADD", 0.30, nd.math("MULTIPLY", tongues, 0.95)), clamp=True)
+    k = nd.math("MULTIPLY", power, strength)
+    if fall:
+        k = nd.math("MULTIPLY", k, nd.math("ADD", 0.70, nd.math("MULTIPLY", nd.math("DIVIDE", nd.math("SUBTRACT", z, fall[0]), fall[1] - fall[0], clamp=True), 0.30)))
+    em = nd.new("ShaderNodeEmission")
+    nd.l.new(nd.ramp(heat, stops), em.inputs["Color"])
+    nd.l.new(k, em.inputs["Strength"])
+    tr = nd.new("ShaderNodeBsdfTransparent")
+    mix = nd.new("ShaderNodeMixShader")
+    nd.l.new(alpha, mix.inputs[0])
+    nd.l.new(tr.outputs[0], mix.inputs[1])
+    nd.l.new(em.outputs[0], mix.inputs[2])
+    nd.l.new(mix.outputs[0], out.inputs["Surface"])
+    return mat
+
+
+GAS_XY = (0.385, 0.005)                  # shot 37: where the words stand in the front view (frame heights from the center)
+BURN = (0.4, 0.55, 0.8, 45.0, 110.0)      # shot 39: strengths of the three flame shells (outside in), watts of the two lamps
+# fire colors by heat, brighter than white can show at the hot end (as pad_fx.FIRE_STOPS): the view transform turns
+# a strong orange into a glowing orange, where a pale one at the same strength turns cream
+FIRE = [(0.0, (0.25, 0.015, 0.0, 1)), (0.30, (1.2, 0.20, 0.02, 1)), (0.55, (3.2, 0.95, 0.10, 1)), (0.80, (6.5, 2.8, 0.5, 1)), (1.0, (11.0, 7.0, 2.6, 1))]
 
 
 def scene_eng_glass(scene):
@@ -248,12 +355,45 @@ def scene_eng_glass(scene):
     f_flow, f_burn = CH.W("flows", s39.a), CH.W("burns", s39.a)
     wipe("hot_duct", f_flow - 8, f_burn - 14, 1.15)
     wipe("hot_chamber", f_burn - 6, f_burn + 22, 1.1)
-    seq.val_keys(G["dome"], "power", [(A, 0.0), (f_burn - 22, 0.0), (f_burn, 1.0)])
-    seq.val_keys(G["chamber"], "power", [(A, 0.0), (f_burn - 6, 0.0), (f_burn + 6, 1.7), (f_burn + 30, 1.0)])
-    seq.val_keys(G["flame"], "power", [(A, 0.0), (f_burn + 2, 0.0), (f_burn + 30, 1.0)])
+    # (the dome over the injector glows as the gas arrives; it is back at full for shot 40, which looks at the duct beside it)
+    seq.val_keys(G["dome"], "power", [(A, 0.0), (f_burn - 22, 0.0), (f_burn, 0.45), (s39.last, 0.45), (s40.a, 1.0)])
+    # (shot 39 replaces the set's even white fill of the chamber and its plain glow in the bell with the burn below;
+    # shot 40, a different view, keeps the look it was approved with: both come back on the cut, the burn goes)
+    seq.val_keys(G["chamber"], "power", [(A, 0.0), (s39.last, 0.0), (s40.a, 1.0)], linear=True)
+    seq.val_keys(G["flame"], "power", [(A, 1.0)])
+    e2f.visible(F["flame"], s40.a, None)
+    # the burn: three nested shells of flame that start at the injector face, fill the chamber, squeeze through
+    # the throat and run down the bell and out; their tongues stream downward the whole time
+    Z_T = eng.Z_T
+
+    def fire_prof(q):
+        pr = [(2.78, 0.01), (2.76, eng.inner_r(2.76) * q)]
+        for i in range(1, 41):
+            z = 2.76 - 2.76 * i / 40
+            pr.append((z, eng.inner_r(z) * q * (1.0 if z >= Z_T else 0.96 - 0.28 * (Z_T - z) / Z_T)))
+        r_exit = pr[-1][1]
+        return pr + [(-0.5, r_exit * 0.80), (-1.0, r_exit * 0.45), (-1.5, 0.01)]
+
+    for i, (q, strength, sc) in enumerate(((0.93, BURN[0], (5.0, 5.0, 1.8)), (0.64, BURN[1], (7.0, 7.0, 2.3)), (0.36, BURN[2], (10.0, 10.0, 3.0)))):
+        fm = mat_fire(f"burn_{i}", FIRE, strength, 2.9, scale=sc, seed=3.1 * i, fall=(-1.2, Z_T))
+        revolve(f"engine_burn_{i}", fire_prof(q), col, fm, 64, engine["root"])
+        seq.val_keys(fm, "front", [(A, 2.9), (f_burn - 6, 2.9), (f_burn + 8, 2.30), (f_burn + 18, Z_T - 0.12), (f_burn + 42, -0.2), (f_burn + 54, -1.8)])
+        seq.val_keys(fm, "power", [(A, 0.0), (f_burn - 6, 0.0), (f_burn + 2, 1.25), (f_burn + 24, 1.0), (s39.last, 1.0), (s40.a, 0.0)])
+        seq.socket_keys(fm.node_tree.nodes["scroll"].inputs["Location"],
+                        [(A, (3.1 * i, 2.2 * i, 0.0)), (END, (3.1 * i, 2.2 * i, sc[2] * (0.060 + 0.015 * i) * (END - A)))], linear=True)
     for k in ("plume_sheath", "plume_mid"):
-        seq.val_keys(M[k], "power", [(A, 0.0), (f_burn + 12, 0.0), (f_burn + 44, 0.35)])
-    seq.keys(tail_light.data, "energy", [(A, 0.0), (f_burn + 12, 0.0), (f_burn + 44, 900.0)])
+        seq.val_keys(M[k], "power", [(A, 0.0), (f_burn + 36, 0.0), (f_burn + 58, 0.45), (s39.last, 0.45), (s40.a, 0.35)])
+    seq.keys(tail_light.data, "energy", [(A, 0.0), (f_burn + 36, 0.0), (f_burn + 58, 900.0)])
+    # the fire lights the glass round it (two lamps that flicker a little; off for shot 40, which keeps its look)
+    rnd = random.Random(5)
+
+    def flicker(f0, top, rise):
+        return [(A, 0.0), (f0, 0.0), (f0 + rise, top)] + [(f, top * rnd.uniform(0.86, 1.12)) for f in range(f0 + rise + 3, s39.last, 3)] + [(s39.last, top), (s40.a, 0.0)]
+
+    burn_light = ep.point_light("burn_light", (0, 0, EZ + 2.55), 0.0, (1.0, 0.60, 0.26), 0.14, col)
+    bell_light = ep.point_light("bell_light", (0, 0, EZ + 1.0), 0.0, (1.0, 0.56, 0.24), 0.30, col)
+    seq.keys(burn_light.data, "energy", flicker(f_burn - 6, BURN[3], 10))
+    seq.keys(bell_light.data, "energy", flicker(f_burn + 16, BURN[4], 24))
     # "Nothing is thrown away": the whole path brightens as one loop
     for m in FM.values():
         seq.val_keys(m, "power", [(A, 1.0), (b_nothing - 4, 1.0), (b_nothing + 18, 1.45), (s39.last, 1.3), (END, 1.3)])
@@ -267,7 +407,7 @@ def scene_eng_glass(scene):
     ENG = (0.25, 0.0, EZ + 2.2)
     PUMPS = (TPX, 0.0, EZ + 2.72)
     f_pp = b_pumps + 26                                   # on the pumps
-    f_turb0 = s37.a + 104                                 # on the turbine
+    f_gasview = CH.W("hot", s37.a)                        # settled on the front view of the preburner
     f_pp2 = f_turb + 40                                   # back out on the shaft and both pumps
     f_ch = f_burn - 10                                    # on the main chamber
     cam = seq.Cam(scene, "cam_glass", lens=40, fstop=5.6, clip=(0.01, 200.0)).cut(A)
@@ -277,10 +417,12 @@ def scene_eng_glass(scene):
         (f_pp, pose(beside(PUMPS, 0.55, 78), 78, 3.5, 0.30, lens=42, fstop=5.6)),               # swings to the two pumps
         (s35.a, pose(beside(PUMPS, 0.52, 75), 75, 3.25, 0.34, lens=42, fstop=5.6)),
         (s36.a, pose((TPX, 0.0, EZ + 3.79), 40, 1.38, 0.30, lens=35, fstop=5.6)),               # up and in to the preburner
-        (s37.a + 20, pose((TPX, 0.0, EZ + 3.78), 42, 1.30, 0.30, lens=35, fstop=5.6)),
-        (f_turb0, pose((TPX, 0.0, EZ + 3.59), 44, 1.42, 0.26, lens=35, fstop=5.6)),             # rides the gas down toward the turbine
-        (s38.a - 6, pose((TPX, 0.0, EZ + 3.58), 45, 1.40, 0.26, lens=35, fstop=5.6)),
-        (f_turb + 2, pose((TPX, 0.0, EZ + 3.44), 47, 1.27, 0.22, lens=35, fstop=5.6)),          # the turbine wheel
+        (s37.a + 2, pose((TPX, 0.0, EZ + 3.78), 41, 1.35, 0.30, lens=35, fstop=5.6)),
+        # round to the front (square on to the plane of the pump, the valve and the stand's knee brace): the gas runs
+        # down the preburner on the left, and the words stand in the gap of dark wall between the valve and the brace
+        (f_gasview, pose(beside((TPX, 0.0, EZ + 3.40), 0.53, 90), 90, 1.80, 0.20, lens=38, fstop=5.6)),
+        (s38.a - 6, pose(beside((TPX, 0.0, EZ + 3.39), 0.52, 89), 89, 1.74, 0.20, lens=38, fstop=5.6)),
+        (f_turb + 2, pose((TPX, 0.0, EZ + 3.44), 76, 1.30, 0.22, lens=35, fstop=5.6)),          # in on the turbine wheel
         (f_pp2, pose(beside((TPX, 0.0, EZ + 2.84), 0.55, 76), 76, 3.6, 0.35, lens=42, fstop=5.6)),  # down the shaft, out to both pumps
         (f_flow - 8, pose(beside((TPX, 0.0, EZ + 2.86), 0.52, 78), 78, 3.5, 0.35, lens=42, fstop=5.6)),
         (f_ch, pose(beside((0.0, 0.0, EZ + 2.86), -0.45, 80), 80, 3.1, 0.25, lens=40, fstop=5.6)),  # along the duct to the main chamber
@@ -297,24 +439,28 @@ def scene_eng_glass(scene):
     assert s34.text == "ENORMOUS PRESSURE"
     gauge, gneedle = power_dial(col, M, 1.0, name="gauge")
     fh = seq.attach(gauge, cam, f_press + 14, x=-0.27, y=0.00, depth=5.6)
-    gauge.scale = (0.085 * fh,) * 3
+    gauge.scale = (0.095 * fh,) * 3
     seq.appear(gauge, f_press - 12)
     seq.vanish(gauge, b_pumps - 2)
     seq.keys(gneedle, "rotation_euler", [(f_press - 4, (0, 0, deg(210))), (f_press + 30, (0, 0, deg(-12))), (f_press + 38, (0, 0, deg(-4))), (b_pumps - 2, (0, 0, deg(-8)))])
-    seq.labels(cam, f_pp + 6, s34.beats[0].text, b_pumps + 8, hide=b_power + 1, x=0.27, y=0.27, size=0.085, name="pumps", **L)
+    # PUMPS stands in the scene beside the pumps (not riding with the camera): the camera is still swinging in when it
+    # comes up, and from every point of that swing the wall is what is behind it
+    seq.labels(cam, f_pp + 6, s34.beats[0].text, b_pumps + 8, hide=b_power + 1, x=0.27, y=0.27, size=0.085, name="pumps", **dict(L, follow=False, near=0.0))
     assert s34.beats[1].text == "THE PUMPS NEED POWER · A LOT"
     seq.labels(cam, b_power + 50, ["THE PUMPS", "NEED POWER", "A LOT"], [b_power + 6, CH.W("need", b_power) - 2, CH.W("A", b_power + 30)], hide=s35.a - 3,
                x=0.27, y=0.33, size=0.056, small=1.0, name="power", **L)
     dial, dneedle = power_dial(col, M, 1.0)
     fh = seq.attach(dial, cam, b_power + 50, x=0.29, y=-0.06, depth=2.6)
-    dial.scale = (0.085 * fh,) * 3
+    dial.scale = (0.095 * fh,) * 3
     seq.appear(dial, b_power + 2)
     seq.vanish(dial, s35.a - 3)
     seq.keys(dneedle, "rotation_euler", [(b_power + 10, (0, 0, deg(210))), (b_power + 44, (0, 0, deg(-27))), (b_power + 54, (0, 0, deg(-19))), (s35.a, (0, 0, deg(-23)))])
     assert s36.text == "PREBURNER · A LITTLE FUEL, A GREAT DEAL OF OXYGEN"
     seq.labels(cam, s36.a + 60, ["PREBURNER", "A LITTLE FUEL,", "A GREAT DEAL OF OXYGEN"], [s36.a + 6, CH.W("little", s36.a) - 2, CH.W("great", s36.a) - 2], hide=s37.a + 2,
                y=0.40, size=0.060, small=0.80, name="preburner", **L)
-    seq.labels(cam, f_turb0, s37.text, [CH.W("hot", s37.a) - 2, CH.W("mostly", s37.a) - 2], hide=s38.a - 4, x=-0.04, y=0.41, size=0.055, small=1.0, name="gas", **L)
+    # (these words also stand in the scene, in that gap: they keep their place between the valve and the brace)
+    seq.labels(cam, f_gasview + 10, s37.text, [CH.W("hot", s37.a) - 2, CH.W("mostly", s37.a) - 2], hide=s38.a - 6, x=GAS_XY[0], y=GAS_XY[1], size=0.050, small=1.0, name="gas",
+               **dict(L, follow=False, near=0.0))
     assert s38.text == "THE TURBINE DRIVES THE PUMPS"
     seq.labels(cam, f_pp2 + 4, ["THE TURBINE", "DRIVES THE PUMPS"], [f_pp2 - 8, f_pp2 + 6], hide=f_flow + 4, x=0.29, y=0.14, size=0.056, small=1.0, name="turbine", **L)
     assert s39.text == "THEN IT BURNS IN THE MAIN CHAMBER"
@@ -482,30 +628,65 @@ def scene_desk_card(scene):
 # ============================================================================= table_desert: shots 45, 46, 48, 49
 
 
-def mat_smoke(name="smoke"):
-    """Soft gray puffs: thickest in the middle, gone at the edges. Each puff's own object color alpha fades it
-    (key obj.color); the Value node "density" thins them all."""
+def _fac_const(mat):
+    """The number a pad_fx surface's opacity is multiplied by at the end (mat_billow with alpha != 1, mat_smoke)."""
+    out = next(n for n in mat.node_tree.nodes if n.type == "OUTPUT_MATERIAL")
+    mix = out.inputs["Surface"].links[0].from_node
+    return mix.inputs[0].links[0].from_node.inputs[1]
+
+
+def model_fireball(col, fx, at, k, F, glow=0.30, flash=0.5, until=None):
+    """The explosion at the size of the diorama, built as pad_fx builds the pad's (lumpy billows whose creases and
+    hot middle glow through a black-body ramp over a dark, matte body), in units of one millimeter and scaled by k.
+    It grows out of the stand over six frames up to frame F, with a soft flash in the air round it that builds with
+    it and is at its brightest at F, keeps swelling and rising as its fire dies in about a second (the crowns of the billows go dark first, the creases between them last: the Value node "cool"), which
+    leaves the dark body: smoke, that thins out and is gone 64 frames after F. Returns its root."""
     import engine_parts as ep
-    mat = bpy.data.materials.new(name)
-    mat.use_nodes = True
-    nd = e2f.Nodes(mat.node_tree)
-    for n in list(nd.n):
-        if n.type == "BSDF_PRINCIPLED":
-            nd.n.remove(n)
-    out = next(n for n in nd.n if n.type == "OUTPUT_MATERIAL")
-    lw = nd.new("ShaderNodeLayerWeight", inputs={"Blend": 0.5})
-    a = nd.math("POWER", nd.math("SUBTRACT", 1.0, lw.outputs["Facing"]), 2.2)
-    info = nd.new("ShaderNodeObjectInfo")
-    a = nd.math("MULTIPLY", a, info.outputs["Alpha"])
-    a = nd.math("MULTIPLY", a, ep._value(nd, "density", 1.0), clamp=True)
-    tr = nd.new("ShaderNodeBsdfTransparent")
-    di = nd.new("ShaderNodeBsdfDiffuse", inputs={"Color": (0.075, 0.068, 0.066, 1)})
-    mix = nd.new("ShaderNodeMixShader")
-    nd.l.new(a, mix.inputs[0])
-    nd.l.new(tr.outputs[0], mix.inputs[1])
-    nd.l.new(di.outputs[0], mix.inputs[2])
-    nd.l.new(mix.outputs[0], out.inputs["Surface"])
-    return mat
+    rng = np.random.default_rng(3)
+    root = e2f.empty("boom", at, col)
+    n1, n2, n3, n4 = 14, 40, 30, 20
+    d1 = rng.normal(0, 1, (n1, 3)) * (16, 16, 18) + (0, 0, 92)                 # hot core
+    d2 = rng.normal(0, 1, (n2, 3)) * (36, 36, 40) + (0, 0, 112)                # body
+    a3, r3 = rng.uniform(0, 2 * np.pi, n3), rng.uniform(25, 95, n3)
+    d3 = np.stack([r3 * np.cos(a3), r3 * np.sin(a3), 175 + rng.normal(0, 24, n3) - r3 * 0.3], 1)      # cap rolling over the top
+    a4, r4 = rng.uniform(0, 2 * np.pi, n4), rng.uniform(30, 105, n4)
+    d4 = np.stack([r4 * np.cos(a4), r4 * np.sin(a4), rng.uniform(4, 20, n4)], 1)                      # skirt along the ground
+    cc = np.concatenate([d1, d2, d3, d4])
+    cc[:, 2] = np.maximum(cc[:, 2], 5.0)
+    rad = np.concatenate([rng.uniform(18, 30, n1), rng.uniform(20, 40, n2), rng.uniform(20, 42, n3), rng.uniform(8, 17, n4)])
+    dist = np.linalg.norm((cc - (0, 0, 100)) / (100, 100, 115), axis=1)
+    heat = np.concatenate([np.full(n1, 0.85), np.clip(0.80 - dist[n1:n1 + n2] * 0.5, 0.2, 0.75), np.clip(0.35 - (d3[:, 2] - 150) / 400, 0.05, 0.38),
+                           np.clip(0.80 - r4 / 250, 0.4, 0.75)])
+    fire = fx.mat_billow("boom_fire", (0.042, 0.038, 0.035), glow=glow, glow_stops=fx.FIRE_STOPS, soft=0.22, through=0.2, valley_w=0.50, heat_w=1.0,
+                         grain=0.03, alpha=0.999)
+    # (the fire cools: take a keyed number off the heat before it goes through the color ramp)
+    nd = e2f.Nodes(fire.node_tree)
+    least = next(n for n in nd.n if n.type == "MATH" and n.operation == "MINIMUM")
+    nd.l.new(nd.math("SUBTRACT", least.inputs[0].links[0].from_socket, ep._value(nd, "cool", 0.0)), least.inputs[0])
+    ball = fx.billows("boom_ball", cc, rad, col, fire, seed=9, lump=0.34, heat=heat)
+    ball.parent = root
+    # its white-hot heart showing through the gaps, and the flash in the air round it (light added to the picture;
+    # the flash is for the camera only, the ground is lit by the fire and the lamp)
+    heart_m = ep.mat_flame("boom_heart", (1.0, 0.78, 0.45), 6.0, length=1.0e6, face_pow=1.6)
+    halo_m = ep.mat_flame("boom_halo", (1.0, 0.42, 0.10), flash, length=1.0e6, face_pow=3.2)
+    heart = fx.glow_ball("boom_heart", (0, 0, 80), 46, heart_m, col)
+    halo = fx.glow_ball("boom_halo", (0, 0, 105), 230, halo_m, col)
+    heart.parent = halo.parent = root
+    halo.visible_diffuse = halo.visible_glossy = False
+    F0, end = F - 5, until or F + 64
+    seq.only([root], F0, end + 1)
+    seq.keys(root, "scale", [(f, (k * v, k * v, k * v * z)) for f, v, z in ((F0, 0.08, 1.0), (F0 + 1, 0.20, 1.0), (F0 + 2, 0.35, 1.0), (F0 + 3, 0.52, 1.0), (F0 + 4, 0.68, 1.0), (F, 0.82, 1.0),
+                                                                              (F + 3, 0.94, 1.02), (F + 8, 1.04, 1.06), (F + 30, 1.22, 1.20), (end, 1.42, 1.40))], linear=True)
+    seq.keys(root, "location", [(F0, at), (F + 8, at), (end, (at[0] + 0.02, at[1], at[2] + 0.05))])
+    seq.keys(root, "rotation_euler", [(F0, (0, 0, 0)), (end, (0, 0, 0.5))], linear=True)
+    em = next(n for n in fire.node_tree.nodes if n.type == "EMISSION")
+    seq.socket_keys(em.inputs["Strength"], [(F0, glow * 0.6), (F0 + 3, glow * 1.1), (F, glow), (F + 20, glow * 0.85), (F + 40, glow * 0.6), (F + 50, 0.0)])
+    seq.val_keys(fire, "cool", [(F0, 0.15), (F, 0.22), (F + 6, 0.30), (F + 14, 0.42), (F + 24, 0.58), (F + 36, 0.82), (F + 46, 1.1)])
+    seq.socket_keys(_fac_const(fire), [(F0, 0.999), (F + 12, 0.999), (F + 28, 0.60), (F + 46, 0.25), (end, 0.0)])
+    seq.val_keys(heart_m, "power", [(F0, 0.15), (F0 + 2, 0.5), (F - 1, 1.0), (F + 2, 0.7), (F + 8, 0.2), (F + 16, 0.0)], linear=True)
+    seq.val_keys(halo_m, "power", [(F0, 0.06), (F0 + 1, 0.18), (F0 + 2, 0.38), (F0 + 3, 0.62), (F0 + 4, 0.86), (F, 1.0), (F + 1, 0.92), (F + 3, 0.60), (F + 6, 0.30),
+                                   (F + 12, 0.08), (F + 18, 0.0)], linear=True)
+    return root
 
 
 def timer_stand(col, tm, text, loc, height, yaw=0.0, name="timer"):
@@ -536,12 +717,19 @@ def timer_stand(col, tm, text, loc, height, yaw=0.0, name="timer"):
     return root, hand
 
 
+TEST = (1.6, 3.0, 0.14)                  # shot 45: strengths of the test flame and its core, watts of its light
+BOOM = (0.30, 25.0, 0.5)                 # shot 46: the fireball's glow, watts of its light at the peak, strength of the flash
+LOST_Z = 0.075                           # shots 48-49: height of the LOST tags' lower edge above the ground
+
+
 def scene_table_desert(scene):
     import engine_parts as ep
+    import pad_fx as fx
     import table_models as tm
     from table import build_table
     t = build_table(lamp=False, fill=0.50, rim=0.0, soft=0.0, back=(), practicals=0.6)       # as table.state_desert()
     col = t["col"]
+    scene.cycles.transparent_max_bounces = 96            # the fireball thins out as some fifty see-through skins, one behind another
     m = tm.mats()
     before = tm.desert_diorama(col, (0.0, 0.0, 0.0), scorched=False, name="desert")
     after = tm.desert_diorama(col, (0.0, 0.0, 0.0), scorched=True, name="desert_b")
@@ -549,9 +737,10 @@ def scene_table_desert(scene):
     tm.spot("dusk_sun", (sx - 1.25, sy - 0.30, 0.34), (sx, sy, 0.08), 60.0, angle=40, blend=0.6, color=(1.0, 0.48, 0.20), col=col, radius=0.03)
     e2f.area_light("dusk_sky", (sx + 0.2, sy - 0.5, 1.0), (sx, sy, 0.05), (1.2, 0.8), 2.4, (0.45, 0.55, 1.0), col)
     s45, s46, s48, s49 = S(45), S(46), S(48), S(49)
-    FLASH = CH.W("press", s46.a) - 2                     # the flash peaks here, and the stand is swapped under it
-    seq.only([before["root"]], 0, FLASH)
-    seq.only([after["root"]], FLASH, CH.frames)
+    FLASH = CH.W("press", s46.a) - 2                     # the fireball is at its brightest here
+    SWAP = FLASH + 30                                    # a second later its dark smoke hangs over the stand: the stand is swapped inside it
+    seq.only([before["root"]], 0, SWAP)
+    seq.only([after["root"]], SWAP, CH.frames)
 
     def lit(root, at, w=0.9, angle=18):
         """A small warm lamp on a tag (the dusk light alone leaves paper dark)."""
@@ -575,71 +764,88 @@ def scene_table_desert(scene):
     seq.slide(timer, beat.f - 26, beat.f - 3, (0.55, 0.0, 0.0))
     seq.cut_off(timer, s45.b)
     seq.keys(hand, "rotation_euler", [(beat.f, (0, 0, 0)), (beat.f + 42, (0, math.radians(60), 0))], linear=True)       # 10 s on a 60 s dial
-    # the test: a small blue-white flame under the bell, and its light on the stand
+    # the test: a blue jet with shock diamonds under the bell, turning orange toward its tip, and its light on the
+    # stand (pad_fx's flame, built in millimeters and scaled down so its texture keeps its grain)
+    F0 = FLASH - 5                                        # the fireball starts to grow
     bell = (sx, sy, 0.0195 + 0.150 - 0.014 - 0.056)
-    fmat = ep.mat_flame("test_flame", (0.55, 0.72, 1.0), 9.0, length=0.05, face_pow=1.4, fade=(0.0, 1.0))
-    flame = e2f.lathe("test_flame", [(0.0, 0.0), (0.0, 0.007), (0.016, 0.009), (0.034, 0.006), (0.048, 0.0)], 24, col, [fmat])
-    flame.location, flame.rotation_euler = bell, (0, math.pi / 2, 0)
-    fl = ep.point_light("test_light", (sx, sy - 0.035, bell[2] - 0.015), 0.0, (0.70, 0.80, 1.0), 0.01, col)
+    fmat = fx.mat_flame("test_flame", 0.0, 72.0, hot=(0.12, 0.36, 1.0), cool=(1.0, 0.34, 0.05), strength=TEST[0], power=1.3, diamonds=15.0)
+    flame = e2f.lathe("test_flame", [(0.0, 0.0), (0.0, 10.5), (7.0, 12.5), (20.0, 11.0), (40.0, 7.5), (58.0, 4.0), (72.0, 0.0)], 32, col, [fmat])
+    flame.location, flame.rotation_euler, flame.visible_shadow = bell, (0, math.pi / 2, 0), False
+    core_m = fx.mat_flame("test_core", 0.0, 40.0, hot=(0.62, 0.82, 1.0), cool=(0.25, 0.50, 1.0), strength=TEST[1], power=1.6, diamonds=15.0)
+    core = e2f.lathe("test_core", [(0.0, 0.0), (0.0, 5.0), (8.0, 5.5), (24.0, 3.2), (40.0, 0.0)], 24, col, [core_m])
+    core.parent, core.visible_shadow = flame, False
+    for o in (flame, core):                               # the flame itself lights nothing (it would bleach the chute behind it): the lamp does
+        o.visible_diffuse = o.visible_glossy = False
+    fl = ep.point_light("test_light", (sx, sy - 0.034, bell[2] + 0.012), 0.0, (0.55, 0.70, 1.0), 0.008, col)
     rnd = random.Random(3)
-    pts = [(s45.a, 0.0), (beat.f - 1, 0.0), (beat.f + 6, 1.0)] + [(f, 1.0 + rnd.uniform(-0.12, 0.12)) for f in range(beat.f + 10, FLASH - 3, 4)] + [(FLASH, 0.0)]
-    seq.val_keys(fmat, "power", pts)
-    seq.keys(fl.data, "energy", [(f, 0.03 * v) for f, v in pts])
+    pts = [(s45.a, 0.0), (beat.f - 1, 0.0), (beat.f + 6, 1.0)] + [(f, 1.0 + rnd.uniform(-0.10, 0.08)) for f in range(beat.f + 9, F0 - 1, 3)] + [(F0, 1.0), (F0 + 2, 0.0)]
+    seq.only([flame], beat.f - 1, F0 + 2)
+    seq.keys(flame, "scale", [(f, (0.001 * max(v, 0.04), 0.001 * (0.5 + 0.5 * min(v, 1.0)), 0.001 * (0.5 + 0.5 * min(v, 1.0)))) for f, v in pts])
+    seq.keys(fl.data, "energy", [(f, TEST[2] * v) for f, v in pts])
     seq.shot_cam(scene, s45, pose((0.03, -0.085, 0.125), 101, 0.93, 0.045, lens=40, fstop=2.8), pose((0.03, -0.085, 0.122), 97, 0.84, 0.04))
 
-    # ---- shot 46: a hard flash; when it fades the stand is black and the mount is empty. Smoke rises from here on.
-    gmat = ep.mat_flame("flash_glow", (1.0, 0.80, 0.52), 9.0, length=100.0, fade=(0.9, 1.0), face_pow=3.0)
-    glow = tm.ball("flash_glow", 0.1, (sx, sy, 0.10), col, gmat, 32)
-    seq.only([glow], FLASH - 3, FLASH + 24)
-    seq.keys(glow, "scale", [(FLASH - 3, (0.2, 0.2, 0.2)), (FLASH, (1.5, 1.5, 1.5)), (FLASH + 22, (2.0, 2.0, 2.0))])
-    seq.val_keys(gmat, "power", [(FLASH - 3, 0.0), (FLASH - 1, 1.0), (FLASH + 1, 1.0), (FLASH + 7, 0.3), (FLASH + 22, 0.0)])
-    boom = ep.point_light("flash_light", (sx, sy - 0.02, 0.13), 0.0, (1.0, 0.78, 0.50), 0.02, col)
-    seq.keys(boom.data, "energy", [(FLASH - 3, 0.0), (FLASH, 120.0), (FLASH + 3, 70.0), (FLASH + 14, 8.0), (FLASH + 36, 1.0), (s46.last, 0.25), (s48.a, 0.12), (CH.frames - 1, 0.05)])
-    # smoke: many small soft puffs that rise, drift downwind, swell and fade (each fades by its own object color)
-    smoke = mat_smoke()
-    rnd = random.Random(11)
-    f = FLASH + 2
-    i = 0
-    while f < CH.frames - 40:
-        thin = 1.0 if f < s49.a - 60 else max(0.25, 1.0 - (f - (s49.a - 60)) / 150.0)       # the fire dies down: fewer, fainter puffs
-        life = int(rnd.uniform(150, 230))
-        p = tm.ball(f"smoke_{i}", 1.0, (sx, sy, 0.15), col, smoke, 16)
-        e2f.visible(p, f, min(CH.frames, f + life))
-        x0, y0 = sx + rnd.uniform(-0.012, 0.012), sy + rnd.uniform(-0.008, 0.008)
-        rise, drift = rnd.uniform(0.16, 0.24), rnd.uniform(0.05, 0.11)
-        seq.keys(p, "location", [(f, (x0, y0, 0.145)), (f + life, (x0 + drift, y0, 0.145 + rise))], linear=True)
-        r0, r1 = rnd.uniform(0.008, 0.012), rnd.uniform(0.030, 0.045)
-        seq.keys(p, "scale", [(f, (r0, r0, r0)), (f + life, (r1, r1, r1 * 1.15))])
-        top = rnd.uniform(0.55, 0.85) * thin * (1.25 if f < FLASH + 60 else 1.0)
-        seq.keys(p, "color", [(f, (1, 1, 1, 0.0)), (f + 14, (1, 1, 1, top)), (f + life * 0.5, (1, 1, 1, top * 0.6)), (f + life, (1, 1, 1, 0.0))])
-        f += int(rnd.uniform(7, 12) / max(0.4, thin))
-        i += 1
-    lines = s46.text.replace(": ", ":\n").replace(" · ", "\n")
-    tag2 = tm.tag_on_stand(col, lines, (sx - 0.300, sy, 0.021), 0.150, 0.270, 0.100, "paper", 4.0, 5.0, name="tag_press")
+    # ---- shot 46: the fireball; under it the stand is swapped for the black one with the empty mount. Smoke rises from here on.
+    model_fireball(col, fx, (sx, sy, 0.021), 0.00085, FLASH, glow=BOOM[0], flash=BOOM[2])
+    boom = ep.point_light("boom_light", (sx, sy - 0.03, 0.14), 0.0, (1.0, 0.60, 0.28), 0.03, col)
+    W_ = BOOM[1]
+    seq.keys(boom.data, "energy", [(F0, 0.0), (F0 + 1, 0.08 * W_), (F0 + 2, 0.22 * W_), (F0 + 3, 0.42 * W_), (F0 + 4, 0.68 * W_), (FLASH, W_), (FLASH + 2, 0.90 * W_), (FLASH + 6, 0.50 * W_),
+                                   (FLASH + 14, 0.16 * W_), (FLASH + 30, 0.03 * W_), (s46.last, 0.25), (s48.a, 0.12), (CH.frames - 1, 0.05)])
+    # smoke: a lumpy, torn column (pad_fx's, at the diorama's size) that grows out of the stand, leans downwind, sways
+    # slowly (it blends between three columns of the same build) while its texture climbs, and thins toward the end
+    KS, F1 = 0.00072, FLASH + 4
+    smat = fx.mat_smoke("smoke_col", (0.035, 0.033, 0.032), alpha=0.85, soft=0.55, tear=0.05, thin=0.5)
+
+    def column(seed):
+        return fx.smoke_plume(f"smoke_col{seed}", (0, 0, 0), 430.0, 7.0, 54.0, col, smat, drift=(170.0, -25.0), seed=seed, rings=90, segs=26)
+
+    smoke = column(3)
+    smoke.location = (sx + 0.004, sy, 0.146)
+    smoke.shape_key_add(name="Basis")
+    END = CH.frames - 1
+    for i, seed in enumerate((5, 8)):
+        o = column(seed)
+        co = np.empty(len(o.data.vertices) * 3)
+        o.data.vertices.foreach_get("co", co)
+        kb = smoke.shape_key_add(name=f"sway{i}")
+        kb.data.foreach_set("co", co)
+        me = o.data
+        bpy.data.objects.remove(o)
+        bpy.data.meshes.remove(me)
+        for f, v in (((F1, 0.0), (F1 + 260, 1.0), (F1 + 520, 0.0), (END, 0.4)) if i == 0 else ((F1, 0.0), (F1 + 130, 0.0), (F1 + 390, 1.0), (END, 0.2))):
+            kb.value = v
+            kb.keyframe_insert("value", frame=f)
+    seq.only([smoke], F1, CH.frames)
+    seq.keys(smoke, "scale", [(F1, (KS * 0.12,) * 3), (F1 + 24, (KS * 0.42,) * 3), (F1 + 70, (KS * 0.78,) * 3), (F1 + 130, (KS,) * 3)])
+    mp = next(n for n in smat.node_tree.nodes if n.type == "MAPPING")
+    seq.socket_keys(mp.inputs["Location"], [(F1, (0.0, 0.0, 0.0)), (END, (0.0, 0.0, -0.45 * 2.0 * (END - F1)))], linear=True)
+    seq.socket_keys(_fac_const(smat), [(F1, 0.85), (s48.last, 0.85), (s49.a + 70, 0.55), (END, 0.50)])       # the fire dies down
+    # the press tag: the same words on four lines, on a tag big enough to read
+    assert s46.text == "PRESS REPORTS: ENGINE DESTROYED · TEST STAND BADLY DAMAGED"
+    tag2 = tm.tag_on_stand(col, "PRESS REPORTS:\nENGINE DESTROYED\nTEST STAND\nBADLY DAMAGED", (sx - 0.278, sy, 0.021), 0.105, 0.310, 0.190, "paper", 4.0, 5.0, name="tag_press")
     bpy.context.view_layer.update()
-    lit(tag2["root"], (sx - 0.300, sy, 0.021 + 0.150 + 0.05), 1.6, 26)
+    lit(tag2["root"], (sx - 0.278, sy, 0.021 + 0.105 + 0.095), 2.6, 34)
     f_tag = CH.W("destroyed", s46.a)
-    seq.slide(tag2["root"], f_tag - 8, f_tag + 12, (-0.60, 0.0, 0.0))
+    seq.slide(tag2["root"], f_tag - 8, f_tag + 12, (-0.66, 0.0, 0.0))
     seq.cut_off(tag2["root"], s46.b)
     tag3 = tm.tag_on_stand(col, s46.beats[0].text, (sx + 0.285, sy, 0.021), 0.165, 0.225, 0.062, "green", -4.0, 5.0, name="tag_nobody")
     bpy.context.view_layer.update()
     lit(tag3["root"], (sx + 0.285, sy, 0.021 + 0.165 + 0.03), 1.5, 22)
     seq.slide(tag3["root"], s46.beats[0].f - 6, s46.beats[0].f + 12, (0.60, 0.0, 0.0))
     seq.cut_off(tag3["root"], s46.b)
-    seq.shot_cam(scene, s46, pose((0.03, -0.085, 0.105), 95, 1.06, 0.09, lens=40, fstop=2.8), pose((0.03, -0.085, 0.10), 99, 1.01, 0.08))
+    seq.shot_cam(scene, s46, pose((0.005, -0.085, 0.105), 95, 1.06, 0.09, lens=40, fstop=2.8), pose((0.005, -0.085, 0.10), 99, 1.01, 0.08))
 
     # ---- shots 48-49: one slow pull-back from the scorched stand to the whole diorama; smoke thins; hold
-    fx, fy, fz = after["front"]
+    # the two LOST tags stand on wires beside the stand, at its height (well above the caption band)
     a, b = s48.beats[0].text.split(" · ")
-    for i, (body, x, off, f) in enumerate(((a.replace(": ", ":\n"), -0.19, -0.75, s48.beats[0].f), (b, 0.25, 0.85, CH.W("and", s48.beats[0].f)))):
-        tg = tm.tag(col, body, (x, fy - 0.004, fz), 0.170, 0.080, "paper", (4.0, -5.0)[i], 12.0, name=f"tag_lost{i}", hole=False)
+    for i, (body, x, h, off, f) in enumerate(((a.replace(": ", ":\n"), sx - 0.215, 0.115, -0.80, s48.beats[0].f), (b, sx + 0.245, 0.085, 0.85, CH.W("and", s48.beats[0].f)))):
+        tg = tm.tag_on_stand(col, body, (x, sy - 0.02, 0.021), LOST_Z, (0.260, 0.250)[i], h, "paper", (4.0, -4.0)[i], 5.0, name=f"tag_lost{i}")
         bpy.context.view_layer.update()
-        lit(tg, (x, fy - 0.004, fz + 0.04), 1.7)
-        seq.slide(tg, f - 4, f + 18, (off, 0.0, 0.0))
+        lit(tg["root"], (x, sy - 0.02, 0.021 + LOST_Z + h / 2), 2.2, 28)
+        seq.slide(tg["root"], f - 4, f + 18, (off, 0.0, 0.0))
     assert s49.text == "THAT'S WHAT TEST STANDS ARE FOR"
-    last = tm.tag_on_stand(col, "THAT'S WHAT\nTEST STANDS ARE FOR", (sx - 0.275, sy, 0.021), 0.205, 0.280, 0.092, "paper", 4.0, 5.0, name="tag_for")
+    last = tm.tag_on_stand(col, "THAT'S WHAT\nTEST STANDS ARE FOR", (sx - 0.300, sy, 0.021), 0.235, 0.280, 0.092, "paper", 4.0, 5.0, name="tag_for")
     bpy.context.view_layer.update()
-    lit(last["root"], (sx - 0.275, sy, 0.021 + 0.205 + 0.046), 1.8, 28)
+    lit(last["root"], (sx - 0.300, sy, 0.021 + 0.235 + 0.046), 1.8, 28)
     seq.slide(last["root"], s49.a + 2, s49.a + 26, (-0.85, 0.0, 0.0))
     cam = seq.Cam(scene, "cam_48", lens=40, fstop=2.8).cut(s48.a)
     cam.path([
