@@ -46,9 +46,9 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 - [ ] Music leveled; voiceover leveled
 
 ## 7. Full render and QA (§10)
-- [ ] Full render (one job at a time), run through `scripts/timed.mjs`; fixes re-render only the changed frames or the audio
+- [x] Full render (one job at a time), run through `scripts/timed.mjs`; fixes re-render only the changed frames or the audio (2026-12-29: 15.1 min, 24.7 frames/s)
 - [ ] flicker-check (hits only on cuts/beats), zfight-check, 4 s sweep sheets, photos and title cards spot-checked
-- [ ] Loudness steps ≤ 1.5 dB at chapter changes; `finish-audio.sh` → about -14 LUFS, peak ≤ -1 dBFS
+- [x] Loudness steps ≤ 1.5 dB at chapter changes; `finish-audio.sh` → about -14 LUFS, peak ≤ -1 dBFS (2026-12-29: largest step 1.5 dB; -14.2 LUFS, peak -1.9 dBFS)
 - [ ] **Full video approved**
 
 ## 8. Publish (§11)

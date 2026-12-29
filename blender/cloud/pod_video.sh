@@ -92,7 +92,7 @@ render_job() {   # render_job <ch> <scene> <a> <b>
     | grep -E "^FRAME|^DONE|^BACKEND|^DEVICES|Error|Traceback|out of memory|Out of memory" > "$log" || true
   n=$(grep -c '^FRAME' "$log" || true); dt=$(( $(date +%s) - t ))
   say "rendered $ch $s $a-$b: $n frames in $dt s ($(grep '^DONE' "$log" | sed 's/.*= //;s/ at.*//'))"
-  grep -E "Error|Traceback|ut of memory" "$log" | head -3 | while read -r l; do say "  ! $l"; done
+  grep -E "Error|Traceback|ut of memory" "$log" | grep -v "HIPEW initialization failed" | head -3 | while read -r l; do say "  ! $l"; done
 }
 
 finish() {   # finish <ch>: encode the chapter when every frame is there
@@ -128,7 +128,7 @@ bench)
       --samples "$SAMPLES" --threshold "$THRESHOLD" --device GPU --overwrite < /dev/null 2>&1 \
       | grep -E "^FRAME|^DONE|^BACKEND|Error|Traceback|ut of memory" > "$log" || true
     say "BENCH $ch $s $r: $(grep '^FRAME' "$log" | awk '{printf "%s ", $3}') | $(grep '^DONE' "$log" | sed 's/^DONE //') | gpu mem $(nvidia-smi --query-gpu=memory.used --format=csv,noheader)"
-    grep -E "Error|Traceback|ut of memory" "$log" | head -3
+    grep -E "Error|Traceback|ut of memory" "$log" | grep -v "HIPEW initialization failed" | head -3
   done ;;
 
 run)

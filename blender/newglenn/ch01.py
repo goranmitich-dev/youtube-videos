@@ -7,7 +7,7 @@ Frames here are chapter-local (the chapter starts at video frame 0, so they are 
   table_coast   TABLE, the coast model                      shot 6
   desk_story    DESK, the whole desk, then the folder       shots 7 (the photo print slides in), 8 (the sections fan out; focus pulls to the label)
   desk_report   DESK, the report cover                      shot 9 (the amber tag slides on; close-up)
-  black         nothing: the title card is 2D (Remotion)    shot 10 renders plain black
+  pad_title     PAD at night, far and still                 shot 10 (the picture under the 2D title, which Remotion draws: src/newglenn/shots/Title.tsx)
 
   B="/c/Program Files/Blender Foundation/Blender 5.3/blender.exe"
   "$B" -b --factory-startup -P blender/newglenn/ch01.py -- --list
