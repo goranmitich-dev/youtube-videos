@@ -34,6 +34,13 @@ Shorts (public):
 
 ## What we're learning
 
+- **2026-12-29 (search check, one week after the Key Bridge and Surfside retitles of 12-22): no change yet, and too early to judge.**
+  - YouTube Analytics had reported only through 12-26 (12-27 to 12-29 missing), so "after" is 5 days (12-22 to 12-26) against 9 days "before" (12-13 to 12-21). All numbers are tiny: hints, not proof.
+  - Key Bridge `dpqQYMlmeJA`: search views 0 before, 0 after. All sources: 4 views (3 engaged) before, 0 after.
+  - Surfside `tBEicTu6E-M`: search 4 views (2 engaged, 20 s average) before, 3 views (1 engaged, 4 s average) after. All sources: 15 views (9 engaged, about 16 s average) before, 6 views (2 engaged, about 12 s average) after. The average view did not improve.
+  - Search terms that found the channel since 12-22: "engineering failures" (1 view) and "project epoch" (1 view). None of the targets ("key bridge collapse", "baltimore bridge collapse", "surfside collapse", "surfside condo collapse") appear. YouTube hides terms with very few views, so Surfside's 3 search views aren't named.
+  - Reading: the new titles alone haven't made YouTube show these videos for the big event searches. Those terms are crowded, and a video that people leave after about 15 seconds is unlikely to rank. Check again around 2027-01-19 (28 days).
+
 - **2026-12-14 (first week, small numbers, treat as hints):**
   - The AI Shorts are the channel's biggest reach so far (about 2,500 views across four), far more than any long video. News-style hooks naming a real company ("Microsoft warns", "deleted a company's database") did best.
   - Long videos hold about a third of viewers on average (31–37%, about 3–5 minutes). Gimli is the outlier at 11% (65 s average): check its retention curve for an early drop, likely in the hook.
