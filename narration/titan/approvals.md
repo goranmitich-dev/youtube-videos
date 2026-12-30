@@ -54,7 +54,7 @@
 
 - 2026-12-30, owner, typed (as recorded by the New Glenn session, in answer to "What limit do you want for Titan?"): "Set up the Titan session, $10 pod budget". Read by that session as a standing approval for RTX 4090 pods at or under $1.00 an hour, at most four at once, up to $10 in all for Titan, previs included. Asked the owner to confirm this reading before the first pod start.
 - 2026-12-30 14:30: **standing approval confirmed.** Asked: "Is this the right reading of your pod budget: RTX 4090 pods at or under $1.00 an hour, up to four at once, $10 total for Titan including the previs, without asking each time?" The owner: "And you do have the right reading of our pod budget. That's correct as well." No pod has been started yet.
-- 2026-12-30 14:45: RunPod billing page (the owner's signed-in browser pane) reads **$10.53**, spend rate $0.000/hr, no pods. (A first reading of $7.78 at 14:37 was wrong: the page counts the number up for a few seconds after loading. Read it only once it has settled.) The owner expected about $14 and said: "Check actual if you can and I will top it up if needed."
+- 2026-12-30 14:42: RunPod billing page (the owner's signed-in browser pane) reads **$10.53**, spend rate $0.000/hr, no pods. (A first reading of $7.78 at about 14:36 was wrong: the page counts the number up for a few seconds after loading. Read it only once it has settled.) The owner expected about $14 and said: "Check actual if you can and I will top it up if needed."
 
 | Date | Pod | Price/hr | Minutes | Cost | Running total |
 |---|---|---|---|---|---|
