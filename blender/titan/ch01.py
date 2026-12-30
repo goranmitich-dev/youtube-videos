@@ -74,7 +74,7 @@ def turn_props(sub, a, b, speed):
 # ============================================================================= sea_up: shot 1
 
 
-WRECK_LIGHT = 16000.0        # watts on the old ship's bow far below
+WRECK_LIGHT = 26000.0        # watts on the old ship's bow far below
 
 
 def scene_sea_up(scene):
@@ -90,6 +90,9 @@ def scene_sea_up(scene):
 
     seq.keys(sub["root"], "location", [(s.a, tuple(at(0))), (s.last, tuple(at(1)))], linear=True)
     turn_props(sub, s.a, s.last, 19.0)
+    # the old ship is turned a little more toward the camera than the set has it: the prow with its railing, the fallen
+    # mast and the stepped house all show beside the sub
+    st["bow"]["root"].rotation_euler = (0, 0, math.radians(-50))
     # the wreck is a presence here, not a shadow: a wide cool light over its deck and one raking its near side
     e2f.area_light("wreck_top", (14.0, 30.0, -6.0), (4.0, 46.0, -22.0), (16, 16), WRECK_LIGHT, (0.34, 0.74, 1.0), st["col"])
     e2f.area_light("wreck_side", (22.0, 16.0, -17.0), (4.0, 44.0, -21.0), (10, 6), WRECK_LIGHT * 0.45, (0.28, 0.66, 1.0), st["col"])
@@ -97,9 +100,9 @@ def scene_sea_up(scene):
     # The camera begins beside the sub, a little above it, so the old bow shows far below; it is carried up with the
     # sub for a while, sinks back under it and tilts up, and the sub passes on toward the light.
     def view(t):
-        k = smooth(t, 0.16, 1.0)
+        k = smooth(t, 0.22, 1.0)
         off = Vector(mix((5.2, -7.0, 0.5), (3.0, -4.7, -6.3), k))
-        aim = Vector(mix((1.6, 0.0, -1.3), (0.4, 0.0, 0.1), smooth(t, 0.14, 0.92)))
+        aim = Vector(mix((1.6, 0.0, -1.3), (0.4, 0.0, 0.1), smooth(t, 0.20, 0.94)))
         return at(t) + off, at(t) + aim, 23.0
 
     cam = seq.Cam(scene, "cam_1", lens=23, clip=sea.CLIP).cut(s.a)

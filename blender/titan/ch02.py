@@ -107,7 +107,7 @@ def scene_sea_descent(scene):
     beat = s.beats[0]
     # the fall: straight down from just under the surface, looking up a little at the light, then level, then down and in on
     # the wreck; it is already sinking at the cut, it is at the bottom before the beat, and goes on slowly toward the bow
-    X, Y, END, AIM = 17.0, -30.0, Vector((9.4, -18.6, -48.7)), Vector((-3.6, -1.0, -51.9))
+    X, Y, END, AIM = 17.0, -30.0, Vector((14.6, -14.6, -48.9)), Vector((-2.6, -0.4, -52.0))
     f_go, f_down = s.a - 14, W("feet", s.a) + 20
     z0, z1 = -1.4, END.z + 0.6
     cam = seq.Cam(scene, "cam_11", lens=24, clip=sea.CLIP).cut(s.a)

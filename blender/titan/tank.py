@@ -185,7 +185,7 @@ def _walls(name, h, z0, z1, col, mat, parent):
 
 def bow_model(col, parent, name="bow"):
     """The bow wreck of the great liner as a museum miniature: plumb stem, railing round the prow, anchors and chains,
-    capstans, well deck, the foremast fallen back, rust, a drift of silt; no funnel. About 125 mm long, bow toward +X,
+    capstans, well deck, the foremast fallen back onto the stepped house, rust, a drift of silt; no funnel. About 125 mm long, bow toward +X,
     origin under the keel at the middle. (The same wreck as sea_parts.bow(); both are built by titanic_bow.py.)"""
     import titanic_bow
     r = root(name, (0, 0, 0), 0.0, col, parent)

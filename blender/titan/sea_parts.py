@@ -965,11 +965,12 @@ def sea_floor(col, z=0.0, size=260.0, n=180, center=(0.0, 0.0)):
 
 
 def bow(col, scale=1.0, name="bow"):
-    """The bow wreck of the old liner, upright in the silt: a tall plumb stem, lapped plating with portholes, anchors in
-    their hawse pipes, the forecastle with its railing round the prow, chains, capstans, crane and hatch, the well deck,
-    the foremast fallen back onto the low front of the house, rusticles, drifts of silt; no funnel, a plain dark end aft,
-    no lettering. Stem at the root, running back toward -X; the silt line is z = 0. Real size at scale 1: 28 m wide, the
-    forecastle rail 20 m above the silt, 118 m long. Returns {"root", "objects", "mat"}."""
+    """The bow wreck of the old liner, upright in the silt: the ship's real lines (plumb stem, flaring bow), lapped
+    plating with portholes, a light band under the sheer, small anchors in their hawse pipes, the forecastle with its
+    railing round the prow, chains, capstans, crane, breakwater and hatch, the well deck, the foremast fallen back onto the
+    bridge front, the stepped house with its rows of windows, davits, the first funnel's opening (no funnel), rusticles,
+    drifts of silt, a torn dark end aft, no lettering. Stem at the root, running back toward -X; the silt line is z = 0.
+    Real size at scale 1: 28 m wide, the forecastle rail 19 m and the house 23 m above the silt, 140 m long. Returns {"root", "objects", "mat"}."""
     import titanic_bow
     root = e2f.empty(name, (0, 0, 0), col)
     skin, parts, mat = titanic_bow.build(col, root, name, titanic_bow.BIG, scale)

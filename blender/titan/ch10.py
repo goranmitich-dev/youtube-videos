@@ -1,4 +1,4 @@
-"""Titan (video 15, photoreal remake), chapter 10 "The last dive": shots 112-124, video frames 15712-17563 (1852 frames).
+"""Titan (video 15, photoreal remake), chapter 10 "The last dive": shots 112-124, video frames 15712-17533 (1822 frames).
 
 Kept plain, quiet and exact: slow small camera moves, nothing dramatic, nothing failing on screen. The lost sub is only
 ever a thin outline that holds still. Frames here are chapter-local (0 = video frame 15712; see seq.py).
@@ -12,7 +12,7 @@ Scenes (one .blend each):
   desk_standby  DESK             120 the empty standby tray; 121 the guidance sheet
   tab_search    TABLE            122 the North Atlantic chart, ships, aircraft and robots gather over the days
   tab_floor     TABLE            123 the sea-floor chart with its one pin, before the column's bottom and the still outline
-  sea_dark      SEA NIGHT_WATER  124 dark calm water, one line of words, on through the 2 s music-only pause
+  sea_dark      SEA NIGHT_WATER  124 dark calm water, one line of words with NEVER driven home, on through the 1 s music-only pause
 
 Run (Git Bash, from the repository root):
   B="/c/Program Files/Blender Foundation/Blender 5.3/blender.exe"
@@ -346,6 +346,7 @@ def scene_tab_search(scene):
 
 
 def scene_tab_floor(scene):
+    import bpy
     import table
     import tank
     import table_models as tm
@@ -353,7 +354,9 @@ def scene_tab_floor(scene):
     table.build_table(**{**tank.ROOM, "back": ("jars", "cup")})
     col = e2f.collection("tank")
     s = S(123)
-    C = tank.column(col, loc=(-0.235, 0.05, 0))
+    C = tank.column(col, loc=(-0.222, -0.07, 0))                # near the camera, so the old ship's bow on its floor is seen well
+    bpy.data.objects["tank_bowlight"].data.energy *= 3.0
+    C["bow"].rotation_euler.z = math.radians(-42)
     tank.set_sub(C, LOST)
     tank.set_outline(C, 1.0)
     for o in [C["rule"]] + list(C["rule"].children_recursive):
@@ -381,10 +384,69 @@ def scene_sea_dark(scene):
     sea.build_sea("NIGHT_WATER")
     s = S(124)
     p0 = sea.view_pose("NIGHT_WATER", "water")
-    cam = seq.shot_cam(scene, s, p0, seq.nudge(p0, push=0.06), clip=sea.CLIP)
     f = W("a", W("thing"))
-    t = seq.labels(cam, s.a, s.text, f, y=0.17, size=0.070, depth=8, follow=True, name="never")
-    fade_up(t, f - 4, f + 26)
+    fn = W("never", f)                                       # the word the owner wants driven home (2026-12-30)
+    # the camera drifts in, then pushes on the word and keeps closing through the one-second hold
+    cam = seq.Cam(scene, "cam_124", lens=p0.get("lens") or 35, fstop=p0.get("fstop"), clip=sea.CLIP).cut(s.a)
+    cam.path([(s.a, p0), (fn - 3, seq.nudge(p0, push=0.03)), (fn + 10, seq.nudge(p0, push=0.11)), (s.last, seq.nudge(p0, push=0.16))])
+    never_line(cam, s, f, fn)
+
+
+def never_line(cam, s, f, fn, y=0.17, size=0.085, depth=8.0, grow=1.9):
+    """Shot 124's one line, "A RESCUE WAS NEVER POSSIBLE", fades up as one line; on the spoken "never" that word grows to
+    `grow` times its size (a short overshoot), the words beside it slide apart to make room, a red line is drawn under
+    it from left to right, and the whole line then keeps growing a little to the cut (a slow zoom on the words)."""
+    import bpy
+    import e2f
+    left, word, right = s.text.partition(" NEVER ")
+    assert word, s.text
+    parts = []
+    for i, (body, align) in enumerate(((left, "RIGHT"), ("NEVER", "CENTER"), (right, "LEFT"))):
+        parts.append(seq.labels(cam, s.a, [body], f, y=y, size=size, depth=depth, follow=True, name=f"never_{i}", align=align)[0])
+    fade_up(parts, f - 4, f + 22)                             # (takes the scale-in off: the words come up in place)
+    bpy.context.view_layer.update()
+    tl, tn, tr = parts
+    h = tn.data.size
+    wl, wn, wr = (t.dimensions.x for t in parts)
+    gap = 0.34 * h
+    y0, z0 = tn.location.y, tn.location.z
+
+    def layout(k):                                            # x of: left part's right end, NEVER's middle, right part's left end
+        total = wl + wr + k * wn + 2 * gap * (1 + 0.5 * (k - 1))
+        x = -total / 2 + wl
+        g = gap * (1 + 0.5 * (k - 1))
+        return x, x + g + k * wn / 2, x + g + k * wn + g
+
+    a, b = layout(1.0), layout(grow)
+    end = s.last
+    zoom = 1.12                                               # the line's slow growth from the pop to the cut
+    for t, i in ((tl, 0), (tn, 1), (tr, 2)):
+        seq.keys(t, "location", [(fn - 3, (a[i], y0, z0)), (fn + 4, (b[i] + (b[i] - a[i]) * 0.10, y0, z0)), (fn + 9, (b[i], y0, z0)),
+                                 (end, (b[i] * zoom, y0, z0))])
+        seq.set_linear(t, {fn + 9}, "location")
+    seq.keys(tn, "scale", [(fn - 3, (1, 1, 1)), (fn + 4, (grow * 1.10,) * 3), (fn + 9, (grow,) * 3), (end, (grow * zoom,) * 3)])
+    seq.set_linear(tn, {fn + 9}, "scale")
+    for t in (tl, tr):
+        seq.keys(t, "scale", [(fn + 9, (1, 1, 1)), (end, (zoom,) * 3)], linear=True)
+    # the red line under the word: a flat bar that grows from its left end
+    red = seq.flat_mat("never_red", (0.78, 0.012, 0.008), 1.0)
+    w, th = grow * wn * 1.06, 0.12 * h * grow
+    me = bpy.data.meshes.new("never_rule")
+    me.from_pydata([(0, -th / 2, 0), (w, -th / 2, 0), (w, th / 2, 0), (0, th / 2, 0)], [], [(0, 1, 2, 3)])
+    me.materials.append(red)
+    bar = bpy.data.objects.new("never_rule", me)
+    for c in tn.users_collection:
+        c.objects.link(bar)
+    seq.camera_only(bar)
+    bar.parent = cam.rig.cam
+    yb = y0 - 0.30 * h * grow
+    x0 = b[1] - w / 2
+    bar.location = (x0, yb, z0)
+    e2f.visible(bar, fn + 3, None)
+    seq.keys(bar, "scale", [(fn + 3, (0.001, 1, 1)), (fn + 13, (1, 1, 1)), (end, (zoom, zoom, 1))])
+    seq.set_linear(bar, {fn + 13}, "scale")
+    seq.keys(bar, "location", [(fn + 13, (x0, yb, z0)), (end, (x0 * zoom, y0 - 0.30 * h * grow * zoom, z0))], linear=True)
+    return parts, bar
 
 
 SCENES = [
