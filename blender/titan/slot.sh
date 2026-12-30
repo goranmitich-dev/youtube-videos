@@ -10,7 +10,8 @@
 # taken over. Sets THREADS=5 for previs.sh unless it is already set.
 set -u
 cd "$(dirname "$0")/../.."
-SLOTS="${SLOTS:-3}"
+# with a stills pod up (out/titan/r3d/pod.env) the desktop only builds scenes (one thread each), so more may run
+if [ -f out/titan/r3d/pod.env ]; then SLOTS="${SLOTS:-8}"; else SLOTS="${SLOTS:-3}"; fi
 DIR="out/titan/r3d/slots"
 mkdir -p "$DIR"
 export THREADS="${THREADS:-5}"

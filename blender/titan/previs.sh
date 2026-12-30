@@ -112,6 +112,26 @@ fi
 
 if [ "$MODE" = stills ]; then
   mkdir -p "$ST"
+  # A stills pod is up (out/titan/r3d/pod.env: POD_HOST=..., POD_PORT=...): the scenes built here are rendered on its
+  # GPU and the PNGs come back to the same folder. NO_POD=1, or a pod that does not answer, renders here instead.
+  if [ -f out/titan/r3d/pod.env ] && [ "${NO_POD:-0}" != 1 ]; then
+    . out/titan/r3d/pod.env
+    SSHO="-i $HOME/.ssh/runpod_ed25519 -o StrictHostKeyChecking=accept-new -o ConnectTimeout=15 -o LogLevel=ERROR"
+    R="/workspace/e2f/work/stills/$CH-$$"
+    if ssh $SSHO -p "$POD_PORT" "root@$POD_HOST" "mkdir -p $R/out" 2>/dev/null; then
+      for s in $SCENES; do
+        ks="$(keys_of "$s")"
+        [ -n "$ks" ] || continue
+        scp $SSHO -q -P "$POD_PORT" "$BL/$s.blend" "root@$POD_HOST:$R/$s.blend" || { echo "$s: upload failed"; continue; }
+        ssh $SSHO -p "$POD_PORT" "root@$POD_HOST" "bash /workspace/e2f/blender/cloud/pod_still.sh $R/$s.blend $R/out $ks ${STILL_SCALE:-50} ${STILL_SAMPLES:-16}" | sed "s/^/$s (pod): /"
+      done
+      scp $SSHO -q -P "$POD_PORT" "root@$POD_HOST:$R/out/*.png" "$ST/" || echo "no stills came back from the pod"
+      ssh $SSHO -p "$POD_PORT" "root@$POD_HOST" "rm -rf $R"
+      echo "stills in $ST"
+      exit 0
+    fi
+    echo "the stills pod does not answer; rendering here"
+  fi
   running=0
   for s in $SCENES; do
     ks="$(keys_of "$s")"
