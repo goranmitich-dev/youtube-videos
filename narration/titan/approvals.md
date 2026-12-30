@@ -41,3 +41,17 @@
 - Five vertical Shorts (owner: "Create the shorts and save the files locally and to Google Drive") rendered, sound from the final video, copied to `15 Titan\\shorts` and mirrored to Drive 2026-12-23. Not yet reviewed by the owner.
 - **New opening built, 0:00–0:45 approved 2026-12-28** for the full render (the new title was listed in the same message, not approved on its own). Owner: "Approve all four" (2026-12-28).
 - **Full video with the new opening approved 2026-12-28** (`out/titan-v2-full.mp4`, 11:57, -14.2 LUFS). Owner: "Approve all three". Full video and `description.txt` replaced in the release folder `15 Titan` and on Google Drive.
+
+## Photoreal remake (started 2026-12-30)
+
+- 2026-12-30, owner, by voice (as recorded by the New Glenn session): "Size 3 for all 4 videos that we'll be reworking"; "We'll start with video 15 and just do that one first until we get our workflows worked out"; the old videos are "our previs for these 4".
+- 2026-12-30, owner, typed (as recorded by the New Glenn session): "Let's take the rework as an opportunity to really highlight the new video style by adding additional showpiece shots and still keeping the overall script and video length similar to what they were".
+- Gates for the remake, in order: set-and-shot plan → set sheets → 3D previs (on a pod) → full video → five Shorts. Script, voiceover, captions, music, cards, title and description stay as approved above.
+- 2026-12-30 14:06: **set-and-shot plan sent** (`remake-plan.md`): four sets (LAB 43 shots, DESK 63, TABLE 30, SEA 11) and one outdoor shot; 16 showpiece sequences (34 shots, about 170 s); every cut stays on its frame, 11:57, no added pause. **Waiting for the owner: approval of the plan.**
+
+### RunPod (remake)
+
+- 2026-12-30, owner, typed (as recorded by the New Glenn session, in answer to "What limit do you want for Titan?"): "Set up the Titan session, $10 pod budget". Read by that session as a standing approval for RTX 4090 pods at or under $1.00 an hour, at most four at once, up to $10 in all for Titan, previs included. **Asked the owner to confirm this reading before the first pod start; no pod has been started.**
+
+| Date | Pod | Price/hr | Minutes | Cost | Running total |
+|---|---|---|---|---|---|
