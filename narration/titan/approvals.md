@@ -62,7 +62,7 @@
 | Date | Pod | Price/hr | Minutes | Cost | Running total |
 |---|---|---|---|---|---|
 | 2026-12-30 14:43–15:50 | RTX 4090 ×1, "titan-stills" (id rcpd4y5q1yrath, Secure cloud, PyTorch template, 60 GB disk, 21 vCPU, 100 GB RAM; stops itself after 5 hours), started with `scripts/runpod.ps1` on the owner's word "Go ahead and start the stills pod": check stills for the set and chapter helpers (scenes built on the desktop, rendered on the pod: full-size still in about 2 s). Its card was faulty: about one render job in ten died with "Illegal address in CUDA queue", and several stills came back with noise blocks or black areas although the job said DONE (clean on a second try). Terminated at 15:50 | $0.89 | 67 | $0.99 | $0.99 |
-| 2026-12-30 15:47– | RTX 4090 ×1, "titan-stills-2" (id is1oi6ml908i94, Secure cloud, 60 GB disk; stops itself after 5 hours), started under the standing approval to replace the faulty pod: check stills for the chapter helpers, then the previs | $0.89 | running | | |
+| 2026-12-30 15:47–16:27 | RTX 4090 ×1, "titan-stills-2" (id is1oi6ml908i94, Secure cloud, 60 GB disk; stops itself after 5 hours), started under the standing approval to replace the faulty pod: check stills for the chapter helpers, then the whole previs (13 chapters, 21,510 frames at quarter size, 15:48–16:25, no render errors, every clip checked for frame count and bad frames). Terminated at 16:27; `runpod.ps1 pods` says "No pods." | $0.89 | 40 | $0.59 | $1.58 |
 
 ### Working instructions from the owner (remake)
 
