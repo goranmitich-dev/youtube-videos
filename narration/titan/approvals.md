@@ -55,3 +55,7 @@
 
 | Date | Pod | Price/hr | Minutes | Cost | Running total |
 |---|---|---|---|---|---|
+
+### Working instructions from the owner (remake)
+
+- 2026-12-30 14:18, the owner: "Can you make sure any helpers are using the most efficient model possible, so we're not always using Fable 5.2 when it's not necessary for video quality? Our Fable use is limited, and I want to make sure that we don't burn through it prematurely." Done: the four set helpers (ten minutes in, on Fable) were stopped and restarted, lab and sea on Opus, table and desk props on Sonnet; every later helper gets a model chosen the same way (Opus for look-defining 3D work, Sonnet for pattern-following work).
