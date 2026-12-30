@@ -15,7 +15,9 @@
 # two Blender processes), CHUNK (300 frames per render job), KEEP_FRAMES=1 (keep the PNGs after the chapter is encoded),
 # HARD_STOP_MIN (stop the pod itself after this many minutes, whatever happens; needs runpodctl and RUNPOD_POD_ID),
 # SKIP="ch01:1310-1416 ..." (frames to leave out, e.g. a shot whose previs is not approved yet; that chapter is then
-# not encoded until a later run renders them).
+# not encoded until a later run renders them), ONLY_FILE (a text file of lines "ch01 120 245": render just these
+# frame ranges, inclusive, and encode each one to work/<video>/seg/<ch>_<a>_<b>.mp4 instead of whole chapters; for a
+# change that touches parts of many shots, spliced into the finished chapter clips at home).
 #
 # Writes, under work/<video>/:  <ch>/blend/<scene>.blend, <ch>/frames/f_0000.png ... (chapter-local numbers),
 #   <ch>/log/, <ch>.mp4 and <ch>.done (frame count) when the chapter is complete, status.log (one line per event),
@@ -145,16 +147,19 @@ run)
     [ -f "$WORK/$ch.done" ] && continue
     plan "$ch" || continue
     rm -f "$WORK/$ch/blend/"*.fail
-    python3 - "$WORK/$ch/plan.json" "$ch" "$CHUNK" "$WORK/builds.txt" "$WORK/jobs.txt" "${SKIP:-}" <<'EOF'
+    python3 - "$WORK/$ch/plan.json" "$ch" "$CHUNK" "$WORK/builds.txt" "$WORK/jobs.txt" "${SKIP:-}" "${ONLY_FILE:-}" <<'EOF'
 import json, sys
 p = json.load(open(sys.argv[1])); ch, chunk = sys.argv[2], int(sys.argv[3])
 skip = [tuple(int(x) for x in t.split(":")[1].split("-")) for t in sys.argv[6].split() if t.split(":")[0] == ch]
+only = None
+if sys.argv[7]:
+    only = [(int(a), int(b)) for c, a, b in (l.split() for l in open(sys.argv[7]) if l.strip()) if c == ch]
 with open(sys.argv[4], "a") as fb, open(sys.argv[5], "a") as fj:
     for s in p["scenes"]:
         runs = []                       # the scene's frames, less the skipped ones, as inclusive runs
         for a, b in s["ranges"]:
             for f in range(a, b + 1):
-                if any(lo <= f <= hi for lo, hi in skip):
+                if any(lo <= f <= hi for lo, hi in skip) or (only is not None and not any(lo <= f <= hi for lo, hi in only)):
                     continue
                 if runs and runs[-1][1] == f - 1 and f - runs[-1][0] < chunk:
                     runs[-1][1] = f
@@ -181,6 +186,7 @@ EOF
     sleep 2
   done
   (   # encode each chapter as soon as its frames are all there
+    [ -n "${ONLY_FILE:-}" ] && exit 0
     for ch in $CHS; do
       [ -f "$WORK/$ch.done" ] && continue
       [ -f "$WORK/$ch/total" ] || continue
@@ -195,6 +201,19 @@ EOF
   touch "$WORK/renders.over"
   wait "$ENC"
   rm -f "$WORK/renders.over"
+  if [ -n "${ONLY_FILE:-}" ]; then   # one clip per asked range
+    mkdir -p "$WORK/seg"
+    while read -r ch a b; do
+      [ -n "$ch" ] || continue
+      case " $CHS " in *" $ch "*) ;; *) continue ;; esac
+      [ -f "$WORK/seg/${ch}_${a}_${b}.ok" ] && continue
+      [ "$(missing "$ch" "$a" "$b")" = 0 ] || { say "SEGMENT MISSING FRAMES $ch $a-$b: $(missing "$ch" "$a" "$b")"; continue; }
+      ffmpeg -nostdin -v error -y -framerate 30 -start_number "$a" -i "$WORK/$ch/frames/f_%04d.png" -frames:v $(( b - a + 1 )) \
+        -c:v libx264 -crf 8 -preset medium -g 15 -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 \
+        -vf "scale=trunc(iw/2)*2:trunc(ih/2)*2:out_color_matrix=bt709" "$WORK/seg/${ch}_${a}_${b}.mp4" && touch "$WORK/seg/${ch}_${a}_${b}.ok"
+    done < "$ONLY_FILE"
+    say "SEGMENTS: $(ls "$WORK/seg"/*.ok 2>/dev/null | wc -l) encoded, $(du -sm "$WORK/seg" | cut -f1) MB"
+  fi
   say "FINISHED in $(( ($(date +%s) - T0) / 60 )) min: $(ls "$WORK"/*.done 2>/dev/null | wc -l) chapters encoded"
   touch "$WORK/finished" ;;
 

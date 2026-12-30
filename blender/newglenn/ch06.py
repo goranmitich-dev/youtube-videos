@@ -735,7 +735,7 @@ def scene_pad_far(scene):
         seq.val_keys(m, "power", [(s.a, SIGN_DIM), (f, SIGN_DIM), (f + 2, 1.35), (f + 5, 0.9), (f + 8, 1.0)], linear=True)
     cam71 = seq.shot_cam(scene, s, look(EYE, (mid_x, SIGN_Y, 112.0), lens=45), look((EYE[0] + 4.0, EYE[1] + 1.0, EYE[2] + 0.3), (mid_x + 8.0, SIGN_Y, 118.0), lens=48.5), clip=PAD_CLIP)
     seq.labels(cam71, s.a + 100, who, W("statement", s.a) - 6, hide=s.b, cut=True, x=-0.50, y=0.37, size=0.056, near=0.93, col=col, name="who", thick=0.06, follow=True,
-               mat=seq.label_mat(0.9))
+               mat=seq.label_mat(0.9), style="classic")      # shots 71-72 stay exactly as rendered (the owner, 2026-12-30)
 
     # ---- shot 72: closer. The lamps go out word by word; one word is left, orange in the light of the fire behind it
     s = s72
@@ -753,7 +753,7 @@ def scene_pad_far(scene):
                          clip=PAD_CLIP)
     assert bt.text == "THE HARDEST-WORKING WORD IN AEROSPACE"
     seq.labels(cam72, s.last - 8, ["THE HARDEST-WORKING WORD", "IN AEROSPACE"], [bt.f, bt.f + 8], hide=s.b, cut=True, x=-0.42, y=0.38, size=0.058, small=1.0, near=0.93, col=col,
-               name="hardest", thick=0.06, follow=True, edge=0.05, mat=seq.label_mat(0.9))
+               name="hardest", thick=0.06, follow=True, edge=0.05, mat=seq.label_mat(0.9), style="classic")
 
 
 # ============================================================================= table_florida: shot 69

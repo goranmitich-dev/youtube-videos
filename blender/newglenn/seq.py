@@ -209,6 +209,27 @@ def main(ch, scenes):
     path = os.path.join(outdir, sc.name + ".blend")
     bpy.ops.wm.save_as_mainfile(filepath=path)
     print("SAVED", path, "shots", list(sc.shots), "frames", ch.frames)
+    if os.environ.get("E2F_LABEL_FRAMES"):               # which frames show crisp mid-air words (to re-render only those)
+        with open(os.path.join(outdir, sc.name + ".labels.json"), "w") as f:
+            json.dump(label_frames(scene), f)
+
+
+def label_frames(scene):
+    """The frames on which a crisp label (seq.labels) is in the render: not hidden and scaled in. Read from the
+    labels' own keys, so no frame has to be evaluated."""
+    import bpy
+    out = set()
+    for o in bpy.data.objects:
+        if not o.get("e2f_label"):
+            continue
+        fc = {(c.data_path, c.array_index): c for c in fcurves(o)}
+        hide, scale = fc.get(("hide_render", 0)), fc.get(("scale", 0))
+        for f in range(scene.frame_start, scene.frame_end + 1):
+            hidden = (hide.evaluate(f) > 0.5) if hide else o.hide_render
+            size = scale.evaluate(f) if scale else o.scale.x
+            if not hidden and abs(size) > 0.002:
+                out.add(f)
+    return sorted(out)
 
 
 # ----------------------------------------------------------------------------- everything below needs bpy
@@ -492,8 +513,103 @@ def edge_mat():
     return bpy.data.materials.get("label_edge") or e2f.mat_plain("label_edge", (0.004, 0.004, 0.005), rough=0.9)
 
 
+# The look of the mid-air words (the owner's choice for video 18, 2026-12-30, from full-size comparison stills).
+#   crisp:   thin flat letters that give off their own even light and are seen only by the camera: they light nothing,
+#            cast no shadow and are in no reflection. Bright warm white; where the label's material is dark ink
+#            (bright rooms) or a color of its own, that color, flat. `edge` gives a thin outline, dark round bright
+#            letters and pale round dark ones.
+#   classic: raised cream letters lit by the scene's lamps, as first rendered. Off the lens axis their shaded sides
+#            show and the letters run together ("fuzzy", the owner). Kept for chapter 6's statement over the water
+#            (shots 71-72), which the owner asked to leave exactly as it is: labels(..., style="classic").
+LABEL_STYLE = os.environ.get("E2F_LABEL_STYLE", "crisp")
+LABEL_GLOW = float(os.environ.get("E2F_LABEL_GLOW", "2.6"))          # the bright letters' strength
+LABEL_WARM = (0.93, 0.88, 0.74)
+
+
+def flat_mat(name, color, strength=1.0, alpha=1.0):
+    """An even color that the scene's lights do not shade (pure emission), see-through if alpha < 1."""
+    import bpy
+    m = bpy.data.materials.get(name)
+    if m:
+        return m
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    for n in list(nt.nodes):
+        if n.type != "OUTPUT_MATERIAL":
+            nt.nodes.remove(n)
+    out = next(n for n in nt.nodes if n.type == "OUTPUT_MATERIAL")
+    em = nt.nodes.new("ShaderNodeEmission")
+    em.inputs["Color"].default_value = (color[0], color[1], color[2], 1.0)
+    em.inputs["Strength"].default_value = strength
+    if alpha < 1.0:
+        tr = nt.nodes.new("ShaderNodeBsdfTransparent")
+        mix = nt.nodes.new("ShaderNodeMixShader")
+        mix.inputs[0].default_value = alpha
+        nt.links.new(tr.outputs[0], mix.inputs[1])
+        nt.links.new(em.outputs[0], mix.inputs[2])
+        nt.links.new(mix.outputs[0], out.inputs["Surface"])
+    else:
+        nt.links.new(em.outputs[0], out.inputs["Surface"])
+    for holder in (m, getattr(m, "cycles", None)):
+        if holder is not None and hasattr(holder, "emission_sampling"):
+            holder.emission_sampling = "NONE"          # never sampled as a lamp
+    return m
+
+
+def camera_only(obj):
+    """Seen by the camera and by nothing else: no light on the set, no reflection, no shadow."""
+    for a in ("visible_diffuse", "visible_glossy", "visible_transmission", "visible_volume_scatter", "visible_shadow"):
+        setattr(obj, a, False)
+    return obj
+
+
+def _mat_color(mat):
+    if mat is not None and mat.node_tree:
+        for n in mat.node_tree.nodes:
+            if n.type == "BSDF_PRINCIPLED":
+                c = n.inputs["Base Color"].default_value
+                return (c[0], c[1], c[2])
+    return (0.80, 0.74, 0.58)
+
+
+def _crisp_line(name, body, h, col, mat, align, edge):
+    """One line of words in the crisp style. h: letter height in meters. Returns the text object."""
+    import bpy
+    import e2f
+    c = _mat_color(mat)
+    dark = (0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]) < 0.25         # dark ink, for a bright room
+    ink = dark or max(abs(c[0] - 0.80), abs(c[1] - 0.74), abs(c[2] - 0.58)) > 0.02      # or a color of the caller's own
+    key = "%02x%02x%02x" % tuple(int(255 * min(1.0, v)) for v in c)
+    face = flat_mat(f"lab_ink_{key}", c, 1.0) if ink else flat_mat(f"lab_face_{LABEL_GLOW:g}", LABEL_WARM, LABEL_GLOW)
+    t = e2f.text(name, body, h, (0, 0, 0), 0.0, col, face, extrude=h * 0.006, align=align)
+    t.data.bevel_depth = 0.0
+    t.data.space_character = 1.05
+    camera_only(t)
+    t["e2f_label"] = 1                                    # scripts can find the frames that show these words
+    if edge:
+        # A ring of plain copies just behind the letters: an even outline with round corners (pushing the letters'
+        # outline outward instead grows spikes on M and Y).
+        rim = flat_mat("lab_rim_pale", (0.86, 0.86, 0.84), 1.0) if dark else flat_mat("lab_rim_dark", (0.004, 0.004, 0.005), 1.0)
+        w = min(edge, 0.06)
+        for k in range(12):
+            a = 2.0 * math.pi * k / 12
+            cu = t.data.copy()
+            cu.materials.clear()
+            cu.materials.append(rim)
+            cu.extrude = h * 0.001
+            o = bpy.data.objects.new(f"{name}_rim{k}", cu)
+            for coll in t.users_collection:
+                coll.objects.link(o)
+            o.parent = t
+            o.location = (h * w * math.cos(a), h * w * math.sin(a), -h * (0.012 + 0.0005 * k))
+            o.rotation_euler = (0, 0, 0)
+            camera_only(o)
+    return t
+
+
 def labels(cam, frame, text, show, hide=None, x=0.0, y=0.33, size=0.058, depth=None, near=0.45, col=None, name=None, small=0.78, cut=False,
-           align="CENTER", mat=None, follow=False, edge=0.0, gap=1.3, thick=0.12):
+           align="CENTER", mat=None, follow=False, edge=0.0, gap=1.3, thick=0.12, style=None):
     """Stand the on-screen words in the scene as 3D letters, facing the camera as it is at `frame`.
 
     text: the storyboard's words. " · " splits them into lines (or give the lines as a list, to break a long line:
@@ -507,8 +623,10 @@ def labels(cam, frame, text, show, hide=None, x=0.0, y=0.33, size=0.058, depth=N
     in front, and with a wide aperture only letters near the target are sharp).
     follow=True: the letters ride with the camera (they keep their place in the picture): for a camera that travels
     while the words are up. Otherwise they stand still in the scene.
-    thick: how far the letters are raised, as a fraction of their height (thin for letters far off the lens axis).
-    edge: a dark rim around the letters (fraction of the letter height, 0.05 is plenty) for busy or bright backgrounds.
+    edge: a rim around the letters (fraction of the letter height, 0.05 is plenty) for busy or bright backgrounds.
+    mat: only its color matters in the crisp style: a dark one gives ink letters, anything else the bright letters.
+    style: "crisp" or "classic" (see LABEL_STYLE, the default). thick: classic only, how far the letters are raised,
+    as a fraction of their height.
     Returns the text objects."""
     import e2f
     from mathutils import Vector
@@ -521,12 +639,16 @@ def labels(cam, frame, text, show, hide=None, x=0.0, y=0.33, size=0.058, depth=N
     fh = depth * SENSOR_H / lens
     name = name or f"label_{frame}"
     out = []
+    styled = (style or LABEL_STYLE) != "classic"
     yy = y
     for i, (body, f) in enumerate(zip(lines, shows)):
         s = size * (1.0 if i == 0 else small)
         if i:
             yy -= gap * (size * (1.0 if i == 1 else small) * 0.5 + s * 0.5)
-        t = e2f.text(f"{name}_{i}", body, s * fh, (0, 0, 0), 0.0, col, mat or label_mat(), extrude=s * fh * thick, align=align)
+        if styled:
+            t = _crisp_line(f"{name}_{i}", body, s * fh, col, mat or label_mat(), align, edge)
+        else:
+            t = e2f.text(f"{name}_{i}", body, s * fh, (0, 0, 0), 0.0, col, mat or label_mat(), extrude=s * fh * thick, align=align)
         local = Vector((x * fh, yy * fh, -depth))
         if follow:
             t.parent = cam.rig.cam
@@ -535,7 +657,7 @@ def labels(cam, frame, text, show, hide=None, x=0.0, y=0.33, size=0.058, depth=N
         else:
             t.location = m @ local
             t.rotation_euler = m.to_euler()
-        if edge:
+        if edge and not styled:
             r = e2f.text(f"{name}_{i}_edge", body, s * fh, (0, 0, 0), 0.0, col, edge_mat(), extrude=s * fh * 0.01, align=align)
             r.data.offset = edge * s * fh
             r.data.bevel_depth = 0.0

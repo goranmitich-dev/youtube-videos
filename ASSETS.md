@@ -195,13 +195,15 @@ Four sets carry the whole video; see playbook §7a.
 
 | Part | Where | Notes |
 |---|---|---|
-| Sequence helper | `blender/newglenn/seq.py` | Shots and beats from the timeline, `shot_cam`, `labels` (3D text that follows the camera; `thick`, `edge`, `label_mat`), key helpers, one scene per `.blend`, `--scene` and `--list` |
+| Sequence helper | `blender/newglenn/seq.py` | Shots and beats from the timeline, `shot_cam`, `labels` (mid-air words that follow the camera: thin, flat, self-lit letters seen only by the camera, the "crisp" style the owner chose 2026-12-30; `edge` for an outline, a dark material for ink, `style="classic"` for the old raised letters), key helpers, one scene per `.blend`, `--scene` and `--list` |
 | Chapter scripts | `blender/newglenn/ch01.py` … `ch10.py` | One per chapter; each scene function builds its shots on a set |
 | Launch pad set | `blender/newglenn/pad.py`, `pad_fx.py`, `pad_states.py` | Pad, towers, tank farm, hangar, transporter-erector and rocket; states (day, night, after the fire); fire, steam, smoke, haze and outline "ghosts" of lost machines |
 | Engine lab set | `blender/newglenn/engine.py`, `engine_parts.py`, `engine_lab.py` | BE-4-style engine with a cutaway (preburner, turbine, pumps, main valve) in a modern test lab |
 | Model table set | `blender/newglenn/table.py`, `table_models.py` | Bright room, light oak table; scale models (rockets, coast, desert test stand, crates, dominoes) |
 | Desk set | `blender/newglenn/desk.py`, `desk_props.py` | Bright modern office; paper props (calendar, reports, cards, planner, prints) |
-| Whole-video pod scripts | `blender/cloud/pod_video.sh`, `fetch_pod.sh` | `setup`, `bench` (chosen frames, keeps the PNGs) and `run` (chapters, encodes each to mp4) on the pod; the desktop side downloads and checks each clip |
+| Whole-video pod scripts | `blender/cloud/pod_video.sh`, `fetch_pod.sh` | `setup`, `bench` (chosen frames, keeps the PNGs) and `run` (chapters, encodes each to mp4) on the pod; the desktop side downloads and checks each clip. `RENDERERS=3` runs three renders on one card; `ONLY_FILE` renders listed frame ranges only and encodes one small clip per range |
+| RunPod helper | `scripts/runpod.ps1` (runs `scripts/runpod.py`) | `check`, `pods`, `start <name>`, `ssh <id>`, `stop <id>`, `terminate <id>` through RunPod's REST API with the owner's own key (stored by the owner outside the project). RTX 4090 only, at most $1.00 an hour, at most four pods, each pod stops itself after a few hours |
+| Segment splice | `scripts/splice-segments.py <video> <chNN> <segdir> <keep>` | Puts the `ONLY_FILE` clips into a finished chapter clip in one encode, keeps the old clip, checks the frame count and every joint |
 | Previs script | `blender/newglenn/previs.sh` | Quarter-size frames of a chapter on the desktop, encoded for the previs composition |
 | Assembly | `src/newglenn/Video.tsx`, `Previs.tsx` | Chapter clips back to back under the cards, title, captions and sound; a previs composition per chapter |
 
