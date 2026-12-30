@@ -18,3 +18,5 @@ Clock times are the desktop's (`Mitich_Home`), 2026-12-30 unless a date is given
 | Faulty pod found and replaced | 15:41 | 15:50 | 9 | Helpers reported failed jobs ("Illegal address in CUDA queue") and stills with noise blocks or black areas that the job called DONE; chapter 10 lost frames three tries in a row. Second pod started 15:47 (first try), set up and tested by 15:50, first pod terminated 15:50. Lesson: test a new pod with a few hundred frames and look at them before trusting it |
 | Titanic rebuilt as a detailed wreck (one helper on Opus; `titanic_bow.py`, used by the sea floor and the column miniature) | 15:23 | 15:58 | 35 | About 130,000 faces for the large wreck, 30,000 for the miniature; stills sent to the owner 15:59 |
 | Checking chapter sheets, committing, queuing previs | 15:24 | 15:59 | | One contact sheet per chapter looked at as each helper reported; one fix sent back (chapter 13 text sizes) |
+| Previs assembly in Remotion (`TitanRemakePrevis`, half size) and the copy for sending | 16:26 | 16:32 | 6 | Render 4.3 min on the desktop (12 threads), two-pass 480p copy 1 min |
+| Waiting for the owner: previs (gate 3) | 16:32 | | | |
