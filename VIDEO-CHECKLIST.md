@@ -36,7 +36,7 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 - [ ] Each chapter: batch stills (`stills.mjs`) → fixes → render → flicker check → send → commit and push
 - [ ] Objects inside cutaways stay inside their walls; no shared planes in 3D
 - [ ] Photoreal video (§7a): each set built by script, stills sheet sent, **sets approved**
-- [ ] Photoreal video: each chapter as a **previs video** (quarter size, on the desktop, with narration and captions) → sent → notes fixed in previs → **previs approved**
+- [ ] Photoreal video: the whole video as one **previs video** (quarter size, rendered on a rented GPU pod: pod and price shown to the owner first; with narration and captions) → sent → notes fixed in previs → **previs approved**
 - [ ] Photoreal video: full-size frames rendered on the pod only after the previs is approved; pod and price shown to the owner first; pod stopped and terminated after the download
 - [ ] **Chapters approved** (or standing approval recorded)
 
