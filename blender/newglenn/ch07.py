@@ -567,7 +567,7 @@ def scene_pad_left(scene):
     seq.only([gap], s.a, s.b)
     cam = seq.shot_cam(scene, s, look((-294.0, 8.0, 50.0), (-125.0, 62.0, 6.0), lens=30), look((-276.0, 14.0, 45.0), (-125.0, 62.0, 6.0), lens=30), clip=PAD_CLIP)
     seq.labels(cam, s.a + 50, [s.text, beat.text], [s.a + 4, beat.f - 2], hide=s.b, cut=True, x=-0.845, y=0.265, size=0.060, small=0.84, align="LEFT", col=col,
-               name="survived", **padlab())
+               name="survived", **dict(padlab(), thick=0.03, mat=seq.label_mat(1.8)))     # thin and brighter: far off the axis, against the low sun
 
     # ---- shot 85: close on the tanks. A paper tag tied to the catwalk railing of the farthest tank; the camera
     #      pushes in as the words print themselves on it (who said it, then the two quotes as they are spoken)

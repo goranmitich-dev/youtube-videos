@@ -841,7 +841,7 @@ def scene_pad_day(scene):
     rx, ry = pin.rotation_euler.x, pin.rotation_euler.y
     seq.keys(pin, "rotation_euler", [(f_hit, (rx, ry, 0)), (f_hit + 3, (rx + rad(2.5), ry - rad(1.5), 0)), (f_hit + 7, (rx - rad(1.2), ry + rad(0.8), 0)),
                                      (f_hit + 10, (rx + rad(0.4), ry - rad(0.3), 0)), (f_hit + 12, (rx, ry, 0))])
-    LW = dict(col=col, small=1.0, gap=1.2, follow=True, depth=3.0, edge=0.11, mat=seq.label_mat(1.8))     # over daylight sky and haze: whiter letters, a heavier rim
+    LW = dict(col=col, small=1.0, gap=1.2, follow=True, depth=3.0, edge=0.06, thick=0.03, mat=seq.label_mat(1.8))     # over daylight sky and haze: whiter letters; thin, with a light rim (far off a wide lens's axis thick letters show their sides and fill in)
     seq.labels(cam, s.a + 20, said(["THE ROCKET:", "SEVEN ENGINES"], s.text), [s.a + 4, W("seven", s.a) - 6], hide=b1.f - 14, x=0.0, y=0.385, size=0.070, name="rocket", **LW)
     seq.labels(cam, b1.f + 30, said(["THE BUSINESS:", "ONE PAD"], b1.text), [b1.f - 2, W("one", b1.f) - 4], hide=b2.f - 6, x=-0.80, y=0.375, size=0.084, align="LEFT", name="one_pad", **LW)
     seq.labels(cam, b2.f + 20, [b2.text], b2.f - 4, hide=b3.f - 6, x=-0.80, y=0.375, size=0.084, align="LEFT", name="one_te", **LW)
