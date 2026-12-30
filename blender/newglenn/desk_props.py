@@ -194,7 +194,11 @@ def mat_globe(name="globe"):
 
 
 def mat_photo(path):
-    """A photographic print of an image file (falls back to a plain dusk gradient if the file is missing)."""
+    """A photographic print of an image file. A path that does not exist stops the build: on the first full-size
+    run the pictures were missing on the pod and every print quietly rendered as a plain dusk gradient (video 18).
+    Only path=None gives that gradient."""
+    if path and not os.path.exists(path):
+        raise FileNotFoundError(f"photo print: no picture at {path}")
     key = "photo:" + str(path)
     if key in _MATS:
         return _MATS[key]

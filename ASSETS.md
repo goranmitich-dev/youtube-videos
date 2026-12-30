@@ -336,6 +336,7 @@ Newest and best to copy: `grid/ui.tsx` (superset of vasa/gimli ui.tsx and the on
 | finish-audio.sh | Brings a full render to about -14 LUFS with true peak ≤ -1 dBFS, without re-encoding video |
 | finish-clip.sh | Finishes a vertical clip: fades the sound before the 2.5 s end card, then runs finish-audio |
 | flicker-check.py | Finds single-frame jumps in a render (hits should be shot cuts only) |
+| previs-compare.py | Blender videos: compares the full-size chapter clips with the approved previs clips, shot by shot, and lists the shots that differ most (catches an input missing on the pod) |
 | nosk-run.py | Runs whisperX scripts without loading scikit-learn (Windows Smart App Control workaround) |
 | realign-words.py | Re-runs whisperX forced alignment with numbers spelled as words |
 | stills.mjs | Renders many stills from one bundle (`<Comp>:<frame>` list) |
