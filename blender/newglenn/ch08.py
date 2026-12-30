@@ -1748,6 +1748,12 @@ CONE_H = 27.0              # from the nose cone's base up to the top of its slin
 # ============================================================================= pad_after: shots 96, 99
 
 
+STRIKE_RGB, STRIKE_W = (1.0, 0.07, 0.03), 1.25            # shot 99: a flat marker red, too weak to bloom or wash out to pink
+STRIKE_Y, STRIKE_WIDTH = 9.0, 3.0                          # ... the strokes' plane, in front of the outline
+STRIKE_1 = ((86.0, 68.0), (-9.0, -3.0))                    # ... (x, z) from, to: down from the left, starting under the label
+STRIKE_2 = ((-9.0, 84.0), (97.0, -3.0))                    # ... down from above the arm's tip to the carriage's far end
+
+
 def scene_pad_after(scene):
     import pad as P
     pad = after_pad(scene, smoke=False)                    # days later: nothing burns any more
@@ -1772,18 +1778,21 @@ def scene_pad_after(scene):
     seq.only([te["carriage"]], s.a, s.b)
     f_strike = W("not", s.a) - 5
     f_fade, f_gone = W("lost", s.a) - 6, s.last - 2
-    red, red_strength = e2f.mat_emission("strike", (1.0, 0.13, 0.06), 16.0)
-    A_, B_ = Vector((100.0, 9.0, 60.0)), Vector((-8.0, 9.0, -3.0))                 # across the machine, in front of it
-    gg = P.Geo()
-    gg.beam((0, 0, 0), (1, 0, 0), 2.6, 0)
-    bar = gg.finish("strike", col, [red], shadow=False)
-    bar.location = A_
-    bar.rotation_euler = (B_ - A_).to_track_quat("X", "Z").to_euler()
-    L = (B_ - A_).length
-    seq.keys(bar, "scale", [(f_strike, (0.001, 1.0, 1.0)), (f_strike + 11, (L, 1.0, 1.0))])
-    seq.only([bar], f_strike, f_gone)
+    # a cross-out: two flat red strokes, drawn one after the other, across the whole outline
+    # (one glowing stroke that began at a floodlight's head read as a beam from the lamp: owner, 2026-12-29)
+    red, red_strength = e2f.mat_emission("strike", STRIKE_RGB, STRIKE_W)
+    for i, ((pa, pb), f0) in enumerate([(STRIKE_1, f_strike), (STRIKE_2, f_strike + 10)]):
+        A_, B_ = Vector((pa[0], STRIKE_Y, pa[1])), Vector((pb[0], STRIKE_Y, pb[1]))
+        gg = P.Geo()
+        gg.beam((0, 0, 0), (1, 0, 0), STRIKE_WIDTH, 0)
+        bar = gg.finish(f"strike{i}", col, [red], shadow=False)
+        bar.location = A_
+        bar.rotation_euler = (B_ - A_).to_track_quat("X", "Z").to_euler()
+        L = (B_ - A_).length
+        seq.keys(bar, "scale", [(f0, (0.001, 1.0, 1.0)), (f0 + 8, (L, 1.0, 1.0))])
+        seq.only([bar], f0 + 1, f_gone)
     vkeys([gw, g, g_ram], "fade", [(f_fade, 1.0), (f_gone, 0.0)])
-    seq.socket_keys(red_strength, [(f_fade, 16.0), (f_gone, 0.0)])
+    seq.socket_keys(red_strength, [(f_fade, STRIKE_W), (f_gone, 0.0)])
     cam = seq.shot_cam(scene, s, pose((44, 0, 26), -86, 240, -12, lens=35), pose((42, 0, 27), -79, 226, -13), clip=PAD_CLIP)
     rim_labels(cam, s.a + 40, s.text, W("not", s.a) - 3, hide=s.b, cut=True, x=-0.845, y=0.40, size=0.064, align="LEFT", col=col, name="notrebuild", **padlab())
 
