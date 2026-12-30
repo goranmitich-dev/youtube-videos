@@ -12,4 +12,5 @@ Clock times are the desktop's (`Mitich_Home`), 2026-12-30 unless a date is given
 | Checking the sets, sheets sent (gate 2) | 15:03 | 15:17 | 14 | Overlaps the last helpers |
 | Waiting for the owner: sets (gate 2) | 15:17 | | | Shot scripting runs meanwhile |
 | Shot scripting: chapters 3, 5, 6, 8, 11, 12 (helpers; 3, 5, 8, 11 on Opus, 6 and 12 on Sonnet) | 15:18 | | | |
+| Shot scripting: chapters 1, 2, 4, 7, 9, 10, 13 (helpers; 13 on Sonnet, the rest on Opus), started when the sea set was in | 15:21 | | | Showpiece chapters: 1, 2, 3, 4, 5, 7, 8, 9, 11 |
 | Stills pod: tooling (`podrender.sh`, `pod_still.sh`, `fontfix.py`, stills branch in `previs.sh`), start, setup, test | 14:35 | 14:47 | 12 | Pod start 14:43 (second try; first try no capacity), setup 40 s, upload 10 s; half-size still about 1 s, full-size about 2 s on the pod (desktop CPU: about 30–60 s and 3–5 min) |
