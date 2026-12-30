@@ -133,7 +133,7 @@ The record of what each video taught us, in order. **Every rule here has been fo
 - **Check details against the real thing at full size**, not only at sheet size: windshields, engines, liveries and icons need a close-up still in every shot that shows them.
 - **New ElevenLabs sound effects cost 8 credits each** on eleven_text_to_sound_v3 (not 17). The 3 new sounds cost 24 credits; 61 placements came from the library.
 - **Build:** 149 shots; full render 7.1 min at 52 fps on the desktop (concurrency 12); five Shorts rendered one at a time, audio muxed from the finished full video.
-- **Release:** full video, description and five Shorts in `Videos\Engineered to Fail\14 737 MAX`; the owner uploads by hand.
+- **Release:** full video, description and five Shorts in `Videos\Engineered to Fail\18 737 MAX` (named `14 737 MAX` until the release order changed on 2026-12-30); the owner uploads by hand.
 
 ## Lessons from video 15 (Titan submersible, 12:07)
 
@@ -190,4 +190,4 @@ The record of what each video taught us, in order. **Every rule here has been fo
 - **The mid-air text, changed after approval (version 4, 2026-12-30).** The owner, on watching the approved video again: the words in mid-air were "fuzzy, unclear, and hard to read", while the lit statement over the water at 5:44 was "awesome". The raised cream letters were lit by the scene's lamps; off the lens axis their sides showed and ran together. The owner chose thin, flat, self-lit letters from full-size comparison stills ("Use A, crisp"). 83 of 156 shots carried such text: 10,278 frames rendered again on four pods at once in 74 minutes (about $3.71), spliced into the ten chapter clips, one more full render and five new Shorts. A label style is cheap to compare on stills before the first pod run and costs half a video's render after it. Rule in §7a.
 - **Pods from the command line.** RunPod's own tool is unsigned and Smart App Control blocked it; `scripts/runpod.ps1` uses the REST API with the owner's own key. Four pods started, were watched and terminated without the browser. Three renders per card tripled the speed on pad scenes. A careless restart left old renders running beside new ones and one card ran out of memory: kill by an exact pattern and check `nvidia-smi` before starting more.
 - **Spend:** 6,128 credits (≈ $1.22): voiceover 5,620, three date patches 452, sound effects 56. Pods: about $9.26 ($5.55 for versions 1 to 3, about $3.71 for the text change).
-- **Release:** full video and description in `Videos\Engineered to Fail\18 New Glenn`, with five Shorts, mirrored to Google Drive; the owner uploads by hand.
+- **Release:** full video and description in `Videos\Engineered to Fail\14 New Glenn` (named `18 New Glenn` until the release order changed on 2026-12-30), with five Shorts, mirrored to Google Drive; the owner uploads by hand.

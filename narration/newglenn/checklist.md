@@ -56,7 +56,7 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 - [x] Description (chapters named for viewers, no "Hook"/"End"; sources, photo credits, music credit), titles, tags (2026-12-29: `description.txt`; chapter times checked against the chapter frames; no photos used)
 - [x] Shorts cut (vertical), audio from the full video; **Shorts approved** (unless the owner said to skip review) (2026-12-29: five; "Approve the Shorts")
 - [x] Upload file rendered **after** the last approved change to `src/<video>` (compare with `git log -1`); one version per video (playbook rule 15) (2026-12-29: rendered 20:43; the later commit to `src/newglenn` is for the Shorts only, checked with three stills)
-- [x] Release files on the desktop: full MP4 (after `finish-audio.sh`), `description.txt` (title, description, tags), vertical Shorts (playbook §11). **No uploads: the owner releases by hand; YouTube gets the full video only, Shorts go to other platforms** (2026-12-29: full video, description, five Shorts and `captions.txt` are in `18 New Glenn`, mirrored to Google Drive)
+- [x] Release files on the desktop: full MP4 (after `finish-audio.sh`), `description.txt` (title, description, tags), vertical Shorts (playbook §11). **No uploads: the owner releases by hand; YouTube gets the full video only, Shorts go to other platforms** (2026-12-29: full video, description, five Shorts and `captions.txt` are in `18 New Glenn`, mirrored to Google Drive; 2026-12-30: version 4 replaced them and the folder is now `14 New Glenn`)
 - [ ] Owner told the files are ready; once they've uploaded, record the YouTube ID in `CHANNEL-LOG.md` (2026-12-29: owner told; YouTube ID still to record)
 
 ## 9. Wrap-up (§15)
