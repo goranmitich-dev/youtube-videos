@@ -14,8 +14,10 @@ for ch in "$@"; do
   "$PY" scripts/flicker-check.py "$f" 0 ${THR:-8} > "out/titan/r3d/previs/${ch}_flicker_$KIND.txt" 2>&1
   node -e '
     const fs=require("fs");const ch=+process.argv[1].slice(2);
-    const START=[0,1110,2582,4381,6817,9023,11064,12940,14422,15712,17564,18964,20383,21510];
     const t=JSON.parse(fs.readFileSync("public/titan/timeline.json","utf8"));
+    const START=[];let last="";                 // each chapter first frame, then the video end
+    for(const s of t.shots){ if(s.chapter!==last){ START.push(s.from); last=s.chapter; } }
+    START.push(t.durationInFrames);
     const c0=START[ch-1], c1=START[ch];
     const cuts=t.shots.filter(s=>s.from>=c0&&s.from<c1).map(s=>s.from-c0);
     const txt=fs.readFileSync(process.argv[2],"utf8");

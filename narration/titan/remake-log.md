@@ -19,4 +19,6 @@ Clock times are the desktop's (`Mitich_Home`), 2026-12-30 unless a date is given
 | Titanic rebuilt as a detailed wreck (one helper on Opus; `titanic_bow.py`, used by the sea floor and the column miniature) | 15:23 | 15:58 | 35 | About 130,000 faces for the large wreck, 30,000 for the miniature; stills sent to the owner 15:59 |
 | Checking chapter sheets, committing, queuing previs | 15:24 | 15:59 | | One contact sheet per chapter looked at as each helper reported; one fix sent back (chapter 13 text sizes) |
 | Previs assembly in Remotion (`TitanRemakePrevis`, half size) and the copy for sending | 16:26 | 16:32 | 6 | Render 4.3 min on the desktop (12 threads), two-pass 480p copy 1 min |
-| Waiting for the owner: previs (gate 3) | 16:32 | | | |
+| Waiting for the owner: previs (gate 3) | 16:32 | 17:31 | 59 | The owner watched it and asked for six changes |
+| Previs changes: finding the six spots; shot 3 text; the narration cut before the mid card (stale tail correction: word times of "one point one" corrected against `voiceover.mp3`, timeline regenerated); pause after shot 124 cut to 1 s (video now 11:56, 21,480 frames); shot 124 NEVER emphasis; chapter 13 text checked at full size | 17:31 | 18:20 | 49 | Lesson: `public/titan/voiceover.wav` is the first recording, 10 s longer; the video plays `voiceover.mp3`. Measure sound on the file the video plays |
+| Titanic wreck reworked to be recognizable (one helper on Opus), third pod started 17:36 | 17:42 | | | |

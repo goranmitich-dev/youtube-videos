@@ -79,7 +79,7 @@ S78 271.63-274.83 Nobody ever pushed it to find out where it would actually fail
 S79 275.35-277.63 And nobody worked out how many dives it could take.
 S80 278.15-279.19 Remember that design goal?
 S81 279.59-281.60 A safety factor of two and a quarter.
-S82 282.06-283.90 What they had demonstrated was about one point one.
+S82 282.06-284.62 What they had demonstrated was about one point one.
 S83 285.56-286.44 Now the paperwork.
 S84 287.09-293.07 In the United States, a submersible that carries even one passenger for hire is a small passenger vessel.
 S85 293.57-295.87 That means Coast Guard inspection and rules.

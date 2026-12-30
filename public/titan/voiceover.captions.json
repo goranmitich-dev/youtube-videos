@@ -5703,30 +5703,30 @@
  },
  {
   "text": " about",
-  "startMs": 283147,
-  "endMs": 283350,
-  "timestampMs": 283248,
+  "startMs": 283200,
+  "endMs": 283580,
+  "timestampMs": 283390,
   "confidence": null
  },
  {
   "text": " one",
-  "startMs": 283370,
-  "endMs": 283451,
-  "timestampMs": 283410,
+  "startMs": 283650,
+  "endMs": 283970,
+  "timestampMs": 283810,
   "confidence": null
  },
  {
   "text": " point",
-  "startMs": 283471,
-  "endMs": 283613,
-  "timestampMs": 283542,
+  "startMs": 284080,
+  "endMs": 284260,
+  "timestampMs": 284170,
   "confidence": null
  },
  {
   "text": " one.",
-  "startMs": 283633,
-  "endMs": 283896,
-  "timestampMs": 283764,
+  "startMs": 284300,
+  "endMs": 284620,
+  "timestampMs": 284460,
   "confidence": null,
   "pageBreakAfter": true
  },

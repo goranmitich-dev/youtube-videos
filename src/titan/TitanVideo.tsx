@@ -28,10 +28,12 @@ const Placeholder: React.FC<{ n: number }> = ({ n }) => {
 
 /**
  * Voiceover split at the music-only pauses: each segment starts at its video time.
- * Speech that runs past a cut: "one point one" (S82) sounds until about 294.94 s, past the cut at 294.446 s,
- * so the segment before that cut runs on by the tail and the next starts that much later in the recording.
+ * Speech that runs past a cut can be given a tail here (seconds, keyed by the cut's voiceover time): the segment before
+ * the cut runs on by the tail and the next starts that much later in the recording. None is needed now: the one case,
+ * "one point one" (S82), was a wrong word time in the captions (the words end at 284.62 s, not 283.90 s), corrected
+ * there on 2026-12-30, so the cut itself now falls after the words.
  */
-const CUT_TAIL: Record<string, number> = { "294.446": 0.55 };
+const CUT_TAIL: Record<string, number> = {};
 const tailOf = (t: number) => CUT_TAIL[t.toFixed(3)] ?? 0;
 const voiceoverSegments = (() => {
   const cuts = [0, ...Array.from(new Set(timeline.pauses.map((p) => p.voiceoverAt))).sort((a, b) => a - b)];

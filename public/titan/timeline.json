@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "durationInFrames": 21510,
+ "durationInFrames": 21480,
  "pauses": [
   {
    "voiceoverAt": 34.549,
@@ -8,24 +8,24 @@
    "videoFrame": 1036
   },
   {
-   "voiceoverAt": 284.146,
+   "voiceoverAt": 284.87,
    "seconds": 13.2,
-   "videoFrame": 8584
+   "videoFrame": 8606
   },
   {
    "voiceoverAt": 567.925,
-   "seconds": 2,
+   "seconds": 1,
    "videoFrame": 17494
   },
   {
    "voiceoverAt": 670.447,
    "seconds": 7.5,
-   "videoFrame": 20629
+   "videoFrame": 20599
   },
   {
    "voiceoverAt": 671.54,
    "seconds": 21,
-   "videoFrame": 20887
+   "videoFrame": 20857
   }
  ],
  "shots": [
@@ -57,7 +57,7 @@
    "chapter": "A bang on the way up",
    "type": "3D",
    "visual": "From old shot 79. The bare pressure hull in the dark studio, turning slowly; the sensor dots light up along it.",
-   "text": "SENSORS BUILT TO LISTEN TO THE HULL",
+   "text": "SENSORS BUILT INTO THE HULL TO LISTEN TO IT",
    "from": 259,
    "durationInFrames": 88,
    "beats": []
@@ -803,7 +803,7 @@
    "visual": "Two bars: goal 2.25 and, much shorter, tested 4,200 m ÷ needed 3,840 m.",
    "text": "DEMONSTRATED: ABOUT 1.1 (tested 4,200 m · needed 3,840 m)",
    "from": 8522,
-   "durationInFrames": 63,
+   "durationInFrames": 84,
    "beats": []
   },
   {
@@ -813,8 +813,8 @@
    "type": "2D",
    "visual": "Like-and-subscribe card (separate clip remind.mp3, 5.15 s) with the LIKE / SUBSCRIBE / bell click demo; then the comment card (separate clip comment.mp3, 6.72 s): a comment box types itself and is posted.",
    "text": "LIKING THIS VIDEO? · QUESTION? IDEA FOR THE NEXT VIDEO? DROP ME A COMMENT",
-   "from": 8584,
-   "durationInFrames": 438,
+   "from": 8606,
+   "durationInFrames": 417,
    "beats": []
   },
   {
@@ -1552,7 +1552,7 @@
    "visual": "Plain navy; one line of text fades up and holds.",
    "text": "A RESCUE WAS NEVER POSSIBLE",
    "from": 17350,
-   "durationInFrames": 214,
+   "durationInFrames": 184,
    "beats": []
   },
   {
@@ -1562,7 +1562,7 @@
    "type": "2D",
    "visual": "NTSB report cover (plain type) opens to two labeled trays: a piece of hull wall (a plain rectangle of layered material) and ring-shaped offcuts from manufacturing.",
    "text": "HULL PIECES · MANUFACTURING OFFCUTS",
-   "from": 17564,
+   "from": 17534,
    "durationInFrames": 219,
    "beats": []
   },
@@ -1573,7 +1573,7 @@
    "type": "2D",
    "visual": "WALL close-up: bubbles (voids) along a glue line.",
    "text": "VOIDS IN THE GLUE",
-   "from": 17783,
+   "from": 17753,
    "durationInFrames": 80,
    "beats": []
   },
@@ -1584,7 +1584,7 @@
    "type": "2D",
    "visual": "WALL: tiny pores inside a layer; a caliper shows the layer thicker than drawn.",
    "text": "POROSITY · LAYERS THICKER THAN DESIGNED",
-   "from": 17863,
+   "from": 17833,
    "durationInFrames": 126,
    "beats": []
   },
@@ -1595,7 +1595,7 @@
    "type": "2D",
    "visual": "The too-thick wall doesn't fit the ring's channel; the outside is trimmed until it does.",
    "text": "TOO THICK FOR ITS RINGS · TRIMMED TO FIT",
-   "from": 17990,
+   "from": 17960,
    "durationInFrames": 167,
    "beats": []
   },
@@ -1606,7 +1606,7 @@
    "type": "2D",
    "visual": "WALL: wavy fibers in a layer.",
    "text": "WRINKLES IN THE FIBERS",
-   "from": 18156,
+   "from": 18126,
    "durationInFrames": 178,
    "beats": [
     {
@@ -1623,7 +1623,7 @@
    "type": "2D",
    "visual": "WALL, full five layers: glue lines 1–2 and 3–4 open (gold).",
    "text": "2 GLUE JOINTS HAD COME APART",
-   "from": 18334,
+   "from": 18304,
    "durationInFrames": 112,
    "beats": []
   },
@@ -1634,7 +1634,7 @@
    "type": "2D",
    "visual": "Close-up of joint 1–2: rub marks along the surfaces.",
    "text": "RUBBING AND WEAR",
-   "from": 18446,
+   "from": 18416,
    "durationInFrames": 131,
    "beats": [
     {
@@ -1651,7 +1651,7 @@
    "type": "2D",
    "visual": "DOC: probable cause, quote highlighted, source line NTSB MIR-25-36.",
    "text": "PROBABLE CAUSE: \"OCEANGATE'S INADEQUATE ENGINEERING PROCESS\"",
-   "from": 18577,
+   "from": 18547,
    "durationInFrames": 163,
    "beats": []
   },
@@ -1662,7 +1662,7 @@
    "type": "2D",
    "visual": "Two empty fields under it.",
    "text": "ACTUAL STRENGTH: NOT ESTABLISHED · DURABILITY: NOT ESTABLISHED",
-   "from": 18740,
+   "from": 18710,
    "durationInFrames": 147,
    "beats": []
   },
@@ -1673,7 +1673,7 @@
    "type": "2D",
    "visual": "WALL diagram, slow and schematic: the separated inner layer bows inward (local buckling). Drawn as a line diagram of the wall only; it stops there.",
    "text": "THE DAMAGED LAYERS BUCKLED",
-   "from": 18888,
+   "from": 18858,
    "durationInFrames": 77,
    "beats": []
   },
@@ -1684,7 +1684,7 @@
    "type": "2D",
    "visual": "FORM: the DIAGNOSIS field.",
    "text": "THE DIAGNOSIS",
-   "from": 18964,
+   "from": 18934,
    "durationInFrames": 161,
    "beats": [
     {
@@ -1706,7 +1706,7 @@
    "type": "2D",
    "visual": "Symptom 1 card.",
    "text": "1 · RENAME THE RISK INSTEAD OF REDUCING IT",
-   "from": 19125,
+   "from": 19095,
    "durationInFrames": 99,
    "beats": []
   },
@@ -1717,7 +1717,7 @@
    "type": "2D kinetic",
    "visual": "Two label stickers slap on: EXPERIMENTAL, then MISSION SPECIALIST.",
    "text": "\"EXPERIMENTAL\" · \"MISSION SPECIALIST\"",
-   "from": 19224,
+   "from": 19194,
    "durationInFrames": 75,
    "beats": []
   },
@@ -1728,7 +1728,7 @@
    "type": "2D",
    "visual": "The stickers on a hull outline under the DEPTH column; pressure arrows ignore them.",
    "text": "THE WATER DOESN'T READ LABELS",
-   "from": 19299,
+   "from": 19269,
    "durationInFrames": 67,
    "beats": []
   },
@@ -1739,7 +1739,7 @@
    "type": "2D",
    "visual": "Symptom 2 card.",
    "text": "2 · TEST THE IDEA, NOT THE THING YOU BUILT",
-   "from": 19366,
+   "from": 19336,
    "durationInFrames": 102,
    "beats": []
   },
@@ -1750,7 +1750,7 @@
    "type": "2D",
    "visual": "Flow: failed models → new method → an arrow that skips the test box and goes straight to FULL SIZE.",
    "text": "FAILED MODELS → NEW METHOD → STRAIGHT TO FULL SIZE",
-   "from": 19468,
+   "from": 19438,
    "durationInFrames": 156,
    "beats": []
   },
@@ -1761,7 +1761,7 @@
    "type": "2D",
    "visual": "Symptom 3 card.",
    "text": "3 · SENSORS WITH NO BASELINE",
-   "from": 19624,
+   "from": 19594,
    "durationInFrames": 84,
    "beats": []
   },
@@ -1772,7 +1772,7 @@
    "type": "2D",
    "visual": "A live plot beside an empty frame labeled WHAT FAILING LOOKS LIKE.",
    "text": "NEVER SEEN IT FAIL = CAN'T RECOGNIZE FAILING",
-   "from": 19708,
+   "from": 19678,
    "durationInFrames": 142,
    "beats": []
   },
@@ -1783,7 +1783,7 @@
    "type": "2D",
    "visual": "Symptom 4 card.",
    "text": "4 · THE PEOPLE WHO SAID STOP ARE THE ONES WHO LEFT",
-   "from": 19850,
+   "from": 19820,
    "durationInFrames": 108,
    "beats": []
   },
@@ -1794,7 +1794,7 @@
    "type": "2D kinetic",
    "visual": "Three job-title badges appear and slide out, one per word.",
    "text": "THE INSPECTOR · THE ENGINEER · THE LETTER-SIGNERS",
-   "from": 19959,
+   "from": 19929,
    "durationInFrames": 96,
    "beats": []
   },
@@ -1805,7 +1805,7 @@
    "type": "2D",
    "visual": "The four cards stack; one line under them.",
    "text": "UNDERNEATH ALL FOUR",
-   "from": 20055,
+   "from": 20025,
    "durationInFrames": 94,
    "beats": []
   },
@@ -1816,7 +1816,7 @@
    "type": "2D",
    "visual": "DOC quote, large.",
    "text": "\"LET'S DIVE AGAIN AND SEE WHAT HAPPENS\"",
-   "from": 20148,
+   "from": 20118,
    "durationInFrames": 68,
    "beats": []
   },
@@ -1827,7 +1827,7 @@
    "type": "2D kinetic",
    "visual": "The quote is stamped (ink-stamp sound in the pause).",
    "text": "NOT A TEST PLAN",
-   "from": 20217,
+   "from": 20187,
    "durationInFrames": 80,
    "beats": []
   },
@@ -1838,7 +1838,7 @@
    "type": "2D",
    "visual": "A test-plan flow: model → test to failure → limits → then the five empty seats, last.",
    "text": "A TEST PLAN: FIND OUT BEFORE PEOPLE ARE ON BOARD",
-   "from": 20296,
+   "from": 20266,
    "durationInFrames": 87,
    "beats": []
   },
@@ -1849,7 +1849,7 @@
    "type": "End card",
    "visual": "Calm toon sea at dusk, an empty horizon; text fades up and holds.",
    "text": "TITAN · JUNE 18, 2023 · IN MEMORY OF THE FIVE PEOPLE ON BOARD",
-   "from": 20383,
+   "from": 20353,
    "durationInFrames": 180,
    "beats": []
   },
@@ -1860,7 +1860,7 @@
    "type": "2D",
    "visual": "Like-and-subscribe card with the click demo.",
    "text": "LIKE & SUBSCRIBE",
-   "from": 20563,
+   "from": 20533,
    "durationInFrames": 67,
    "beats": []
   },
@@ -1871,7 +1871,7 @@
    "type": "2D",
    "visual": "Comment card (separate clip comment.mp3, 6.72 s): a comment box types itself and is posted.",
    "text": "QUESTION? IDEA FOR THE NEXT VIDEO? DROP ME A COMMENT",
-   "from": 20630,
+   "from": 20600,
    "durationInFrames": 231,
    "beats": []
   },
@@ -1882,7 +1882,7 @@
    "type": "End card",
    "visual": "Back to the calm sea; then 20 s of plain end-screen space with the music fading.",
    "text": "THANKS FOR WATCHING",
-   "from": 20860,
+   "from": 20830,
    "durationInFrames": 649,
    "beats": []
   }

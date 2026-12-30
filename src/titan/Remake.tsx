@@ -59,12 +59,12 @@ const Title: React.FC = () => {
   );
 };
 
-/** Shot 64: the picture holds while "one point one" finishes, then like and subscribe, then the comment card. */
+/** Shot 64 (starts just after "one point one" ends): the picture holds a moment, then like and subscribe, then the comment card. */
 const MidCards: React.FC = () => {
   const f = useCurrentFrame();
   const g = f + sh(64).from - REMIND_FROM;
   const d = shotLen(64);
-  const hold = 20;
+  const hold = 8;
   const cm = COMMENT_MID_FROM - sh(64).from;
   const out = interpolate(f, [d - 10, d], [1, 0], C);
   return (

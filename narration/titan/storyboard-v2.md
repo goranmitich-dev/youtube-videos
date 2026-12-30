@@ -1,6 +1,6 @@
 # Storyboard: The Titan Submersible: Every Warning Was in Writing (working title)
 
-**Running time:** 11:57.0 (717.0 s) · **Shots:** 149 (+ 31 beats inside shots) · **Music-only pauses:** 3 (45.7 s)
+**Running time:** 11:56.0 (716.0 s) · **Shots:** 149 (+ 31 beats inside shots) · **Music-only pauses:** 3 (44.7 s)
 **Average shot length:** 4.7 s (reference video: 3–7 s)
 
 Times are video times (pauses included). Captions run bottom-center throughout; labels and data boxes stay in the top two-thirds.
@@ -17,9 +17,9 @@ Times are video times (pauses included). Captions run bottom-center throughout; 
 7:11 Dive 80: a loud bang
 8:00 A winter outside
 8:43 The last dive
-9:45 What the hull showed
-10:32 The experimental syndrome
-11:19 Thanks for watching
+9:44 What the hull showed
+10:31 The experimental syndrome
+11:18 Thanks for watching
 
 ## A bang on the way up
 
@@ -27,7 +27,7 @@ Times are video times (pauses included). Captions run bottom-center throughout; 
 |---|---|---|---|---|---|---|
 | 1 | 0:00.0 | 5.4s | 3D | NEW. First frame: the sub large in frame, seen from below, nose up and climbing toward the light. Far below, the Titanic's silhouette on a dark sea floor, sinking away as the sub rises. | JULY 2022 · ON THE WAY UP FROM THE TITANIC | In July 2022, a small submersible was on its way up from the wreck… |
 | 2 | 0:05.4 | 3.2s | 2D | From old shots 94-95. Depth column with the dive's track: down to the wreck and back up. The capsule climbs; on 'bang', one plain ring around it. No sound effect. | HEARD INSIDE: A LOUD BANG | when the people inside heard a loud bang. |
-| 3 | 0:08.6 | 2.9s | 3D | From old shot 79. The bare pressure hull in the dark studio, turning slowly; the sensor dots light up along it. | SENSORS BUILT TO LISTEN TO THE HULL | The sub had sensors built to listen to its hull. |
+| 3 | 0:08.6 | 2.9s | 3D | From old shot 79. The bare pressure hull in the dark studio, turning slowly; the sensor dots light up along it. | SENSORS BUILT INTO THE HULL TO LISTEN TO IT | The sub had sensors built to listen to its hull. |
 | 4 | 0:11.6 | 2.7s | 2D | NEW, from the kit's plot. Two traces draw in together, strain and sound; on 'jumped' the strain steps up and a burst of sound marks appears at the same moment. Shapes only, no values. | THE READINGS JUMPED | On that dive, the readings jumped. |
 | 5 | 0:14.2 | 5.2s | 2D | From old shot 97. The printout of that same plot on a desk. | THE CEO LOOKED AT THE DATA | The CEO looked at the data and said, quote, |
 | ↳ | 0:17.2 | +2.9s | beat | The quote card slides over it, word for word from the NTSB report, with its source line. No name. | "LET'S DIVE AGAIN AND SEE WHAT HAPPENS" | "Let's dive again and see what happens." |
@@ -121,8 +121,8 @@ Times are video times (pauses included). Captions run bottom-center throughout; 
 | 60 | 4:33.6 | 3.7s | 2D | The column below 4,200 m is a question mark: no failure point marked. | WHERE WOULD IT FAIL? NEVER TESTED | Nobody ever pushed it to find out where it would actually fail. |
 | 61 | 4:37.4 | 2.8s | 2D | A dive-life gauge with no scale and a question mark. | HOW MANY DIVES? NEVER WORKED OUT | And nobody worked out how many dives it could take. |
 | 62 | 4:40.1 | 3.9s | 2D | The pinned SAFETY FACTOR 2.25 tag returns from the corner. | DESIGN GOAL: 2.25 | Remember that design goal? |
-| 63 | 4:44.1 | 2.1s | 2D | Two bars: goal 2.25 and, much shorter, tested 4,200 m ÷ needed 3,840 m. | DEMONSTRATED: ABOUT 1.1 (tested 4,200 m · needed 3,840 m) | What they had demonstrated was about one point one. |
-| 64 | 4:46.1 | 14.6s | 2D | Like-and-subscribe card (separate clip remind.mp3, 5.15 s) with the LIKE / SUBSCRIBE / bell click demo; then the comment card (separate clip comment.mp3, 6.72 s): a comment box types itself and is posted. | LIKING THIS VIDEO? · QUESTION? IDEA FOR THE NEXT VIDEO? DROP ME A COMMENT | *(music only)* |
+| 63 | 4:44.1 | 2.8s | 2D | Two bars: goal 2.25 and, much shorter, tested 4,200 m ÷ needed 3,840 m. | DEMONSTRATED: ABOUT 1.1 (tested 4,200 m · needed 3,840 m) | What they had demonstrated was about one point one. |
+| 64 | 4:46.9 | 13.9s | 2D | Like-and-subscribe card (separate clip remind.mp3, 5.15 s) with the LIKE / SUBSCRIBE / bell click demo; then the comment card (separate clip comment.mp3, 6.72 s): a comment box types itself and is posted. | LIKING THIS VIDEO? · QUESTION? IDEA FOR THE NEXT VIDEO? DROP ME A COMMENT | *(music only)* |
 
 ## Passengers, renamed
 
@@ -220,56 +220,56 @@ Times are video times (pauses included). Captions run bottom-center throughout; 
 | 121 | 9:19.2 | 7.7s | 2D | DOC: guidance quote, paraphrased and marked so. | GUIDANCE: OPERATORS MUST HAVE RESCUE RESOURCES READY (paraphrased) | The Coast Guard's own guidance says operators must have rescue reso… |
 | 122 | 9:27.0 | 5.6s | 2D | Map of the North Atlantic: ship and aircraft icons converging over days from several directions (generic icons, no flags). | SHIPS · PLANES · DEEP-SEA ROBOTS, FROM SEVERAL COUNTRIES | Ships, planes and deep-sea robots from several countries had to be… |
 | 123 | 9:32.5 | 5.8s | 2D | Sea-floor map: the Titanic silhouette and a single map dot a short distance from the bow. No debris drawn. | JUNE 22 · FOUND A FEW HUNDRED METERS FROM THE TITANIC'S BOW | On June twenty-second, a robot found the debris field, a few hundre… |
-| 124 | 9:38.4 | 7.1s | 2D | Plain navy; one line of text fades up and holds. | A RESCUE WAS NEVER POSSIBLE | The investigators were clear about one thing: a rescue was never po… |
+| 124 | 9:38.4 | 6.1s | 2D | Plain navy; one line of text fades up and holds. | A RESCUE WAS NEVER POSSIBLE | The investigators were clear about one thing: a rescue was never po… |
 
 ## What the hull showed
 
 | # | Time | Len | Type | What we see | On-screen text | Narration starts |
 |---|---|---|---|---|---|---|
-| 125 | 9:45.5 | 7.3s | 2D | NTSB report cover (plain type) opens to two labeled trays: a piece of hull wall (a plain rectangle of layered material) and ring-shaped offcuts from manufacturing. | HULL PIECES · MANUFACTURING OFFCUTS | Then came the investigation. |
-| 126 | 9:52.8 | 2.7s | 2D | WALL close-up: bubbles (voids) along a glue line. | VOIDS IN THE GLUE | It found voids in the glue between the layers. |
-| 127 | 9:55.4 | 4.2s | 2D | WALL: tiny pores inside a layer; a caliper shows the layer thicker than drawn. | POROSITY · LAYERS THICKER THAN DESIGNED | Porosity in the carbon fiber, which made each layer thicker than de… |
-| 128 | 9:59.6 | 5.6s | 2D | The too-thick wall doesn't fit the ring's channel; the outside is trimmed until it does. | TOO THICK FOR ITS RINGS · TRIMMED TO FIT | So thick that the cylinder didn't fit its titanium rings, and the o… |
-| 129 | 10:05.2 | 5.9s | 2D | WALL: wavy fibers in a layer. | WRINKLES IN THE FIBERS | It found wrinkles in the fibers. |
-| ↳ | 10:07.1 | +1.9s | beat | A grinding-tool outline levels a wrinkle flat; cut fiber ends highlighted. | SOME GROUND FLAT WITH A GRINDER | Some of them had been ground flat with a grinding tool during manuf… |
-| 130 | 10:11.1 | 3.7s | 2D | WALL, full five layers: glue lines 1–2 and 3–4 open (gold). | 2 GLUE JOINTS HAD COME APART | And it found two of the glue joints between layers had come apart. |
-| 131 | 10:14.9 | 4.4s | 2D | Close-up of joint 1–2: rub marks along the surfaces. | RUBBING AND WEAR | One showed rubbing and wear. |
-| ↳ | 10:16.7 | +1.8s | beat | Tag on the joint. | THERE FOR A WHILE | That separation had been there for a while. |
-| 132 | 10:19.2 | 5.4s | 2D | DOC: probable cause, quote highlighted, source line NTSB MIR-25-36. | PROBABLE CAUSE: "OCEANGATE'S INADEQUATE ENGINEERING PROCESS" | The NTSB's finding: the probable cause was OceanGate's inadequate e… |
-| 133 | 10:24.7 | 4.9s | 2D | Two empty fields under it. | ACTUAL STRENGTH: NOT ESTABLISHED · DURABILITY: NOT ESTABLISHED | which never established how strong the hull really was or how long… |
-| 134 | 10:29.6 | 2.6s | 2D | WALL diagram, slow and schematic: the separated inner layer bows inward (local buckling). Drawn as a line diagram of the wall only; it stops there. | THE DAMAGED LAYERS BUCKLED | The damaged layers buckled. |
+| 125 | 9:44.5 | 7.3s | 2D | NTSB report cover (plain type) opens to two labeled trays: a piece of hull wall (a plain rectangle of layered material) and ring-shaped offcuts from manufacturing. | HULL PIECES · MANUFACTURING OFFCUTS | Then came the investigation. |
+| 126 | 9:51.8 | 2.7s | 2D | WALL close-up: bubbles (voids) along a glue line. | VOIDS IN THE GLUE | It found voids in the glue between the layers. |
+| 127 | 9:54.4 | 4.2s | 2D | WALL: tiny pores inside a layer; a caliper shows the layer thicker than drawn. | POROSITY · LAYERS THICKER THAN DESIGNED | Porosity in the carbon fiber, which made each layer thicker than de… |
+| 128 | 9:58.6 | 5.6s | 2D | The too-thick wall doesn't fit the ring's channel; the outside is trimmed until it does. | TOO THICK FOR ITS RINGS · TRIMMED TO FIT | So thick that the cylinder didn't fit its titanium rings, and the o… |
+| 129 | 10:04.2 | 5.9s | 2D | WALL: wavy fibers in a layer. | WRINKLES IN THE FIBERS | It found wrinkles in the fibers. |
+| ↳ | 10:06.1 | +1.9s | beat | A grinding-tool outline levels a wrinkle flat; cut fiber ends highlighted. | SOME GROUND FLAT WITH A GRINDER | Some of them had been ground flat with a grinding tool during manuf… |
+| 130 | 10:10.1 | 3.7s | 2D | WALL, full five layers: glue lines 1–2 and 3–4 open (gold). | 2 GLUE JOINTS HAD COME APART | And it found two of the glue joints between layers had come apart. |
+| 131 | 10:13.9 | 4.4s | 2D | Close-up of joint 1–2: rub marks along the surfaces. | RUBBING AND WEAR | One showed rubbing and wear. |
+| ↳ | 10:15.7 | +1.8s | beat | Tag on the joint. | THERE FOR A WHILE | That separation had been there for a while. |
+| 132 | 10:18.2 | 5.4s | 2D | DOC: probable cause, quote highlighted, source line NTSB MIR-25-36. | PROBABLE CAUSE: "OCEANGATE'S INADEQUATE ENGINEERING PROCESS" | The NTSB's finding: the probable cause was OceanGate's inadequate e… |
+| 133 | 10:23.7 | 4.9s | 2D | Two empty fields under it. | ACTUAL STRENGTH: NOT ESTABLISHED · DURABILITY: NOT ESTABLISHED | which never established how strong the hull really was or how long… |
+| 134 | 10:28.6 | 2.6s | 2D | WALL diagram, slow and schematic: the separated inner layer bows inward (local buckling). Drawn as a line diagram of the wall only; it stops there. | THE DAMAGED LAYERS BUCKLED | The damaged layers buckled. |
 
 ## The experimental syndrome
 
 | # | Time | Len | Type | What we see | On-screen text | Narration starts |
 |---|---|---|---|---|---|---|
-| 135 | 10:32.1 | 5.4s | 2D | FORM: the DIAGNOSIS field. | THE DIAGNOSIS | So here's the diagnosis. |
-| ↳ | 10:33.8 | +1.7s | beat | The field fills in. | THE EXPERIMENTAL SYNDROME | I call it the experimental syndrome. |
-| ↳ | 10:36.3 | +4.1s | beat | Four numbered blanks. | 4 SYMPTOMS | Four symptoms. |
-| 136 | 10:37.5 | 3.3s | 2D | Symptom 1 card. | 1 · RENAME THE RISK INSTEAD OF REDUCING IT | One. |
-| 137 | 10:40.8 | 2.5s | 2D kinetic | Two label stickers slap on: EXPERIMENTAL, then MISSION SPECIALIST. | "EXPERIMENTAL" · "MISSION SPECIALIST" | "Experimental." |
-| 138 | 10:43.3 | 2.2s | 2D | The stickers on a hull outline under the DEPTH column; pressure arrows ignore them. | THE WATER DOESN'T READ LABELS | The water doesn't read labels. |
-| 139 | 10:45.5 | 3.4s | 2D | Symptom 2 card. | 2 · TEST THE IDEA, NOT THE THING YOU BUILT | Two. |
-| 140 | 10:48.9 | 5.2s | 2D | Flow: failed models → new method → an arrow that skips the test box and goes straight to FULL SIZE. | FAILED MODELS → NEW METHOD → STRAIGHT TO FULL SIZE | The scale models failed, so the method changed, and the new method… |
-| 141 | 10:54.1 | 2.8s | 2D | Symptom 3 card. | 3 · SENSORS WITH NO BASELINE | Three. |
-| 142 | 10:56.9 | 4.8s | 2D | A live plot beside an empty frame labeled WHAT FAILING LOOKS LIKE. | NEVER SEEN IT FAIL = CAN'T RECOGNIZE FAILING | If you've never seen how your hull fails, you don't know what faili… |
-| 143 | 11:01.7 | 3.6s | 2D | Symptom 4 card. | 4 · THE PEOPLE WHO SAID STOP ARE THE ONES WHO LEFT | Four. |
-| 144 | 11:05.3 | 3.2s | 2D kinetic | Three job-title badges appear and slide out, one per word. | THE INSPECTOR · THE ENGINEER · THE LETTER-SIGNERS | The inspector. |
-| 145 | 11:08.5 | 3.1s | 2D | The four cards stack; one line under them. | UNDERNEATH ALL FOUR | And underneath all four, there's one sentence. |
-| 146 | 11:11.6 | 2.3s | 2D | DOC quote, large. | "LET'S DIVE AGAIN AND SEE WHAT HAPPENS" | "Let's dive again and see what happens." |
-| 147 | 11:13.9 | 2.6s | 2D kinetic | The quote is stamped (ink-stamp sound in the pause). | NOT A TEST PLAN | That's not a test plan. |
-| 148 | 11:16.5 | 2.9s | 2D | A test-plan flow: model → test to failure → limits → then the five empty seats, last. | A TEST PLAN: FIND OUT BEFORE PEOPLE ARE ON BOARD | how you find out before people are on board. |
+| 135 | 10:31.1 | 5.4s | 2D | FORM: the DIAGNOSIS field. | THE DIAGNOSIS | So here's the diagnosis. |
+| ↳ | 10:32.8 | +1.7s | beat | The field fills in. | THE EXPERIMENTAL SYNDROME | I call it the experimental syndrome. |
+| ↳ | 10:35.3 | +4.1s | beat | Four numbered blanks. | 4 SYMPTOMS | Four symptoms. |
+| 136 | 10:36.5 | 3.3s | 2D | Symptom 1 card. | 1 · RENAME THE RISK INSTEAD OF REDUCING IT | One. |
+| 137 | 10:39.8 | 2.5s | 2D kinetic | Two label stickers slap on: EXPERIMENTAL, then MISSION SPECIALIST. | "EXPERIMENTAL" · "MISSION SPECIALIST" | "Experimental." |
+| 138 | 10:42.3 | 2.2s | 2D | The stickers on a hull outline under the DEPTH column; pressure arrows ignore them. | THE WATER DOESN'T READ LABELS | The water doesn't read labels. |
+| 139 | 10:44.5 | 3.4s | 2D | Symptom 2 card. | 2 · TEST THE IDEA, NOT THE THING YOU BUILT | Two. |
+| 140 | 10:47.9 | 5.2s | 2D | Flow: failed models → new method → an arrow that skips the test box and goes straight to FULL SIZE. | FAILED MODELS → NEW METHOD → STRAIGHT TO FULL SIZE | The scale models failed, so the method changed, and the new method… |
+| 141 | 10:53.1 | 2.8s | 2D | Symptom 3 card. | 3 · SENSORS WITH NO BASELINE | Three. |
+| 142 | 10:55.9 | 4.8s | 2D | A live plot beside an empty frame labeled WHAT FAILING LOOKS LIKE. | NEVER SEEN IT FAIL = CAN'T RECOGNIZE FAILING | If you've never seen how your hull fails, you don't know what faili… |
+| 143 | 11:00.7 | 3.6s | 2D | Symptom 4 card. | 4 · THE PEOPLE WHO SAID STOP ARE THE ONES WHO LEFT | Four. |
+| 144 | 11:04.3 | 3.2s | 2D kinetic | Three job-title badges appear and slide out, one per word. | THE INSPECTOR · THE ENGINEER · THE LETTER-SIGNERS | The inspector. |
+| 145 | 11:07.5 | 3.1s | 2D | The four cards stack; one line under them. | UNDERNEATH ALL FOUR | And underneath all four, there's one sentence. |
+| 146 | 11:10.6 | 2.3s | 2D | DOC quote, large. | "LET'S DIVE AGAIN AND SEE WHAT HAPPENS" | "Let's dive again and see what happens." |
+| 147 | 11:12.9 | 2.6s | 2D kinetic | The quote is stamped (ink-stamp sound in the pause). | NOT A TEST PLAN | That's not a test plan. |
+| 148 | 11:15.5 | 2.9s | 2D | A test-plan flow: model → test to failure → limits → then the five empty seats, last. | A TEST PLAN: FIND OUT BEFORE PEOPLE ARE ON BOARD | how you find out before people are on board. |
 
 ## Thanks for watching
 
 | # | Time | Len | Type | What we see | On-screen text | Narration starts |
 |---|---|---|---|---|---|---|
-| 149 | 11:19.4 | 6.0s | End card | Calm toon sea at dusk, an empty horizon; text fades up and holds. | TITAN · JUNE 18, 2023 · IN MEMORY OF THE FIVE PEOPLE ON BOARD | Titan. |
-| 150 | 11:25.4 | 2.2s | 2D | Like-and-subscribe card with the click demo. | LIKE & SUBSCRIBE | If this was useful, please like and subscribe. |
-| 151 | 11:27.6 | 7.7s | 2D | Comment card (separate clip comment.mp3, 6.72 s): a comment box types itself and is posted. | QUESTION? IDEA FOR THE NEXT VIDEO? DROP ME A COMMENT | *(music only)* |
-| 152 | 11:35.4 | 21.6s | End card | Back to the calm sea; then 20 s of plain end-screen space with the music fading. | THANKS FOR WATCHING | Thanks for watching. |
+| 149 | 11:18.4 | 6.0s | End card | Calm toon sea at dusk, an empty horizon; text fades up and holds. | TITAN · JUNE 18, 2023 · IN MEMORY OF THE FIVE PEOPLE ON BOARD | Titan. |
+| 150 | 11:24.4 | 2.2s | 2D | Like-and-subscribe card with the click demo. | LIKE & SUBSCRIBE | If this was useful, please like and subscribe. |
+| 151 | 11:26.6 | 7.7s | 2D | Comment card (separate clip comment.mp3, 6.72 s): a comment box types itself and is posted. | QUESTION? IDEA FOR THE NEXT VIDEO? DROP ME A COMMENT | *(music only)* |
+| 152 | 11:34.4 | 21.6s | End card | Back to the calm sea; then 20 s of plain end-screen space with the music fading. | THANKS FOR WATCHING | Thanks for watching. |
 
 ## Shots outside 2–10 s
 
-- #152 at 11:35.4: 21.6s
+- #152 at 11:34.4: 21.6s
 

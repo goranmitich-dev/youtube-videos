@@ -22,7 +22,7 @@
    "cue": "S3",
    "type": "3D",
    "visual": "From old shot 79. The bare pressure hull in the dark studio, turning slowly; the sensor dots light up along it.",
-   "text": "SENSORS BUILT TO LISTEN TO THE HULL"
+   "text": "SENSORS BUILT INTO THE HULL TO LISTEN TO IT"
   },
   {
    "cue": "S4",
@@ -969,7 +969,7 @@
    "visual": "Plain navy; one line of text fades up and holds.",
    "text": "A RESCUE WAS NEVER POSSIBLE",
    "hold_after": "S157",
-   "hold_seconds": 2
+   "hold_seconds": 1
   },
   {
    "chapter": "What the hull showed"
