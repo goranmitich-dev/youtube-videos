@@ -49,6 +49,7 @@
 - Gates for the remake, in order: set-and-shot plan → set sheets → 3D previs (on a pod) → full video → five Shorts. Script, voiceover, captions, music, cards, title and description stay as approved above.
 - 2026-12-30 14:06: **set-and-shot plan sent** (`remake-plan.md`): four sets (LAB 43 shots, DESK 63, TABLE 30, SEA 11) and one outdoor shot; 16 showpiece sequences (34 shots, about 170 s); every cut stays on its frame, 11:57, no added pause. (Corrected after sending: 35 shots, about 175 s; the pilot sequence is shots 27–30.)
 - 2026-12-30 14:30: **plan approved (gate 1).** The owner, in answer to "Do you approve the set-and-shot plan (four sets, 16 showpiece sequences) I sent earlier, or do you have changes?": "Yes, I approve the set and shot plan."
+- 2026-12-30 15:17: **set sheets sent (gate 2)**: four numbered sheets and eight full-size stills (`out/titan/r3d/sets/*_sheet.png`, `*_full_N.png`; JPEG copies in `sets/send/`). LAB 12 states, 34 views (`hull.py`, `lab.py`, `lab_parts.py`); SEA and the parking lot 11 states, 21 views (`sea.py`, `sea_parts.py`, `sub.py`); TABLE props 17 states, 29 views (`tank.py`, `tank_models.py`); DESK papers 57 views (`papers.py`). Weak points told to the owner: the Titanic bow model in the water column reads as a small freighter; cars in the parking lot are simple; the sensors all sit on the camera side of the hull. Shot scripting started the same minute without waiting (set look changes do not undo shot scripts). **Waiting for the owner: approval of the sets.**
 
 ### RunPod (remake)
 
