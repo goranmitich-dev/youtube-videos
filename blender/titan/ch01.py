@@ -100,14 +100,19 @@ def scene_sea_up(scene):
     # The camera begins beside the sub, a little above it, so the old bow shows far below; it is carried up with the
     # sub for a while, sinks back under it and tilts up, and the sub passes on toward the light.
     def view(t):
-        k = smooth(t, 0.22, 1.0)
-        off = Vector(mix((5.2, -7.0, 0.5), (3.0, -4.7, -6.3), k))
-        aim = Vector(mix((1.6, 0.0, -1.3), (0.4, 0.0, 0.1), smooth(t, 0.20, 0.94)))
+        # (the owner, 2026-12-30: keep the wreck in frame longer. The camera stays level with the sub for most of the
+        # shot and only sinks and tilts up over the last part, and not as far.)
+        k = smooth(t, 0.60, 1.0)
+        off = Vector(mix((5.2, -7.0, 0.5), (3.6, -5.4, -3.6), k))
+        aim = Vector(mix((1.6, 0.0, -1.3), (-0.5, 0.0, 0.1), smooth(t, 0.58, 0.98)))
         return at(t) + off, at(t) + aim, 23.0
 
     cam = seq.Cam(scene, "cam_1", lens=23, clip=sea.CLIP).cut(s.a)
     fly(cam, s.a, s.last, view)
-    seq.labels(cam, s.a, s.text, [W("July") - 3, W("on", s.a + 30)], x=-0.80, y=0.385, size=0.085, small=0.62, depth=3.0, gap=1.35, col=st["col"],
+    head, rest = s.text.split(" · ")
+    up, frm = rest.split(" FROM ")                             # two short lines: one long line ran into the sub's lamps
+    f_on = W("on", s.a + 30)
+    seq.labels(cam, s.a, [head, up, "FROM " + frm], [W("July") - 3, f_on, f_on + 5], x=-0.80, y=0.385, size=0.085, small=0.62, depth=3.0, gap=1.35, col=st["col"],
                align="LEFT", follow=True, edge=0.05, name="climb")
 
 
