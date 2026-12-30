@@ -9,6 +9,7 @@
 #   bash blender/titan/previs.sh ch04 --stills --shot 36      ... of one shot (or --scene, or --frames 829,915)
 #   bash blender/titan/previs.sh ch04 --encode        only encode the frames that are there
 #   bash blender/titan/previs.sh ch04 --list          print the plan (scenes, frame ranges, shots)
+# Stills size and quality: STILL_SCALE (50) and STILL_SAMPLES (16), e.g. STILL_SCALE=25 STILL_SAMPLES=8 for fast drafts.
 # Options: --no-build (use the .blend files as they are), --jobs N (Blender processes at the same time, default 4).
 #
 # The chapter file blender/titan/<ch>.py names the scenes (see seq.py). Results, under out/titan/r3d/previs/:
@@ -115,7 +116,7 @@ if [ "$MODE" = stills ]; then
   for s in $SCENES; do
     ks="$(keys_of "$s")"
     [ -n "$ks" ] || continue
-    "$BLENDER" -b -t "$TH" "$BL/$s.blend" -P blender/render.py -- --out "$ST" --frames "$ks" --scale 50 --samples 16 --threshold 0.05 --overwrite 2>&1 | grep -E '^(DONE|Error|Traceback)' | sed "s/^/$s: /" &
+    "$BLENDER" -b -t "$TH" "$BL/$s.blend" -P blender/render.py -- --out "$ST" --frames "$ks" --scale "${STILL_SCALE:-50}" --samples "${STILL_SAMPLES:-16}" --threshold 0.05 --overwrite 2>&1 | grep -E '^(DONE|Error|Traceback)' | sed "s/^/$s: /" &
     running=$((running + 1))
     if [ "$running" -ge "$JOBS" ]; then wait -n; running=$((running - 1)); fi
   done
