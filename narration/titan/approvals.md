@@ -47,11 +47,13 @@
 - 2026-12-30, owner, by voice (as recorded by the New Glenn session): "Size 3 for all 4 videos that we'll be reworking"; "We'll start with video 15 and just do that one first until we get our workflows worked out"; the old videos are "our previs for these 4".
 - 2026-12-30, owner, typed (as recorded by the New Glenn session): "Let's take the rework as an opportunity to really highlight the new video style by adding additional showpiece shots and still keeping the overall script and video length similar to what they were".
 - Gates for the remake, in order: set-and-shot plan → set sheets → 3D previs (on a pod) → full video → five Shorts. Script, voiceover, captions, music, cards, title and description stay as approved above.
-- 2026-12-30 14:06: **set-and-shot plan sent** (`remake-plan.md`): four sets (LAB 43 shots, DESK 63, TABLE 30, SEA 11) and one outdoor shot; 16 showpiece sequences (34 shots, about 170 s); every cut stays on its frame, 11:57, no added pause. **Waiting for the owner: approval of the plan.**
+- 2026-12-30 14:06: **set-and-shot plan sent** (`remake-plan.md`): four sets (LAB 43 shots, DESK 63, TABLE 30, SEA 11) and one outdoor shot; 16 showpiece sequences (34 shots, about 170 s); every cut stays on its frame, 11:57, no added pause. (Corrected after sending: 35 shots, about 175 s; the pilot sequence is shots 27–30.)
+- 2026-12-30 14:30: **plan approved (gate 1).** The owner, in answer to "Do you approve the set-and-shot plan (four sets, 16 showpiece sequences) I sent earlier, or do you have changes?": "Yes, I approve the set and shot plan."
 
 ### RunPod (remake)
 
-- 2026-12-30, owner, typed (as recorded by the New Glenn session, in answer to "What limit do you want for Titan?"): "Set up the Titan session, $10 pod budget". Read by that session as a standing approval for RTX 4090 pods at or under $1.00 an hour, at most four at once, up to $10 in all for Titan, previs included. **Asked the owner to confirm this reading before the first pod start; no pod has been started.**
+- 2026-12-30, owner, typed (as recorded by the New Glenn session, in answer to "What limit do you want for Titan?"): "Set up the Titan session, $10 pod budget". Read by that session as a standing approval for RTX 4090 pods at or under $1.00 an hour, at most four at once, up to $10 in all for Titan, previs included. Asked the owner to confirm this reading before the first pod start.
+- 2026-12-30 14:30: **standing approval confirmed.** Asked: "Is this the right reading of your pod budget: RTX 4090 pods at or under $1.00 an hour, up to four at once, $10 total for Titan including the previs, without asking each time?" The owner: "And you do have the right reading of our pod budget. That's correct as well." No pod has been started yet.
 
 | Date | Pod | Price/hr | Minutes | Cost | Running total |
 |---|---|---|---|---|---|
