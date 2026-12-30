@@ -32,7 +32,7 @@ We have about eighteen hours.
 
 This day hasn't happened. But every single thing that goes wrong in it already has. A blackout in under two minutes. Satellites falling out of orbit. Tractors that forgot where the field was.
 
-I'm an engineer, and I like a failure I can study before it happens. So let's run the whole storm, hour by hour, and put a real date on every step.
+So let's run the whole storm, hour by hour, and put a real date on every step.
 
 *[Music-only pause, ~2 s: title card.]*
 

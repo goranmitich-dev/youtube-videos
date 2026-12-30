@@ -11,3 +11,7 @@ started,machine,host,cores,step,concurrency,seconds,units,unit,rate,status,comma
 2026-12-23 01:38,desktop,Mitich_Home,20,short-render,12,31.4,,,,ok,"npx remotion render TitanShortUntestedVertical out/titan-shorts/raw-Untested.mp4 --gl=angle --log=error --concurrency=12"
 2026-12-23 01:38,desktop,Mitich_Home,20,short-render,12,31.9,,,,ok,"npx remotion render TitanShortRenamedVertical out/titan-shorts/raw-Renamed.mp4 --gl=angle --log=error --concurrency=12"
 2026-12-23 01:39,desktop,Mitich_Home,20,short-render,12,33.2,,,,ok,"npx remotion render TitanShortGraphVertical out/titan-shorts/raw-Graph.mp4 --gl=angle --log=error --concurrency=12"
+2026-12-28 15:31,desktop,Mitich_Home,20,opening-render,12,32.0,1350,frames,42.2 fps,ok,"npx remotion render Titan out/titan-opening-v2.mp4 --gl=angle --log=error --concurrency=12 --frames=0-1349"
+2026-12-28 15:50,desktop,Mitich_Home,20,full-render-v2,12,373.6,21510,frames,57.6 fps,ok,"npx remotion render Titan out/titan-v2-full.mp4 --gl=angle --log=error --concurrency=12"
+2026-12-28 18:21,desktop,Mitich_Home,20,blender-pilot-preview,,3365,670,frames,5.0 s/frame,ok,"blender -b out/pilot/titan_pilot.blend -P blender/render.py -- --out out/pilot/frames_half --range 0-669 --scale 50 --samples 24 --threshold 0.06 (Cycles CPU, 960x540; full size measured 18.7 s/frame at 24 samples, 34.1 at 48)"
+2026-12-28 19:46,runpod,RTX 4090 pod,32,blender-pilot-full,,412,670,frames,0.61 s/frame,ok,"bash blender/cloud/pod_render.sh titan_pilot 0-669 (Cycles OptiX, 1920x1080, 24 samples; $0.90/hr, whole session cost $0.13)"

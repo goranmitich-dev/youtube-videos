@@ -22,6 +22,8 @@
 ## Approvals
 - 2026-12-27: owner approved the full render by voice ("the new video is approved"), after the truck fix and the two new sounds. Shorts made the same day.
 - 2026-12-27: owner approved the five Shorts by voice ("the shorts all look great").
+- 2026-12-28: owner asked for the opening cut ("Prepare Solar cut"). Test clip approved the same day ("Approve Solar cut"). Next: full render on the desktop (`opening-v2-handoff.md`), then the owner's proof.
+- 2026-12-28: full video with the opening cut (`out/solarstorm-v2-full.mp4`, 11:35.4, -14.2 LUFS) approved. Owner: "Approve all four" (2026-12-28). Full video and `description.txt` replaced in the release folder and on Google Drive.
 
 ## Spend log
 | Date | Item | Credits | ≈ $ |

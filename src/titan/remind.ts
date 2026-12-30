@@ -7,7 +7,7 @@ import { FPS, timeline } from "./data";
  * music-only hold after sentence 82 (shot 64). "One point one" (S82) sounds until about 294.94 s,
  * half a second past the cut, so the clip starts 0.75 s into the hold.
  */
-const hold = timeline.pauses.find((p) => Math.abs(p.voiceoverAt - 294.446) < 0.01)!;
+const hold = timeline.pauses.find((p) => p.seconds === 13.2)!;
 export const REMIND_FROM = Math.round(
   (hold.voiceoverAt + timeline.pauses.filter((p) => p.voiceoverAt < hold.voiceoverAt).reduce((s, p) => s + p.seconds, 0)) * FPS,
 );

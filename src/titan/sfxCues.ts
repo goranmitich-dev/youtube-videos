@@ -20,8 +20,8 @@ const q = (cue: string, fb: number) => {
 /**
  * The sound-effects cue list, in video order (narration/titan/sfx-plan.md). Library sounds plus four made
  * for this video (approved 2026-12-23): msg-tick, deep-hum (one 8 s swell, not a loop), grinder, tow.
- * Sensitivity: no implosion, alarm, cracking, bang or impact sounds anywhere. Shots 4 and 6 (the message
- * that got no reply), 91 (the 2021 dome incident), 95 (the bang on dive 80), 115–124 (the last dive from
+ * Sensitivity: no implosion, alarm, cracking, bang or impact sounds anywhere. Shots 2 (the bang), 6 and
+ * 7 (the last descent and the hull failing), 91 (the 2021 dome incident), 95 (the bang on dive 80), 115–124 (the last dive from
  * the last message on), 134 (the wall diagram) and the end cards are music only.
  * ink-stamp is used once, at shot 147, in the pause after "That's not a test plan."; its hit is 14 frames in.
  */
@@ -32,15 +32,11 @@ export const sfxCues = (): SfxCue[] => {
   const card = (n: number, name: string, vol = 0.16) => add(`${name} (${n})`, "flap", sh(n).from + 1, S, vol, { fadeOut: 8 });
   const paper = (n: number, name: string, off = 0) => add(`${name} (${n})`, "pages", sh(n).from + off, 2 * S, 0.16, { fadeOut: 12 });
 
-  // A message with no reply
-  add("Sea wind (1)", "wind", 0, sh(2).from + 10, 0.07, { fadeIn: 30, fadeOut: 30, loop: true });
-  add("Date types (1)", "typewriter", sh(1).from + 6, 40, 0.14, { fadeOut: 12 });
-  add("Underwater (2-3)", "underwater", sh(2).from, sh(4).from - sh(2).from - 20, 0.09, { fadeIn: 30, fadeOut: 60, loop: true });
-  add("Deep hum (2)", "deep-hum", sh(2).from + 20, 8 * S, 0.14);
-  add("Message tick (3)", "msg-tick", q("S4:dropping", sh(3).from + 60), S, 0.3);
-  card(7, "Two cards");
-  paper(8, "Documents slide in");
-  add("Pen: PROJECT (9)", "pen", sh(9).from + 14, 2 * S, 0.18, { fadeOut: 10 });
+  // A bang on the way up (2, 6 and 7 are music only)
+  add("Underwater (1)", "underwater", 0, sh(2).from - 4, 0.09, { fadeIn: 20, fadeOut: 45, loop: true });
+  add("Deep hum (1)", "deep-hum", 6, sh(2).from - 10, 0.14, { fadeOut: 45 });
+  paper(5, "Quote card", q("S6:let's", sh(5).from + 88) - 16 - sh(5).from);
+  paper(9, "Documents drop", 4);
 
   // The physics, the company
   card(22, "Company card");

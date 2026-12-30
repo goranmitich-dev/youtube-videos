@@ -435,7 +435,7 @@ export type MaxProps = {
   outline?: boolean;
   /** Red engine covers (storage). */
   covers?: boolean;
-  /** Vane colors (highlight one) and vane deflection in degrees. */
+  /** Vane colors (highlight one; vaneLeft "none" hides it for the close-up model) and vane deflection in degrees. */
   vaneLeft?: string;
   vaneRight?: string;
   vaneDeg?: number;
@@ -481,7 +481,7 @@ export const Max737: React.FC<MaxProps> = ({
         </mesh>
       ))}
       <Windshield />
-      <Vane side={-1} color={vaneLeft} deg={vaneDeg} />
+      {vaneLeft === "none" ? null : <Vane side={-1} color={vaneLeft} deg={vaneDeg} />}
       <Vane side={1} color={vaneRight} deg={vaneDeg} />
       {/* Wings, low on the body, with dihedral */}
       <Surface pts={WING} t={0.42} color={white} outline={outline} plane="xz" position={[0, -1.0, 0]} rotation={[-0.1, 0, 0]} />

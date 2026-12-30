@@ -66,18 +66,11 @@
   {
    "cue": "S11",
    "type": "2D",
-   "visual": "Panel 3: a tractor icon drawing a wavy row.",
-   "text": "REAL · 2024 · TRACTORS OFF COURSE",
-   "beat": true
+   "visual": "Panel 3 fills in: a tractor icon drawing a wavy row. Carries straight on from shot 6, no visible cut.",
+   "text": "REAL · 2024 · TRACTORS OFF COURSE"
   },
   {
    "cue": "S12",
-   "type": "2D",
-   "visual": "A blank incident form headed PRE-MORTEM; a pen writes EVENT: SOLAR SUPERSTORM, DATE: TOMORROW.",
-   "text": "A FAILURE WE CAN STUDY FIRST"
-  },
-  {
-   "cue": "S13",
    "type": "Title card",
    "visual": "Title card over the Sun's limb.",
    "text": "WHAT IF A SOLAR SUPERSTORM HIT TOMORROW?",

@@ -12,3 +12,4 @@
   - part4: sections 11–13, where it stands, the diagnosis, the end with the closing like-and-subscribe line (342 words), 124.0 s — 979 credits
 - **Cost:** 5,483 credits (≈ $1.10 at $0.20 per 1,000).
 - **Voiceover:** part1–part4 joined with 0.65 s gaps: `public/millennium/voiceover.wav` / `.mp3`, 662.35 s (11:02). Part starts: 0, 227.34, 377.46, 538.48 s. The reminder clip (`public/millennium/remind.mp3`, word timings in `remind.words.json`) is placed separately.
+- **New opening (2026-12-28, voice approved):** `public/millennium/tts/hook-v2.mp3`, 37.3 s, 298 credits; text `tts/hook-v2.txt`. It replaces 0:00–40.47 s. Word timings come from a transcription, with every sentence set to the measured pauses. The joined narration is `public/millennium/v2/voiceover.mp3` (659.5 s), rebuilt from the original parts by `build-opening-v2.py`; from S13 on it matches the approved narration exactly, 2.84 s earlier. Next steps: `opening-v2-handoff.md`.

@@ -287,7 +287,7 @@ const nacellePath = (cx: number, cy: number, L: number, H: number) => {
 };
 
 /** Generic narrowbody side view, nose right, centered at (x, y), length 1000 px at s = 1. */
-export const PlaneSide: React.FC<{ x?: number; y?: number; s?: number; old?: boolean; bigLow?: boolean; color?: string; fill?: string; stab?: number; vane?: boolean; vaneColor?: string; p?: number; ground?: boolean; airstairs?: boolean; engineColor?: string }> = ({
+export const PlaneSide: React.FC<{ x?: number; y?: number; s?: number; old?: boolean; bigLow?: boolean; color?: string; fill?: string; stab?: number; vane?: boolean; vaneColor?: string; p?: number; ground?: boolean; airstairs?: boolean; engineColor?: string; gear?: boolean }> = ({
   x = 960,
   y = 540,
   s = 1,
@@ -302,6 +302,7 @@ export const PlaneSide: React.FC<{ x?: number; y?: number; s?: number; old?: boo
   ground = false,
   airstairs = false,
   engineColor,
+  gear = true,
 }) => {
   // fuselage from x -500 (tail) to 500 (nose), radius 48
   const body = "M -500 -40 L -470 -60 L 380 -48 C 440 -46 480 -30 500 0 C 480 24 440 44 380 48 L -360 48 C -420 46 -470 20 -500 -10 Z";
@@ -329,11 +330,14 @@ export const PlaneSide: React.FC<{ x?: number; y?: number; s?: number; old?: boo
       <path d={nacellePath(eng.cx, eng.cy, eng.rx, eng.ry)} fill={fill} stroke={engineColor ?? color} strokeWidth={5} strokeLinejoin="round" />
       <path d={`M ${eng.cx - eng.rx} ${eng.cy - eng.ry * 0.38} L ${eng.cx - eng.rx - eng.ry * 0.75} ${eng.cy} L ${eng.cx - eng.rx} ${eng.cy + eng.ry * 0.38}`} fill={fill} stroke={engineColor ?? color} strokeWidth={4} strokeLinejoin="round" />
       <line x1={eng.cx + eng.rx - 6} y1={eng.cy - eng.ry + 6} x2={eng.cx + eng.rx - 6} y2={eng.cy + eng.ry - 6} stroke={engineColor ?? color} strokeWidth={4} />
-      {/* gear */}
-      <line x1={-40} y1={48} x2={-40} y2={128} stroke={color} strokeWidth={6} />
-      <circle cx={-40} cy={132} r={18} fill={OUTC} stroke={color} strokeWidth={4} />
-      <line x1={400} y1={46} x2={400} y2={124} stroke={color} strokeWidth={5} />
-      <circle cx={400} cy={132} r={16} fill={OUTC} stroke={color} strokeWidth={4} />
+      {gear ? (
+        <>
+          <line x1={-40} y1={48} x2={-40} y2={128} stroke={color} strokeWidth={6} />
+          <circle cx={-40} cy={132} r={18} fill={OUTC} stroke={color} strokeWidth={4} />
+          <line x1={400} y1={46} x2={400} y2={124} stroke={color} strokeWidth={5} />
+          <circle cx={400} cy={132} r={16} fill={OUTC} stroke={color} strokeWidth={4} />
+        </>
+      ) : null}
       {vane ? <path d="M 452 -4 L 478 -14 L 482 -6 L 456 2 Z" fill={vaneColor} stroke={OUTC} strokeWidth={2} /> : null}
       {airstairs ? <path d="M 400 0 L 520 150 M 410 12 L 540 150 M 418 30 L 438 30 M 436 52 L 456 52 M 455 76 L 475 76 M 474 100 L 494 100 M 493 124 L 513 124" stroke={color} strokeWidth={4} /> : null}
     </g>
@@ -970,12 +974,12 @@ export const Chip: React.FC<{ x: number; y: number; s?: number; p?: number; colo
 );
 
 /** A hand outline (for scale next to the vane): a simple mitten. */
-export const HandOutline: React.FC<{ x: number; y: number; s?: number; p?: number }> = ({ x, y, s = 1, p = 1 }) => (
+export const HandOutline: React.FC<{ x: number; y: number; s?: number; p?: number; color?: string }> = ({ x, y, s = 1, p = 1, color = INKC }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`} opacity={p}>
     <path
       d="M -60 120 L -70 10 C -72 -10 -50 -14 -46 4 L -40 40 L -40 -80 C -40 -100 -14 -100 -14 -80 L -12 20 L -10 -110 C -10 -130 16 -130 16 -110 L 16 20 L 22 -90 C 24 -110 48 -108 46 -88 L 42 30 L 52 -50 C 56 -70 78 -66 74 -46 L 64 60 C 60 100 40 130 0 130 Z"
       fill="none"
-      stroke={INKC}
+      stroke={color}
       strokeWidth={5}
       strokeDasharray="12 8"
       strokeLinejoin="round"

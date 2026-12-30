@@ -1,0 +1,224 @@
+S1 0.1 On the evening of May 28, 2026, a rocket as tall as a thirty-story building stood on a launch pad at Cape Canaveral.
+S2 8.2 It wasn't going anywhere.
+S3 9.5 This was a test.
+S4 11.0 Light the seven engines briefly, with the rocket held down, and then shut them off.
+S5 15.6 The engines lit.
+S6 17.0 Then the whole rocket exploded.
+S7 19.9 Nobody was hurt.
+S8 21.0 But six days earlier, that rocket had been cleared to fly again.
+S9 24.9 And the pad under it was the only one the company had.
+S10 28.3 I'm an engineer.
+S11 29.3 And to me, the explosion is the end of the story.
+S12 32.2 The interesting part is the project around it.
+S13 34.8 So let's do a post-mortem.
+S14 36.6 With one warning.
+S15 37.9 This one isn't closed.
+S16 39.4 There is no official report, and some of the answers aren't public.
+S17 42.9 I'll tell you which.
+S18 44.2 Start with the rocket.
+S19 45.4 It's called New Glenn, and it belongs to Blue Origin, the space company Jeff Bezos founded in 2000.
+S20 51.5 It stands about three hundred and twenty feet tall.
+S21 54.1 The first stage has seven engines, and it's built to come back and land on a ship, so it can fly again.
+S22 60.0 New Glenn first flew in January 2025.
+S23 63.2 By the spring of 2026, it had flown three times.
+S24 66.7 Flight one reached orbit, and lost the booster.
+S25 69.3 Flight two was a full success, landing included.
+S26 72.5 Flight three, in April 2026, reused that same booster and landed it again.
+S27 77.8 Then the upper stage left the customer's satellite in an orbit too low to use.
+S28 82.2 The satellite was lost.
+S29 84.2 Three flights, one of them clean.
+S30 86.3 For a new rocket, that's not unusual.
+S31 88.6 It's still a tough slide to present to the next customer.
+S32 91.5 And the next customers were waiting.
+S33 93.6 Amazon had booked two dozen launches for its internet satellites, and the first forty-eight were in Florida, ready to go.
+S34 100.2 NASA was waiting too.
+S35 101.6 Blue Origin builds one of the landers for its Moon program, and those landers ride on New Glenn.
+S36 107.0 Every one of those launches had to leave from the same place.
+S37 110.3 Launch Complex 36.
+S38 112.1 Blue Origin's only orbital launch pad.
+S39 115.0 Blue Origin investigated the April failure.
+S40 117.6 The cause, as the FAA described it: a leak of super-cold propellant froze a hydraulic line in the upper stage, and an engine lost thrust.
+S41 125.8 The company listed nine corrective actions.
+S42 128.5 On May 22, it announced that the FAA had accepted its report.
+S43 132.5 New Glenn was going back to work.
+S44 134.5 Launch was set for as early as June fourth.
+S45 137.4 One step was left.
+S46 139.0 That step is about the engines, so let's meet them.
+S47 142.1 The engine is called the BE-4.
+S48 144.4 Each one makes six hundred and forty thousand pounds of thrust.
+S49 148.1 Seven of them together: about four and a half million.
+S50 151.6 To make that much thrust, you have to force propellant into the engine at enormous pressure.
+S51 157.0 That takes pumps.
+S52 158.6 And the pumps need power.
+S53 160.4 A lot of power.
+S54 161.9 The BE-4 gets it in a way that is elegant and slightly terrifying.
+S55 166.6 It burns a little of its fuel with a great deal of oxygen, in a small chamber called a preburner.
+S56 172.3 What comes out is a stream of hot, high-pressure gas that's mostly oxygen.
+S57 177.1 That gas spins the turbine that drives the pumps.
+S58 180.1 Then it flows on into the main chamber and burns with the rest of the fuel.
+S59 184.5 Nothing is thrown away.
+S60 186.1 The catch is in three words: hot, pressurized oxygen.
+S61 190.8 In that stream, a lot of ordinary metals stop being parts and start being fuel.
+S62 196.3 Soviet engineers spent decades learning to build engines this way.
+S63 200.1 Blue Origin calls the BE-4 the first engine of its kind made in the United States.
+S64 205.3 It was also late.
+S65 206.8 The company once said it would be ready in 2017.
+S66 209.8 It first flew in January 2024.
+S67 213.2 And in June 2023, a BE-4 exploded about ten seconds into a test in West Texas.
+S68 219.7 According to press reports, it destroyed the engine and badly damaged the test stand.
+S69 224.5 Nobody was hurt.
+S70 225.6 The company said it knew the immediate cause.
+S71 228.3 It never published it.
+S72 229.9 Hold on to that picture.
+S73 231.2 An engine blows up on a test stand in the desert.
+S74 234.3 You lose an engine, and a stand.
+S75 236.8 That's what test stands are for.
+S76 238.9 The last step before a launch is called a hotfire.
+S77 242.1 You stand the whole rocket on the pad, both stages.
+S78 245.3 You load the propellant.
+S79 246.6 You run the real countdown.
+S80 248.7 Then you light all seven engines for well under a minute, while the pad holds the rocket down.
+S81 254.1 It's a dress rehearsal with real fire.
+S82 256.7 New Glenn had done one before every flight.
+S83 259.3 The last one, six weeks earlier, on this same pad, went fine.
+S84 263.4 The logic is sound.
+S85 265.0 Find the problem while the rocket is still on the ground.
+S86 268.2 But notice what the test stand is this time.
+S87 270.6 It's the launch pad.
+S88 271.9 The only one.
+S89 273.4 One decision here deserves credit.
+S90 275.4 The forty-eight satellites were not on the rocket.
+S91 278.1 They were still in their processing building.
+S92 280.3 That's a lesson the industry paid for.
+S93 282.5 In 2016, another company's rocket exploded on a pad nearby, before the same kind of test, with the customer's satellite on top.
+S94 290.7 Blue Origin kept the cargo off.
+S95 293.0 That might be the best engineering decision in this whole story.
+S96 297.1 Thursday, May 28.
+S97 299.1 About nine in the evening.
+S98 300.8 The area around the pad has been cleared, as it always is for this test.
+S99 305.1 In the video, the engines appear to light.
+S100 308.1 Flames climb the outside of the rocket.
+S101 310.6 Then the whole vehicle goes up in a single fireball.
+S102 314.5 It was seen across a wide stretch of Florida.
+S103 317.3 Nearby, homes shook and windows rattled.
+S104 320.6 The company's first statement began, quote, "We experienced an anomaly during today's hotfire test."
+S105 327.1 Anomaly.
+S106 328.3 It's the hardest-working word in aerospace.
+S107 330.9 It covers everything from a sticky sensor to what you just saw.
+S108 335.2 Jeff Bezos wrote that everyone was accounted for and safe.
+S109 338.6 That it was, quote, "too early to know the root cause."
+S110 341.9 And that they would "rebuild whatever needs rebuilding."
+S111 345.4 Then came a statement from the FAA.
+S112 347.8 The test, it said, was "not within the scope of FAA licensed activities."
+S113 353.0 In plain English: this wasn't a launch.
+S114 355.5 So no federal accident investigation.
+S115 358.0 Blue Origin would investigate Blue Origin.
+S116 361.0 When the smoke cleared, here's what was gone.
+S117 363.7 The rocket: a brand-new booster, and the upper stage on top of it.
+S118 368.1 The pad's lightning tower.
+S119 369.9 And the transporter-erector, the giant machine that carries the rocket out to the pad and stands it upright.
+S120 376.2 And here's what survived.
+S121 378.0 The propellant tanks.
+S122 379.6 The company's CEO called that, quote, "good luck," because those tanks are "very long lead items."
+S123 385.9 The water tower.
+S124 387.1 The big support tower was damaged, but repairable.
+S125 390.5 And in the hangar, the booster that had already flown twice was fine.
+S126 394.6 So were three upper stages.
+S127 396.7 So Blue Origin still had rockets.
+S128 399.4 It had engines, a factory, and paying customers.
+S129 402.8 What it didn't have was anywhere to launch from.
+S130 405.7 There was no second pad to move to.
+S131 408.2 Engineers have a name for that: a single point of failure.
+S132 411.9 Usually it's a part.
+S133 413.4 Here, it was a place.
+S134 415.7 Four days after the explosion, the CEO made a promise in public.
+S135 420.0 Quote: "We will fly again before the end of this year."
+S136 424.1 Look at the calendar.
+S137 425.4 Four days in, nobody knew the cause.
+S138 428.0 The wreckage was still on the pad.
+S139 430.0 And the last time a rocket wrecked a pad on that coast, in 2016, the pad took about fifteen months to come back.
+S140 437.0 To be fair, the plan behind the promise was clever.
+S141 440.2 Blue Origin decided not to rebuild what it had lost.
+S142 443.6 It was already designing a simpler way to work: join the stages lying down in the hangar, roll the rocket out, and let a crane stand it up.
+S143 451.4 No transporter-erector at all.
+S144 453.7 So the explosion destroyed a machine they were planning to retire anyway.
+S145 457.6 They skipped ahead.
+S146 458.8 That's good crisis management.
+S147 460.8 Don't rebuild the old thing if you already know what the new thing is.
+S148 464.9 Meanwhile, the investigation moved.
+S149 467.3 On June 30, the company said early analysis pointed to the bottom of the first stage.
+S150 472.4 That's where the engines are.
+S151 473.9 On August 5, it named the spot.
+S152 476.2 Quote: "The anomaly originated at the main oxygen valve on one of the BE-4 engines."
+S153 482.2 A main oxygen valve does what the name says.
+S154 485.0 It's the gate that lets liquid oxygen into the engine.
+S155 488.2 It works at about three hundred degrees below zero, it has to move exactly on cue, and startup is when it moves.
+S156 495.4 The fix, the company said, was "small modifications to the valve."
+S157 499.9 By November 10, the modified valve had passed its qualification tests.
+S158 504.3 And the promise?
+S159 505.6 In early November, news outlets reported an internal memo that moved the return to January 2027.
+S160 512.2 The reported reason was a summer of bad weather at the pad.
+S161 516.1 The year ended without that flight.
+S162 518.5 At the end of 2026, New Glenn had not flown since April, and no launch date had been announced.
+S163 524.7 At the pad, crews were still lifting sections of a new tower into place.
+S164 529.2 Seven months.
+S165 530.5 For a wrecked launch pad, honestly, that's fast.
+S166 533.8 It just isn't what was promised.
+S167 536.1 And the customers?
+S168 537.4 In December, Amazon ordered a hundred and twenty more launches.
+S169 541.4 The same month, Blue Origin said it had raised more than ten billion dollars from outside investors.
+S170 547.1 The market, apparently, has read worse post-mortems.
+S171 550.8 Now the part every honest post-mortem needs.
+S172 553.6 What we don't know.
+S173 555.2 We don't know why the valve failed.
+S174 557.4 The company has said where the failure started.
+S175 559.9 It hasn't said what the valve did, or why.
+S176 562.9 We don't know which engine it was.
+S177 564.9 Or how one valve became the loss of the entire rocket.
+S178 568.5 We don't know if the investigation is finished.
+S179 571.0 The company expected to close it in November.
+S180 573.6 By the end of the year, it hadn't published a final word.
+S181 576.9 And everything we do know comes from the company that owns the rocket.
+S182 580.8 That doesn't make it wrong.
+S183 582.2 Blue Origin has every reason to get this right, because its next rocket depends on the answer.
+S184 587.6 But "we investigated ourselves" is a sentence that always deserves a second reader.
+S185 593.2 One more thing.
+S186 594.1 Those nine corrective actions from April?
+S187 596.5 They were for the upper stage.
+S188 598.2 A different part of the rocket entirely.
+S189 600.6 The paperwork that cleared New Glenn to fly was correct.
+S190 603.8 It just wasn't about this.
+S191 606.0 So what's the diagnosis?
+S192 608.0 I call it the one pad syndrome.
+S193 610.4 Four symptoms.
+S194 611.6 One: one of everything.
+S195 613.8 The rocket had seven engines.
+S196 615.7 The business had one pad, one transporter, and one road to orbit.
+S197 620.0 Two: testing in production.
+S198 622.4 A test is supposed to be allowed to fail.
+S199 624.8 That's the point of a test.
+S200 626.2 When a BE-4 blew up in Texas, it cost a test stand.
+S201 629.6 In Florida, the same kind of engine cost the launch site.
+S202 632.8 If your test can destroy the one thing you can't replace, it isn't only a test.
+S203 637.7 Three: the closed ticket.
+S204 639.8 The sign-off was real.
+S205 641.3 It closed the last failure.
+S206 643.1 It said nothing about the next one.
+S207 645.1 A sign-off tells you what was checked.
+S208 647.1 It never tells you what's safe.
+S209 649.2 Four: the date before the diagnosis.
+S210 652.1 "Before the end of this year" was promised nine weeks before the company named the valve.
+S211 656.6 A deadline set before the root cause is a hope with a calendar attached.
+S212 661.1 And one thing that went right, because a post-mortem should list those too.
+S213 664.9 That night, nobody was near the pad.
+S214 667.3 And forty-eight satellites sat safe in another building, because somebody decided the cargo doesn't ride along for the test.
+S215 673.9 The explosion took hardware.
+S216 675.7 Hardware can be rebuilt.
+S217 677.3 New Glenn will very likely fly again.
+S218 679.8 By the time you watch this, it may already have.
+S219 682.5 The valve has a fix.
+S220 684.2 The one pad is still one pad.
+S221 686.6 If this was worth your time, please like and subscribe.
+S222 689.3 It helps more than you'd think.
+S223 691.0 New Glenn, 2026.
+S224 693.0 Thanks for watching.

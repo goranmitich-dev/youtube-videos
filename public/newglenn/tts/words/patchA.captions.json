@@ -1,0 +1,435 @@
+[
+ {
+  "text": "The",
+  "startMs": 51,
+  "endMs": 131,
+  "timestampMs": 91,
+  "confidence": null
+ },
+ {
+  "text": " reported",
+  "startMs": 171,
+  "endMs": 612,
+  "timestampMs": 392,
+  "confidence": null
+ },
+ {
+  "text": " reason",
+  "startMs": 652,
+  "endMs": 1013,
+  "timestampMs": 832,
+  "confidence": null
+ },
+ {
+  "text": " was",
+  "startMs": 1133,
+  "endMs": 1253,
+  "timestampMs": 1193,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 1313,
+  "endMs": 1333,
+  "timestampMs": 1323,
+  "confidence": null
+ },
+ {
+  "text": " summer",
+  "startMs": 1434,
+  "endMs": 1694,
+  "timestampMs": 1564,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 1714,
+  "endMs": 1834,
+  "timestampMs": 1774,
+  "confidence": null
+ },
+ {
+  "text": " bad",
+  "startMs": 1935,
+  "endMs": 2195,
+  "timestampMs": 2065,
+  "confidence": null
+ },
+ {
+  "text": " weather",
+  "startMs": 2275,
+  "endMs": 2536,
+  "timestampMs": 2406,
+  "confidence": null
+ },
+ {
+  "text": " at",
+  "startMs": 2576,
+  "endMs": 2656,
+  "timestampMs": 2616,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 2676,
+  "endMs": 2736,
+  "timestampMs": 2706,
+  "confidence": null
+ },
+ {
+  "text": " pad.",
+  "startMs": 2796,
+  "endMs": 3097,
+  "timestampMs": 2946,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " The",
+  "startMs": 3678,
+  "endMs": 3759,
+  "timestampMs": 3718,
+  "confidence": null
+ },
+ {
+  "text": " year",
+  "startMs": 3800,
+  "endMs": 4063,
+  "timestampMs": 3932,
+  "confidence": null
+ },
+ {
+  "text": " ended",
+  "startMs": 4144,
+  "endMs": 4387,
+  "timestampMs": 4265,
+  "confidence": null
+ },
+ {
+  "text": " without",
+  "startMs": 4550,
+  "endMs": 4894,
+  "timestampMs": 4722,
+  "confidence": null
+ },
+ {
+  "text": " that",
+  "startMs": 4935,
+  "endMs": 5077,
+  "timestampMs": 5006,
+  "confidence": null
+ },
+ {
+  "text": " flight.",
+  "startMs": 5158,
+  "endMs": 5381,
+  "timestampMs": 5270,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " At",
+  "startMs": 6102,
+  "endMs": 6162,
+  "timestampMs": 6132,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 6182,
+  "endMs": 6282,
+  "timestampMs": 6232,
+  "confidence": null
+ },
+ {
+  "text": " end",
+  "startMs": 6322,
+  "endMs": 6423,
+  "timestampMs": 6373,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 6443,
+  "endMs": 6503,
+  "timestampMs": 6473,
+  "confidence": null
+ },
+ {
+  "text": " 2026,",
+  "startMs": 6563,
+  "endMs": 7444,
+  "timestampMs": 7004,
+  "confidence": null
+ },
+ {
+  "text": " New",
+  "startMs": 7765,
+  "endMs": 7905,
+  "timestampMs": 7835,
+  "confidence": null
+ },
+ {
+  "text": " Glenn",
+  "startMs": 7945,
+  "endMs": 8166,
+  "timestampMs": 8056,
+  "confidence": null
+ },
+ {
+  "text": " had",
+  "startMs": 8206,
+  "endMs": 8326,
+  "timestampMs": 8266,
+  "confidence": null
+ },
+ {
+  "text": " not",
+  "startMs": 8466,
+  "endMs": 8667,
+  "timestampMs": 8566,
+  "confidence": null
+ },
+ {
+  "text": " flown",
+  "startMs": 8767,
+  "endMs": 9027,
+  "timestampMs": 8897,
+  "confidence": null
+ },
+ {
+  "text": " since",
+  "startMs": 9087,
+  "endMs": 9268,
+  "timestampMs": 9178,
+  "confidence": null
+ },
+ {
+  "text": " April,",
+  "startMs": 9428,
+  "endMs": 9708,
+  "timestampMs": 9568,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 9969,
+  "endMs": 10069,
+  "timestampMs": 10019,
+  "confidence": null
+ },
+ {
+  "text": " no",
+  "startMs": 10189,
+  "endMs": 10390,
+  "timestampMs": 10290,
+  "confidence": null
+ },
+ {
+  "text": " launch",
+  "startMs": 10430,
+  "endMs": 10690,
+  "timestampMs": 10560,
+  "confidence": null
+ },
+ {
+  "text": " date",
+  "startMs": 10730,
+  "endMs": 10911,
+  "timestampMs": 10820,
+  "confidence": null
+ },
+ {
+  "text": " had",
+  "startMs": 10931,
+  "endMs": 11031,
+  "timestampMs": 10981,
+  "confidence": null
+ },
+ {
+  "text": " been",
+  "startMs": 11071,
+  "endMs": 11191,
+  "timestampMs": 11131,
+  "confidence": null
+ },
+ {
+  "text": " announced.",
+  "startMs": 11231,
+  "endMs": 11592,
+  "timestampMs": 11412,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " At",
+  "startMs": 12293,
+  "endMs": 12333,
+  "timestampMs": 12313,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 12353,
+  "endMs": 12433,
+  "timestampMs": 12393,
+  "confidence": null
+ },
+ {
+  "text": " pad,",
+  "startMs": 12473,
+  "endMs": 12774,
+  "timestampMs": 12624,
+  "confidence": null
+ },
+ {
+  "text": " crews",
+  "startMs": 13074,
+  "endMs": 13335,
+  "timestampMs": 13204,
+  "confidence": null
+ },
+ {
+  "text": " were",
+  "startMs": 13375,
+  "endMs": 13495,
+  "timestampMs": 13435,
+  "confidence": null
+ },
+ {
+  "text": " still",
+  "startMs": 13595,
+  "endMs": 13876,
+  "timestampMs": 13736,
+  "confidence": null
+ },
+ {
+  "text": " lifting",
+  "startMs": 13916,
+  "endMs": 14217,
+  "timestampMs": 14067,
+  "confidence": null
+ },
+ {
+  "text": " sections",
+  "startMs": 14277,
+  "endMs": 14677,
+  "timestampMs": 14477,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 14718,
+  "endMs": 14778,
+  "timestampMs": 14748,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 14818,
+  "endMs": 14838,
+  "timestampMs": 14828,
+  "confidence": null
+ },
+ {
+  "text": " new",
+  "startMs": 14898,
+  "endMs": 15038,
+  "timestampMs": 14968,
+  "confidence": null
+ },
+ {
+  "text": " tower",
+  "startMs": 15078,
+  "endMs": 15419,
+  "timestampMs": 15248,
+  "confidence": null
+ },
+ {
+  "text": " into",
+  "startMs": 15459,
+  "endMs": 15619,
+  "timestampMs": 15539,
+  "confidence": null
+ },
+ {
+  "text": " place.",
+  "startMs": 15659,
+  "endMs": 15960,
+  "timestampMs": 15810,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Seven",
+  "startMs": 16742,
+  "endMs": 17070,
+  "timestampMs": 16906,
+  "confidence": null
+ },
+ {
+  "text": " months.",
+  "startMs": 17213,
+  "endMs": 17583,
+  "timestampMs": 17398,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " For",
+  "startMs": 18184,
+  "endMs": 18304,
+  "timestampMs": 18244,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 18344,
+  "endMs": 18384,
+  "timestampMs": 18364,
+  "confidence": null
+ },
+ {
+  "text": " wrecked",
+  "startMs": 18444,
+  "endMs": 18665,
+  "timestampMs": 18554,
+  "confidence": null
+ },
+ {
+  "text": " launch",
+  "startMs": 18725,
+  "endMs": 19005,
+  "timestampMs": 18865,
+  "confidence": null
+ },
+ {
+  "text": " pad,",
+  "startMs": 19046,
+  "endMs": 19306,
+  "timestampMs": 19176,
+  "confidence": null
+ },
+ {
+  "text": " honestly,",
+  "startMs": 19566,
+  "endMs": 20027,
+  "timestampMs": 19796,
+  "confidence": null
+ },
+ {
+  "text": " that's",
+  "startMs": 20288,
+  "endMs": 20508,
+  "timestampMs": 20398,
+  "confidence": null
+ },
+ {
+  "text": " fast.",
+  "startMs": 20568,
+  "endMs": 20949,
+  "timestampMs": 20758,
+  "confidence": null,
+  "pageBreakAfter": true
+ }
+]

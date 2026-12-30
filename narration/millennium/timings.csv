@@ -4,3 +4,6 @@ started,machine,host,cores,step,concurrency,seconds,units,unit,rate,status,comma
 2026-12-20 18:29,desktop,Mitich_Home,20,test-ss,12,438.3,1205,frames,2.7 fps,ok,"npx remotion render Millennium out/mt/ss-test.mp4 --frames=323-1527 --concurrency=12"
 2026-12-20 18:49,desktop,Mitich_Home,20,full-render,12,1653.9,20759,frames,12.6 fps,ok,"npx remotion render Millennium out/millennium-full.mp4 --concurrency=12"
 2026-12-20 19:31,desktop,Mitich_Home,20,shorts,,646.5,,,,ok,"bash out/mt/shorts.sh"
+2026-12-28 15:24,desktop,Mitich_Home,20,opening-render,12,61.8,1350,frames,21.9 fps,ok,"npx remotion render Millennium out/millennium-opening-v2.mp4 --gl=angle --log=error --concurrency=12 --frames=0-1349"
+2026-12-28 15:27,desktop,Mitich_Home,20,opening-render,12,50.6,1350,frames,26.7 fps,ok,"npx remotion render Millennium out/millennium-opening-v2.mp4 --gl=angle --log=error --concurrency=12 --frames=0-1349"
+2026-12-28 15:35,desktop,Mitich_Home,20,full-render-v2,12,464.6,20674,frames,44.5 fps,ok,"npx remotion render Millennium out/millennium-v2-full.mp4 --gl=angle --log=error --concurrency=12"

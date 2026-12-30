@@ -174,3 +174,17 @@ The record of what each video taught us, in order. **Every rule here has been fo
 - **Build:** 189 shots; full render 9.2–10.1 min at 42–46 fps on the desktop (concurrency 12), two full renders; five Shorts.
 - **Spend:** 6,646 credits (≈ $1.33): voiceover 6,366, the re-recorded passage 280.
 - **Release:** full video, description and five Shorts in `Videos\Engineered to Fail\17 GPS Down`; the owner uploads by hand.
+
+## Lessons from video 18 (New Glenn pad explosion, 12:28)
+
+- **First video built entirely in the photoreal Blender style, and the first post-mortem with no official report.** The cause is given as the company's own finding (the main oxygen valve on one BE-4). The script has a chapter on what isn't public, and the facts were checked again by web search before the final render.
+- **Four sets carried 153 shots:** launch pad, engine lab, model table and desk (`blender/newglenn/`). One script per chapter (`chNN.py`) on a shared `seq.py`, one `.blend` per scene, frames numbered within the chapter. Only the title lettering, the comment and like/subscribe cards and the captions are Remotion.
+- **Gates the style added:** set sheets, then a previs clip per chapter, then the pod. The owner sent two sets back at the sheets (the desk was "too old fashioned", the engine shop cluttered). At the previs they read the dark model table as the rejected old desk, although its sheet had been approved alone: 4,793 frames in nine chapters were redone on a bright table. Rule in §7a: all indoor sets share one room look.
+- **The previs on the desktop took the longest.** 22,449 quarter-size frames took most of a night and a morning: 0.66 s/frame for a chapter alone, 4–12 s/frame with several chapters at once. Eight Blender processes holding the pad set (7.7 GB each) ran the 31.5 GB desktop out of memory; a limit of three fixed it.
+- **Full size on rented GPUs:** two RTX 4090 pods sharing one job list rendered all 22,449 frames in about 3 hours for $4.77 (launch pad 2.5–6.6 s/frame, engine 1.3–2.8, table 1–1.9, desk about 1). The owner gave a standing approval for the video: "RTX 4090 pods up to $1.00 an hour, $10 total".
+- **What the previs hid.** At full size the labels of two shots had filled in (thick extruded letters far off a wide lens's axis), and the owner asked about a "red streak": a glowing strike-through that began at a floodlight's head and read as a beam from the lamp. Both were in the approved previs, only smaller. Three shots (385 frames) were re-rendered cut to cut on a third pod for $0.54 and spliced into the chapter clips, then the full video was rendered again. New rules in §7a.
+- **A false alarm of my own.** Comparing the full video with its clips through ffmpeg's `select` on two inputs paired the frames wrongly and "found" one bad frame in ten. Accurate seeks and numpy showed that every frame matched. Rule in §10.
+- **Sound:** 101 cues; 26 library sounds and seven new ones (56 credits). zfight-check scores can't be used on fast camera moves: it can't tell motion from shimmer.
+- **Build:** 153 shots; full render 15.1–15.8 min at 24 fps on the desktop (ten 1080p clips through `OffthreadVideo`), two full renders; five Shorts (18–54 s) rendered in under 5 minutes.
+- **Spend:** 6,128 credits (≈ $1.22): voiceover 5,620, three date patches 452, sound effects 56. Pods: $5.42.
+- **Release:** full video and description in `Videos\Engineered to Fail\18 New Glenn`, with five Shorts, mirrored to Google Drive; the owner uploads by hand.

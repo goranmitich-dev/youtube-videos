@@ -1,0 +1,1611 @@
+{
+ "title": "New Glenn: One Valve, One Launch Pad (working title)",
+ "notes": "cue = sentence number (S#) from the voiceover (sentences.txt), optionally with a word. Every 3D shot's visual line starts with its Blender set (PAD, ENGINE, DESK, TABLE; see shots.py). SHOWPIECE marks the sequences the owner asked to lean into. The amber NOT PUBLIC tag marks every unknown.",
+ "end_tail_seconds": 0,
+ "shots": [
+  {
+   "chapter": "May 28, 2026: a rocket that wasn't going anywhere"
+  },
+  {
+   "cue": "S1",
+   "type": "3D",
+   "visual": "PAD, NIGHT. SHOWPIECE. Wide and low across the dark pad: the white rocket stands in floodlights with vapor drifting off its tanks; the camera pushes slowly toward it.",
+   "text": "MAY 28, 2026 · CAPE CANAVERAL"
+  },
+  {
+   "cue": "S1:thirty-story",
+   "type": "3D",
+   "visual": "A thin measuring line rises beside the rocket to its nose.",
+   "text": "AS TALL AS A 30-STORY BUILDING",
+   "beat": true
+  },
+  {
+   "cue": "S2",
+   "type": "3D",
+   "visual": "PAD, NIGHT. Close and low at the launch table: the heavy hold-down ring grips the base of the rocket.",
+   "text": "IT WASN'T GOING ANYWHERE"
+  },
+  {
+   "cue": "S3",
+   "type": "3D",
+   "visual": "A paper tag swings on the ring.",
+   "text": "THIS WAS A TEST",
+   "beat": true
+  },
+  {
+   "cue": "S4",
+   "type": "3D",
+   "visual": "PAD, NIGHT. From under the rocket, looking up at the seven engine bells: one in the middle, six around it.",
+   "text": "SEVEN ENGINES · HELD DOWN"
+  },
+  {
+   "cue": "S5",
+   "type": "3D",
+   "visual": "The seven bells light, blue-white; steam rolls out of the flame trench.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S6",
+   "type": "3D",
+   "visual": "PAD, NIGHT. SHOWPIECE. Far across the dark water: the whole horizon turns as bright as day, and a column of light climbs where the pad is. No detail of the rocket.",
+   "text": ""
+  },
+  {
+   "cue": "S7",
+   "type": "3D",
+   "visual": "The light fades to an orange glow on the water.",
+   "text": "NOBODY WAS HURT",
+   "beat": true
+  },
+  {
+   "cue": "S8",
+   "type": "3D",
+   "visual": "DESK. A wall calendar, May 2026: a pin on the 22nd, a red ring around the 28th, six days counted off between them.",
+   "text": "MAY 22: CLEARED TO FLY AGAIN · SIX DAYS EARLIER"
+  },
+  {
+   "cue": "S9",
+   "type": "3D",
+   "visual": "TABLE. The scale model of the coast: one small launch pad lit by a single lamp, one pin in it.",
+   "text": "THE ONLY PAD THE COMPANY HAD"
+  },
+  {
+   "cue": "S10",
+   "type": "3D",
+   "visual": "DESK. The whole desk under its lamp: a hard hat, a notebook, a closed folder.",
+   "text": ""
+  },
+  {
+   "cue": "S11",
+   "type": "3D",
+   "visual": "A photo print of the bright horizon is slid to the edge of the desk.",
+   "text": "THE END OF THE STORY",
+   "beat": true
+  },
+  {
+   "cue": "S12",
+   "type": "3D",
+   "visual": "DESK. The folder opens: five tabbed sections fan out.",
+   "text": "THE PROJECT AROUND IT"
+  },
+  {
+   "cue": "S13",
+   "type": "3D",
+   "visual": "The cover label comes into focus.",
+   "text": "POST-MORTEM",
+   "beat": true
+  },
+  {
+   "cue": "S14",
+   "type": "3D",
+   "visual": "DESK. A report cover with an empty box where a report number should be.",
+   "text": "ONE WARNING: THIS ONE ISN'T CLOSED"
+  },
+  {
+   "cue": "S16",
+   "type": "3D",
+   "visual": "An amber paper tag is clipped to the cover.",
+   "text": "NO OFFICIAL REPORT · SOME ANSWERS: NOT PUBLIC",
+   "beat": true
+  },
+  {
+   "cue": "S17",
+   "type": "3D",
+   "visual": "The amber tag in close-up: it will mark every unknown in the video.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "pause_after": "S17",
+   "seconds": 3.0,
+   "type": "Title card",
+   "visual": "Title card over the night pad, music only.",
+   "text": "NEW GLENN · ONE VALVE, ONE LAUNCH PAD"
+  },
+  {
+   "chapter": "Three flights, one of them clean"
+  },
+  {
+   "cue": "S18",
+   "type": "3D",
+   "visual": "TABLE. A large scale model of the rocket on a turntable, slowly turning under a soft light.",
+   "text": "NEW GLENN"
+  },
+  {
+   "cue": "S19:Blue",
+   "type": "3D",
+   "visual": "A brass plate on the turntable.",
+   "text": "BLUE ORIGIN · FOUNDED 2000",
+   "beat": true
+  },
+  {
+   "cue": "S20",
+   "type": "3D",
+   "visual": "TABLE. A height gauge slides up beside the model to its nose.",
+   "text": "ABOUT 320 FT (98 m)"
+  },
+  {
+   "cue": "S21",
+   "type": "3D",
+   "visual": "TABLE. The first stage lifts a little away from the upper stage; its seven engine bells catch the light.",
+   "text": "FIRST STAGE · SEVEN ENGINES"
+  },
+  {
+   "cue": "S21:land",
+   "type": "3D",
+   "visual": "A small ship model slides in; the first stage stands on its deck.",
+   "text": "LANDS ON A SHIP · FLIES AGAIN",
+   "beat": true
+  },
+  {
+   "cue": "S22",
+   "type": "3D",
+   "visual": "DESK. A paper timeline strip is unrolled across the desk; the first mark is inked.",
+   "text": "FIRST FLIGHT · JANUARY 2025"
+  },
+  {
+   "cue": "S23",
+   "type": "3D",
+   "visual": "Two more marks appear along the strip.",
+   "text": "SPRING 2026 · THREE FLIGHTS",
+   "beat": true
+  },
+  {
+   "cue": "S24",
+   "type": "3D",
+   "visual": "TABLE. Three small rocket models on numbered stands; a lamp picks out number 1.",
+   "text": "FLIGHT 1 · REACHED ORBIT · BOOSTER LOST"
+  },
+  {
+   "cue": "S25",
+   "type": "3D",
+   "visual": "TABLE. The lamp moves to number 2; its little booster stands on the ship model.",
+   "text": "FLIGHT 2 · FULL SUCCESS · LANDED"
+  },
+  {
+   "cue": "S26",
+   "type": "3D",
+   "visual": "TABLE. The lamp moves to number 3; the same booster, a little sootier, on the ship again.",
+   "text": "FLIGHT 3 · APRIL 2026 · SAME BOOSTER · LANDED AGAIN"
+  },
+  {
+   "cue": "S27",
+   "type": "3D",
+   "visual": "DESK. A desk globe with a brass ring for the planned orbit and a lower wire ring; a small satellite model sits on the lower ring, almost touching the globe.",
+   "text": "THE SATELLITE: AN ORBIT TOO LOW TO USE"
+  },
+  {
+   "cue": "S28",
+   "type": "3D",
+   "visual": "The small satellite model is lifted off the ring and set down on the desk.",
+   "text": "LOST",
+   "beat": true
+  },
+  {
+   "cue": "S29",
+   "type": "3D",
+   "visual": "TABLE. The three numbered models in a row: a green tag on number 2, amber tags on 1 and 3.",
+   "text": "THREE FLIGHTS · ONE CLEAN"
+  },
+  {
+   "cue": "S31",
+   "type": "3D",
+   "visual": "DESK. A printed presentation slide on the desk: one short bar chart, three bars, one green.",
+   "text": "A TOUGH SLIDE FOR THE NEXT CUSTOMER"
+  },
+  {
+   "cue": "S32",
+   "type": "3D",
+   "visual": "TABLE. Behind the rocket model, a line of customer crates waits.",
+   "text": "THE NEXT CUSTOMERS"
+  },
+  {
+   "cue": "S33",
+   "type": "3D",
+   "visual": "TABLE. The first crates open: rows of small flat satellites, packed like plates.",
+   "text": "AMAZON · 24 LAUNCHES BOOKED"
+  },
+  {
+   "cue": "S33:forty-eight",
+   "type": "3D",
+   "visual": "A count runs along the rows.",
+   "text": "THE FIRST 48 · IN FLORIDA, READY",
+   "beat": true
+  },
+  {
+   "cue": "S34",
+   "type": "3D",
+   "visual": "TABLE. A model of a Moon lander on a gray base plate, lit from the side.",
+   "text": "NASA · A MOON LANDER"
+  },
+  {
+   "cue": "S35:ride",
+   "type": "3D",
+   "visual": "The lander model is set on top of the rocket model, inside a clear nose cone.",
+   "text": "IT RIDES ON NEW GLENN",
+   "beat": true
+  },
+  {
+   "cue": "S36",
+   "type": "3D",
+   "visual": "TABLE. The coast model from above: red strings from every crate run to a single point on the shore.",
+   "text": "ALL FROM THE SAME PLACE"
+  },
+  {
+   "cue": "S37",
+   "type": "3D",
+   "visual": "PAD, DAY. SHOWPIECE. A slow aerial circle around the whole complex in bright daylight: pad, towers, tank farm, hangar, the sea.",
+   "text": "LAUNCH COMPLEX 36"
+  },
+  {
+   "cue": "S38",
+   "type": "3D",
+   "visual": "A single pin drops onto the pad.",
+   "text": "BLUE ORIGIN'S ONLY ORBITAL LAUNCH PAD",
+   "beat": true
+  },
+  {
+   "chapter": "Cleared to fly again"
+  },
+  {
+   "cue": "S39",
+   "type": "3D",
+   "visual": "DESK. A folder slides under the lamp and opens.",
+   "text": "THE APRIL FAILURE · INVESTIGATED"
+  },
+  {
+   "cue": "S40",
+   "type": "3D",
+   "visual": "ENGINE. SHOWPIECE. A cutaway of an upper stage's engine bay on the bench: a cold pipe leaks white vapor, and frost creeps along a thin hydraulic line beside it until the line is solid white.",
+   "text": "AS THE FAA DESCRIBED IT: A SUPER-COLD LEAK FROZE A HYDRAULIC LINE"
+  },
+  {
+   "cue": "S40:engine",
+   "type": "3D",
+   "visual": "The small engine's nozzle stops swiveling and its flame shrinks.",
+   "text": "AN ENGINE LOST THRUST",
+   "beat": true
+  },
+  {
+   "cue": "S41",
+   "type": "3D",
+   "visual": "DESK. A checklist page with nine boxes; they are ticked one after another.",
+   "text": "9 CORRECTIVE ACTIONS"
+  },
+  {
+   "cue": "S42",
+   "type": "3D",
+   "visual": "DESK. A letter on the desk, an ACCEPTED stamp on it; the calendar behind shows May 22.",
+   "text": "MAY 22 · THE FAA ACCEPTED THE REPORT"
+  },
+  {
+   "cue": "S43",
+   "type": "3D",
+   "visual": "PAD, DAY. SHOWPIECE. The transporter-erector rolls the rocket, lying on its side, out of the hangar toward the pad.",
+   "text": "GOING BACK TO WORK"
+  },
+  {
+   "cue": "S44",
+   "type": "3D",
+   "visual": "A calendar tag hangs in the corner of the frame.",
+   "text": "LAUNCH: AS EARLY AS JUNE 4",
+   "beat": true
+  },
+  {
+   "cue": "S45",
+   "type": "3D",
+   "visual": "A checklist on a clipboard by the road: every box ticked but the last.",
+   "text": "ONE STEP LEFT",
+   "beat": true
+  },
+  {
+   "chapter": "The engine: elegant and slightly terrifying"
+  },
+  {
+   "cue": "S46",
+   "type": "3D",
+   "visual": "ENGINE. SHOWPIECE. The dark workshop: one engine on its stand under a soft overhead light, a ladder and a tool cart beside it for scale; the camera glides in and around it.",
+   "text": ""
+  },
+  {
+   "cue": "S47",
+   "type": "3D",
+   "visual": "Raised letters stand beside the nozzle.",
+   "text": "BE-4",
+   "beat": true
+  },
+  {
+   "cue": "S48",
+   "type": "3D",
+   "visual": "ENGINE. SHOWPIECE. The engine fires on its stand: a blue-white plume with shock diamonds lights the whole workshop, and a thrust gauge on the stand swings over.",
+   "text": "640,000 POUNDS OF THRUST"
+  },
+  {
+   "cue": "S49",
+   "type": "3D",
+   "visual": "ENGINE. SHOWPIECE. The seven-engine cluster from below, all seven lit; the camera rises through the middle of the ring.",
+   "text": "× 7 ≈ 4.5 MILLION POUNDS"
+  },
+  {
+   "cue": "S50",
+   "type": "3D",
+   "visual": "ENGINE. SHOWPIECE, one unbroken camera move from here to \"Nothing is thrown away\". The engine's shell turns to glass: inside, green fuel and blue liquid oxygen run as glowing beads through the pipes toward the chamber, and a pressure gauge on the stand climbs hard.",
+   "text": "ENORMOUS PRESSURE"
+  },
+  {
+   "cue": "S51",
+   "type": "3D",
+   "visual": "The camera swings to the two pumps; their impellers spin up behind the glass.",
+   "text": "PUMPS",
+   "beat": true
+  },
+  {
+   "cue": "S52",
+   "type": "3D",
+   "visual": "A power dial beside the pumps swings to the top of its scale.",
+   "text": "THE PUMPS NEED POWER · A LOT",
+   "beat": true
+  },
+  {
+   "cue": "S54",
+   "type": "3D",
+   "visual": "ENGINE. SHOWPIECE (same move). The camera climbs to the top of the engine and pushes in through the glass toward a small chamber that starts to glow.",
+   "text": ""
+  },
+  {
+   "cue": "S55",
+   "type": "3D",
+   "visual": "ENGINE. SHOWPIECE (same move). Inside the small chamber: a thin green stream of fuel meets a thick blue stream of oxygen and ignites.",
+   "text": "PREBURNER · A LITTLE FUEL, A GREAT DEAL OF OXYGEN"
+  },
+  {
+   "cue": "S56",
+   "type": "3D",
+   "visual": "ENGINE. SHOWPIECE (same move). The camera rides the orange-white stream out of the chamber and down a duct.",
+   "text": "HOT, HIGH-PRESSURE GAS · MOSTLY OXYGEN"
+  },
+  {
+   "cue": "S57",
+   "type": "3D",
+   "visual": "ENGINE. SHOWPIECE (same move). The stream hits a turbine wheel and spins it; the camera follows the one shaft out to both pumps.",
+   "text": "THE TURBINE DRIVES THE PUMPS"
+  },
+  {
+   "cue": "S58",
+   "type": "3D",
+   "visual": "ENGINE. SHOWPIECE (same move). The camera dives with the stream into the main chamber, where it meets the rest of the fuel; the flame runs out through the nozzle.",
+   "text": "THEN IT BURNS IN THE MAIN CHAMBER"
+  },
+  {
+   "cue": "S59",
+   "type": "3D",
+   "visual": "The camera pulls back out through the glass: the whole flow path glows as one closed loop.",
+   "text": "NOTHING IS THROWN AWAY",
+   "beat": true
+  },
+  {
+   "cue": "S60",
+   "type": "3D",
+   "visual": "ENGINE. Macro on the duct wall with the orange stream behind it; three words stand on the duct, one at a time.",
+   "text": ""
+  },
+  {
+   "cue": "S60:hot",
+   "type": "3D",
+   "visual": "",
+   "text": "HOT",
+   "beat": true
+  },
+  {
+   "cue": "S60:pressurized",
+   "type": "3D",
+   "visual": "",
+   "text": "PRESSURIZED",
+   "beat": true
+  },
+  {
+   "cue": "S60:oxygen",
+   "type": "3D",
+   "visual": "",
+   "text": "OXYGEN",
+   "beat": true
+  },
+  {
+   "cue": "S61",
+   "type": "3D",
+   "visual": "ENGINE. SHOWPIECE. On the bench, an ordinary steel bolt in a clamp is moved into a jet of the hot gas; it starts to spark and burn like a sparkler.",
+   "text": "ORDINARY METALS: FROM PARTS TO FUEL"
+  },
+  {
+   "cue": "S62",
+   "type": "3D",
+   "visual": "ENGINE. A row of older engines on stands recedes into the dark end of the workshop, dusty, each a little different (generic shapes).",
+   "text": "SOVIET ENGINEERS · DECADES OF WORK"
+  },
+  {
+   "cue": "S63",
+   "type": "3D",
+   "visual": "ENGINE. The engine whole again on its stand; a small card leans against the stand.",
+   "text": "BLUE ORIGIN: \"the first oxygen-rich staged combustion engine made in the U.S.\""
+  },
+  {
+   "cue": "S64",
+   "type": "3D",
+   "visual": "DESK. The paper timeline strip again, a new stretch unrolled.",
+   "text": "IT WAS ALSO LATE"
+  },
+  {
+   "cue": "S65:2017",
+   "type": "3D",
+   "visual": "A mark is inked on the strip.",
+   "text": "PROMISED READY: 2017",
+   "beat": true
+  },
+  {
+   "cue": "S66",
+   "type": "3D",
+   "visual": "A second mark, much farther along the strip.",
+   "text": "FIRST FLIGHT: JANUARY 2024",
+   "beat": true
+  },
+  {
+   "cue": "S67",
+   "type": "3D",
+   "visual": "TABLE. SHOWPIECE. A desert diorama at dusk: a lone engine test stand, an engine mounted in it, dry hills behind.",
+   "text": "JUNE 2023 · WEST TEXAS"
+  },
+  {
+   "cue": "S67:ten",
+   "type": "3D",
+   "visual": "A small timer on the stand starts and stops.",
+   "text": "ABOUT 10 SECONDS INTO A TEST",
+   "beat": true
+  },
+  {
+   "cue": "S68",
+   "type": "3D",
+   "visual": "TABLE. A hard flash on the stand; when it fades, the stand is blackened and the engine mount is empty.",
+   "text": "PRESS REPORTS: ENGINE DESTROYED · TEST STAND BADLY DAMAGED"
+  },
+  {
+   "cue": "S69",
+   "type": "3D",
+   "visual": "",
+   "text": "NOBODY WAS HURT",
+   "beat": true
+  },
+  {
+   "cue": "S70",
+   "type": "3D",
+   "visual": "DESK. A printed statement card under the lamp.",
+   "text": "THE COMPANY: IT KNEW THE IMMEDIATE CAUSE"
+  },
+  {
+   "cue": "S71",
+   "type": "3D",
+   "visual": "An empty paper tray beside the card; the amber tag is clipped to it.",
+   "text": "NEVER PUBLISHED",
+   "beat": true
+  },
+  {
+   "cue": "S72",
+   "type": "3D",
+   "visual": "TABLE. The desert diorama, pulling slowly back: the scorched stand alone in a lot of empty ground.",
+   "text": ""
+  },
+  {
+   "cue": "S74",
+   "type": "3D",
+   "visual": "Two paper tags on the diorama's edge.",
+   "text": "LOST: ONE ENGINE · ONE STAND",
+   "beat": true
+  },
+  {
+   "cue": "S75",
+   "type": "3D",
+   "visual": "TABLE. The pull-back ends wide; smoke thins. Hold, music only.",
+   "text": "THAT'S WHAT TEST STANDS ARE FOR",
+   "hold_after": "S75",
+   "hold_seconds": 1.5
+  },
+  {
+   "chapter": "The hotfire: a dress rehearsal with real fire"
+  },
+  {
+   "cue": "S76",
+   "type": "3D",
+   "visual": "PAD, DUSK. SHOWPIECE, one unbroken camera move to \"the real countdown\". Close on the transporter-erector's hinge at the launch table: two big hydraulic cylinders extend, and the long arm starts to lift the rocket off its back.",
+   "text": "THE LAST STEP: A HOTFIRE"
+  },
+  {
+   "cue": "S77",
+   "type": "3D",
+   "visual": "PAD, DUSK. SHOWPIECE (same move). The camera pulls back as the arm swings the whole rocket up to vertical against an orange sky and sets it on the launch table; the hold-down clamps close.",
+   "text": "THE WHOLE ROCKET · BOTH STAGES"
+  },
+  {
+   "cue": "S77:both",
+   "type": "3D",
+   "visual": "The arm lets go of the rocket and leans back.",
+   "text": "",
+   "beat": true
+  },
+  {
+   "cue": "S78",
+   "type": "3D",
+   "visual": "PAD, DUSK. Frost spreads over the tank walls; vapor vents from the side.",
+   "text": "PROPELLANT LOADED"
+  },
+  {
+   "cue": "S79",
+   "type": "3D",
+   "visual": "A countdown clock on the pad runs down.",
+   "text": "THE REAL COUNTDOWN",
+   "beat": true
+  },
+  {
+   "cue": "S80",
+   "type": "3D",
+   "visual": "PAD, NIGHT. SHOWPIECE. The base of the rocket: the hold-down ring stays shut as the seven engines light and steam bursts from the trench.",
+   "text": "ALL SEVEN ENGINES · WELL UNDER A MINUTE · HELD DOWN"
+  },
+  {
+   "cue": "S81",
+   "type": "3D",
+   "visual": "PAD, NIGHT. Wide: the rocket fires and doesn't move, a huge steam cloud lit from inside.",
+   "text": "A DRESS REHEARSAL WITH REAL FIRE"
+  },
+  {
+   "cue": "S82",
+   "type": "3D",
+   "visual": "DESK. Three photo prints of earlier hotfires pinned in a row, each with a tick.",
+   "text": "BEFORE EVERY FLIGHT · DEC 2024 · OCT 2025 · APR 2026"
+  },
+  {
+   "cue": "S83",
+   "type": "3D",
+   "visual": "The third print is tapped.",
+   "text": "SIX WEEKS EARLIER · SAME PAD · WENT FINE",
+   "beat": true
+  },
+  {
+   "cue": "S84",
+   "type": "3D",
+   "visual": "TABLE. The rocket model standing on the table, a magnifying glass on an arm over its engines.",
+   "text": "FIND THE PROBLEM ON THE GROUND"
+  },
+  {
+   "cue": "S86",
+   "type": "3D",
+   "visual": "TABLE. The desert test stand diorama and the coast model side by side; a paper label reading TEST STAND is moved from the desert onto the launch pad.",
+   "text": "WHAT IS THE TEST STAND THIS TIME?"
+  },
+  {
+   "cue": "S87",
+   "type": "3D",
+   "visual": "",
+   "text": "THE LAUNCH PAD",
+   "beat": true
+  },
+  {
+   "cue": "S88",
+   "type": "3D",
+   "visual": "",
+   "text": "THE ONLY ONE",
+   "beat": true
+  },
+  {
+   "cue": "S89",
+   "type": "3D",
+   "visual": "PAD, DUSK. The camera climbs the rocket to its nose cone, which turns clear: it is empty.",
+   "text": "ONE DECISION DESERVES CREDIT"
+  },
+  {
+   "cue": "S90",
+   "type": "3D",
+   "visual": "",
+   "text": "THE 48 SATELLITES: NOT ON THE ROCKET",
+   "beat": true
+  },
+  {
+   "cue": "S91",
+   "type": "3D",
+   "visual": "PAD, DUSK. Far from the pad, the processing building with its roof cut away: rows of satellites under warm light.",
+   "text": "STILL IN THEIR PROCESSING BUILDING"
+  },
+  {
+   "cue": "S92",
+   "type": "3D",
+   "visual": "DESK. An older photo print is pulled from a folder: a different pad, a smoke column (our own render).",
+   "text": "A LESSON THE INDUSTRY PAID FOR"
+  },
+  {
+   "cue": "S93",
+   "type": "3D",
+   "visual": "TABLE. Another pad on the coast model, a little way along the shore: a plain rocket model with a satellite on top; a flash, and both are gone.",
+   "text": "2016 · A PAD NEARBY · BEFORE THE SAME KIND OF TEST"
+  },
+  {
+   "cue": "S93:customer's",
+   "type": "3D",
+   "visual": "",
+   "text": "THE CUSTOMER'S SATELLITE WAS ON TOP",
+   "beat": true
+  },
+  {
+   "cue": "S94",
+   "type": "3D",
+   "visual": "PAD, DUSK. The empty clear nose cone again, the lit processing building small in the distance behind it.",
+   "text": "THE CARGO STAYED OFF"
+  },
+  {
+   "cue": "S95",
+   "type": "3D",
+   "visual": "A gold paper tag.",
+   "text": "THE BEST ENGINEERING DECISION IN THIS STORY",
+   "beat": true
+  },
+  {
+   "pause_after": "S95",
+   "seconds": 13.2,
+   "type": "2D",
+   "visual": "Like-and-subscribe card (clip remind.mp3, 5.15 s) with the LIKE / SUBSCRIBE / bell click demo; then the comment card (clip comment.mp3, 6.72 s): a comment box types itself and is posted.",
+   "text": "ENJOYING THE STORY? LIKE · SUBSCRIBE · THEN: QUESTION? IDEA FOR THE NEXT VIDEO? DROP ME A COMMENT"
+  },
+  {
+   "chapter": "Nine p.m.: the anomaly"
+  },
+  {
+   "cue": "S96",
+   "type": "3D",
+   "visual": "PAD, NIGHT. The rocket on the pad in floodlights, seen from the far side of the complex; very still.",
+   "text": "THURSDAY, MAY 28"
+  },
+  {
+   "cue": "S97",
+   "type": "3D",
+   "visual": "",
+   "text": "ABOUT 9 P.M.",
+   "beat": true
+  },
+  {
+   "cue": "S98",
+   "type": "3D",
+   "visual": "PAD, NIGHT. A closed gate across the pad road, an empty parking lot, one amber beacon turning.",
+   "text": "THE AREA: CLEARED, AS ALWAYS"
+  },
+  {
+   "cue": "S99",
+   "type": "3D",
+   "visual": "PAD, NIGHT. The base of the rocket: the seven engines light.",
+   "text": "IN THE VIDEO: THE ENGINES APPEAR TO LIGHT"
+  },
+  {
+   "cue": "S100",
+   "type": "3D",
+   "visual": "PAD, NIGHT. Orange light races up the outside of the rocket's tank wall.",
+   "text": "FLAMES CLIMB THE OUTSIDE"
+  },
+  {
+   "cue": "S101",
+   "type": "3D",
+   "visual": "PAD, NIGHT. SHOWPIECE. Far across the water again: the sky goes white, then a single rising glow; its reflection shakes on the water. Hold, music only, as the glow dims to a smoke column in moonlight.",
+   "text": "",
+   "hold_after": "S101",
+   "hold_seconds": 2.5
+  },
+  {
+   "cue": "S102",
+   "type": "3D",
+   "visual": "TABLE. A relief model of Florida in the dark: a point of light at the Cape, and a soft ring of light spreading across the peninsula.",
+   "text": "SEEN ACROSS A WIDE STRETCH OF FLORIDA"
+  },
+  {
+   "cue": "S103",
+   "type": "3D",
+   "visual": "DESK. Night: a glass of water on the desk ripples; the lamp sways; the window pane behind it trembles.",
+   "text": "NEARBY: HOMES SHOOK, WINDOWS RATTLED"
+  },
+  {
+   "cue": "S104",
+   "type": "3D",
+   "visual": "PAD, NIGHT. Across the water, the smoke column in moonlight; the statement stands along the far shore as a row of lit letters.",
+   "text": "\"We experienced an anomaly during today's hotfire test.\" · BLUE ORIGIN, MAY 28"
+  },
+  {
+   "cue": "S105",
+   "type": "3D",
+   "visual": "PAD, NIGHT. Every letter goes dark except one word, lit orange by the fire behind it.",
+   "text": "ANOMALY"
+  },
+  {
+   "cue": "S106",
+   "type": "3D",
+   "visual": "",
+   "text": "THE HARDEST-WORKING WORD IN AEROSPACE",
+   "beat": true
+  },
+  {
+   "cue": "S107",
+   "type": "3D",
+   "visual": "DESK. A long ruler across the desk: a tiny sensor at one end, a photo print of the smoke column at the other, the same word on a paper tag above both.",
+   "text": "FROM A STICKY SENSOR … TO THIS"
+  },
+  {
+   "cue": "S108",
+   "type": "3D",
+   "visual": "DESK. A second quote card is laid down.",
+   "text": "JEFF BEZOS: EVERYONE ACCOUNTED FOR AND SAFE"
+  },
+  {
+   "cue": "S109",
+   "type": "3D",
+   "visual": "",
+   "text": "\"too early to know the root cause\"",
+   "beat": true
+  },
+  {
+   "cue": "S110",
+   "type": "3D",
+   "visual": "DESK. A third card on top; the camera pushes in.",
+   "text": "\"rebuild whatever needs rebuilding\""
+  },
+  {
+   "cue": "S111",
+   "type": "3D",
+   "visual": "DESK. A plain typed sheet slides in from the other side.",
+   "text": "A STATEMENT FROM THE FAA"
+  },
+  {
+   "cue": "S112",
+   "type": "3D",
+   "visual": "DESK. The typed line in close-up.",
+   "text": "\"not within the scope of FAA licensed activities\""
+  },
+  {
+   "cue": "S113",
+   "type": "3D",
+   "visual": "TABLE. The rocket model bolted to the table by its base, a paper tag on the bolt.",
+   "text": "NOT A LAUNCH"
+  },
+  {
+   "cue": "S114",
+   "type": "3D",
+   "visual": "DESK. A shelf of report binders with one empty slot.",
+   "text": "NO FEDERAL ACCIDENT INVESTIGATION"
+  },
+  {
+   "cue": "S115",
+   "type": "3D",
+   "visual": "DESK. A case folder: the line for the subject and the line for the investigator carry the same name.",
+   "text": "BLUE ORIGIN WOULD INVESTIGATE BLUE ORIGIN"
+  },
+  {
+   "chapter": "One pad: what was gone, what survived"
+  },
+  {
+   "cue": "S116",
+   "type": "3D",
+   "visual": "PAD, AFTER. SHOWPIECE. First light: smoke thins over a blackened pad as the camera circles high above it.",
+   "text": "WHEN THE SMOKE CLEARED"
+  },
+  {
+   "cue": "S117",
+   "type": "3D",
+   "visual": "PAD, AFTER. Where the rocket stood, a thin glowing outline of it.",
+   "text": "GONE: A BRAND-NEW BOOSTER"
+  },
+  {
+   "cue": "S117:upper",
+   "type": "3D",
+   "visual": "The outline's top half brightens.",
+   "text": "AND THE UPPER STAGE",
+   "beat": true
+  },
+  {
+   "cue": "S118",
+   "type": "3D",
+   "visual": "A second outline, tall and thin, beside the pad.",
+   "text": "THE LIGHTNING TOWER",
+   "beat": true
+  },
+  {
+   "cue": "S119",
+   "type": "3D",
+   "visual": "PAD, AFTER. SHOWPIECE. A glowing outline replays what the lost machine did: it carries an outline rocket along the road, its two cylinders push the arm up, and it stands the rocket on the table. Then the outline fades to nothing.",
+   "text": "THE TRANSPORTER-ERECTOR"
+  },
+  {
+   "cue": "S119:carries",
+   "type": "3D",
+   "visual": "",
+   "text": "CARRIES THE ROCKET OUT",
+   "beat": true
+  },
+  {
+   "cue": "S119:stands",
+   "type": "3D",
+   "visual": "",
+   "text": "STANDS IT UPRIGHT",
+   "beat": true
+  },
+  {
+   "cue": "S120",
+   "type": "3D",
+   "visual": "PAD, AFTER. The sun comes up warm on the far side of the complex.",
+   "text": "WHAT SURVIVED"
+  },
+  {
+   "cue": "S121",
+   "type": "3D",
+   "visual": "The tank farm catches the light.",
+   "text": "THE PROPELLANT TANKS",
+   "beat": true
+  },
+  {
+   "cue": "S122",
+   "type": "3D",
+   "visual": "PAD, AFTER. Close on the tanks; a paper tag tied to a railing.",
+   "text": "\"good luck\" · \"very long lead items\" · THE COMPANY'S CEO, JUNE 1"
+  },
+  {
+   "cue": "S123",
+   "type": "3D",
+   "visual": "PAD, AFTER. The camera pans from the white water tower to the big support tower, scorched at its base.",
+   "text": "THE WATER TOWER"
+  },
+  {
+   "cue": "S124:big",
+   "type": "3D",
+   "visual": "",
+   "text": "THE SUPPORT TOWER: DAMAGED, REPAIRABLE",
+   "beat": true
+  },
+  {
+   "cue": "S125",
+   "type": "3D",
+   "visual": "PAD, AFTER. Inside the hangar, roof cut away: a booster lying on its side, soot-streaked from two flights.",
+   "text": "IN THE HANGAR: THE BOOSTER THAT HAD FLOWN TWICE"
+  },
+  {
+   "cue": "S126",
+   "type": "3D",
+   "visual": "Three upper stages in a row behind it.",
+   "text": "AND THREE UPPER STAGES",
+   "beat": true
+  },
+  {
+   "cue": "S127",
+   "type": "3D",
+   "visual": "TABLE. An inventory laid out on the table: rocket models first.",
+   "text": "ROCKETS ✓"
+  },
+  {
+   "cue": "S128:engines",
+   "type": "3D",
+   "visual": "",
+   "text": "ENGINES ✓",
+   "beat": true
+  },
+  {
+   "cue": "S128:factory",
+   "type": "3D",
+   "visual": "",
+   "text": "A FACTORY ✓",
+   "beat": true
+  },
+  {
+   "cue": "S128:paying",
+   "type": "3D",
+   "visual": "",
+   "text": "PAYING CUSTOMERS ✓",
+   "beat": true
+  },
+  {
+   "cue": "S129",
+   "type": "3D",
+   "visual": "TABLE. The coast model: the one pad is a dark burn mark.",
+   "text": "ANYWHERE TO LAUNCH FROM ✗"
+  },
+  {
+   "cue": "S130",
+   "type": "3D",
+   "visual": "TABLE. The coast model, wider: a long empty shore on both sides of the burn mark.",
+   "text": "NO SECOND PAD TO MOVE TO"
+  },
+  {
+   "cue": "S131",
+   "type": "3D",
+   "visual": "ENGINE. A heavy chain hangs in the dark workshop; one link glows.",
+   "text": "A SINGLE POINT OF FAILURE"
+  },
+  {
+   "cue": "S132",
+   "type": "3D",
+   "visual": "A single bolt held in tweezers in front of the chain.",
+   "text": "USUALLY IT'S A PART",
+   "beat": true
+  },
+  {
+   "cue": "S133",
+   "type": "3D",
+   "visual": "PAD, AFTER. Straight down on the whole burnt pad from high above. Hold, music only.",
+   "text": "HERE, IT WAS A PLACE",
+   "hold_after": "S133",
+   "hold_seconds": 2.0
+  },
+  {
+   "chapter": "\"Before the end of this year\""
+  },
+  {
+   "cue": "S134",
+   "type": "3D",
+   "visual": "DESK. The wall calendar turned to June 2026; a pin goes in on the 1st.",
+   "text": "JUNE 1 · FOUR DAYS AFTER"
+  },
+  {
+   "cue": "S135",
+   "type": "3D",
+   "visual": "DESK. A quote card pinned beside the calendar.",
+   "text": "\"We will fly again before the end of this year.\" · THE COMPANY'S CEO, JUNE 1"
+  },
+  {
+   "cue": "S136",
+   "type": "3D",
+   "visual": "DESK. A year planner on the wall: a red string runs from June 1 to December 31.",
+   "text": "LOOK AT THE CALENDAR"
+  },
+  {
+   "cue": "S137",
+   "type": "3D",
+   "visual": "The amber tag is pinned at June 1.",
+   "text": "THE CAUSE: NOT KNOWN YET",
+   "beat": true
+  },
+  {
+   "cue": "S138",
+   "type": "3D",
+   "visual": "PAD, AFTER. Low across the pad: dark wreckage still lying where it fell.",
+   "text": "THE WRECKAGE: STILL ON THE PAD"
+  },
+  {
+   "cue": "S139",
+   "type": "3D",
+   "visual": "DESK. Two paper strips on the desk, one above the other.",
+   "text": "2016, ANOTHER PAD ON THAT COAST: SEPT 2016 → DEC 2017"
+  },
+  {
+   "cue": "S139:fifteen",
+   "type": "3D",
+   "visual": "The longer strip is bracketed.",
+   "text": "ABOUT 15 MONTHS",
+   "beat": true
+  },
+  {
+   "cue": "S140",
+   "type": "3D",
+   "visual": "DESK. A large plan drawing of the pad is unrolled across the desk.",
+   "text": "THE PLAN BEHIND THE PROMISE"
+  },
+  {
+   "cue": "S141",
+   "type": "3D",
+   "visual": "PAD, AFTER. The glowing outline of the lost transporter-erector stands over the burnt pad, is struck through, and fades.",
+   "text": "NOT REBUILDING WHAT WAS LOST"
+  },
+  {
+   "cue": "S142",
+   "type": "3D",
+   "visual": "PAD, REBUILD. SHOWPIECE, one unbroken camera move to \"No transporter-erector at all\". Corner tag: ILLUSTRATION. Inside the hangar, roof cut away: the two stages lie on cradles and slide together, and the joint closes.",
+   "text": "A SIMPLER WAY · 1: JOIN THE STAGES LYING DOWN"
+  },
+  {
+   "cue": "S142:roll",
+   "type": "3D",
+   "visual": "The camera flies out through the hangar door beside the joined rocket as it rolls down the road on a low wheeled transporter.",
+   "text": "2: ROLL IT OUT",
+   "beat": true
+  },
+  {
+   "cue": "S142:crane",
+   "type": "3D",
+   "visual": "At the pad, a tall crane hooks the rocket near its top and lifts; the tail pivots on its cradle and the rocket swings up toward vertical.",
+   "text": "3: A CRANE STANDS IT UP",
+   "beat": true
+  },
+  {
+   "cue": "S143",
+   "type": "3D",
+   "visual": "The rocket reaches vertical and is lowered onto the launch table; the crane lets go, then lowers the nose cone onto the top.",
+   "text": "NO TRANSPORTER-ERECTOR AT ALL",
+   "beat": true
+  },
+  {
+   "cue": "S144",
+   "type": "3D",
+   "visual": "PAD, REBUILD. SHOWPIECE. One frame, two ways: on the left the old machine as a glowing outline (carriage, arm, cylinders) with an old paper tag reading TO BE RETIRED; on the right the new way in solid steel (crane, low transporter).",
+   "text": "A MACHINE THEY PLANNED TO RETIRE ANYWAY"
+  },
+  {
+   "cue": "S145",
+   "type": "3D",
+   "visual": "The outline blows away like smoke; the solid side slides to the middle of the frame.",
+   "text": "THEY SKIPPED AHEAD",
+   "beat": true
+  },
+  {
+   "cue": "S146",
+   "type": "3D",
+   "visual": "TABLE. On the coast model, the burnt pad piece is lifted out and a new, simpler piece is set in its place.",
+   "text": "GOOD CRISIS MANAGEMENT"
+  },
+  {
+   "cue": "S147",
+   "type": "3D",
+   "visual": "",
+   "text": "DON'T REBUILD THE OLD THING",
+   "beat": true
+  },
+  {
+   "cue": "S148",
+   "type": "3D",
+   "visual": "DESK. An evidence board: tagged fragments, photo prints, lengths of red string.",
+   "text": "MEANWHILE: THE INVESTIGATION"
+  },
+  {
+   "cue": "S149",
+   "type": "3D",
+   "visual": "TABLE. The big rocket model: a band of light slides down it and stops at the bottom.",
+   "text": "JUNE 30 · \"THE AFT SECTION OF THE FIRST STAGE\""
+  },
+  {
+   "cue": "S150",
+   "type": "3D",
+   "visual": "The seven engine bells glow.",
+   "text": "WHERE THE ENGINES ARE",
+   "beat": true
+  },
+  {
+   "cue": "S151",
+   "type": "3D",
+   "visual": "ENGINE. The seven-engine cluster from below: a ring of light moves from bell to bell and never settles; the amber tag hangs beside it.",
+   "text": "AUGUST 5 · WHICH ENGINE: NOT PUBLIC"
+  },
+  {
+   "cue": "S152",
+   "type": "3D",
+   "visual": "ENGINE. SHOWPIECE. Cutaway of one engine: the camera dives along the blue oxygen line to a single valve.",
+   "text": "\"The anomaly originated at the main oxygen valve on one of the BE-4 engines.\" · THE COMPANY'S CEO, AUG 5"
+  },
+  {
+   "cue": "S153",
+   "type": "3D",
+   "visual": "ENGINE. SHOWPIECE. Corner tag: GENERIC VALVE, NOT THE REAL DESIGN. The valve floats free of the engine and comes apart in the air: body, gate, stem, seals and actuator hang in a line.",
+   "text": "MAIN OXYGEN VALVE"
+  },
+  {
+   "cue": "S154",
+   "type": "3D",
+   "visual": "ENGINE. SHOWPIECE. The parts close back together, cut open on one side: the gate turns, and blue liquid oxygen runs through.",
+   "text": "THE GATE FOR LIQUID OXYGEN"
+  },
+  {
+   "cue": "S155",
+   "type": "3D",
+   "visual": "ENGINE. SHOWPIECE. Frost races over the valve body until it is white; a thermometer tag hangs beside it.",
+   "text": "ABOUT 300 DEGREES BELOW ZERO (°F)"
+  },
+  {
+   "cue": "S155:cue",
+   "type": "3D",
+   "visual": "A timing mark sweeps past on a dial.",
+   "text": "EXACTLY ON CUE",
+   "beat": true
+  },
+  {
+   "cue": "S155:startup",
+   "type": "3D",
+   "visual": "The gate snaps open, and the seven bells behind it light.",
+   "text": "IT MOVES AT STARTUP",
+   "beat": true
+  },
+  {
+   "cue": "S156",
+   "type": "3D",
+   "visual": "ENGINE. Two valves on the bench, side by side, one tagged.",
+   "text": "THE FIX: \"small modifications to the valve\""
+  },
+  {
+   "cue": "S157",
+   "type": "3D",
+   "visual": "ENGINE. The tagged valve on a test rig; a green pass tag is tied on.",
+   "text": "NOVEMBER 10 · QUALIFICATION TESTS PASSED"
+  },
+  {
+   "cue": "S158",
+   "type": "3D",
+   "visual": "DESK. The year planner: the red string's far pin, at December 31.",
+   "text": "AND THE PROMISE?"
+  },
+  {
+   "cue": "S159:January",
+   "type": "3D",
+   "visual": "The pin is pulled and moved onto a new page: January 2027.",
+   "text": "REPORTED: AN INTERNAL MEMO · RETURN IN JANUARY 2027",
+   "beat": true
+  },
+  {
+   "cue": "S160",
+   "type": "3D",
+   "visual": "PAD, REBUILD. Gray light, wet concrete, standing water; the cranes are still.",
+   "text": "REPORTED REASON: A SUMMER OF BAD WEATHER"
+  },
+  {
+   "cue": "S161",
+   "type": "3D",
+   "visual": "DESK. The calendar's last page, December 2026: the 31st is ringed, and there is no launch pin anywhere on the page. Corner line: AS OF DECEMBER 31, 2026.",
+   "text": "THE YEAR ENDED WITHOUT THAT FLIGHT"
+  },
+  {
+   "cue": "S162",
+   "type": "3D",
+   "visual": "",
+   "text": "END OF 2026 · LAST FLIGHT: APRIL",
+   "beat": true
+  },
+  {
+   "cue": "S162:no",
+   "type": "3D",
+   "visual": "The amber tag on the January page behind it.",
+   "text": "LAUNCH DATE: NOT ANNOUNCED",
+   "beat": true
+  },
+  {
+   "cue": "S163",
+   "type": "3D",
+   "visual": "PAD, REBUILD. SHOWPIECE. Sunset: a crane lifts a huge steel section toward the top of the tower. Corner line: AS OF DECEMBER 31, 2026.",
+   "text": "AT THE PAD: NEW TOWER SECTIONS GOING UP"
+  },
+  {
+   "cue": "S164",
+   "type": "3D",
+   "visual": "PAD, REBUILD. Wide on the half-rebuilt pad in evening light. Corner line: AS OF DECEMBER 31, 2026.",
+   "text": "SEVEN MONTHS"
+  },
+  {
+   "cue": "S165:fast",
+   "type": "3D",
+   "visual": "",
+   "text": "FOR A WRECKED PAD: FAST",
+   "beat": true
+  },
+  {
+   "cue": "S166",
+   "type": "3D",
+   "visual": "",
+   "text": "NOT WHAT WAS PROMISED",
+   "beat": true
+  },
+  {
+   "cue": "S167",
+   "type": "3D",
+   "visual": "TABLE. The line of customer crates again; a long tray of small rocket tokens slides in beside them.",
+   "text": "AND THE CUSTOMERS?"
+  },
+  {
+   "cue": "S168:Amazon",
+   "type": "3D",
+   "visual": "",
+   "text": "DECEMBER · AMAZON: 120 MORE LAUNCHES",
+   "beat": true
+  },
+  {
+   "cue": "S169",
+   "type": "3D",
+   "visual": "TABLE. A heavy stack of bank-wrapped paper bricks is set on the table.",
+   "text": "MORE THAN $10 BILLION · OUTSIDE INVESTORS"
+  },
+  {
+   "cue": "S170",
+   "type": "3D",
+   "visual": "DESK. Our thin post-mortem folder on a shelf between much fatter, more battered ones. Hold, music only.",
+   "text": "THE MARKET HAS READ WORSE",
+   "hold_after": "S170",
+   "hold_seconds": 1.5
+  },
+  {
+   "chapter": "What we still don't know"
+  },
+  {
+   "cue": "S171",
+   "type": "3D",
+   "visual": "DESK. A clean sheet under the lamp; a pen writes a heading.",
+   "text": ""
+  },
+  {
+   "cue": "S172",
+   "type": "3D",
+   "visual": "",
+   "text": "WHAT WE DON'T KNOW",
+   "beat": true
+  },
+  {
+   "cue": "S173",
+   "type": "3D",
+   "visual": "ENGINE. The valve on the bench under one lamp, the amber tag wired to it.",
+   "text": "WHY THE VALVE FAILED"
+  },
+  {
+   "cue": "S174",
+   "type": "3D",
+   "visual": "ENGINE. The same valve, closer: a green pin on one side.",
+   "text": "WHERE IT STARTED: SAID"
+  },
+  {
+   "cue": "S175",
+   "type": "3D",
+   "visual": "The amber tag turns to face the camera.",
+   "text": "WHAT THE VALVE DID, AND WHY: NOT SAID",
+   "beat": true
+  },
+  {
+   "cue": "S176",
+   "type": "3D",
+   "visual": "ENGINE. The seven-engine cluster, the ring of light still moving from bell to bell.",
+   "text": "WHICH ENGINE"
+  },
+  {
+   "cue": "S177",
+   "type": "3D",
+   "visual": "TABLE. A row of dominoes from a tiny valve to the tall rocket model; the middle dominoes are blank.",
+   "text": "ONE VALVE → THE ENTIRE ROCKET: HOW?"
+  },
+  {
+   "cue": "S178",
+   "type": "3D",
+   "visual": "DESK. The case folder: its status line is empty. Corner line: AS OF DECEMBER 31, 2026.",
+   "text": "IS THE INVESTIGATION FINISHED?"
+  },
+  {
+   "cue": "S179",
+   "type": "3D",
+   "visual": "",
+   "text": "EXPECTED TO CLOSE: NOVEMBER",
+   "beat": true
+  },
+  {
+   "cue": "S180",
+   "type": "3D",
+   "visual": "DESK. An empty paper tray under the lamp, the amber tag clipped to it. Corner line: AS OF DECEMBER 31, 2026.",
+   "text": "BY THE END OF 2026: NO FINAL WORD PUBLISHED"
+  },
+  {
+   "cue": "S181",
+   "type": "3D",
+   "visual": "DESK. The camera glides over every quote card on the desk; each carries the same source line.",
+   "text": "EVERYTHING WE KNOW: FROM THE COMPANY"
+  },
+  {
+   "cue": "S182",
+   "type": "3D",
+   "visual": "PAD, REBUILD. In the hangar, the next rocket lies waiting.",
+   "text": "THAT DOESN'T MAKE IT WRONG"
+  },
+  {
+   "cue": "S183:because",
+   "type": "3D",
+   "visual": "",
+   "text": "ITS NEXT ROCKET DEPENDS ON THE ANSWER",
+   "beat": true
+  },
+  {
+   "cue": "S184",
+   "type": "3D",
+   "visual": "DESK. The last page of a report: one signed line, and under it an empty line for a second reader.",
+   "text": "\"WE INVESTIGATED OURSELVES\""
+  },
+  {
+   "cue": "S185",
+   "type": "3D",
+   "visual": "DESK. The nine-box checklist from April is laid on the desk again.",
+   "text": "ONE MORE THING"
+  },
+  {
+   "cue": "S186",
+   "type": "3D",
+   "visual": "",
+   "text": "THE 9 CORRECTIVE ACTIONS",
+   "beat": true
+  },
+  {
+   "cue": "S187",
+   "type": "3D",
+   "visual": "TABLE. The big rocket model: the checklist is clipped beside the upper stage, high up; far below, the engines glow amber.",
+   "text": "FOR THE UPPER STAGE"
+  },
+  {
+   "cue": "S188",
+   "type": "3D",
+   "visual": "",
+   "text": "A DIFFERENT PART OF THE ROCKET",
+   "beat": true
+  },
+  {
+   "cue": "S189",
+   "type": "3D",
+   "visual": "DESK. The stamped letter from May 22 again. Hold, music only, after the next line.",
+   "text": "THE PAPERWORK WAS CORRECT",
+   "hold_after": "S190",
+   "hold_seconds": 1.5
+  },
+  {
+   "cue": "S190",
+   "type": "3D",
+   "visual": "The camera tilts from the letter to the photo of the white sky.",
+   "text": "IT JUST WASN'T ABOUT THIS",
+   "beat": true
+  },
+  {
+   "chapter": "The one pad syndrome"
+  },
+  {
+   "cue": "S191",
+   "type": "3D",
+   "visual": "DESK. A clipboard with a form headed DIAGNOSIS; the line under it is blank.",
+   "text": "THE DIAGNOSIS?"
+  },
+  {
+   "cue": "S192",
+   "type": "3D",
+   "visual": "DESK. The pen fills in the line.",
+   "text": "THE ONE PAD SYNDROME"
+  },
+  {
+   "cue": "S193",
+   "type": "3D",
+   "visual": "",
+   "text": "FOUR SYMPTOMS",
+   "beat": true
+  },
+  {
+   "cue": "S194",
+   "type": "3D",
+   "visual": "TABLE. A numbered brass marker is set on the coast model.",
+   "text": "1 · ONE OF EVERYTHING"
+  },
+  {
+   "cue": "S195",
+   "type": "3D",
+   "visual": "PAD, DAY. SHOWPIECE, one unbroken pull-back. Under the rocket, looking up at the seven engine bells.",
+   "text": "THE ROCKET: SEVEN ENGINES"
+  },
+  {
+   "cue": "S196",
+   "type": "3D",
+   "visual": "The camera drops back out from under the rocket and climbs: the one pad, the one machine beside it, the one road, and at last the whole coast with a single pin in it.",
+   "text": "THE BUSINESS: ONE PAD",
+   "beat": true
+  },
+  {
+   "cue": "S196:transporter",
+   "type": "3D",
+   "visual": "",
+   "text": "ONE TRANSPORTER",
+   "beat": true
+  },
+  {
+   "cue": "S196:road",
+   "type": "3D",
+   "visual": "",
+   "text": "ONE ROAD TO ORBIT",
+   "beat": true
+  },
+  {
+   "cue": "S197",
+   "type": "3D",
+   "visual": "TABLE. A second brass marker, between the desert diorama and the coast model.",
+   "text": "2 · TESTING IN PRODUCTION"
+  },
+  {
+   "cue": "S198",
+   "type": "3D",
+   "visual": "TABLE. The desert test stand, whole again, under a clear light.",
+   "text": "A TEST IS ALLOWED TO FAIL"
+  },
+  {
+   "cue": "S199",
+   "type": "3D",
+   "visual": "",
+   "text": "THAT'S THE POINT",
+   "beat": true
+  },
+  {
+   "cue": "S200",
+   "type": "3D",
+   "visual": "TABLE. The desert diorama: a price tag tied to the scorched stand.",
+   "text": "TEXAS: IT COST A TEST STAND"
+  },
+  {
+   "cue": "S201",
+   "type": "3D",
+   "visual": "TABLE. The coast model: the same kind of price tag tied to the burnt pad.",
+   "text": "FLORIDA: IT COST THE LAUNCH SITE"
+  },
+  {
+   "cue": "S202",
+   "type": "3D",
+   "visual": "PAD, AFTER. The burnt pad from above, slowly turning.",
+   "text": "IF A TEST CAN DESTROY THE ONE THING YOU CAN'T REPLACE, IT ISN'T ONLY A TEST"
+  },
+  {
+   "cue": "S203",
+   "type": "3D",
+   "visual": "DESK. A third brass marker on a tray labeled CLOSED; the stamped letter lies in it.",
+   "text": "3 · THE CLOSED TICKET"
+  },
+  {
+   "cue": "S204",
+   "type": "3D",
+   "visual": "",
+   "text": "THE SIGN-OFF WAS REAL",
+   "beat": true
+  },
+  {
+   "cue": "S205",
+   "type": "3D",
+   "visual": "DESK. Two trays side by side: one holds the letter, the other is empty.",
+   "text": "CLOSED: THE LAST FAILURE"
+  },
+  {
+   "cue": "S206",
+   "type": "3D",
+   "visual": "",
+   "text": "THE NEXT ONE: NOTHING",
+   "beat": true
+  },
+  {
+   "cue": "S207",
+   "type": "3D",
+   "visual": "DESK. A two-column sheet: the left column is full of ticks, the right column is blank.",
+   "text": "WHAT WAS CHECKED"
+  },
+  {
+   "cue": "S208",
+   "type": "3D",
+   "visual": "",
+   "text": "WHAT'S SAFE",
+   "beat": true
+  },
+  {
+   "cue": "S209",
+   "type": "3D",
+   "visual": "DESK. A fourth brass marker on the year planner.",
+   "text": "4 · THE DATE BEFORE THE DIAGNOSIS"
+  },
+  {
+   "cue": "S210",
+   "type": "3D",
+   "visual": "DESK. The planner in close-up: a pin at June 1, a pin at August 5, a bracket between them.",
+   "text": "PROMISED JUNE 1 · VALVE NAMED AUGUST 5"
+  },
+  {
+   "cue": "S210:nine",
+   "type": "3D",
+   "visual": "",
+   "text": "NINE WEEKS APART",
+   "beat": true
+  },
+  {
+   "cue": "S211",
+   "type": "3D",
+   "visual": "DESK. A calendar page with a paper star pinned to December 31.",
+   "text": "A HOPE WITH A CALENDAR ATTACHED"
+  },
+  {
+   "cue": "S212",
+   "type": "3D",
+   "visual": "DESK. A green sheet is laid on top of the others.",
+   "text": "ONE THING THAT WENT RIGHT"
+  },
+  {
+   "cue": "S213",
+   "type": "3D",
+   "visual": "PAD, NIGHT. The closed gate and the empty road again, before the test.",
+   "text": "NOBODY WAS NEAR THE PAD"
+  },
+  {
+   "cue": "S214",
+   "type": "3D",
+   "visual": "PAD, NIGHT. SHOWPIECE. Inside the processing building: the rows of satellites, whole and quiet under warm light.",
+   "text": "48 SATELLITES · SAFE IN ANOTHER BUILDING"
+  },
+  {
+   "cue": "S214:cargo",
+   "type": "3D",
+   "visual": "",
+   "text": "THE CARGO DOESN'T RIDE ALONG FOR THE TEST",
+   "beat": true
+  },
+  {
+   "cue": "S215",
+   "type": "3D",
+   "visual": "PAD, AFTER. SHOWPIECE, a time-lapse from one fixed camera. The burnt pad at first light.",
+   "text": "THE EXPLOSION TOOK HARDWARE"
+  },
+  {
+   "cue": "S216",
+   "type": "3D",
+   "visual": "Days race past: the wreckage is cleared, cranes arrive, new steel climbs section by section.",
+   "text": "HARDWARE CAN BE REBUILT",
+   "beat": true
+  },
+  {
+   "cue": "S217",
+   "type": "3D",
+   "visual": "PAD, REBUILD. In the hangar, the next rocket; a small green-tagged valve sits on a stand in front of it.",
+   "text": "VERY LIKELY TO FLY AGAIN"
+  },
+  {
+   "cue": "S218",
+   "type": "3D",
+   "visual": "",
+   "text": "BY THE TIME YOU WATCH THIS: MAYBE IT ALREADY HAS",
+   "beat": true
+  },
+  {
+   "cue": "S219",
+   "type": "3D",
+   "visual": "",
+   "text": "THE VALVE HAS A FIX",
+   "beat": true
+  },
+  {
+   "cue": "S220",
+   "type": "3D",
+   "visual": "TABLE. The coast model: one pad, one pin; the camera rises until it is a single point of light on a long dark shore.",
+   "text": "THE ONE PAD IS STILL ONE PAD"
+  },
+  {
+   "pause_after": "S220",
+   "seconds": 8.5,
+   "type": "2D",
+   "visual": "A short breath on the dark shore, then the comment card (clip comment.mp3, 6.72 s): a comment box types itself and is posted.",
+   "text": "QUESTION? IDEA FOR THE NEXT VIDEO? DROP ME A COMMENT"
+  },
+  {
+   "cue": "S221",
+   "type": "2D",
+   "visual": "Like-and-subscribe card with the click demo.",
+   "text": "LIKE & SUBSCRIBE"
+  },
+  {
+   "cue": "S223",
+   "type": "End card",
+   "visual": "The night pad, empty, one floodlight; then 20 s of plain end-screen space with the music fading.",
+   "text": "NEW GLENN · 2026 · THANKS FOR WATCHING",
+   "hold_after": "S224",
+   "hold_seconds": 21
+  }
+ ]
+}

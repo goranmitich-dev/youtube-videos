@@ -1,14 +1,12 @@
-San Francisco, 2016. The tallest apartment tower in the city is a fifty-eight-story glass building on Mission Street. The apartments at the top sell for millions.
+When this skyscraper was built, it was set on about nine hundred and fifty concrete piles, each around eighty feet long. Not one of them reached rock. The rock was more than two hundred feet down.
 
-That year, the people who live there learn that their building has sunk sixteen inches into the ground.
+The designers knew that. They expected the tower to sink about six inches in its whole life.
 
-And it's leaning.
+It used up all six before anyone moved in. And it kept going.
 
-The Millennium Tower is still standing. Nobody has been hurt. The city's engineers say it's safe.
+Sixteen inches down. And leaning. Then a hundred-million-dollar fix made it sink faster.
 
-But a building was promised to settle about six inches in its whole life, and it went down almost three times that. Then a hundred-million-dollar fix made it sink faster before it made it stop.
-
-I'm an engineer, and to me it's a project post-mortem. So let's do one.
+The city's engineers say it's safe, and nobody has been hurt. But how do you stop a fifty-eight-story building from sinking, with people living inside?
 
 To understand this building, you first have to understand the ground under it. And the ground under downtown San Francisco is not really ground.
 

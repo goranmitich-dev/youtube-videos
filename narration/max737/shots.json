@@ -1,89 +1,103 @@
 {
- "title": "One Sensor, Two Crashes: The Boeing 737 MAX (working title)",
+ "title": "The 737 MAX Had Two Sensors. The Software Listened to One.",
  "notes": "cue = sentence number (S#) from the voiceover (sentences.txt), optionally with a word. Note: 'The U.S.' splits S153/S154 (the caption regex ends a sentence at 'U.S.'); shot S153 covers both. Low-poly toon 3D: the 737 MAX and the older 737 (engines, wing, horizontal tail), flaps, the nose with its two AOA vanes, runways at dawn, a storage apron. 2D navy-grid diagrams: maps of Java and Ethiopia, the AOA vane readout, the stabilizer trim gauge, flight-data strip charts (MCAS nose-down vs. pilot nose-up) drawn from the KNKT and EAIB data, column-force gauges, the severity ladder, documents and stamps. Sensitivity: no people on screen (pilots as cap icons only, never faces or names); each flight ends as a map line that stops and turns dashed, never an aircraft hitting anything; no wreckage or crash-site photos; no crash, alarm or stick-shaker sounds; liveries generic, no airline or Boeing logos; no Boeing or FAA employee named; court case only as the record has it; humor only about paperwork, promises and software logic.",
  "end_tail_seconds": 0,
  "shots": [
   {
-   "chapter": "Two new airplanes"
+   "chapter": "A sensor the size of your hand"
   },
   {
    "cue": "S1",
    "type": "3D",
-   "visual": "Dawn over a calm, flat toon sea; a white low-poly 737 MAX climbs out from the right, small in frame. Date tag types on.",
-   "text": "OCTOBER 29, 2018"
+   "visual": "NEW. First frame: the left angle-of-attack vane up close, a gold fin on its round, screwed-down mount, seen from above and ahead with sky below the fuselage. Needs the new close-up model (the existing one is a plain block). A dark dashed hand outline draws beside it on \"hand\".",
+   "text": "THE SIZE OF YOUR HAND"
   },
   {
    "cue": "S2",
-   "type": "2D",
-   "visual": "MAP: Java; a pin on Jakarta; clock tag.",
-   "text": "JAKARTA · 06:20"
+   "type": "3D",
+   "visual": "NEW. The camera pulls straight back from the vane until the whole nose and cockpit windows are in frame, in flight, seen from the plane's left. The vane stays gold and ringed so the eye keeps it.",
+   "text": "ON THE NOSE"
   },
   {
    "cue": "S3",
    "type": "3D",
-   "visual": "MAX3D tracking shot, side-on, climbing. Data box.",
-   "text": "BRAND-NEW 737 MAX · 189 ON BOARD"
+   "visual": "Same shot: thin airflow lines stream past; they tilt to come from below, and the vane turns to stay in line with them.",
+   "text": "MEASURES THE ANGLE OF THE AIR",
+   "beat": true
   },
   {
    "cue": "S4",
+   "type": "3D",
+   "visual": "From old shots 1 and 3: the white MAX climbing over a calm sea at dawn, side-on, still flying left like shot 2. Generic livery.",
+   "text": "OCTOBER 2018 · A BRAND-NEW 737 MAX"
+  },
+  {
+   "cue": "S4:that",
    "type": "2D",
-   "visual": "The flight-path line on the map stops over the Java Sea; it fades to a dashed line. No aircraft, no impact.",
-   "text": "11 MINUTES LATER"
+   "visual": "NEW. Two needles from one point, no scale: the red SENSOR SAYS needle swings up.",
+   "text": "\"NOSE TOO HIGH\""
   },
   {
    "cue": "S5",
    "type": "2D",
-   "visual": "MAP slides west to east: Ethiopia; a second dashed line near Addis Ababa.",
-   "text": "4½ MONTHS LATER · ETHIOPIA"
+   "visual": "Same drawing: a dashed green ACTUAL needle shows the true angle; the gap is marked 21°. Only the difference is sourced, so no other angles on screen.",
+   "text": "IT WASN'T",
+   "beat": true
   },
   {
    "cue": "S6",
-   "type": "2D kinetic",
-   "visual": "Timer tag beside the second line.",
-   "text": "6 MINUTES",
-   "beat": true
+   "type": "2D",
+   "visual": "REWORK of old shot 6. Line drawing of the plane: a pulse runs from the vane to the glowing software block, then on to the tail, which tilts on \"pushed\"; a short curved arrow points nose-down.",
+   "text": "THE SOFTWARE BELIEVED IT"
   },
   {
    "cue": "S7",
    "type": "2D",
-   "visual": "Line drawing of the MAX's nose; a code block glows inside the fuselage.",
-   "text": "A PIECE OF SOFTWARE"
+   "visual": "NEW, from the kit's trace chart: one MCAS push already drawn, then the pilots' correction in the other color.",
+   "text": "PILOTS: UP"
   },
   {
    "cue": "S8",
    "type": "2D",
-   "visual": "The code block's label types on.",
-   "text": "MCAS",
+   "visual": "Same chart: the software pushes again; the trace keeps repeating.",
+   "text": "SOFTWARE: DOWN, AGAIN",
    "beat": true
   },
   {
    "cue": "S9",
    "type": "2D",
-   "visual": "VANE: the camera pushes in to the small vane on the nose skin; a hand outline beside it for scale.",
-   "text": "ONE SENSOR · HAND-SIZED"
+   "visual": "REWORK of old shot 4. Map of the Java Sea: the flight line stops and turns dashed. No aircraft, no impact, no sound effect.",
+   "text": "189 PEOPLE"
   },
   {
    "cue": "S10",
-   "type": "2D kinetic",
-   "visual": "The vane shrinks to the first line of a three-line checklist.",
-   "text": "NEVER THE WHOLE STORY"
+   "type": "2D",
+   "visual": "REWORK of old shot 5, shorter: the map slides to Ethiopia and a second line stops and turns dashed. No sound effect.",
+   "text": "4½ MONTHS LATER · ETHIOPIA"
   },
   {
    "cue": "S11",
-   "type": "2D kinetic",
-   "visual": "Lines 2–4 tick in on their words: a deadline (calendar), a promise (handshake), a safety analysis (document that no longer matches a blueprint).",
-   "text": "A DEADLINE · A PROMISE · AN ANALYSIS THAT STOPPED MATCHING"
+   "type": "3D",
+   "visual": "NEW. The nose from straight ahead: a sensor on each side, both ringed in gold, with a line from each down to the MCAS block.",
+   "text": "TWO SENSORS"
   },
   {
    "cue": "S12",
-   "type": "2D",
-   "visual": "FORM with blank fields; a pen writes PROJECT: 737 MAX.",
-   "text": "PROJECT POST-MORTEM"
+   "type": "3D",
+   "visual": "Same shot: on \"one\", the plane's left sensor (right side of the frame) stays lit and the other goes gray. The left one was the bad one on both flights.",
+   "text": "ONE CONNECTED",
+   "beat": true
   },
   {
-   "cue": "S13:one",
+   "cue": "S13",
+   "type": "2D",
+   "visual": "NEW, from the kit's paper page. A generic certification form (no agency seal, no names) gets an ink stamp on \"approved\".",
+   "text": "APPROVED"
+  },
+  {
+   "cue": "S13:approved",
    "type": "Title card",
-   "visual": "Parchment title card.",
+   "visual": "Parchment title card, unchanged. It names the 737 MAX, which the new opening only calls a \"brand-new Boeing 737\".",
    "text": "ONE SENSOR, TWO CRASHES: THE BOEING 737 MAX",
    "pause_after": "S13",
    "seconds": 2

@@ -19,23 +19,21 @@ Section timings are approximate. Text in *[brackets]* is a note, not narration.
 
 ---
 
-## 1. Hook (0:00 – 0:20)
+## 1. Hook (0:00 – 0:37)
 
-June eighteenth, 2023. The North Atlantic, about four hundred miles off Newfoundland. A small submersible called Titan is diving to the wreck of the Titanic, with five people on board.
+*[New opening, approved 2026-12-28. It replaces sections 1 and 2; the times of the sections below are from the first version.]*
 
-At 10:47 in the morning, it sends a routine text to the ship above: dropping two weights.
+In July 2022, a small submersible was on its way up from the wreck of the Titanic when the people inside heard a loud bang.
 
-The ship answers. Titan never does.
+The sub had sensors built to listen to its hull. On that dive, the readings jumped.
 
-## 2. An engineer's post-mortem (0:20 – 0:52)
+The CEO looked at the data and said, quote, "Let's dive again and see what happens."
 
-Four days later, the search found the pieces on the sea floor. The hull had failed, about eleven thousand feet down.
+Eleven months later, on the way down to the same wreck, the hull failed. Five people were on board.
 
-Here's the part that makes this a post-mortem and not a mystery. Almost every warning in this story was written down. In reports, in letters, in data files. Years before that dive.
+The sub was called Titan. And that bang wasn't the first warning. The warnings went back years, and almost every one of them was written down.
 
-I'm an engineer, and to me this is a project post-mortem. So let's do one.
-
-*[Music-only pause, ~2 s: title card.]*
+*[Music-only pause: title card.]*
 
 ## 3. Two and a half miles of water (0:52 – 1:52)
 

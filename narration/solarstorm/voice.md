@@ -12,4 +12,5 @@
 - **Cost:** 5,322 credits (≈ $1.06 at $0.20 per 1,000).
 - **Reused clips (no cost):** the mid-video reminder (`remind.mp3`, 5.15 s) and the comment line (`comment.mp3`, 6.72 s), copied from `public/titan/` with their word timings. The wording is the same in every video.
 - **Voiceover:** part1–part4 joined with 0.65 s gaps: `public/solarstorm/voiceover.wav` / `.mp3`, 650.43 s (10:50). Part starts: 0, 202.01, 434.90, 600.75 s.
+- **Shorter opening (2026-12-28, no cost):** `public/solarstorm/v2/voiceover.mp3` cuts 36.00–40.07 s ("I'm an engineer, and I like a failure I can study before it happens."), 646.4 s. Not in the video yet: `opening-v2-handoff.md`.
 - **Not listened to by ear:** the cloud session can't play audio. The owner's proof of the full render is the listening check.

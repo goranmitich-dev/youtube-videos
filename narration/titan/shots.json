@@ -4,94 +4,101 @@
  "end_tail_seconds": 0,
  "shots": [
   {
-   "chapter": "A routine message, then silence"
+   "chapter": "A bang on the way up"
   },
   {
    "cue": "S1",
    "type": "3D",
-   "visual": "Calm gray-blue toon North Atlantic at morning, empty horizon. Date tag types on.",
-   "text": "JUNE 18, 2023"
+   "visual": "NEW. First frame: the sub large in frame, seen from below, nose up and climbing toward the light. Far below, the Titanic's silhouette on a dark sea floor, sinking away as the sub rises.",
+   "text": "JULY 2022 · ON THE WAY UP FROM THE TITANIC"
   },
   {
    "cue": "S2",
-   "type": "3D",
-   "visual": "Same shot: a small inset map slides in (Newfoundland, a dashed line southeast to an X in open ocean).",
-   "text": "NORTH ATLANTIC · ~400 MILES OFF NEWFOUNDLAND",
-   "beat": true
+   "type": "2D",
+   "visual": "From old shots 94-95. Depth column with the dive's track: down to the wreck and back up. The capsule climbs; on 'bang', one plain ring around it. No sound effect.",
+   "text": "HEARD INSIDE: A LOUD BANG"
   },
   {
    "cue": "S3",
    "type": "3D",
-   "visual": "SUB3D just under the surface, sunbeams above, starting down; small in frame. Data box.",
-   "text": "SUBMERSIBLE TITAN · 5 ON BOARD"
+   "visual": "From old shot 79. The bare pressure hull in the dark studio, turning slowly; the sensor dots light up along it.",
+   "text": "SENSORS BUILT TO LISTEN TO THE HULL"
   },
   {
    "cue": "S4",
    "type": "2D",
-   "visual": "DEPTH column: the capsule icon descending; a text-message bubble rises along a dotted line to a ship icon at the surface.",
-   "text": "10:47 a.m. · \"DROPPING TWO WEIGHTS\""
+   "visual": "NEW, from the kit's plot. Two traces draw in together, strain and sound; on 'jumped' the strain steps up and a burst of sound marks appears at the same moment. Shapes only, no values.",
+   "text": "THE READINGS JUMPED"
   },
   {
    "cue": "S5",
    "type": "2D",
-   "visual": "A reply bubble goes down the dotted line from the ship.",
-   "text": "10:48 · SHIP: RECEIVED",
-   "beat": true
+   "visual": "From old shot 97. The printout of that same plot on a desk.",
+   "text": "THE CEO LOOKED AT THE DATA"
   },
   {
    "cue": "S6",
    "type": "2D",
-   "visual": "The dotted line stays empty; a blinking cursor in an empty reply bubble. The capsule icon fades to an outline. No impact, no sound effect.",
-   "text": "NO REPLY"
+   "visual": "The quote card slides over it, word for word from the NTSB report, with its source line. No name.",
+   "text": "\"LET'S DIVE AGAIN AND SEE WHAT HAPPENS\"",
+   "beat": true
   },
   {
-   "cue": "S7:search",
+   "cue": "S7",
    "type": "2D",
-   "visual": "Calendar strip June 18 → June 22; map X marks the sea floor near the Titanic silhouette (map dot only, no debris).",
-   "text": "4 DAYS LATER · FOUND ON THE SEA FLOOR"
+   "visual": "Depth column again. The July track fades back; a new one starts down from the ship beside it.",
+   "text": "11 MONTHS LATER"
   },
   {
-   "cue": "S8",
+   "cue": "S8:down",
    "type": "2D",
-   "visual": "DEPTH column with one marker line.",
-   "text": "THE HULL FAILED · ~11,000 FT DOWN"
+   "visual": "Same shot: the capsule goes down toward the same wreck.",
+   "text": "JUNE 18, 2023 · SAME WRECK",
+   "beat": true
   },
   {
    "cue": "S9",
-   "type": "2D kinetic",
-   "visual": "Two cards side by side: MYSTERY (crossed out) and POST-MORTEM (checked).",
-   "text": "NOT A MYSTERY"
+   "type": "2D",
+   "visual": "From old shots 4 and 6. Same column: the capsule fades to a dashed outline and the frame holds still. No impact, no sound effect.",
+   "text": "THE HULL FAILED"
   },
   {
    "cue": "S10",
    "type": "2D",
-   "visual": "A stack of paper documents slides in, each with a date tab.",
-   "text": "ALMOST EVERY WARNING WAS WRITTEN DOWN"
-  },
-  {
-   "cue": "S11",
-   "type": "2D kinetic",
-   "visual": "Three documents fan out on the words: a report, a letter, a data plot.",
-   "text": "REPORTS · LETTERS · DATA FILES",
+   "visual": "Nothing moves. One line of text.",
+   "text": "5 PEOPLE ON BOARD",
    "beat": true
   },
   {
-   "cue": "S12",
-   "type": "2D",
-   "visual": "The date tabs line up on a timeline ahead of 2023: 2016, 2018, 2019, 2020, 2022.",
-   "text": "YEARS BEFORE THAT DIVE",
+   "cue": "S11",
+   "type": "3D",
+   "visual": "From old shot 2. The sub, whole, hanging still in blue water, side-on. Slow push in.",
+   "text": "SUBMERSIBLE TITAN"
+  },
+  {
+   "cue": "S12:wasn't",
+   "type": "3D",
+   "visual": "Same shot.",
+   "text": "NOT THE FIRST WARNING",
    "beat": true
   },
   {
    "cue": "S13",
    "type": "2D",
-   "visual": "FORM with blank fields; a pen writes PROJECT: TITAN.",
-   "text": "PROJECT POST-MORTEM"
+   "visual": "Rework of old shot 8. Documents drop onto a timeline from the newest back to the oldest: 2022, 2020, 2019, 2018, 2016.",
+   "text": "THE WARNINGS WENT BACK YEARS"
   },
   {
-   "cue": "S14:one",
+   "cue": "S14",
+   "type": "2D",
+   "visual": "Each document turns to show its kind: report, letter, data file.",
+   "text": "ALMOST EVERY ONE IN WRITING",
+   "beat": true
+  },
+  {
+   "cue": "S14:down",
    "type": "Title card",
-   "visual": "Parchment title card.",
+   "visual": "Parchment title card, unchanged.",
    "text": "THE TITAN SUBMERSIBLE: EVERY WARNING WAS IN WRITING",
    "pause_after": "S14",
    "seconds": 2

@@ -102,6 +102,13 @@ All files are in `public/<video>/sfx/`. Many are byte-identical copies, so each 
 | `public/molasses-alt/sfx/whoosh.mp3` | 2.04 | Whoosh transition | orbit, ariane5, aiteam, surfside, molasses | orbit, ariane5, aiteam, surfside, molasses |
 | `public/vasa/sfx/winch.mp3` | 8.05 | Winch / chain cranking | vasa | vasa |
 | `public/soyuz11/sfx/wind.mp3` | 10.03 | Wind bed (10 s) | gimli, grid, hyatt, orbit, ariane5, soyuz11 (copy unused in aiteam) | gimli, grid, hyatt, orbit, ariane5, aiteam, soyuz11 |
+| `public/newglenn/sfx/blast-far.mp3` | 6.0 | Explosion heard from far across water, low boom with a long tail | newglenn | newglenn |
+| `public/newglenn/sfx/brass-tap.mp3` | 1.0 | A brass marker tapped down on a table | newglenn | newglenn |
+| `public/newglenn/sfx/cryo-vent.mp3` | 5.0 | Cryogenic vent hiss | newglenn | newglenn |
+| `public/newglenn/sfx/night-coast.mp3` | 10.0 | Night coast ambience (10 s bed) | newglenn | newglenn |
+| `public/newglenn/sfx/static-fire.mp3` | 8.0 | Rocket engines firing on the pad, heard from a distance | newglenn | newglenn |
+| `public/newglenn/sfx/transporter-hum.mp3` | 4.7 | Heavy hydraulic transporter moving | newglenn | newglenn |
+| `public/newglenn/sfx/window-rattle.mp3` | 4.0 | Window panes rattling | newglenn | newglenn |
 
 Leveling and cue format: see VIDEO-PLAYBOOK.md section 8. Files are pre-leveled with `loudnorm` so they sit under the narration. In `soyuz11/sfxCues.ts`, stamps sit at about vol 0.3 and beds at 0.1–0.2.
 
@@ -169,6 +176,34 @@ The shared base is `src/gimli/three/World.tsx` (Scene3D, CameraSpec, toScreen) a
 | `*Previews` | src/<video>/three/Preview.tsx | Test-still compositions of each video's 3D scenes (not in the video) | — |
 
 2D "scene" art (SVG, not 3D) in grid: `Street`, `Car`, `ControlRoom`, `Kitchen`, `WallClock`, `Snow` (src/grid/scenes.tsx:57, :172, :208, :297, :280, :17); `Room`, `Thermostat`, `LightSwitch`, appliances (src/grid/interiors.tsx:15, :219, :242); `DominoRow`, `DominoField` (src/grid/dominoes.tsx:13, :94). Hyatt: `HotelExterior`, `CityMap`, `Memorial` (src/hyatt/scenes.tsx:32, :174, :218).
+
+### Photoreal 3D (Blender), from the Titan pilot (2026-12-28)
+
+Built by script; see playbook §7a.
+
+| Part | Where | Notes |
+|---|---|---|
+| Helper library | `blender/lib/e2f.py` | Cycles setup, `lathe`/`box`/`prism`/`text` meshes, materials (`mat_carbon`, `mat_cutface`, `mat_metal`, `mat_paint`, `mat_concrete`, `mat_glass`, `mat_emission`), `area_light`, orbit camera `Rig`, `pop`/`pop_out`/`visible`/`move` animation helpers |
+| Render helper | `blender/render.py` | `--frames` or `--range`, `--scale`, `--samples`, `--device GPU`; frame files use the video's frame numbers |
+| Pod render script | `blender/cloud/pod_render.sh` | One command on a rented Linux GPU pod: install, build, render, encode, log |
+| Workshop set | `blender/titan_pilot/build.py` | Concrete floor, navy walls, tube lights, drums, crate, painted steel cradles; the Titan hull (carbon cylinder, titanium rings and domes, 18 bolts per end, window, inspection tag) and a layered wall slice that buckles |
+| Assembly example | `src/pilot/TitanPilot.tsx` | Plays a Blender clip under the video's captions and sound; includes a side-by-side composition for comparing old and new |
+
+### Photoreal 3D (Blender), whole video: New Glenn (video 18, 2026-12-29)
+
+Four sets carry the whole video; see playbook §7a.
+
+| Part | Where | Notes |
+|---|---|---|
+| Sequence helper | `blender/newglenn/seq.py` | Shots and beats from the timeline, `shot_cam`, `labels` (3D text that follows the camera; `thick`, `edge`, `label_mat`), key helpers, one scene per `.blend`, `--scene` and `--list` |
+| Chapter scripts | `blender/newglenn/ch01.py` … `ch10.py` | One per chapter; each scene function builds its shots on a set |
+| Launch pad set | `blender/newglenn/pad.py`, `pad_fx.py`, `pad_states.py` | Pad, towers, tank farm, hangar, transporter-erector and rocket; states (day, night, after the fire); fire, steam, smoke, haze and outline "ghosts" of lost machines |
+| Engine lab set | `blender/newglenn/engine.py`, `engine_parts.py`, `engine_lab.py` | BE-4-style engine with a cutaway (preburner, turbine, pumps, main valve) in a modern test lab |
+| Model table set | `blender/newglenn/table.py`, `table_models.py` | Bright room, light oak table; scale models (rockets, coast, desert test stand, crates, dominoes) |
+| Desk set | `blender/newglenn/desk.py`, `desk_props.py` | Bright modern office; paper props (calendar, reports, cards, planner, prints) |
+| Whole-video pod scripts | `blender/cloud/pod_video.sh`, `fetch_pod.sh` | `setup`, `bench` (chosen frames, keeps the PNGs) and `run` (chapters, encodes each to mp4) on the pod; the desktop side downloads and checks each clip |
+| Previs script | `blender/newglenn/previs.sh` | Quarter-size frames of a chapter on the desktop, encoded for the previs composition |
+| Assembly | `src/newglenn/Video.tsx`, `Previs.tsx` | Chapter clips back to back under the cards, title, captions and sound; a previs composition per chapter |
 
 ## 4. 2D components
 
@@ -288,6 +323,7 @@ Newest and best to copy: `grid/ui.tsx` (superset of vasa/gimli ui.tsx and the on
 | `ScenarioClock`, `RealTag`, `RealFrame` | src/solarstorm/shots/kit.tsx | What-if markers: a scenario clock (time and T+) for SCENARIO shots; a gold REAL tag and frame for shots of real events |
 | `Track`, `GridLine`, `XfmrCut`, `Compass`, `Console`, `Binder`, `GeoMap`, `USMap`, `Pin`, `WarnBar` | src/solarstorm/shots/kit.tsx | Sun-to-Earth track with lanes; power-line diagram (plant, towers, transformers, town, load bars); transformer cutaway; north/south compass; control console; binder; outline maps by view (`VIEWS`) and a US region map; map pin; warning-time bar |
 | `DayBar`, `Phone`, `CellTower`, `Receiver`, `UploadCard`, `Flow`, `ErrorGraph`, `WeekStrip`, `HBar`, `DishSite`, `Rack`, `Mast`, `Beacon`, `Airliner`, `TractorTop`, `Pager`, `ClockFace`, `Sat2D`, `SigArcs` | src/gpsdown/shots/kit.tsx | What-if day counter (DAY 0–7 with pips); phone with a map and five signal bars; cell tower with a GPS puck and a clock; timing receiver; upload table card; ground-to-satellite flow diagram; growing-error graph; week strip; horizontal bar; dish site at dusk; equipment rack; radio mast and beacon; airliner and tractor from above; pager; clock face; 2D satellite with signal arcs |
+| `NewGlennCards`, `NewGlennTitle` | src/newglenn/shots/Cards.tsx, Title.tsx | Comment card, mid-video reminder and like/subscribe card over a held frame of a video clip; title lettering over a 3D shot |
 | `CommentCard` | src/titan/shots/bits.tsx:58 | Comment call-to-action card for the spoken comment line (`public/titan/comment.mp3`, timings in `src/titan/remind.ts`: `COMMENT_STARTS`, `commentWord`) |
 | `DateType`, `Inset`, `SymptomCard`, `Big`, `Hdr` | src/titan/shots/bits.tsx:9, :20, :33, :44; kit.tsx:43 | Typed date tag; inset frame; numbered symptom card; big kinetic line; chapter header that sits on a shot (replaces a short title card) |
 

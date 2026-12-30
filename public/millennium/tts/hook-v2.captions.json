@@ -1,0 +1,742 @@
+[
+ {
+  "text": "When",
+  "startMs": 0,
+  "endMs": 200,
+  "timestampMs": 100,
+  "confidence": null
+ },
+ {
+  "text": " this",
+  "startMs": 200,
+  "endMs": 500,
+  "timestampMs": 350,
+  "confidence": null
+ },
+ {
+  "text": " skyscraper",
+  "startMs": 500,
+  "endMs": 1040,
+  "timestampMs": 770,
+  "confidence": null
+ },
+ {
+  "text": " was",
+  "startMs": 1040,
+  "endMs": 1240,
+  "timestampMs": 1140,
+  "confidence": null
+ },
+ {
+  "text": " built,",
+  "startMs": 1240,
+  "endMs": 1580,
+  "timestampMs": 1410,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 1900,
+  "endMs": 1940,
+  "timestampMs": 1920,
+  "confidence": null
+ },
+ {
+  "text": " was",
+  "startMs": 1940,
+  "endMs": 2160,
+  "timestampMs": 2050,
+  "confidence": null
+ },
+ {
+  "text": " set",
+  "startMs": 2160,
+  "endMs": 2300,
+  "timestampMs": 2230,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 2300,
+  "endMs": 2460,
+  "timestampMs": 2380,
+  "confidence": null
+ },
+ {
+  "text": " about",
+  "startMs": 2460,
+  "endMs": 2920,
+  "timestampMs": 2690,
+  "confidence": null
+ },
+ {
+  "text": " nine",
+  "startMs": 2920,
+  "endMs": 3205,
+  "timestampMs": 3062,
+  "confidence": null
+ },
+ {
+  "text": " hundred",
+  "startMs": 3205,
+  "endMs": 3490,
+  "timestampMs": 3347,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 3490,
+  "endMs": 3775,
+  "timestampMs": 3632,
+  "confidence": null
+ },
+ {
+  "text": " fifty",
+  "startMs": 3775,
+  "endMs": 4060,
+  "timestampMs": 3917,
+  "confidence": null
+ },
+ {
+  "text": " concrete",
+  "startMs": 4060,
+  "endMs": 4720,
+  "timestampMs": 4390,
+  "confidence": null
+ },
+ {
+  "text": " piles,",
+  "startMs": 4720,
+  "endMs": 5140,
+  "timestampMs": 4930,
+  "confidence": null
+ },
+ {
+  "text": " each",
+  "startMs": 5480,
+  "endMs": 5720,
+  "timestampMs": 5600,
+  "confidence": null
+ },
+ {
+  "text": " around",
+  "startMs": 5720,
+  "endMs": 6060,
+  "timestampMs": 5890,
+  "confidence": null
+ },
+ {
+  "text": " eighty",
+  "startMs": 6060,
+  "endMs": 6500,
+  "timestampMs": 6280,
+  "confidence": null
+ },
+ {
+  "text": " feet",
+  "startMs": 6500,
+  "endMs": 6760,
+  "timestampMs": 6630,
+  "confidence": null
+ },
+ {
+  "text": " long.",
+  "startMs": 6760,
+  "endMs": 7043,
+  "timestampMs": 6901,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Not",
+  "startMs": 7571,
+  "endMs": 7840,
+  "timestampMs": 7705,
+  "confidence": null
+ },
+ {
+  "text": " one",
+  "startMs": 7840,
+  "endMs": 8220,
+  "timestampMs": 8030,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 8220,
+  "endMs": 8300,
+  "timestampMs": 8260,
+  "confidence": null
+ },
+ {
+  "text": " them",
+  "startMs": 8300,
+  "endMs": 8460,
+  "timestampMs": 8380,
+  "confidence": null
+ },
+ {
+  "text": " reached",
+  "startMs": 8460,
+  "endMs": 8800,
+  "timestampMs": 8630,
+  "confidence": null
+ },
+ {
+  "text": " rock.",
+  "startMs": 8800,
+  "endMs": 9107,
+  "timestampMs": 8953,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " The",
+  "startMs": 9524,
+  "endMs": 9740,
+  "timestampMs": 9632,
+  "confidence": null
+ },
+ {
+  "text": " rock",
+  "startMs": 9740,
+  "endMs": 9980,
+  "timestampMs": 9860,
+  "confidence": null
+ },
+ {
+  "text": " was",
+  "startMs": 9980,
+  "endMs": 10180,
+  "timestampMs": 10080,
+  "confidence": null
+ },
+ {
+  "text": " more",
+  "startMs": 10180,
+  "endMs": 10400,
+  "timestampMs": 10290,
+  "confidence": null
+ },
+ {
+  "text": " than",
+  "startMs": 10400,
+  "endMs": 10640,
+  "timestampMs": 10520,
+  "confidence": null
+ },
+ {
+  "text": " two",
+  "startMs": 10640,
+  "endMs": 10930,
+  "timestampMs": 10785,
+  "confidence": null
+ },
+ {
+  "text": " hundred",
+  "startMs": 10930,
+  "endMs": 11220,
+  "timestampMs": 11075,
+  "confidence": null
+ },
+ {
+  "text": " feet",
+  "startMs": 11220,
+  "endMs": 11640,
+  "timestampMs": 11430,
+  "confidence": null
+ },
+ {
+  "text": " down.",
+  "startMs": 11640,
+  "endMs": 12000,
+  "timestampMs": 11820,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " The",
+  "startMs": 12477,
+  "endMs": 12660,
+  "timestampMs": 12568,
+  "confidence": null
+ },
+ {
+  "text": " designers",
+  "startMs": 12660,
+  "endMs": 12960,
+  "timestampMs": 12810,
+  "confidence": null
+ },
+ {
+  "text": " knew",
+  "startMs": 12960,
+  "endMs": 13220,
+  "timestampMs": 13090,
+  "confidence": null
+ },
+ {
+  "text": " that.",
+  "startMs": 13220,
+  "endMs": 13459,
+  "timestampMs": 13339,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " They",
+  "startMs": 13852,
+  "endMs": 14060,
+  "timestampMs": 13956,
+  "confidence": null
+ },
+ {
+  "text": " expected",
+  "startMs": 14060,
+  "endMs": 14440,
+  "timestampMs": 14250,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 14440,
+  "endMs": 14700,
+  "timestampMs": 14570,
+  "confidence": null
+ },
+ {
+  "text": " tower",
+  "startMs": 14700,
+  "endMs": 14880,
+  "timestampMs": 14790,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 14880,
+  "endMs": 15160,
+  "timestampMs": 15020,
+  "confidence": null
+ },
+ {
+  "text": " sink",
+  "startMs": 15160,
+  "endMs": 15300,
+  "timestampMs": 15230,
+  "confidence": null
+ },
+ {
+  "text": " about",
+  "startMs": 15300,
+  "endMs": 15660,
+  "timestampMs": 15480,
+  "confidence": null
+ },
+ {
+  "text": " six",
+  "startMs": 15660,
+  "endMs": 15980,
+  "timestampMs": 15820,
+  "confidence": null
+ },
+ {
+  "text": " inches",
+  "startMs": 15980,
+  "endMs": 16360,
+  "timestampMs": 16170,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 16360,
+  "endMs": 16520,
+  "timestampMs": 16440,
+  "confidence": null
+ },
+ {
+  "text": " its",
+  "startMs": 16520,
+  "endMs": 16800,
+  "timestampMs": 16660,
+  "confidence": null
+ },
+ {
+  "text": " whole",
+  "startMs": 16800,
+  "endMs": 17000,
+  "timestampMs": 16900,
+  "confidence": null
+ },
+ {
+  "text": " life.",
+  "startMs": 17000,
+  "endMs": 17326,
+  "timestampMs": 17163,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " It",
+  "startMs": 17766,
+  "endMs": 17940,
+  "timestampMs": 17853,
+  "confidence": null
+ },
+ {
+  "text": " used",
+  "startMs": 17940,
+  "endMs": 18160,
+  "timestampMs": 18050,
+  "confidence": null
+ },
+ {
+  "text": " up",
+  "startMs": 18160,
+  "endMs": 18460,
+  "timestampMs": 18310,
+  "confidence": null
+ },
+ {
+  "text": " all",
+  "startMs": 18460,
+  "endMs": 18760,
+  "timestampMs": 18610,
+  "confidence": null
+ },
+ {
+  "text": " six",
+  "startMs": 18760,
+  "endMs": 19100,
+  "timestampMs": 18930,
+  "confidence": null
+ },
+ {
+  "text": " before",
+  "startMs": 19100,
+  "endMs": 19440,
+  "timestampMs": 19270,
+  "confidence": null
+ },
+ {
+  "text": " anyone",
+  "startMs": 19440,
+  "endMs": 19900,
+  "timestampMs": 19670,
+  "confidence": null
+ },
+ {
+  "text": " moved",
+  "startMs": 19900,
+  "endMs": 20180,
+  "timestampMs": 20040,
+  "confidence": null
+ },
+ {
+  "text": " in.",
+  "startMs": 20180,
+  "endMs": 20399,
+  "timestampMs": 20289,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " And",
+  "startMs": 20949,
+  "endMs": 21100,
+  "timestampMs": 21024,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 21100,
+  "endMs": 21280,
+  "timestampMs": 21190,
+  "confidence": null
+ },
+ {
+  "text": " kept",
+  "startMs": 21280,
+  "endMs": 21540,
+  "timestampMs": 21410,
+  "confidence": null
+ },
+ {
+  "text": " going.",
+  "startMs": 21540,
+  "endMs": 21916,
+  "timestampMs": 21728,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Sixteen",
+  "startMs": 22284,
+  "endMs": 22900,
+  "timestampMs": 22592,
+  "confidence": null
+ },
+ {
+  "text": " inches",
+  "startMs": 22900,
+  "endMs": 23240,
+  "timestampMs": 23070,
+  "confidence": null
+ },
+ {
+  "text": " down.",
+  "startMs": 23240,
+  "endMs": 23512,
+  "timestampMs": 23376,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " And",
+  "startMs": 23792,
+  "endMs": 24160,
+  "timestampMs": 23976,
+  "confidence": null
+ },
+ {
+  "text": " leaning.",
+  "startMs": 24160,
+  "endMs": 24468,
+  "timestampMs": 24314,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " Then",
+  "startMs": 24894,
+  "endMs": 25240,
+  "timestampMs": 25067,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 25240,
+  "endMs": 25480,
+  "timestampMs": 25360,
+  "confidence": null
+ },
+ {
+  "text": " hundred-million-dollar",
+  "startMs": 25480,
+  "endMs": 26540,
+  "timestampMs": 26010,
+  "confidence": null
+ },
+ {
+  "text": " fix",
+  "startMs": 26540,
+  "endMs": 26980,
+  "timestampMs": 26760,
+  "confidence": null
+ },
+ {
+  "text": " made",
+  "startMs": 26980,
+  "endMs": 27200,
+  "timestampMs": 27090,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 27200,
+  "endMs": 27460,
+  "timestampMs": 27330,
+  "confidence": null
+ },
+ {
+  "text": " sink",
+  "startMs": 27460,
+  "endMs": 27640,
+  "timestampMs": 27550,
+  "confidence": null
+ },
+ {
+  "text": " faster.",
+  "startMs": 27640,
+  "endMs": 28182,
+  "timestampMs": 27911,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " The",
+  "startMs": 28713,
+  "endMs": 28820,
+  "timestampMs": 28766,
+  "confidence": null
+ },
+ {
+  "text": " city's",
+  "startMs": 28820,
+  "endMs": 29280,
+  "timestampMs": 29050,
+  "confidence": null
+ },
+ {
+  "text": " engineers",
+  "startMs": 29280,
+  "endMs": 29560,
+  "timestampMs": 29420,
+  "confidence": null
+ },
+ {
+  "text": " say",
+  "startMs": 29560,
+  "endMs": 29820,
+  "timestampMs": 29690,
+  "confidence": null
+ },
+ {
+  "text": " it's",
+  "startMs": 29820,
+  "endMs": 30080,
+  "timestampMs": 29950,
+  "confidence": null
+ },
+ {
+  "text": " safe,",
+  "startMs": 30080,
+  "endMs": 30400,
+  "timestampMs": 30240,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 30760,
+  "endMs": 30880,
+  "timestampMs": 30820,
+  "confidence": null
+ },
+ {
+  "text": " nobody",
+  "startMs": 30880,
+  "endMs": 31120,
+  "timestampMs": 31000,
+  "confidence": null
+ },
+ {
+  "text": " has",
+  "startMs": 31120,
+  "endMs": 31360,
+  "timestampMs": 31240,
+  "confidence": null
+ },
+ {
+  "text": " been",
+  "startMs": 31360,
+  "endMs": 31560,
+  "timestampMs": 31460,
+  "confidence": null
+ },
+ {
+  "text": " hurt.",
+  "startMs": 31560,
+  "endMs": 31664,
+  "timestampMs": 31612,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " But",
+  "startMs": 32220,
+  "endMs": 32420,
+  "timestampMs": 32320,
+  "confidence": null
+ },
+ {
+  "text": " how",
+  "startMs": 32420,
+  "endMs": 32620,
+  "timestampMs": 32520,
+  "confidence": null
+ },
+ {
+  "text": " do",
+  "startMs": 32620,
+  "endMs": 32760,
+  "timestampMs": 32690,
+  "confidence": null
+ },
+ {
+  "text": " you",
+  "startMs": 32760,
+  "endMs": 32980,
+  "timestampMs": 32870,
+  "confidence": null
+ },
+ {
+  "text": " stop",
+  "startMs": 32980,
+  "endMs": 33240,
+  "timestampMs": 33110,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 33240,
+  "endMs": 33520,
+  "timestampMs": 33380,
+  "confidence": null
+ },
+ {
+  "text": " fifty-eight-story",
+  "startMs": 33520,
+  "endMs": 34460,
+  "timestampMs": 33990,
+  "confidence": null
+ },
+ {
+  "text": " building",
+  "startMs": 34460,
+  "endMs": 34840,
+  "timestampMs": 34650,
+  "confidence": null
+ },
+ {
+  "text": " from",
+  "startMs": 34840,
+  "endMs": 35180,
+  "timestampMs": 35010,
+  "confidence": null
+ },
+ {
+  "text": " sinking,",
+  "startMs": 35180,
+  "endMs": 35480,
+  "timestampMs": 35330,
+  "confidence": null
+ },
+ {
+  "text": " with",
+  "startMs": 35900,
+  "endMs": 35980,
+  "timestampMs": 35940,
+  "confidence": null
+ },
+ {
+  "text": " people",
+  "startMs": 35980,
+  "endMs": 36300,
+  "timestampMs": 36140,
+  "confidence": null
+ },
+ {
+  "text": " living",
+  "startMs": 36300,
+  "endMs": 36560,
+  "timestampMs": 36430,
+  "confidence": null
+ },
+ {
+  "text": " inside?",
+  "startMs": 36560,
+  "endMs": 37040,
+  "timestampMs": 36800,
+  "confidence": null,
+  "pageBreakAfter": true
+ }
+]

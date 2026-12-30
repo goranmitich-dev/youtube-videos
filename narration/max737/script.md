@@ -11,23 +11,21 @@ Section timings are approximate. Text in *[brackets]* is a note, not narration.
 
 ---
 
-## 1. Hook (0:00 – 0:18)
+## 1. Hook (0:00 – 0:38)
 
-October twenty-ninth, 2018. Jakarta, twenty past six in the morning. A brand-new Boeing 737 MAX takes off with a hundred and eighty-nine people on board.
+*[New opening, approved 2026-12-28. It replaces sections 1 and 2; the times of the sections below are from the first version.]*
 
-Eleven minutes later, it's in the sea.
+This little sensor is about the size of your hand. It sits on the side of an airliner's nose and measures the angle of the air.
 
-Four and a half months after that, in Ethiopia, another brand-new 737 MAX does almost exactly the same thing. In six minutes.
+In October 2018, one of them told a brand-new Boeing 737 that its nose was too high. It wasn't. But the plane's own software believed it, and pushed the nose down. The pilots pulled it back up. And the software pushed again.
 
-## 2. An engineer's post-mortem (0:18 – 0:47)
+A hundred and eighty-nine people died. Four and a half months later, in Ethiopia, it happened again.
 
-Both planes were pushed into a dive by a piece of software the pilots had never been told about. It was called MCAS. And it was listening to one sensor, about the size of your hand.
+The plane carried two of those sensors. The software listened to one.
 
-But a bad sensor is never the whole story. You also need a deadline, a promise to the customer, and a safety analysis that stopped matching the design.
+This is how that got approved.
 
-I'm an engineer, and to me this is a project post-mortem. So let's do one.
-
-*[Music-only pause, ~2 s: title card.]*
+*[Music-only pause: title card.]*
 
 ## 3. The race (0:47 – 1:50)
 

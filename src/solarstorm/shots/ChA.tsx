@@ -1,7 +1,7 @@
 import { Line as Line3 } from "@react-three/drei";
 import { geoAzimuthalEquidistant, geoPath } from "d3-geo";
 import React, { useMemo } from "react";
-import { AbsoluteFill, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Sequence, useCurrentFrame } from "remotion";
 import { feature } from "topojson-client";
 import land110 from "world-atlas/land-110m.json";
 import { toScreen } from "../../gimli/three/World";
@@ -22,7 +22,6 @@ import {
   Navy,
   OUT,
   PlaneIcon,
-  PostMortem,
   QUEBEC,
   RadioIcon,
   REAL,
@@ -295,12 +294,15 @@ const qc = (lon: number, lat: number): [number, number] => [270 + (lon + 68.5) *
 const QC_PATH = QUEBEC.map(([lo, la], i) => `${i ? "L" : "M"}${qc(lo, la).map((v) => v.toFixed(1)).join(" ")}`).join(" ") + " Z";
 const QC_LIGHTS: [number, number][] = [[-73.6, 45.6], [-71.3, 46.9], [-72.6, 46.4], [-75.6, 45.6], [-71.1, 48.4], [-68.5, 48.5], [-77.8, 48.3], [-66.4, 50.3], [-74.0, 46.2], [-72.0, 45.5]];
 
-/** 6: three panels fill in on the words: a province going dark, satellites arcing down, a tractor's wavy row. */
+/**
+ * 6: three panels fill in on the words: a province going dark, satellites arcing down, a tractor's wavy row.
+ * The third panel is shot 7, which carries straight on from this one with no visible cut.
+ */
 const Shot6: React.FC = () => {
   const f = useCurrentFrame();
-  const L = shotLen(6);
   const b1 = beatAt(6, 0);
-  const b2 = beatAt(6, 1);
+  const b2 = shotLen(6);
+  const L = b2 + shotLen(7);
   const dark = ramp(f, at(6, "S9:under") - 4, at(6, "S9:minutes") + 8);
   const tr = ramp(f, b2 + 6, L - 4, 0, 1, lin);
   const wave = (x: number) => 196 + (x - 60) * 0.02 + Math.sin((x - 60) / 26) * (6 + (x - 60) * 0.085);
@@ -364,46 +366,12 @@ const Shot6: React.FC = () => {
   );
 };
 
-/** 7: a blank incident form headed PRE-MORTEM; a pen writes the event and the date. */
-const Shot7: React.FC = () => {
-  const f = useCurrentFrame();
-  const a1 = at(7, "S12:failure") - 4;
-  const a2 = at(7, "S12:before") - 4;
-  const p1 = ramp(f, a1, a1 + 26, 0, 1, lin);
-  const p2 = ramp(f, a2, a2 + 16, 0, 1, lin);
-  const W1 = 452;
-  const W2 = 262;
-  const writing = p1 > 0 && p1 < 1 ? 1 : p2 > 0 && p2 < 1 ? 1 : 0;
-  const px = p2 > 0 ? 826 + W2 * p2 : 826 + W1 * p1;
-  const py = (p2 > 0 ? 449 : 372) + (writing ? 5 * Math.sin(f * 1.9) : 0);
-  const penIn = ramp(f, a1 - 12, a1 - 2) * (1 - ramp(f, a2 + 22, a2 + 34));
-  const lift = (1 - penIn) * 60 + (p1 >= 1 && p2 <= 0 ? 22 * Math.sin(Math.PI * ramp(f, a1 + 26, a2)) : 0);
-  return (
-    <Navy>
-      <PostMortem
-        title="PRE-MORTEM"
-        y={430}
-        p={ramp(f, 0, 10)}
-        underline={ramp(f, 6, 26)}
-        fields={[
-          { label: "EVENT", value: "SOLAR SUPERSTORM", p: (W1 / 1168) * p1 },
-          { label: "DATE", value: "TOMORROW", p: (W2 / 1168) * p2 },
-          { label: "WHAT FAILED" },
-          { label: "WHAT WE'D FIX" },
-        ]}
-      />
-      <Svg opacity={penIn}>
-        <g transform={`translate(${px + lift * 0.5} ${py - lift}) rotate(34)`}>
-          <path d="M 0 0 L -9 -26 L 9 -26 Z" fill="#2a2d36" stroke={OUT} strokeWidth={3} strokeLinejoin="round" />
-          <rect x={-11} y={-218} width={22} height={192} rx={5} fill="#1d3a8a" stroke={OUT} strokeWidth={4} />
-          <rect x={-11} y={-62} width={22} height={14} fill="#c9bd99" stroke={OUT} strokeWidth={3} />
-          <rect x={-14} y={-232} width={28} height={22} rx={6} fill="#16233f" stroke={OUT} strokeWidth={4} />
-        </g>
-      </Svg>
-      <Cap text="A FAILURE WE CAN STUDY FIRST" a={at(7, "S12:study")} y={62} />
-    </Navy>
-  );
-};
+/** 7: the same three panels, carried on: the tractor's row draws in the third. */
+const Shot7: React.FC = () => (
+  <Sequence from={-shotLen(6)} layout="none">
+    <Shot6 />
+  </Sequence>
+);
 
 /** 8: the title card over the Sun's limb (holds 2 s of music after the narration). */
 const Shot8: React.FC = () => {

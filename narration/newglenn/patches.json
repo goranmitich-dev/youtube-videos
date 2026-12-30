@@ -1,0 +1,5 @@
+[
+ {"wav": "tts/patchA.wav", "captions": "tts/words/patchA.captions.json", "words": "tts/words/patchA.json", "old": ["S161", "S163"], "new": [2, 4]},
+ {"wav": "tts/patchB.wav", "captions": "tts/words/patchB.captions.json", "words": "tts/words/patchB.json", "old": ["S178", "S180"], "new": [3, 5]},
+ {"wav": "tts/patchC.wav", "captions": "tts/words/patchC.captions.json", "words": "tts/words/patchC.json", "old": ["S217", "S219"], "new": [3, 6]}
+]

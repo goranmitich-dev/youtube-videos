@@ -8,6 +8,26 @@ How the videos do on YouTube, so we learn what works on this channel, not just w
 - Click-through rate (impressions CTR) isn't in the API report; read it in YouTube Studio (Analytics → Reach) and note it here by hand.
 - Use **engaged views** to compare across dates (YouTube changed how views count on 2026-08-27).
 
+## Snapshot 2026-12-28 (YouTube Studio export, lifetime, long videos only)
+
+First look at impressions and click-through rate (CTR). The range is a 95% confidence interval: under about 500 impressions, CTR says very little.
+
+| Video | Impressions | CTR | Likely range | Engaged views | Avg % viewed |
+|---|---|---|---|---|---|
+| vasa | 2,367 | 1.48% | 1.1–2.0% | 54 | 36.8% |
+| gimli | 2,063 | 2.52% | 1.9–3.3% | 78 | 14.0% |
+| hyatt | 1,787 | 2.91% | 2.2–3.8% | 92 | 34.5% |
+| grid | 1,727 | 2.49% | 1.9–3.3% | 59 | 34.0% |
+| aiteam | 1,697 | 2.71% | 2.0–3.6% | 69 | 30.7% |
+| soyuz11 (first day) | 1,271 | 1.65% | 1.1–2.5% | 39 | 32.8% |
+| ariane5 | 649 | 2.62% | 1.6–4.2% | 28 | 33.7% |
+| orbit | 549 | 4.19% | 2.8–6.2% | 30 | 28.4% |
+| surfside | 195 | 4.10% | too few | 13 | 2.6% |
+| keybridge | 59 | 3.39% | too few | 3 | 33.3% |
+| molasses | 58 | 6.90% | too few | 8 | 19.9% |
+| airace | 38 | 10.53% | too few | 7 | 29.5% |
+| **Total** | **12,599** | **2.48%** | | **489** | **29.2%** |
+
 ## Snapshot 2026-12-14 (lifetime to date)
 
 Long-form:
@@ -41,6 +61,12 @@ Shorts (public):
   - Search terms that found the channel since 12-22: "engineering failures" (1 view) and "project epoch" (1 view). None of the targets ("key bridge collapse", "baltimore bridge collapse", "surfside collapse", "surfside condo collapse") appear. YouTube hides terms with very few views, so Surfside's 3 search views aren't named.
   - Reading: the new titles alone haven't made YouTube show these videos for the big event searches. Those terms are crowded, and a video that people leave after about 15 seconds is unlikely to rank. Check again around 2027-01-19 (28 days).
 
+- **2026-12-28 (first CTR data):**
+  - The first six videos and Soyuz 11 each got a real test (about 550–2,400 impressions) and few people clicked: 2.5% overall. The thumbnail and title are the first thing to fix.
+  - The four videos released December 13–22 got only 38–195 impressions each, so their CTR can't be judged. Cause unknown.
+  - Orbit has the best CTR with a usable sample (4.2%); Vasa the lowest (1.5%). That gap is larger than chance.
+  - Soyuz 11 got more views than the videos before it because YouTube showed it more, not because more people clicked (1.65%).
+  - Drafts that act on this: `narration/packaging-2026-12-28.md`.
 - **2026-12-14 (first week, small numbers, treat as hints):**
   - The AI Shorts are the channel's biggest reach so far (about 2,500 views across four), far more than any long video. News-style hooks naming a real company ("Microsoft warns", "deleted a company's database") did best.
   - Long videos hold about a third of viewers on average (31–37%, about 3–5 minutes). Gimli is the outlier at 11% (65 s average): check its retention curve for an early drop, likely in the hook.

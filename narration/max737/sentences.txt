@@ -1,16 +1,16 @@
-S1 October twenty-ninth, 2018.
-S2 Jakarta, twenty past six in the morning.
-S3 A brand-new Boeing 737 MAX takes off with a hundred and eighty-nine people on board.
-S4 Eleven minutes later, it's in the sea.
-S5 Four and a half months after that, in Ethiopia, another brand-new 737 MAX does almost exactly the same thing.
-S6 In six minutes.
-S7 Both planes were pushed into a dive by a piece of software the pilots had never been told about.
-S8 It was called MCAS.
-S9 And it was listening to one sensor, about the size of your hand.
-S10 But a bad sensor is never the whole story.
-S11 You also need a deadline, a promise to the customer, and a safety analysis that stopped matching the design.
-S12 I'm an engineer, and to me this is a project post-mortem.
-S13 So let's do one.
+S1 This little sensor is about the size of your hand.
+S2 It sits on the side of an airliner's nose
+S3 and measures the angle of the air.
+S4 In October 2018, one of them told a brand-new Boeing 737 that its nose was too high.
+S5 It wasn't.
+S6 But the plane's own software believed it, and pushed the nose down.
+S7 The pilots pulled it back up.
+S8 And the software pushed again.
+S9 A hundred and eighty-nine people died.
+S10 Four and a half months later, in Ethiopia, it happened again.
+S11 The plane carried two of those sensors.
+S12 The software listened to one.
+S13 This is how that got approved.
 S14 In 2011, Boeing had a problem.
 S15 Airbus had just launched a new version of its best seller, the A320, with new engines that burned about fifteen percent less fuel.
 S16 And American Airlines, one of Boeing's oldest customers, was about to buy hundreds of them.

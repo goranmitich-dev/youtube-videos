@@ -1,8 +1,11 @@
 # YouTube description: Boeing 737 MAX and MCAS
 
 ## Title options
-**Recommended**
-1. One Sensor, Two Crashes: How Boeing's 737 MAX Fought Its Own Pilots *(recommended)*
+**New title (goes with the opening of 2026-12-28)**
+1. The 737 MAX Had Two Sensors. The Software Listened to One. *(recommended)*
+
+**Backup**
+- One Sensor, Two Crashes: How Boeing's 737 MAX Fought Its Own Pilots
 
 **Engineering-error angle**
 2. Boeing Hid Software From Its Pilots. It Took Two Crashes to Find It.
@@ -18,20 +21,20 @@ The owner can change the title in YouTube Studio before scheduling.
 
 On October 29, 2018, a brand-new Boeing 737 MAX took off from Jakarta with 189 people on board. Eleven minutes later it was in the sea. Four and a half months later, in Ethiopia, another brand-new 737 MAX did almost the same thing, in six minutes.
 
-Both were pushed nose-down by MCAS, software the pilots had never been told about, reading a single angle-of-attack sensor. This video walks through it as an engineer's project post-mortem: the race with Airbus, a promise of no simulator training, bigger engines on a 1960s airframe, a fix that grew after its safety analysis was done, a manual that left it out, twenty months of grounding, and a criminal case that ended without a trial.
+Both were pushed nose-down by MCAS, software that acted on a single angle-of-attack sensor. The first crew had never been told it existed. This video walks through it as an engineer's project post-mortem: the race with Airbus, a promise of no simulator training, bigger engines on a 1960s airframe, a fix that grew after its safety analysis was done, a manual that left it out, twenty months of grounding, and a criminal case that ended without a trial.
 
 ## Chapters
-0:00 October 2018: two brand-new planes
-0:48 The race with Airbus
-1:53 Bigger engines, same short legs
-3:02 The fix that grew
-4:51 The night before Flight 610
-6:04 Lion Air Flight 610
-7:15 The warning that came too late
-7:51 Ethiopian Flight 302
-8:56 Grounded for 20 months
-10:07 The fix
-10:35 The single-sensor syndrome
+0:00 A sensor the size of your hand
+0:38 The race with Airbus
+1:43 Bigger engines, same short legs
+2:52 The fix that grew
+4:41 The night before Flight 610
+5:54 Lion Air Flight 610
+7:05 The warning that came too late
+7:41 Ethiopian Flight 302
+8:46 Grounded for 20 months
+9:56 The fix
+10:25 The single-sensor syndrome
 
 ## Sources
 - KNKT (Indonesia's National Transportation Safety Committee), final report on Lion Air Flight 610, PK-LQP, KNKT.18.10.33.04 (October 2019)

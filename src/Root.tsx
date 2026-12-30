@@ -54,6 +54,10 @@ import { GpsDownCompositions } from "./gpsdown/GpsDownVideo";
 import { GpsDownShortCompositions } from "./gpsdown/Shorts";
 import { GpsKitPreviews } from "./gpsdown/shots/KitPreview";
 import { GpsPortPreviews } from "./gpsdown/three/PortPreview";
+import { PilotCompositions } from "./pilot/TitanPilot";
+import { NewGlennPrevisCompositions } from "./newglenn/Previs";
+import { NewGlennVideoComposition } from "./newglenn/Video";
+import { NewGlennShortCompositions } from "./newglenn/Shorts";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -116,6 +120,10 @@ export const RemotionRoot: React.FC = () => {
       <MolShortCompositions />
       <KbShortCompositions />
       <RaceShortCompositions />
+      <PilotCompositions />
+      <NewGlennPrevisCompositions />
+      <NewGlennVideoComposition />
+      <NewGlennShortCompositions />
     </>
   );
 };

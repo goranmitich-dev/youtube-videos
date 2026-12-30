@@ -15,3 +15,5 @@ started,machine,host,cores,step,concurrency,seconds,units,unit,rate,status,comma
 2026-12-21 17:18,desktop,Mitich_Home,20,short-render,12,26.3,,,,ok,"npx remotion render MaxShortAlarmVertical out/max737-shorts/raw-Alarm.mp4 --gl=angle --log=error --concurrency=12"
 2026-12-21 17:19,desktop,Mitich_Home,20,short-render,12,29.5,,,,ok,"npx remotion render MaxShortPromiseVertical out/max737-shorts/raw-Promise.mp4 --gl=angle --log=error --concurrency=12"
 2026-12-21 17:19,desktop,Mitich_Home,20,short-render,12,22.6,,,,ok,"npx remotion render MaxShortFixedVertical out/max737-shorts/raw-Fixed.mp4 --gl=angle --log=error --concurrency=12"
+2026-12-28 15:28,desktop,Mitich_Home,20,opening-render,12,36.1,1350,frames,37.4 fps,ok,"npx remotion render Max737 out/max737-opening-v2.mp4 --gl=angle --log=error --concurrency=12 --frames=0-1349"
+2026-12-28 15:43,desktop,Mitich_Home,20,full-render-v2,12,410.3,21919,frames,53.4 fps,ok,"npx remotion render Max737 out/max737-v2-full.mp4 --gl=angle --log=error --concurrency=12"

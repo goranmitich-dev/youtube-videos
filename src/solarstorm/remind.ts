@@ -6,7 +6,7 @@ import { FPS, timeline } from "./data";
  * The mid-video like-and-subscribe line (public/solarstorm/remind.mp3, 5.15 s) plays in the 13.2 s
  * music-only hold after sentence 66 (shot 43), followed by the comment line.
  */
-const hold = timeline.pauses.find((p) => Math.abs(p.voiceoverAt - 201.342) < 0.01)!;
+const hold = timeline.pauses.find((p) => p.seconds === 13.2)!;
 export const REMIND_FROM = Math.round(
   (hold.voiceoverAt + timeline.pauses.filter((p) => p.voiceoverAt < hold.voiceoverAt).reduce((s, p) => s + p.seconds, 0)) * FPS,
 );

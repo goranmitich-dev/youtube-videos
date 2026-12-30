@@ -1,8 +1,11 @@
 # YouTube description: Millennium Tower (San Francisco)
 
 ## Title options
-**Topic title (the owner's working title)**
-1. The Luxury Skyscraper That's Slowly Sinking *(recommended)*
+**New title (goes with the opening of 2026-12-28)**
+1. This Skyscraper Was Built on 950 Piles. None Reached Bedrock. *(recommended)*
+
+**Backup: topic title (the owner's working title)**
+- The Luxury Skyscraper That's Slowly Sinking
 
 **Engineering-error angle**
 2. It Was Supposed to Settle 6 Inches. It Sank 17.
@@ -18,17 +21,17 @@ San Francisco's Millennium Tower is 58 stories of concrete on Mission Street. It
 This video walks through what happened as an engineer would: the old bay clay 90 to 220 feet down, a foundation that stopped in the sand, a prediction that got treated like a promise, a $100 million fix that briefly made the sinking faster, and the eighteen piles to bedrock that finally stopped it.
 
 ## Chapters
-0:00 A tower that sank sixteen inches
-0:42 The ground under San Francisco
-2:00 A six-inch promise
-3:00 Six inches before move-in
-3:55 Sinking and leaning
-5:27 Is it safe in an earthquake?
-6:25 The fix that made it worse
-8:07 Eighteen piles
-9:06 Where it stands now
-9:47 The six-inch syndrome
-10:59 Thanks for watching
+0:00 950 piles, and none reached rock
+0:39 The ground under San Francisco
+1:57 A six-inch promise
+2:57 Six inches before move-in
+3:52 Sinking and leaning
+5:25 Is it safe in an earthquake?
+6:22 The fix that made it worse
+8:04 Eighteen piles
+9:03 Where it stands now
+9:44 The six-inch syndrome
+10:56 Thanks for watching
 
 ## Sources
 - City and County of San Francisco, "Structural Safety Review of the Millennium Tower," report to the 301 Mission Street Seismic Safety Study Committee (July 28, 2017), and the City Administrator's press release (July 31, 2017): https://sf.gov
@@ -41,12 +44,11 @@ Settlement and lean charts are redrawn from the city's monitoring data and are a
 
 ## Photos
 All from Wikimedia Commons:
-- 0:02 Millennium Tower, August 2016: Frank Schulenburg, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Millennium_Tower,_San_Francisco,_in_August_2016.jpg
-- 2:00 Under construction, June 2006: Cheers. Trance addict, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Millennium_Tower,_SF,_under_construction_in_June_2006.JPG
-- 3:00 Under construction, early 2008: Goodshoped35110s, public domain. https://commons.wikimedia.org/wiki/File:MilleneumTowerUnderConstructionDuringFebruary2008.jpg
-- 3:41 Millennium Tower, October 2019: Michaelgimbel, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Millennium_Tower_10042019.jpg
-- 4:37 The transit center dig next door, January 2017: Victorgrigas, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Millennium_tower_and_construction_in_SF_10.jpg
-- 7:12 Adding a pile section, February 2022: ArnoldReinhold, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Millennium_Tower_adding_pile_section_1.agr.jpg
+- 1:57 Under construction, June 2006: Cheers. Trance addict, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Millennium_Tower,_SF,_under_construction_in_June_2006.JPG
+- 2:57 Under construction, early 2008: Goodshoped35110s, public domain. https://commons.wikimedia.org/wiki/File:MilleneumTowerUnderConstructionDuringFebruary2008.jpg
+- 3:38 Millennium Tower, October 2019: Michaelgimbel, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Millennium_Tower_10042019.jpg
+- 4:34 The transit center dig next door, January 2017: Victorgrigas, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Millennium_tower_and_construction_in_SF_10.jpg
+- 7:09 Adding a pile section, February 2022: ArnoldReinhold, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Millennium_Tower_adding_pile_section_1.agr.jpg
 
 All other visuals are original diagrams and 3D illustrations.
 

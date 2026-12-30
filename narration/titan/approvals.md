@@ -29,11 +29,15 @@
 | 2026-12-23 | Sound effects in the proof render: library sounds only | 0 | 0.00 |
 | 2026-12-23 | Four new sound effects (msg-tick, deep-hum, grinder, tow), one take each. Owner: "Yes, generate the four sounds and add them" | 32 | 0.01 |
 | 2026-12-23 | Comment call-to-action line (`comment.mp3`, 6.72 s, eleven_v4, one take), requested by the owner | 58 | 0.01 |
+| 2026-12-28 | New opening (`hook-v2.mp3`, 34.5 s, eleven_v4, one take). Owner: "Record Titan" | 276 | 0.06 |
 
 ## Waiting for the owner
+- **New opening recorded 2026-12-28** ("Record Titan"; draft in `narration/packaging-2026-12-28.md`). Voice approved the same day ("Approve, storyboard it"). Storyboard approved 2026-12-28 ("Approve storyboard", `storyboard-v2.md`), for the build on the desktop. Not in the video; steps in `opening-v2-handoff.md`.
 - Full render `out/titan-full.mp4` (11:52.5) proofed 2026-12-23: "Looks great!"; the owner then asked for a comment CTA after the mid reminder and at the end.
 - CTA proof clip `out/titan-cta-proof.mp4` sent 2026-12-23; the owner approved it ("looks and sounds great") and asked for the full render, the description and the release files.
 - Standing rule from the owner, 2026-12-23: "Comment CTA every video" (now in the playbook, §1).
 - **Shorts approved 2026-12-23** (five vertical Shorts, in the release folder 15 Titan). Owner: "Shorts approved".
 - Final render `out/titan-full.mp4` (12:07.3, 21,819 frames, -14.2 LUFS) and `description.txt` copied to the release folder `15 Titan` and mirrored to Google Drive 2026-12-23. Not uploaded.
 - Five vertical Shorts (owner: "Create the shorts and save the files locally and to Google Drive") rendered, sound from the final video, copied to `15 Titan\\shorts` and mirrored to Drive 2026-12-23. Not yet reviewed by the owner.
+- **New opening built, 0:00–0:45 approved 2026-12-28** for the full render (the new title was listed in the same message, not approved on its own). Owner: "Approve all four" (2026-12-28).
+- **Full video with the new opening approved 2026-12-28** (`out/titan-v2-full.mp4`, 11:57, -14.2 LUFS). Owner: "Approve all three". Full video and `description.txt` replaced in the release folder `15 Titan` and on Google Drive.
