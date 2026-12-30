@@ -13,15 +13,15 @@ Sent to the owner 2026-12-30. Not approved yet.
 
 | Set | What it is | Shots | Count |
 |---|---|---|---|
-| **LAB** | New Glenn's approved modern test lab, with the Titan hull and wall slice from the approved pilot in place of the engine. Hull, cutaways, wall close-ups, test chamber, monitoring rack with a signal light. No drums or clutter. | 3, 15–18, 23, 25, 27–29, 34, 35, 39, 44, 45, 50, 51, 55, 57, 58, 79–84, 86–88, 90, 92, 96, 100–102, 105, 126–131, 134 | 43 |
+| **LAB** | New Glenn's approved modern test lab, with the Titan hull and wall slice from the approved pilot in place of the engine. Hull, cutaways, wall close-ups, test chamber, monitoring rack with a signal light. No drums or clutter. | 3, 15–18, 23, 25, 27–30, 34, 35, 39, 44, 45, 50, 55, 57, 58, 79–84, 86–88, 90, 92, 96, 100–102, 105, 126–131, 134 | 43 |
 | **DESK** | New Glenn's approved bright desk, unchanged, with Titan's papers: reports, letters, quote cards, forms, badges without faces, calendars, stamps, the diagnosis clipboard. | 4, 5, 9, 22, 24, 32, 33, 36–38, 40–42, 46–49, 54, 56, 62, 63, 65–78, 85, 97, 99, 103, 109, 116–121, 125, 132, 133, 135–148 | 63 |
-| **TABLE** | New Glenn's approved bright model table, with one new centerpiece: a tall clear water column with a depth scale, a small Titan model on a line, and the Titanic's bow on the bottom. It replaces every flat depth diagram. Also small models: nine other subs, the pickup truck, a chart of the North Atlantic. | 2, 6, 7, 12–14, 19–21, 26, 30, 31, 52, 53, 59–61, 93–95, 98, 106, 108, 110, 111, 113–115, 122, 123 | 30 |
+| **TABLE** | New Glenn's approved bright model table, with one new centerpiece: a tall clear water column with a depth scale, a small Titan model on a line, and the Titanic's bow on the bottom. It replaces every flat depth diagram. Also small models: nine other subs, the pickup truck, a chart of the North Atlantic. | 2, 6, 7, 12–14, 19–21, 26, 31, 51–53, 59–61, 93–95, 98, 106, 108, 110, 111, 113–115, 122, 123 | 30 |
 | **SEA** | New. Open water, above and below the surface: the sub in blue water, the support ship, the tow, a calm dusk horizon. | 1, 8, 11, 43, 89, 91, 107, 112, 124, 149, 152 | 11 |
 | **LOT** | New, one shot. The parking lot in winter. | 104 | 1 |
 
 The title card, the two like-and-subscribe cards and the two comment cards stay 2D (shots 10, 64, 150, 151). Proposed: the title's lettering sits over the dark water of the opening, as New Glenn's sat over the night pad, with the same words.
 
-## Proposed showpiece shots (16 sequences, 34 shots, about 170 s; New Glenn had 33 shots, 170 s)
+## Proposed showpiece shots (16 sequences, 35 shots, about 175 s; New Glenn had 33 shots, 170 s)
 
 Each one plays under the narration that is there now. None adds a pause.
 
@@ -32,7 +32,7 @@ Each one plays under the narration that is there now. None adds a pause.
 | 3 | 0:37 | 11 | The descent: the camera sinks from the sunlit surface to the sea floor in seven seconds, depth marks passing, ending on the Titanic's bow in the dark. | The depth diagram and the skyscraper stack |
 | 4 | 0:55 | 15–16 | One move around the pressure hull; its wall turns clear to show five empty seats inside. | Turning hull, flat cross-section |
 | 5 | 1:04 | 17–18 | A titanium sphere with a window; pressure arrows close on it evenly from all sides. | Toon sphere |
-| 6 | 1:51 | 27–29 | The approved pilot: the wall slice separating and buckling, then the hull going together (rings, glue line, domes, 18 bolts, window tag). | Already approved; re-rendered in the lab |
+| 6 | 1:51 | 27–30 | The approved pilot: the wall slice separating and buckling, then the hull going together (rings, glue line, domes, 18 bolts, window tag). | Already approved; re-rendered in the lab |
 | 7 | 2:26 | 34 | A steel test chamber cut open, the one-third scale model inside, the gauge climbing and stopping at 4,200 m. The model turns to a red outline. No burst. | Flat chamber outline |
 | 8 | 2:56 | 39 | "Like Swiss cheese": a slow close pass across the cut-off end of the cylinder, holes between the layers. | Flat cross-section |
 | 9 | 4:10 | 55, 58 | The second hull built up layer by layer: five shells, each one glowing as it cures, glue, the next; then rings and domes. | Toon nested shells |
