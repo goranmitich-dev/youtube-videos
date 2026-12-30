@@ -11,6 +11,7 @@ VIDEO="${1:?video}"
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 Q="$ROOT/../work/queue-$VIDEO"
 mkdir -p "$Q/todo" "$Q/done"
+if [ "${SCALE:-100}" = 100 ]; then W="$ROOT/../work/$VIDEO"; else W="$ROOT/../work/$VIDEO-s$SCALE"; fi
 exec 8>"$Q/lock"
 flock -n 8 || exit 0
 idle=0
@@ -21,7 +22,11 @@ while [ "$idle" -lt 30 ]; do
   echo "$f" > "$Q/running"
   rm -f "$Q/todo/$f"
   echo "=== $(date +%H:%M:%S) $f" >> "$Q/log.txt"
-  bash "$ROOT/cloud/pod_video.sh" "$VIDEO" run "$f" >> "$Q/log.txt" 2>&1
+  for try in 1 2 3; do   # a run that leaves frames missing (a GPU error in one render job) is simply run again
+    bash "$ROOT/cloud/pod_video.sh" "$VIDEO" run "$f" >> "$Q/log.txt" 2>&1
+    [ -f "$W/$f.done" ] && break
+    echo "=== $(date +%H:%M:%S) $f not complete after try $try" >> "$Q/log.txt"
+  done
   touch "$Q/done/$f"
   rm -f "$Q/running"
 done

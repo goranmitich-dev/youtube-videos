@@ -41,7 +41,7 @@ case "${1:-}" in
     [ "$REDO" = 1 ] && run "rm -rf $W/$ch $W/$ch.mp4 $W/$ch.done $W/$ch.part.mp4 $Q/done/$ch"
     run "mkdir -p $Q/todo && touch $Q/todo/$ch"
   done
-  run "cd $E && SCALE=25 SAMPLES=8 THRESHOLD=0.1 RENDERERS=3 nohup bash blender/cloud/pod_queue.sh titan > /dev/null 2>&1 &"
+  run "cd $E && SCALE=25 SAMPLES=8 THRESHOLD=0.1 RENDERERS=3 setsid nohup bash blender/cloud/pod_queue.sh titan > /dev/null 2>&1 < /dev/null &"
   echo "queued: $*"
   ;;
 esac
