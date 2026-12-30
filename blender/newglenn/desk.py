@@ -76,8 +76,10 @@ WORLD = ((0.80, 0.86, 0.95), 0.14)   # sky-colored ambient light (color, strengt
 
 
 def stand_in(name="pad_night", frame=0):
-    """A picture for the photo prints until the real renders exist: any still under out/newglenn/sets/."""
-    return os.path.abspath(os.path.join(HERE, "..", "..", "out", "newglenn", "sets", name, f"f_{frame:04d}.png"))
+    """The picture on a photo print: a still of one of the sets, kept in blender/newglenn/photos/ so that it
+    travels with the scripts (a rented pod gets only blender/). A new one is copied there from
+    out/newglenn/sets/<name>/f_<frame>.png. dp.mat_photo() stops the build if the file is missing."""
+    return os.path.join(HERE, "photos", f"{name}_f_{frame:04d}.png")
 
 
 def daylight_world(scene):

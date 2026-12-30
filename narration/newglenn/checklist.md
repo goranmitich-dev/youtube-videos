@@ -50,6 +50,7 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 - [x] flicker-check (hits only on cuts/beats), zfight-check, 4 s sweep sheets, photos and title cards spot-checked (2026-12-29: 147 jumps, all planned; sweep sheets viewed; the shimmer check is not a clean pass: it cannot tell fast motion from shimmer, and the maps looked at show no fixed patch)
 - [x] Loudness steps ≤ 1.5 dB at chapter changes; `finish-audio.sh` → about -14 LUFS, peak ≤ -1 dBFS (2026-12-29: largest step 1.5 dB; -14.2 LUFS, peak -1.9 dBFS)
 - [x] **Full video approved** (2026-12-29: "Approve the video", on version 2 after the label and cross-out fixes)
+- [x] Version 3 (five photo prints restored after the owner found them blank, 2026-12-29) approved by the owner ("Approve it")
 
 ## 8. Publish (§11)
 - [x] Description (chapters named for viewers, no "Hook"/"End"; sources, photo credits, music credit), titles, tags (2026-12-29: `description.txt`; chapter times checked against the chapter frames; no photos used)

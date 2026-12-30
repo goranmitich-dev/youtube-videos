@@ -26,8 +26,8 @@ shot 72 is that same word. On the DESK they are printed on paper props (shot 70,
 wall). The photo print of shot 73 is a still of this chapter's own shot 68, the smoke column at the end of the hold
 (PHOTO below), cut closer and printed lighter. Make it once with
     bash blender/newglenn/previs.sh ch06 --stills --scene pad_far --frames 592
-    ffmpeg -y -i out/newglenn/previs/ch06_stills/f_0592.png -vf "crop=480:270:250:100,eq=gamma=1.9:contrast=1.08,scale=960:540:flags=lanczos" -frames:v 1 out/newglenn/previs/ch06_photo.png
-before desk_ruler is built; until it exists the set's own picture of the smoke column stands in.
+    ffmpeg -y -i out/newglenn/previs/ch06_stills/f_0592.png -vf "crop=480:270:250:100,eq=gamma=1.9:contrast=1.08,scale=960:540:flags=lanczos" -frames:v 1 blender/newglenn/photos/ch06_photo.png
+before desk_ruler is built. The file is kept with the scripts and committed, so a rented pod has it too.
 """
 import math
 import os
@@ -50,7 +50,7 @@ S = CH.shot
 W = CH.W
 rad = math.radians
 PAD_CLIP = (0.5, 40000.0)       # the pad is hundreds of meters across (pad.camera uses the same)
-PHOTO = os.path.join(seq.ROOT, "out", "newglenn", "previs", "ch06_photo.png")
+PHOTO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "photos", "ch06_photo.png")   # kept with the scripts, so a pod has it
 
 
 # ============================================================================= helpers (candidates for seq.py)
@@ -879,7 +879,7 @@ def scene_desk_ruler(scene):
     dp.ruler().at(0.0, -0.215, z, turn=1.0)
     XS, XP = -0.405, 0.385                                 # the two ends
     tiny_sensor(dp).at(XS, -0.166, z, turn=10)
-    picture = PHOTO if os.path.exists(PHOTO) else desk.stand_in("pad2_after", 1)
+    picture = PHOTO
     photo = dp.photo_print(picture, w=0.160).at(XP, -0.137, z + 0.0004, turn=-3)
     bpy.data.objects.remove(photo.pop("tick"))             # the print's (hidden) pen tick: slide() would show it
     sa = dp.paper_slip(a_, size=0.0180, name="slip_from")
