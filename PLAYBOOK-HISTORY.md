@@ -187,4 +187,4 @@ The record of what each video taught us, in order. **Every rule here has been fo
 - **Sound:** 101 cues; 26 library sounds and seven new ones (56 credits). zfight-check scores can't be used on fast camera moves: it can't tell motion from shimmer.
 - **Build:** 153 shots; full render 15.1–15.8 min at 24 fps on the desktop (ten 1080p clips through `OffthreadVideo`), two full renders; five Shorts (18–54 s) rendered in under 5 minutes.
 - **Spend:** 6,128 credits (≈ $1.22): voiceover 5,620, three date patches 452, sound effects 56. Pods: $5.42.
-- **Release:** full video and description in `Videos\Engineered to Fail\18 New Glenn`; five Shorts sent to the owner for review; the owner uploads by hand.
+- **Release:** full video and description in `Videos\Engineered to Fail\18 New Glenn`, with five Shorts, mirrored to Google Drive; the owner uploads by hand.
