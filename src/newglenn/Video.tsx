@@ -44,7 +44,7 @@ const HeldFrame: React.FC<{ frame: number }> = ({ frame }) => {
 };
 
 /** The picture: the chapter clips, then the 2D cards over a held frame, then the title lettering. */
-const Picture: React.FC = () => (
+export const Picture: React.FC = () => (
   <>
     {chapters.map((c, i) => (
       <Sequence key={c.from} name={`Chapter ${i + 1}: ${c.name}`} from={c.from} durationInFrames={c.frames} premountFor={2 * FPS}>

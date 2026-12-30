@@ -38,28 +38,28 @@ Copy to `narration/<video>/checklist.md` at the start and tick each box as it's 
 - [x] Photoreal video (§7a): each set built by script, stills sheet sent, **sets approved** (2026-12-28: engine, model table and desk, "Approve all three"; 2026-12-29: launch pad, "Approve the new pad")
 - [x] Photoreal video: each chapter as a **previs video** (quarter size, on the desktop, with narration and captions) → sent → notes fixed in previs → **previs approved** (all ten chapters sent 2026-12-29; approved so far: chapter 4, 2026-12-29, since touched up; label fixes on chapters 5, 7 and 8 done; owner's notes of 2026-12-29 done: model-table set restyled bright ("Looks good"), all table shots redone, comment and like/subscribe cards added to chapters 5 and 10, nine chapters re-sent; **all ten approved 2026-12-29: "Approve all ten"**)
 - [x] Photoreal video: full-size frames rendered on the pod only after the previs is approved; pod and price shown to the owner first; pod stopped and terminated after the download (2026-12-29: two RTX 4090 pods under the standing approval, $4.77; both stopped and terminated, Pods page empty)
-- [ ] **Chapters approved** (or standing approval recorded)
+- [x] **Chapters approved** (or standing approval recorded) (2026-12-29: previs of all ten approved, "Approve all ten"; the full-size chapters were reviewed as the full video)
 
 ## 6. Sound (§8)
-- [ ] SFX proposal (reuse first, `ASSETS.md`); no `stamp.mp3`; stamps in narration pauses
-- [ ] **SFX approved** before spending credits
-- [ ] Music leveled; voiceover leveled
+- [x] SFX proposal (reuse first, `ASSETS.md`); no `stamp.mp3`; stamps in narration pauses (2026-12-29: 26 library sounds reused, seven new ones made)
+- [x] **SFX approved** before spending credits (the seven new sounds, 56 credits, fall under the owner's standing approval of 2026-12-27 for sound effects under $1; logged in `approvals.md`)
+- [x] Music leveled; voiceover leveled (2026-12-29: chapters within 1.5 dB of each other)
 
 ## 7. Full render and QA (§10)
 - [x] Full render (one job at a time), run through `scripts/timed.mjs`; fixes re-render only the changed frames or the audio (2026-12-29: 15.1 min, 24.7 frames/s)
-- [ ] flicker-check (hits only on cuts/beats), zfight-check, 4 s sweep sheets, photos and title cards spot-checked
+- [x] flicker-check (hits only on cuts/beats), zfight-check, 4 s sweep sheets, photos and title cards spot-checked (2026-12-29: 147 jumps, all planned; sweep sheets viewed; the shimmer check is not a clean pass: it cannot tell fast motion from shimmer, and the maps looked at show no fixed patch)
 - [x] Loudness steps ≤ 1.5 dB at chapter changes; `finish-audio.sh` → about -14 LUFS, peak ≤ -1 dBFS (2026-12-29: largest step 1.5 dB; -14.2 LUFS, peak -1.9 dBFS)
-- [ ] **Full video approved**
+- [x] **Full video approved** (2026-12-29: "Approve the video", on version 2 after the label and cross-out fixes)
 
 ## 8. Publish (§11)
-- [ ] Description (chapters named for viewers, no "Hook"/"End"; sources, photo credits, music credit), titles, tags
-- [ ] Shorts cut (vertical), audio from the full video; **Shorts approved** (unless the owner said to skip review)
-- [ ] Upload file rendered **after** the last approved change to `src/<video>` (compare with `git log -1`); one version per video (playbook rule 15)
-- [ ] Release files on the desktop: full MP4 (after `finish-audio.sh`), `description.txt` (title, description, tags), vertical Shorts (playbook §11). **No uploads: the owner releases by hand; YouTube gets the full video only, Shorts go to other platforms**
+- [x] Description (chapters named for viewers, no "Hook"/"End"; sources, photo credits, music credit), titles, tags (2026-12-29: `description.txt`; chapter times checked against the chapter frames; no photos used)
+- [ ] Shorts cut (vertical), audio from the full video; **Shorts approved** (unless the owner said to skip review) (2026-12-29: five cut and sent; waiting for the owner)
+- [x] Upload file rendered **after** the last approved change to `src/<video>` (compare with `git log -1`); one version per video (playbook rule 15) (2026-12-29: rendered 20:43; the later commit to `src/newglenn` is for the Shorts only, checked with three stills)
+- [ ] Release files on the desktop: full MP4 (after `finish-audio.sh`), `description.txt` (title, description, tags), vertical Shorts (playbook §11). **No uploads: the owner releases by hand; YouTube gets the full video only, Shorts go to other platforms** (2026-12-29: full video and description are in `18 New Glenn`; Shorts after their approval)
 - [ ] Owner told the files are ready; once they've uploaded, record the YouTube ID in `CHANNEL-LOG.md`
 
 ## 9. Wrap-up (§15)
-- [ ] "Lessons from video N" in `PLAYBOOK-HISTORY.md`; each rule folded into its playbook topic
-- [ ] New reusable parts and sounds added to `ASSETS.md`
-- [ ] `timings.csv` compared with the speed table (§10a); table updated if a rate moved
+- [x] "Lessons from video N" in `PLAYBOOK-HISTORY.md`; each rule folded into its playbook topic (2026-12-29: §7a, §10, §10a, rule 7)
+- [x] New reusable parts and sounds added to `ASSETS.md` (seven sounds, the four Blender sets, the pod scripts, the card and title components)
+- [x] `timings.csv` compared with the speed table (§10a); table updated if a rate moved (Blender and full-render rows updated)
 - [ ] At release, +7 and +28 days: `PERFORMANCE.md` refreshed with one line on what we learned

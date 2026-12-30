@@ -46,7 +46,13 @@ const buildPages = (): Page[] => {
   return pages;
 };
 
-export const NewGlennCaptions: React.FC<{ size?: number; marginBottom?: number }> = ({ size = 46, marginBottom = 78 }) => {
+/** `maxWidth` and `align` are for the vertical Shorts (the words wrap inside a narrow box, from its top); the video uses the defaults. */
+export const NewGlennCaptions: React.FC<{ size?: number; marginBottom?: number; maxWidth?: number; align?: "flex-end" | "flex-start" }> = ({
+  size = 46,
+  marginBottom = 78,
+  maxWidth,
+  align = "flex-end",
+}) => {
   const frame = useCurrentFrame();
   const pages = useMemo(buildPages, []);
   const ms = (frame / FPS) * 1000;
@@ -58,7 +64,7 @@ export const NewGlennCaptions: React.FC<{ size?: number; marginBottom?: number }
   if (idx === -1) return null;
   const page = pages[idx];
   return (
-    <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", pointerEvents: "none" }}>
+    <AbsoluteFill style={{ justifyContent: align, alignItems: "center", pointerEvents: "none" }}>
       <div
         style={{
           marginBottom,
@@ -70,9 +76,9 @@ export const NewGlennCaptions: React.FC<{ size?: number; marginBottom?: number }
           fontSize: size,
           lineHeight: 1.2,
           color: "#f4efe2",
-          maxWidth: 1500,
+          maxWidth: maxWidth ?? 1500,
           textAlign: "center",
-          whiteSpace: "pre",
+          whiteSpace: maxWidth ? "pre-wrap" : "pre",
         }}
       >
         {page.words.map((w, i) => {
