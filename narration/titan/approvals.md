@@ -58,6 +58,7 @@
 
 | Date | Pod | Price/hr | Minutes | Cost | Running total |
 |---|---|---|---|---|---|
+| 2026-12-30 14:43– | RTX 4090 ×1, "titan-stills" (id rcpd4y5q1yrath, Secure cloud, PyTorch template, 60 GB disk, 21 vCPU, 100 GB RAM; stops itself after 5 hours), started with `scripts/runpod.ps1` on the owner's word "Go ahead and start the stills pod": check stills for the set and chapter helpers (scenes built on the desktop, rendered on the pod: full-size still in about 2 s), then the previs | $0.89 | running | | |
 
 ### Working instructions from the owner (remake)
 

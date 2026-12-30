@@ -29,7 +29,7 @@ for f in list(bpy.data.fonts):
             print("FONTFIX no match for", name, "-> LiberationSans-Bold", flush=True)
 n = 0
 for cu in bpy.data.curves:
-    if cu.type != "FONT":
+    if not isinstance(cu, bpy.types.TextCurve):
         continue
     for slot in ("font", "font_bold", "font_italic", "font_bold_italic"):
         f = getattr(cu, slot)
