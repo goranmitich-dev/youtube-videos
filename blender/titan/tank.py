@@ -184,87 +184,14 @@ def _walls(name, h, z0, z1, col, mat, parent):
 
 
 def bow_model(col, parent, name="bow"):
-    """The forward part of a great liner, intact and upright: plumb stem, forecastle, well deck, foremast. About
-    125 mm long, bow toward +X, origin under the keel at the middle."""
+    """The bow wreck of the great liner as a museum miniature: plumb stem, railing round the prow, anchors and chains,
+    capstans, well deck, the foremast fallen back, rust, a drift of silt; no funnel. About 125 mm long, bow toward +X,
+    origin under the keel at the middle. (The same wreck as sea_parts.bow(); both are built by titanic_bow.py.)"""
+    import titanic_bow
     r = root(name, (0, 0, 0), 0.0, col, parent)
-    low = pm("bow_low", (0.14, 0.075, 0.055), 0.6, emission=0.04)
-    hullm = pm("bow_hull", (0.26, 0.245, 0.225), 0.55, emission=0.05)
-    deck = pm("bow_deck", (0.34, 0.25, 0.15), 0.6, emission=0.04)
-    white = pm("bow_white", (0.55, 0.54, 0.50), 0.5, emission=0.05)
-    dark = pm("bow_dark", (0.05, 0.05, 0.055), 0.5)
-    x0, x1, B = -0.062, 0.064, 0.0165
-
-    def beam(x):
-        u = (x - 0.000) / (x1 - 0.000)
-        return B if u <= 0 else B * max(0.0, 1.0 - u ** 1.9)
-
-    def sheer(x):
-        return 0.027 + 0.006 * max(0.0, x / x1) ** 2
-
-    xs = [x0 + (x1 - x0) * i / 40 for i in range(41)]
-    levels = [(0.0, 0.0), (0.66, 0.0006), (0.92, 0.0045), (1.0, 0.010), (1.0, None)]   # (beam fraction, height)
-    n = len(levels)
-    verts, faces = [], []
-    for x in xs:
-        b = beam(x)
-        for side in (-1, 1):
-            for fr, z in levels:
-                verts.append((x, side * b * fr, sheer(x) if z is None else z))
-    for i in range(len(xs) - 1):
-        for s in (0, 1):
-            for k in range(n - 1):
-                a = i * 2 * n + s * n + k
-                c = a + 2 * n
-                q = (a, c, c + 1, a + 1) if s == 0 else (a, a + 1, c + 1, c)
-                faces.append((q, 0 if k < 3 else 1))
-        a = i * 2 * n
-        c = a + 2 * n
-        faces.append(((a + n - 1, c + n - 1, c + 2 * n - 1, a + 2 * n - 1), 2))   # deck
-        faces.append(((a, a + n, c + n, c), 0))                                   # keel
-    faces.append((tuple([k for k in range(n)][::-1] + [n + k for k in range(n)]), 1))   # the after end
-    me = bpy.data.meshes.new(name + "_hull")
-    me.from_pydata(verts, [], [f for f, _ in faces])
-    for mm in (low, hullm, deck):
-        me.materials.append(mm)
-    me.polygons.foreach_set("material_index", [k for _, k in faces])
-    me.update()
-    P(e2f.link(bpy.data.objects.new(name + "_hull", me), col), r)
-    # forecastle: a raised deck at the bow
-    xf = [0.024 + (x1 - 0.0015 - 0.024) * i / 14 for i in range(15)]
-    outline = [(x, -beam(x) * 0.98) for x in xf] + [(x, beam(x) * 0.98) for x in reversed(xf)]
-    tm.slab(name + "_fc", outline, sheer(0.03) - 0.001, sheer(0.045) + 0.0050, col, hullm, 0.0, r)
-    tm.slab(name + "_fcdeck", [(x, y * 0.93) for x, y in outline], sheer(0.045) + 0.0050, sheer(0.045) + 0.0057, col, deck, 0.0, r)
-    zf = sheer(0.045) + 0.0057
-    for side in (-1, 1):   # rails along the deck edges
-        pts = [(x, side * beam(x) * 0.97, sheer(x) + 0.0032) for x in xs[:28]]
-        tm.wire(f"{name}_rail{side}", pts, 0.00035, col, white, r, smooth=False)
-        for x in xs[:28:3]:
-            tm.rod(f"{name}_st{side}{x:.3f}", (x, side * beam(x) * 0.97, sheer(x)), (x, side * beam(x) * 0.97, sheer(x) + 0.0033), 0.0003, col, white, r, 5)
-        tm.wire(f"{name}_frail{side}", [(x, side * beam(x) * 0.93, zf + 0.0028) for x in xf], 0.00035, col, white, r, smooth=False)
-        for x in (-0.050, -0.040, -0.030, -0.020, -0.010, 0.000, 0.010, 0.020, 0.030, 0.040):   # portholes
-            tm.ball(f"{name}_port{side}{x:.3f}", 0.00085, (x, side * beam(x) * 1.0, 0.019), col, dark, 8, r)
-        tm.rod(f"{name}_anchor{side}", (0.052, side * (beam(0.052) + 0.0006), 0.022), (0.052, side * (beam(0.052) + 0.0006), 0.015), 0.0008, col, dark, r, 6)
-        tm.rod(f"{name}_fluke{side}", (0.049, side * (beam(0.052) + 0.0008), 0.0155), (0.055, side * (beam(0.055) + 0.0008), 0.0155), 0.0008, col, dark, r, 6)
-    # superstructure's forward face at the after end, with the bridge on top
-    bx(name + "_house", (0.022, 0.029, 0.010), (-0.051, 0, 0.032), col, white, r, 0.0008)
-    bx(name + "_bridge", (0.012, 0.034, 0.005), (-0.047, 0, 0.0395), col, white, r, 0.0006)
-    for k in range(9):
-        bx(f"{name}_bwin{k}", (0.0005, 0.0022, 0.0022), (-0.0408, -0.0132 + k * 0.0033, 0.0398), col, dark, r, 0.0)
-        bx(f"{name}_hwin{k}", (0.0005, 0.0020, 0.0028), (-0.0398, -0.0120 + k * 0.0030, 0.0325), col, dark, r, 0.0)
-    for x, s in ((-0.022, 0.012), (0.002, 0.010)):   # cargo hatches
-        bx(f"{name}_hatch{x}", (s, s * 1.1, 0.0022), (x, 0, 0.0282), col, dark, r, 0.0004)
-    for x, y in ((-0.008, 0.008), (-0.008, -0.008), (0.042, 0.004), (0.042, -0.004)):
-        tm.cyl(f"{name}_winch{x}{y}", 0.0016, sheer(x), (zf if x > 0.03 else sheer(x)) + 0.0022, col, dark, loc=(x, y, 0), parent=r, seg=10)
-    # foremast with crow's nest and stays
-    mx, top = 0.014, 0.092
-    tm.rod(name + "_mast", (mx, 0, 0.027), (mx - 0.004, 0, top), 0.0012, col, white, r, 8)
-    tm.cyl(name + "_nest", 0.0028, 0.062, 0.067, col, white, loc=(mx - 0.0024, 0, 0), parent=r, seg=14)
-    tm.rod(name + "_yard", (mx - 0.0032, -0.008, 0.078), (mx - 0.0032, 0.008, 0.078), 0.0006, col, white, r, 6)
-    tm.rod(name + "_stay_f", (mx - 0.0038, 0, top - 0.002), (x1 - 0.003, 0, zf + 0.001), 0.00028, col, white, r, 5)
-    for side in (-1, 1):
-        tm.rod(f"{name}_shroud{side}", (mx - 0.0034, 0, 0.082), (mx - 0.010, side * 0.0155, 0.028), 0.00026, col, white, r, 5)
-    tm.cyl(name + "_vent", 0.0022, 0.027, 0.036, col, white, loc=(-0.034, 0.008, 0), parent=r, seg=12)
-    tm.cyl(name + "_vent2", 0.0022, 0.027, 0.036, col, white, loc=(-0.034, -0.008, 0), parent=r, seg=12)
+    k = 0.126 / titanic_bow.MINI["L"]
+    for o in titanic_bow.build(col, r, name, titanic_bow.MINI, k)[:2]:
+        o.location, o.scale = (0.064, 0, 0), (k, k, k)
     return r
 
 

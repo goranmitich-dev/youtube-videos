@@ -965,80 +965,14 @@ def sea_floor(col, z=0.0, size=260.0, n=180, center=(0.0, 0.0)):
 
 
 def bow(col, scale=1.0, name="bow"):
-    """The front of the old liner, whole and upright in the silt: a tall straight stem, sheer, railings, a foremast,
-    the forward well deck and the front of the house, fading off aft. A silhouette, not a wreck: nothing broken, no
-    lettering. Stem at the root, running back toward -X; the silt line is z = 0. Real size at scale 1: 28 m wide, the
-    forecastle rail 19 m above the silt, 118 m long. Returns {"root", "objects", "mat"}."""
-    mat, nd, bsdf = e2f.material("old_iron", Roughness=0.92)
-    co = e2f.object_coords(nd)
-    run = nd.noise(1.0, 6.0, 0.7, P._map(nd, co, (0.45, 0.45, 0.09)))
-    blot = nd.noise(0.35, 6.0, 0.65, co)
-    c = nd.mix(blot, e2f.rgba(0.030, 0.026, 0.022), e2f.rgba(0.085, 0.060, 0.040))
-    nd.set(bsdf, "Base Color", nd.mix(smooth(nd, run, 0.45, 0.75), c, e2f.rgba(0.14, 0.085, 0.045)))
-    nd.set(bsdf, "Normal", nd.bump(nd.math("ADD", run, nd.math("MULTIPLY", blot, 0.6)), strength=0.35, distance=0.3))
+    """The bow wreck of the old liner, upright in the silt: a tall plumb stem, lapped plating with portholes, anchors in
+    their hawse pipes, the forecastle with its railing round the prow, chains, capstans, crane and hatch, the well deck,
+    the foremast fallen back onto the low front of the house, rusticles, drifts of silt; no funnel, a plain dark end aft,
+    no lettering. Stem at the root, running back toward -X; the silt line is z = 0. Real size at scale 1: 28 m wide, the
+    forecastle rail 20 m above the silt, 118 m long. Returns {"root", "objects", "mat"}."""
+    import titanic_bow
     root = e2f.empty(name, (0, 0, 0), col)
-    B = 14.0
-
-    def breadth(x, z):
-        t = max(0.0, min(1.0, 1 + x / 46.0))             # 0 at 46 m aft, 1 at the stem
-        flare = 2.0 + 0.055 * max(0.0, z)
-        return max(0.14, B * (1 - t ** flare))
-
-    def deck(x):
-        k = max(0.0, 1 + x / 60.0)
-        return 15.0 + 3.0 * k ** 2
-
-    s = P.Geo()
-    xs = [-118 + i * 2.0 for i in range(36)] + [-46 + i * 1.0 for i in range(41)] + [-5 + i * 0.5 for i in range(11)]
-    lv = 9
-    top = lambda x: deck(x) + (1.1 if x > -32 else 0.0)
-    for side in (-1, 1):
-        vs = []
-        for x in xs:
-            for j in range(lv):
-                z = -3.0 + (top(x) + 3.0) * j / (lv - 1)
-                vs.append((x, side * breadth(x, z), z))
-        for i in range(len(xs) - 1):
-            for j in range(lv - 1):
-                a = i * lv + j
-                q = (a, a + lv, a + lv + 1, a + 1)
-                s.add([vs[k] for k in (q if side < 0 else q[::-1])], [(0, 1, 2, 3)], 0)
-    skin = s.finish(f"{name}_skin", col, [mat], smooth=True, recalc=False, angle=50, parent=root)
-    g = P.Geo()
-    for i in range(len(xs) - 1):
-        a, b = xs[i], xs[i + 1]
-        drop = lambda x: 2.6 if -50 < x < -33 else 0.0     # the well deck
-        d = drop((a + b) / 2)
-        g.quad((a, -breadth(a, deck(a)), deck(a) - d), (b, -breadth(b, deck(b)), deck(b) - d), (b, breadth(b, deck(b)), deck(b) - d), (a, breadth(a, deck(a)), deck(a) - d), 0)
-    for x in (-33.0, -50.0):
-        g.box((x, 0, deck(x) - 1.3), (0.3, 2 * breadth(x, 15.0), 2.6), 0)
-    g.beam((0.05, 0, -3), (0.10, 0, 19.2), 0.42, 0)
-    rail_pts = lambda sd: [(x, sd * (breadth(x, deck(x)) - 0.1), top(x)) for x in (-0.6, -3, -6, -10, -14, -18, -23, -28, -31.8)]
-    for sd in (-1, 1):
-        g.rail(rail_pts(sd), 0, h=1.15, post=1.5, w=0.12)
-        g.rail([(x, sd * 13.6, deck(x)) for x in (-51, -58, -66, -76)], 0, h=1.15, post=2.0, w=0.12)
-        g.box((-13.0, sd * 3.0, deck(-13) + 0.7), (3.0, 1.6, 1.4), 0)
-        g.tube((-19.0, sd * 4.2, deck(-19)), (-19.0, sd * 4.2, deck(-19) + 1.7), 0.7, 0, 14)
-        # an anchor snug in its place high on the bow
-        y = sd * (breadth(-7.0, 13.0) + 0.25)
-        g.beam((-7.0, y, 14.4), (-7.0, y, 11.6), 0.45, 0)
-        g.beam((-8.2, y, 12.2), (-5.8, y, 12.2), 0.5, 0)
-        for x in (-38.0, -45.0):                          # cargo cranes folded on the well deck
-            g.tube((x, sd * 6.5, 12.4), (x, sd * 6.5, 19.5), 0.45, 0, 12)
-    g.beam((-24.0, -9.0, deck(-24)), (-19.5, 0, deck(-19) + 0.05), 0.25, 0, h=1.6)      # breakwater
-    g.beam((-24.0, 9.0, deck(-24)), (-19.5, 0, deck(-19) + 0.05), 0.25, 0, h=1.6)
-    g.tube((-1.6, 0, deck(0)), (-1.6, 0, deck(0) + 5.0), 0.12, 0, 8)
-    g.tube((-41.5, 0, 12.0), (-47.5, 0, 43.0), 0.55, 0, 16, r2=0.25)                    # foremast, raked aft
-    g.tube((-43.9, 0, 26.0), (-43.9, 0, 27.6), 0.95, 0, 14)
-    for sd in (-1, 1):
-        g.tube((-46.5, 0, 38.0), (-55.0, sd * 13.2, 15.6), 0.07, 0, 5)
-        g.tube((-46.5, 0, 38.0), (-51.5, sd * 13.4, 15.6), 0.07, 0, 5)
-    g.tube((-47.2, 0, 42.0), (-3.0, 0, deck(-3) + 1.0), 0.07, 0, 5)
-    for k, (x1, hw, z0, z1) in enumerate([(-62, 11.5, 15.2, 18.0), (-64, 11.0, 18.0, 20.8), (-66, 10.0, 20.8, 23.6)]):
-        g.box(((x1 - 118) / 2, 0, (z0 + z1) / 2), (x1 + 118, 2 * hw, z1 - z0), 0)
-        g.rail([(-117, -hw - 0.4, z1), (x1 + 0.6, -hw - 0.4, z1), (x1 + 0.6, hw + 0.4, z1), (-117, hw + 0.4, z1)], 0, h=1.1, post=2.2, w=0.12)
-    g.tube((-84, 0, 23), (-86.5, 0, 42), 3.4, 0, 28)                                   # the first funnel
-    parts = g.finish(f"{name}_parts", col, [mat], parent=root)
+    skin, parts, mat = titanic_bow.build(col, root, name, titanic_bow.BIG, scale)
     root.scale = (scale,) * 3
     return {"root": root, "objects": [skin, parts], "mat": mat}
 
