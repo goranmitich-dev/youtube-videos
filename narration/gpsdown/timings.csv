@@ -2,3 +2,7 @@ started,machine,host,cores,step,concurrency,seconds,units,unit,rate,status,comma
 2026-12-27 22:57,desktop,Mitich_Home,20,transcribe,,305.7,791,audio-s,2.59x realtime,ok,"powershell -ExecutionPolicy Bypass -File transcribe.ps1 public/gpsdown/voiceover.wav --model medium --initial_prompt GPS, GLONASS, Galileo, Loran, Space Force, FAA, Estonia, Colorado, microseconds, holdover, constellation, nine-one-one, just-in-time"
 2026-12-28 00:11,desktop,Mitich_Home,20,full-render,12,603.6,25248,frames,41.8 fps,ok,"npx remotion render GpsDown out/gpsdown-full.mp4 --concurrency=12 --gl=angle"
 2026-12-28 13:17,desktop,Mitich_Home,20,full-render-2,12,554.6,25321,frames,45.7 fps,ok,"npx remotion render GpsDown out/gpsdown-full.mp4 --concurrency=12 --gl=angle"
+2026-12-31 17:06,desktop,Mitich_Home,20,previs-queue-ch12,,304.5,,,,ok,"bash blender/gpsdown/podprevis.sh ch12"
+2026-12-31 17:23,desktop,Mitich_Home,20,previs-queue-ch09,,308.6,,,,ok,"bash blender/gpsdown/podprevis.sh ch09"
+2026-12-31 17:28,desktop,Mitich_Home,20,previs-queue-6ch,,34.3,,,,ok,"bash blender/gpsdown/podprevis.sh ch02 ch04 ch06 ch07 ch08 ch11"
+2026-12-31 17:38,desktop,Mitich_Home,20,previs-queue-ch05,,18.2,,,,ok,"bash blender/gpsdown/podprevis.sh ch05"

@@ -36,7 +36,9 @@ case "${1:-}" in
   REDO=0
   [ "${1:-}" = "--redo" ] && { REDO=1; shift; }
   [ $# -gt 0 ] || { echo "which chapters?"; exit 2; }
-  tar czf - --exclude=__pycache__ blender public/gpsdown/timeline.json public/gpsdown/voiceover.captions.json | run "tar xzf - -C $E --no-same-owner" || { echo "upload failed"; exit 1; }
+  # Only this video's scripts by default (the other folders were uploaded at setup and do not change); FULL=1 sends all of blender/
+  SRC="blender/gpsdown"; [ "${FULL:-0}" = 1 ] && SRC="blender"
+  tar czf - --exclude=__pycache__ --exclude="*.blend" --exclude="*.blend1" $SRC public/gpsdown/timeline.json public/gpsdown/voiceover.captions.json | run "tar xzf - -C $E --no-same-owner" || { echo "upload failed"; exit 1; }
   for ch in "$@"; do
     [ "$REDO" = 1 ] && run "rm -rf $W/$ch $W/$ch.mp4 $W/$ch.done $W/$ch.part.mp4 $Q/done/$ch"
     run "mkdir -p $Q/todo && touch $Q/todo/$ch"

@@ -42,8 +42,8 @@ WIDTH = 0.88                   # of the frame width
 BLUR_PX = 1.2                  # the most the lens may blur the letters, at 1920 wide
 CHECK_POINTS = 41              # rays check() sends to each line
 
-GOLD = (0.95, 0.72, 0.25)      # REAL
-PALE = (0.62, 0.80, 1.0)       # SCENARIO, REPLAY
+GOLD = (1.0, 0.40, 0.0)        # REAL (deep: AgX washes a bright pale color out to gray on a sky; test 17:45)
+PALE = (0.05, 0.27, 1.0)       # SCENARIO, REPLAY (reads as a clear light blue once rendered)
 INK = (0.008, 0.012, 0.025)
 INK_GOLD = (0.36, 0.17, 0.006)  # the same two on a bright wall, where the pale ones would vanish
 INK_BLUE = (0.012, 0.085, 0.36)
@@ -402,7 +402,7 @@ def _plate(name, w, h, mat, parent, x, y, z, col):
 
 
 def daybar(cam, scene, a, b, day, line=None, tag=None, replay=False, big=False, all_lit=False, pop=None, ink=False, edge=0.0,
-           x=-0.82, y=0.435, cap=0.040, near=None, col=None, name=None):
+           x=-0.82, y=0.435, cap=0.046, near=None, col=None, name=None):
     """The video's day bar, riding with the camera at the top left on frames a .. b-1. One call per shot (per camera):
     the next shot's call carries on where this one stops, without a jump. Returns {"root", "group", "lines", "pips", "tag"}.
 
@@ -413,7 +413,7 @@ def daybar(cam, scene, a, b, day, line=None, tag=None, replay=False, big=False, 
     big: True = large in the middle, holds to a+30 and is settled top left at a+48; or (hold_until, settled) as frames.
     all_lit: True = all eight pips bright; a frame = they light one after another from that frame, 3 frames apart.
     pop: scale in over 8 frames at a (default: only when big). ink, edge: as in words().
-    x, y: the line's left end and the middle of its capitals; cap: its capitals' height (0.040 = 43 px).
+    x, y: the line's left end and the middle of its capitals; cap: its capitals' height (0.046 = 50 px).
     To move the bar otherwise, key "group" (location and scale, in frame heights; its origin is the line's left end)."""
     L = _Lens(cam)
     days = [(a, day)] if isinstance(day, int) else sorted(day)
