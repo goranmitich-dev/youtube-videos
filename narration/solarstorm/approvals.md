@@ -51,7 +51,7 @@
 | Date | Pod | Price/hr | Minutes | Cost | Running total |
 |---|---|---|---|---|---|
 | 2026-12-30 20:49– | RTX 4090 ×1, "solar-stills" (id uzk5jpv43gre2t, Secure cloud, 60 GB disk, 48 vCPU, 251 GB RAM; stops itself after 5 hours), started under the standing approval: check stills for the set and chapter builders. Set up by 20:51. Tested before use: 201 quarter-size frames of a finished Titan scene in 39 s and six full-size frames, looked at as a contact sheet and at full size: no noise blocks, no black areas, no render errors | $0.89 | | | |
-| 2026-12-30 23:25– | RTX 4090 ×1, "solar-previs2" (id kist6nvbrjfmd2, Secure cloud; stops itself after 10 hours), started inside the $10 limit to halve the wait for the previs: six chapters were still queued on the first pod when the last chapter script landed. Ready for SSH in under a minute, set up in 1.2 min. Its first use is the previs of chapters 2 and 8; their clips are checked (bad-frame check and a look at frames across each clip) before they are used | $0.89 | | | |
+| 2026-12-30 23:25–23:46 | RTX 4090 ×1, "solar-previs2" (id kist6nvbrjfmd2, Secure cloud; stops itself after 10 hours), started inside the $10 limit to halve the wait for the previs: six chapters were still queued on the first pod when the last chapter script landed. Ready for SSH in under a minute, set up in 1.2 min. Its first use is the previs of chapters 2 and 8; their clips are checked (bad-frame check and a look at frames across each clip) before they are used. Terminated 23:46 | $0.89 | 21 | $0.31 | |
 
 ## Gate 2: set sheets (sent 21:55, 2026-12-30)
 
@@ -60,3 +60,15 @@ Sent to the owner: `out/solarstorm/r3d/sets/gate2/sets_overview.png` (15 stills,
 Owner's words (21:57, by the button under the question "Do you approve the set stills?"): "Approve the sets"
 
 **Approved.**
+
+## Gate 3: 3D previs (sent 23:53, 2026-12-30)
+
+Sent: `out/solarstorm-remake-previs-480.mp4` (11:35, 20,862 frames, 480p copy of the half-size assembly; quarter-size 3D with 8 samples under the narration, captions, music and cards).
+
+Told to the owner with it:
+- All 137 shots are real 3D, on the approved timing; nothing in the words, the voice or the cards changed.
+- Weak points: chapter 9's words sit on white paper strips over the map; the third magnetic-bubble shot (22) is busy; the telegraph sparks strobe hard; chapter 8's mid-air words were enlarged late and four of its shots (72, 73, 89, 90) were first seen in this previs; in chapter 1 the cloud leaves to the left rather than toward the camera.
+- Changed on purpose: Québec's night lights doubled; map geography is schematic except coasts and borders; the telegraph sparks use the dimmed room; shot 130 shows satellites as points in the barn's sky.
+- The picture is quarter size, so it is soft and grainy; that is the previs, not the final look.
+
+Owner's words: (waiting)
