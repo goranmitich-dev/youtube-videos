@@ -30,3 +30,22 @@
 |---|---|---|---|
 | 2026-12-27 | Voiceover: part1–part4 (eleven_v4, one take each). Reminder and comment clips reused from Titan | 5,322 | 1.06 |
 | 2026-12-27 | Sound effects: grid-hum, aurora-shimmer (eleven_text_to_sound_v3, one take each; owner's yes by voice) | 16 | 0.003 |
+
+## Photoreal remake (started 2026-12-30)
+
+- 2026-12-30, owner, by voice (as passed on by the session that started this one): "The upgrade to Video 15 Titan went really well. Good job. And now I am ready to do the same to Video 16." Earlier the same day: "Size 3 for all 4 videos that we'll be reworking"; the old videos are "our previs for these 4"; typed: "Let's take the rework as an opportunity to really highlight the new video style by adding additional showpiece shots and still keeping the overall script and video length similar to what they were".
+- Gates for the remake, in order: set-and-shot plan → set sheets → 3D previs (on a pod) → full video → five Shorts. Script, voiceover, captions, music, cards, title and description stay as approved above.
+- 2026-12-30 20:42: **set-and-shot plan sent** (`remake-plan.md`): five sets (SPACE 35 shots, TOWN 18, LAB 4, TABLE 41, DESK 34; 5 card shots), 18 showpiece sequences (53 shots, about 4 min 25 s); every cut stays on its frame, 11:35, no added pause. Asked with it: the pod budget, whether NASA's public-domain Earth pictures may be downloaded, and whether any wording or pause should change.
+- 2026-12-30 about 20:48: **plan approved (gate 1).** The owner was on a voice call with the app's voice assistant; his words reached this session as transcribed speech. After "And the set and shot plan. Can you tell me what that is before I approve it?" (the voice assistant then described it aloud; this session did not see its words): "Yeah, I think that sounds good. So that's approved." Read as: the set-and-shot plan is approved.
+- 2026-12-30 about 20:48, the owner, by voice, next: "Yes." This session cannot tell which question it answered (possibly the NASA pictures). **Not counted as permission to download anything**: asked the owner to say it again. Until then the Earth is built from the coastline data in the project (`world-atlas`), with a hook that uses `blender/solarstorm/data/earth_day.jpg` and `earth_night.jpg` if they are added later.
+- 2026-12-30 about 20:49, the owner, by voice: "Add the telegraph sparks, the magnetic bubble, the city lights, and the red hot transformer." Read as: these four get showpiece care. Done: the builders of the 1859 pieces, of the effects around the Earth, of the globe and of the transformer were told at 20:53 (sparks snapping across the telegraph key in close-up; the Earth's magnetosphere as a bubble squeezed by the cloud, a new state; the night side's city lights as a showpiece with regions going dark in a wave; the cut-open transformer glowing red hot).
+- No wording or pause change was asked.
+
+### RunPod (remake)
+
+- 2026-12-30 20:44: the owner asked by voice for the balance: the billing page (the owner's signed-in Browser pane) read **$5.49**, spend rate $0.000/hr, no pods. About 20:47, the owner: "I added 20 bucks to the RunPod account, so that should be plenty enough for this video and maybe two more." (Not read back from the page since.)
+- 2026-12-30 about 20:48: **pod limit for this video: $10.** Proposed to the owner: "$10 pod budget" (RTX 4090 pods at or under $1.00 an hour, up to four at once, previs included, no asking each time). The owner, by voice: "Okay, set the pod limit to 10 bucks as you suggested." A standing approval for pod starts inside $10 for Solar Superstorm.
+
+| Date | Pod | Price/hr | Minutes | Cost | Running total |
+|---|---|---|---|---|---|
+| 2026-12-30 20:49– | RTX 4090 ×1, "solar-stills" (id uzk5jpv43gre2t, Secure cloud, 60 GB disk, 48 vCPU, 251 GB RAM; stops itself after 5 hours), started under the standing approval: check stills for the set and chapter builders. Set up by 20:51. Tested before use: 201 quarter-size frames of a finished Titan scene in 39 s and six full-size frames, looked at as a contact sheet and at full size: no noise blocks, no black areas, no render errors | $0.89 | | | |
