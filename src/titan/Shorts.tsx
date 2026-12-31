@@ -15,8 +15,9 @@ import { fonts } from "./theme";
 export const TITAN_SHORTS: { id: string; first: number; last: number; title: string[]; tail?: number }[] = [
   { id: "Pressure", first: 16, last: 25, title: ["Three tons on", "every square inch"] },
   { id: "Carbon", first: 31, last: 37, title: ["The problem with a", "carbon fiber submarine"] },
-  // S82 ends at the cut into the like-and-subscribe hold: stop before that card fades in
-  { id: "Untested", first: 71, last: 82, title: ["The Titan hull design", "was never tested on a model"], tail: 29 },
+  // S82 ends at the cut into the like-and-subscribe hold: stop before that card comes up (8 frames into its shot) and
+  // before its voice starts (12 frames in; the remake shortened both on 2026-12-30)
+  { id: "Untested", first: 71, last: 82, title: ["The Titan hull design", "was never tested on a model"], tail: 12 },
   { id: "Renamed", first: 88, last: 96, title: ["There is no", "\"experimental\" submersible"] },
   { id: "Graph", first: 118, last: 128, title: ["The Titan warning", "on the wrong graph"] },
 ];
