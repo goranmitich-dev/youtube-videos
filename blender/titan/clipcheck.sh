@@ -15,8 +15,8 @@ for ch in "$@"; do
   node -e '
     const fs=require("fs");const ch=+process.argv[1].slice(2);
     const t=JSON.parse(fs.readFileSync("public/titan/timeline.json","utf8"));
-    const START=[];let last="";                 // each chapter first frame, then the video end
-    for(const s of t.shots){ if(s.chapter!==last){ START.push(s.from); last=s.chapter; } }
+    const START=[];let prev="";                 // each chapter first frame, then the video end
+    for(const s of t.shots){ if(s.chapter!==prev){ START.push(s.from); prev=s.chapter; } }
     START.push(t.durationInFrames);
     const c0=START[ch-1], c1=START[ch];
     const cuts=t.shots.filter(s=>s.from>=c0&&s.from<c1).map(s=>s.from-c0);
