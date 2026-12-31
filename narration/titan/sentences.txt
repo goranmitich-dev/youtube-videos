@@ -1,198 +1,198 @@
 S1 0.00-5.42 In July 2022, a small submersible was on its way up from the wreck of the Titanic
 S2 5.42-8.07 when the people inside heard a loud bang.
-S3 8.63-11.05 The sub had sensors built to listen to its hull.
-S4 11.55-13.75 On that dive, the readings jumped.
-S5 14.23-16.84 The CEO looked at the data and said, quote,
-S6 17.16-18.87 "Let's dive again and see what happens."
-S7 19.43-20.58 Eleven months later,
-S8 20.72-22.47 on the way down to the same wreck,
-S9 22.75-23.77 the hull failed.
-S10 24.21-25.62 Five people were on board.
-S11 26.15-27.52 The sub was called Titan.
-S12 28.13-30.14 And that bang wasn't the first warning.
-S13 30.49-31.94 The warnings went back years,
-S14 31.94-34.30 and almost every one of them was written down.
-S15 35.00-35.72 Start with the physics.
-S16 36.42-39.39 The Titanic lies about twelve and a half thousand feet down.
-S17 39.73-41.23 Nearly two and a half miles.
-S18 41.86-47.06 At that depth, the water presses on everything with about fifty-five hundred pounds per square inch.
-S19 47.58-50.16 That's almost three tons on every square inch.
-S20 50.60-52.76 Your thumbnail would be holding up a pickup truck.
-S21 53.56-56.97 So a deep submersible is really one thing: a pressure vessel.
-S22 57.45-62.03 A shell that keeps the people inside at normal air pressure while the ocean tries to crush it.
-S23 62.67-65.44 The usual answer is a sphere of titanium or steel.
-S24 66.12-70.08 A sphere spreads the load evenly, and metal gives you warning before it fails.
-S25 70.54-71.38 It bends first.
-S26 72.10-75.99 At the time, nine other crewed submersibles in the world could dive that deep.
-S27 76.59-80.89 Every one was built to a classification society's rules or a military standard.
-S28 81.29-83.25 And none of them carried paying passengers.
-S29 84.05-85.52 OceanGate wanted something different.
-S30 86.04-91.60 A sub for five people, light enough to launch from almost any ship, cheap enough to run as a business.
-S31 92.24-94.62 So the company's CEO chose carbon fiber.
-S32 95.22-99.39 According to a former director, he believed it was better in compression than in tension.
-S33 100.03-101.19 Here's the engineering problem.
-S34 101.73-103.85 Carbon fiber is famous for tension.
-S35 104.31-106.17 Pull on it, and it's incredibly strong.
-S36 106.59-108.53 That's why it's in race cars and fishing rods.
-S37 109.19-114.96 Squeeze a thick carbon fiber tube from the outside, though, and the danger is that its layers separate and buckle.
-S38 115.60-121.28 The design was a carbon fiber cylinder, five inches thick, with a titanium ring glued onto each end.
-S39 121.90-125.53 Each ring carried a titanium dome, held on with eighteen bolts.
-S40 126.17-127.43 The front dome had a window.
-S41 127.97-130.59 The window's manufacturer certified it to one thousand meters.
-S42 131.53-133.07 The Titanic is at nearly four thousand.
-S43 134.07-139.93 The design goal was ambitious: six thousand meters, a safety factor of two and a quarter, and ten thousand dives.
-S44 141.00-142.36 Hold on to that safety factor.
-S45 142.78-143.52 We'll come back to it.
-S46 144.02-145.50 The warnings start early.
-S47 146.00-151.72 In 2016, a one-third scale model of the hull imploded in a pressure test at about forty-two hundred meters.
-S48 153.13-157.29 The CEO said it had a delamination: a separation between the layers.
-S49 157.89-164.29 Then, in January 2018, the company's director of marine operations inspected the first full-size hull.
-S50 164.79-169.38 His written report described "very visible signs of delamination and porosity."
-S51 170.00-173.48 Four days after a recorded meeting with the CEO, he was fired.
-S52 174.00-179.00 He later told a federal investigator the cut-off ends of the cylinder looked "like Swiss cheese."
-S53 179.64-185.79 A month after that, dozens of people from the submersible industry signed a letter, expressing "unanimous concern."
-S54 186.35-192.19 It warned that OceanGate's "experimental" approach could lead to outcomes "from minor to catastrophic."
-S55 192.73-200.04 Classing the sub, meaning having it checked against a rule book, was, according to one signer, "too expensive" and "not doable."
-S56 200.60-202.52 The first hull went diving anyway.
-S57 203.24-203.91 Forty-nine dives.
-S58 204.92-208.34 In 2019, people on board started hearing cracking sounds.
-S59 208.84-211.07 Then someone found a hairline crack.
-S60 211.65-214.11 The director of engineering said the hull was done.
-S61 214.53-216.81 He would not sign off on that year's Titanic trip.
-S62 217.33-218.75 He was let go shortly after.
-S63 219.27-221.83 The trip was canceled, and the first hull was scrapped.
-S64 222.47-223.66 That part of the system worked.
-S65 224.40-224.51 Once.
-S66 225.24-230.92 In 2020, OceanGate tried again, with a new kind of carbon fiber that came with the resin already in it.
-S67 231.40-233.30 They built two scale models to test it.
-S68 233.82-236.22 The first wrinkled and imploded at twenty-eight hundred meters.
-S69 237.60-241.51 The second was about to fail at twenty-five hundred, so they stopped the test.
-S70 242.05-243.95 Both were well short of the Titanic.
-S71 244.49-248.13 So the company picked a new way of building the cylinder, to stop the wrinkles.
-S72 248.81-252.41 Five layers, each one cured separately, then glued to the next.
-S73 252.98-255.12 And here's the key fact of this whole story.
-S74 255.70-258.42 That method was never tried on a scale model.
-S75 258.90-263.75 The first and only hull ever built that way was the one that carried people to the Titanic.
-S76 264.27-267.50 It was pressure-tested once, in 2021, to forty-two hundred meters.
-S77 268.99-271.03 That's about ten percent deeper than the wreck.
-S78 271.63-274.83 Nobody ever pushed it to find out where it would actually fail.
-S79 275.35-277.63 And nobody worked out how many dives it could take.
-S80 278.15-279.19 Remember that design goal?
-S81 279.59-281.60 A safety factor of two and a quarter.
-S82 282.06-283.90 What they had demonstrated was about one point one.
-S83 285.56-286.44 Now the paperwork.
-S84 287.09-293.07 In the United States, a submersible that carries even one passenger for hire is a small passenger vessel.
-S85 293.57-295.87 That means Coast Guard inspection and rules.
-S86 296.59-298.59 Titan wasn't registered in any state.
-S87 299.09-303.07 It wasn't documented by the Coast Guard, and it wasn't inspected by any country.
-S88 303.63-306.93 On the website, it became an "experimental submersible."
-S89 307.53-308.87 There is no such category.
-S90 309.41-315.65 Neither the Coast Guard nor any classification society has an "experimental" stamp for vessels that carry passengers.
-S91 316.25-318.50 And the paying guests weren't called passengers.
-S92 318.94-320.46 They were "mission specialists."
-S93 321.08-324.06 They helped with tasks like cleaning the sub and charging batteries.
-S94 324.82-332.24 Years earlier, one of the company's own technicians had told the CEO: "you can't just change the title of a person when you're receiving compensation."
-S95 332.90-334.68 The NTSB was less polite.
-S96 335.22-341.96 It noted, quote, "OceanGate's intent to avoid safety oversight by assigning tasks to those paying to ride."
-S97 342.56-344.10 To be fair, the rule book helped.
-S98 344.64-348.45 The Coast Guard's guidance for passenger submersibles is from 1993.
-S99 349.03-352.93 Congress changed the law that same year, and the guidance was never updated.
-S100 353.61-355.51 OceanGate did have a safety system.
-S101 355.95-363.88 It was real-time monitoring: eight microphones listening for cracking inside the hull, and sixteen strain gauges measuring how much it squeezed.
-S102 364.56-367.30 A few cracking sounds in a dive meant a yellow warning.
-S103 367.78-369.41 More meant red: abort.
-S104 370.24-372.78 But the counter reset to zero every dive.
-S105 373.30-375.37 And sounds at the surface weren't counted at all.
-S106 375.96-380.51 In 2022, three of the eight microphones recorded nothing on any dive.
-S107 381.13-383.01 The strain gauges had a subtler problem.
-S108 383.53-385.71 The company plotted strain against time.
-S109 386.25-390.47 The standard way is to plot it against depth, because depth is what's doing the squeezing.
-S110 391.07-393.79 Plotted against time, two dives are hard to compare.
-S111 394.31-396.81 Plotted against depth, a change jumps out.
-S112 397.46-399.80 Meanwhile, the operation itself was rough.
-S113 400.44-405.78 In 2021, to save time, the front dome was held on with four of its eighteen bolts.
-S114 406.34-411.77 The launch platform hit the deck, the bolts sheared, and the dome slid down the ramp with people inside.
-S115 412.35-412.92 Nobody was hurt.
-S116 413.61-415.53 After that, they used all eighteen.
-S117 416.14-420.56 Titan made it to the Titanic thirteen times in 2021 and 2022.
-S118 421.17-430.54 On July fifteenth, 2022, on dive eighty, it was coming back up from the wreck when the people inside, and a crew in a small boat on the surface, heard a loud bang.
-S119 431.26-434.33 Staff and guests were told the hull had shifted in its cradle.
-S120 434.59-440.49 The CEO looked at the data and told the director of engineering, quote, "Let's dive again and see what happens."
-S121 441.29-443.48 Titan dove three more times that summer.
-S122 443.98-444.53 Nothing alarmed.
-S123 445.13-449.92 But years later, the investigators took the same strain data and plotted it against depth.
-S124 450.50-452.96 The dives before eighty traced a straight line.
-S125 453.54-456.74 The dives after it bent near the surface, right at the start.
-S126 457.32-460.74 That's the signature of layers starting to come apart inside the hull.
-S127 461.30-462.80 It was in the files the whole time.
-S128 463.20-464.44 It was just on the wrong graph.
-S129 465.54-471.16 After the 2022 season, Titan was left outside, uncovered, in a parking lot in St.
-S130 471.18-471.52 John's.
-S131 472.06-473.42 For a Newfoundland winter.
-S132 474.06-477.52 If water gets into a layered structure and freezes, it expands.
-S133 478.23-478.82 Nobody checked.
-S134 479.53-483.01 In 2023, the company changed how it got to the dive site.
-S135 483.49-487.93 Instead of riding on the ship's deck, Titan was towed behind it on its launch platform.
-S136 488.39-491.51 About twenty-nine hundred miles of open ocean, in all.
-S137 491.99-494.39 Vibration, waves, impacts.
-S138 494.93-498.04 Nobody had studied what that does to a carbon fiber hull either.
-S139 498.66-504.00 By June, the 2023 season had four dives, and none of them deeper than about thirty feet.
-S140 504.60-507.20 The fifth would be the first deep dive in eleven months.
-S141 508.54-509.29 June eighteenth.
-S142 509.79-512.21 The dome was bolted shut at about half past eight.
-S143 512.79-515.57 At nine, Titan left the platform and started down.
-S144 516.43-521.49 At 10:47, at about eleven thousand feet, it sent its message: dropping two weights.
-S145 522.11-523.65 That was a normal step at that depth.
-S146 524.37-525.77 After that, nothing.
-S147 526.35-529.67 At first, the crew on the ship assumed it was a communications problem.
-S148 530.00-530.89 That had happened before.
-S149 531.39-535.30 The plan said that if contact was lost for an hour, Titan would come back up.
-S150 535.82-537.88 It should have surfaced around three in the afternoon.
-S151 538.68-538.89 It didn't.
-S152 539.58-541.30 The rescue centers were called that evening.
-S153 541.84-543.46 No rescue vehicle was standing by.
-S154 544.02-551.11 The Coast Guard's own guidance says operators must have rescue resources ready, because the Coast Guard has none that can go that deep.
-S155 551.75-556.67 Ships, planes and deep-sea robots from several countries had to be found and moved in.
-S156 557.33-562.69 On June twenty-second, a robot found the debris field, a few hundred meters from the bow of the Titanic.
-S157 563.15-567.67 The investigators were clear about one thing: a rescue was never possible.
-S158 568.27-569.62 Then came the investigation.
-S159 570.10-575.08 The NTSB looked at pieces of the hull and at the offcuts trimmed from the cylinder when it was made.
-S160 575.58-577.74 It found voids in the glue between the layers.
-S161 578.24-581.99 Porosity in the carbon fiber, which made each layer thicker than designed.
-S162 582.45-587.53 So thick that the cylinder didn't fit its titanium rings, and the outside had to be trimmed down.
-S163 588.01-589.45 It found wrinkles in the fibers.
-S164 589.93-593.48 Some of them had been ground flat with a grinding tool during manufacturing.
-S165 593.94-597.04 And it found two of the glue joints between layers had come apart.
-S166 597.68-598.94 One showed rubbing and wear.
-S167 599.48-601.38 That separation had been there for a while.
-S168 602.04-611.91 The NTSB's finding: the probable cause was OceanGate's inadequate engineering process, which never established how strong the hull really was or how long it would last.
-S169 612.39-613.99 The damaged layers buckled.
-S170 614.95-615.92 So here's the diagnosis.
-S171 616.61-618.49 I call it the experimental syndrome.
-S172 619.07-619.59 Four symptoms.
-S173 620.31-620.40 One.
-S174 620.91-623.07 You rename the risk instead of reducing it.
-S175 623.61-624.19 "Experimental."
-S176 624.79-625.61 "Mission specialist."
-S177 626.10-627.60 The water doesn't read labels.
-S178 628.32-628.41 Two.
-S179 628.96-631.24 You test the idea, not the thing you built.
-S180 631.72-636.25 The scale models failed, so the method changed, and the new method went straight to full size.
-S181 636.93-637.14 Three.
-S182 637.57-639.37 Your sensors have no baseline.
-S183 639.73-643.95 If you've never seen how your hull fails, you don't know what failing looks like on the graph.
-S184 644.48-644.59 Four.
-S185 645.29-647.59 The people who said stop are the ones who left.
-S186 648.09-648.86 The inspector.
-S187 649.10-649.76 The engineer.
-S188 649.97-650.67 The letter-signers.
-S189 651.29-653.83 And underneath all four, there's one sentence.
-S190 654.41-656.01 "Let's dive again and see what happens."
-S191 656.69-658.00 That's not a test plan.
-S192 658.48-661.51 A test plan is how you find out before people are on board.
-S193 662.23-662.55 Titan.
-S194 662.93-664.55 June eighteenth, 2023.
-S195 665.08-666.02 Five people on board.
-S196 666.64-667.42 None came home.
-S197 668.22-670.25 If this was useful, please like and subscribe.
-S198 670.65-671.29 Thanks for watching.
+S3 8.66-10.87 The sub had sensors built into its hull.
+S4 11.45-13.51 On that dive, the readings jumped.
+S5 14.03-16.64 The CEO looked at the data and said, quote,
+S6 16.96-18.67 "Let's dive again and see what happens."
+S7 19.23-20.38 Eleven months later,
+S8 20.52-22.27 on the way down to the same wreck,
+S9 22.55-23.57 the hull failed.
+S10 24.01-25.42 Five people were on board.
+S11 25.95-27.32 The sub was called Titan.
+S12 27.93-29.94 And that bang wasn't the first warning.
+S13 30.29-31.74 The warnings went back years,
+S14 31.74-34.10 and almost every one of them was written down.
+S15 34.80-35.52 Start with the physics.
+S16 36.22-39.19 The Titanic lies about twelve and a half thousand feet down.
+S17 39.53-41.03 Nearly two and a half miles.
+S18 41.66-46.86 At that depth, the water presses on everything with about fifty-five hundred pounds per square inch.
+S19 47.38-49.96 That's almost three tons on every square inch.
+S20 50.40-52.56 Your thumbnail would be holding up a pickup truck.
+S21 53.36-56.77 So a deep submersible is really one thing: a pressure vessel.
+S22 57.25-61.83 A shell that keeps the people inside at normal air pressure while the ocean tries to crush it.
+S23 62.47-65.24 The usual answer is a sphere of titanium or steel.
+S24 65.92-69.88 A sphere spreads the load evenly, and metal gives you warning before it fails.
+S25 70.34-71.18 It bends first.
+S26 71.90-75.79 At the time, nine other crewed submersibles in the world could dive that deep.
+S27 76.39-80.69 Every one was built to a classification society's rules or a military standard.
+S28 81.09-83.05 And none of them carried paying passengers.
+S29 83.85-85.31 OceanGate wanted something different.
+S30 85.84-91.40 A sub for five people, light enough to launch from almost any ship, cheap enough to run as a business.
+S31 92.04-94.42 So the company's CEO chose carbon fiber.
+S32 95.02-99.19 According to a former director, he believed it was better in compression than in tension.
+S33 99.83-100.99 Here's the engineering problem.
+S34 101.53-103.65 Carbon fiber is famous for tension.
+S35 104.11-105.97 Pull on it, and it's incredibly strong.
+S36 106.39-108.33 That's why it's in race cars and fishing rods.
+S37 109.00-114.76 Squeeze a thick carbon fiber tube from the outside, though, and the danger is that its layers separate and buckle.
+S38 115.40-121.08 The design was a carbon fiber cylinder, five inches thick, with a titanium ring glued onto each end.
+S39 121.70-125.33 Each ring carried a titanium dome, held on with eighteen bolts.
+S40 125.97-127.23 The front dome had a window.
+S41 127.77-130.39 The window's manufacturer certified it to one thousand meters.
+S42 131.33-132.87 The Titanic is at nearly four thousand.
+S43 133.87-139.73 The design goal was ambitious: six thousand meters, a safety factor of two and a quarter, and ten thousand dives.
+S44 140.80-142.16 Hold on to that safety factor.
+S45 142.58-143.32 We'll come back to it.
+S46 143.82-145.30 The warnings start early.
+S47 145.80-151.52 In 2016, a one-third scale model of the hull imploded in a pressure test at about forty-two hundred meters.
+S48 152.93-157.09 The CEO said it had a delamination: a separation between the layers.
+S49 157.69-164.09 Then, in January 2018, the company's director of marine operations inspected the first full-size hull.
+S50 164.59-169.18 His written report described "very visible signs of delamination and porosity."
+S51 169.80-173.28 Four days after a recorded meeting with the CEO, he was fired.
+S52 173.80-178.80 He later told a federal investigator the cut-off ends of the cylinder looked "like Swiss cheese."
+S53 179.44-185.59 A month after that, dozens of people from the submersible industry signed a letter, expressing "unanimous concern."
+S54 186.15-191.99 It warned that OceanGate's "experimental" approach could lead to outcomes "from minor to catastrophic."
+S55 192.53-199.84 Classing the sub, meaning having it checked against a rule book, was, according to one signer, "too expensive" and "not doable."
+S56 200.40-202.32 The first hull went diving anyway.
+S57 203.04-203.71 Forty-nine dives.
+S58 204.72-208.14 In 2019, people on board started hearing cracking sounds.
+S59 208.64-210.87 Then someone found a hairline crack.
+S60 211.45-213.91 The director of engineering said the hull was done.
+S61 214.33-216.61 He would not sign off on that year's Titanic trip.
+S62 217.13-218.55 He was let go shortly after.
+S63 219.07-221.63 The trip was canceled, and the first hull was scrapped.
+S64 222.27-223.46 That part of the system worked.
+S65 224.19-224.31 Once.
+S66 225.04-230.72 In 2020, OceanGate tried again, with a new kind of carbon fiber that came with the resin already in it.
+S67 231.20-233.10 They built two scale models to test it.
+S68 233.62-236.02 The first wrinkled and imploded at twenty-eight hundred meters.
+S69 237.40-241.31 The second was about to fail at twenty-five hundred, so they stopped the test.
+S70 241.85-243.75 Both were well short of the Titanic.
+S71 244.29-247.93 So the company picked a new way of building the cylinder, to stop the wrinkles.
+S72 248.61-252.22 Five layers, each one cured separately, then glued to the next.
+S73 252.78-254.92 And here's the key fact of this whole story.
+S74 255.50-258.22 That method was never tried on a scale model.
+S75 258.70-263.55 The first and only hull ever built that way was the one that carried people to the Titanic.
+S76 264.07-267.30 It was pressure-tested once, in 2021, to forty-two hundred meters.
+S77 268.79-270.83 That's about ten percent deeper than the wreck.
+S78 271.43-274.63 Nobody ever pushed it to find out where it would actually fail.
+S79 275.15-277.43 And nobody worked out how many dives it could take.
+S80 277.95-278.99 Remember that design goal?
+S81 279.39-281.39 A safety factor of two and a quarter.
+S82 281.86-284.42 What they had demonstrated was about one point one.
+S83 285.37-286.24 Now the paperwork.
+S84 286.89-292.87 In the United States, a submersible that carries even one passenger for hire is a small passenger vessel.
+S85 293.37-295.67 That means Coast Guard inspection and rules.
+S86 296.39-298.39 Titan wasn't registered in any state.
+S87 298.89-302.87 It wasn't documented by the Coast Guard, and it wasn't inspected by any country.
+S88 303.43-306.73 On the website, it became an "experimental submersible."
+S89 307.33-308.67 There is no such category.
+S90 309.21-315.45 Neither the Coast Guard nor any classification society has an "experimental" stamp for vessels that carry passengers.
+S91 316.06-318.30 And the paying guests weren't called passengers.
+S92 318.74-320.26 They were "mission specialists."
+S93 320.88-323.86 They helped with tasks like cleaning the sub and charging batteries.
+S94 324.62-332.04 Years earlier, one of the company's own technicians had told the CEO: "you can't just change the title of a person when you're receiving compensation."
+S95 332.70-334.48 The NTSB was less polite.
+S96 335.02-341.76 It noted, quote, "OceanGate's intent to avoid safety oversight by assigning tasks to those paying to ride."
+S97 342.36-343.90 To be fair, the rule book helped.
+S98 344.44-348.25 The Coast Guard's guidance for passenger submersibles is from 1993.
+S99 348.83-352.73 Congress changed the law that same year, and the guidance was never updated.
+S100 353.41-355.31 OceanGate did have a safety system.
+S101 355.75-363.68 It was real-time monitoring: eight microphones listening for cracking inside the hull, and sixteen strain gauges measuring how much it squeezed.
+S102 364.36-367.10 A few cracking sounds in a dive meant a yellow warning.
+S103 367.58-369.21 More meant red: abort.
+S104 370.04-372.58 But the counter reset to zero every dive.
+S105 373.10-375.17 And sounds at the surface weren't counted at all.
+S106 375.76-380.31 In 2022, three of the eight microphones recorded nothing on any dive.
+S107 380.93-382.81 The strain gauges had a subtler problem.
+S108 383.33-385.51 The company plotted strain against time.
+S109 386.05-390.27 The standard way is to plot it against depth, because depth is what's doing the squeezing.
+S110 390.87-393.59 Plotted against time, two dives are hard to compare.
+S111 394.11-396.62 Plotted against depth, a change jumps out.
+S112 397.26-399.60 Meanwhile, the operation itself was rough.
+S113 400.24-405.58 In 2021, to save time, the front dome was held on with four of its eighteen bolts.
+S114 406.14-411.57 The launch platform hit the deck, the bolts sheared, and the dome slid down the ramp with people inside.
+S115 412.15-412.72 Nobody was hurt.
+S116 413.41-415.33 After that, they used all eighteen.
+S117 415.94-420.36 Titan made it to the Titanic thirteen times in 2021 and 2022.
+S118 420.97-430.34 On July fifteenth, 2022, on dive eighty, it was coming back up from the wreck when the people inside, and a crew in a small boat on the surface, heard a loud bang.
+S119 431.06-434.13 Staff and guests were told the hull had shifted in its cradle.
+S120 434.39-440.29 The CEO looked at the data and told the director of engineering, quote, "Let's dive again and see what happens."
+S121 441.09-443.27 Titan dove three more times that summer.
+S122 443.78-444.33 Nothing alarmed.
+S123 444.94-449.72 But years later, the investigators took the same strain data and plotted it against depth.
+S124 450.30-452.76 The dives before eighty traced a straight line.
+S125 453.34-456.54 The dives after it bent near the surface, right at the start.
+S126 457.12-460.54 That's the signature of layers starting to come apart inside the hull.
+S127 461.10-462.60 It was in the files the whole time.
+S128 463.00-464.24 It was just on the wrong graph.
+S129 465.34-470.96 After the 2022 season, Titan was left outside, uncovered, in a parking lot in St.
+S130 470.98-471.32 John's.
+S131 471.86-473.22 For a Newfoundland winter.
+S132 473.86-477.32 If water gets into a layered structure and freezes, it expands.
+S133 478.03-478.62 Nobody checked.
+S134 479.33-482.81 In 2023, the company changed how it got to the dive site.
+S135 483.29-487.73 Instead of riding on the ship's deck, Titan was towed behind it on its launch platform.
+S136 488.19-491.31 About twenty-nine hundred miles of open ocean, in all.
+S137 491.79-494.19 Vibration, waves, impacts.
+S138 494.73-497.84 Nobody had studied what that does to a carbon fiber hull either.
+S139 498.46-503.80 By June, the 2023 season had four dives, and none of them deeper than about thirty feet.
+S140 504.40-507.00 The fifth would be the first deep dive in eleven months.
+S141 508.34-509.08 June eighteenth.
+S142 509.58-512.01 The dome was bolted shut at about half past eight.
+S143 512.59-515.37 At nine, Titan left the platform and started down.
+S144 516.23-521.29 At 10:47, at about eleven thousand feet, it sent its message: dropping two weights.
+S145 521.91-523.45 That was a normal step at that depth.
+S146 524.17-525.57 After that, nothing.
+S147 526.15-529.48 At first, the crew on the ship assumed it was a communications problem.
+S148 529.79-530.70 That had happened before.
+S149 531.20-535.10 The plan said that if contact was lost for an hour, Titan would come back up.
+S150 535.62-537.68 It should have surfaced around three in the afternoon.
+S151 538.48-538.69 It didn't.
+S152 539.38-541.10 The rescue centers were called that evening.
+S153 541.64-543.26 No rescue vehicle was standing by.
+S154 543.82-550.90 The Coast Guard's own guidance says operators must have rescue resources ready, because the Coast Guard has none that can go that deep.
+S155 551.54-556.47 Ships, planes and deep-sea robots from several countries had to be found and moved in.
+S156 557.13-562.49 On June twenty-second, a robot found the debris field, a few hundred meters from the bow of the Titanic.
+S157 562.95-567.48 The investigators were clear about one thing: a rescue was never possible.
+S158 568.08-569.42 Then came the investigation.
+S159 569.90-574.88 The NTSB looked at pieces of the hull and at the offcuts trimmed from the cylinder when it was made.
+S160 575.38-577.54 It found voids in the glue between the layers.
+S161 578.04-581.79 Porosity in the carbon fiber, which made each layer thicker than designed.
+S162 582.25-587.33 So thick that the cylinder didn't fit its titanium rings, and the outside had to be trimmed down.
+S163 587.81-589.25 It found wrinkles in the fibers.
+S164 589.73-593.28 Some of them had been ground flat with a grinding tool during manufacturing.
+S165 593.74-596.84 And it found two of the glue joints between layers had come apart.
+S166 597.48-598.74 One showed rubbing and wear.
+S167 599.28-601.18 That separation had been there for a while.
+S168 601.84-611.71 The NTSB's finding: the probable cause was OceanGate's inadequate engineering process, which never established how strong the hull really was or how long it would last.
+S169 612.19-613.79 The damaged layers buckled.
+S170 614.75-615.72 So here's the diagnosis.
+S171 616.41-618.29 I call it the experimental syndrome.
+S172 618.87-619.39 Four symptoms.
+S173 620.11-620.20 One.
+S174 620.71-622.87 You rename the risk instead of reducing it.
+S175 623.41-623.99 "Experimental."
+S176 624.59-625.41 "Mission specialist."
+S177 625.90-627.40 The water doesn't read labels.
+S178 628.12-628.21 Two.
+S179 628.76-631.04 You test the idea, not the thing you built.
+S180 631.52-636.05 The scale models failed, so the method changed, and the new method went straight to full size.
+S181 636.73-636.94 Three.
+S182 637.37-639.17 Your sensors have no baseline.
+S183 639.53-643.75 If you've never seen how your hull fails, you don't know what failing looks like on the graph.
+S184 644.28-644.38 Four.
+S185 645.09-647.39 The people who said stop are the ones who left.
+S186 647.89-648.66 The inspector.
+S187 648.90-649.57 The engineer.
+S188 649.77-650.47 The letter-signers.
+S189 651.09-653.63 And underneath all four, there's one sentence.
+S190 654.21-655.81 "Let's dive again and see what happens."
+S191 656.49-657.80 That's not a test plan.
+S192 658.28-661.31 A test plan is how you find out before people are on board.
+S193 662.03-662.35 Titan.
+S194 662.73-664.35 June eighteenth, 2023.
+S195 664.88-665.82 Five people on board.
+S196 666.44-667.22 None came home.
+S197 668.02-670.05 If this was useful, please like and subscribe.
+S198 670.45-671.09 Thanks for watching.

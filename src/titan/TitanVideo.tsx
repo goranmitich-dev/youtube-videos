@@ -28,10 +28,12 @@ const Placeholder: React.FC<{ n: number }> = ({ n }) => {
 
 /**
  * Voiceover split at the music-only pauses: each segment starts at its video time.
- * Speech that runs past a cut: "one point one" (S82) sounds until about 294.94 s, past the cut at 294.446 s,
- * so the segment before that cut runs on by the tail and the next starts that much later in the recording.
+ * Speech that runs past a cut can be given a tail here (seconds, keyed by the cut's voiceover time): the segment before
+ * the cut runs on by the tail and the next starts that much later in the recording. None is needed now: the one case,
+ * "one point one" (S82), was a wrong word time in the captions (the words end at 284.62 s, not 283.90 s), corrected
+ * there on 2026-12-30, so the cut itself now falls after the words.
  */
-const CUT_TAIL: Record<string, number> = { "294.446": 0.55 };
+const CUT_TAIL: Record<string, number> = {};
 const tailOf = (t: number) => CUT_TAIL[t.toFixed(3)] ?? 0;
 const voiceoverSegments = (() => {
   const cuts = [0, ...Array.from(new Set(timeline.pauses.map((p) => p.voiceoverAt))).sort((a, b) => a - b)];
@@ -97,26 +99,9 @@ const musicVolume = (f: number, end: number) => {
 };
 
 
-export const TitanVideo: React.FC<{ endFrame: number; noCaptions?: boolean }> = ({ endFrame, noCaptions }) => (
-  <AbsoluteFill style={{ background: "#000" }}>
-    {timeline.shots
-      .filter((s) => s.from < endFrame)
-      .map((s) => {
-        const C = SHOTS[s.n];
-        const next = timeline.shots[timeline.shots.indexOf(s) + 1];
-        const dur = next ? next.from - s.from : s.durationInFrames;
-        return (
-          <Sequence key={s.n} name={`Shot ${s.n}: ${s.visual.slice(0, 40)}`} from={s.from} durationInFrames={dur}>
-            {C ? <C /> : <Placeholder n={s.n} />}
-          </Sequence>
-        );
-      })}
-    <Finish />
-    {noCaptions ? null : (
-      <Sequence name="Captions" layout="none">
-        <TitanCaptions />
-      </Sequence>
-    )}
+/** Everything you hear: narration, sound effects, the reminder and comment lines, and the music. Shared by the photoreal remake (Remake.tsx). */
+export const TitanSound: React.FC<{ endFrame: number; sfx?: React.ReactNode }> = ({ endFrame, sfx }) => (
+  <>
     {voiceoverSegments
       .filter((s) => s.from < endFrame)
       .map((s, i) => (
@@ -124,7 +109,7 @@ export const TitanVideo: React.FC<{ endFrame: number; noCaptions?: boolean }> = 
           <Audio src={staticFile("titan/voiceover.mp3")} trimBefore={s.trimBefore} trimAfter={s.trimAfter} volume={(f) => voGain(s.trimBefore + f)} />
         </Sequence>
       ))}
-    <TitanSfx endFrame={endFrame} />
+    {sfx ?? <TitanSfx endFrame={endFrame} />}
     {REMIND_FROM < endFrame ? (
       <Sequence name="Voiceover: like and subscribe" from={REMIND_FROM + REMIND_VO_DELAY} layout="none">
         <Audio src={staticFile("titan/remind.mp3")} />
@@ -150,6 +135,30 @@ export const TitanVideo: React.FC<{ endFrame: number; noCaptions?: boolean }> = 
         </Sequence>
       );
     })}
+  </>
+);
+
+export const TitanVideo: React.FC<{ endFrame: number; noCaptions?: boolean }> = ({ endFrame, noCaptions }) => (
+  <AbsoluteFill style={{ background: "#000" }}>
+    {timeline.shots
+      .filter((s) => s.from < endFrame)
+      .map((s) => {
+        const C = SHOTS[s.n];
+        const next = timeline.shots[timeline.shots.indexOf(s) + 1];
+        const dur = next ? next.from - s.from : s.durationInFrames;
+        return (
+          <Sequence key={s.n} name={`Shot ${s.n}: ${s.visual.slice(0, 40)}`} from={s.from} durationInFrames={dur}>
+            {C ? <C /> : <Placeholder n={s.n} />}
+          </Sequence>
+        );
+      })}
+    <Finish />
+    {noCaptions ? null : (
+      <Sequence name="Captions" layout="none">
+        <TitanCaptions />
+      </Sequence>
+    )}
+    <TitanSound endFrame={endFrame} />
   </AbsoluteFill>
 );
 

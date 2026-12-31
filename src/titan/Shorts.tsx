@@ -2,6 +2,7 @@ import React from "react";
 import { AbsoluteFill, Composition, interpolate, Sequence, useCurrentFrame } from "remotion";
 import { CanvasSize } from "../gimli/three/World";
 import { TitanVideo } from "./TitanVideo";
+import { TitanRemake } from "./Remake";
 import { TitanCaptions } from "./Captions";
 import { cueFrame, FPS, sentenceEndFrame } from "./data";
 import { fonts } from "./theme";
@@ -14,8 +15,9 @@ import { fonts } from "./theme";
 export const TITAN_SHORTS: { id: string; first: number; last: number; title: string[]; tail?: number }[] = [
   { id: "Pressure", first: 16, last: 25, title: ["Three tons on", "every square inch"] },
   { id: "Carbon", first: 31, last: 37, title: ["The problem with a", "carbon fiber submarine"] },
-  // S82 ends at the cut into the like-and-subscribe hold: stop before that card fades in
-  { id: "Untested", first: 71, last: 82, title: ["The Titan hull design", "was never tested on a model"], tail: 29 },
+  // S82 ends at the cut into the like-and-subscribe hold: stop before that card comes up (8 frames into its shot) and
+  // before its voice starts (12 frames in; the remake shortened both on 2026-12-30)
+  { id: "Untested", first: 71, last: 82, title: ["The Titan hull design", "was never tested on a model"], tail: 12 },
   { id: "Renamed", first: 88, last: 96, title: ["There is no", "\"experimental\" submersible"] },
   { id: "Graph", first: 118, last: 128, title: ["The Titan warning", "on the wrong graph"] },
 ];
@@ -27,7 +29,8 @@ export const shortSpan = (first: number, last: number, tail = 30) => {
   return { from, to };
 };
 
-type Props = { from: number; to: number; title: readonly string[] };
+/** `remake`: the picture is the photoreal remake (src/titan/Remake.tsx) in place of the 2026-12 flat version. */
+type Props = { from: number; to: number; title: readonly string[]; remake?: boolean };
 export const SPANS = TITAN_SHORTS.map((s) => ({ id: s.id, ...shortSpan(s.first, s.last, s.tail) }));
 
 const Fade: React.FC<{ d: number }> = ({ d }) => {
@@ -36,7 +39,7 @@ const Fade: React.FC<{ d: number }> = ({ d }) => {
   return <AbsoluteFill style={{ background: "#000", opacity: o }} />;
 };
 
-const VerticalShort: React.FC<Props> = ({ from, to, title }) => {
+const VerticalShort: React.FC<Props> = ({ from, to, title, remake }) => {
   const f = useCurrentFrame();
   const d = to - from;
   const k = 1080 / 1920;
@@ -64,9 +67,13 @@ const VerticalShort: React.FC<Props> = ({ from, to, title }) => {
       <div style={{ position: "absolute", top: 580, left: 0, width: 1080, height: 608, overflow: "hidden", boxShadow: "0 20px 60px rgba(0,0,0,0.6)" }}>
         <div style={{ width: 1920, height: 1080, transform: `scale(${k})`, transformOrigin: "0 0", position: "relative" }}>
           <CanvasSize.Provider value={{ width: 1920, height: 1080 }}>
-            <Sequence from={-from} layout="none">
-              <TitanVideo endFrame={to + 15} noCaptions />
-            </Sequence>
+            {remake ? (
+              <TitanRemake clips="final" from={from} noCaptions />
+            ) : (
+              <Sequence from={-from} layout="none">
+                <TitanVideo endFrame={to + 15} noCaptions />
+              </Sequence>
+            )}
           </CanvasSize.Provider>
         </div>
       </div>
@@ -88,7 +95,10 @@ export const TitanShortCompositions: React.FC = () => (
     {TITAN_SHORTS.map((s) => {
       const { from, to } = shortSpan(s.first, s.last, s.tail);
       return (
-        <Composition key={s.id} id={`TitanShort${s.id}Vertical`} component={VerticalShort} durationInFrames={to - from} fps={FPS} width={1080} height={1920} defaultProps={{ from, to, title: s.title }} />
+        <React.Fragment key={s.id}>
+          <Composition id={`TitanShort${s.id}Vertical`} component={VerticalShort} durationInFrames={to - from} fps={FPS} width={1080} height={1920} defaultProps={{ from, to, title: s.title }} />
+          <Composition id={`TitanRemakeShort${s.id}Vertical`} component={VerticalShort} durationInFrames={to - from} fps={FPS} width={1080} height={1920} defaultProps={{ from, to, title: s.title, remake: true }} />
+        </React.Fragment>
       );
     })}
   </>

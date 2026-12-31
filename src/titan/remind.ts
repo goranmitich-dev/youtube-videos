@@ -4,14 +4,14 @@ import { FPS, timeline } from "./data";
 
 /**
  * The mid-video like-and-subscribe line (public/titan/remind.mp3, 5.15 s) plays in the 5.9 s
- * music-only hold after sentence 82 (shot 64). "One point one" (S82) sounds until about 294.94 s,
- * half a second past the cut, so the clip starts 0.75 s into the hold.
+ * music-only hold after sentence 82 (shot 64). The hold starts 0.25 s after "one point one" (S82) ends,
+ * and the clip starts 0.4 s into the hold.
  */
 const hold = timeline.pauses.find((p) => p.seconds === 13.2)!;
 export const REMIND_FROM = Math.round(
   (hold.voiceoverAt + timeline.pauses.filter((p) => p.voiceoverAt < hold.voiceoverAt).reduce((s, p) => s + p.seconds, 0)) * FPS,
 );
-export const REMIND_VO_DELAY = 22;
+export const REMIND_VO_DELAY = 12;
 export const REMIND_WORDS = words as [string, number, number][];
 
 /** Click frames (relative to REMIND_FROM) on "like", "subscribe" and "support". */
