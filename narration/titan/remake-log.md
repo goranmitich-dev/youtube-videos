@@ -33,6 +33,7 @@ Clock times are the desktop's (`Mitich_Home`), 2026-12-30 unless a date is given
 | Waiting for the owner: full video (gate 4) | 19:56 | 20:08 | 12 | "Approve" |
 | Shorts from the new footage; release files for the full video | 20:09 | 20:18 | 9 | Five Shorts rendered one after another, with the full video's sound and the loudness pass: 5.5 min. Full video and description copied to both release folders and compared byte for byte: under a minute. Third Short's tail cut from 29 to 12 frames (the reminder card and its voice now start sooner) |
 | Waiting for the owner: Shorts (gate 5) | 20:18 | 20:22 | 4 | "Approve" |
-| Shorts released to both folders; wrap-up notes (history, playbook, assets), PR out of draft | 20:23 | 20:35 | 12 | |
+| Shorts released to both folders; wrap-up notes (history, playbook, assets), PR out of draft | 20:23 | 20:29 | 6 | |
+| Pull request 11 merged at the owner's word ("Merge it") | 20:30 | 20:32 | 2 | |
 
-**Totals.** 14:02–20:35: 6 h 33 min on the clock. Waiting for the owner with nothing left to do: about 1 h 40 min (previs 59 min, second previs 22, full video 12, Shorts 4; the plan and set-sheet waits were filled with work). Pods: $4.98 (stills and first previs $1.58, fix round $0.62, full size $2.78). ElevenLabs: 143 credits (≈ $0.03).
+**Totals.** 14:02–20:29: 6 h 27 min on the clock (to the final report). Waiting for the owner with nothing left to do: about 1 h 40 min (previs 59 min, second previs 22, full video 12, Shorts 4; the plan and set-sheet waits were filled with work). Pods: $4.98 (stills and first previs $1.58, fix round $0.62, full size $2.78). ElevenLabs: 143 credits (≈ $0.03).
