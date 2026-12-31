@@ -178,6 +178,26 @@ def build_sun(state="FLASH", center=(0, 0, 0), radius=RADIUS, stars=1.0, bloom=T
     return S
 
 
+def calm_surface(mat, rate=0.9):
+    """Slow the seething of the Sun's face (found in chapter 1's motion check). The clock goes into the fourth coordinate
+    of 4D textures, and Blender multiplies that coordinate by the texture's Scale: the finest grain (Scale 210) ran
+    through about 105 noise cells a second, a new pattern on every frame, so the surface boiled. Here no texture of the
+    surface runs faster than `rate` cells a second. build_sun() calls it; returns how many textures it slowed."""
+    done = 0
+    for n in mat.node_tree.nodes:
+        if n.type not in ("TEX_NOISE", "TEX_VORONOI") or not n.inputs["W"].is_linked:
+            continue
+        m = n.inputs["W"].links[0].from_node
+        if m.type != "MATH" or m.operation != "MULTIPLY" or not m.inputs[0].is_linked or m.inputs[1].is_linked:
+            continue
+        top = rate / n.inputs["Scale"].default_value
+        if m.inputs[1].default_value > top:
+            m.inputs[1].default_value = top
+            done += 1
+    print("sun: calm_surface slowed", done, "textures")
+    return done
+
+
 def gas_settings(scene, steps=96):
     """The cloud's gas is marched in even steps (cheap and calm); its noise is taken away by the denoiser."""
     c = scene.cycles
@@ -198,7 +218,9 @@ def _sun(S, kind):
         f.smooth = True
     bm.to_mesh(me)
     bm.free()
-    me.materials.append(SP.mat_surface(ctl, kind, R, FLARE_AT))
+    surface = SP.mat_surface(ctl, kind, R, FLARE_AT)
+    calm_surface(surface)
+    me.materials.append(surface)
     sun = e2f.link(bpy.data.objects.new("sun", me), col)
     sun.parent = root
     S["sun"] = sun
