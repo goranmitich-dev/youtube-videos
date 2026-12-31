@@ -30,6 +30,7 @@
 | 2026-12-23 | Four new sound effects (msg-tick, deep-hum, grinder, tow), one take each. Owner: "Yes, generate the four sounds and add them" | 32 | 0.01 |
 | 2026-12-23 | Comment call-to-action line (`comment.mp3`, 6.72 s, eleven_v4, one take), requested by the owner | 58 | 0.01 |
 | 2026-12-28 | New opening (`hook-v2.mp3`, 34.5 s, eleven_v4, one take). Owner: "Record Titan" | 276 | 0.06 |
+| 2026-12-30 | Sentence 3 re-recorded for the remake (`tts/patch-s3.mp3`, 19.0 s, eleven_v4, one take). Owner: "Record it" | 143 | 0.03 |
 
 ## Waiting for the owner
 - **New opening recorded 2026-12-28** ("Record Titan"; draft in `narration/packaging-2026-12-28.md`). Voice approved the same day ("Approve, storyboard it"). Storyboard approved 2026-12-28 ("Approve storyboard", `storyboard-v2.md`), for the build on the desktop. Not in the video; steps in `opening-v2-handoff.md`.
@@ -73,6 +74,7 @@
 | 2026-12-30 14:43–15:50 | RTX 4090 ×1, "titan-stills" (id rcpd4y5q1yrath, Secure cloud, PyTorch template, 60 GB disk, 21 vCPU, 100 GB RAM; stops itself after 5 hours), started with `scripts/runpod.ps1` on the owner's word "Go ahead and start the stills pod": check stills for the set and chapter helpers (scenes built on the desktop, rendered on the pod: full-size still in about 2 s). Its card was faulty: about one render job in ten died with "Illegal address in CUDA queue", and several stills came back with noise blocks or black areas although the job said DONE (clean on a second try). Terminated at 15:50 | $0.89 | 67 | $0.99 | $0.99 |
 | 2026-12-30 15:47–16:27 | RTX 4090 ×1, "titan-stills-2" (id is1oi6ml908i94, Secure cloud, 60 GB disk; stops itself after 5 hours), started under the standing approval to replace the faulty pod: check stills for the chapter helpers, then the whole previs (13 chapters, 21,510 frames at quarter size, 15:48–16:25, no render errors, every clip checked for frame count and bad frames). Terminated at 16:27; `runpod.ps1 pods` says "No pods." | $0.89 | 40 | $0.59 | $1.58 |
 | 2026-12-30 17:36–18:18 | RTX 4090 ×1, "titan-fixes" (id 1ho628id2t88jl, Secure cloud, 60 GB disk; stops itself after 4 hours), started under the standing approval for the owner's previs changes: check stills (Titanic rework, shot 124, chapter 13 text) and the re-render of the changed chapters at quarter size (chapters 1, 2, 3, 5, 8, 9, 10: 11,181 frames, chapter 1 twice, 17:53–18:12, no render errors, every clip checked for frame count and bad frames). Terminated at 18:18; `runpod.ps1 pods` says "No pods." | $0.89 | 42 | $0.62 | $2.20 |
+| 2026-12-30 18:44– | RTX 4090 ×4, "titan-final-1" to "-4" (ids 6brxv821g1p31c, k3xlnftly4u8x7, 2wli8uzf9fqd8w, ecdm8qk771gfp4; Secure cloud, 80 GB disk each; each stops itself after 4 hours), started under the standing approval after the owner approved the previs ("move ahead with the full video"): pod 1 at 18:44 for one full-size check frame of every shot (152 frames, 18:45–18:48, all looked at), pods 2–4 at 18:49–18:50; full-size render of all 13 chapters (21,474 frames) started 18:52, chapters split by estimated time | $0.89 ×4 | | | |
 
 ### Working instructions from the owner (remake)
 
