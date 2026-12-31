@@ -1,4 +1,4 @@
-"""Titan (video 15, photoreal remake), chapter 1 "A bang on the way up": shots 1-10, video frames 0-1109.
+"""Titan (video 15, photoreal remake), chapter 1 "A bang on the way up": shots 1-10, video frames 0-1103.
 
 Frames here are chapter-local (the chapter starts at video frame 0; see seq.py). Seven scenes, one .blend each:
   sea_up        SEA DEEP_UP, the sub climbs past the camera toward the light        shot 1 (showpiece)
@@ -249,7 +249,7 @@ def scene_lab_sensors(scene):
     words = s.text.split(" TO ", 1)
     lines = [words[0], "TO " + words[1]]
     assert " ".join(lines) == s.text
-    seq.labels(cam, s.a, lines, [W("sensors", s.a), W("listen", s.a) - 6], x=0.0, y=0.405, size=0.066, small=0.92, depth=3.7, gap=1.3, col=L["col"],
+    seq.labels(cam, s.a, lines, [W("sensors", s.a), W("its", s.a) - 2], x=0.0, y=0.405, size=0.066, small=0.92, depth=3.7, gap=1.3, col=L["col"],
                follow=True, edge=0.05, name="sensors")
 
 

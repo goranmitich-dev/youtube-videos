@@ -8,9 +8,9 @@ This wasn't a mystery. Almost every warning was written down years earlier: in a
 
 Chapters
 0:00 A bang on the way up
-0:37 Two and a half miles of water
-1:26 Why carbon fiber?
-2:26 The first hull, and the first warnings
+0:36 Two and a half miles of water
+1:25 Why carbon fiber?
+2:25 The first hull, and the first warnings
 3:47 The second hull
 5:00 Passengers, renamed
 6:08 A safety system, read the wrong way
@@ -18,7 +18,7 @@ Chapters
 8:00 A winter outside
 8:43 The last dive
 9:44 What the hull showed
-10:31 The experimental syndrome
+10:30 The experimental syndrome
 
 Sources
 - NTSB Marine Investigation Report MIR-25-36, "Hull Failure and Implosion of Submersible Titan" (October 2, 2025): https://www.ntsb.gov/investigations/AccidentReports/Reports/MIR2536.pdf

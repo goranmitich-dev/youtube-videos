@@ -25,7 +25,7 @@ Section timings are approximate. Text in *[brackets]* is a note, not narration.
 
 In July 2022, a small submersible was on its way up from the wreck of the Titanic when the people inside heard a loud bang.
 
-The sub had sensors built to listen to its hull. On that dive, the readings jumped.
+The sub had sensors built into its hull. On that dive, the readings jumped.
 
 The CEO looked at the data and said, quote, "Let's dive again and see what happens."
 
