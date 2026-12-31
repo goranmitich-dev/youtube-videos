@@ -42,13 +42,14 @@ export const remindClicks = (): [number, number, number] => {
 };
 
 /**
- * The comment line (public/newglenn/comment.mp3, 6.72 s; the same recording every video since Titan uses):
- * "Have a question about this video, or an idea for our next video? Drop me a comment! I love to hear
- * from our viewers!" It plays twice: right after the mid-video reminder, and in the hold before the
+ * The comment line (public/newglenn/comment.mp3, 6.16 s; since 2026-12-31 the recording made for Solar
+ * Superstorm, with the owner's new ending; Titan uses the same file):
+ * "Have a question about this video, or an idea for our next video? Drop me a comment! I'd love to hear
+ * from you!" It plays twice: right after the mid-video reminder, and in the hold before the
  * closing like-and-subscribe line, one second in (the storyboard's short breath on the dark shore).
  */
 export const COMMENT_WORDS = commentWords as [string, number, number][];
-export const COMMENT_FRAMES = Math.round(6.72 * FPS);
+export const COMMENT_FRAMES = Math.round(6.16 * FPS);
 /** The breath before the closing comment card, in frames. */
 export const COMMENT_END_BREATH = 30;
 /** Video frames where the comment clip starts. */

@@ -54,8 +54,8 @@ export const Big: React.FC<{ text: React.ReactNode; sub?: string; from?: number;
 /**
  * The comment call to action. g = frames since comment.mp3 started. A comment box types itself from
  * "Drop", the COMMENT button is clicked on "comment", and a heart pops on "love". word = where a word of the
- * clip starts, in frames; it defaults to the first recording of the line (Titan), so a video with its own
- * recording passes its own.
+ * clip starts, in frames; it defaults to Titan's clip (since 2026-12-31 the "I'd love to hear from you!"
+ * recording), so a video with its own recording passes its own.
  */
 export const CommentCard: React.FC<{ g: number; word?: (w: string) => number }> = ({ g, word = commentWord }) => {
   const cl = { extrapolateLeft: "clamp" as const, extrapolateRight: "clamp" as const };

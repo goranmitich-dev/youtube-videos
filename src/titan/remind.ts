@@ -22,8 +22,9 @@ export const remindClicks = (): [number, number, number] => {
 };
 
 /**
- * The comment line (public/titan/comment.mp3, 6.72 s): "Have a question about this video, or an idea for
- * our next video? Drop me a comment! I love to hear from our viewers!" It plays twice: right after the
+ * The comment line (public/titan/comment.mp3, 6.16 s; since 2026-12-31 the recording made for Solar Superstorm,
+ * with the owner's new ending): "Have a question about this video, or an idea for our next video? Drop me a
+ * comment! I'd love to hear from you!" It plays twice: right after the
  * like-and-subscribe line in the hold after S82 (shot 64), and in its own hold after S197 (shot 151).
  */
 export const COMMENT_WORDS = commentWords as [string, number, number][];

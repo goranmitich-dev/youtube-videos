@@ -36,4 +36,6 @@ Clock times are the desktop's (`Mitich_Home`), 2026-12-30 unless a date is given
 | Shorts released to both folders; wrap-up notes (history, playbook, assets), PR out of draft | 20:23 | 20:29 | 6 | |
 | Pull request 11 merged at the owner's word ("Merge it") | 20:30 | 20:32 | 2 | |
 
+**After the remake, 2026-12-31 06:36–06:54 (18 min, no pod, no credits):** the comment line swapped for the new recording ("I'd love to hear from you!") at the owner's word; full video assembled again (14.9 min) and replaced in both release folders. Not in the totals below.
+
 **Totals.** 14:02–20:29: 6 h 27 min on the clock (to the final report). Waiting for the owner with nothing left to do: about 1 h 40 min (previs 59 min, second previs 22, full video 12, Shorts 4; the plan and set-sheet waits were filled with work). Pods: $4.98 (stills and first previs $1.58, fix round $0.62, full size $2.78). ElevenLabs: 143 credits (≈ $0.03).
