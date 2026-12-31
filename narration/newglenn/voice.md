@@ -23,3 +23,5 @@
   - **Voiceover now:** 693.79 s (11:34), 1,982 words, 224 sentences (one more than before: from S218 on, every sentence number is one higher). Whole file: mean −20.1 dB, peak −1.1 dB. Captions and `voiceover.json` were patched, not re-transcribed, so every time outside the patches is unchanged apart from the shifts (+0.081 s after A, +0.216 s after B, +2.744 s after C). `caption-fixes.json` is updated to the new indexes. The captions match `narration-full.txt` word for word.
   - **Total voiceover cost: 6,072 credits (≈ $1.21).** The joins have not been heard by ear: the owner's listen is the check (8:30–8:50, 9:25–9:40, 11:15–11:30).
   - The first take is not kept in the repo (`voiceover.wav` is not committed); parts 1–4 in `public/newglenn/tts/` rebuild it.
+
+- **Comment line, new wording** (owner, 2026-12-31: "Yes, redo New Glenn's line too"): `public/newglenn/comment.mp3` and `comment.words.json` replaced by the recording made for Solar Superstorm that morning ("… Drop me a comment! I'd love to hear from you!", 6.16 s, 55 credits, spent there); `tts/comment.txt` follows. No new recording for New Glenn.

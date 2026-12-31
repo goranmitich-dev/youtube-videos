@@ -18,9 +18,9 @@ Chapters
 4:34 Satellites and GPS
 5:43 The current in the ground
 7:28 How bad would it get?
-8:45 The storm that missed, 2012
-9:16 Four fixes
-10:15 The same night, replayed
+8:44 The storm that missed, 2012
+9:15 Four fixes
+10:14 The same night, replayed
 
 Sources
 - Lloyd's and AER (2013), "Solar storm risk to the North American electric grid": https://www.lloyds.com/insights/risk-reports/solar-storm
@@ -46,13 +46,13 @@ Sources
 
 The experts don't agree on how bad it would get. The scenario in this video picks the middle of the published range, and says so.
 
-All visuals are original diagrams and 3D illustrations, not footage or photos.
+All visuals are original diagrams and 3D illustrations, not footage. The globe uses NASA's Blue Marble and Black Marble maps of the Earth. Credit: NASA Earth Observatory.
 
 Music: "Echoes of Time v2" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
 
 Narration voice is AI-generated.
 
-Have a question about this video, or an idea for the next one? Drop me a comment. I love to hear from viewers.
+Have a question about this video, or an idea for the next one? Drop me a comment. I'd love to hear from you.
 
 #SolarStorm #SpaceWeather #EngineeringFailure
 

@@ -373,13 +373,25 @@ const Shot7: React.FC = () => (
   </Sequence>
 );
 
+/** The title lettering of shot 8 (f = frame in the shot). Also drawn over the 3D picture by the remake (../Remake.tsx). */
+export const Shot8Title: React.FC<{ f: number }> = ({ f }) => {
+  const p = ramp(f, 8, 26);
+  const p2 = ramp(f, 22, 40);
+  return (
+    <div style={{ position: "absolute", left: 0, width: 1920, top: 150, textAlign: "center", color: "#ffffff", ...serif, textShadow: "0 6px 0 rgba(0,0,0,0.55), 0 0 40px rgba(5,7,15,0.9)" }}>
+      <div style={{ fontSize: 70, letterSpacing: 16, color: colors.sun, opacity: p, translate: `0 ${(1 - p) * 16}px` }}>WHAT IF</div>
+      <div style={{ fontSize: 138, letterSpacing: 6, lineHeight: 1.05, marginTop: 4, opacity: p, scale: String(0.96 + 0.04 * p) }}>A SOLAR SUPERSTORM</div>
+      <div style={{ fontSize: 138, letterSpacing: 6, lineHeight: 1.05, opacity: p2, scale: String(0.96 + 0.04 * p2) }}>HIT TOMORROW?</div>
+      <div style={{ width: 520 * p2, height: 7, background: colors.sun, margin: "22px auto 0", borderRadius: 4 }} />
+    </div>
+  );
+};
+
 /** 8: the title card over the Sun's limb (holds 2 s of music after the narration). */
 const Shot8: React.FC = () => {
   const f = useCurrentFrame();
   const L = shotLen(8);
   const k = f / L;
-  const p = ramp(f, 8, 26);
-  const p2 = ramp(f, 22, 40);
   return (
     <AbsoluteFill style={{ background: SPACE_BG, opacity: ramp(f, 0, 10) }}>
       <SpaceCanvas camera={{ position: [0.6 * k, 14.2 - 0.5 * k, 30 - 1.2 * k], target: [0, 13.4 - 0.5 * k, 0], fov: 40 }} sun={[0, 0, 1]} bg={SPACE_BG}>
@@ -387,12 +399,7 @@ const Shot8: React.FC = () => {
         <Sun flash={0.12 + 0.05 * Math.sin(f / 9)} t={f / 30} spin={-0.35 + 0.1 * k} />
       </SpaceCanvas>
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(5,7,15,0.55) 0%, rgba(5,7,15,0.15) 55%, rgba(5,7,15,0) 75%)" }} />
-      <div style={{ position: "absolute", left: 0, width: 1920, top: 150, textAlign: "center", color: "#ffffff", ...serif, textShadow: "0 6px 0 rgba(0,0,0,0.55), 0 0 40px rgba(5,7,15,0.9)" }}>
-        <div style={{ fontSize: 70, letterSpacing: 16, color: colors.sun, opacity: p, translate: `0 ${(1 - p) * 16}px` }}>WHAT IF</div>
-        <div style={{ fontSize: 138, letterSpacing: 6, lineHeight: 1.05, marginTop: 4, opacity: p, scale: String(0.96 + 0.04 * p) }}>A SOLAR SUPERSTORM</div>
-        <div style={{ fontSize: 138, letterSpacing: 6, lineHeight: 1.05, opacity: p2, scale: String(0.96 + 0.04 * p2) }}>HIT TOMORROW?</div>
-        <div style={{ width: 520 * p2, height: 7, background: colors.sun, margin: "22px auto 0", borderRadius: 4 }} />
-      </div>
+      <Shot8Title f={f} />
     </AbsoluteFill>
   );
 };

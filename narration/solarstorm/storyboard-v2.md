@@ -1,6 +1,6 @@
 # Storyboard: What If a Solar Superstorm Hit Tomorrow? (working title)
 
-**Running time:** 11:35.4 (695.4 s) · **Shots:** 135 (+ 42 beats inside shots) · **Music-only pauses:** 2 (49.2 s)
+**Running time:** 11:34.4 (694.4 s) · **Shots:** 135 (+ 42 beats inside shots) · **Music-only pauses:** 2 (48.2 s)
 **Average shot length:** 5.1 s (reference video: 3–7 s)
 
 Times are video times (pauses included). Captions run bottom-center throughout; labels and data boxes stay in the top two-thirds.
@@ -16,10 +16,10 @@ Times are video times (pauses included). Captions run bottom-center throughout; 
 4:34 Satellites and GPS
 5:43 The current in the ground
 7:28 How bad would it get?
-8:45 The storm that missed, 2012
-9:16 Four fixes
-10:15 The same night, replayed
-10:53 Thanks for watching
+8:44 The storm that missed, 2012
+9:15 Four fixes
+10:14 The same night, replayed
+10:52 Thanks for watching
 
 ## Tomorrow, a little after ten
 
@@ -207,65 +207,65 @@ Times are video times (pauses included). Captions run bottom-center throughout; 
 | 105 | 8:29.1 | 4.7s | 2D | MAP: parts of the Northeast and Upper Midwest go dark. CLOCK. | SCENARIO · 4:31 a.m. · VOLTAGE COLLAPSE | Tonight, the voltage collapses across parts of the Northeast and th… |
 | 106 | 8:33.8 | 2.1s | 2D | Most of the dark area relights over a two-day calendar. | MOST BACK WITHIN 2 DAYS | Most of it is back within two days. |
 | 107 | 8:35.9 | 5.0s | 2D | A few dozen transformer icons marked damaged; three regions stay hatched as PATCHED GRID. | DOZENS OF TRANSFORMERS · MONTHS ON A PATCHED GRID | A few dozen transformers are damaged, and a few regions spend month… |
-| 108 | 8:41.0 | 4.9s | 2D kinetic | Two lines of type, the second landing on its words; hold, music only. | NOT THE END OF THE WORLD · A VERY BAD YEAR | Not the end of the world. |
+| 108 | 8:41.0 | 3.9s | 2D kinetic | Two lines of type, the second landing on its words; hold, music only. | NOT THE END OF THE WORLD · A VERY BAD YEAR | Not the end of the world. |
 
 ## The storm that missed, 2012
 
 | # | Time | Len | Type | What we see | On-screen text | Narration starts |
 |---|---|---|---|---|---|---|
-| 109 | 8:45.9 | 4.7s | 2D | Top view of Earth's orbit around the Sun, Earth on its path. REAL tag. | REAL · JULY 23, 2012 | If that sounds far-fetched, here's a date. |
-| 110 | 8:50.6 | 5.6s | 2D | A CLOUD leaves the Sun and sweeps across the orbit line. | AT LEAST AS STRONG AS 1859 | A cloud at least as strong as Carrington's left the Sun and crossed… |
-| ↳ | 8:55.2 | +4.6s | beat | The cloud passes through an empty stretch of the orbit; Earth is well along its path. | WE WEREN'T THERE | We weren't there. |
-| 111 | 8:56.3 | 3.6s | 2D | A small spacecraft on the orbit takes the hit; its readout spikes. | A NASA SPACECRAFT MEASURED IT | A NASA spacecraft off to the side took the hit and measured it. |
-| 112 | 8:59.9 | 7.4s | 2D | Quote card with source line; the orbit rewinds one week so Earth sits in the path. | "ONE WEEK EARLIER, EARTH WOULD HAVE BEEN IN THE LINE OF FIRE" · D. Baker, via NASA (2014) | One of the scientists who studied it put it this way: if the erupti… |
-| 113 | 9:07.3 | 9.3s | 2D | A probability dial headed HOW OFTEN?; on the numbers it shades a band. | ESTIMATES: ABOUT 1% TO 12% PER DECADE | How often does that happen? |
-| ↳ | 9:13.5 | +6.2s | beat | The band's two ends flagged. | NEITHER END IS ZERO | That's a wide range. |
+| 109 | 8:44.9 | 4.7s | 2D | Top view of Earth's orbit around the Sun, Earth on its path. REAL tag. | REAL · JULY 23, 2012 | If that sounds far-fetched, here's a date. |
+| 110 | 8:49.6 | 5.6s | 2D | A CLOUD leaves the Sun and sweeps across the orbit line. | AT LEAST AS STRONG AS 1859 | A cloud at least as strong as Carrington's left the Sun and crossed… |
+| ↳ | 8:54.2 | +4.6s | beat | The cloud passes through an empty stretch of the orbit; Earth is well along its path. | WE WEREN'T THERE | We weren't there. |
+| 111 | 8:55.3 | 3.6s | 2D | A small spacecraft on the orbit takes the hit; its readout spikes. | A NASA SPACECRAFT MEASURED IT | A NASA spacecraft off to the side took the hit and measured it. |
+| 112 | 8:58.9 | 7.4s | 2D | Quote card with source line; the orbit rewinds one week so Earth sits in the path. | "ONE WEEK EARLIER, EARTH WOULD HAVE BEEN IN THE LINE OF FIRE" · D. Baker, via NASA (2014) | One of the scientists who studied it put it this way: if the erupti… |
+| 113 | 9:06.3 | 9.3s | 2D | A probability dial headed HOW OFTEN?; on the numbers it shades a band. | ESTIMATES: ABOUT 1% TO 12% PER DECADE | How often does that happen? |
+| ↳ | 9:12.5 | +6.2s | beat | The band's two ends flagged. | NEITHER END IS ZERO | That's a wide range. |
 
 ## Four fixes
 
 | # | Time | Len | Type | What we see | On-screen text | Narration starts |
 |---|---|---|---|---|---|---|
-| 114 | 9:16.7 | 4.9s | 2D | A calendar invite card: SOLAR STORM · TOMORROW 4:00 a.m. · ACCEPT / DECLINE. | A DISASTER WITH A CALENDAR INVITE | Here's the good news. |
-| 115 | 9:21.5 | 5.0s | 3D | Headed 1 · WATCH THE SUN. A weather satellite with a coronagraph disk photographs a cloud leaving the Sun. | 1 · WATCH THE SUN · A NEW CAMERA | One. |
-| 116 | 9:26.6 | 6.9s | 3D | A new spacecraft holding station at the lookout point. | A NEW SPACECRAFT, A MILLION MILES OUT | and a new spacecraft a million miles out, built only for this job. |
-| ↳ | 9:30.6 | +4.1s | beat | Status tag on the spacecraft. | REAL · IN SERVICE SINCE 2026 | That one went into service in 2026. |
-| 117 | 9:33.5 | 9.3s | 2D | Headed 2 · HAVE THE PLAN. CONSOLE: the STORM PROCEDURE binder, and beside it a study report: 100-YEAR STORM vs OUR SYSTEM. | REQUIRED: STORM PROCEDURES + A ONCE-A-CENTURY STORM STUDY | Two. |
-| 118 | 9:42.8 | 7.2s | 2D | Headed 3 · BLOCK THE CURRENT. XFMR cutaway: a box on the neutral lead; the gold current stops at it while the blue AC is untouched. | A BLOCKER ON THE GROUND CONNECTION | Three. |
-| 119 | 9:50.0 | 6.0s | 2D | MAP: one pin in Wisconsin. REAL tag. | REAL · 2015 · WISCONSIN | A utility in Wisconsin installed one in 2015. |
-| ↳ | 9:53.1 | +3.1s | beat | The map stays otherwise empty for a row of calendar years. | FOR YEARS, THE ONLY ONE | For years, it was the only one in the country. |
-| 120 | 9:56.0 | 7.1s | 3D | Headed 4 · KEEP SPARES. Three smaller transformers on road trailers arriving at a substation; a stopwatch. REAL tag. | REAL · 2012 · EMERGENCY TRANSFORMERS BY ROAD | Four. |
-| 121 | 10:03.1 | 3.0s | 3D | Close on the stopwatch as it stops; the units energize. | 5 DAYS · 10 HOURS · 10 MINUTES | five days, ten hours and ten minutes. |
-| 122 | 10:06.1 | 2.3s | 2D | Two bars: 5 DAYS vs 2 YEARS. | COMPARED WITH 2 YEARS | Compared with two years, I'll take it. |
-| 123 | 10:08.4 | 7.6s | 2D | MAP of Québec again; series-compensation symbols appear along the long lines. | REAL · AFTER 1989 · QUÉBEC REBUILT ITS PROTECTION | And Québec? |
-| ↳ | 10:12.6 | +4.2s | beat | The province stays lit under an aurora band. | REAL · MAY 2024 · LIGHTS ON | In May 2024, the lights stayed on. |
+| 114 | 9:15.7 | 4.9s | 2D | A calendar invite card: SOLAR STORM · TOMORROW 4:00 a.m. · ACCEPT / DECLINE. | A DISASTER WITH A CALENDAR INVITE | Here's the good news. |
+| 115 | 9:20.5 | 5.0s | 3D | Headed 1 · WATCH THE SUN. A weather satellite with a coronagraph disk photographs a cloud leaving the Sun. | 1 · WATCH THE SUN · A NEW CAMERA | One. |
+| 116 | 9:25.6 | 6.9s | 3D | A new spacecraft holding station at the lookout point. | A NEW SPACECRAFT, A MILLION MILES OUT | and a new spacecraft a million miles out, built only for this job. |
+| ↳ | 9:29.6 | +4.1s | beat | Status tag on the spacecraft. | REAL · IN SERVICE SINCE 2026 | That one went into service in 2026. |
+| 117 | 9:32.5 | 9.3s | 2D | Headed 2 · HAVE THE PLAN. CONSOLE: the STORM PROCEDURE binder, and beside it a study report: 100-YEAR STORM vs OUR SYSTEM. | REQUIRED: STORM PROCEDURES + A ONCE-A-CENTURY STORM STUDY | Two. |
+| 118 | 9:41.8 | 7.2s | 2D | Headed 3 · BLOCK THE CURRENT. XFMR cutaway: a box on the neutral lead; the gold current stops at it while the blue AC is untouched. | A BLOCKER ON THE GROUND CONNECTION | Three. |
+| 119 | 9:49.0 | 6.0s | 2D | MAP: one pin in Wisconsin. REAL tag. | REAL · 2015 · WISCONSIN | A utility in Wisconsin installed one in 2015. |
+| ↳ | 9:52.1 | +3.1s | beat | The map stays otherwise empty for a row of calendar years. | FOR YEARS, THE ONLY ONE | For years, it was the only one in the country. |
+| 120 | 9:55.0 | 7.1s | 3D | Headed 4 · KEEP SPARES. Three smaller transformers on road trailers arriving at a substation; a stopwatch. REAL tag. | REAL · 2012 · EMERGENCY TRANSFORMERS BY ROAD | Four. |
+| 121 | 10:02.1 | 3.0s | 3D | Close on the stopwatch as it stops; the units energize. | 5 DAYS · 10 HOURS · 10 MINUTES | five days, ten hours and ten minutes. |
+| 122 | 10:05.1 | 2.3s | 2D | Two bars: 5 DAYS vs 2 YEARS. | COMPARED WITH 2 YEARS | Compared with two years, I'll take it. |
+| 123 | 10:07.4 | 7.6s | 2D | MAP of Québec again; series-compensation symbols appear along the long lines. | REAL · AFTER 1989 · QUÉBEC REBUILT ITS PROTECTION | And Québec? |
+| ↳ | 10:11.6 | +4.2s | beat | The province stays lit under an aurora band. | REAL · MAY 2024 · LIGHTS ON | In May 2024, the lights stayed on. |
 
 ## The same night, replayed
 
 | # | Time | Len | Type | What we see | On-screen text | Narration starts |
 |---|---|---|---|---|---|---|
-| 124 | 10:16.0 | 3.3s | 2D | The CLOCK rewinds to 10:04; a REPLAY tag joins the SCENARIO tag; the four fixes sit as small checked icons. | SCENARIO · REPLAY · WITH THE FIXES | So run the night again, with all of it in place. |
-| 125 | 10:19.3 | 4.9s | 3D | SUN3D flash again, quick. | 10:04 a.m. · THE FLARE | Ten in the morning: the flare. |
-| ↳ | 10:21.4 | +2.1s | beat | Radio icon out; planes rerouting on the map. | RADIOS DROP OUT · FLIGHTS REROUTE | Radios drop out. |
-| 126 | 10:24.2 | 4.9s | 2D | CONSOLE: binder open; GRID load bars lowered. | 12:30 p.m. · FORECAST · MAINTENANCE CANCELED · SLACK ADDED | Lunch: the forecast. |
-| 127 | 10:29.1 | 2.9s | 2D | The compass locks south; 15-minute bar. | 3:40 a.m. · SOUTH · 15 MINUTES | Three forty: south. |
-| 128 | 10:32.0 | 4.3s | 2D | GRID: the long lines already gray and open; blockers on the transformer neutrals stop the gold current. | LONG LINES ALREADY OFF · BLOCKERS WORKING | The long lines that matter are already off. |
-| 129 | 10:36.3 | 4.4s | 3D | NIGHT3D: aurora over the town, every window and streetlight still on. | 4:00 a.m. · RED AND GREEN FROM MAINE TO MEXICO | Four o'clock: the sky turns red and green from Maine to Mexico. |
-| 130 | 10:40.6 | 5.1s | 3D | Orbit dots climbing; a few end. | SATELLITES CLIMB · A FEW ARE LOST | Satellites climb. |
-| ↳ | 10:43.7 | +3.0s | beat | A tractor parked by a barn under the glow. | TRACTORS PARKED FOR A DAY | Farmers park the tractors for a day. |
-| 131 | 10:45.7 | 4.5s | 3D | Morning over the same town: lights on, a TV in a window showing aurora photos. | MORNING · THE NEWS IS THE PICTURES | And in the morning, the lights are on, and the story on the news is… |
-| 132 | 10:50.3 | 3.0s | 2D kinetic | One line of type over the morning sky. | BORING IS THE GOAL | Boring is the goal. |
+| 124 | 10:15.0 | 3.3s | 2D | The CLOCK rewinds to 10:04; a REPLAY tag joins the SCENARIO tag; the four fixes sit as small checked icons. | SCENARIO · REPLAY · WITH THE FIXES | So run the night again, with all of it in place. |
+| 125 | 10:18.3 | 4.9s | 3D | SUN3D flash again, quick. | 10:04 a.m. · THE FLARE | Ten in the morning: the flare. |
+| ↳ | 10:20.4 | +2.1s | beat | Radio icon out; planes rerouting on the map. | RADIOS DROP OUT · FLIGHTS REROUTE | Radios drop out. |
+| 126 | 10:23.2 | 4.9s | 2D | CONSOLE: binder open; GRID load bars lowered. | 12:30 p.m. · FORECAST · MAINTENANCE CANCELED · SLACK ADDED | Lunch: the forecast. |
+| 127 | 10:28.1 | 2.9s | 2D | The compass locks south; 15-minute bar. | 3:40 a.m. · SOUTH · 15 MINUTES | Three forty: south. |
+| 128 | 10:31.0 | 4.3s | 2D | GRID: the long lines already gray and open; blockers on the transformer neutrals stop the gold current. | LONG LINES ALREADY OFF · BLOCKERS WORKING | The long lines that matter are already off. |
+| 129 | 10:35.3 | 4.4s | 3D | NIGHT3D: aurora over the town, every window and streetlight still on. | 4:00 a.m. · RED AND GREEN FROM MAINE TO MEXICO | Four o'clock: the sky turns red and green from Maine to Mexico. |
+| 130 | 10:39.6 | 5.1s | 3D | Orbit dots climbing; a few end. | SATELLITES CLIMB · A FEW ARE LOST | Satellites climb. |
+| ↳ | 10:42.7 | +3.0s | beat | A tractor parked by a barn under the glow. | TRACTORS PARKED FOR A DAY | Farmers park the tractors for a day. |
+| 131 | 10:44.7 | 4.5s | 3D | Morning over the same town: lights on, a TV in a window showing aurora photos. | MORNING · THE NEWS IS THE PICTURES | And in the morning, the lights are on, and the story on the news is… |
+| 132 | 10:49.3 | 3.0s | 2D kinetic | One line of type over the morning sky. | BORING IS THE GOAL | Boring is the goal. |
 
 ## Thanks for watching
 
 | # | Time | Len | Type | What we see | On-screen text | Narration starts |
 |---|---|---|---|---|---|---|
-| 133 | 10:53.2 | 3.3s | 3D | SUN3D, calm, slowly turning; a faint new sunspot group rotating into view. | THE SUN WILL DO THIS AGAIN | The Sun is going to do this again. |
-| 134 | 10:56.5 | 7.4s | 2D | CONSOLE at dawn: empty chairs, a quiet wall display, a coffee cup. | THE PEOPLE WHOSE JOB IS THAT YOU NEVER HEAR ABOUT IT | What happens next is mostly up to us, and to a lot of people whose… |
-| 135 | 11:03.9 | 2.2s | 2D | Like-and-subscribe card with the click demo. | LIKE & SUBSCRIBE | If this was useful, please like and subscribe. |
-| 136 | 11:06.1 | 7.7s | 2D | Comment card (clip comment.mp3, 6.72 s): a comment box types itself and is posted. | QUESTION? IDEA FOR THE NEXT VIDEO? DROP ME A COMMENT | *(music only)* |
-| 137 | 11:13.8 | 21.6s | End card | The aurora over the town, then 20 s of plain end-screen space with the music fading. | WHAT IF A SOLAR SUPERSTORM HIT TOMORROW? · SCENARIO: EVERY STEP HAS A REAL DATE · THANKS FOR WATCHING | Thanks for watching. |
+| 133 | 10:52.2 | 3.3s | 3D | SUN3D, calm, slowly turning; a faint new sunspot group rotating into view. | THE SUN WILL DO THIS AGAIN | The Sun is going to do this again. |
+| 134 | 10:55.5 | 7.4s | 2D | CONSOLE at dawn: empty chairs, a quiet wall display, a coffee cup. | THE PEOPLE WHOSE JOB IS THAT YOU NEVER HEAR ABOUT IT | What happens next is mostly up to us, and to a lot of people whose… |
+| 135 | 11:02.9 | 2.2s | 2D | Like-and-subscribe card with the click demo. | LIKE & SUBSCRIBE | If this was useful, please like and subscribe. |
+| 136 | 11:05.1 | 7.7s | 2D | Comment card (clip comment.mp3, 6.72 s): a comment box types itself and is posted. | QUESTION? IDEA FOR THE NEXT VIDEO? DROP ME A COMMENT | *(music only)* |
+| 137 | 11:12.8 | 21.6s | End card | The aurora over the town, then 20 s of plain end-screen space with the music fading. | WHAT IF A SOLAR SUPERSTORM HIT TOMORROW? · SCENARIO: EVERY STEP HAS A REAL DATE · THANKS FOR WATCHING | Thanks for watching. |
 
 ## Shots outside 2–10 s
 
-- #137 at 11:13.8: 21.6s
+- #137 at 11:12.8: 21.6s
 

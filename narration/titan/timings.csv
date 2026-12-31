@@ -21,3 +21,4 @@ started,machine,host,cores,step,concurrency,seconds,units,unit,rate,status,comma
 2026-12-30 19:35,desktop,Mitich_Home,20,final-clipcheck,,16.6,21474,frames,1293.5 fps,ok,"C:\Program Files\Git\bin\bash.exe -c for g in 'ch01 ch02 ch03' 'ch04 ch05' 'ch06 ch07 ch08' 'ch09 ch10 ch11' 'ch12 ch13'; do bash blender/titan/clipcheck.sh final $g & done; wait"
 2026-12-30 19:36,desktop,Mitich_Home,20,remake-full-render,12,1010.2,21474,frames,21.3 fps,ok,"npx remotion render TitanRemake out/titan-remake-full.mp4 --gl=angle --log=error --concurrency=12"
 2026-12-30 20:10,desktop,Mitich_Home,20,remake-shorts,,327.9,5,shorts,0.02 shorts/s,ok,"C:\Program Files\Git\bin\bash.exe out/titan-remake-shorts/make.sh"
+2026-12-31 06:37,desktop,Mitich_Home,20,remake-full-render-comment,12,895.4,21474,frames,24.0 fps,ok,"npx remotion render TitanRemake out/titan-remake-full.mp4 --gl=angle --log=error --concurrency=12"
