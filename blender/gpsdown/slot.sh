@@ -11,7 +11,7 @@
 set -u
 cd "$(dirname "$0")/../.."
 # with a stills pod up (out/gpsdown/r3d/pod.env) the desktop only builds scenes (one thread each), so more may run
-if [ -f out/gpsdown/r3d/pod.env ]; then SLOTS="${SLOTS:-8}"; else SLOTS="${SLOTS:-3}"; fi
+if [ -f out/gpsdown/r3d/pod.env ]; then SLOTS="${SLOTS:-12}"; else SLOTS="${SLOTS:-3}"; fi
 DIR="out/gpsdown/r3d/slots"
 mkdir -p "$DIR"
 export THREADS="${THREADS:-5}"

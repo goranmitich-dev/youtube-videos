@@ -75,6 +75,8 @@ fix_path()
 from ng_seq import *  # noqa: E402,F401,F403
 from ng_seq import _crisp_line, _mat_color  # noqa: E402,F401
 
+HERE = os.path.dirname(os.path.abspath(__file__))   # the star import above brought New Glenn's HERE with it
+fix_path()
 VIDEO = "gpsdown"
 ROOT = _ng.ROOT
 SENSOR_H = _ng.SENSOR_H
@@ -155,4 +157,20 @@ def parts_main(number, names=None):
     if missing:
         print("PLACEHOLDER shots", missing)
         scenes.append(_ng.Scene("placeholder", missing, _placeholder(ch, missing), "SPACE"))
+    for sc in scenes:
+        sc.build = _packed(sc.build)
     _ng.main(ch, scenes)
+
+
+def _packed(build):
+    """Every picture a scene loads is packed into its .blend: the stills pod gets the .blend alone (podrender.sh,
+    previs.sh --stills), and a picture that is only a path on the desktop comes back magenta there."""
+    def wrapped(scene):
+        out = build(scene)
+        import bpy
+        try:
+            bpy.ops.file.pack_all()
+        except Exception as e:                    # a picture that cannot be packed: say so, the build goes on
+            print("PACK FAILED", e)
+        return out
+    return wrapped

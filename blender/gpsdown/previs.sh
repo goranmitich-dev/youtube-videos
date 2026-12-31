@@ -122,11 +122,21 @@ if [ "$MODE" = stills ]; then
       for s in $SCENES; do
         ks="$(keys_of "$s")"
         [ -n "$ks" ] || continue
-        scp $SSHO -q -P "$POD_PORT" "$BL/$s.blend" "root@$POD_HOST:$R/$s.blend" || { echo "$s: upload failed"; continue; }
+        # POD_BUILD=1 (default): the pod builds the scene itself from this folder s scripts (a few KB to send), so the
+        # .blend (tens of MB) is not uploaded; POD_BUILD=0, or a build that fails there, uploads the desktop s .blend.
+        sent=0
+        if [ "${POD_BUILD:-1}" = 1 ]; then
+          if [ ! -f "$LOG/.podsrc-$$" ]; then
+            ssh $SSHO -p "$POD_PORT" "root@$POD_HOST" "mkdir -p $R/src/blender $R/src/public && for d in /workspace/e2f/blender/*; do [ \"\$(basename \$d)\" = gpsdown ] || ln -s \$d $R/src/blender/; done && ln -s /workspace/e2f/public/gpsdown $R/src/public/gpsdown" \
+              && tar czf - --exclude=__pycache__ --exclude="*.blend" --exclude="*.blend1" blender/gpsdown | ssh $SSHO -p "$POD_PORT" "root@$POD_HOST" "tar xzf - -C $R/src --no-same-owner" && : > "$LOG/.podsrc-$$"
+          fi
+          if [ -f "$LOG/.podsrc-$$" ] && ssh $SSHO -p "$POD_PORT" "root@$POD_HOST" "/opt/blender-5.3.1-linux-x64/blender -b --factory-startup -P $R/src/blender/gpsdown/$CH.py -- $R --scene $s > $R/build_$s.log 2>&1; grep -q ^SAVED $R/build_$s.log"; then sent=1; else echo "$s: not built on the pod, uploading the .blend"; fi
+        fi
+        [ "$sent" = 1 ] || scp $SSHO -q -P "$POD_PORT" "$BL/$s.blend" "root@$POD_HOST:$R/$s.blend" || { echo "$s: upload failed"; continue; }
         ssh $SSHO -p "$POD_PORT" "root@$POD_HOST" "bash /workspace/e2f/blender/cloud/pod_still.sh $R/$s.blend $R/out $ks ${STILL_SCALE:-50} ${STILL_SAMPLES:-16}" | sed "s/^/$s (pod): /"
       done
       scp $SSHO -q -P "$POD_PORT" "root@$POD_HOST:$R/out/*.png" "$ST/" || echo "no stills came back from the pod"
-      ssh $SSHO -p "$POD_PORT" "root@$POD_HOST" "rm -rf $R"
+      ssh $SSHO -p "$POD_PORT" "root@$POD_HOST" "rm -rf $R"; rm -f "$LOG/.podsrc-$$"
       echo "stills in $ST"
       exit 0
     fi
