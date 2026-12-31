@@ -31,3 +31,19 @@
 |---|---|---|---|
 | 2026-12-27 | Voiceover: part1–part4 (eleven_v4, one take each; cost stated to the owner first). Reminder and comment clips reused from Titan | 6,366 | 1.27 |
 | 2026-12-28 | Voiceover patch: the meeting-joke passage (S53–S57), two takes, after the owner's note | 280 | 0.06 |
+
+## Photoreal remake (started 2026-12-31)
+
+- 2026-12-31, the owner (as passed on by the Solar Superstorm session, which started this one): "let's start a new session and start the next video conversion, GPS Down". Earlier, for all four reworks: the old videos are "our previs"; "Let's take the rework as an opportunity to really highlight the new video style by adding additional showpiece shots and still keeping the overall script and video length similar to what they were".
+- Gates for the remake, in order: set-and-shot plan → set stills → 3D previs (on a pod) → full video → five Shorts and release files. Script, voiceover, captions, sentence timing, music, cards, title and description stay as approved above.
+- **Comment line (the owner's rule for every video, set 2026-12-31 at Solar Superstorm's previs: "just say 'I'd love to hear from you.!' Update that for all future CTAs").** Done here at no cost: Solar's re-recorded clip (6.16 s; the old one was 6.72 s) copied to `public/gpsdown/comment.mp3` with its word timings, byte for byte; the old pair is kept in `out/gpsdown/tts-old/`. `tts/comment.txt` follows. The description's written line now ends "Drop me a comment. I'd love to hear from you." The release folders' description files are replaced together with the new video.
+- 2026-12-31 15:14 (chat) and 15:20 (`remake-plan.md`): **set-and-shot plan sent**: seven sets (SPACE about 38 shots, STATION 12, PORT 7, OUTDOORS 27, BENCH 32, TABLE 41, DESK 32; 5 card shots), 21 showpiece sequences (about 70 shots); every cut stays on its frame, 14:04, no added pause. Asked with it: (1) the plan; (2) the pod limit, $12 proposed, $8 to $9 expected; (3) whether the two NASA Earth pictures approved for Solar Superstorm may be reused here, with the same NASA credit line in this description; (4) whether any wording or pause should change. **Waiting for the owner's answers.**
+- Work started before the plan's approval, on the desktop only (no pod, no spending): the scaffolding, the assembly of the remake compositions, and 20 set builders (work that every version of the plan needs, as on Titan and Solar Superstorm).
+
+### RunPod (remake)
+
+- 2026-12-31 about 15:10: the billing page (the owner's signed-in Browser pane) read **$17.77**, spend rate $0.000/hr; `runpod.ps1 pods`: "No pods."
+- Pod limit: **not set yet** (asked at gate 1). No pod is started before the owner's own answer.
+
+| Date | Pod | Price/hr | Minutes | Cost | Running total |
+|---|---|---|---|---|---|

@@ -21,8 +21,8 @@ export const remindClicks = (): [number, number, number] => {
 };
 
 /**
- * The comment line (public/gpsdown/comment.mp3, 6.72 s): "Have a question about this video, or an idea for
- * our next video? Drop me a comment! I love to hear from our viewers!" It plays twice: right after the
+ * The comment line (public/gpsdown/comment.mp3, 6.16 s): "Have a question about this video, or an idea for
+ * our next video? Drop me a comment! I'd love to hear from you!" It plays twice: right after the
  * like-and-subscribe line , and in its own hold after S284.
  */
 export const COMMENT_WORDS = commentWords as [string, number, number][];
