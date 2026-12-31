@@ -225,6 +225,32 @@ Four sets; the lab, model table and desk rooms are New Glenn's. Generic througho
 | Full-size run | `blender/titan/podfinal.sh`, `clipcheck.sh` | Up to four pods: setup, one check frame per shot, run, status, fetch; clips checked for jumps off a cut |
 | Assembly | `src/titan/Remake.tsx`, `src/titan/Shorts.tsx` | `TitanRemake`, `TitanRemakePrevis` (and per chapter), `TitanRemakeShort<Id>Vertical` |
 
+
+### Photoreal 3D (Blender), whole video: Solar Superstorm remake (video 16, 2026-12-31)
+
+Thirteen set modules, 137 shots. The lab, model table and desk rooms are New Glenn's, unchanged. Generic throughout: no names, no logos, nobody visible. The Earth uses two NASA pictures (Blue Marble day map, 2016 night lights; credit in the description). See playbook §7a.
+
+| Part | Where | Notes |
+|---|---|---|
+| Sequence helper, chapter scripts | `blender/solarstorm/seq.py`, `ch01.py` … `ch13.py` | Titan's `seq.py` pointed at this timeline; `chNN.py --list` prints the shots and frames |
+| Pod and check scripts | `blender/solarstorm/podprevis.sh`, `podfinal.sh`, `podrender.sh`, `clipcheck.sh`, `previs.sh`, `slot.sh` | `podprevis.sh` takes `PODENV=<env file>` for a second pod; `podfinal.sh N setup|stills|getstills|run|status|fetch` |
+| Sun, flare, loops, coronal cloud | `blender/solarstorm/sun.py`, `sun_parts.py` | Granulated surface that stays calm (`calm_surface`), active region, magnetic loops, flare, the cloud leaving and in flight. Volumes: the most expensive frames of the video |
+| Earth | `blender/solarstorm/earth.py`, `earth_cities.py`, `bake_earth.mjs`, `data/` | Day and night sides, clouds, city lights that can go dark by region |
+| Around the Earth | `blender/solarstorm/magneto.py`, `spacekit.py` | Magnetic bubble with field lines and the cloud's field pointing north or south, drawn as thin light round the globe; the star field every space scene shares |
+| Northern lights | `blender/solarstorm/aurora.py` | Aurora curtains and night sky with keyed strength, reach and red, for any outdoor night scene |
+| Spacecraft | `blender/solarstorm/craft.py`, `craft_parts.py` | Generic satellites (flat stacked ones, a GPS type, a Sun watcher), thruster puffs, re-entry streaks |
+| Town at night and morning | `blender/solarstorm/town.py`, `town_parts.py` | Street of houses under an aurora, barn and field with a tractor, lit windows, morning light |
+| Ground and field | `blender/solarstorm/land.py`, `land_parts.py` | Cut-away ground layers with current paths, a long wire grounded at both ends, planted rows from above |
+| Transformer and lab | `blender/solarstorm/xfmr.py`, `xfmr_parts.py`, `xlab.py` | Cutaway power transformer with windings that glow, gauges, heat damage, a blocking device on the neutral |
+| Substation yard | `blender/solarstorm/yard.py`, `yard_parts.py` | Substation yard at the edge of a small town by day: a large transformer, a heavy-haul trailer, spares |
+| Track and orrery | `blender/solarstorm/track.py`, `track_parts.py` | Brass Sun-to-Earth track with three lanes (light, particles, cloud) and labels on stands; a table orrery |
+| Relief maps | `blender/solarstorm/maps.py`, `maps_data.py` | Table maps of North America, Québec, New England, South Africa with lines, lights and markers (coasts and borders real, the rest schematic) |
+| 1859 pieces | `blender/solarstorm/period.py`, `period_parts.py` | A telegraph set (key, sounder, battery jars, paper tape, sparks), a telegraph wire with a sales tag, a brass telescope that throws the Sun's image on a card |
+| Model grid | `blender/solarstorm/gridmodel.py` | Table model of plants, lines, towers, substations and a town, with lines that switch off and blockers |
+| Desk papers | `blender/solarstorm/forecast.py` | Forecast sheets, storm scale, binders, dial, compass, clock, tags and report covers |
+| Assembly and Shorts | `src/solarstorm/Remake.tsx`, `Shorts.tsx`, `out/solarstorm-remake-shorts/make.sh` | `SolarRemake`, `SolarRemakePrevis`, five `SolarRemakeShort…Vertical`; everything from `timeline.json` |
+| Comment clip (all later videos) | `public/solarstorm/comment.mp3`, `comment.words.json` | "Drop me a comment! I'd love to hear from you!"; `CommentCard` takes a `word` function for its timings |
+
 ## 4. 2D components
 
 Newest and best to copy: `grid/ui.tsx` (superset of vasa/gimli ui.tsx and the one later videos import), `soyuz11/shots/common.tsx` and `kit.tsx` (identical in molasses), `soyuz11/shots/parts.tsx`, `surfside/shots/cards.tsx`.

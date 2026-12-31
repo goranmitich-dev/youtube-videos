@@ -18,3 +18,24 @@ Clock times are the desktop's (`Mitich_Home`), 2026-12-30 unless a date is given
 | Full-size check frames and rate test (one frame for each of the 137 shots, then 297 consecutive frames of five shots; on the first pod, during the gate 3 wait) | 23:49 | 00:06 | 17 | 137 frames in 6 min, all looked at on six sheets: clean. Rate test 8.8 min: sustained rate is about 0.8 of the single-frame time. Estimate for the run: about 5 pod-hours. Pod terminated 00:06 |
 | The owner's three previs changes (falling satellites brighter and larger, with two rounds of full-size test frames; the comment line re-recorded, 55 credits, timed with whisperX and the comment card pointed at this video's own word timings; the pause at 8:43 halved and the timeline rebuilt: 20,832 frames) | 00:19 | 00:30 | 11 | One pod started at 00:21 for the test frames; it became pod 1 of the full-size run |
 | Full-size render (four pods, three render jobs each; 20,832 frames) | 00:30 | 01:50 | 80 | Pod 1 started 00:30, pods 2 and 3 at 00:33 after setup, pod 4 at 00:35 (no card was free at the first try). Done: pod 2 at 01:18, pod 1 at 01:39, pod 3 at 01:41, pod 4 at 01:49. 5.0 pod-hours, $4.43. The split by single-frame times was uneven: pod 2 finished half an hour before pod 4. Every chapter passed the bad-frame check (jumps off a cut only at the telegraph sparks and the word strips, by design) |
+| Assembly in Remotion (`SolarRemake`, full size) and checks | 01:50 | 02:14 | 24 | Render 18.0 min (19.3 frames/s at 12 threads): 20,832 frames, 11:34.4. While it ran: frame strips of chapters 1, 2, 7, 8, 9, 12 looked at. After it: sound leveled (-14.2 LUFS, peak -1.6 dBFS); `flicker-check` 141 jumps, 12 not on a shot start or beat, all meant (six telegraph sparks in shot 74, four word strips in chapter 9, the two switches to the comment card); 48 frames across the video and nine frames at the cards and the changed places looked at; `zfight-check` on 99 shots scores high wherever the camera moves over fine texture, and consecutive full-size frames of the two highest (field, paper) are steady |
+| Five Shorts (`out/solarstorm-remake-shorts/make.sh`) | 02:10 | 02:15 | 5 | 5.3 min for all five with the full video's sound and the loudness pass (-14.0 to -14.1 LUFS); frame counts as planned (714, 662, 682, 645, 854); eight frames of each looked at |
+| Release files | 02:14 | 02:16 | 2 | The old files kept in `out/solarstorm-released-2026-12-28/` (compared byte for byte) before anything was replaced. New full video, description and five Shorts copied to `Videos\Engineered to Fail\16 Solar Superstorm` and to Google Drive; all 14 copies compared byte for byte. `captions.txt` unchanged (same titles) |
+| Wrap-up (logs, channel log, playbook lessons, assets list, PR) | 02:16 | 02:32 | 16 | |
+
+**Totals.** 20:37–02:32: 5 h 55 min on the clock (Titan: 6 h 27 min). Waiting for the owner with nothing left to do: 13 min (00:06–00:19 at the previs gate; the other waits were filled with work, and gates 4 and 5 did not stop the work because the owner gave a go-ahead through to the release files at 00:28). Pods: $7.66 of the $10 limit (Titan $4.98): stills, previs, check frames and rate test $2.92 on one pod kept for 197 min, second previs pod $0.31, full size $4.43 on four pods. ElevenLabs: 55 credits (≈ $0.01).
+
+**Stage by stage against Titan** (minutes on the clock; stages overlap).
+
+| Stage | Solar Superstorm | Titan | Why |
+|---|---|---|---|
+| Planning and scaffolding | 10 | 17 | Titan's scripts were copied |
+| Sets | 66 (13 builders) | 57 (4 helpers) | More sets, same wall time: the slowest builder sets it |
+| Chapter scripts | 111 | 39 | The long pole. Chapters waited for their sets (first start 21:33, last 21:55), and the long ones (2, 8, 9: 15 to 22 shots, new set pieces) took 80 to 102 min each |
+| Previs render | 100 on the clock, about 55 of rendering | 37, plus 19 for a fix round | The pod mostly waited for scripts |
+| Owner's changes after the previs | 11 | 47, plus a re-record | Three small changes, no second previs |
+| Full size: check frames and render | 17 + 80 | 9 + 42 | Frames cost twice as much (0.92 s a frame per pod against 0.46): Sun volumes, the town at night, the Earth with its night lights |
+| Assembly and checks | 24 | 20 | |
+| Shorts and release | 7 | 15 | No stop at gates 4 and 5 |
+| Waiting with nothing to do | 13 | about 100 | Check frames and the rate test ran during the previs wait; one go-ahead covered gates 4 and 5 |
+| Pods | $7.66 | $4.98 | A stills pod kept 197 min ($2.92) and heavier full-size frames ($4.43 against $2.78) |

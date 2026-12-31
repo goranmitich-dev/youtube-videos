@@ -90,3 +90,13 @@ Owner's words (00:28, 2026-12-31, spoken on the voice call and passed on as a me
 **Approved: the previs with the three changes, and a go-ahead through the full-size render, the five Shorts and the release files without stopping at gates 4 and 5.** The $10 pod limit stands: if the pods head past it, stop and ask.
 
 After the owner's still, each falling satellite was also drawn 1.6 times larger (its place and streak unchanged) with the light a little softer (3 times the first version, not 4), so the details read; to be pointed out with the finished video.
+
+## Gates 4 and 5: full video and Shorts (2026-12-31, under the go-ahead of 00:28)
+
+Not stopped at: the owner's message of 00:28 covers the full-size render, the five Shorts and the release files ("You're approved to go all the way through the end. I want to come back and see everything finished."). The owner has not yet seen the finished full video or the Shorts; their look at them is still to come.
+
+- Full video: `out/solarstorm-remake-full.mp4`, 1920×1080, 20,832 frames, 11:34.4, sound at -14.2 LUFS (peak -1.6 dBFS). Checks: every chapter clip has the timeline's frame count; jumps off a cut only where meant (telegraph sparks, chapter 9's word strips, the switch to the comment card); frames across the video and at every card looked at.
+- Shorts: five vertical 1080×1920 files in `out/solarstorm-remake-shorts/` under the same five titles, 21.5 to 28.5 s, sound from the full video at -14.0 to -14.1 LUFS.
+- Release (02:16): both folders (`Videos\\Engineered to Fail\\16 Solar Superstorm` and the Google Drive copy) hold the new full video, description and five Shorts, each compared byte for byte. The old files are in `out/solarstorm-released-2026-12-28/`. Nothing uploaded.
+- To point out to the owner with the finished video: the falling satellites at 0:32 are also 1.6 times larger, not only brighter; chapter 7's satellites (about 4:35) were left as approved; Titan (video 15) still has the old comment line.
+- Pods: all terminated, `runpod.ps1 pods` printed "No pods." at 01:50. Total for this video $7.66 of the $10 limit.
