@@ -47,6 +47,7 @@ import { MaxShortCompositions } from "./max737/Shorts";
 import { TitanCompositions } from "./titan/TitanVideo";
 import { TitanShortCompositions } from "./titan/Shorts";
 import { TitanRemakeCompositions } from "./titan/Remake";
+import { SolarRemakeCompositions } from "./solarstorm/Remake";
 import { SolarStormCompositions } from "./solarstorm/SolarStormVideo";
 import { SolarStormShortCompositions } from "./solarstorm/Shorts";
 import { SolarPreviews } from "./solarstorm/three/Preview";
@@ -99,6 +100,7 @@ export const RemotionRoot: React.FC = () => {
       <TitanCompositions />
       <TitanShortCompositions />
       <TitanRemakeCompositions />
+      <SolarRemakeCompositions />
       <SolarStormCompositions />
       <SolarStormShortCompositions />
       <SolarPreviews />

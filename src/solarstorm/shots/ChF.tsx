@@ -872,15 +872,30 @@ const Shot136: React.FC = () => {
   );
 };
 
+/** The end card's lettering (f = frame in shot 137). Also drawn over the 3D picture by the remake (../Remake.tsx). */
+export const Shot137Lettering: React.FC<{ f: number }> = ({ f }) => {
+  const thanks = at(137, "S213");
+  const out = ramp(f, thanks + 90, thanks + 130);
+  const shadow = "0 4px 18px rgba(0,0,0,0.8)";
+  return (
+    <div style={{ position: "absolute", left: 640, width: 1210, top: 220, textAlign: "center", opacity: 1 - out }}>
+      <div style={{ ...serif, fontSize: 66, lineHeight: 1.15, color: colors.white, letterSpacing: 3, textShadow: shadow, opacity: ramp(f, 4, 18) }}>
+        WHAT IF A SOLAR SUPERSTORM
+        <br />
+        HIT TOMORROW?
+      </div>
+      <div style={{ ...mono, fontSize: 30, color: SCN_BLUE, letterSpacing: 5, marginTop: 34, textShadow: shadow, opacity: ramp(f, 14, 28) }}>SCENARIO: EVERY STEP HAS A REAL DATE</div>
+      <div style={{ ...serif, fontSize: 54, color: colors.white, letterSpacing: 4, marginTop: 56, textShadow: shadow, opacity: ramp(f, thanks + 2, thanks + 16) }}>THANKS FOR WATCHING</div>
+    </div>
+  );
+};
+
 /** 137: thanks for watching; then quiet end-screen space (Earth at the left, center and right clear) while the music fades. */
 const Shot137: React.FC = () => {
   const f = useCurrentFrame();
   const end = shotLen(137);
-  const thanks = at(137, "S213");
-  const out = ramp(f, thanks + 90, thanks + 130);
   const sun: V3 = [-0.3, 0.1, -1];
   const cam = camAt({ position: [20, 12, 46], target: [20, 1, 0], fov: 40 }, { position: [22, 12.6, 44], target: [20.6, 1, 0], fov: 40 }, end, f);
-  const shadow = "0 4px 18px rgba(0,0,0,0.8)";
   return (
     <AbsoluteFill style={{ background: "#05070f" }}>
       <AbsoluteFill style={{ opacity: interpolate(f, [0, 12, end - 70, end - 10], [0, 1, 1, 0], C) }}>
@@ -890,15 +905,7 @@ const Shot137: React.FC = () => {
             <AuroraRing lat={64} t={f / 30} red={0.3} o={0.75} />
           </Earth>
         </SpaceCanvas>
-        <div style={{ position: "absolute", left: 640, width: 1210, top: 220, textAlign: "center", opacity: 1 - out }}>
-          <div style={{ ...serif, fontSize: 66, lineHeight: 1.15, color: colors.white, letterSpacing: 3, textShadow: shadow, opacity: ramp(f, 4, 18) }}>
-            WHAT IF A SOLAR SUPERSTORM
-            <br />
-            HIT TOMORROW?
-          </div>
-          <div style={{ ...mono, fontSize: 30, color: SCN_BLUE, letterSpacing: 5, marginTop: 34, textShadow: shadow, opacity: ramp(f, 14, 28) }}>SCENARIO: EVERY STEP HAS A REAL DATE</div>
-          <div style={{ ...serif, fontSize: 54, color: colors.white, letterSpacing: 4, marginTop: 56, textShadow: shadow, opacity: ramp(f, thanks + 2, thanks + 16) }}>THANKS FOR WATCHING</div>
-        </div>
+        <Shot137Lettering f={f} />
       </AbsoluteFill>
     </AbsoluteFill>
   );

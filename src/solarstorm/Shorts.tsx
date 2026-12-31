@@ -3,6 +3,7 @@ import { AbsoluteFill, Composition, interpolate, Sequence, useCurrentFrame } fro
 import { CanvasSize } from "../gimli/three/World";
 import { SolarStormVideo } from "./SolarStormVideo";
 import { SolarCaptions } from "./Captions";
+import { SolarRemake } from "./Remake";
 import { cueFrame, FPS, sentenceEndFrame } from "./data";
 import { fonts } from "./theme";
 
@@ -26,7 +27,13 @@ export const shortSpan = (first: number, last: number, tail = 30) => {
   return { from, to };
 };
 
-type Props = { from: number; to: number; title: readonly string[] };
+/**
+ * `remake`: the picture is the photoreal remake (./Remake.tsx) in place of the flat version. Titan's remake Shorts
+ * (../titan/Shorts.tsx) were rendered the same way, with the full video's sound: render the composition, then replace
+ * its soundtrack with the same span (SPANS) of the finished remake full video (scripts/clip-audio-from-master.sh),
+ * with short fades.
+ */
+type Props = { from: number; to: number; title: readonly string[]; remake?: boolean };
 export const SPANS = SOLAR_SHORTS.map((s) => ({ id: s.id, ...shortSpan(s.first, s.last, s.tail) }));
 
 const Fade: React.FC<{ d: number }> = ({ d }) => {
@@ -35,7 +42,7 @@ const Fade: React.FC<{ d: number }> = ({ d }) => {
   return <AbsoluteFill style={{ background: "#000", opacity: o }} />;
 };
 
-const VerticalShort: React.FC<Props> = ({ from, to, title }) => {
+const VerticalShort: React.FC<Props> = ({ from, to, title, remake }) => {
   const f = useCurrentFrame();
   const d = to - from;
   const k = 1080 / 1920;
@@ -63,9 +70,13 @@ const VerticalShort: React.FC<Props> = ({ from, to, title }) => {
       <div style={{ position: "absolute", top: 580, left: 0, width: 1080, height: 608, overflow: "hidden", boxShadow: "0 20px 60px rgba(0,0,0,0.6)" }}>
         <div style={{ width: 1920, height: 1080, transform: `scale(${k})`, transformOrigin: "0 0", position: "relative" }}>
           <CanvasSize.Provider value={{ width: 1920, height: 1080 }}>
-            <Sequence from={-from} layout="none">
-              <SolarStormVideo endFrame={to + 15} noCaptions />
-            </Sequence>
+            {remake ? (
+              <SolarRemake clips="final" from={from} noCaptions />
+            ) : (
+              <Sequence from={-from} layout="none">
+                <SolarStormVideo endFrame={to + 15} noCaptions />
+              </Sequence>
+            )}
           </CanvasSize.Provider>
         </div>
       </div>
@@ -87,7 +98,10 @@ export const SolarStormShortCompositions: React.FC = () => (
     {SOLAR_SHORTS.map((s) => {
       const { from, to } = shortSpan(s.first, s.last, s.tail);
       return (
-        <Composition key={s.id} id={`SolarStormShort${s.id}Vertical`} component={VerticalShort} durationInFrames={to - from} fps={FPS} width={1080} height={1920} defaultProps={{ from, to, title: s.title }} />
+        <React.Fragment key={s.id}>
+          <Composition id={`SolarStormShort${s.id}Vertical`} component={VerticalShort} durationInFrames={to - from} fps={FPS} width={1080} height={1920} defaultProps={{ from, to, title: s.title }} />
+          <Composition id={`SolarRemakeShort${s.id}Vertical`} component={VerticalShort} durationInFrames={to - from} fps={FPS} width={1080} height={1920} defaultProps={{ from, to, title: s.title, remake: true }} />
+        </React.Fragment>
       );
     })}
   </>

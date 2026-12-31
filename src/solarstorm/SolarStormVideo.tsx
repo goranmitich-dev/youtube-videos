@@ -102,26 +102,9 @@ const musicVolume = (f: number, end: number) => {
 };
 
 
-export const SolarStormVideo: React.FC<{ endFrame: number; noCaptions?: boolean }> = ({ endFrame, noCaptions }) => (
-  <AbsoluteFill style={{ background: "#000" }}>
-    {timeline.shots
-      .filter((s) => s.from < endFrame)
-      .map((s) => {
-        const C = SHOTS[s.n];
-        const next = timeline.shots[timeline.shots.indexOf(s) + 1];
-        const dur = next ? next.from - s.from : s.durationInFrames;
-        return (
-          <Sequence key={s.n} name={`Shot ${s.n}: ${s.visual.slice(0, 40)}`} from={s.from} durationInFrames={dur}>
-            {C ? <C /> : <Placeholder n={s.n} />}
-          </Sequence>
-        );
-      })}
-    <Finish />
-    {noCaptions ? null : (
-      <Sequence name="Captions" layout="none">
-        <SolarCaptions />
-      </Sequence>
-    )}
+/** Everything you hear: narration, sound effects, the reminder and comment lines, and the music. Shared by the photoreal remake (Remake.tsx). */
+export const SolarSound: React.FC<{ endFrame: number }> = ({ endFrame }) => (
+  <>
     {voiceoverSegments
       .filter((s) => s.from < endFrame)
       .map((s, i) => (
@@ -155,6 +138,30 @@ export const SolarStormVideo: React.FC<{ endFrame: number; noCaptions?: boolean 
         </Sequence>
       );
     })}
+  </>
+);
+
+export const SolarStormVideo: React.FC<{ endFrame: number; noCaptions?: boolean }> = ({ endFrame, noCaptions }) => (
+  <AbsoluteFill style={{ background: "#000" }}>
+    {timeline.shots
+      .filter((s) => s.from < endFrame)
+      .map((s) => {
+        const C = SHOTS[s.n];
+        const next = timeline.shots[timeline.shots.indexOf(s) + 1];
+        const dur = next ? next.from - s.from : s.durationInFrames;
+        return (
+          <Sequence key={s.n} name={`Shot ${s.n}: ${s.visual.slice(0, 40)}`} from={s.from} durationInFrames={dur}>
+            {C ? <C /> : <Placeholder n={s.n} />}
+          </Sequence>
+        );
+      })}
+    <Finish />
+    {noCaptions ? null : (
+      <Sequence name="Captions" layout="none">
+        <SolarCaptions />
+      </Sequence>
+    )}
+    <SolarSound endFrame={endFrame} />
   </AbsoluteFill>
 );
 
