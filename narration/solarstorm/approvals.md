@@ -50,8 +50,8 @@
 
 | Date | Pod | Price/hr | Minutes | Cost | Running total |
 |---|---|---|---|---|---|
-| 2026-12-30 20:49– | RTX 4090 ×1, "solar-stills" (id uzk5jpv43gre2t, Secure cloud, 60 GB disk, 48 vCPU, 251 GB RAM; stops itself after 5 hours), started under the standing approval: check stills for the set and chapter builders. Set up by 20:51. Tested before use: 201 quarter-size frames of a finished Titan scene in 39 s and six full-size frames, looked at as a contact sheet and at full size: no noise blocks, no black areas, no render errors | $0.89 | | | |
-| 2026-12-30 23:25–23:46 | RTX 4090 ×1, "solar-previs2" (id kist6nvbrjfmd2, Secure cloud; stops itself after 10 hours), started inside the $10 limit to halve the wait for the previs: six chapters were still queued on the first pod when the last chapter script landed. Ready for SSH in under a minute, set up in 1.2 min. Its first use is the previs of chapters 2 and 8; their clips are checked (bad-frame check and a look at frames across each clip) before they are used. Terminated 23:46 | $0.89 | 21 | $0.31 | |
+| 2026-12-30 20:49–00:06 | RTX 4090 ×1, "solar-stills" (id uzk5jpv43gre2t, Secure cloud, 60 GB disk, 48 vCPU, 251 GB RAM; stops itself after 5 hours), started under the standing approval: check stills for the set and chapter builders. Set up by 20:51. Tested before use: 201 quarter-size frames of a finished Titan scene in 39 s and six full-size frames, looked at as a contact sheet and at full size: no noise blocks, no black areas, no render errors. Used for the builders stills, the previs of 11 chapters, one full-size check frame for each of the 137 shots (all looked at: every label kind and every picture file renders) and a 297-frame rate test. Terminated 00:06 on 2026-12-31 so it would not run idle while the previs waited for the owner | $0.89 | 197 | $2.92 | $2.92 |
+| 2026-12-30 23:25–23:46 | RTX 4090 ×1, "solar-previs2" (id kist6nvbrjfmd2, Secure cloud; stops itself after 10 hours), started inside the $10 limit to halve the wait for the previs: six chapters were still queued on the first pod when the last chapter script landed. Ready for SSH in under a minute, set up in 1.2 min. Its first use is the previs of chapters 2 and 8; their clips are checked (bad-frame check and a look at frames across each clip) before they are used. Terminated 23:46 | $0.89 | 21 | $0.31 | $3.23 |
 
 ## Gate 2: set sheets (sent 21:55, 2026-12-30)
 
@@ -60,6 +60,8 @@ Sent to the owner: `out/solarstorm/r3d/sets/gate2/sets_overview.png` (15 stills,
 Owner's words (21:57, by the button under the question "Do you approve the set stills?"): "Approve the sets"
 
 **Approved.**
+
+Full-size estimate (00:06, 2026-12-31): the rate test ran 297 consecutive full-size frames of five shots in 8.8 minutes on one pod with three render jobs. Scaled by each shot s single-frame time, the 20,862 frames need about 5 pod-hours, about $4.40, plus about $0.90 for four pods setup, encoding and downloads: about $5.30, which would bring the video to about $8.50 of the $10 limit. No pods were running at 00:06 (`runpod.ps1 pods`: "No pods.").
 
 ## Gate 3: 3D previs (sent 23:53, 2026-12-30)
 
