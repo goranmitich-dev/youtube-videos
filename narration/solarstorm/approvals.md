@@ -60,6 +60,8 @@ Sent to the owner: `out/solarstorm/r3d/sets/gate2/sets_overview.png` (15 stills,
 Owner's words (21:57, by the button under the question "Do you approve the set stills?"): "Approve the sets"
 
 **Approved.**
+| 2026-12-31 00:21– | RTX 4090 ×1, "solar-fix" (id 7pkv5h6rxiz9am, Secure cloud), started inside the $10 limit for the test frames of the owner's satellite change (five full-size frames, looked at), then pod 1 of the full-size run: chapters 8 and 2 from 00:30 | $0.89 | | | |
+| 2026-12-31 00:30– | RTX 4090 ×3 for the full-size run under the owner's go-ahead of 00:28: "solar-final2" (id 5e6iggi6e36t2f; chapters 7, 3, 5), "solar-final3" (id k39takk831ory3; chapters 9, 4, 6, 10) at 00:30 and "solar-final4" (id h3k9sssykhko7a; chapters 1, 11, 13, 12) at 00:33 (the first try at 00:30 found no card free). Each set up in about 2 min. Tested before trusting: three early full-size frames from each new pod, looked at as one sheet at 00:38: no noise blocks, no black areas, labels and picture files render | $0.89 each | | | |
 
 Full-size estimate (00:06, 2026-12-31): the rate test ran 297 consecutive full-size frames of five shots in 8.8 minutes on one pod with three render jobs. Scaled by each shot s single-frame time, the 20,862 frames need about 5 pod-hours, about $4.40, plus about $0.90 for four pods setup, encoding and downloads: about $5.30, which would bring the video to about $8.50 of the $10 limit. No pods were running at 00:06 (`runpod.ps1 pods`: "No pods.").
 
