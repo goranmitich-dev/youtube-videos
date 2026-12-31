@@ -207,6 +207,24 @@ Four sets carry the whole video; see playbook §7a.
 | Previs script | `blender/newglenn/previs.sh` | Quarter-size frames of a chapter on the desktop, encoded for the previs composition |
 | Assembly | `src/newglenn/Video.tsx`, `Previs.tsx` | Chapter clips back to back under the cards, title, captions and sound; a previs composition per chapter |
 
+### Photoreal 3D (Blender), whole video: Titan remake (video 15, 2026-12-30)
+
+Four sets; the lab, model table and desk rooms are New Glenn's. Generic throughout: no names, no logos, nobody visible. See playbook §7a.
+
+| Part | Where | Notes |
+|---|---|---|
+| Sequence helper | `blender/titan/seq.py` | New Glenn's `seq.py` pointed at Titan's timeline and captions |
+| Chapter scripts | `blender/titan/ch01.py` … `ch13.py` | One per chapter, 90 scenes in all |
+| Sea set | `blender/titan/sea.py`, `sea_parts.py` | Open water above and below the surface (deep, blue, dusk, morning), marine snow, light shafts, support ship, launch platform, tow, winter parking lot |
+| Liner wreck | `blender/titan/titanic_bow.py` | Bow wreck on the sea floor (242,539 faces) and its table miniature (54,775); call it through `sea_parts.bow()` or `tank.bow_model()` |
+| Submersible and pressure hull | `blender/titan/sub.py`, `hull.py` | Exterior model with a dark window; hull, rings, domes, layered wall and cut sections, same sizes as the pilot |
+| Lab set | `blender/titan/lab.py`, `lab_parts.py` | New Glenn's test lab with the hull, sensor racks, counters, monitors, a pull tester |
+| Model table with a water column | `blender/titan/tank.py`, `tank_models.py` | A tall glass column with a depth scale replaces every flat depth diagram; small models (press, gauge, truck, scale hulls, ships) |
+| Desk papers | `blender/titan/papers.py` | Cards, quotes, checklists, calendars, badges, books, plots on New Glenn's desk |
+| Stills and previs | `blender/titan/previs.sh`, `slot.sh`, `podrender.sh`, `podprevis.sh`; `blender/cloud/pod_still.sh`, `pod_queue.sh`, `fontfix.py` | Desktop builds with a memory limit; stills and the quarter-size previs rendered on a pod as chapters are queued |
+| Full-size run | `blender/titan/podfinal.sh`, `clipcheck.sh` | Up to four pods: setup, one check frame per shot, run, status, fetch; clips checked for jumps off a cut |
+| Assembly | `src/titan/Remake.tsx`, `src/titan/Shorts.tsx` | `TitanRemake`, `TitanRemakePrevis` (and per chapter), `TitanRemakeShort<Id>Vertical` |
+
 ## 4. 2D components
 
 Newest and best to copy: `grid/ui.tsx` (superset of vasa/gimli ui.tsx and the one later videos import), `soyuz11/shots/common.tsx` and `kit.tsx` (identical in molasses), `soyuz11/shots/parts.tsx`, `surfside/shots/cards.tsx`.
