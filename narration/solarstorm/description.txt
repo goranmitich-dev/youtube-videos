@@ -18,9 +18,9 @@ Chapters
 4:34 Satellites and GPS
 5:43 The current in the ground
 7:28 How bad would it get?
-8:45 The storm that missed, 2012
-9:16 Four fixes
-10:15 The same night, replayed
+8:44 The storm that missed, 2012
+9:15 Four fixes
+10:14 The same night, replayed
 
 Sources
 - Lloyd's and AER (2013), "Solar storm risk to the North American electric grid": https://www.lloyds.com/insights/risk-reports/solar-storm
