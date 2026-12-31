@@ -51,3 +51,9 @@
 | Date | Pod | Price/hr | Minutes | Cost | Running total |
 |---|---|---|---|---|---|
 | 2026-12-30 20:49– | RTX 4090 ×1, "solar-stills" (id uzk5jpv43gre2t, Secure cloud, 60 GB disk, 48 vCPU, 251 GB RAM; stops itself after 5 hours), started under the standing approval: check stills for the set and chapter builders. Set up by 20:51. Tested before use: 201 quarter-size frames of a finished Titan scene in 39 s and six full-size frames, looked at as a contact sheet and at full size: no noise blocks, no black areas, no render errors | $0.89 | | | |
+
+## Gate 2: set sheets (sent 21:55, 2026-12-30)
+
+Sent to the owner: `out/solarstorm/r3d/sets/gate2/sets_overview.png` (15 stills, one or two per set) and his four showpieces at full size (magnetic bubble, city lights, telegraph sparks, red-hot transformer). Told with them: Québec's night lights are raised to twice NASA's strength; the telegraph sparks shot dims the room (a bright-room version exists); map geography is schematic except coasts and borders; the Sun stills are half size (its builder's report was still due); motion was checked in stills only.
+
+Owner's words: (waiting)
