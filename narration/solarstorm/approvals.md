@@ -51,6 +51,7 @@
 | Date | Pod | Price/hr | Minutes | Cost | Running total |
 |---|---|---|---|---|---|
 | 2026-12-30 20:49– | RTX 4090 ×1, "solar-stills" (id uzk5jpv43gre2t, Secure cloud, 60 GB disk, 48 vCPU, 251 GB RAM; stops itself after 5 hours), started under the standing approval: check stills for the set and chapter builders. Set up by 20:51. Tested before use: 201 quarter-size frames of a finished Titan scene in 39 s and six full-size frames, looked at as a contact sheet and at full size: no noise blocks, no black areas, no render errors | $0.89 | | | |
+| 2026-12-30 23:25– | RTX 4090 ×1, "solar-previs2" (id kist6nvbrjfmd2, Secure cloud; stops itself after 10 hours), started inside the $10 limit to halve the wait for the previs: six chapters were still queued on the first pod when the last chapter script landed. Ready for SSH in under a minute, set up in 1.2 min. Its first use is the previs of chapters 2 and 8; their clips are checked (bad-frame check and a look at frames across each clip) before they are used | $0.89 | | | |
 
 ## Gate 2: set sheets (sent 21:55, 2026-12-30)
 

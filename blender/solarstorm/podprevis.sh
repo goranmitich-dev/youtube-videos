@@ -9,7 +9,7 @@
 # Needs out/solarstorm/r3d/pod.env (POD_HOST, POD_PORT). Chapters render one after another on the pod (pod_queue.sh).
 set -u
 cd "$(dirname "$0")/../.."
-. out/solarstorm/r3d/pod.env
+. "${PODENV:-out/solarstorm/r3d/pod.env}"
 O="-i $HOME/.ssh/runpod_ed25519 -o StrictHostKeyChecking=accept-new -o ConnectTimeout=20 -o LogLevel=ERROR"
 H="root@$POD_HOST"
 E="/workspace/e2f"
