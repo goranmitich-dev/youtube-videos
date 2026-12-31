@@ -74,6 +74,8 @@
 
 - 2026-12-31 14:55: **description line approved.** Asked: "Should the written comment line in the three descriptions change to match?" (Titan, Solar Superstorm, New Glenn). The owner: "Change descriptions". Line 35 of `description.txt` now ends "Drop me a comment. I'd love to hear from you." (was "I love to hear from viewers."); nothing else in the file changed. Copied to both `15 Titan` folders 14:56, each checked identical to the repo file. Nothing uploaded.
 
+- 2026-12-31 15:00: **full video with the new comment line approved.** Asked, at the end of the report on the descriptions: "Still waiting on you: your look at the finished Solar Superstorm video and Shorts, and at the new Titan and New Glenn files." The owner: "they all look good". Read as approval of the Titan full video now in both `15 Titan` folders (the 06:54 file). Nothing uploaded; the owner uploads by hand.
+
 ### RunPod (remake)
 
 - 2026-12-30, owner, typed (as recorded by the New Glenn session, in answer to "What limit do you want for Titan?"): "Set up the Titan session, $10 pod budget". Read by that session as a standing approval for RTX 4090 pods at or under $1.00 an hour, at most four at once, up to $10 in all for Titan, previs included. Asked the owner to confirm this reading before the first pod start.
