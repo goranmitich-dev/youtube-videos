@@ -56,4 +56,6 @@
 
 Sent to the owner: `out/solarstorm/r3d/sets/gate2/sets_overview.png` (15 stills, one or two per set) and his four showpieces at full size (magnetic bubble, city lights, telegraph sparks, red-hot transformer). Told with them: Québec's night lights are raised to twice NASA's strength; the telegraph sparks shot dims the room (a bright-room version exists); map geography is schematic except coasts and borders; the Sun stills are half size (its builder's report was still due); motion was checked in stills only.
 
-Owner's words: (waiting)
+Owner's words (21:57, by the button under the question "Do you approve the set stills?"): "Approve the sets"
+
+**Approved.**
