@@ -250,6 +250,8 @@ def scene_desk_scenario(scene):
 # ============================================================================= earth_night: shot 6
 
 
+FALLERS_KEY, FALLERS_FILL, FALLERS_GROW = 3.0, 1.5, 1.6    # the last: each satellite drawn larger, its place and streak unchanged
+#                      # times the first version of the satellites' own light
 SAT_SCALE = 0.032                                          # scene units for a meter of craft.py: far larger than life
 
 
@@ -291,9 +293,13 @@ def scene_earth_night(scene):
     for o in F["sats"]:
         lit.objects.link(o)
         o.visible_shadow = False
-    lamp = e2f.area_light("fallers_sun", p + m.to_3x3() @ Vector((-2.0, 2.2, 2.4)), p, (0.8, 0.8), 260.0, (1.0, 0.94, 0.86), col)
-    lamp.visible_camera = False
-    lamp.light_linking.receiver_collection = lit
+        o.scale = (FALLERS_GROW,) * 3
+    # the owner asked for them brighter (2026-12-31: "too dark to make out any details"): a stronger key and a fill from the camera side
+    lamp = e2f.area_light("fallers_sun", p + m.to_3x3() @ Vector((-2.0, 2.2, 2.4)), p, (0.8, 0.8), 260.0 * FALLERS_KEY, (1.0, 0.94, 0.86), col)
+    fill = e2f.area_light("fallers_fill", p + m.to_3x3() @ Vector((1.2, -0.6, 3.4)), p, (1.6, 1.6), 260.0 * FALLERS_FILL, (0.82, 0.90, 1.0), col)
+    for lt in (lamp, fill):
+        lt.visible_camera = False
+        lt.light_linking.receiver_collection = lit
     real, year, what = s.text.split(" · ")
     w1, w2 = what.split(" UNDER ")
     words(cam, s.a, [(real, s.a, GOLD), (year, s.a + 2, None), (w1, W("blackout"), None), ("UNDER " + w2, W("under"), None)], -0.82, 0.39, 0.082, 1.0, E["col"], "quebec", hide=b.f - 1)

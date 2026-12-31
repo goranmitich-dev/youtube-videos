@@ -1,6 +1,6 @@
-"""Solar Superstorm (video 16), chapter 13 "Thanks for watching": shots 133-137, video frames 19597-20861.
+"""Solar Superstorm (video 16), chapter 13 "Thanks for watching": shots 133-137, video frames 19567-20831.
 
-Frames here are chapter-local (0 = video frame 19597; see seq.py). Three scenes, one .blend each:
+Frames here are chapter-local (0 = video frame 19567; see seq.py). Three scenes, one .blend each:
   sun_calm   SPACE, the quiet Sun with a small new spot group, slowly turning; slow push          shot 133
   desk_dawn  DESK at dawn: the empty chair, the closed binder, the mug; the words on a standing
              card, then the camera drifts back under the like and comment cards: ONE camera       shots 134, 135, 136

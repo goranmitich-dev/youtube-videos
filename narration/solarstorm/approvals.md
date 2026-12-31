@@ -73,4 +73,18 @@ Told to the owner with it:
 - Changed on purpose: Québec's night lights doubled; map geography is schematic except coasts and borders; the telegraph sparks use the dimmed room; shot 130 shows satellites as points in the barn's sky.
 - The picture is quarter size, so it is soft and grainy; that is the previs, not the final look.
 
-Owner's words: (waiting)
+Owner's words (00:19, 2026-12-31, typed after choosing "I have changes"): "at about 32 seconds in, where you talk about satellites falling out of orbit, the satellites are too dark to make out any details. Brighten those up a little bit. at about 3:30 Change the call to action slightly to address the viewer (singular) directly. Rather than saying that "I love to hear from our viewers", just say "I'd love to hear from you.!"  Update that for all future CTAs in the mid-roll and at the end as well...repeating again around 11:11. Also, at 8 minutes and 43 seconds, to about 8 minutes 45 seconds, the Pause (no narration and little compelling video change) there is a bit too long. Cut it in about half."
+
+Three changes asked for; made as listed below.
+
+1. Satellites at 0:32 (shot 6): their own light made stronger in `ch01.py`.
+2. Comment line: re-recorded as "Have a question about this video, or an idea for our next video? Drop me a comment! I'd love to hear from you!" (6.16 s; the old clip was 6.72 s). It plays twice, in the mid-video hold and before the end card. Asked first with the cost ("about 60 credits, about 1 cent"); the owner's answer (00:21): "Yes, record it". Spent: 55 credits (about $0.01), eleven_v4, voice Davith, one take, flow `FUWo5GBCQHw8Zxuhf4lA`. The old clip is kept in `out/solarstorm/tts-new/comment-old.mp3`. The wording is also the rule for future videos (playbook).
+3. Pause after "A very bad year" (8:43): 2 s cut to 1 s (`hold_seconds` in `shots-v2.json`); the timeline was rebuilt: 20,832 frames, 11:34.4, every shot after it 30 frames earlier.
+
+Shown to the owner: a full-size still of shot 6 with the brighter satellites, and the new comment clip.
+
+Owner's words (00:28, 2026-12-31, spoken on the voice call and passed on as a message): "Based on the stills I'm seeing and the um, audio for the changed call to action, I approve of all of the changes on this list. So you can go ahead and proceed all the way through. To doing the full render and making the remaking the five shorts, and releasing the files. You're approved to go all the way through the end. I want to come back and see everything finished. Any questions?"
+
+**Approved: the previs with the three changes, and a go-ahead through the full-size render, the five Shorts and the release files without stopping at gates 4 and 5.** The $10 pod limit stands: if the pods head past it, stop and ask.
+
+After the owner's still, each falling satellite was also drawn 1.6 times larger (its place and streak unchanged) with the light a little softer (3 times the first version, not 4), so the details read; to be pointed out with the finished video.

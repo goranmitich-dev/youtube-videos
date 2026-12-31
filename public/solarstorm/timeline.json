@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "durationInFrames": 20862,
+ "durationInFrames": 20832,
  "pauses": [
   {
    "voiceoverAt": 41.085,
@@ -19,23 +19,23 @@
   },
   {
    "voiceoverAt": 506.344,
-   "seconds": 2,
+   "seconds": 1,
    "videoFrame": 15706
   },
   {
    "voiceoverAt": 632.353,
    "seconds": 1.5,
-   "videoFrame": 19547
+   "videoFrame": 19517
   },
   {
    "voiceoverAt": 645.386,
    "seconds": 7.5,
-   "videoFrame": 19983
+   "videoFrame": 19953
   },
   {
    "voiceoverAt": 646.466,
    "seconds": 21,
-   "videoFrame": 20240
+   "videoFrame": 20210
   }
  ],
  "shots": [
@@ -1432,7 +1432,7 @@
    "visual": "Two lines of type, the second landing on its words; hold, music only.",
    "text": "NOT THE END OF THE WORLD · A VERY BAD YEAR",
    "from": 15629,
-   "durationInFrames": 148,
+   "durationInFrames": 118,
    "beats": []
   },
   {
@@ -1442,7 +1442,7 @@
    "type": "2D",
    "visual": "Top view of Earth's orbit around the Sun, Earth on its path. REAL tag.",
    "text": "REAL · JULY 23, 2012",
-   "from": 15777,
+   "from": 15747,
    "durationInFrames": 141,
    "beats": []
   },
@@ -1453,7 +1453,7 @@
    "type": "2D",
    "visual": "A CLOUD leaves the Sun and sweeps across the orbit line.",
    "text": "AT LEAST AS STRONG AS 1859",
-   "from": 15919,
+   "from": 15889,
    "durationInFrames": 169,
    "beats": [
     {
@@ -1470,7 +1470,7 @@
    "type": "2D",
    "visual": "A small spacecraft on the orbit takes the hit; its readout spikes.",
    "text": "A NASA SPACECRAFT MEASURED IT",
-   "from": 16088,
+   "from": 16058,
    "durationInFrames": 110,
    "beats": []
   },
@@ -1481,7 +1481,7 @@
    "type": "2D",
    "visual": "Quote card with source line; the orbit rewinds one week so Earth sits in the path.",
    "text": "\"ONE WEEK EARLIER, EARTH WOULD HAVE BEEN IN THE LINE OF FIRE\" · D. Baker, via NASA (2014)",
-   "from": 16197,
+   "from": 16167,
    "durationInFrames": 222,
    "beats": []
   },
@@ -1492,7 +1492,7 @@
    "type": "2D",
    "visual": "A probability dial headed HOW OFTEN?; on the numbers it shades a band.",
    "text": "ESTIMATES: ABOUT 1% TO 12% PER DECADE",
-   "from": 16419,
+   "from": 16389,
    "durationInFrames": 280,
    "beats": [
     {
@@ -1509,7 +1509,7 @@
    "type": "2D",
    "visual": "A calendar invite card: SOLAR STORM · TOMORROW 4:00 a.m. · ACCEPT / DECLINE.",
    "text": "A DISASTER WITH A CALENDAR INVITE",
-   "from": 16700,
+   "from": 16670,
    "durationInFrames": 147,
    "beats": []
   },
@@ -1520,7 +1520,7 @@
    "type": "3D",
    "visual": "Headed 1 · WATCH THE SUN. A weather satellite with a coronagraph disk photographs a cloud leaving the Sun.",
    "text": "1 · WATCH THE SUN · A NEW CAMERA",
-   "from": 16846,
+   "from": 16816,
    "durationInFrames": 151,
    "beats": []
   },
@@ -1531,7 +1531,7 @@
    "type": "3D",
    "visual": "A new spacecraft holding station at the lookout point.",
    "text": "A NEW SPACECRAFT, A MILLION MILES OUT",
-   "from": 16997,
+   "from": 16967,
    "durationInFrames": 208,
    "beats": [
     {
@@ -1548,7 +1548,7 @@
    "type": "2D",
    "visual": "Headed 2 · HAVE THE PLAN. CONSOLE: the STORM PROCEDURE binder, and beside it a study report: 100-YEAR STORM vs OUR SYSTEM.",
    "text": "REQUIRED: STORM PROCEDURES + A ONCE-A-CENTURY STORM STUDY",
-   "from": 17205,
+   "from": 17175,
    "durationInFrames": 280,
    "beats": []
   },
@@ -1559,7 +1559,7 @@
    "type": "2D",
    "visual": "Headed 3 · BLOCK THE CURRENT. XFMR cutaway: a box on the neutral lead; the gold current stops at it while the blue AC is untouched.",
    "text": "A BLOCKER ON THE GROUND CONNECTION",
-   "from": 17485,
+   "from": 17455,
    "durationInFrames": 215,
    "beats": []
   },
@@ -1570,7 +1570,7 @@
    "type": "2D",
    "visual": "MAP: one pin in Wisconsin. REAL tag.",
    "text": "REAL · 2015 · WISCONSIN",
-   "from": 17700,
+   "from": 17670,
    "durationInFrames": 180,
    "beats": [
     {
@@ -1587,7 +1587,7 @@
    "type": "3D",
    "visual": "Headed 4 · KEEP SPARES. Three smaller transformers on road trailers arriving at a substation; a stopwatch. REAL tag.",
    "text": "REAL · 2012 · EMERGENCY TRANSFORMERS BY ROAD",
-   "from": 17880,
+   "from": 17850,
    "durationInFrames": 212,
    "beats": []
   },
@@ -1598,7 +1598,7 @@
    "type": "3D",
    "visual": "Close on the stopwatch as it stops; the units energize.",
    "text": "5 DAYS · 10 HOURS · 10 MINUTES",
-   "from": 18092,
+   "from": 18062,
    "durationInFrames": 90,
    "beats": []
   },
@@ -1609,7 +1609,7 @@
    "type": "2D",
    "visual": "Two bars: 5 DAYS vs 2 YEARS.",
    "text": "COMPARED WITH 2 YEARS",
-   "from": 18182,
+   "from": 18152,
    "durationInFrames": 70,
    "beats": []
   },
@@ -1620,7 +1620,7 @@
    "type": "2D",
    "visual": "MAP of Québec again; series-compensation symbols appear along the long lines.",
    "text": "REAL · AFTER 1989 · QUÉBEC REBUILT ITS PROTECTION",
-   "from": 18252,
+   "from": 18222,
    "durationInFrames": 227,
    "beats": [
     {
@@ -1637,7 +1637,7 @@
    "type": "2D",
    "visual": "The CLOCK rewinds to 10:04; a REPLAY tag joins the SCENARIO tag; the four fixes sit as small checked icons.",
    "text": "SCENARIO · REPLAY · WITH THE FIXES",
-   "from": 18479,
+   "from": 18449,
    "durationInFrames": 100,
    "beats": []
   },
@@ -1648,7 +1648,7 @@
    "type": "3D",
    "visual": "SUN3D flash again, quick.",
    "text": "10:04 a.m. · THE FLARE",
-   "from": 18579,
+   "from": 18549,
    "durationInFrames": 146,
    "beats": [
     {
@@ -1665,7 +1665,7 @@
    "type": "2D",
    "visual": "CONSOLE: binder open; GRID load bars lowered.",
    "text": "12:30 p.m. · FORECAST · MAINTENANCE CANCELED · SLACK ADDED",
-   "from": 18725,
+   "from": 18695,
    "durationInFrames": 147,
    "beats": []
   },
@@ -1676,7 +1676,7 @@
    "type": "2D",
    "visual": "The compass locks south; 15-minute bar.",
    "text": "3:40 a.m. · SOUTH · 15 MINUTES",
-   "from": 18872,
+   "from": 18842,
    "durationInFrames": 86,
    "beats": []
   },
@@ -1687,7 +1687,7 @@
    "type": "2D",
    "visual": "GRID: the long lines already gray and open; blockers on the transformer neutrals stop the gold current.",
    "text": "LONG LINES ALREADY OFF · BLOCKERS WORKING",
-   "from": 18958,
+   "from": 18928,
    "durationInFrames": 130,
    "beats": []
   },
@@ -1698,7 +1698,7 @@
    "type": "3D",
    "visual": "NIGHT3D: aurora over the town, every window and streetlight still on.",
    "text": "4:00 a.m. · RED AND GREEN FROM MAINE TO MEXICO",
-   "from": 19088,
+   "from": 19058,
    "durationInFrames": 131,
    "beats": []
   },
@@ -1709,7 +1709,7 @@
    "type": "3D",
    "visual": "Orbit dots climbing; a few end.",
    "text": "SATELLITES CLIMB · A FEW ARE LOST",
-   "from": 19220,
+   "from": 19190,
    "durationInFrames": 153,
    "beats": [
     {
@@ -1726,7 +1726,7 @@
    "type": "3D",
    "visual": "Morning over the same town: lights on, a TV in a window showing aurora photos.",
    "text": "MORNING · THE NEWS IS THE PICTURES",
-   "from": 19372,
+   "from": 19342,
    "durationInFrames": 136,
    "beats": []
   },
@@ -1737,7 +1737,7 @@
    "type": "2D kinetic",
    "visual": "One line of type over the morning sky.",
    "text": "BORING IS THE GOAL",
-   "from": 19508,
+   "from": 19478,
    "durationInFrames": 89,
    "beats": []
   },
@@ -1748,7 +1748,7 @@
    "type": "3D",
    "visual": "SUN3D, calm, slowly turning; a faint new sunspot group rotating into view.",
    "text": "THE SUN WILL DO THIS AGAIN",
-   "from": 19597,
+   "from": 19567,
    "durationInFrames": 98,
    "beats": []
   },
@@ -1759,7 +1759,7 @@
    "type": "2D",
    "visual": "CONSOLE at dawn: empty chairs, a quiet wall display, a coffee cup.",
    "text": "THE PEOPLE WHOSE JOB IS THAT YOU NEVER HEAR ABOUT IT",
-   "from": 19695,
+   "from": 19665,
    "durationInFrames": 221,
    "beats": []
   },
@@ -1770,7 +1770,7 @@
    "type": "2D",
    "visual": "Like-and-subscribe card with the click demo.",
    "text": "LIKE & SUBSCRIBE",
-   "from": 19916,
+   "from": 19886,
    "durationInFrames": 67,
    "beats": []
   },
@@ -1781,7 +1781,7 @@
    "type": "2D",
    "visual": "Comment card (clip comment.mp3, 6.72 s): a comment box types itself and is posted.",
    "text": "QUESTION? IDEA FOR THE NEXT VIDEO? DROP ME A COMMENT",
-   "from": 19983,
+   "from": 19953,
    "durationInFrames": 231,
    "beats": []
   },
@@ -1792,7 +1792,7 @@
    "type": "End card",
    "visual": "The aurora over the town, then 20 s of plain end-screen space with the music fading.",
    "text": "WHAT IF A SOLAR SUPERSTORM HIT TOMORROW? · SCENARIO: EVERY STEP HAS A REAL DATE · THANKS FOR WATCHING",
-   "from": 20214,
+   "from": 20184,
    "durationInFrames": 649,
    "beats": []
   }

@@ -1,7 +1,7 @@
 """Solar Superstorm (video 16, photoreal remake), chapter 12 "The same night, replayed": shots 124-132, video frames
-18479-19596 (1118 frames).
+18449-19566 (1118 frames).
 
-Frames here are chapter-local (0 = video frame 18479; see seq.py). Six scenes, one .blend each:
+Frames here are chapter-local (0 = video frame 18449; see seq.py). Six scenes, one .blend each:
   desk_replay   DESK, the clock runs back to 10:04; the open binder and the bulletin; compass and timer   shots 124, 126, 127
   sun_replay    SPACE, the flash again from the other side of the spot group, the cloud leaving           shot 125
   tab_grid      TABLE, the model grid: long lines gray and open, the ground current stops at the blockers  shot 128

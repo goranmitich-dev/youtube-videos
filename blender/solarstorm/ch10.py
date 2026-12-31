@@ -1,7 +1,7 @@
 """Solar Superstorm (video 16, photoreal remake), chapter 10 "The storm that missed, 2012": shots 109-113, video
-frames 15777-16699 (923 frames).
+frames 15747-16669 (923 frames).
 
-Frames here are chapter-local (0 = video frame 15777; see seq.py). Two scenes, one .blend each:
+Frames here are chapter-local (0 = video frame 15747; see seq.py). Two scenes, one .blend each:
   tab_orrery   TABLE, the brass orrery                                              shots 109-112 (showpiece)
                  109  from above: the Earth is cranked along its ring to July 23, 2012; an enamel plate, the date drawn out from under it
                  110  the wedge of light leaves the Sun and crosses the ring; the Earth is a third of the ring away

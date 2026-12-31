@@ -1,7 +1,7 @@
-"""Solar Superstorm (video 16, photoreal remake), chapter 11 "Four fixes": shots 114-123, video frames 16700-18478
+"""Solar Superstorm (video 16, photoreal remake), chapter 11 "Four fixes": shots 114-123, video frames 16670-18448
 (1779 frames).
 
-Frames here are chapter-local (0 = video frame 16700; see seq.py). Eight scenes, one .blend each:
+Frames here are chapter-local (0 = video frame 16670; see seq.py). Eight scenes, one .blend each:
   desk_invite    DESK, the calendar invite; the binder and the study report; the two-bar card   shots 114, 117, 122
   space_weather  SPACE, the weather satellite's coronagraph, the Sun with a cloud leaving it     shot 115
   space_newlook  SPACE, the new lookout craft in the sunlight, the Earth a small disk far off    shot 116

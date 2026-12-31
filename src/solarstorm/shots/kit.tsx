@@ -21,7 +21,11 @@ export { PostMortem, Svg, T, Draw } from "../../keybridge/shots/kb";
 export { BlackTag, Line, FadeIn, Layer, Zoom, Box, Arrow, Stopwatch } from "../../max737/shots/kit";
 export { Stamp } from "../../orbit/ui";
 export { TagAt, Cap, Hdr, QDoc, Cover, Row, CheckBox, CalStrip, Sticker, Pane, Seats, count } from "../../titan/shots/kit";
-export { PCard, Big, CommentCard } from "../../titan/shots/bits";
+export { PCard, Big } from "../../titan/shots/bits";
+import { CommentCard as CommentCardBase } from "../../titan/shots/bits";
+import { commentWord as solarCommentWord } from "../remind";
+/** The comment card, timed to this video's own recording of the line (public/solarstorm/comment.mp3). */
+export const CommentCard: React.FC<{ g: number }> = ({ g }) => <CommentCardBase g={g} word={solarCommentWord} />;
 export { LikeSubscribe } from "../../gimli/shots/Chapter4";
 export { ramp };
 
