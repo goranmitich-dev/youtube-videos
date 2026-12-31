@@ -6,18 +6,22 @@ Started 2026-12-31 15:07 on the desktop (`Mitich_Home`), branch `claude/gpsdown-
 
 | Stage | From | To | Minutes | Notes |
 |---|---|---|---|---|
+| 1: plan and pod limit | 15:14 | 15:27 | 13 | 0 (sets, storyboard, chapter brief went on) |
 | Reading (playbook, the two remake logs, hand-over note, the video as it stands) | 15:07 | 15:12 | 5 | |
 | Plan: sets, showpieces, pod estimate; posted in chat | 15:10 | 15:14 | 4 | Written file at 15:20 |
 | Scaffolding (`blender/gpsdown/seq.py`, drivers, pod scripts, 225 reference frames) | 15:10 | 15:18 | 8 | Chapters scripted in parts this time: 22 part files, gray placeholder for a missing part |
 | Remake compositions and cards (helper, Sonnet) | 15:14 | 15:19 | 5 | Card stills compared with the old video at four frames by me |
 | Set builders (20 helpers: 18 Opus, 2 Sonnet), desktop only | 15:19 | | | Started before the plan's approval, as on Titan and Solar |
 | 3D storyboard, shot by shot (`storyboard-3d.md`) | 15:19 | 15:21 | 2 | |
-| **Wait: gate 1 (plan, pod limit, NASA pictures, wording)** | 15:14 | | | |
+| **Wait: gate 1 (plan, pod limit, NASA pictures, wording)** | 15:14 | 15:27 | 13 | Plan and $12 limit approved by the button; NASA pictures and wording not answered |
+| Stills pod: start, setup, test | 15:27 | 15:41 | 14 | Start to SSH under a minute; setup 5.8 min (Solar: 47 s); the six test frames waited 5 min behind the set builders' stills, because `pod.env` was written before the test: next time test first through a private env file |
+| Chapter scripts (22 part builders: 17 Opus, 5 Sonnet) | 15:43 | | | Started as soon as every set module existed as a file, 24 min after the set builders, without waiting for the sets to be finished |
 
 ## Waiting on the owner
 
 | Gate | Asked | Answered | Minutes | Idle minutes |
 |---|---|---|---|---|
+| 1: plan and pod limit | 15:14 | 15:27 | 13 | 0 (sets, storyboard, chapter brief went on) |
 
 ## Pods
 
