@@ -6,3 +6,7 @@ started,machine,host,cores,step,concurrency,seconds,units,unit,rate,status,comma
 2026-12-31 17:23,desktop,Mitich_Home,20,previs-queue-ch09,,308.6,,,,ok,"bash blender/gpsdown/podprevis.sh ch09"
 2026-12-31 17:28,desktop,Mitich_Home,20,previs-queue-6ch,,34.3,,,,ok,"bash blender/gpsdown/podprevis.sh ch02 ch04 ch06 ch07 ch08 ch11"
 2026-12-31 17:38,desktop,Mitich_Home,20,previs-queue-ch05,,18.2,,,,ok,"bash blender/gpsdown/podprevis.sh ch05"
+2026-12-31 17:44,desktop,Mitich_Home,20,previs-queue-ch01-03,,23.6,,,,ok,"bash blender/gpsdown/podprevis.sh ch01 ch03"
+2026-12-31 18:40,desktop,Mitich_Home,20,final-setup-pod1,,316.8,,,,ok,"bash blender/gpsdown/podfinal.sh 1 setup"
+2026-12-31 18:39,desktop,Mitich_Home,20,previs-assemble,12,356.8,25321,frames,71.0 fps,ok,"npx remotion render GpsRemakePrevis out/gpsdown-remake-previs.mp4 --concurrency=12 --scale=0.5 --log=error"
+2026-12-31 18:46,desktop,Mitich_Home,20,previs-phone-copy,,32.3,,,,ok,"ffmpeg -nostdin -v error -y -i out/gpsdown-remake-previs.mp4 -vf scale=640:360 -c:v libx264 -preset slow -b:v 205k -maxrate 420k -bufsize 1200k -c:a aac -b:a 56k -ac 2 -movflags +faststart out/gpsdown-remake-previs-360p.mp4"

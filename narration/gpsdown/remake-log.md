@@ -6,8 +6,6 @@ Started 2026-12-31 15:07 on the desktop (`Mitich_Home`), branch `claude/gpsdown-
 
 | Stage | From | To | Minutes | Notes |
 |---|---|---|---|---|
-| 1: plan and pod limit | 15:14 | 15:27 | 13 | 0 (sets, storyboard, chapter brief went on) |
-| 2: set stills | 16:58 | 17:02 | 4 | 0 (chapter scripts went on) |
 | Reading (playbook, the two remake logs, hand-over note, the video as it stands) | 15:07 | 15:12 | 5 | |
 | Plan: sets, showpieces, pod estimate; posted in chat | 15:10 | 15:14 | 4 | Written file at 15:20 |
 | Scaffolding (`blender/gpsdown/seq.py`, drivers, pod scripts, 225 reference frames) | 15:10 | 15:18 | 8 | Chapters scripted in parts this time: 22 part files, gray placeholder for a missing part |
@@ -16,7 +14,10 @@ Started 2026-12-31 15:07 on the desktop (`Mitich_Home`), branch `claude/gpsdown-
 | 3D storyboard, shot by shot (`storyboard-3d.md`) | 15:19 | 15:21 | 2 | |
 | **Wait: gate 1 (plan, pod limit, NASA pictures, wording)** | 15:14 | 15:27 | 13 | Plan and $12 limit approved by the button; NASA pictures and wording not answered |
 | Stills pod: start, setup, test | 15:27 | 15:41 | 14 | Start to SSH under a minute; setup 5.8 min (Solar: 47 s); the six test frames waited 5 min behind the set builders' stills, because `pod.env` was written before the test: next time test first through a private env file |
-| Chapter scripts (22 part builders: 17 Opus, 5 Sonnet) | 15:43 | | | Started as soon as every set module existed as a file, 24 min after the set builders, without waiting for the sets to be finished |
+| Chapter scripts (22 part builders: 17 Opus, 5 Sonnet) | 15:43 | 17:43 | 120 | Started as soon as every set module existed as a file, 24 min after the set builders, without waiting for the sets to be finished | First report 16:54, last 17:43. Most of each builder's two hours was waiting for a Blender slot or a pod upload, not writing: next time more slots or stills built on the pod. Four fix rounds by me after the sheets (shots 82, 113, 114, 178/182/184), each 3 to 7 min. |
+| **Wait: gate 2 (set stills)** | 16:58 | 17:02 | 4 | Approved by the button; chapter scripts went on meanwhile |
+| Previs on the pod (quarter size, 8 samples) | 17:06 | 18:39 | 93 | Chapter 12 first as the end-to-end test: 1,271 frames in 2 min. Tag colors deepened at 17:43 after a swatch test, so the first four chapters were rendered twice. All twelve chapters in one queue run took about 50 min on one pod with three renderers (about 8.4 frames a second); waiting for the last parts took the rest |
+| Previs assembly (Remotion, half size), phone copy, frame and card checks, flicker check | 18:39 | 18:49 | 10 | 5.9 min render at 71 frames a second; 360p copy 27 MiB |
 
 ## Waiting on the owner
 
@@ -24,6 +25,7 @@ Started 2026-12-31 15:07 on the desktop (`Mitich_Home`), branch `claude/gpsdown-
 |---|---|---|---|---|
 | 1: plan and pod limit | 15:14 | 15:27 | 13 | 0 (sets, storyboard, chapter brief went on) |
 | 2: set stills | 16:58 | 17:02 | 4 | 0 (chapter scripts went on) |
+| 3: previs | 18:49 | | | |
 
 ## Pods
 
