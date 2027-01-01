@@ -26,7 +26,7 @@ Started 2026-12-31 15:07 on the desktop (`Mitich_Home`), branch `claude/gpsdown-
 |---|---|---|---|---|
 | 1: plan and pod limit | 15:14 | 15:27 | 13 | 0 (sets, storyboard, chapter brief went on) |
 | 2: set stills | 16:58 | 17:02 | 4 | 0 (chapter scripts went on) |
-| 3: previs | 18:49 | | | |
+| 3: previs (and the go-ahead through release) | 19:02 | 19:49 | 47 | 47 (nothing could go on: the full render needs the approval; the pod was terminated at 19:01) |
 
 ## Pods
 
@@ -34,4 +34,11 @@ See the RunPod table in `approvals.md`.
 
 ## What to change for 737 MAX
 
-(filled in at the end)
+1. **Build the set stills on the pod from the first minute.** Twenty set builders were done writing by about 15:50 and then waited an hour for three GPU slots, 50 MB scene uploads over the home line and eight desktop Blender slots. Start the stills pod with the set builders, let each builder run its own script on the pod (upload the script, not the built scene), and give the pod five or six render slots.
+2. **Test the pod before its address file exists.** The six test frames waited five minutes behind the builders' stills because `pod.env` was written first. Test through a private file, then publish it.
+3. **Decide the on-screen word system in the brief, with a swatch test under AgX, before any builder starts:** tag colors on black, on sky and on a bright desk; the day bar's size and when it shows; numbers that lead a line. Here the tag colors changed at 17:43 (four chapters rendered twice) and the ink color and the fix numbers changed after the previs.
+4. **Chapters in parts worked; keep it.** 22 part files for 12 chapters let the long chapters finish with the short ones (first report 16:54, last 17:43; Solar's long chapters took 80 to 102 min each). Give each part its own plan file: two runs of the same chapter overwrote `chNN_plan.json`.
+5. **Upload only the video's folder to the pod** (`podprevis.sh` now does; `FULL=1` for all of `blender/`).
+6. **Use fonts the pod has.** The Windows handwriting font is missing there, so handwriting fell back to slanted print. Pick a font that ships with Blender or upload one that may be shared.
+7. **Ask for the go-ahead through release in the same message as the previs,** not 13 minutes later. The previs went out at 18:49; the question came at 19:02 after the full-size check; the answer came at 19:49. Nothing could run in those 47 minutes.
+8. **Keep the gate wait useful, then stop paying:** one full-size frame per shot and a rate test took 20 minutes of pod time, and the pod was terminated before the wait, not after.

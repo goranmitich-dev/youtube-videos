@@ -251,6 +251,30 @@ Thirteen set modules, 137 shots. The lab, model table and desk rooms are New Gle
 | Assembly and Shorts | `src/solarstorm/Remake.tsx`, `Shorts.tsx`, `out/solarstorm-remake-shorts/make.sh` | `SolarRemake`, `SolarRemakePrevis`, five `SolarRemakeShort…Vertical`; everything from `timeline.json` |
 | Comment clip (all later videos) | `public/solarstorm/comment.mp3`, `comment.words.json` | "Drop me a comment! I'd love to hear from you!"; `CommentCard` takes a `word` function for its timings |
 
+### Photoreal 3D (Blender), whole video: GPS Down remake (video 17, 2026-12-31)
+
+Twenty set modules, 189 shots (186 in Blender, three cards in 2D). The lab, model table and desk rooms are New Glenn's, unchanged; the globe and the relief-map look are Solar Superstorm's. Generic throughout: no names, no logos, nobody visible. The Earth uses the same two NASA pictures as Solar (credit in the description). See playbook §7a.
+
+| Part | Where | Notes |
+|---|---|---|
+| Sequence helper, chapters in parts | `blender/gpsdown/seq.py`, `ch01.py` … `ch12.py`, `chNN_a.py` / `_b` / `_c` | A chapter is two or three part files (22 in all), one builder each; `chNN.py` runs them through `seq.parts_main(N)`; a missing part renders as a gray placeholder; `chNN.py --list` prints shots and frames |
+| On-screen words and day bar | `blender/gpsdown/hud.py` | `hud.words`, `hud.daybar`, `hud.check(scene)`: mid-air lines sized by capital height on screen (4.5% of the frame, 49 px at 1080p), split in two before they shrink; SCENARIO / REAL / REPLAY tags in colors tested under AgX (`GOLD`, `PALE`, `INK_GOLD`); a fix number leads its line |
+| Pod and check scripts | `blender/gpsdown/podprevis.sh`, `podfinal.sh`, `podrender.sh`, `clipcheck.sh`, `previs.sh`, `slot.sh` | `podprevis.sh` uploads only this video's folder and takes a queue of chapters (`--redo`, `--status`, `--fetch`); `podfinal.sh N setup|stills|getstills|run|status|fetch` |
+| Earth and constellation | `blender/gpsdown/orbit.py`, `orbit_parts.py`, `data/` | Solar's globe with about 30 navigation satellites on six orbit rings at true distance (drawn far larger than life); satellites can glow amber, carry flags, take an upload beam, send rings |
+| Navigation satellite, close up | `blender/gpsdown/gpssat.py`, `gpssat_parts.py` | Generic satellite with foil body, antenna deck, two wings, a clock bay that opens on an atomic clock, a RETIRED tag, an UNHEALTHY flag |
+| Ground station | `blender/gpsdown/station.py`, `station_parts.py` | A dish and low buildings under mountains at dusk |
+| Control rooms | `blender/gpsdown/opsroom.py`, `opsroom_parts.py` | Modern control room with a wall of screens (track, predict, upload table, status grid, amber state), an old room with tape cabinets, a network wall |
+| Container port | `blender/gpsdown/port.py`, `port_parts.py` | Terminal with cranes, stacks and straddle carriers by day and at dusk, ships waiting offshore, a ship's bridge |
+| Airfield | `blender/gpsdown/airfield.py`, `airfield_parts.py` | Airliner above cloud, radio beacon and radar, a small airport with a light plane, a cloud deck |
+| Cell towers | `blender/gpsdown/towers.py`, `towers_parts.py` | Three towers with clock faces, a roadside cabinet with a GPS antenna, a fork in a country road with signs |
+| Night outdoors | `blender/gpsdown/nightline.py`, `nightline_parts.py`, `city.py` | Power line over hills and a town at night, a tall radio mast at dawn with ground rings, an empty staked field; a made-up city with rooftop wireless links |
+| Bench instruments | `blender/gpsdown/clocks.py`, `clocks_parts.py`, `racks.py`, `racks_parts.py` | Clocks and counters (24-hour dial, frequency counter, rack clock, week counter, oscillator board), receiver shelves, three bench receivers, chart recorder, gauge, cutaway generator, panels with switches |
+| Small rooms | `blender/gpsdown/rooms.py`, `boards.py`, `data/boards_glyphs.png` | Meeting room with a ticking wall clock, nightstand with a pager, emergency dispatch desk with a wall map; a split-flap arrivals board (`key_flip`), a stock ticker wall, a factory cell with a robot arm |
+| Table models | `blender/gpsdown/phone.py`, `phone_parts.py`, `flow.py`, `tablebits.py` | Phone with a map and five arcs of satellites, a model city with pins; "the upload line" machine (list board, GROUND SOFTWARE box with gears, CHECK gate, dish); a pin and a clock on stands, a ruler with drop-in blocks, bars, cracked twin boxes, a corn jar, a row of everyday users under a satellite |
+| Relief maps | `blender/gpsdown/gpsmaps.py`, `gpsmaps_data.py` | United States (main and backup station, ports, LORAN stations), Europe, Estonia, the United Kingdom, the Denver area |
+| Desk papers | `blender/gpsdown/gpspapers.py`, `gpscharts.py` | REAL cards, reports with highlighted quotes, the pre-mortem form, calendars, the invoice, bar charts, checklists |
+| Assembly and Shorts | `src/gpsdown/Remake.tsx`, `Shorts.tsx`, `out/gpsdown-remake-shorts/make.sh` | `GpsRemake`, `GpsRemakePrevis`, twelve `GpsRemakePrevis-chNN`, five `GpsRemakeShort…Vertical`; everything from `timeline.json` |
+
 ## 4. 2D components
 
 Newest and best to copy: `grid/ui.tsx` (superset of vasa/gimli ui.tsx and the one later videos import), `soyuz11/shots/common.tsx` and `kit.tsx` (identical in molasses), `soyuz11/shots/parts.tsx`, `surfside/shots/cards.tsx`.

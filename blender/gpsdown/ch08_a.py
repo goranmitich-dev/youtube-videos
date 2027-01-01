@@ -293,10 +293,10 @@ def scene_a_back(scene):
         orbit.pulse(C, i, drop + 12 + round(k * 2.2), 16, 0.8)
     orbit.pings(C, [(s.a, 0.0), (W("off", s.a) + 8, 0.0), (W("gps", s.a) + 4, 0.65), (s.last, 0.65)])
 
-    bar = hud.daybar(cam, scene, s.a, s.b, 7, tag="SCENARIO", all_lit=week.f, edge=0.05)
+    bar = hud.daybar(cam, scene, s.a, s.b, 7, tag="SCENARIO", all_lit=week.f, edge=0.05, cap=0.046)
     hud.words(cam, W("gps", s.a) + 10, s.text, W("gps", s.a), hide=week.f - 2, cut=True, bar="SCENARIO", edge=0.05, follow=True, y=0.29)
     # on the beat the bar comes to the middle of the upper frame, large, all eight pips lit
-    cap, x0, y0 = 0.040, -0.82, 0.435
+    cap, x0, y0 = 0.046, -0.82, 0.435                    # the same cap as the bar above
     wide = hud.line_width("SCENARIO", cap) + 0.75 * cap + hud.line_width("DAY 7 · MONDAY", cap)
     size = min(2.1, 0.80 * 16 / 9 / wide)
     group = bar["group"]
