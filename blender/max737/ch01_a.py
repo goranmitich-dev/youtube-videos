@@ -97,12 +97,12 @@ def scene_a_vane(scene):
     cam.cut(s1.a)
     cam.path([
         (s1.a, near),
-        (W("size") - 6, nudge(near, push=-0.14, orbit=-5)),
-        (s2.a - 4, moved(near, target=(t[0] - 0.02, t[1] - 0.03, t[2] - 0.035), az=-54, dist=0.60, height=0.28, fstop=22)),
+        (W("size") - 6, moved(nudge(near, push=-0.16, orbit=-5), target=(t[0] - 0.022, t[1], t[2] + 0.006), fstop=20)),
+        (s2.a - 4, moved(near, target=(t[0] - 0.045, t[1] - 0.03, t[2] - 0.022), az=-54, dist=0.60, height=0.28, fstop=22)),
         (beat.f - 4, far),
-        (s2.last, moved(far, target=(V["root"].matrix_world.translation.x + 0.15, u[1], u[2] + 0.20), az=far["az"] - 2, dist=7.4)),
+        (s2.last, moved(far, target=(V["root"].matrix_world.translation.x + 0.15, u[1], u[2] + 0.20), az=far["az"] - 2, dist=8.4)),
     ])
-    words.say(cam, s1.a, s1.text, W("size"), hide=s2.a + 10, follow=True, align="RIGHT", x=0.82, near=0.38, **SKY)
+    words.say(cam, s1.a, s1.text, W("size"), hide=s2.a + 10, follow=True, align="RIGHT", x=0.82, near=0.32, **SKY)
     words.say(cam, beat.f, s2.text, W("side", s2.a), hide=beat.f, **SKY)
     words.say(cam, beat.f, beat.text, beat.f + 3, hide=s2.b, cut=True, **SKY)
     words.check(scene)
@@ -148,7 +148,7 @@ def scene_a_needles(scene):
         mb.key_gap(N, f, g)
     p = mb.view_pose("NEEDLES", "front")
     t = p["target"]
-    p = moved(p, target=(t[0], t[1], t[2] + 0.045), dist=p["dist"] * 1.13)
+    p = moved(p, target=(t[0], t[1], t[2] + 0.045), dist=p["dist"] * 1.13, fstop=4.0)
     cam = seq.shot_cam(scene, s, nudge(p, orbit=-9), nudge(p, push=0.06, orbit=4))
     words.say(cam, s.a, s.text, W("too", s.a), hide=beat.f, y=0.415, edge=0.05)
     words.say(cam, s.last, beat.text, beat.f + 2, hide=s.b, cut=True, y=0.415, edge=0.05)
@@ -203,8 +203,8 @@ def scene_a_trace(scene):
     s = S(6)
     beat = s.beats[0]
     B = mb.build_bench("REC", scene)
-    B["trim"]["root"].location.x = 0.19       # both instruments stand right of the words
-    B["box"]["root"].location.x = 0.43
+    B["trim"]["root"].location.x = 0.27       # both instruments stand right of the words
+    B["box"]["root"].location.x = 0.465
     pull, again = W("pulled", s.a), W("pushed", beat.f)
     ups, downs = (pull, 24), (again - 2, 16)
     mb.trace(B["rec"], [(s.a - 50, "down", 1.0), (ups[0], "up", 1.0, ups[1]), (downs[0], "down", 1.0, downs[1])], s.a, speed=mb.SPEED * 1.6, w=0.0060)
@@ -214,7 +214,7 @@ def scene_a_trace(scene):
         mb.key_box(B["box"], f, v)
     p = mb.view_pose("REC", "front")
     t = p["target"]
-    p = moved(p, target=(t[0] + 0.10, t[1], t[2] + 0.015))
+    p = moved(p, target=(t[0] + 0.065, t[1], t[2] + 0.015))
     cam = seq.shot_cam(scene, s, nudge(p, orbit=8), nudge(p, push=0.07, orbit=-3))
     words.say(cam, s.a, [s.text, beat.text], [W("pilots", s.a), W("software", beat.f)], hide=s.b, cut=True, align="LEFT", x=-0.82, edge=0.05)
     words.check(scene)

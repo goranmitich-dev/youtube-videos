@@ -121,14 +121,14 @@ def scene_a_shaker(scene):
     R = deck_recorder(D, (0.24, 0.88, FD.F + 1.142))
     mb.trace(R, [(push, "down", 1.3, 20)], s.a, x0=0.16, speed=0.0024, w=0.0085)
 
-    cam = seq.Cam(scene, "cam_99", lens=36, fstop=8.0)
+    cam = seq.Cam(scene, "cam_99", lens=36, fstop=16.0)
     cam.cut(s.a)
     cam.path([
-        (s.a, pose((-0.50, 0.42, 0.86), 70, 0.80, 0.32, 36, 8.0)),
-        (flap - 4, pose((-0.06, 0.45, 0.83), 82, 0.74, 0.38, 36, 8.0)),
-        (flap + 12, pose((0.0, 0.46, 0.84), 84, 0.68, 0.35, 36, 8.0)),
-        (push + 10, pose((0.01, 0.80, 1.25), 89, 0.86, 0.34, 36, 8.0)),
-        (s.last, pose((0.015, 0.80, 1.26), 91, 0.80, 0.32, 36, 8.0)),
+        (s.a, pose((-0.50, 0.42, 0.86), 70, 0.80, 0.32, 36, 16.0)),
+        (flap - 4, pose((-0.06, 0.45, 0.83), 82, 0.74, 0.38, 36, 16.0)),
+        (flap + 12, pose((0.0, 0.46, 0.84), 84, 0.68, 0.35, 36, 16.0)),
+        (push + 10, pose((-0.005, 0.80, 1.25), 89, 0.86, 0.34, 36, 16.0)),
+        (s.last, pose((-0.01, 0.80, 1.26), 91, 0.80, 0.32, 36, 16.0)),
     ])
     words.say(cam, s.a, [s.text, s.beats[0].text, s.beats[1].text], [W("stick", s.a), flap, W("MCAS", s.a)], hide=s.b, cut=True, edge=0.05, **LEFT)
     words.check(scene)
@@ -207,7 +207,7 @@ def scene_a_two(scene):
     first = s.a - 46
     mb.trace(B["rec"], [(first, "down", 0.9), (first + 24, "up", 0.5), (two, "down", 0.9), (did, "mark", 1.0, 12)], s.a, x0=0.44, speed=0.0019)
     for o in scene.objects:                       # only the recorder and the switches: the words need a dark, quiet back
-        if o.name.startswith(("riser", "trim", "mcasbox")):
+        if o.name.startswith(("riser", "trim", "mcasbox", "shelves")):
             o.hide_render = o.hide_viewport = True
     D = switch_box(B["col"], (0.81, -0.22, mb.TOP))
     FD.key_cutout(D, cut)

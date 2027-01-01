@@ -141,7 +141,7 @@ def scene_a_free(scene):
     FD.key_price_x(D, W("free"))
     P0 = nudge(FD.view("price"), push=-0.24, pan=(0, 0, 0.040))
     cam = seq.shot_cam(scene, s, P0, nudge(P0, push=0.07, orbit=-4))
-    words.say(cam, s.a, s.text, [W("works"), W("works")], hide=s.b, cut=True, edge=0.05, y=0.34)     # under the glareshield's edge
+    words.say(cam, s.a, s.text, [W("works"), W("works")], hide=s.b, cut=True, edge=0.05, x=0.035, y=0.34)     # under the glareshield's edge
     words.check(scene)
 
 
@@ -155,7 +155,7 @@ def scene_a_simok(scene):
     for f, p, r, h in ((s.a - 20, 0, 0, 0), (s.a + 18, 3.0, 2.0, 0.004), (s.a + 50, -1.5, -2.5, 0.0), (s.b + 6, 2.5, 1.5, 0.004)):
         mt.key_motion(T, f, pitch=p, roll=r, heave=h)
     lamp, k = T["sim"]["lamp"], 1.8                            # the signal light larger, so that its green reads; it grows up from its foot
-    foot = min(v.co.z for v in lamp.data.vertices)
+    foot = min(v.co.x for v in lamp.data.vertices)                   # (a lathed part: its height is its own X)
     lamp.location.z += foot * (1 - k)
     lamp.scale = (k, k, k)
     now = W("now", s.a)
@@ -194,7 +194,7 @@ def scene_a_cheap(scene):
         seq.keys(c.root, "location", [(s2.a, x + 0.362), (f0 + 4 * i, x + 0.362), (f1 - 12 + 4 * i, x)], index=0)
 
     P0 = nudge(desk_view("CHEAP", "row"), pan=(0, 0.035, 0))
-    cam = seq.shot_cam(scene, s1, P0, nudge(P0, push=0.05, orbit=1.5), clip=(0.03, 60.0))
+    cam = seq.shot_cam(scene, s1, P0, nudge(P0, push=0.035, orbit=1.5), clip=(0.03, 60.0))
     words.say(cam, s1.a, s1.text, W("fixes"), hide=s1.b, cut=True, ink=True, edge=0.05, follow=True)
 
     P0 = nudge(desk_view("LINE", "cards"), pan=(0.108, 0.030, 0), push=-0.25)

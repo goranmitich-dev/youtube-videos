@@ -56,9 +56,11 @@ def scene_a_shaker(scene):
     s = S(73)
     D = FD.build_deck("DECK", scene)
     FD.show_option(D, s.b, None)                             # the option box belongs to other shots
+    FD.key_tape(D, s.a, 150)                                 # just leaving the runway, not the built 250 knots at 8,000 feet
+    FD.key_alt(D, s.a, 0)
     FD.key_shaker(D, W("captain's"), s.b + 2, "L", amp=0.35)
     # lower than the "columns" view, so that the wheels stand in the upper part of the picture
-    cam = seq.shot_cam(scene, s, pose((-0.06, 0.42, 0.84), 95, 1.05, 0.42, 24, 8.0), pose((-0.20, 0.42, 0.84), 100, 0.88, 0.38, 24, 8.0))
+    cam = seq.shot_cam(scene, s, pose((-0.06, 0.42, 0.88), 95, 1.05, 0.42, 24, 8.0), pose((-0.20, 0.42, 0.88), 100, 0.88, 0.38, 24, 8.0))
     words.say(cam, s.a, s.text, W("stick"), hide=s.b, cut=True, edge=0.05)
     words.check(scene)
 
@@ -95,6 +97,7 @@ def hud_box(cam, frame, x, y, size, depth=1.0):
     B = mb.build_box("hudbox", col, mb.materials(), (0, 0, 0), 0, "MCAS", 1.0)
     e = e2f.empty("hudbox_at", col=col)
     fh = seq.attach(e, cam, frame, x, y, depth)
+    e.rotation_euler.y = math.atan(x * fh / depth) * -1.0    # off to the side it turns its face to the camera
     k = size * fh / 0.125                                    # the box is 0.125 m wide at scale 1
     turn = e2f.empty("hudbox_turn", col=col)
     turn.parent = e
@@ -131,7 +134,7 @@ def scene_a_flaps(scene):
     jet.key_flaps(J, W("flaps") - 2, 1.0)
     jet.key_flaps(J, W("MCAS") + 6, 0.0)
     p = sky.view_pose("CLOUD", "flaps")
-    cam = seq.shot_cam(scene, s, nudge(p, orbit=-4, pan=(0, 0, 0.5)), nudge(p, push=0.10, orbit=5, rise=0.25, pan=(0, 0, 0.5)), clip=sky.CLIP)
+    cam = seq.shot_cam(scene, s, nudge(p, orbit=-7, pan=(0, 0, 0.5)), nudge(p, push=0.10, orbit=5, rise=0.25, pan=(0, 0, 0.5)), clip=sky.CLIP)
     e, B, rim = hud_box(cam, s.a, -0.65, 0.13, 0.20)
     seq.appear(e, beat - 6, 8)
     lit = W("MCAS")
@@ -220,11 +223,11 @@ def scene_a_tape(scene):
         (s79.last, pose((0.50, -0.10, z + 0.150), 117, 1.26, 0.50, 42, 8.0)),
     ])
     ride = dict(follow=True, edge=0.05)
-    words.say(cam, s76.a, s76.text, down1, hide=s77.a + 8, **ride)
-    words.say(cam, s77.a, s77.text, W("captain", s77.a), hide=s78.a + 4, y=0.44, **ride)
-    words.say(cam, worked, s77.beats[0].text, worked, hide=s78.a + 4, y=0.366, **ride)
-    words.say(cam, reset, s77.beats[1].text, W("also", s77.a), hide=s78.a + 4, y=0.292, **ride)
-    words.say(cam, s78.a, s78.text, s78.a + 8, hide=s79.a + 8, **ride)
+    words.say(cam, s76.a, s76.text, down1, hide=s77.a, **ride)
+    words.say(cam, s77.a, s77.text, W("captain", s77.a), hide=s78.a, y=0.44, **ride)
+    words.say(cam, worked, s77.beats[0].text, worked, hide=s78.a, y=0.366, **ride)
+    words.say(cam, reset, s77.beats[1].text, W("also", s77.a), hide=s78.a, y=0.292, **ride)
+    words.say(cam, s78.a, s78.text, s78.a + 8, hide=s79.a, **ride)
     words.say(cam, s79.a, s79.text, W("more", s79.a), hide=s79.b, cut=True, **ride)
     words.check(scene)
 

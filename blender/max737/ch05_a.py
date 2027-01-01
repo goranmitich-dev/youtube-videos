@@ -101,7 +101,7 @@ def scene_a_indo(scene):
 
     v = pose(*next(x for x in maxmaps.VIEWS["JAVA"] if x[0] == "jet")[1:])
     p0 = pose((0.0, -0.10, 0.02), 98, 0.72, 0.52, 40, 5.6)
-    p1 = nudge(v, orbit=6, pan=(0.012, 0, 0.004), push=0.16)
+    p1 = nudge(v, orbit=6, pan=(0.014, 0, 0.006), push=0.26)
     cam = seq.Cam(scene, f"cam_{s.n}", lens=40, fstop=5.6).cut(s.a)
     cam.path([(s.a, p0), (two, p1), (s.last, nudge(p1, push=0.07, orbit=-3))])
     words.say(cam, two, airline, W("Lion", s.a), hide=s.b, cut=True, ink=True, edge=0.05)
@@ -157,15 +157,15 @@ def scene_a_swap(scene):
     vane.key_swap(N, W("bali", s60.a) - 6, s60.last - 6)
     wide, close = vane.view_pose("SWAP", "wide"), vane.view_pose("SWAP", "empty")
     p0 = nudge(wide, push=0.22, orbit=-8)
-    p1 = dict(nudge(close, push=-0.08, orbit=4, pan=(0, 0, 0.030)), fstop=22.0)
+    p1 = dict(nudge(close, push=-0.08, orbit=4, pan=(-0.034, 0, 0.006)), fstop=22.0)
     cam = seq.Cam(scene, "cam_60", lens=33, fstop=8.0, clip=vane.CLIP).cut(s60.a)
     there = W("replaced", s60.a) + 8
     glide(cam, s60.a, there, p0, p1, s60.last, nudge(p1, push=0.09, orbit=-3))
     near = W("bali", s60.a) - 10                              # the lamps go down as the white skin fills the frame: the words stand out
     for k in ("key", "front", "top"):
         d = hull[k].data
-        seq.keys(d, "energy", [(near - 50, d.energy), (near, d.energy * 0.40)])
-    words.say(cam, s60.last, s60.text, [W("bali", s60.a), W("replaced", s60.a)], hide=s60.b, cut=True, edge=0.05, follow=True, near=0.35)
+        seq.keys(d, "energy", [(near - 50, d.energy), (near, d.energy * 0.32)])
+    words.say(cam, s60.last, s60.text, [W("bali", s60.a), W("replaced", s60.a)], hide=s60.b, cut=True, edge=0.05, follow=True, near=0.35, align="LEFT", x=-0.82)
 
     # 61: the spare's box; the camera goes on along the bench to the calibration fixture
     bx, by = lab.BENCH

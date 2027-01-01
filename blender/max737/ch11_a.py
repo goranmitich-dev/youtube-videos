@@ -31,7 +31,7 @@ from seq import nudge, pose  # noqa: E402
 CH = seq.chapter(11)
 S = CH.shot
 W = CH.W
-GAP = 0.18            # degrees of daylight between two stacked wedges (138)
+GAP = 0.32            # degrees of daylight between two stacked wedges (138)
 INK = dict(ink=True, edge=0.05)
 
 
@@ -261,7 +261,7 @@ def scene_a_grew(scene):
     words.say(c7, s7.a, [s7.text, s7.beats[0].text], [s7.a, W("fix")], hide=s7.b, cut=True, y=0.43, edge=0.05)
 
     v = TS.view_pose("RIG", "three")
-    c8 = seq.shot_cam(scene, s8, dict(v, az=66, target=(-0.20, 0.0, 1.62)), push=0.06, orbit=10, rise=-0.15)
+    c8 = seq.shot_cam(scene, s8, dict(v, az=66, target=(-0.33, 0.0, 1.62)), push=0.05, orbit=10, rise=-0.15)
     words.say(c8, s8.a, s8.text, W("small", s8.a), hide=s8.b, cut=True, edge=0.05)
     words.check(scene)
 
@@ -270,6 +270,7 @@ def scene_a_grew(scene):
 
 
 def scene_a_frame(scene):
+    import desk_props as dp
     import maxpapers as mp
     s9, s0 = S(139), S(140)
     P = mp.build_papers("FRAME", scene, tag="$")
@@ -282,12 +283,19 @@ def scene_a_frame(scene):
     mp.key_frame(P, W("risk", s0.a) - 2, W("doesn't", s0.a) + 12)
     tag = P["tag"].root
     f = W("souvenir")
-    tag.location = (tag.location.x + 0.045, tag.location.y + 0.085, tag.location.z)
+    tag.location = (tag.location.x + 0.045, tag.location.y + 0.085, P["D"]["top"] + 0.0085)
     tag.scale = (1.7, 1.7, 1.7)
+    tag.rotation_euler.y = math.radians(6)                     # from the frame's edge down to the desk
+    for o in tag.children_recursive:
+        if o.type == "FONT":
+            o.data.size *= 1.6
+            o.location.y *= 1.6
+        elif o.name.startswith("mx_tag") and "string" not in o.name:
+            o.data.materials[0] = dp.mat("ivory")              # manila is the desk's own color
     seq.slide(tag, f - 16, f + 2, (0.34, -0.05, 0.05))
     x1, y1 = P["end"][:2]
     wide = over_desk(0.5 * (x0 + x1) + 0.02, y1 - 0.005, 0.78, 62, up=-0.065, az=90)
-    near = over_desk(x1 + 0.045, y1 - 0.005, 0.74, 60, up=-0.055, az=85)
+    near = over_desk(x1 + 0.045, y1 - 0.005, 0.79, 60, up=-0.065, az=85)
     c0 = seq.Cam(scene, "cam_140", lens=60, fstop=5.6)
     c0.cut(s0.a)
     c0.path([(s0.a, wide), (W("risk", s0.a), nudge(wide, push=0.02)), (W("longer", s0.a) + 20, near), (s0.last, nudge(near, push=0.04, orbit=-2))])

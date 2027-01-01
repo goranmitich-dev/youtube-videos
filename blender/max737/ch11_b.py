@@ -81,6 +81,7 @@ def scene_b_blank(scene):
 
 
 def scene_b_chart(scene):
+    import bpy
     import maxdocs as md
     import maxpapers as mp
     import papers as pp
@@ -93,9 +94,10 @@ def scene_b_chart(scene):
     words.say(cam, s.a, numbered(s), at, hide=s.b, cut=True, **INK)
 
     # 144: the cap, then the wrench, are set down beside the missing box
+    bpy.context.view_layer.update()                             # the spots have just been placed
     spot = P["cap_spot"].matrix_world.translation
     c = mp.cap("b_cap")
-    c.at(spot.x + 0.085, spot.y + 0.005, P["D"]["top"] + 0.0004, -20)
+    c.at(spot.x + 0.075, spot.y + 0.015, P["D"]["top"] + 0.0004, -20)
     pilots, mechanics = W("pilots", t.a), W("mechanics", t.a)
     pp.key_drop(c.root, pilots - 2, height=0.08, dur=12)
     md.key_flow(P, mechanics + 4)
@@ -131,7 +133,8 @@ def scene_b_signed(scene):
     # 146, one eased move: along the first nameplate, back until its twin stands beside it, then down to the card
     ask = W("what", t.a)
     md.key_question(P, ask)
-    a, b = (n.root.matrix_world.translation for n in P["nameplates"])
+    bpy.context.view_layer.update()
+    a = next(n.root.matrix_world.translation for n in P["nameplates"])
     w = view(md, "SIGNED", "plates")
     cam = seq.Cam(scene, "cam_146", lens=w["lens"], fstop=w["fstop"]).cut(t.a)
     cam.path([
@@ -181,23 +184,39 @@ def scene_b_two(scene):
     import airport as AP
     import bpy
     import vane
+    from mathutils import Vector
     s = S(147)
     st = AP.build_airport("APRON", scene, dawn=True)
     seq.fix_path()
     V = vane.fit(st["jets"][0], "L")
     H = vane.hand(V)
     hand = W("hand", s.a)
-    vane.key_hand(H, hand - 14, hand + 22)
+    vane.key_hand(H, hand + 2, hand + 36)
+    for v in H["root"].data.vertices:                         # a heavier line than in shot 1: it is read from farther off
+        v.co += v.normal * 0.0015
 
     p0 = view(AP, "APRON_DAWN", "two")
     bpy.context.view_layer.update()
     at = V["root"].matrix_world.translation
     lens = p0["lens"]
-    dist = 1.25 * lens / seq.SENSOR_H                            # the frame is 1.25 m high at the vane
+    dist = 0.80 * lens / seq.SENSOR_H                            # the frame is 0.8 m high at the vane
     p0["fstop"] = 11.0
-    p1 = pose((at.x - 0.03, at.y, at.z - 0.035), -66, dist, 0.06 * dist, lens, 11.0)
+    p1 = pose((at.x - 0.03, at.y, at.z - 0.055), -44, dist, 0.38 * dist, lens, 11.0)
     cam = seq.Cam(scene, "cam_147", lens=lens, fstop=11.0, clip=AP.CLIP).cut(s.a)
-    fly_in(cam, s, p0, p1, (56, 104, 172, 206))
+    fly_in(cam, s, p0, p1, (52, 96, 160, 202))
+
+    # the morning light draws back from the white skin as the camera arrives, and a small warm light stays on the vane
+    near0, near1 = s.a + 112, s.a + 192
+    sun = next(o for o in bpy.data.objects if o.type == "LIGHT" and o.data.type == "SUN")
+    full = sun.data.energy
+    seq.keys(sun.data, "energy", [(near0, full), (near1, full * 0.12)])
+    li = bpy.data.lights.new("vane_light", "SPOT")
+    li.color, li.spot_size, li.spot_blend, li.shadow_soft_size = (1.0, 0.80, 0.55), math.radians(20), 1.0, 0.05
+    lamp = bpy.data.objects.new("vane_light", li)
+    scene.collection.objects.link(lamp)
+    lamp.location = at + Vector((0.55, 1.5, 1.0))
+    lamp.rotation_euler = (at + Vector((-0.03, 0, -0.05)) - lamp.location).to_track_quat("-Z", "Y").to_euler()
+    seq.keys(li, "energy", [(near0, 0.0), (near1, 45.0)])
 
     people, sensor = s.beats[0], s.beats[1]
     words.say(cam, s.a, s.text, s.a, hide=people.f, edge=0.05)

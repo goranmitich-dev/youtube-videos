@@ -68,7 +68,7 @@ def scene_b_trace(scene):
         mb.key_trim(B["trim"], f + 11, -0.28 * (i + 1))
     p = pose((0.19, -0.11, mb.TOP + 0.160), 108, 0.88, 0.38, 42, 5.6)
     cam = seq.shot_cam(scene, s, p, seq.nudge(p, push=0.08, orbit=-10))
-    words.say(cam, s.a, s.text, hits[0], hide=s.b, cut=True, edge=0.05, y=0.43)
+    words.say(cam, s.a, s.text, hits[0], hide=s.b, cut=True, edge=0.05, x=0.17, y=0.43)
     words.check(scene)
 
 
@@ -92,17 +92,17 @@ def scene_b_console(scene):
         (a.a, pose((0.02, -0.10, 0.74), 62, 2.25, 1.10, 30, 8.0)),
         (W("worked", a.a), pose((0.02, 0.16, 0.70), 78, 1.25, 1.00, 30, 8.0)),
         (flip - 4, pose((0.110, 0.165, 0.675), 86, 0.50, 0.56, 34, 8.0)),
-        (a.last, pose((0.142, 0.140, 0.670), 90, 0.38, 0.46, 34, 8.0)),
+        (a.last, pose((0.138, 0.137, 0.670), 90, 0.34, 0.41, 34, 8.0)),
     ])
-    words.say(cam, flip, a.text, W("switches", a.a), hide=a.b, cut=True, edge=0.05, x=0.47, y=0.40)
+    words.say(cam, flip, a.text, W("switches", a.a), hide=a.b, cut=True, edge=0.05, x=0.50, y=0.40)
     # 67: the left wheel's handle folds out and cranks it back, nose up
     FD.key_handle(D, b.a + 2, True, dur=12)
     FD.key_wheel(D, b.a + 15, b.b + 6, -2.5, handle=True)
     FD.key_trim_index(D, b.a + 15, 1.6, linear=True)
     FD.key_trim_index(D, b.b + 6, 4.2)
-    p = pose((-0.19, 0.31, 0.775), 172, 0.80, 0.22, 36, 8.0)
+    p = pose((-0.19, 0.31, 0.775), 167, 0.80, 0.24, 36, 8.0)
     cam = seq.shot_cam(scene, b, p, seq.nudge(p, push=0.10, orbit=-12))
-    words.say(cam, b.a, b.text, [W("trimming", b.a), W("landed", b.a)], hide=b.b, cut=True, edge=0.05, x=0.50, y=0.40)
+    words.say(cam, b.a, b.text, [W("trimming", b.a), W("landed", b.a)], hide=b.b, cut=True, edge=0.05, x=0.57, y=0.40)
     words.check(scene)
 
 
@@ -121,8 +121,8 @@ def scene_b_log(scene):
     p = pose((0.0, -0.065, z), 82, 0.30, 0.57, 50, 5.6)
     cam = seq.shot_cam(scene, a, p, seq.nudge(p, push=0.07, orbit=6))
     words.say(cam, a.a, a.text, W("logbook", a.a), **dict(kw, hide=a.b))
-    p = pose((0.0, -0.070, z), 95, 0.27, 0.52, 50, 5.6)
-    cam = seq.shot_cam(scene, b, p, seq.nudge(p, push=0.09, orbit=-7))
+    p = pose((0.0, -0.098, z), 95, 0.34, 0.60, 50, 5.6)
+    cam = seq.shot_cam(scene, b, p, seq.nudge(p, push=0.05, orbit=-7))
     words.say(cam, b.a, b.text, W("write", b.a), **dict(kw, hide=b.b))
     words.check(scene)
 
@@ -141,7 +141,7 @@ def scene_b_blank(scene):
     FD.key_message(D, s.beats[0].f + 3, "X")
     v = FD.view("display")
     t = v["target"]
-    p = pose((t[0], t[1], t[2] + 0.040), 93, 1.02, 0.31, 46, 8.0)
+    p = pose((t[0], t[1], t[2] + 0.004), 93, 1.02, 0.31, 46, 8.0)
     cam = seq.shot_cam(scene, s, p, seq.nudge(p, push=0.08, orbit=-7))
     words.say(cam, s.a, s.text, W("AOA", s.a), hide=s.b, cut=True, edge=0.05, y=0.42)
     words.check(scene)
@@ -157,7 +157,7 @@ def scene_b_night(scene):
     v = AP.view_pose("HANGAR_NIGHT", "cart")
     p = dict(v, target=(v["target"][0], v["target"][1], v["target"][2] - 0.16), dist=v["dist"] * 0.74, height=0.80)
     cam = seq.shot_cam(scene, s, seq.nudge(p, orbit=5), seq.nudge(p, push=0.10, orbit=-5), clip=AP.CLIP)
-    words.say(cam, s.a, s.text, W("fixed", s.a), hide=s.b, cut=True, y=0.42)
+    words.say(cam, s.a, s.text, W("mechanics", s.a), hide=s.b, cut=True, y=0.42)
     words.check(scene)
 
 

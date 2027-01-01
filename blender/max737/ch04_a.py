@@ -199,8 +199,8 @@ def scene_a_watch(scene):
     robots = s46.beats[0]
     B = mb.build_bench("WATCH", scene)
     mb.key_watch(B["watch"], W("seconds", s45.a) - 90)                      # real time: the hand stops on "seconds"
-    mb.key_slide(B["cap"], robots.f - 4, robots.f + 24, "out", dist=0.75)
-    mb.key_slide(B["robot"], robots.f + 14, W("robots", robots.f) + 4, "in", dist=0.75)
+    mb.key_slide(B["cap"], robots.f - 8, robots.f + 26, "out", dist=0.55)
+    mb.key_slide(B["robot"], robots.f + 6, W("robots", robots.f) + 14, "in", dist=0.55)
     z = mb.TOP
     a = pose((0.0, -0.12, z + 0.125), 97, 0.96, 0.17, lens=45, fstop=8.0)
     b = pose((-0.020, -0.13, z + 0.127), 84, 0.87, 0.12, lens=45, fstop=8.0)

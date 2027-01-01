@@ -91,8 +91,8 @@ def scene_manual(scene):
     f0 = W("leave", s.a)
     mp.key_page(P, f0, f0 + 40)
     slip, hit = P["slip"].root, s.beats[0].f + 4
-    home = (0.150, -0.165, slip.location.z)
-    slip.rotation_euler.z = math.radians(-3.0)
+    home = (0.150, -0.122, slip.location.z)
+    slip.rotation_euler.z = math.radians(1.0)
     pp.key_show(slip, hit - 30)
     for o in [P["stamp"]] + list(P["stamp"].children_recursive):        # the slip comes in blank
         pp._hide_key(o, hit - 30, True)
@@ -102,11 +102,11 @@ def scene_manual(scene):
     pp.key_stamp(P["stamp"], hit)
     tool = stamp_tool("b47_tool", 0.128)
     bpy.context.view_layer.update()
-    land(tool, (home[0], home[1], home[2] + 0.0022), -3.0 - 5.0, hit)
+    land(tool, (home[0], home[1], home[2] + 0.0022), 1.0 - 5.0, hit)
     first = [o for o in P["objects"]] + [tool.root] + list(tool.root.children_recursive)
 
-    p0 = over(0.024, -0.050, 0.69, 56, turn=-5, dz=0.02)
-    cam = desk_cam(scene, s, [(s.a, p0), (s.last, seq.nudge(p0, push=0.08, orbit=-8))])
+    p0 = over(0.052, -0.050, 0.70, 56, turn=-5, dz=0.02)
+    cam = desk_cam(scene, s, [(s.a, p0), (s.last, seq.nudge(p0, push=0.06, orbit=-8))])
     words.say(cam, s.a, s.text, W("MCAS", s.a), hide=s.b, cut=True, ink=True, edge=0.05)
     words.say(cam, s.a, s.beats[0].text, W("regulator", s.beats[0].f), hide=s.b, cut=True, ink=True, edge=0.05, align="RIGHT", x=0.82, y=0.25)   # over the page
 
@@ -217,7 +217,7 @@ def scene_option(scene):
     P2 = seq.pose((box[0] + 0.02, box[1], box[2] - 0.055), 92, 1.00, 0.15, lens=36, fstop=8.0)
     P3 = seq.pose((box[0] - 0.185, box[1], box[2] - 0.030), 88, 1.05, 0.13, lens=36, fstop=8.0)
     cam = seq.Cam(scene, "cam_52", lens=34, fstop=8.0, clip=(0.02, 60.0)).cut(s.a)
-    cam.path([(s.a, P0), (tied - 13, P1), (W("pay", s.a) + 8, P2), (beat.f + 8, P3), (s.last, seq.nudge(P3, push=0.03, orbit=-2))])
+    cam.path([(s.a, P0), (tied - 13, P1), (W("pay", s.a) + 8, P2), (beat.f + 8, P3), (s.last, seq.nudge(P3, push=0.04, orbit=-4))])
     words.say(cam, s.a, [s.text, beat.text], [W("tied", s.a), W("most", beat.f)], hide=s.b, cut=True, edge=0.05)
     words.check(scene)
 

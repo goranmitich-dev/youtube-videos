@@ -177,7 +177,7 @@ def scene_a_sim(scene):
     for i in range(10):
         mt.key_cross(T, i, off + 7 * i)
     p0 = pose((0.075, -0.02, 0.150), 124, 1.08, 0.20, 50, 4.0)
-    p1 = pose((0.120, -0.02, 0.145), 84, 1.22, 0.24, 50, 4.0)
+    p1 = pose((0.112, -0.02, 0.135), 84, 1.15, 0.23, 50, 4.0)
     cam = seq.shot_cam(scene, s, p0, p1)
     ink(cam, s.last, s.text, [W("days", a), W("cost", a)], hide=s.b, align="RIGHT", x=0.82, y=0.42)
     words.check(scene)
@@ -206,7 +206,7 @@ def scene_a_contract(scene):
     P = mp.build_papers("CONTRACT", scene, clause=clause, source=source)
     mp.key_highlight(P, W("million", s.a), W("plane", s.a) + 6)
     main, close = (pose(*x[1:]) for x in P["views"])
-    end = at(close, dist=close["dist"] * 1.25, height=close["height"] * 1.25)
+    end = nudge(at(close, dist=close["dist"] * 1.25, height=close["height"] * 1.25), pan=(0, -0.024, 0))     # the source line above the captions
     travel(scene, s, [(s.a, nudge(main, orbit=5)), (W("give", s.a), nudge(end, orbit=1)), (s.last, nudge(end, push=0.04, orbit=-3))])
     words.check(scene)
 
@@ -222,11 +222,11 @@ def scene_a_require(scene):
     mp.key_fill(P, s.a + 4, W("requirement", s.a) + 6)
     mp.key_arrows(P, b.f, W("shaped", s.a) + 8)
     main = pose(*P["views"][0][1:])
-    p = nudge(main, pan=(-0.085, 0, 0))
+    p = nudge(main, push=-0.04, pan=(-0.090, -0.024, 0))         # the page to the right, its last row above the captions
     cam = seq.shot_cam(scene, s, nudge(p, orbit=3), nudge(p, push=0.05, orbit=-3))
-    left = dict(align="LEFT", x=-0.82, width=0.36)
-    ink(cam, s.a, s.text, W("project", s.a), hide=s.b, y=0.36, **left)
-    ink(cam, s.a, b.text, W("shaped", s.a), hide=s.b, y=0.14, **left)
+    left = dict(align="LEFT", x=-0.82)
+    ink(cam, s.a, s.text, W("project", s.a), hide=s.b, y=0.36, width=0.30, **left)
+    ink(cam, s.a, b.text, W("shaped", s.a), hide=s.b, y=0.14, width=0.28, **left)
     words.check(scene)
 
 

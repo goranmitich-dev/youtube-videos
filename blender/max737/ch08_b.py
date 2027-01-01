@@ -74,7 +74,7 @@ def scene_b_fast(scene):
     d = nudge(c, push=0.10, orbit=5)
     cam = seq.Cam(scene, "cam_102", lens=48, fstop=8.0).cut(s.a)
     cam.path([(s.a, a), (very + 2, b), (nose + 42, c), (s.last, d)])
-    words.say(cam, s.a, s.text, [very - 4, nose + 8], hide=s.b, cut=True, follow=True, edge=0.05)
+    words.say(cam, s.a, s.text, [very - 4, nose + 8], hide=s.b, cut=True, follow=True, edge=0.05, align="LEFT", x=-0.82)
     words.check(scene)
 
 
@@ -154,7 +154,7 @@ def scene_b_wheel(scene):
 def scene_b_both(scene):
     import maxbench as mb
     s = S(104)
-    B = mb.build_bench("BARS", scene, plates=("CAPTAIN", "FIRST OFFICER"))
+    B = mb.build_bench("BARS", scene)
     more = W("more", s.a)
     for F, pts in ((B["force"], ((s.a, 52), (W("pulled", s.a) + 14, 76), (1215, 80), (s.last, 78))),
                    (B["force2"], ((s.a, 46), (W("columns", s.a) + 8, 83), (1228, 81), (s.last, 84)))):
@@ -178,7 +178,7 @@ def scene_b_switch(scene):
     FD.show_option(D, 0, 1)
     FD.key_trim_index(D, 0, TRIM_UNITS)
     FD.key_cutout(D, W("switched", s.a), cutout=False)
-    p = FD.view("switches")
+    p = dict(FD.view("switches"), fstop=22.0)          # stopped down: the words stand well in front of the panel
     cam = seq.shot_cam(scene, s, nudge(p, push=-0.30, orbit=10, pan=(0, 0.022, 0.016)), nudge(p, push=-0.14, orbit=-3, pan=(0, 0.022, 0.016)))
     words.say(cam, s.a, s.text, W("electric", s.a), hide=s.b, cut=True, edge=0.05, follow=True, near=0.5)
     words.check(scene)

@@ -264,15 +264,15 @@ def scene_b_nose(scene):
     VL, VR = vane.fit(J, "L"), vane.fit(J, "R")
     sky.fly(K, J, s.a, s.b, sway=0.25)
     at = J["dims"]["vane_L"]
-    p0 = pose((-3.0, 0.0, 3.05), -5, 15.0, 0.1, 50)
-    p1 = pose((at[0] + 0.02, at[1] + 0.13, at[2] + 0.045), -24, 0.60, -0.24, 42)      # from a little below: sky behind the words
+    p0 = pose((-3.0, 0.0, 3.05), -1, 15.0, 0.1, 50)
+    p1 = pose((at[0] + 0.02, at[1] + 0.15, at[2] + 0.005), -19, 0.62, -0.30, 42)      # from a little below: sky behind the words
     cam = seq.Cam(scene, "cam_35", lens=50, clip=sky.CLIP).cut(s.a)
     there = bt.f + 18
     dolly(cam, s.a, there, p0, p1, hold=s.b - there, creep=0.07)
 
     asked = W("know", s.a)
     for V in (VL, VR):
-        R = vane.ring(V, r=0.24, width=0.028, face=cam.rig.cam)
+        R = vane.ring(V, r=0.24, width=0.028, face=cam.rig.cam, toward=0.65)     # well clear of the nose's curve
         vane.key_ring(R, s.a + 2, 1.0)
         vane.key_ring(R, asked + 10, 0.0, dur=14)
     D = vane.readout(stand=False)
@@ -285,7 +285,7 @@ def scene_b_nose(scene):
         vane.key_angle(VL, f, d)
         vane.key_angle(VR, f, d)
         vane.key_readout(D, f, d)
-    words.say(cam, s.a, [s.text, bt.text], [s.a + 4, W("small", bt.f)], hide=s.b, cut=True, edge=0.05, y=0.41, near=0.72)
+    words.say(cam, s.a, [s.text, bt.text], [s.a + 4, W("small", bt.f)], hide=s.b, cut=True, edge=0.05, y=0.41, near=0.72, align="RIGHT", x=0.82)      # over the sky, not the white skin
     words.check(scene)
 
 

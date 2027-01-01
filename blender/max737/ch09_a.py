@@ -241,9 +241,9 @@ def scene_a_findings(scene):
     md._lay(dp.pen("a_pen"), D, 0.262, -0.10, 80)
     top = D["top"]
     cap_at = (0.268, -0.246, top)
-    mp.cap(D["col"], cap_at, 0.135, -24, None, "a_cap")
+    cap = mp.cap(D["col"], cap_at, 0.135, -24, None, "a_cap")
     gobo = shade(D, (cap_at[0] + 0.05, cap_at[1], top + 0.03), (0.26, 0.26))
-    seq.only([gobo], s3.a, s3.b)
+    seq.only([gobo, cap], s3.a, s3.b)                # in 114 the cap would be cut by the frame edge
 
     write_row(F, 0, W("hazard", s1.a) - 4, W("low", s1.a) + 2)
     write_row(F, 1, W("design", s2.a) - 2, W("paperwork", s2.a) + 8)
@@ -259,7 +259,7 @@ def scene_a_findings(scene):
     beat = s2.beats[0].f
     A, B = pose(at(1, -0.006, -0.006), 95, 0.42, 0.74, 60, 5.6), pose(at(2, -0.006, -0.012), 91.5, 0.40, 0.73, 60, 5.6)
     c2.path([(s2.a, A), (beat - 14, nudge(A, push=0.03, orbit=-1.5)), (beat + 34, B), (s2.last, nudge(B, push=0.03, orbit=-1.5))])
-    P3 = pose(at(3, 0.062, -0.012), 84, 0.58, 0.64, 55, 5.6)
+    P3 = pose(at(3, 0.052, -0.012), 84, 0.57, 0.63, 55, 5.6)
     seq.shot_cam(scene, s3, P3, nudge(P3, push=0.045, orbit=3))
     words.check(scene)
 

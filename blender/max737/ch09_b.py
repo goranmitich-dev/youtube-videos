@@ -13,8 +13,8 @@ Scenes, one .blend each:
 
 On-screen words are the timeline's `text` fields, in ink in mid-air, except: shots 121 and 122 are printed on the
 timeline's flags, and shot 123 is printed on the quote card (the whole string).
-Added to the sets here: land() (calmer arrivals than the sets' own), big_flags() (larger print on the flags),
-the quote card's own line breaks (b_quote), a larger OREGON tag (b_plug).
+Added to the sets here: land() (calmer arrivals than the sets' own), the quote card's own line breaks (b_quote), a larger OREGON tag
+(b_plug), larger print on the money card (b_court).
 """
 import math
 import os
@@ -62,23 +62,6 @@ def land(obj, a, b, offset):
         e2f.key(obj, "location", a + (b - a) * t, tuple(end + Vector((off.x * go, off.y * go, off.z * down))))
 
 
-def fit_text(o, size, width):
-    """Print as large as `size` if it stays within `width`."""
-    import desk_props as dp
-    o.data.size = size
-    dp.fit_width(o, width)
-
-
-def big_flags(P, flags):
-    """The flags' print as large as their cards allow (the words of shots 121 and 122 are read from them)."""
-    for (root, _), (date, body) in zip(P["flags"], flags):
-        t = texts(root)
-        fit_text(t[date], 0.0215, 0.160)
-        t[date].location.y = 0.0168
-        fit_text(t[body], 0.0265, 0.164)
-        t[body].location.y = -0.0135 - 0.36 * t[body].data.size
-
-
 # ============================================================================= 117, 120: the court papers
 
 
@@ -95,8 +78,12 @@ def scene_b_court(scene):
     cam = seq.shot_cam(scene, s, p0, nudge(p0, push=0.09, orbit=-6, pan=(0.008, -0.004, 0)))
     two = W("two", s.a)
     money = P["money"].root
-    figure = texts(money)["$2.5 BILLION"]
-    land(money, two - 14, two + 8, (0.42, 0.02, 0.03))
+    T = texts(money)
+    figure = T["$2.5 BILLION"]
+    figure.location.y = 0.022
+    for body, y in (("TWO EMPLOYEES", -0.013), ("MISLED THE REGULATOR", -0.042)):      # the admission, printed larger
+        T[body].data.size, T[body].location.y = 0.0213, y
+    land(money, two - 22, two + 10, (0.42, 0.02, 0.03))
     seq.appear(figure, W("billion", s.a) - 4)
     words.say(cam, s.a, s.text, [W("2021", s.a), W("2021", s.a), W("billion", s.a)], hide=s.b, cut=True, ink=True, edge=0.05)
 
@@ -160,7 +147,6 @@ def scene_b_line(scene):
     import papers as pp
     pp.set_shown(bpy.data.objects["hard_hat"], False)      # shot 124's words stand where the hat and the folders lie
     pp.key_hide(bpy.data.objects["file_stack"], S(124).a)
-    big_flags(P, md.FLAGS)
     s1, s2, s3 = S(121), S(122), S(124)
     for i, f in enumerate((W("guilty", s1.a), W("threw", s1.a), W("new", s1.a), W("dismissed", s2.a), W("turned", s3.a))):
         md.key_flag(P, i, f)

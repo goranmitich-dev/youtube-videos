@@ -140,7 +140,7 @@ def scene_b_steps(scene):
             mb.key_box(B["box"], g, on)
 
     top = mb.TOP
-    p83 = pose((0.27, -0.10, top + 0.180), 82, 0.98, 0.56, lens=45, fstop=8.0)
+    p83 = pose((0.25, -0.10, top + 0.180), 89, 0.98, 0.56, lens=45, fstop=8.0)
     cam = seq.shot_cam(scene, s83, p83, nudge(p83, push=0.06, orbit=-3))
     words.say(cam, s83.a, s83.text, W("trimmed", s83.a), hide=s83.b, cut=True, edge=0.05, align="RIGHT", x=0.82)
     p84 = pose((0.04, -0.10, top + 0.200), 92, 1.36, 0.70, lens=45, fstop=8.0)
