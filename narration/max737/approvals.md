@@ -65,3 +65,12 @@
 | 2027-01-01 | 9wakkij9sdnvji `max737-final3` (full-size render: chapters 4 and 5), started 13:26, SECURE, 2.5-hour timer. Terminated 14:27 with its clips downloaded and counted | $0.89 | 61 | $0.90 | $8.30 |
 | 2027-01-01 | srxcnf7yopnlv3 `max737-final1` (full-size render: chapters 11 and 3), started 13:33, SECURE, 3-hour timer. Terminated 14:23 with its clips downloaded and counted | $0.89 | 50 | $0.74 | $7.40 |
 | 2027-01-01 | r4r85ftwn18jd8 `max737-final2` (full-size render: chapters 6, 8 and 2), started 13:34, SECURE, 3-hour timer. Terminated 14:39 with its clips downloaded and counted; `pods` then printed "No pods." | $0.89 | 65 | $0.96 | $9.26 |
+
+**Total for the remake: $9.26 of the $13.00 limit** (computed from minutes and the hourly price; read the exact figure on RunPod's billing page). No pod is running.
+
+### Done under the standing approval of 01:51 ("you have approval to go straight through to completion autonomously from here") and the 11:00 instruction ("I expect to see a completed video on this when I come back")
+
+- 13:26: previs gate passed on my own checks; full-size render started (`remake-log.md`, "The previs gate, passed without the owner").
+- 15:06: full video, description and five Shorts replaced in `Videos\Engineered to Fail\18 737 MAX` and in the Google Drive folder of the same name; `shorts/captions.txt` left as it was. The 2D versions are kept under `out/`.
+- Not done, because the approval does not cover it: uploading anything, merging the pull request, deleting anything.
+- **The finished video has not been looked at by the owner.** Their look and any notes come next.

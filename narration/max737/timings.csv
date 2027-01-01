@@ -17,3 +17,7 @@ started,machine,host,cores,step,concurrency,seconds,units,unit,rate,status,comma
 2026-12-21 17:19,desktop,Mitich_Home,20,short-render,12,22.6,,,,ok,"npx remotion render MaxShortFixedVertical out/max737-shorts/raw-Fixed.mp4 --gl=angle --log=error --concurrency=12"
 2026-12-28 15:28,desktop,Mitich_Home,20,opening-render,12,36.1,1350,frames,37.4 fps,ok,"npx remotion render Max737 out/max737-opening-v2.mp4 --gl=angle --log=error --concurrency=12 --frames=0-1349"
 2026-12-28 15:43,desktop,Mitich_Home,20,full-render-v2,12,410.3,21919,frames,53.4 fps,ok,"npx remotion render Max737 out/max737-v2-full.mp4 --gl=angle --log=error --concurrency=12"
+2027-01-01 14:39,desktop,Mitich_Home,20,remake-full-render,12,1066.6,22324,frames,20.9 fps,ok,"npx remotion render MaxRemake out/max737-remake-full.mp4 --gl=angle --log=error --concurrency=12"
+2027-01-01 14:57,desktop,Mitich_Home,20,finish-audio,,20.2,,,,ok,"bash scripts/finish-audio.sh out/max737-remake-full.mp4"
+2027-01-01 14:57,desktop,Mitich_Home,20,remake-shorts,,455.6,,,,ok,"bash out/max737-remake-shorts/make.sh"
+2027-01-01 15:06,desktop,Mitich_Home,20,remake-phone-copy,,35.3,,,,ok,"ffmpeg -nostdin -v error -y -i out/max737-remake-full.mp4 -vf scale=640:360 -c:v libx264 -preset slow -b:v 205k -maxrate 420k -bufsize 1200k -c:a aac -b:a 56k -ac 2 -movflags +faststart out/max737-remake-full-360p.mp4"
