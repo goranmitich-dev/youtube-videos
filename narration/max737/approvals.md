@@ -61,7 +61,7 @@
 | Date | Pod | Price/hr | Minutes | Cost | Running total |
 |---|---|---|---|---|---|
 | 2027-01-01 | wo9szw5he5iw9h `max737-stills`, started 01:46, SECURE. Used for 15 minutes; the desktop app closed at 02:01 and the pod ran idle until its own 4-hour timer stopped it at 05:46. Terminated 10:43 | $0.89 | 240 | $3.56 | $3.56 |
-| 2027-01-01 | yfgmainuwpd2xi `max737-stills2` (stills, previs, full-size frames, rate test, then chapters 7, 10, 1 at full size), started 10:43, SECURE | $0.89 | running | | |
-| 2027-01-01 | 9wakkij9sdnvji `max737-final3` (full-size render), started 13:26, SECURE, 2.5-hour timer | $0.89 | running | | |
-| 2027-01-01 | srxcnf7yopnlv3 `max737-final1` (full-size render), started 13:33, SECURE, 3-hour timer | $0.89 | running | | |
-| 2027-01-01 | r4r85ftwn18jd8 `max737-final2` (full-size render), started 13:34, SECURE, 3-hour timer | $0.89 | running | | |
+| 2027-01-01 | yfgmainuwpd2xi `max737-stills2` (stills, previs, full-size frames, rate test, then chapters 7, 10, 1 and 9 at full size), started 10:43, SECURE. Terminated 14:12 with its four clips downloaded and counted | $0.89 | 209 | $3.10 | $6.66 |
+| 2027-01-01 | 9wakkij9sdnvji `max737-final3` (full-size render: chapters 4 and 5), started 13:26, SECURE, 2.5-hour timer. Terminated 14:27 with its clips downloaded and counted | $0.89 | 61 | $0.90 | $8.30 |
+| 2027-01-01 | srxcnf7yopnlv3 `max737-final1` (full-size render: chapters 11 and 3), started 13:33, SECURE, 3-hour timer. Terminated 14:23 with its clips downloaded and counted | $0.89 | 50 | $0.74 | $7.40 |
+| 2027-01-01 | r4r85ftwn18jd8 `max737-final2` (full-size render: chapters 6, 8 and 2), started 13:34, SECURE, 3-hour timer. Terminated 14:39 with its clips downloaded and counted; `pods` then printed "No pods." | $0.89 | 65 | $0.96 | $9.26 |
