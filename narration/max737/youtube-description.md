@@ -29,12 +29,12 @@ Both were pushed nose-down by MCAS, software that acted on a single angle-of-att
 1:43 Bigger engines, same short legs
 2:52 The fix that grew
 4:41 The night before Flight 610
-5:54 Lion Air Flight 610
-7:05 The warning that came too late
-7:41 Ethiopian Flight 302
-8:46 Grounded for 20 months
-9:56 The fix
-10:25 The single-sensor syndrome
+6:01 Lion Air Flight 610
+7:12 The warning that came too late
+7:47 Ethiopian Flight 302
+8:53 Grounded for 20 months
+10:03 The fix
+10:31 The single-sensor syndrome
 
 ## Sources
 - KNKT (Indonesia's National Transportation Safety Committee), final report on Lion Air Flight 610, PK-LQP, KNKT.18.10.33.04 (October 2019)
@@ -47,11 +47,13 @@ Both were pushed nose-down by MCAS, software that acted on a single angle-of-att
 
 Investigators determine causes, not blame. Where they disagree (the NTSB and BEA comments on the Ethiopian report), the video says so. Report and document pages on screen are summaries, not facsimiles. Airline liveries are generic.
 
-All visuals are original diagrams and 3D illustrations, not footage or photos of either accident.
+All visuals are original diagrams and 3D illustrations, not footage or photos of either accident. The maps are drawn from Natural Earth's public-domain coastlines and borders.
 
 Music: "Echoes of Time v2" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
 
 Narration voice is AI-generated.
+
+Have a question about this video, or an idea for the next one? Drop me a comment. I'd love to hear from you.
 
 In memory of the 346 people on board Lion Air Flight 610 and Ethiopian Airlines Flight 302.
 

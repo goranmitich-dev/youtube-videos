@@ -4,7 +4,7 @@ import { CanvasSize } from "../gimli/three/World";
 import { Max737Video } from "./Max737Video";
 import { MaxCaptions } from "./Captions";
 import { MaxRemake } from "./Remake";
-import { cueFrame, FPS, sentenceEndFrame } from "./data";
+import { cueFrame, FPS, sentenceEndFrame, timeline } from "./data";
 import { fonts } from "./theme";
 
 /**
@@ -20,11 +20,14 @@ export const MAX_SHORTS = [
   { id: "Fixed", first: 172, last: 181, title: ["What Boeing changed", "to fix the 737 MAX"] },
 ] as const;
 
-/** Clip span in video frames: a little before the first sentence, a little after the last (never into the next one). */
+/** Clip span in video frames: a little before the first sentence, a little after the last (never into the next one or a card). */
 export const shortSpan = (first: number, last: number) => {
   const from = Math.max(0, cueFrame(`S${first}`) - 8);
-  const to = Math.min(sentenceEndFrame(last) + 30, cueFrame(`S${last + 1}`) - 4);
-  return { from, to };
+  const end = sentenceEndFrame(last);
+  const to = Math.min(end + 30, cueFrame(`S${last + 1}`) - 4);
+  // never into a music-only card that follows (the like-and-subscribe card after sentence 80)
+  const card = timeline.shots.find((x) => x.kind === "pause" && x.from >= end && x.from < to);
+  return { from, to: card ? card.from : to };
 };
 
 /**
