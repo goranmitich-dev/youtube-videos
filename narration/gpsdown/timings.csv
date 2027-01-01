@@ -11,3 +11,7 @@ started,machine,host,cores,step,concurrency,seconds,units,unit,rate,status,comma
 2026-12-31 18:39,desktop,Mitich_Home,20,previs-assemble,12,356.8,25321,frames,71.0 fps,ok,"npx remotion render GpsRemakePrevis out/gpsdown-remake-previs.mp4 --concurrency=12 --scale=0.5 --log=error"
 2026-12-31 18:46,desktop,Mitich_Home,20,previs-phone-copy,,32.3,,,,ok,"ffmpeg -nostdin -v error -y -i out/gpsdown-remake-previs.mp4 -vf scale=640:360 -c:v libx264 -preset slow -b:v 205k -maxrate 420k -bufsize 1200k -c:a aac -b:a 56k -ac 2 -movflags +faststart out/gpsdown-remake-previs-360p.mp4"
 2026-12-31 18:52,desktop,Mitich_Home,20,final-setup-pod1b,,302.7,,,,ok,"bash blender/gpsdown/podfinal.sh 1 setup"
+2026-12-31 21:04,desktop,Mitich_Home,20,remake-full-render,12,1349.2,25321,frames,18.8 fps,ok,"npx remotion render GpsRemake out/gpsdown-remake-full.mp4 --gl=angle --log=error --concurrency=12"
+2026-12-31 21:27,desktop,Mitich_Home,20,finish-audio,,24.5,,,,ok,"bash scripts/finish-audio.sh out/gpsdown-remake-full.mp4"
+2026-12-31 21:30,desktop,Mitich_Home,20,remake-shorts,,343.9,,,,ok,"bash out/gpsdown-remake-shorts/make.sh"
+2026-12-31 21:37,desktop,Mitich_Home,20,remake-phone-copy,,39.5,,,,ok,"ffmpeg -nostdin -v error -y -i out/gpsdown-remake-full.mp4 -vf scale=640:360 -c:v libx264 -preset slow -b:v 205k -maxrate 420k -bufsize 1200k -c:a aac -b:a 56k -ac 2 -movflags +faststart out/gpsdown-remake-full-360p.mp4"
