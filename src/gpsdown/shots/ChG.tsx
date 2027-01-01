@@ -1338,17 +1338,32 @@ const Shot188: React.FC = () => {
   );
 };
 
+/** The end card's lettering (f = frame in shot 189). Also drawn over the 3D picture by the remake (../Remake.tsx). */
+export const Shot189Lettering: React.FC<{ f: number }> = ({ f }) => {
+  const thanks = at(189, "S285");
+  const out = ramp(f, 40, 48);
+  const shadow = "0 4px 18px rgba(0,0,0,0.8)";
+  return (
+    <div style={{ position: "absolute", left: 830, width: 1030, top: 240, textAlign: "center", opacity: 1 - out }}>
+      <div style={{ ...serif, fontSize: 70, lineHeight: 1.15, color: colors.white, letterSpacing: 3, textShadow: shadow, opacity: ramp(f, 0, 8) }}>
+        WHAT IF GPS WENT DOWN
+        <br />
+        FOR A WEEK?
+      </div>
+      <div style={{ ...mono, fontSize: 30, color: SCN, letterSpacing: 5, marginTop: 34, textShadow: shadow, whiteSpace: "nowrap", opacity: ramp(f, 3, 11) }}>SCENARIO · EVERY STEP HAS A REAL DATE</div>
+      <div style={{ ...serif, fontSize: 56, color: colors.white, letterSpacing: 4, marginTop: 56, textShadow: shadow, opacity: ramp(f, thanks + 5, thanks + 13) }}>THANKS FOR WATCHING</div>
+    </div>
+  );
+};
+
 /** 189: the title and thanks for watching; then 20 s of quiet end-screen space (the Earth small and dim at the left). */
 const Shot189: React.FC = () => {
   const f = useCurrentFrame();
   const end = shotLen(189);
-  const thanks = at(189, "S285");
-  const out = ramp(f, 40, 48);
   const pull = ramp(f, 40, 170);
   const d = 100 + 60 * pull;
   const tx = 34 + 36 * pull;
   const t = tOf(189, f);
-  const shadow = "0 4px 18px rgba(0,0,0,0.8)";
   return (
     <AbsoluteFill style={{ background: "#05070f" }}>
       <AbsoluteFill style={{ opacity: interpolate(f, [0, 8, 44, 150, end - 80, end - 14], [0, 1, 1, 0.5, 0.5, 0], C) }}>
@@ -1358,15 +1373,7 @@ const Shot189: React.FC = () => {
           <Constellation t={t * 0.6} rings={0.4 - 0.2 * pull} />
         </SpaceCanvas>
       </AbsoluteFill>
-      <div style={{ position: "absolute", left: 830, width: 1030, top: 240, textAlign: "center", opacity: 1 - out }}>
-        <div style={{ ...serif, fontSize: 70, lineHeight: 1.15, color: colors.white, letterSpacing: 3, textShadow: shadow, opacity: ramp(f, 0, 8) }}>
-          WHAT IF GPS WENT DOWN
-          <br />
-          FOR A WEEK?
-        </div>
-        <div style={{ ...mono, fontSize: 30, color: SCN, letterSpacing: 5, marginTop: 34, textShadow: shadow, whiteSpace: "nowrap", opacity: ramp(f, 3, 11) }}>SCENARIO · EVERY STEP HAS A REAL DATE</div>
-        <div style={{ ...serif, fontSize: 56, color: colors.white, letterSpacing: 4, marginTop: 56, textShadow: shadow, opacity: ramp(f, thanks + 5, thanks + 13) }}>THANKS FOR WATCHING</div>
-      </div>
+      <Shot189Lettering f={f} />
     </AbsoluteFill>
   );
 };

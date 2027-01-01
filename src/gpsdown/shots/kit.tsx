@@ -14,7 +14,12 @@ import { ramp } from "./common";
  */
 
 export * from "../../solarstorm/shots/kit";
+import { CommentCard as CommentCardBase } from "../../titan/shots/bits";
+import { commentWord as gpsCommentWord } from "../remind";
 import { INK, mono, OK, OUT, REAL, RED, SCN } from "../../solarstorm/shots/kit";
+
+/** The comment card, timed to this video's own recording of the line (public/gpsdown/comment.mp3). */
+export const CommentCard: React.FC<{ g: number }> = ({ g }) => <CommentCardBase g={g} word={gpsCommentWord} />;
 
 export const SIG = colors.sig;
 export const WARN = colors.warn;

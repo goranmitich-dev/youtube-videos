@@ -609,6 +609,20 @@ const S10: React.FC = () => {
 /** The camera of shots 11 and 12 (g = frames since shot 11 began): one slow drift. */
 const titleCam = (g: number): Cam => ({ ...wideCam(-0.3 + g * 0.0017, 106 - g * 0.035, 26, 38) });
 
+/** The title lettering of shot 11 (f = frame in the shot). Also drawn over the 3D picture by the remake (../Remake.tsx). */
+export const Shot11Lettering: React.FC<{ f: number }> = ({ f }) => {
+  const a = ramp(f, 6, 26);
+  const b = ramp(f, 20, 40);
+  const out = 1 - ramp(f, shotLen(11) - 12, shotLen(11) - 1);
+  return (
+    <AbsoluteFill style={{ alignItems: "center", opacity: out }}>
+      <div style={{ ...serif, marginTop: 330, fontSize: 106, letterSpacing: lerp(12, 4, a), color: "#fff", opacity: a, whiteSpace: "nowrap", textShadow: "0 6px 0 rgba(0,0,0,0.55), 0 0 40px rgba(0,0,0,0.9)" }}>WHAT IF GPS WENT DOWN</div>
+      <div style={{ ...serif, marginTop: 6, fontSize: 106, letterSpacing: lerp(12, 4, b), color: colors.gold, opacity: b, whiteSpace: "nowrap", textShadow: "0 6px 0 rgba(0,0,0,0.55), 0 0 40px rgba(0,0,0,0.9)" }}>FOR A WEEK?</div>
+      <div style={{ width: 760 * ramp(f, 34, 60), height: 7, background: colors.redBright, marginTop: 14, borderRadius: 4 }} />
+    </AbsoluteFill>
+  );
+};
+
 const S11: React.FC = () => {
   const f = useCurrentFrame();
   const t = gt(11, f);
@@ -623,11 +637,7 @@ const S11: React.FC = () => {
         <Constellation t={t} rings={0.4} />
       </SpaceCanvas>
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 46%, rgba(4,8,20,0.72) 0%, rgba(4,8,20,0.3) 55%, rgba(4,8,20,0) 80%)", opacity: Math.max(a, b) * out }} />
-      <AbsoluteFill style={{ alignItems: "center", opacity: out }}>
-        <div style={{ ...serif, marginTop: 330, fontSize: 106, letterSpacing: lerp(12, 4, a), color: "#fff", opacity: a, whiteSpace: "nowrap", textShadow: "0 6px 0 rgba(0,0,0,0.55), 0 0 40px rgba(0,0,0,0.9)" }}>WHAT IF GPS WENT DOWN</div>
-        <div style={{ ...serif, marginTop: 6, fontSize: 106, letterSpacing: lerp(12, 4, b), color: colors.gold, opacity: b, whiteSpace: "nowrap", textShadow: "0 6px 0 rgba(0,0,0,0.55), 0 0 40px rgba(0,0,0,0.9)" }}>FOR A WEEK?</div>
-        <div style={{ width: 760 * ramp(f, 34, 60), height: 7, background: colors.redBright, marginTop: 14, borderRadius: 4 }} />
-      </AbsoluteFill>
+      <Shot11Lettering f={f} />
     </AbsoluteFill>
   );
 };
