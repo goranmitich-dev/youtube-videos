@@ -24,9 +24,9 @@ Started 2027-01-01 01:27 on the desktop (`Mitich_Home`), branch `claude/max737-p
 | Checks on the finished video: sound leveled (-14.1 LUFS, peak -1.7 dBFS, picture untouched), flicker check (138 jumps: 134 on shot cuts, two props dropping in on purpose, two comment cards coming in), every 2D card and 24 frames across the video looked at | 14:57 | 15:00 | 3 | |
 | Five Shorts from the finished video (`out/max737-remake-shorts/make.sh`) | 14:58 | 15:05 | 8 | 1767, 1845, 1070, 1131 and 851 frames, each -14.0 or -14.1 LUFS; three frames of each looked at |
 | Release files: the 2D versions confirmed kept under `out/`, then the full video, description and five Shorts replaced in both "18 737 MAX" folders, all 14 copies compared byte for byte; 360p phone copy sent to the owner | 15:05 | 15:07 | 2 | Nothing uploaded |
-| Logs, lessons, commit, push, pull request | 15:07 | 15:25 | 18 | |
+| Logs, lessons, commit, push, pull request | 15:07 | 15:10 | 3 | |
 
-**Working time: 5 h 17 min** (01:27 to 02:01 and 10:42 to 15:25), against GPS Down's 6 h 38 min, Titan's 6 h 27 min and Solar's 5 h 45 min. From the restart to the release files: 4 h 25 min. The night stop added 8 h 41 min to the clock.
+**Working time: 5 h 02 min** (01:27 to 02:01 and 10:42 to 15:10), against GPS Down's 6 h 38 min, Titan's 6 h 27 min and Solar's 5 h 45 min. From the restart to the release files: 4 h 25 min. The night stop added 8 h 41 min to the clock.
 
 **Spend:** pods $9.26 of the $13 limit: the night pod that idled $3.56, the stills and previs pod $2.42 up to the gate (10:43 to 13:26), full size $3.28 on four pods. Without the night pod the video cost $5.70. ElevenLabs nothing (the comment clip already existed).
 

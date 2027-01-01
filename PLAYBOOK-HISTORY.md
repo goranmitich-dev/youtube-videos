@@ -228,7 +228,7 @@ The record of what each video taught us, in order. **Every rule here has been fo
 
 ## Lessons from the 737 MAX remake (video 18 in release order, photoreal, 12:24; 2027-01-01)
 
-- **Fourth whole-video remake and the fastest: 5 h 17 min of work** for 149 shots on 13 sets (Solar 5 h 45 min, Titan 6 h 27 min, GPS Down 6 h 38 min), 4 h 25 min from the restart to the release files. Stage times: `narration/max737/remake-log.md`.
+- **Fourth whole-video remake and the fastest: 5 h 02 min of work** for 149 shots on 13 sets (Solar 5 h 45 min, Titan 6 h 27 min, GPS Down 6 h 38 min), 4 h 25 min from the restart to the release files. Stage times: `narration/max737/remake-log.md`.
 - **The app closed 34 minutes in (02:01, a Microsoft Store update of the Claude app) and nobody noticed for 8 h 41 min.** Every helper stopped with it; the stills pod ran on with nothing to do until its 4-hour timer stopped it ($3.56, more than the full-size render). The timer in `scripts/runpod.ps1` is the only guard that works when the session is gone: start every pod with the shortest timer that covers its job (`--hours`), not the default. The owner has since turned automatic Store updates off.
 - **Resuming was cheap:** all 13 set builders picked up from their saved transcripts in five minutes, and the sets were done 46 minutes after the restart.
 - **GPS Down's five rules all paid off.** Check stills built on the pod (no queue: 13 sets in 46 min, 18 chapter parts in 86); the word system fixed by a swatch test before any builder started (no chapter rendered twice for words); chapters in parts of about 12 shots; Blender's own fonts; every shot's end state looked at at full size before the run (149 frames, nothing to fix). **No full-size chapter was rendered twice.**

@@ -277,7 +277,7 @@ The full guide is `narration/vasa/style-guide.md`. In short:
     - **Ask for the go-ahead through release in the message that carries the previs.**
     - **A chapter that stops short with "SEGMENT MISSING FRAMES"** (a graphics-card error in one scene): run the chapter again on the same pod; only the missing frames render.
     - **Use fonts that ship with Blender;** the pod has no Windows fonts.
-  - **Fourth remake, 737 MAX (2027-01-01; scripts in `blender/max737/`): 5 h 17 min of work for 12:24 and 149 shots, pods $9.26 ($3.56 of it a pod that idled overnight).** What it adds:
+  - **Fourth remake, 737 MAX (2027-01-01; scripts in `blender/max737/`): 5 h 02 min of work for 12:24 and 149 shots, pods $9.26 ($3.56 of it a pod that idled overnight).** What it adds:
     - **Every pod gets the shortest timer that covers its job** (`runpod.ps1 start NAME --hours N`). The app closed 34 minutes into the session (a Store update) and the stills pod ran idle until its 4-hour timer stopped it. Nothing in a session can stop a pod once the session is gone.
     - **Show the owner the showpiece object first** (here the airliner: stills six minutes after the builders started) and ask for the go-ahead through release with it if they are leaving. When the owner is away at the previs gate, do the gate's checks yourself and list in the log what you would have asked.
     - **Wait on the render script's `.done` files, never on `pgrep -f` over ssh** (the pattern matches the ssh command that carries it). `out/max737/r3d/waitdone.sh` is the model.
