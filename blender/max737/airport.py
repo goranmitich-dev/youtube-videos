@@ -3,11 +3,6 @@
   bash blender/max737/podset.sh airport.py DAWN out/max737/r3d/sets/airport/dawn 0,1,2 50 16
 
   import airport as AP
-  S = AP.build_airport(state, scene)                # aircraft in S["jet"]; no cameras
-  seq.shot_cam(scene, shot, AP.view_pose(state, view), push=0.05, clip=AP.CLIP)
-Demo of the moves: --state PLATEAU:move (takeoff + pan), PLATEAU:lineup, DAWN:move (roll + follow), TAXI:move, HANGAR:move.
-
-  import airport as AP
   S = AP.build_airport(state, scene=None, jet=True, dawn=False, night=False, letter="B", stamp="CHOSEN", tags=("", ""))
       Builds sky, sun, set and aircraft into the current scene; NO cameras. jet=False: without aircraft. One state per scene.
   cam = seq.shot_cam(scene, shot, AP.view_pose(state, view), push=0.05, clip=AP.CLIP)     ALWAYS clip=AP.CLIP (also HANGAR)
@@ -36,6 +31,8 @@ MOVES (each keys its own objects; frames as in the timeline; J = S["jet"])
   AP.pan(S, cam, J, f0, f1, at=(x, y, z), aim=(0, 0, 4), lead=0, lens0=None, lens1=None)   a standing camera that pans with the plane; keys the WHOLE
       camera (call it after the move and INSTEAD of a drift). Tested for 96: cam at the "far" view's lens 115, at=(200, -330, 3), aim=(0, 0, 7)
   AP.follow(S, cam, J, f0, f1, lead=0, rise=0.5, base=None)   the camera travels alongside (pivot only); base = the view's target
+      (DAWN has real grass blades for x -135..150 only: keep the side view inside it.)
+      e.g. 72: AP.roll(S, J, a, b, -60, 65); AP.follow(S, cam, J, a, b, lead=3, base=(-78.5, 0, 4.6)) on view "side" (base = the view target + x0)
       pan/follow take an e2f.Rig or a seq.Cam and call scene.frame_set.
   AP.lineup(S, J, f0, f1)                95: the last of the turn onto the centerline, stops with the nose at x 0. It enters from the left of view "lineup"; start
                                          the shot part way (f0 = shot.a - 40) to have the whole plane in frame from the first frame
@@ -444,7 +441,7 @@ def _dawn(S, col, scene):
     A.rect(col, "parallel_taxiway", -RW_L, RW_L, 150, 173, 0.012, A.air(AF.mat_tarmac("dawn_taxi")), 200.0)
     rng = random.Random(8)
     A.trees(col, _belts(rng, [((-900, 330), (900, 350)), ((-1500, 620), (1500, 640)), ((-900, -330), (900, -350)), ((-1760, -300), (-1740, 300))], 10.0) + _ring_trees(rng, 900, 2600, 420, lambda x, y: abs(y) > 320))
-    A.grass(col, [(-75, 45, -66, -30.5, 60000), (-100, 60, 31, 60, 26000)])
+    A.grass(col, [(-135, 150, -66, -30.5, 145000), (-150, 160, 31, 60, 40000)])
     A.tower(col, 120, 292, 36.0, lamps=True)
     A.terminal(col, "terminal_dawn", 130, (30, 300, 0), 0.0, night=False)
     A.haze_low(col, 1200.0, (1.0, 0.45, 0.20), 0.48, 0.20)

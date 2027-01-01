@@ -92,6 +92,7 @@ def scene_manual(scene):
     mp.key_page(P, f0, f0 + 40)
     slip, hit = P["slip"].root, s.beats[0].f + 4
     home = (0.150, -0.165, slip.location.z)
+    slip.rotation_euler.z = math.radians(-3.0)
     pp.key_show(slip, hit - 30)
     for o in [P["stamp"]] + list(P["stamp"].children_recursive):        # the slip comes in blank
         pp._hide_key(o, hit - 30, True)
@@ -101,10 +102,10 @@ def scene_manual(scene):
     pp.key_stamp(P["stamp"], hit)
     tool = stamp_tool("b47_tool", 0.128)
     bpy.context.view_layer.update()
-    land(tool, (home[0], home[1], home[2] + 0.0022), 3.0 - 5.0, hit)
+    land(tool, (home[0], home[1], home[2] + 0.0022), -3.0 - 5.0, hit)
     first = [o for o in P["objects"]] + [tool.root] + list(tool.root.children_recursive)
 
-    p0 = over(0.010, -0.050, 0.69, 56, turn=-5, dz=0.02)
+    p0 = over(0.024, -0.050, 0.69, 56, turn=-5, dz=0.02)
     cam = desk_cam(scene, s, [(s.a, p0), (s.last, seq.nudge(p0, push=0.08, orbit=-8))])
     words.say(cam, s.a, s.text, W("MCAS", s.a), hide=s.b, cut=True, ink=True, edge=0.05)
     words.say(cam, s.a, s.beats[0].text, W("regulator", s.beats[0].f), hide=s.b, cut=True, ink=True, edge=0.05, align="RIGHT", x=0.82, y=0.25)   # over the page
@@ -150,11 +151,12 @@ def scene_display(scene):
 
     L = FD.view("display")["target"]
     at = lambda dx, dz: (L[0] + dx, L[1], L[2] + dz)  # noqa: E731
-    P0 = seq.pose(at(0.22, -0.02), 76, 1.95, 0.78, lens=32, fstop=9.0)
-    P1 = seq.pose(at(0.015, 0.030), 84, 0.86, 0.27, lens=34, fstop=16.0)
-    P2 = seq.pose(at(-0.110, 0.030), 88, 0.86, 0.25, lens=34, fstop=16.0)
-    P3 = seq.pose(at(0.010, 0.014), 94, 0.74, 0.22, lens=34, fstop=16.0)
-    cam = seq.Cam(scene, "cam_49", lens=32, fstop=9.0, clip=(0.02, 60.0)).cut(a.a)
+    # all in focus: the words must stand close to the lens, in front of the glareshield
+    P0 = seq.pose(at(0.22, -0.02), 76, 1.95, 0.78, lens=32, fstop=40.0)
+    P1 = seq.pose(at(0.015, 0.030), 84, 0.86, 0.27, lens=34, fstop=40.0)
+    P2 = seq.pose(at(-0.110, 0.030), 88, 0.79, 0.23, lens=34, fstop=40.0)
+    P3 = seq.pose(at(0.010, 0.014), 94, 0.74, 0.22, lens=34, fstop=40.0)
+    cam = seq.Cam(scene, "cam_49", lens=32, fstop=40.0, clip=(0.02, 60.0)).cut(a.a)
     cam.path([(a.a, P0), (W("supposed", a.a) + 20, P1), (b.a, seq.nudge(P1, push=0.05, orbit=2)), (v1 - 20, P2), (c.a, seq.nudge(P2, push=0.04, orbit=2)), (c.last, P3)])
 
     words.say(cam, a.a, a.text, W("one", a.a), hide=b.a, edge=0.05)
@@ -212,7 +214,7 @@ def scene_option(scene):
     L = FD.view("display")["target"]
     P0 = seq.pose((L[0] - 0.02, L[1], L[2] - 0.01), 86, 0.82, 0.24, lens=34, fstop=8.0)
     P1 = seq.pose((-0.98, 0.57, 0.955), 93, 1.12, 0.21, lens=34, fstop=8.0)
-    P2 = seq.pose((box[0] + 0.02, box[1], box[2] - 0.025), 92, 1.00, 0.15, lens=36, fstop=8.0)
+    P2 = seq.pose((box[0] + 0.02, box[1], box[2] - 0.055), 92, 1.00, 0.15, lens=36, fstop=8.0)
     P3 = seq.pose((box[0] - 0.185, box[1], box[2] - 0.030), 88, 1.05, 0.13, lens=36, fstop=8.0)
     cam = seq.Cam(scene, "cam_52", lens=34, fstop=8.0, clip=(0.02, 60.0)).cut(s.a)
     cam.path([(s.a, P0), (tied - 13, P1), (W("pay", s.a) + 8, P2), (beat.f + 8, P3), (s.last, seq.nudge(P3, push=0.03, orbit=-2))])
@@ -253,8 +255,8 @@ def scene_ticket(scene):
         root.keyframe_insert("rotation_euler", frame=f)
 
     p0 = over(0.0, -0.102, 0.48, 60, turn=-4)
-    p1 = seq.nudge(p0, push=0.12, orbit=-5, pan=(0.006, -0.004, 0))
-    p2 = seq.nudge(p1, push=0.16, orbit=-4, pan=(0.006, -0.008, 0))
+    p1 = seq.nudge(p0, push=0.12, orbit=-3, pan=(0.006, -0.004, 0))
+    p2 = seq.nudge(p1, push=0.16, orbit=-2, pan=(0.006, -0.008, 0))
     cam = desk_cam(scene, s, [(s.a, p0), (t.a, p1), (t.last, p2)])
     words.say(cam, s.a, [found], W("found", s.a), hide=t.a, ink=True, edge=0.05)
     words.check(scene)
@@ -269,7 +271,7 @@ def scene_brochure(scene):
     P = mp.build_papers("BROCHURE", scene)
     mp.key_highlight(P, W("alarm", s.a), W("sensor", s.a) + 10)
     p0 = over(-0.092, -0.128, 0.50, 68, turn=3)
-    cam = desk_cam(scene, s, [(s.a, p0), (s.last, seq.nudge(p0, push=0.08, orbit=6, pan=(0.004, -0.008, 0)))])
+    cam = desk_cam(scene, s, [(s.a, p0), (s.last, seq.nudge(p0, push=0.08, orbit=5, pan=(0.012, -0.008, 0)))])
     w = s.text.split()                                               # one sentence, broken into three lines beside the brochure
     sold = W("sold", s.a)
     words.say(cam, s.a, [" ".join(w[:3]), " ".join(w[3:5]), " ".join(w[5:])], [W("one", s.a), sold, sold], hide=s.b, cut=True, ink=True, edge=0.05,

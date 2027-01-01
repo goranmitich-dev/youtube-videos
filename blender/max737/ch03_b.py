@@ -49,10 +49,10 @@ def dolly(cam, a, b, p0, p1, hold=0, creep=0.0, step=3):
         d = d0 * (d1 / d0) ** e
         far = (d - d1) / (d0 - d1)                         # the target closes in with the distance
         cam.key(f, pose(T1.lerp(T0, far), p0["az"] + (p1["az"] - p0["az"]) * e, d, d * (p0["height"] / d0 * (1 - e) + p1["height"] / d1 * e),
-                        p0["lens"] + (p1["lens"] - p0["lens"]) * e, p0["fstop"]))
+                        p0["lens"] + (p1["lens"] - p0["lens"]) * e, p0.get("fstop")))
     if hold:
         q = nudge(p1, push=creep)
-        cam.key(b + hold, dict(q, fstop=p0["fstop"]))
+        cam.key(b + hold, dict(q, fstop=p0.get("fstop")))
     return cam
 
 
@@ -106,7 +106,7 @@ def scene_b_plot(scene):
     mb.draw(P, mb.MATCH, s34.a + 8, W("normal", s34.a) + 8, mb.GREEN)
 
     v = mb.view_pose("PLOT", "front")
-    p0 = nudge(v, push=-0.24, orbit=9, pan=(0, 0, 0.055))
+    p0 = nudge(v, push=-0.30, orbit=9, pan=(0, 0, 0.085))
     cam = seq.shot_cam(scene, s30, p0, nudge(p0, push=0.07, orbit=-14))
     words.say(cam, s30.a, [s30.text, beat.text], [W("pull", s30.a) - 4, beat.f], hide=s30.b, cut=True, y=0.42)
 
@@ -120,15 +120,26 @@ def scene_b_plot(scene):
 # ============================================================================= b_fixes: shot 31
 
 
+CARD_LETTERS = 0.040
+
+
 def scene_b_fixes(scene):
     import maxtable as mt
     s = S(31)
     bt = s.beats[0]
     brk = lambda t: t.replace(": ", ":\n").replace("THE AIRFRAME", "THE\nAIRFRAME")  # noqa: E731  (the same words, on lines)
     T = mt.build_models("FIXES", scene, text_a=brk(s.text), text_b=brk(bt.text))
+    for card, nl in ((T["card_a"], 3), (T["card_b"], 2)):      # the words are longer than the set's "FIX A": larger letters, one size on both
+        t = next(o for o in card["card"].children if o.type == "FONT")
+        t.data.size = CARD_LETTERS
+        t.data.space_line = 0.92
+        t.location.z = card["h"] - 0.012 - CARD_LETTERS * 0.92 * nl / 2
+    ck = T["check"]["root"]                                    # the check mark under the two lines
+    ck.scale, ck.location.z = (0.80,) * 3, T["card_b"]["h"] * 0.30
     mt.key_b(T, bt.f - 14, bt.f + 12)
     mt.key_check(T, W("software", bt.f), 12)
     va, vb = (pose(*v[:4], lens=v[4], fstop=v[5]) for v in (mt.view("FIXES", "a"), mt.view("FIXES", "both")))
+    va, vb = (dict(nudge(p, push=k, pan=(x, 0.07, z)), fstop=7.0) for p, k, x, z in ((va, -0.07, 0.0, -0.006), (vb, 0.03, -0.018, 0.0)))     # the cards' faces in focus
     cam = seq.Cam(scene, "cam_31", lens=va["lens"], fstop=va["fstop"]).cut(s.a)
     cam.path([(s.a, nudge(va, orbit=5)), (bt.f - 24, nudge(va, push=0.05, orbit=1)), (bt.f + 16, vb), (s.last, nudge(vb, push=0.03, orbit=-2))])
     words.check(scene)
@@ -147,8 +158,8 @@ def scene_b_name(scene):
     B = mb.build_bench("PLOT", scene)
     mb.draw(B["plot"], mb.REQUIRED, -9, -9)
     mb.draw(B["plot"], mb.MAX, -8, -8, mb.MAX_COLORS)
-    v = mb.view_pose("PLOT", "wide")
-    cam = seq.shot_cam(scene, s, v, nudge(v, push=0.10, orbit=9))
+    v = nudge(mb.view_pose("PLOT", "wide"), push=-0.06, pan=(0, 0, 0.085))       # the plotter stays under the four lines
+    cam = seq.shot_cam(scene, s, v, nudge(v, push=0.07, orbit=9, pan=(0, 0, 0.01)))
 
     depth = v["dist"] * 0.62
     root = e2f.empty("name_root")
@@ -219,12 +230,15 @@ def scene_b_mcas(scene):
         jet.key_mark(arrow, f, t)
 
     p0 = pose((-20.5, 0.0, 5.4), -124, 52.0, 5.0, 40)
-    p1 = pose((-20.0, 0.0, 5.4), -108, 50.0, 3.0, 40)
+    p1 = pose((-20.0, 0.0, 5.4), -102, 50.0, 3.0, 40)
     cam = seq.shot_cam(scene, s, p0, p1, clip=sky.CLIP)
 
     col = e2f.collection("trim_gauge")
     G = mb.build_trim("trim33", col, mb.materials())
-    ride(G["root"], cam, -0.60, -0.27, 1.2, 1.0)
+    for o in G["root"].children:                              # only the dial: its foot has nothing to stand on up here
+        if o.type == "MESH":
+            o.hide_render = True
+    ride(G["root"], cam, 0.10, 0.045, 1.2, 1.0)
     n = 5
     mb.key_trim(G, s.a, 0.0)
     for i in range(n):                                        # it ticks over in steps, with the tail
@@ -250,26 +264,28 @@ def scene_b_nose(scene):
     VL, VR = vane.fit(J, "L"), vane.fit(J, "R")
     sky.fly(K, J, s.a, s.b, sway=0.25)
     at = J["dims"]["vane_L"]
-    p0 = pose((-3.0, 0.0, 3.05), -13, 14.5, -0.3, 50, 11.0)
-    p1 = pose((at[0] + 0.02, at[1] + 0.085, at[2] + 0.030), -34, 0.62, -0.07, 42, 11.0)
-    cam = seq.Cam(scene, "cam_35", lens=50, fstop=11.0, clip=sky.CLIP).cut(s.a)
-    there = bt.f + 16
+    p0 = pose((-3.0, 0.0, 3.05), -5, 15.0, 0.1, 50)
+    p1 = pose((at[0] + 0.02, at[1] + 0.13, at[2] + 0.045), -24, 0.60, -0.24, 42)      # from a little below: sky behind the words
+    cam = seq.Cam(scene, "cam_35", lens=50, clip=sky.CLIP).cut(s.a)
+    there = bt.f + 18
     dolly(cam, s.a, there, p0, p1, hold=s.b - there, creep=0.07)
 
     asked = W("know", s.a)
     for V in (VL, VR):
-        R = vane.ring(V, face=cam.rig.cam)
+        R = vane.ring(V, r=0.24, width=0.028, face=cam.rig.cam)
         vane.key_ring(R, s.a + 2, 1.0)
-        vane.key_ring(R, asked + 12, 0.0, dur=14)
+        vane.key_ring(R, asked + 10, 0.0, dur=14)
     D = vane.readout(stand=False)
-    ride(D["root"], cam, 0.46, -0.02, 0.62, 0.62)
+    for o in D["root"].children_recursive:
+        o.visible_shadow = False                              # no second dial on the skin
+    ride(D["root"], cam, 0.50, 0.0, 0.60, 0.76)
     show = there - 8
     seq.appear(D["root"], show, 12)
     for f, d in ((s.a, 3.0), (show + 8, 3.0), (show + 34, 14.0), (s.b, 11.0)):
         vane.key_angle(VL, f, d)
         vane.key_angle(VR, f, d)
         vane.key_readout(D, f, d)
-    words.say(cam, s.a, [s.text, bt.text], [s.a + 4, W("small", bt.f)], hide=s.b, cut=True, edge=0.05, y=0.41)
+    words.say(cam, s.a, [s.text, bt.text], [s.a + 4, W("small", bt.f)], hide=s.b, cut=True, edge=0.05, y=0.41, near=0.72)
     words.check(scene)
 
 
@@ -277,6 +293,7 @@ def scene_b_nose(scene):
 
 
 def scene_b_top(scene):
+    import e2f
     import jet
     import sky
     import vane
@@ -287,15 +304,19 @@ def scene_b_top(scene):
     VL, VR = vane.fit(J, "L"), vane.fit(J, "R")
     sky.fly(K, J, s.a, s.b, sway=0.4)
     v = vane.view_pose("NOSE", "top")
-    p1 = dict(v, height=15.6, target=(v["target"][0], 0.45, v["target"][2]))
-    p0 = dict(p1, dist=5.5, height=16.0)
+    p1 = dict(v, height=16.6, target=(v["target"][0], 0.10, v["target"][2]))
+    p0 = nudge(dict(p1, dist=7.5, height=16.6), orbit=-14)
     cam = seq.shot_cam(scene, s, p0, p1, clip=sky.CLIP)
-    RL, RR = (vane.ring(V, r=0.20, width=0.03, face=cam.rig.cam) for V in (VL, VR))
+    RL, RR = (vane.ring(V, r=0.24, width=0.05, face=cam.rig.cam) for V in (VL, VR))
     two = W("two", s.a)
     vane.key_ring(RL, two - 4, 1.0)
     vane.key_ring(RR, two + 4, 1.0)
     w = vane.wires(J, view="top", text="MCAS")
-    vane.key_box(w, s.a, "DARK", dur=1)
+    br = w["box"]["root"]                                      # the box larger, so that its name can be read from up here
+    big = e2f.empty("mcas_big", br.location, br.users_collection[0])
+    big.parent, big.scale = br.parent, (1.7, 1.7, 1.0)
+    br.parent, br.location = big, (0, 0, 0)
+    vane.key_box(w, s.a - 3, "DARK", dur=1)
     vane.key_ring(RR, bt.f - 4, 1.0, gray=1.0, dur=12)
     vane.key_wire(w, "L", bt.f + 2, grow=1.0, state="GOLD", dur=26)
     vane.key_box(w, bt.f - 6, "ON", dur=10)

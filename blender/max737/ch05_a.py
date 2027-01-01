@@ -81,10 +81,13 @@ def scene_a_indo(scene):
     import maxmaps
     s = S(58)
     airline, age = s.text.split(" · ")
-    c = bpy.data.collections.new("maxmaps_jet")              # maxmaps takes its small jet from this collection if it is there
-    jet.build_jet("MAX", "RED", gear=False, covers=False, lod="far", col=c, name="mapjet")
     seq.fix_path()
-    M = maxmaps.build_map("JAVA", jet=True, tag=age, line=False)
+    real = jet.build_jet                                     # the map's own small jet is white: give it shot 57's livery
+    jet.build_jet = lambda variant, livery, **k: real(variant, "RED", **k)
+    try:
+        M = maxmaps.build_map("JAVA", jet=True, tag=age, line=False)
+    finally:
+        jet.build_jet = real
 
     # the tag swings out from the needle on "two"
     two = W("two", s.a)
@@ -98,7 +101,7 @@ def scene_a_indo(scene):
 
     v = pose(*next(x for x in maxmaps.VIEWS["JAVA"] if x[0] == "jet")[1:])
     p0 = pose((0.0, -0.10, 0.02), 98, 0.72, 0.52, 40, 5.6)
-    p1 = nudge(v, orbit=6, pan=(-0.006, 0, 0.004), push=0.10)
+    p1 = nudge(v, orbit=6, pan=(0.012, 0, 0.004), push=0.16)
     cam = seq.Cam(scene, f"cam_{s.n}", lens=40, fstop=5.6).cut(s.a)
     cam.path([(s.a, p0), (two, p1), (s.last, nudge(p1, push=0.07, orbit=-3))])
     words.say(cam, two, airline, W("Lion", s.a), hide=s.b, cut=True, ink=True, edge=0.05)
@@ -122,9 +125,9 @@ def scene_a_flags(scene):
     FD.key_tape(D, s.b, 244, side="L")
     FD.key_alt(D, s.a, 8010, side="L", linear=True)
     FD.key_alt(D, s.b, 7960, side="L")
-    p = nudge(v, pan=(0.006, 0, 0.040), push=-0.26)
+    p = dict(nudge(v, pan=(0.006, 0, 0.040), push=-0.26), fstop=16.0)
     cam = seq.shot_cam(scene, s, nudge(p, push=-0.38, orbit=-9, rise=0.06), nudge(p, orbit=2))
-    words.say(cam, s.last, s.text, [W("October", s.a), spd], hide=s.b, cut=True, edge=0.05, follow=True)
+    words.say(cam, s.last, s.text, [W("October", s.a), spd], hide=s.b, cut=True, edge=0.05, follow=True, near=0.62)      # in front of the glareshield
     words.check(scene)
 
 
@@ -154,34 +157,34 @@ def scene_a_swap(scene):
     vane.key_swap(N, W("bali", s60.a) - 6, s60.last - 6)
     wide, close = vane.view_pose("SWAP", "wide"), vane.view_pose("SWAP", "empty")
     p0 = nudge(wide, push=0.22, orbit=-8)
-    p1 = nudge(close, push=-0.25, orbit=4, pan=(0, 0, 0.030))
+    p1 = dict(nudge(close, push=-0.08, orbit=4, pan=(0, 0, 0.030)), fstop=22.0)
     cam = seq.Cam(scene, "cam_60", lens=33, fstop=8.0, clip=vane.CLIP).cut(s60.a)
     there = W("replaced", s60.a) + 8
     glide(cam, s60.a, there, p0, p1, s60.last, nudge(p1, push=0.09, orbit=-3))
     near = W("bali", s60.a) - 10                              # the lamps go down as the white skin fills the frame: the words stand out
     for k in ("key", "front", "top"):
         d = hull[k].data
-        seq.keys(d, "energy", [(near - 50, d.energy), (near, d.energy * 0.45)])
+        seq.keys(d, "energy", [(near - 50, d.energy), (near, d.energy * 0.40)])
     words.say(cam, s60.last, s60.text, [W("bali", s60.a), W("replaced", s60.a)], hide=s60.b, cut=True, edge=0.05, follow=True, near=0.35)
 
     # 61: the spare's box; the camera goes on along the bench to the calibration fixture
     bx, by = lab.BENCH
     top = lab.BENCH_TOP
     B = vane.parts_box()
-    B["root"].location = (bx - 0.42, by - 0.06, top)
+    B["root"].location = (bx - 0.34, by - 0.06, top)
     X = vane.fixture()
-    X["root"].location = (bx + 0.42, by + 0.04, top)
+    X["root"].location = (bx + 0.34, by + 0.04, top)
     cal, wrong = W("calibrated", s61.a), W("wrong", s61.a)
     vane.key_needle(X, 0, 0.0)
     vane.key_needle(X, cal - 4, 21.0, dur=wrong - cal + 4)
     vane.key_needle_red(X, wrong - 2, 1.0)
     vb, vf = vane.view_pose("BOX", "box"), vane.view_pose("FIXTURE", "wide")
     at = lambda v, dx, dy: dict(v, target=(v["target"][0] + dx, v["target"][1] + dy, v["target"][2]))  # noqa: E731
-    vb, vf = at(vb, -0.42, -0.06), at(vf, 0.42, 0.04)
+    vb, vf = at(vb, -0.34, -0.06), at(vf, 0.34, 0.04)
     q0 = nudge(vb, push=-0.10, orbit=8, pan=(0.02, 0, 0.040))
     q1 = nudge(vf, push=0.0, orbit=12, pan=(0, 0, 0.075))
     cam = seq.Cam(scene, "cam_61", lens=50, fstop=9.0, clip=vane.CLIP).cut(s61.a)
-    cam.path([(s61.a, q0), (W("shop", s61.a), nudge(q0, push=0.06, orbit=-4)), (cal + 6, q1), (s61.last, nudge(q1, push=0.05, orbit=2))])
+    cam.path([(s61.a, q0), (W("from", s61.a), nudge(q0, push=0.04, orbit=-3)), (cal + 12, q1), (s61.last, nudge(q1, push=0.05, orbit=2))])
     words.say(cam, s61.last, s61.text, W("repair", s61.a), hide=s61.b, cut=True, follow=True)
     words.say(cam, s61.last, s61.beats[0].text, cal, hide=s61.b, cut=True, follow=True, y=0.32)
 
@@ -194,7 +197,7 @@ def scene_a_swap(scene):
                 fc.keyframe_points.remove(k)
     read = W("read", s62.a)
     seq.socket_keys(grow, [(0, 0.0), (read, 0.0), (read + 22, full)])
-    v = at(vane.view_pose("FIXTURE", "high21"), 0.42, 0.04)
+    v = at(vane.view_pose("FIXTURE", "high21"), 0.34, 0.04)
     p = nudge(v, push=0.12, pan=(0.085, 0, 0.040))
     cam = seq.shot_cam(scene, s62, nudge(p, orbit=6), nudge(p, push=0.10, orbit=-2), clip=vane.CLIP)
     words.say(cam, s62.last, s62.text, W("twenty-one", s62.a), hide=s62.b, cut=True, follow=True, x=0.80, align="RIGHT", cap=0.055)

@@ -149,7 +149,7 @@ def scene_a_docs(scene):
     a = desk_pose(0.0, -0.080, 0.70, 66, 95)
     cam = seq.shot_cam(scene, s41, a, nudge(a, push=0.07, orbit=-7))
     ink_words(cam, s41, [s41.text, redone.text], [W("part", s41.a), W("never", redone.f)])
-    b = desk_pose(0.0, -0.062, 0.52, 70, 88)
+    b = desk_pose(0.0, -0.088, 0.59, 70, 88)
     cam = seq.shot_cam(scene, s42, b, nudge(b, push=0.05, orbit=4))
     ink_words(cam, s42, s42.text, W("still", s42.a))
     words.check(scene)
@@ -168,10 +168,10 @@ def scene_a_ladder(scene):
     f = W("nobody", s.a)
     for fr, v in ((s.a, 0.0), (f, 0.0), (f + 24, 1.0)):
         maxbits.key_gray(B, fr, v)
-    a = pose((0.0, -0.10, 0.235), 106, 1.16, 0.10, lens=50, fstop=4.0)
-    b = pose((0.0, -0.10, 0.205), 88, 1.22, 0.13, lens=50, fstop=4.0)
+    a = pose((0.0, -0.10, 0.245), 106, 1.06, 0.08, lens=50, fstop=4.0)           # the rungs; then back and down to the block
+    b = pose((0.0, -0.10, 0.178), 92, 1.42, 0.14, lens=50, fstop=4.0)
     cam = seq.Cam(scene, "cam_43", lens=50, fstop=4.0).cut(s.a)
-    cam.path([(s.a, a), (s.last, b)])
+    cam.path([(s.a, a), (W("hazardous", s.a), nudge(a, orbit=-5)), (W("nobody", s.a), b), (s.last, nudge(b, push=0.03, orbit=-5))])
     ink_words(cam, s, s.text, W("major", s.a))
     words.check(scene)
 
@@ -203,13 +203,13 @@ def scene_a_watch(scene):
     mb.key_slide(B["robot"], robots.f + 14, W("robots", robots.f) + 4, "in", dist=0.75)
     z = mb.TOP
     a = pose((0.0, -0.12, z + 0.125), 97, 0.96, 0.17, lens=45, fstop=8.0)
-    b = pose((-0.075, -0.13, z + 0.135), 84, 0.80, 0.11, lens=45, fstop=8.0)
+    b = pose((-0.020, -0.13, z + 0.127), 84, 0.87, 0.12, lens=45, fstop=8.0)
     cam = seq.Cam(scene, "cam_45", lens=45, fstop=8.0).cut(s45.a)
     cam.path([(s45.a, a), (s45.last, b)])
-    words.say(cam, s45.a, s45.text, W("assumed", s45.a), hide=s45.b, cut=True)
-    c = pose((0.06, -0.12, z + 0.130), 82, 0.84, 0.10, lens=45, fstop=8.0)
+    words.say(cam, s45.a, s45.text, W("assumed", s45.a), hide=s45.b, cut=True, edge=0.05)
+    c = pose((0.025, -0.12, z + 0.121), 82, 0.96, 0.115, lens=45, fstop=8.0)
     cam = seq.shot_cam(scene, s46, c, nudge(c, push=0.05, orbit=9))
-    words.say(cam, s46.a, [s46.text, robots.text], [W("not", s46.a), W("assumption", robots.f)], hide=s46.b, cut=True)
+    words.say(cam, s46.a, [s46.text, robots.text], [W("not", s46.a), W("assumption", robots.f)], hide=s46.b, cut=True, edge=0.05, follow=True)
     words.check(scene)
 
 

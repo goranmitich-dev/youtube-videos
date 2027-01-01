@@ -48,6 +48,18 @@ def moved(p, **kw):
 # ============================================================================= a_vane: shots 1-2, one move
 
 
+def metal_light(V, col):
+    """A soft panel low behind the vane, out of the picture: the mount's steel mirrors the dark sea from shot 1's
+    camera, and with the panel it reads as metal. It lights nothing else worth seeing and is off when the nose comes in."""
+    import bpy
+    import e2f
+    bpy.context.view_layer.update()
+    at = V["root"].matrix_world.translation
+    o = e2f.area_light("vane_glint", (at.x - 0.75, at.y + 0.95, at.z - 1.35), at, (1.8, 1.3), 14.0, (1.0, 0.86, 0.72), col)
+    o.visible_camera = False
+    return o
+
+
 def scene_a_vane(scene):
     import jet
     import sky
@@ -75,18 +87,22 @@ def scene_a_vane(scene):
     vane.key_flow(F, tilt + 18, 14)
     vane.key_flow_on(F, beat.f - 6, 1.0, dur=12)
 
-    near, far = vane.view_pose("NOSE", "shot1"), vane.view_pose("NOSE", "left")
-    t = near["target"]
+    near, left = vane.view_pose("NOSE", "shot1"), vane.view_pose("NOSE", "left")
+    near = moved(near, target=(near["target"][0], near["target"][1], near["target"][2] + 0.022))
+    t, u = near["target"], left["target"]
+    far = moved(left, target=(u[0] + 0.45, u[1], u[2] + 0.22), dist=12.2)
+    glint = metal_light(V, K["col"])
+    seq.keys(glint.data, "energy", [(s2.a, glint.data.energy), (s2.a + 24, 0.0)])
     cam = seq.Cam(scene, "cam_1", lens=near["lens"], fstop=near["fstop"], clip=sky.CLIP)
     cam.cut(s1.a)
     cam.path([
         (s1.a, near),
-        (W("size") - 4, moved(nudge(near, push=-0.12, orbit=-3), target=(t[0] - 0.005, t[1], t[2] - 0.008))),
-        (s2.a - 4, moved(near, target=(t[0] - 0.02, t[1] - 0.03, t[2] - 0.045), az=-52, dist=0.58, height=0.33)),
-        (beat.f - 8, far),
-        (s2.last, nudge(far, push=0.05, orbit=-3)),
+        (W("size") - 6, nudge(near, push=-0.14, orbit=-5)),
+        (s2.a - 4, moved(near, target=(t[0] - 0.02, t[1] - 0.03, t[2] - 0.035), az=-54, dist=0.60, height=0.28, fstop=22)),
+        (beat.f - 4, far),
+        (s2.last, moved(far, target=(V["root"].matrix_world.translation.x + 0.15, u[1], u[2] + 0.20), az=far["az"] - 2, dist=7.4)),
     ])
-    words.say(cam, s1.a, s1.text, W("size"), hide=s2.a + 10, **SKY)
+    words.say(cam, s1.a, s1.text, W("size"), hide=s2.a + 10, follow=True, align="RIGHT", x=0.82, near=0.38, **SKY)
     words.say(cam, beat.f, s2.text, W("side", s2.a), hide=beat.f, **SKY)
     words.say(cam, beat.f, beat.text, beat.f + 3, hide=s2.b, cut=True, **SKY)
     words.check(scene)
@@ -106,7 +122,7 @@ def scene_a_climb(scene):
     side = sky.view_pose("DAWN_SEA", "side")
     cam = seq.Cam(scene, "cam_3", lens=side["lens"], clip=sky.CLIP)
     cam.cut(s.a)
-    cam.drift(s.a, s.last, nudge(side, push=0.10, orbit=16), nudge(side, push=-0.04, orbit=2))
+    cam.drift(s.a, s.last, nudge(side, push=0.20, orbit=27, rise=-1.5), nudge(side, push=-0.03, orbit=3))
     words.say(cam, s.a, s.text, [W("October", s.a), W("brand-new", s.a)], hide=s.b, cut=True, **SKY)
     words.check(scene)
 
@@ -134,8 +150,8 @@ def scene_a_needles(scene):
     t = p["target"]
     p = moved(p, target=(t[0], t[1], t[2] + 0.045), dist=p["dist"] * 1.13)
     cam = seq.shot_cam(scene, s, nudge(p, orbit=-9), nudge(p, push=0.06, orbit=4))
-    words.say(cam, s.a, s.text, W("too", s.a), hide=beat.f, y=0.415)
-    words.say(cam, s.last, beat.text, beat.f + 2, hide=s.b, cut=True, y=0.415)
+    words.say(cam, s.a, s.text, W("too", s.a), hide=beat.f, y=0.415, edge=0.05)
+    words.say(cam, s.last, beat.text, beat.f + 2, hide=s.b, cut=True, y=0.415, edge=0.05)
     words.check(scene)
 
 
@@ -161,14 +177,19 @@ def scene_a_signal(scene):
     for f, t in ((s.a, 0.0), (s.a + 10, 0.0), (soft + 4, P["t_box"]), (pushed - 14, P["t_box"]), (pushed + 2, 1.0)):
         vane.key_signal(P, f, t)
     vane.key_signal_box(P, soft - 6, 1.0)
-    for f, d in ((s.a, 0), (pushed, 0), (pushed + 20, 7)):
+    for f, d in ((s.a, 0), (pushed, 0), (pushed + 20, 10)):
         jet.key_stab(J, f, d)
     A = jet.pitch_arrow(J, up=False)
+    A["arc"].data.bevel_depth *= 2.2          # seen from 75 m: a bigger mark, not a brighter one
+    A["tip"].scale = (1.7, 1.7, 1.7)
     for f, v in ((s.a, 0), (down - 4, 0), (down + 12, 1)):
         jet.key_mark(A, f, v)
 
-    p = moved(sky.view_pose("DAWN_SEA", "side"), target=(-17.6, 0.0, 4.6), height=-2.0)
-    cam = seq.shot_cam(scene, s, nudge(p, orbit=7), nudge(p, push=0.07, orbit=-1), clip=sky.CLIP)
+    p = moved(sky.view_pose("DAWN_SEA", "side"), target=(-17.2, 0.0, 4.4), height=-1.0)
+    near = moved(p, target=(-9.6, 0.0, 3.6), dist=p["dist"] * 0.55, height=0.0)
+    cam = seq.Cam(scene, "cam_5", lens=p["lens"], clip=sky.CLIP)
+    cam.cut(s.a)
+    cam.path([(s.a, nudge(near, push=-0.08, orbit=14)), (soft + 6, nudge(near, orbit=8)), (pushed + 10, nudge(p, push=0.02, orbit=3)), (s.last, nudge(p, push=0.05, orbit=-1))])
     words.say(cam, s.a, s.text, soft, hide=s.b, cut=True, **SKY)
     words.check(scene)
 
@@ -182,18 +203,20 @@ def scene_a_trace(scene):
     s = S(6)
     beat = s.beats[0]
     B = mb.build_bench("REC", scene)
+    B["trim"]["root"].location.x = 0.19       # both instruments stand right of the words
+    B["box"]["root"].location.x = 0.43
     pull, again = W("pulled", s.a), W("pushed", beat.f)
     ups, downs = (pull, 24), (again - 2, 16)
-    mb.trace(B["rec"], [(s.a - 50, "down", 1.0), (ups[0], "up", 1.0, ups[1]), (downs[0], "down", 1.0, downs[1])], s.a)
+    mb.trace(B["rec"], [(s.a - 50, "down", 1.0), (ups[0], "up", 1.0, ups[1]), (downs[0], "down", 1.0, downs[1])], s.a, speed=mb.SPEED * 1.6, w=0.0060)
     for f, v in ((s.a, -0.8), (ups[0], -0.8), (sum(ups), 0.0), (downs[0], 0.0), (sum(downs), -0.8)):
         mb.key_trim(B["trim"], f, v)
     for f, v in ((s.a, 0), (downs[0] - 4, 0), (downs[0], 1)):
         mb.key_box(B["box"], f, v)
     p = mb.view_pose("REC", "front")
     t = p["target"]
-    p = moved(p, target=(t[0] + 0.06, t[1], t[2] + 0.05), dist=1.05, height=0.56)
-    cam = seq.shot_cam(scene, s, nudge(p, orbit=7), nudge(p, push=0.08, orbit=-4))
-    words.say(cam, s.a, [s.text, beat.text], [W("pilots", s.a), W("software", beat.f)], hide=s.b, cut=True, align="LEFT", x=-0.82)
+    p = moved(p, target=(t[0] + 0.10, t[1], t[2] + 0.015))
+    cam = seq.shot_cam(scene, s, nudge(p, orbit=8), nudge(p, push=0.07, orbit=-3))
+    words.say(cam, s.a, [s.text, beat.text], [W("pilots", s.a), W("software", beat.f)], hide=s.b, cut=True, align="LEFT", x=-0.82, edge=0.05)
     words.check(scene)
 
 
@@ -244,14 +267,15 @@ def scene_a_front(scene):
     sky.fly(K, J, s.a, s.b, sway=0.4)
 
     p = sky.view_pose("HIGH", "nose_front")
+    p = moved(p, target=(p["target"][0], 0.0, p["target"][2] - 0.25), dist=p["dist"] * 1.07)
     cam = seq.Cam(scene, "cam_9", lens=p["lens"], clip=sky.CLIP)
     cam.cut(s.a)
-    cam.path([(s.a, nudge(p, push=-0.28, orbit=-20, rise=0.9)), (beat.f, p), (s.last, nudge(p, push=0.06, orbit=1.5))])
+    cam.path([(s.a, nudge(p, push=-0.28, orbit=-20, rise=0.9)), (beat.f, p), (s.last, nudge(p, push=0.04, orbit=1.5))])
 
     two, one = W("two", s.a), W("one", beat.f)
     X = vane.wires(J, "front")
     for V, side in ((VL, "L"), (VR, "R")):
-        R = vane.ring(V, r=0.30, width=0.026, face=cam.rig.cam)
+        R = vane.ring(V, r=0.30, width=0.042, face=cam.rig.cam)
         vane.key_ring(R, two - 10, 1.0)
         vane.key_wire(X, side, two + 4, grow=1.0, dur=24)
         if side == "R":
@@ -259,7 +283,7 @@ def scene_a_front(scene):
             vane.key_wire(X, side, one - 12, state="GRAY")
         else:
             vane.pulse_ring(R, one - 12, s.b, period=30)
-    vane.key_box(X, s.a, "DARK", dur=1)
+    vane.key_box(X, s.a - 3, "DARK", dur=1)
     vane.key_box(X, two + 20, "ON")
 
     words.say(cam, beat.f, s.text, two, hide=beat.f + 4, **SKY)
@@ -277,6 +301,7 @@ def scene_a_form(scene):
     P = mp.build_papers("FORM", scene, stamp=s.text)
     mp.key_stamp(P, W("approved", s.a) - 3)
     a, b = view(mp, "FORM", "main"), view(mp, "FORM", "close")
+    b = moved(b, target=(b["target"][0], b["target"][1] - 0.012, b["target"][2]))
     cam = seq.Cam(scene, "cam_10", lens=a["lens"], fstop=a["fstop"], clip=(0.03, 60))
     cam.cut(s.a)
     cam.path([(s.a, a), (s.last, b)])

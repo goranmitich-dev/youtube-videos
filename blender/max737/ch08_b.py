@@ -46,24 +46,35 @@ def _pose(v):
 # ============================================================================= b_fast: shot 102
 
 
+def red_pointer(D):
+    """The trim indicator's pointer in the nose-down red."""
+    for o in [D["trim_ptr"]] + list(D["trim_ptr"].children_recursive):
+        if o.type == "MESH":
+            for i in range(len(o.data.materials)):
+                o.data.materials[i] = words.glow(words.RED)
+
+
 def scene_b_fast(scene):
     import flightdeck as FD
+    import flightdeck_parts as fp
     s = S(102)
     D = FD.build_deck("DECK", scene)
     FD.show_option(D, 0, 1)
     FD.key_trim_index(D, 0, TRIM_UNITS)
     very, nose = W("very", s.a), W("nose", s.a)
-    FD.key_tape(D, s.a, 318, linear=True)
-    FD.key_tape(D, s.last, 362, linear=True)
+    for f, v in ((s.a, 326), (s.a + 50, 352), (s.last, 358)):
+        FD.key_tape(D, f, v, linear=True)
+    red_pointer(D)
 
     tape, trim = FD.view("display"), FD.view("trim")
-    a = nudge(tape, push=0.12, pan=(-0.035, 0, 0.012))
-    b = nudge(tape, push=0.20, pan=(-0.035, 0, 0.012))
-    c = nudge(trim, push=-0.25, orbit=-4)
-    d = nudge(trim, push=-0.10)
+    at = fp.arc(D["trim_th"](TRIM_UNITS + 1.2), -0.120)[0]             # just aft of the pointer
+    a = nudge(tape, push=-0.06, pan=(-0.03, 0, 0.040))
+    b = nudge(tape, push=0.00, pan=(-0.03, 0, 0.040))
+    c = pose(at, trim["az"] - 8, trim["dist"] * 1.15, trim["height"] * 1.15, trim["lens"], trim["fstop"])
+    d = nudge(c, push=0.10, orbit=5)
     cam = seq.Cam(scene, "cam_102", lens=48, fstop=8.0).cut(s.a)
-    cam.path([(s.a, a), (nose - 18, b), (nose + 34, c), (s.last, d)])
-    words.say(cam, s.a, s.text, [very, nose + 8], hide=s.b, cut=True, follow=True)
+    cam.path([(s.a, a), (very + 2, b), (nose + 42, c), (s.last, d)])
+    words.say(cam, s.a, s.text, [very - 4, nose + 8], hide=s.b, cut=True, follow=True, edge=0.05)
     words.check(scene)
 
 
@@ -130,9 +141,10 @@ def scene_b_wheel(scene):
     lamp.visible_camera = False
 
     p = FD.view("wheel")
-    cam = seq.shot_cam(scene, s, nudge(p, push=-0.10, orbit=5), nudge(p, push=0.05, orbit=-6))
-    words.say(cam, s.a, s.text, W("trim", s.a), hide=s.b, cut=True)
-    words.say(cam, s.a, s.beats[0].text, W("wouldn't", s.a), hide=s.b, cut=True, y=0.325)
+    cam = seq.shot_cam(scene, s, nudge(p, push=-0.62, orbit=5, pan=(0, 0, 0.035)), nudge(p, push=-0.48, orbit=-6, pan=(0, 0, 0.035)))
+    L = dict(hide=s.b, cut=True, edge=0.05, follow=True)
+    words.say(cam, s.a, s.text, W("trim", s.a), y=0.415, **L)
+    words.say(cam, s.a, s.beats[0].text, W("wouldn't", s.a), y=0.340, **L)
     words.check(scene)
 
 
@@ -142,7 +154,7 @@ def scene_b_wheel(scene):
 def scene_b_both(scene):
     import maxbench as mb
     s = S(104)
-    B = mb.build_bench("BARS", scene)
+    B = mb.build_bench("BARS", scene, plates=("CAPTAIN", "FIRST OFFICER"))
     more = W("more", s.a)
     for F, pts in ((B["force"], ((s.a, 52), (W("pulled", s.a) + 14, 76), (1215, 80), (s.last, 78))),
                    (B["force2"], ((s.a, 46), (W("columns", s.a) + 8, 83), (1228, 81), (s.last, 84)))):
@@ -151,8 +163,8 @@ def scene_b_both(scene):
     two = W("two", s.a)
     mb.key_timer(B["timer"], [(s.a, 82), (two, 120), (s.last, 131)])
     p = mb.view_pose("BARS", "front")
-    cam = seq.shot_cam(scene, s, nudge(p, push=-0.10, orbit=7, pan=(0.02, 0, 0.03)), nudge(p, push=0.0, orbit=-3, pan=(0.02, 0, 0.03)))
-    words.say(cam, s.a, s.text, [W("both", s.a), more], hide=s.b, cut=True)
+    cam = seq.shot_cam(scene, s, nudge(p, push=-0.40, orbit=8, pan=(0.01, 0, 0.045)), nudge(p, push=-0.30, orbit=-4, pan=(0.01, 0, 0.045)))
+    words.say(cam, s.a, s.text, [W("both", s.a), more], hide=s.b, cut=True, edge=0.05, y=0.42, follow=True)
     words.check(scene)
 
 
@@ -167,8 +179,8 @@ def scene_b_switch(scene):
     FD.key_trim_index(D, 0, TRIM_UNITS)
     FD.key_cutout(D, W("switched", s.a), cutout=False)
     p = FD.view("switches")
-    cam = seq.shot_cam(scene, s, nudge(p, push=-0.30, orbit=10), nudge(p, push=-0.10, orbit=-3))
-    words.say(cam, s.a, s.text, W("electric", s.a), hide=s.b, cut=True)
+    cam = seq.shot_cam(scene, s, nudge(p, push=-0.30, orbit=10, pan=(0, 0.022, 0.016)), nudge(p, push=-0.14, orbit=-3, pan=(0, 0.022, 0.016)))
+    words.say(cam, s.a, s.text, W("electric", s.a), hide=s.b, cut=True, edge=0.05, follow=True, near=0.5)
     words.check(scene)
 
 
@@ -185,12 +197,12 @@ def scene_b_again(scene):
     R = B["rec"]
     ev = [(s.a - 360, "down", 1.0), (s.a - 318, "up", 0.8), (s.a - 262, "down", 1.0), (s.a - 226, "up", 0.15), (s.a - 196, "mark", 0.8),
           (s.a - 16, "up", 0.12), (fired, "down", 1.0, 18)]
-    mb.trace(R, ev, s.a, x0=-0.06, speed=0.0012, y0=0.055)
+    mb.trace(R, ev, s.a, x0=-0.06, speed=0.0012, y0=0.072)
     for f, v in ((s.a, 0.0), (fired - 1, 0.0), (fired + 5, 1.0)):
         mb.key_box(B["box"], f, v)
     p = mb.view_pose("TAPE", "five")
-    cam = seq.shot_cam(scene, s, nudge(p, push=-0.16, orbit=6, pan=(-0.13, 0, -0.01)), nudge(p, push=-0.02, orbit=-2, pan=(-0.13, 0, -0.01)))
-    words.say(cam, s.a, s.text, W("seconds", s.a), hide=s.b, cut=True)
+    cam = seq.shot_cam(scene, s, nudge(p, push=-0.30, orbit=6, pan=(-0.13, 0, 0.058)), nudge(p, push=-0.18, orbit=-2, pan=(-0.13, 0, 0.058)))
+    words.say(cam, s.a, s.text, W("seconds", s.a), hide=s.b, cut=True, edge=0.05, follow=True, y=0.415)
     words.check(scene)
 
 
@@ -206,7 +218,7 @@ def scene_b_addis(scene):
     maxmaps.key_stop(M, stop, dur=20)
     p = _pose(maxmaps.VIEWS["ETHIOPIA"][0])
     cam = seq.Cam(scene, "cam_107", lens=p["lens"], fstop=p["fstop"]).cut(s.a)
-    cam.drift(s.a, card.last, nudge(p, push=0.02, orbit=4), nudge(p, push=-0.34, orbit=-6))
+    cam.drift(s.a, card.last, nudge(p, push=0.16, orbit=4, pan=(0.022, 0.006, 0)), nudge(p, push=-0.24, orbit=-6, pan=(0.022, 0.006, 0)))
     words.say(cam, s.a, s.text, W("five", s.a), hide=s.b, cut=True, ink=True, edge=0.05, follow=True)
     seq.hold(scene, 107, 108)                         # the plain navy card covers the picture; the camera goes on
     words.check(scene)
@@ -225,20 +237,37 @@ def sway(P, pts):
 
 
 def scene_b_reports(scene):
+    import desk
     import maxdocs as md
     s = S(109)
     beat = s.beats[0]
-    P = md.build_docs("REPORTS", scene)
+    # the set's desk without the laptop, the file stack and the hard hat: the words and the balance need it quiet there
+    D = desk.build_desk(None, dressing="none", calendar=False, planner=False, **md.LIGHT)
+    desk.plant(-0.50, 0.31)
+    desk.mug(-0.46, 0.14, turn=200)
+    desk.pen_cup(0.50, 0.33)
+    P = md.build_docs("REPORTS", scene, D=D)
     dis = W("disagree", s.a)
     started = W("started", beat.f)
     sway(P, [(dis - 6, 0), (dis + 30, 4.5), (W("speed", s.a), -3.5), (W("mattered", s.a), 3.0), (W("about", beat.f), 0.0)])
     md.key_line(P, W("what", beat.f), started + 8)
-    v = _pose(md.VIEWS["REPORTS"][0])
-    cam = seq.Cam(scene, "cam_109", lens=v["lens"], fstop=v["fstop"]).cut(s.a)
-    cam.path([(s.a, nudge(v, push=-0.22, orbit=5, pan=(0, 0.03, 0))), (beat.f - 10, nudge(v, push=-0.15, orbit=1, pan=(0, 0.03, 0))),
-              (s.last, nudge(v, push=0.10, orbit=-3, pan=(0, -0.02, 0)))])
-    words.say(cam, s.a, s.text, W("investigators", s.a) + 3, hide=s.b, ink=True, edge=0.05, follow=True)
-    words.say(cam, s.a, beat.text, beat.f + 2, hide=s.b, ink=True, edge=0.05, follow=True, y=0.335)
+    # the balance stands a little farther back than the set puts it, so that the words have plain desk behind them at the end
+    bal = P["scale"].root
+    bal.location.y += 0.095
+    bal.scale = (0.9,) * 3
+    lens = md.VIEWS["REPORTS"][0][5]
+
+    def view(height, elev, y, az):
+        """A view `height` meters high of the desk point (0, y), from `elev` degrees above the desk."""
+        d, e = height * lens / seq.SENSOR_H, math.radians(elev)
+        return pose((0, y, P["D"]["top"] + 0.01), az, d * math.cos(e), d * math.sin(e), lens, 8.0)
+
+    cam = seq.Cam(scene, "cam_109", lens=lens, fstop=8.0).cut(s.a)
+    cam.path([(s.a, view(0.60, 42, -0.01, 94)), (W("speed", s.a), view(0.56, 44, -0.015, 91)), (W("disagree", beat.f), view(0.385, 66, -0.108, 89)),
+              (s.last, view(0.365, 67, -0.110, 88))])
+    L = dict(hide=s.b, cut=True, ink=True, edge=0.05, follow=True)
+    words.say(cam, s.a, s.text, s.a + 3, y=0.415, **L)
+    words.say(cam, s.a, beat.text, beat.f + 2, y=0.340, **L)
     words.check(scene)
 
 

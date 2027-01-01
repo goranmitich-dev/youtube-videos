@@ -13,7 +13,8 @@ Scenes, one .blend each:
 
 On-screen words are the timeline's `text` fields, in ink in mid-air, except: shots 121 and 122 are printed on the
 timeline's flags, and shot 123 is printed on the quote card (the whole string).
-Added to the sets here: land() (calmer arrivals than the sets' own), big_flags() (larger print on the flags).
+Added to the sets here: land() (calmer arrivals than the sets' own), big_flags() (larger print on the flags),
+the quote card's own line breaks (b_quote), a larger OREGON tag (b_plug).
 """
 import math
 import os
@@ -90,7 +91,7 @@ def scene_b_court(scene):
     # 117: the papers; the card with the admission slides in on "two employees", its figure comes up on "billion"
     s = S(117)
     p0 = view_pose(P, "stack")
-    p0 = nudge(p0, push=-0.10, orbit=3, pan=(0.005, 0.052, 0))
+    p0 = nudge(p0, push=-0.10, orbit=3, pan=(0.005, 0.066, 0))
     cam = seq.shot_cam(scene, s, p0, nudge(p0, push=0.09, orbit=-6, pan=(0.008, -0.004, 0)))
     two = W("two", s.a)
     money = P["money"].root
@@ -119,13 +120,13 @@ def scene_b_coins(scene):
     s = S(118)
     beat = s.beats[0]
     B = mb.build_bits("COINS", scene)
-    p0 = nudge(mb.view_pose("COINS", "coins", B), push=-0.02, orbit=3, pan=(0.045, 0, -0.008))
-    p1 = nudge(p0, push=0.10, orbit=-9, pan=(0.022, 0, -0.006))
+    p0 = nudge(mb.view_pose("COINS", "coins", B), push=-0.05, orbit=3, pan=(0.045, 0, -0.022))
+    p1 = nudge(p0, push=0.10, orbit=-9, pan=(0.022, 0, -0.008))
     cam = seq.shot_cam(scene, s, p0, p1)
     lit = W("hundred", beat.f)
     mb.key_light(B, s.a, 0.0)
     mb.key_light(B, lit - 4, 0.0)
-    mb.key_light(B, lit + 24, 1.0)
+    mb.key_light(B, lit + 24, 1.0, dim=0.35)
     words.say(cam, s.a, s.text, W("went", s.a), hide=s.b, cut=True, ink=True, edge=0.05, x=-0.12, y=0.36, align="LEFT")
     words.say(cam, beat.f, beat.text, beat.f, hide=s.b, cut=True, ink=True, edge=0.05, x=-0.12, y=0.22, align="LEFT")
     words.check(scene)
@@ -140,7 +141,10 @@ def scene_b_plug(scene):
     B = mb.build_bits("PLUG", scene)
     p0 = nudge(mb.view_pose("PLUG", "plug", B), push=-0.04, orbit=-4, pan=(0.010, 0, 0.040))
     cam = seq.shot_cam(scene, s, p0, nudge(p0, push=0.14, orbit=17, pan=(0.018, 0, 0.004)))
-    seq.appear(B["tag"], W("over", s.a))
+    tag = B["tag"]["root"]                                 # larger than the set's, and clear of the stand, so OREGON reads
+    tag.scale = (1.75,) * 3
+    tag.location.x += 0.048
+    seq.appear(tag, W("over", s.a))
     door = W("door", s.a)
     words.say(cam, s.a, s.text, [door, door, W("different", s.a)], hide=s.b, cut=True, ink=True, edge=0.05, y=0.42)
     words.check(scene)
@@ -152,6 +156,10 @@ def scene_b_plug(scene):
 def scene_b_line(scene):
     import maxdocs as md
     P = md.build_docs("LINE", scene)
+    import bpy
+    import papers as pp
+    pp.set_shown(bpy.data.objects["hard_hat"], False)      # shot 124's words stand where the hat and the folders lie
+    pp.key_hide(bpy.data.objects["file_stack"], S(124).a)
     big_flags(P, md.FLAGS)
     s1, s2, s3 = S(121), S(122), S(124)
     for i, f in enumerate((W("guilty", s1.a), W("threw", s1.a), W("new", s1.a), W("dismissed", s2.a), W("turned", s3.a))):
@@ -176,9 +184,19 @@ def scene_b_quote(scene):
     import maxdocs as md
     import papers as pp
     s = S(123)
-    P = md.build_docs("COURT", scene, quote=s.text, source="NOVEMBER 2025")
+    P = md.build_docs("COURT", scene, source="NOVEMBER 2025")
     q = P["quote"].root
-    pp.set_shown(texts(q)["\u201c"], False)               # a paraphrase carries no quotation mark
+    T = texts(q)
+    z = T["NOVEMBER 2025"].location.z - md.Z_INK
+    for body, o in T.items():                              # the set's own lines go; a paraphrase carries no quotation mark
+        if body != "NOVEMBER 2025":
+            pp.set_shown(o, False)
+    lines = ("JUDGE:", "NOT IN THE PUBLIC INTEREST,", "BUT NO POWER TO STOP IT", "(paraphrased)")
+    assert " ".join(lines) == s.text, s.text
+    row = [md.T(q, body, size, 0.0, y, z, max_w=0.268) for body, size, y in zip(lines, (0.0190, 0.0220, 0.0220, 0.0170), (0.053, 0.024, -0.006, -0.030))]
+    mark = md._band(P, row[2], z)
+    pp.key_wipe(mark, W("but", s.a), W("stop", s.a))
+    pp.key_show(mark, W("but", s.a) + 1)
     p0 = nudge(view_pose(P, "quote"), push=0.0, orbit=4)
     seq.shot_cam(scene, s, p0, nudge(p0, push=0.10, orbit=-7))
     words.check(scene)

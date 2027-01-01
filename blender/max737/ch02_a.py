@@ -106,10 +106,10 @@ def scene_a_doors(scene):
     mt.key_door(T, b.f - 4, 20)
     mt.key_calendar(T, b.f + 14, W("years", s.a))
     p = at(v("doors"), target=(0.0, 0.0, 0.245), dist=2.02)
-    q = at(p, target=(-0.085, 0.0, 0.225), az=86, dist=1.62)
-    cam = travel(scene, s, [(s.a, nudge(p, orbit=4)), (b.f, p), (s.last, q)])
+    q = at(p, target=(-0.350, 0.0, 0.185), az=88, dist=1.40)        # door A to the right of the middle: the words get the wall on its left
+    cam = travel(scene, s, [(s.a, nudge(p, orbit=4)), (b.f - 6, p), (s.last - 20, q), (s.last, nudge(q, push=0.02))])
     ink(cam, s.a, s.text, W("two", s.a), hide=b.f, cut=False, y=0.42)
-    ink(cam, b.f, b.text, [b.f + 2, W("takes", s.a)], hide=s.b, y=0.43)
+    ink(cam, s.last, b.text, [W("brand-new", s.a), W("takes", s.a)], hide=s.b, y=0.36, align="LEFT", x=-0.82, follow=True)
     words.check(scene)
 
 
@@ -125,8 +125,9 @@ def scene_a_turn(scene):
     AP.stamp(A, W("picked", s.a))
     wide, card = AP.view_pose("HANGAR", "turn"), AP.view_pose("HANGAR", "placard")
     p0 = nudge(wide, orbit=18, rise=1.2)
-    p1 = at(card, dist=6.6, fstop=None)
-    cam = travel(scene, s, [(s.a, p0), (chosen.f - 8, p1), (s.last, nudge(p1, push=0.08, orbit=-5))], clip=AP.CLIP)
+    mid = nudge(wide, push=0.20, orbit=10, pan=(4.5, -2.5, -0.5))            # the whole aircraft stays in view while it turns
+    p1 = nudge(at(card, dist=6.4, fstop=None), pan=(0, 0, -0.38))
+    cam = travel(scene, s, [(s.a, p0), (W("first", s.a), mid), (chosen.f - 2, p1), (s.last, nudge(p1, push=0.08, orbit=-5))], clip=AP.CLIP)
     ln = dict(edge=0.05, cut=True)
     words.say(cam, s.a, s.text, [W("new", s.a), W("first", s.a)], hide=second.f, edge=0.05, y=0.42)
     words.say(cam, second.f, second.text, second.f + 2, hide=s.b, y=0.42, **ln)

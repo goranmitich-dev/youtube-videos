@@ -87,19 +87,19 @@ def scene_b_chart(scene):
     s, t = S(143), S(144)
     P = md.build_docs("FLOW", scene)
     v = view(md, "FLOW", "chart")
-    p0 = nudge(v, push=-0.16, orbit=-4, pan=(0, 0.045, 0))
-    cam = seq.shot_cam(scene, s, p0, nudge(p0, push=0.08, orbit=5, pan=(0.02, 0, 0)))
+    p0 = nudge(v, push=-0.14, orbit=-4, pan=(-0.085, 0.045, 0))
+    cam = seq.shot_cam(scene, s, p0, nudge(p0, push=0.09, orbit=5, pan=(0.03, 0, 0)))
     at = s.beats[0].f
     words.say(cam, s.a, numbered(s), at, hide=s.b, cut=True, **INK)
 
     # 144: the cap, then the wrench, are set down beside the missing box
     spot = P["cap_spot"].matrix_world.translation
     c = mp.cap("b_cap")
-    c.at(spot.x + 0.04, spot.y + 0.025, P["D"]["top"] + 0.0004, -20)
+    c.at(spot.x + 0.085, spot.y + 0.005, P["D"]["top"] + 0.0004, -20)
     pilots, mechanics = W("pilots", t.a), W("mechanics", t.a)
     pp.key_drop(c.root, pilots - 2, height=0.08, dur=12)
     md.key_flow(P, mechanics + 4)
-    q0 = nudge(v, push=-0.20, orbit=-16, rise=-0.10, pan=(0.01, 0.055, 0))
+    q0 = nudge(v, push=-0.24, orbit=-9, rise=-0.06, pan=(0.055, 0.060, 0))
     cam = seq.shot_cam(scene, t, q0, nudge(q0, push=0.07, orbit=9, pan=(-0.03, 0, 0)))
     words.say(cam, t.a, t.text, [pilots - 4, mechanics - 4], hide=t.b, cut=True, **INK)
     words.check(scene)
@@ -113,12 +113,20 @@ def scene_b_signed(scene):
     s, t = S(145), S(146)
     P = md.build_docs("SIGNED", scene, question=t.text)
     v = view(md, "SIGNED", "checklist")
-    p0 = nudge(v, push=-0.18, orbit=5, pan=(0, 0.035, 0))
+    p0 = nudge(v, push=-0.18, orbit=5, pan=(0, 0.020, 0))
     cam = seq.shot_cam(scene, s, p0, nudge(p0, push=0.07, orbit=-7))
     md.key_sign(P, 0, s.a + 2, s.a + 20)
     second = W("trusted", s.a)
     md.key_sign(P, 1, second, second + 20)
     words.say(cam, s.a, numbered(s), s.beats[0].f, hide=s.b, cut=True, **INK)
+
+    # each shot has the desk to itself: the nameplates stand just outside 145's picture, the pen in the corner of 146's
+    import bpy
+    seq.only([n.root for n in P["nameplates"]], t.a, t.b)
+    seq.only([o for o in bpy.data.objects if o.name == "md_pen_s"], s.a, s.b)
+    card = P["question"].root                                   # a larger card than the set's: its words carry the shot
+    card.scale = (1.3, 1.3, 1.0)
+    card.location.y -= 0.010
 
     # 146, one eased move: along the first nameplate, back until its twin stands beside it, then down to the card
     ask = W("what", t.a)
@@ -130,7 +138,7 @@ def scene_b_signed(scene):
         (t.a, nudge(w, push=0.42, orbit=14, pan=(a.x - w["target"][0], 0.03, 0))),
         (W("review", t.a) + 10, nudge(w, push=0.02, orbit=4, pan=(0, 0.02, 0))),
         (ask, nudge(w, push=0.08, orbit=-1)),
-        (t.last, nudge(w, push=0.26, orbit=-5, pan=(0, -0.045, 0))),
+        (t.last, nudge(w, push=0.23, orbit=-4, pan=(0, -0.040, 0))),
     ])
     words.check(scene)
 
@@ -171,6 +179,7 @@ def fly_in(cam, s, p0, p1, ramps, idle=0.0014):
 
 def scene_b_two(scene):
     import airport as AP
+    import bpy
     import vane
     s = S(147)
     st = AP.build_airport("APRON", scene, dawn=True)
@@ -181,10 +190,10 @@ def scene_b_two(scene):
     vane.key_hand(H, hand - 14, hand + 22)
 
     p0 = view(AP, "APRON_DAWN", "two")
+    bpy.context.view_layer.update()
     at = V["root"].matrix_world.translation
     lens = p0["lens"]
     dist = 1.25 * lens / seq.SENSOR_H                            # the frame is 1.25 m high at the vane
-    p0 = nudge(p0, push=0.0)
     p0["fstop"] = 11.0
     p1 = pose((at.x - 0.03, at.y, at.z - 0.035), -66, dist, 0.06 * dist, lens, 11.0)
     cam = seq.Cam(scene, "cam_147", lens=lens, fstop=11.0, clip=AP.CLIP).cut(s.a)

@@ -184,13 +184,14 @@ def findings_form(D, heading, items):
     T(r, heading, 0.0225, x0, top - 0.040, z, align="LEFT", spacing=1.08, max_w=x1 - x0)
     rule(r, x0, x1, top - 0.053, z, 0.0022)
     rows, at = [], []
-    size, tx = 0.0192, x0 + 0.106
+    size, tx = 0.0220, x0 + 0.106
     for i, body in enumerate(items):
         y = top - HEAD - ROW * (i + 0.5)
         T(r, f"{i + 1}.", 0.0185, x0, y - 0.0066, z, align="LEFT")
         rule(r, tx, x1, y - ROW / 2 + 0.002, z, 0.0006, mat("ink_light"))
         icon = emp(f"a_find_icon{i}", r, (x0 + 0.062, y, 0))
         (md._ladder, md._wedges, md._stamp_icon, md._cap_icon)[i](icon, z)
+        icon.scale = (0.88,) * 3 if i == 2 else (1, 1, 1)          # the stamp between its plates is the widest
         room = x1 - tx
         lines = [body] if measure(body, size) <= room else wrap(body, size, room)
         lead = size * 1.25
@@ -213,7 +214,7 @@ def write_row(F, i, f0, f1):
         seq.val_keys(m, "reveal", [(a, -0.01), (round(a + step), max(v[0] for v in t.bound_box) + 0.01)], linear=True)
 
 
-def shade(D, at, size, lift=0.16):
+def shade(D, at, size, lift=0.35):
     """An unseen card between the window light and the point `at`: what stands there is in shadow."""
     import bpy
     import desk
@@ -234,14 +235,15 @@ def scene_a_findings(scene):
     import maxdocs as md
     import maxtable_parts as mp
     s1, s2, s3 = S(113), S(114), S(115)
-    D = desk.build_desk(None, dressing="back", calendar=False, planner=False, mug_at=md.MUG, **md.LIGHT)
+    D = desk.build_desk(None, dressing="back", calendar=False, planner=False, mug_at=md.MUG, **dict(md.LIGHT, lamp=0.0))     # the lamp would throw the shade's edge sharply over the page
     F = findings_form(D, s1.text, [s1.beats[0].text, s2.text, s2.beats[0].text, s3.text])
     import desk_props as dp
     md._lay(dp.pen("a_pen"), D, 0.262, -0.10, 80)
     top = D["top"]
-    cap_at = (0.335, -0.215, top)
-    mp.cap(D["col"], cap_at, 0.150, -24, None, "a_cap")
-    shade(D, (cap_at[0], cap_at[1], top + 0.03), (0.24, 0.24))
+    cap_at = (0.268, -0.246, top)
+    mp.cap(D["col"], cap_at, 0.135, -24, None, "a_cap")
+    gobo = shade(D, (cap_at[0] + 0.05, cap_at[1], top + 0.03), (0.26, 0.26))
+    seq.only([gobo], s3.a, s3.b)
 
     write_row(F, 0, W("hazard", s1.a) - 4, W("low", s1.a) + 2)
     write_row(F, 1, W("design", s2.a) - 2, W("paperwork", s2.a) + 8)
@@ -251,14 +253,14 @@ def scene_a_findings(scene):
     def at(row, x=0.0, dy=0.0):
         p = F["at"][row]
         return (x, p[1] + dy, top)
-    P1 = pose(at(0, 0.0, -0.010), 93, 0.36, 0.78, 60, 5.6)
-    seq.shot_cam(scene, s1, P1, nudge(P1, push=0.07, orbit=-3))
+    P1 = pose(at(0, -0.004, -0.012), 92, 0.36, 0.78, 60, 5.6)
+    seq.shot_cam(scene, s1, P1, nudge(P1, push=0.05, orbit=-3))
     c2 = seq.Cam(scene, "cam_114", lens=60, fstop=5.6).cut(s2.a)
     beat = s2.beats[0].f
-    A, B = pose(at(1, 0.0, -0.012), 99, 0.44, 0.66, 60, 5.6), pose(at(2, 0.0, -0.012), 94, 0.42, 0.64, 60, 5.6)
+    A, B = pose(at(1, -0.006, -0.006), 95, 0.42, 0.74, 60, 5.6), pose(at(2, -0.006, -0.012), 91.5, 0.40, 0.73, 60, 5.6)
     c2.path([(s2.a, A), (beat - 14, nudge(A, push=0.03, orbit=-1.5)), (beat + 34, B), (s2.last, nudge(B, push=0.03, orbit=-1.5))])
-    P3 = pose(at(3, 0.085, 0.010), 76, 0.60, 0.50, 55, 5.6)
-    seq.shot_cam(scene, s3, P3, nudge(P3, push=0.05, orbit=3))
+    P3 = pose(at(3, 0.062, -0.012), 84, 0.58, 0.64, 55, 5.6)
+    seq.shot_cam(scene, s3, P3, nudge(P3, push=0.045, orbit=3))
     words.check(scene)
 
 
@@ -275,7 +277,7 @@ def scene_a_org(scene):
     P = maxbits.view_pose("ORG", "org")
     P = nudge(P, push=0.16, pan=(0, 0, 0.045))
     cam = seq.shot_cam(scene, s, nudge(P, orbit=6), nudge(P, push=0.09, orbit=-3))
-    words.say(cam, s.a, s.text, [W("CEO", s.a), fired - 4], hide=s.b, cut=True, follow=True, y=0.40, **INK)
+    words.say(cam, s.a, s.text, [W("CEO", s.a), fired - 4], hide=s.b, cut=True, follow=True, y=0.33, **INK)
     words.check(scene)
 
 

@@ -6,6 +6,13 @@
     rig = md.camera(STATE, "form")                 # or an index; md.VIEWS[STATE] = [(name, target, az, dist, height, lens, fstop)]
 
 Everything that appears on a word starts hidden; frames are scene frames. md.reveal(P) shows it all (finished look).
+
+States (views): PROC(card) BULLETIN(sheet, close) REPORTS(two) FINDINGS(form) COURT(stack, tag, quote)
+LINE(deal, dismissed, denied, all, cards) CHEAP(row) DIAG(form) ONE(plaque, sales, arrows: shots 134-136)
+FLOW(chart) SIGNED(checklist, plates). Keys: key_step, key_highlight, key_line, key_scale, key_finding, key_card,
+key_tag, key_quote, key_flag, key_cards, key_cheap, key_title, key_numbers, key_symptom, key_brochure, key_spec,
+key_arrows, key_flow, key_sign, key_question (arguments beside each function; P is the dict build_docs returns).
+Empties: P["plaque_spot"] (ONE), P["cap_spot"] (FLOW). No Value nodes.
 """
 import math
 import os
@@ -184,7 +191,7 @@ def _report(D, name, x, y, turn, title, sub, color, line_text, P):
     _para(r, title, 0.0235, width, x0, h / 2 - 0.058, z, lead=1.2)
     T(r, sub, 0.0125, x0, h / 2 - 0.102, z, mat("ink_gray"), align="LEFT", max_w=width)
     bars_text(r, x0, x1, -0.004, -0.032, z, seed=len(title))
-    t1 = T(r, line_text, 0.0170, cx, -0.056, z, max_w=width - 0.006)
+    t1 = T(r, line_text, 0.0200, cx, -0.056, z, max_w=width - 0.006)
     p["band"] = _band(P, t1, z)
     bars_text(r, x0, x1, -0.074, -0.106, z, seed=len(title) + 3)
     _lay(p, D, x, y, turn)
@@ -255,8 +262,8 @@ def _wedges(g, z):
 
 
 def _stamp_icon(g, z):
-    for x in (-0.028, 0.028):
-        box_frame(g, x, -0.008, 0.020, 0.012, z, 0.0016)
+    for x in (-0.026, 0.026):
+        box_frame(g, x, -0.008, 0.018, 0.012, z, 0.0016)
     ink = Ink().rect(-0.012, -0.015, 0.012, -0.008).rect(-0.004, -0.008, 0.004, 0.008).disc(0, 0.012, 0.0085)
     ink.build("stampicon", mat("ink"), g, z + Z_PRINT)
 
@@ -294,9 +301,9 @@ def l_findings(P, D, heading="FINDINGS", items=FINDINGS):
         T(r, f"{i + 1}.", 0.017, x0, y - 0.0062, z, align="LEFT")
         rule(r, x0 + 0.090, x1, y - 0.019, z, 0.0006, mat("ink_light"))
         g = emp(f"md_find_row{i}", r)
-        ic = emp(f"md_find_icon{i}", g, (x0 + 0.056, y, 0))
+        ic = emp(f"md_find_icon{i}", g, (x0 + 0.051, y, 0))
         icons[i](ic, z)
-        T(g, body, 0.0172, x0 + 0.094, y - 0.0062, z, mat("ink_blue"), align="LEFT", max_w=x1 - x0 - 0.096)
+        T(g, body, 0.0192, x0 + 0.094, y - 0.0062, z, mat("ink_blue"), align="LEFT", max_w=x1 - x0 - 0.096)
         P["rows"].append(_hide(P, g))
     P["form"] = p
     _lay(p, D, 0.0, -0.11, -1.0)
@@ -425,12 +432,12 @@ def l_line(P, D, flags=FLAGS, cards=FIXES, year="2017"):
         stand = emp(f"md_flag{i}_stand", root)
         _tube("md_pole", [(0, 0, 0), (0, 0, 0.058)], 0.0022, steel, stand)
         # the flag's face: paper frame (x right, y up the page) stood upright, leaning back a little
-        face = emp(f"md_flag{i}_face", stand, (0, -0.003, 0.088), (math.radians(72), 0, 0))
-        dp.plate("md_flag_card", dp.rounded(0.178, 0.080, 0.005), 0.0012, mat("card"), face)
+        face = emp(f"md_flag{i}_face", stand, (0, -0.003, 0.094), (math.radians(72), 0, 0))
+        dp.plate("md_flag_card", dp.rounded(0.182, 0.096, 0.005), 0.0012, mat("card"), face)
         fz = 0.0012
-        Ink().rect(-0.089 + 0.004, 0.013, 0.089 - 0.004, 0.036).build("band", mat("navy"), face, fz + Z_PRINT)
-        T(face, date, 0.0165, 0.0, 0.0185, fz + 0.0002, mat("ink_white"), max_w=0.165)
-        T(face, body, 0.0180, 0.0, -0.020, fz, max_w=0.168)
+        Ink().rect(-0.091 + 0.004, 0.005, 0.091 - 0.004, 0.044).build("band", mat("navy"), face, fz + Z_PRINT)
+        T(face, date, 0.0285, 0.0, 0.0145, fz + 0.0002, mat("ink_white"), max_w=0.170)
+        T(face, body, 0.0290, 0.0, -0.032, fz, max_w=0.172)
         _hide(P, root)
         P["flags"].append((root, stand))
     # 132: the year mark and the four small cards
@@ -532,7 +539,7 @@ SYMPTOMS = ("THE REQUIREMENT WROTE THE DESIGN", "THE FIX GREW, THE PAPERWORK DID
 
 
 def l_diag(P, D, heading="DIAGNOSIS", title="THE SINGLE-SENSOR SYNDROME", symptoms=SYMPTOMS):
-    w, h = 0.455, 0.214
+    w, h = 0.470, 0.214
     p, r, z = _clip_board("md_diag", w, h, D, 0.0, -0.115, -0.8)
     x0, x1 = -w / 2 + 0.020, w / 2 - 0.016
     T(r, heading, 0.0175, x0, h / 2 - 0.022, z, align="LEFT", spacing=1.2)
@@ -551,7 +558,7 @@ def l_diag(P, D, heading="DIAGNOSIS", title="THE SINGLE-SENSOR SYNDROME", sympto
         P["nums"].append(n)
         rule(r, x0 + 0.026, x1, y - 0.0140, z, 0.0008, mat("ink_light"))
         g = emp(f"md_sym{i}", r)
-        _para(g, body, 0.0172, x1 - x0 - 0.028, x0 + 0.028, y, z, mat("ink_blue"), font="italic", lead=1.12)
+        T(g, body, 0.0192, x0 + 0.024, y - 0.0068, z, mat("ink_blue"), align="LEFT", font="italic", max_w=x1 - x0 - 0.022)
         P["symptoms"].append(_hide(P, g))
     P["clipboard"] = p
 
@@ -655,7 +662,7 @@ def l_one(P, D, line="NO SIMULATOR TRAINING", stamp="ENGINEERING SPEC", cards=("
         x = 0.52 + (-0.125 if i == 0 else 0.125)
         c = sheet(f"md_two{i}", 0.20, 0.062, "card", T_CARD)
         box_frame(c.root, 0, 0, 0.188, 0.050, T_CARD, 0.0012)
-        T(c.root, body, 0.019, 0.0, -0.0068, T_CARD, max_w=0.176)
+        T(c.root, body, 0.022, 0.0, -0.0079, T_CARD, max_w=0.180)
         _lay(c, D, x, -0.235, (1.5, -1.5)[i])
         _hide(P, c.root)
         P["two"].append(c)
@@ -855,7 +862,7 @@ VIEWS = {
              _v("denied", 0.36, -0.12, 0.54, 34, dz=0.07), _v("all", 0.04, -0.12, 1.16, 36, dz=0.06, up=-0.07),
              _v("cards", -0.075, -0.105, 0.59, 56, dz=0.01)],
     "CHEAP": [_v("row", 0.0, -0.120, 0.74, 62)],
-    "DIAG": [_v("form", 0.0, -0.112, 0.55, 70, up=0.01)],
+    "DIAG": [_v("form", 0.0, -0.112, 0.55, 70, up=0.032)],
     "ONE": [_v("plaque", -0.02, -0.11, 0.60, 62), _v("sales", 0.52, -0.105, 0.56, 62, up=0.06), _v("arrows", 0.52, -0.160, 0.64, 64, up=0.02)],
     "FLOW": [_v("chart", -0.025, -0.11, 0.72, 66)],
     "SIGNED": [_v("checklist", 0.0, -0.11, 0.52, 66), _v("plates", 0.52, -0.125, 0.66, 44, dz=0.02)],

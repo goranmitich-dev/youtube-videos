@@ -260,7 +260,7 @@ def key_wheel(D, f0, f1, turns, strain=False, handle=False):
 def key_lock(D, frame, on=True, dur=10):
     o = D["lock"]
     home = Vector(D["lock_home"])
-    off = home + Vector((0, -0.16, 0.16))
+    off = home + Vector((0, -0.34, 0.34))
     a, b = (off, home) if on else (home, off)
     e2f.key(o, "scale", frame - 1 if on else frame + dur, (0.0001,) * 3)
     e2f.key(o, "scale", frame if on else frame + dur - 1, (1, 1, 1))
@@ -376,7 +376,7 @@ VIEWS = {
         ("columns", (0.0, 0.45, 0.86), 90, 1.00, 0.66, 22, 8.0),
         ("handover", (0.0, 0.36, 0.80), 90, 1.95, 0.92, 30, 8.0),
         ("flap", (0.095, 0.455, 0.785), 80, 0.36, 0.34, 42, 8.0),
-        ("option", (-1.04, 0.52, 1.00), 96, 1.85, 0.20, 42, 8.0),
+        ("option", (-1.04, 0.52, 1.00), 97, 1.75, 0.86, 42, 8.0),
         ("price", (-0.42, 0.76, 0.93), 90, 0.85, 0.20, 42, 8.0),
         ("seats", (0.0, -0.10, 0.70), 40, 3.2, 1.25, 34, 8.0),
     ],
@@ -429,7 +429,7 @@ def demo(D):
     return out
 
 
-EXTRA_VIEWS = {"display_tag": ((-0.63, 0.76, 0.93), 92, 0.95, 0.24, 42, 8.0)}
+EXTRA_VIEWS = {"display_tag": ((-0.63, 0.76, 0.93), 84, 0.95, 0.30, 42, 8.0)}
 
 if __name__ == "__main__":
     import time

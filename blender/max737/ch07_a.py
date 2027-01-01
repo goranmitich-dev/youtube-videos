@@ -14,8 +14,9 @@ Scenes, one .blend each:
 On-screen words are the timeline's `text` fields. Shot 90's first line is printed on the progress display (the prop takes
 the whole string); everything else is mid-air (ink in the bright rooms).
 Added to the sets here: a wider progress display (maxmaps.add_progress with its own width), and grow(): the card's steps
-scale in instead of appearing in one frame.
+scale in instead of appearing in one frame; stroke(): the highlighter mark; the load arrows turn with the camera.
 """
+import math
 import os
 import sys
 
@@ -32,6 +33,20 @@ W = CH.W
 # ============================================================================= a_world: shots 88, 90
 
 
+def stroke(M, f0, f1):
+    """The highlighter passes over the word. maxmaps.key_highlight wipes a see-through box, which shows as a gray patch on
+    the paper until it is swept; here the finished mark itself grows from its left end instead."""
+    import bpy
+    import e2f
+    import maxmaps
+    maxmaps.key_highlight(M, f0 - 1, f0)                       # fully swept from the start
+    o = bpy.data.objects["bulletin_mark"]
+    left, at = min(c[0] for c in o.bound_box), o.location.x
+    e2f.visible(o, f0, None)
+    seq.keys(o, "scale", [(f0, 0.01), (f1, 1.0)], index=0)
+    seq.keys(o, "location", [(f0, at + left * 0.99), (f1, at)], index=0)
+
+
 def scene_a_world(scene):
     import maxmaps
     s, t = S(88), S(90)
@@ -43,7 +58,7 @@ def scene_a_world(scene):
     beat = s.beats[0]
     maxmaps.key_pins(M, W("every") - 6, W("world") + 12)
     mark = W("mcas", beat.f)
-    maxmaps.key_highlight(M, mark - 8, mark + 8)
+    stroke(M, mark - 8, mark + 8)
     seq.only([M["bulletin"]["root"]] + mp.ops, s.a, s.b)
 
     # 90: the bar runs to where it sticks; the jets never stop
@@ -60,18 +75,18 @@ def scene_a_world(scene):
         (s.last, pose((-0.170, -0.36, 0.126), 88, 0.53, 0.18, 36, 5.6)),
     ])
     ink = dict(ink=True, edge=0.05)
-    words.say(cam, s.a, s.text, [W("after"), W("bulletin")], hide=s.b, cut=True, **ink)
-    words.say(cam, beat.f, beat.text, W("named", beat.f), hide=s.b, cut=True, y=0.325, **ink)
+    words.say(cam, s.a, s.text, [W("sent"), W("bulletin")], hide=s.b, cut=True, **ink)
+    words.say(cam, beat.f, beat.text, W("named", beat.f), hide=s.b, cut=True, x=0.30, y=0.325, **ink)        # right of the easel
 
     cam = seq.Cam(scene, "cam_90", lens=36, fstop=5.6)
     cam.cut(t.a)
     b = t.beats[0]
     cam.path([
         (t.a, pose((0.0, -0.40, 0.066), 92, 0.50, 0.17, 36, 5.6)),
-        (fix, pose((0.0, -0.39, 0.070), 91, 0.47, 0.17, 36, 5.6)),
-        (t.last, pose((0.01, -0.20, 0.075), 86, 0.64, 0.30, 36, 5.6)),
+        (fix, pose((0.0, -0.395, 0.064), 91, 0.49, 0.17, 36, 5.6)),
+        (t.last, pose((0.01, -0.335, 0.062), 86, 0.62, 0.26, 36, 5.6)),
     ])
-    words.say(cam, b.f, b.text, W("planes", b.f), hide=t.b, cut=True, **ink)
+    words.say(cam, b.f, b.text, W("planes", b.f), hide=t.b, cut=True, x=0.17, **ink)        # clear of the pen cup
     words.check(scene)
 
 
@@ -95,14 +110,12 @@ def scene_a_proc(scene):
     import maxdocs as md
     s = S(89)
     P = md.build_docs("PROC", scene)
-    flip, hand = W("flip", s.a), W("trim", W("switches", s.a))
-    md.key_step(P, 0, flip)
+    hand = W("trim", W("switches", s.a))           # step 1 is on the card from the start
     md.key_step(P, 1, hand)
-    grow(P["steps"][0], flip)
     grow(P["arrow"], hand - 4)
     grow(P["steps"][1], hand)
     _, target, az, dist, height, lens, fstop = P["views"][0]
-    p = pose((target[0], target[1] + 0.012, target[2]), az + 4, dist * 1.06, height * 1.06, lens, fstop)
+    p = pose((target[0], target[1] + 0.012, target[2]), az + 4, dist * 1.03, height * 1.03, lens, fstop)
     cam = seq.shot_cam(scene, s, p, push=0.09, orbit=-7)
     words.say(cam, s.a, s.text, W("if", s.a), hide=s.b, cut=True, ink=True, edge=0.05)
     words.check(scene)
@@ -124,11 +137,15 @@ def scene_a_tail(scene):
     # the wheel turns the tail; then far nose-down
     TS.key_trim(T, s92.a - 6, 0.0)
     TS.key_trim(T, W("speed", s93.a), 1.0)
-    TS.key_trim(T, W("nose-down", s93.a) + 24, 4.0)
+    TS.key_trim(T, W("nose-down", s93.a) + 24, 47 / 12)           # 23 1/2 wheel turns: the handle ends at the bottom, clear of the lock plate
     TS.key_strain(T, s92.a - 6, 0)
     T["speed"].put(200)
     TS.key_speed(T, s93.a, W("hard", s93.a), 200, 340)
     TS.run_load(T, W("with", s93.a), W("on", s93.a))
+
+    # the load arrows are flat and face the side view: they turn with the camera, so that they still read from the wheel
+    for o in T["arrows"] + T["forces"]:
+        seq.keys(o, "rotation_euler", [(W("air", s93.a), 0.0), (W("become", s94.a), math.radians(-62))], index=2)
 
     # the wheel strains, gives, and stops dead; the plate drops on it
     stop = W("impossible", s94.a) + 20
@@ -140,16 +157,16 @@ def scene_a_tail(scene):
     cam.path([
         (s91.a, look((-4.95, -2.55, 2.25), (-1.60, -0.10, 1.62), 30, 5.6)),
         (W("trim", s92.a), look((-4.05, -1.55, 2.02), (-2.45, -0.25, 1.68), 32, 5.6)),
-        (W("speed", s93.a) + 10, look((0.95, -3.05, 1.92), (1.75, 0.0, 1.54), 34, 5.6)),
-        (W("air", s93.a), look((1.75, -3.35, 1.85), (2.05, 0.0, 1.56), 34, 5.6)),
+        (W("speed", s93.a) + 10, look((0.95, -3.05, 1.92), (1.75, 0.0, 1.58), 34, 5.6)),
+        (W("air", s93.a), look((1.75, -3.35, 1.85), (2.05, 0.0, 1.62), 34, 5.6)),
         (W("become", s94.a), look((-4.02, -1.42, 2.04), (-2.60, -0.40, 1.74), 32, 6.3)),
-        (s94.last, look((-3.84, -1.10, 2.00), (-2.74, -0.53, 1.77), 32, 8.0)),
+        (s94.last, look((-3.70, -1.02, 1.99), (-2.80, -0.52, 1.77), 32, 8.0)),
     ])
     e = dict(edge=0.05, y=0.36)           # on the clear wall, below the pipes
     words.say(cam, s91.a, s91.text, W("hard", s91.a), hide=s92.a, cap=0.07, y=0.30)
     words.say(cam, s92.a, s92.text, W("trim", s92.a), hide=s93.a, **e)
-    words.say(cam, s93.a, s93.text, W("high", s93.a), hide=s94.a, **e)
-    words.say(cam, s94.a, s94.text, W("almost", s94.a), hide=s94.b, cut=True, **e)
+    words.say(cam, s93.a, s93.text, W("high", s93.a), hide=s94.a, edge=0.05, y=0.425)     # on the dark ceiling, above the pipes
+    words.say(cam, s94.a, s94.text, W("almost", s94.a), hide=s94.b, cut=True, x=-0.15, **e)
     words.check(scene)
 
 

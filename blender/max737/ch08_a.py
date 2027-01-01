@@ -101,7 +101,7 @@ def scene_a_fridge(scene):
 # ============================================================================= a_shaker: shot 99, one move
 
 
-def deck_recorder(D, at, scale=0.42, lean=34.0):
+def deck_recorder(D, at, scale=0.60, lean=34.0):
     """A small copy of the bench's recorder, stood up on the mock-up's shield so that its paper faces the seats."""
     import maxbench as mb
     R = mb.build_recorder("shield_rec", D["col"], mb.materials(), at, 0, length=0.90)
@@ -114,23 +114,21 @@ def scene_a_shaker(scene):
     import flightdeck as FD
     import maxbench as mb
     s = S(99)
-    flap, push = W("flaps", s.a), W("pushes", s.a)
+    flap, push = W("flaps", s.a), W("pushes", s.a) + 7
     D = FD.build_deck("DECK", scene)
     FD.key_shaker(D, s.a, s.b + 4)
     FD.key_flap(D, flap, "UP", dur=20)
-    R = deck_recorder(D, (0.20, 0.86, FD.F + 1.135))
-    mb.trace(R, [(push, "down", 1.35, 22)], s.a, x0=0.20, speed=0.0024)
-    FD.key_wheel(D, push, push + 22, 1.5)
-    FD.key_trim_index(D, push, 5)
-    FD.key_trim_index(D, push + 22, 2.6)
+    R = deck_recorder(D, (0.24, 0.88, FD.F + 1.142))
+    mb.trace(R, [(push, "down", 1.3, 20)], s.a, x0=0.16, speed=0.0024, w=0.0085)
 
     cam = seq.Cam(scene, "cam_99", lens=36, fstop=8.0)
     cam.cut(s.a)
     cam.path([
-        (s.a, pose((-0.42, 0.44, 0.90), 72, 0.95, 0.34, 36, 8.0)),
-        (flap + 8, pose((-0.10, 0.50, 0.94), 84, 0.98, 0.44, 36, 8.0)),
-        (push + 4, pose((-0.03, 0.62, 1.19), 88, 1.00, 0.36, 36, 8.0)),
-        (s.last, pose((-0.01, 0.64, 1.21), 90, 0.94, 0.34, 36, 8.0)),
+        (s.a, pose((-0.50, 0.42, 0.86), 70, 0.80, 0.32, 36, 8.0)),
+        (flap - 4, pose((-0.06, 0.45, 0.83), 82, 0.74, 0.38, 36, 8.0)),
+        (flap + 12, pose((0.0, 0.46, 0.84), 84, 0.68, 0.35, 36, 8.0)),
+        (push + 10, pose((0.01, 0.80, 1.25), 89, 0.86, 0.34, 36, 8.0)),
+        (s.last, pose((0.015, 0.80, 1.26), 91, 0.80, 0.32, 36, 8.0)),
     ])
     words.say(cam, s.a, [s.text, s.beats[0].text, s.beats[1].text], [W("stick", s.a), flap, W("MCAS", s.a)], hide=s.b, cut=True, edge=0.05, **LEFT)
     words.check(scene)
@@ -146,16 +144,16 @@ def scene_a_bulletin(scene):
     knew = W("knew", s.a)
     md.key_highlight(P, knew, knew + 14)
     _, (x, y, z), az, dist, h, lens, fstop = next(v for v in md.VIEWS["BULLETIN"] if v[0] == "sheet")
-    p = pose((x - 0.135, y, z), az, dist, h, lens=lens, fstop=fstop)
-    cam = seq.shot_cam(scene, s, p, nudge(p, push=0.07, orbit=-4))
-    words.say(cam, s.a, s.text, W("crew", s.a), hide=s.b, cut=True, ink=True, edge=0.05, width=0.40, **LEFT)
+    p = pose((x - 0.105, y, z), az, dist, h, lens=lens, fstop=fstop)
+    cam = seq.shot_cam(scene, s, p, nudge(p, push=0.06, orbit=-2))
+    words.say(cam, s.a, s.text, W("crew", s.a), hide=s.b, cut=True, ink=True, edge=0.05, width=0.40, cap=0.06, y=0.30, **LEFT)
     words.check(scene)
 
 
 # ============================================================================= a_two: shot 101, one move
 
 
-def switch_box(col, at, scale=1.9, tilt=34.0):
+def switch_box(col, at, scale=1.3, tilt=60.0):
     """The mock-up's STAB TRIM switches (flightdeck_parts' own pieces) in a sloping box that stands on the bench.
     Returns a dict that flightdeck.key_cutout takes."""
     import e2f
@@ -189,7 +187,7 @@ def switch_box(col, at, scale=1.9, tilt=34.0):
     half = h / 2 + 0.004
     cy, cz = half * math.cos(t), half * math.sin(t)
     lift = cz + 0.022
-    side = [(-cy, 0.0), (-cy, lift - cz), (cy, lift + cz), (cy, 0.0)]
+    side = [(-cy, 0.0), (-cy, lift - cz), (cy, lift + cz), (cy + 0.040, lift + cz - 0.012), (cy + 0.060, 0.0)]
     stand = e2f.empty("switchbox_stand", at, col)
     stand.scale = (scale,) * 3
     e2f.prism("switchbox_case", side, -w / 2 - 0.006, w / 2 + 0.006, col, M["d_body"], 0.002).parent = stand
@@ -207,24 +205,23 @@ def scene_a_two(scene):
     B = mb.build_bench("REC", scene)
     two, did, cut = W("two", s.a), W("did", s.a), W("cut", s.a)
     first = s.a - 46
-    mb.trace(B["rec"], [(first, "down", 0.9), (first + 24, "up", 0.5), (two, "down", 0.9), (did, "mark", 1.0, 12)], s.a, speed=0.0026)
-    for f, v in ((s.a, -0.25), (two, -0.25), (two + 13, -0.8)):
-        mb.key_trim(B["trim"], f, v)
-    for f, v in ((two - 3, 0.0), (two + 2, 1.0), (cut + 8, 1.0), (cut + 14, 0.0)):
-        mb.key_box(B["box"], f, v)
-    D = switch_box(B["col"], (0.86, -0.20, mb.TOP))
+    mb.trace(B["rec"], [(first, "down", 0.9), (first + 24, "up", 0.5), (two, "down", 0.9), (did, "mark", 1.0, 12)], s.a, x0=0.44, speed=0.0019)
+    for o in scene.objects:                       # only the recorder and the switches: the words need a dark, quiet back
+        if o.name.startswith(("riser", "trim", "mcasbox")):
+            o.hide_render = o.hide_viewport = True
+    D = switch_box(B["col"], (0.81, -0.22, mb.TOP))
     FD.key_cutout(D, cut)
     v = mb.view_pose("REC", "front")
     x, y, z = v["target"]
     cam = seq.Cam(scene, "cam_101", lens=v["lens"], fstop=v["fstop"])
     cam.cut(s.a)
     cam.path([
-        (s.a, pose((x + 0.10, y, z + 0.02), 96, 1.02, 0.60, v["lens"], v["fstop"])),
-        (did + 6, pose((x + 0.17, y, z + 0.02), 92, 0.94, 0.56, v["lens"], v["fstop"])),
-        (cut + 4, pose((0.66, -0.17, z), 86, 0.80, 0.50, v["lens"], v["fstop"])),
-        (s.last, pose((0.72, -0.17, z), 84, 0.74, 0.47, v["lens"], v["fstop"])),
+        (s.a, pose((0.20, y, z + 0.05), 98, 0.98, 0.56, v["lens"], v["fstop"])),
+        (did + 6, pose((0.31, y, z + 0.05), 93, 0.90, 0.52, v["lens"], v["fstop"])),
+        (cut + 6, pose((0.57, y - 0.03, z + 0.05), 88, 0.90, 0.46, v["lens"], v["fstop"])),
+        (s.last, pose((0.60, y - 0.03, z + 0.05), 86, 0.85, 0.43, v["lens"], v["fstop"])),
     ])
-    words.say(cam, s.a, [s.text, s.beats[0].text], [s.a + 2, cut], hide=s.b, cut=True, **LEFT)
+    words.say(cam, s.a, [s.text, s.beats[0].text], [s.a + 2, cut], hide=s.b, cut=True, edge=0.05, **LEFT)
     words.check(scene)
 
 

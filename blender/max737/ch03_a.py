@@ -11,7 +11,7 @@ Scenes, one .blend each:
   bash blender/max737/slot.sh bash blender/max737/previs.sh ch03 --stills --scene a_fans --jobs 1
 
 On-screen words are the timeline's `text` fields, all through words.say.
-Added to the sets here: the clearance dimension in white (plain measure, neither red nor green) in shot 23; white arrows
+Added to the sets here: the clearance dimension in white (plain measure, neither red nor green) in shot 23; a white arrow
 for the wing's own lift in shot 29; the angle-of-attack marks are drawn on dash by dash in shot 28.
 """
 import os
@@ -57,6 +57,9 @@ def scene_a_low(scene):
     dim = jet.clearance_dim(J, side="L", width=1.5)
     for o in dim["parts"] + dim["top"] + [dim["shaft"]]:
         o.data.materials[0] = white()
+    for o, k in ((dim["parts"][0], (1, 1, 1.8)), (dim["top"][0], (1, 1, 1.8)), (dim["parts"][1], (1.7, 1, 1.5)), (dim["top"][1], (1.7, 1, 1.5))):
+        o.scale = k                                     # a little heavier: it is read from 14 m away
+    dim["shaft"].scale.x = 2.0
     jet.key_mark(dim, beat, 0.0)
     jet.key_mark(dim, beat + 14, 1.0)
     low = AP.view_pose("APRON", "low")
@@ -67,7 +70,7 @@ def scene_a_low(scene):
     cam.path([(s.a, p0), (beat + 30, p1), (s.last, seq.nudge(p1, push=0.05, orbit=3))])
     # on the right: the fuselage rises into the upper left at the end of the push
     words.say(cam, s.a, s.text, s.a + 4, hide=s.b, cut=True, y=Y1, **RIGHT, **SKY)
-    words.say(cam, s.a, s.beats[0].text, W("low", beat), hide=s.b, cut=True, y=Y2, **RIGHT, **SKY)
+    words.say(cam, s.a, s.beats[0].text, W("737", beat), hide=s.b, cut=True, y=Y2, **RIGHT, **SKY)
     words.check(scene)
 
 
@@ -120,7 +123,7 @@ def scene_a_fans(scene):
     end = dict(seq.nudge(side, push=0.10, orbit=30, pan=(-0.75, 0, 0.20)))
     cam = seq.Cam(scene, "cam_25", lens=q["lens"], fstop=q["fstop"])
     cam.cut(s25.a)
-    cam.path([(s25.a, q), (W("were", s25.a), q1), (no + 24, side), (go, seq.nudge(side, push=0.02, orbit=3)), (s26.last, end)])
+    cam.path([(s25.a, q), (W("were", s25.a), q1), (no + 32, side), (go, seq.nudge(side, push=0.02, orbit=3)), (s26.last, end)])
     words.say(cam, s25.a, s25.text, s25.a + 6, hide=s26.a, cut=True, y=Y1, **LEFT)
     words.say(cam, s25.a, s25.beats[0].text, beat, hide=s26.a, cut=True, y=Y2, **LEFT)
     words.say(cam, s26.a, s26.text, W("moved", s26.a), hide=s26.b, cut=True, y=Y1, **LEFT)
@@ -132,19 +135,18 @@ def scene_a_fans(scene):
 
 
 def wing_lift(J):
-    """A white arrow at the center of lift of each wing (taller than the housings' arrows), with a dark rim so that it
-    stands off the white fuselage. Returns a mark for jet.key_mark."""
+    """A white arrow at the center of lift of the near (left) wing, taller than the housings' arrows, with a dark rim so that
+    it stands off the white fuselage. Returns a mark for jet.key_mark."""
     import jet
     cg, parts = J["dims"]["cg"], []
 
     def shape(L, g=0.0):
         return [(-0.13 - g, -g), (0.13 + g, -g), (0.13 + g, L - 0.85 - g), (0.46 + 2 * g, L - 0.85 - g), (0, L + 2 * g), (-0.46 - 2 * g, L - 0.85 - g), (-0.13 - g, L - 0.85 - g)]
 
-    for k, sd in (("L", 1), ("R", -1)):
-        for nm, g, m in (("", 0.0, white()), ("_rim", 0.07, seq.flat_mat("lift_rim", (0.02, 0.03, 0.05), 1.0))):
-            o = jet._plate(f"wing_lift_{k}{nm}", J["col"], shape(5.0, g), m, J["cg"])
-            o.location = (-17.4 - cg.x, sd * 7.0 - (0.06 if nm else 0.0), 2.95 - cg.z)
-            parts.append(o)
+    for nm, g, m in (("", 0.0, white()), ("_rim", 0.07, seq.flat_mat("lift_rim", (0.02, 0.03, 0.05), 1.0))):
+        o = jet._plate(f"wing_lift{nm}", J["col"], shape(5.7, g), m, J["cg"])
+        o.location = (-17.4 - cg.x, 7.0 - (0.06 if nm else 0.0), 2.25 - cg.z)
+        parts.append(o)
     return {"kind": "grow", "root": J["cg"], "parts": parts}
 
 
@@ -152,6 +154,7 @@ def scene_a_handle(scene):
     import e2f
     import jet
     import sky
+    from mathutils import Matrix
     s27, s28, s29 = S(27), S(28), S(29)
     K = sky.build_sky("CLOUD", scene)
     J = jet.build_jet("MAX", "WHITE")
@@ -169,10 +172,20 @@ def scene_a_handle(scene):
     for i, o in enumerate(dashes):
         e2f.visible(o, W("flaps", s28.a) + 2 * i, gone - 2 * i)
     for o in list(aoa["nose"].children) + [aoa["arc"]]:
-        e2f.visible(o, nose, gone - 18)
+        e2f.visible(o, nose, gone - 16)
+    thick = 2.2                                         # the set's lines are thin for a camera 70 m away
+    for o in dashes:
+        o.scale.z = thick
+    for o in aoa["nose"].children:                      # the nose's line thickens in and thins out again
+        seq.keys(o, "scale", [(nose, 0.001), (nose + 10, thick), (gone - 28, thick), (gone - 17, 0.001)], index=2)
+    aoa["arc"].data.bevel_depth *= thick
+    jet.key_aoa(aoa, gone - 30, deg)                    # the arc runs back to the level path; the nose's line stays on the nose
+    seq.keys(aoa["arc"].data, "bevel_factor_end", [(gone - 17, 0.0)])
 
     # the housings make lift of their own
-    lift = jet.lift_arrows(J)
+    lift = jet.lift_arrows(J, length=2.1)
+    for o in lift["parts"]:
+        o.data.transform(Matrix.Diagonal((1.6, 1.0, 1.0, 1.0)))
     f = W("making", s28.a)
     jet.key_mark(lift, f, 0.0)
     jet.key_mark(lift, f + 20, 1.0)
@@ -194,11 +207,11 @@ def scene_a_handle(scene):
     cam.cut(s27.a)
     cam.path([
         (s27.a, pose((-19.0, 0, 3.6), -97, 86.0, 2.5, L)),
-        (s28.a, pose((-18.4, 0, 3.6), -93, 81.0, 1.5, L)),
-        (W("big", s28.a), pose((-15.6, 0, 4.2), -81, 69.0, -0.5, L)),
-        (s29.a - 14, pose((-14.6, 0, 4.4), -77, 62.0, -0.8, L)),
-        (s29.beats[0].f, pose((-9.0, 2.0, 5.4), -70, 36.0, -0.6, L)),
-        (s29.last, pose((-8.6, 2.0, 5.6), -66, 34.5, -0.6, L)),
+        (s28.a, pose((-18.4, 0, 3.8), -93, 81.0, -1.0, L)),
+        (W("big", s28.a), pose((-16.0, 0, 4.2), -81, 71.0, -6.5, L)),
+        (s29.a - 14, pose((-15.0, 0, 4.6), -77, 64.0, -6.5, L)),
+        (s29.beats[0].f, pose((-9.6, 2.0, 6.3), -70, 38.5, -4.2, L)),
+        (s29.last, pose((-9.4, 2.0, 6.5), -66, 37.0, -4.2, L)),
     ])
     words.say(cam, s27.a, s27.text, W("changed", s27.a), hide=s28.a, cut=True, y=Y1, **LEFT, **SKY)
     words.say(cam, s27.a, "?", W("plane", s27.a), hide=s28.a, cut=True, x=0.55, y=0.40, cap=0.075, follow=True, **SKY)

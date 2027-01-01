@@ -51,10 +51,10 @@ def scene_b_level(scene):
     mb.key_pages(B["binder"], W("while", s.a), s.last - 6, 3)
 
     top = mb.TOP
-    p0 = pose((0.10, -0.17, top + 0.115), 96, 1.16, 0.60, lens=45, fstop=8.0)
-    p1 = pose((0.24, -0.17, top + 0.115), 86, 1.04, 0.56, lens=45, fstop=8.0)
+    p0 = pose((0.13, -0.17, top + 0.125), 91, 1.18, 0.62, lens=45, fstop=5.6)
+    p1 = pose((0.26, -0.17, top + 0.125), 88, 1.04, 0.56, lens=45, fstop=5.6)
     cam = seq.shot_cam(scene, s, p0, p1)
-    words.say(cam, s.a, s.text, W("kept", s.a), hide=s.b, cut=True)
+    words.say(cam, s.a, s.text, W("kept", s.a), hide=s.b, cut=True, edge=0.05)
     words.check(scene)
 
 
@@ -67,9 +67,9 @@ def scene_b_word(scene):
     B = mb.build_bench("WORD", scene)
     f = W("heard", s.a)
     mb.key_cross(B["word"], f - 4, f + 18)
-    p0 = pose((0.0, -0.10, mb.TOP + 0.170), 72, 1.24, 0.14, lens=45, fstop=4.0)
+    p0 = pose((0.0, -0.10, mb.TOP + 0.150), 72, 1.22, 0.14, lens=45, fstop=4.0)
     cam = seq.shot_cam(scene, s, p0, nudge(p0, push=0.07, orbit=12))
-    words.say(cam, s.a, s.text, W("Nobody", s.a) + 4, hide=s.b, cut=True)
+    words.say(cam, s.a, s.text, W("Nobody", s.a) + 4, hide=s.b, cut=True, edge=0.05)
     words.check(scene)
 
 
@@ -91,23 +91,28 @@ def scene_b_handover(scene):
     for side in ("L", "R"):
         seq.keys(D["col_root"][side], "rotation_euler", [(pulled - 4, 0.0), (hard + 6, math.radians(7.0)), (s.last, math.radians(7.6))], index=0)
 
-    G = mb.build_force("small", D["col"], mb.materials(), on_shield(0.24), -6, scale=0.62, limit=None)
+    G = mb.build_force("small", D["col"], mb.materials(), on_console(0.36), -20, scale=0.78, limit=None)
     for f, lb in ((s.a, 8), (pulled - 4, 8), (hard + 6, 78), (s.last, 86)):
         mb.key_force(G, f, lb)
 
-    p0 = FD.view("handover")
-    p1 = nudge(p0, push=0.16, orbit=-7, pan=(0.10, 0, 0))
-    cam = seq.shot_cam(scene, s, nudge(p0, orbit=4), p1)
-    words.say(cam, s.a, [s.text, s.beats[0].text], [W("controls", s.a), pulled], hide=s.b, cut=True)
+    for o in D["mark"].children:                            # the marker built flat reads as a fan from up here: make it a slim pointer
+        o.scale = (1.0, 1.0, 2.7)
+    p0 = nudge(FD.view("columns"), pan=(0.0, 0.0, 0.02))
+    p1 = nudge(p0, push=0.08, orbit=9, pan=(0.38, 0.0, 0.0))
+    cam = seq.Cam(scene, "cam_82", lens=p0["lens"], fstop=p0["fstop"])
+    cam.cut(s.a).path([(s.a, p0), (W("officer", s.a) + 40, nudge(p0, push=0.03, orbit=5, pan=(0.20, 0, 0))), (s.last, p1)])
+    words.say(cam, s.a, [s.text, s.beats[0].text], [W("controls", s.a), pulled], hide=s.b, cut=True, edge=0.05, y=0.43)
     words.check(scene)
 
 
-def on_shield(x):
-    """A place on top of the glareshield at x (read from its mesh): where the small gauge stands."""
+def on_console(y):
+    """A place on the right side console at y (read from its mesh): where the small gauge stands, by the column."""
     import bpy
-    o = bpy.data.objects["glareshield"]
-    top = max((v.co for v in o.data.vertices if abs(v.co.x - x) < 0.05), key=lambda c: c.z)
-    return (x, top.y + 0.02, top.z - 0.002)
+    import flightdeck_parts as fp
+    bpy.context.view_layer.update()
+    vs = [o.matrix_world @ v.co for o in bpy.data.objects if o.type == "MESH" and o.name.startswith("platform") for v in o.data.vertices]
+    side = [c for c in vs if c.x > fp.SEAT_X * 1.5 and abs(c.y - y) < 0.12 and c.z > fp.F + 0.1]
+    return (sum(c.x for c in side) / len(side), y, max(c.z for c in side) - 0.004)
 
 
 # ============================================================================= b_steps: shots 83 and 84
@@ -117,30 +122,30 @@ def scene_b_steps(scene):
     import maxbench as mb
     s83, s84 = S(83), S(84)
     B = mb.build_bench("REC", scene)
-    full, bit = 0.50, 0.24
+    full, bit = 0.75, 0.42
     events = mb.pushes(9, s83.a - 15 - 9 * 36, every=36, gap=16, down=full, up=full)        # answered in full
-    reds = [s83.a - 14, W("trimmed", s83.a) + 8, s84.a + 2, W("MCAS", s84.a) - 4, W("more", s84.a) - 8]
+    reds = [s83.a - 14, W("trimmed", s83.a) + 7, s84.a + 2, W("took", s84.a) - 4, W("he", s84.a) - 2]
     for f in reds:
-        events += [(f, "down", full, 9), (f + 15, "up", bit, 6)]
+        events += [(f, "down", full, 12), (f + 16, "up", bit, 8)]
     mb.trace(B["rec"], events, s83.a)
 
     # the trim gauge and the MCAS box follow the line
     v, step = 0.0, 0.40
     mb.key_trim(B["trim"], s83.a - 15, 0.0)
     for f in reds:
-        for g, to in ((f, v), (f + 9, v - step), (f + 15, v - step), (f + 21, v - step * (1 - bit / full))):
+        for g, to in ((f, v), (f + 12, v - step), (f + 16, v - step), (f + 24, v - step * (1 - bit / full))):
             mb.key_trim(B["trim"], g, max(-1.0, to))
         v -= step * (1 - bit / full)
-        for g, on in ((f - 2, 0.0), (f, 1.0), (f + 10, 1.0), (f + 13, 0.0)):
+        for g, on in ((f - 2, 0.0), (f, 1.0), (f + 12, 1.0), (f + 16, 0.0)):
             mb.key_box(B["box"], g, on)
 
     top = mb.TOP
-    p83 = pose((0.20, -0.18, top + 0.150), 80, 0.72, 0.46, lens=45, fstop=8.0)
+    p83 = pose((0.27, -0.10, top + 0.180), 82, 0.98, 0.56, lens=45, fstop=8.0)
     cam = seq.shot_cam(scene, s83, p83, nudge(p83, push=0.06, orbit=-3))
-    words.say(cam, s83.a, s83.text, W("trimmed", s83.a), hide=s83.b, cut=True)
-    p84 = pose((0.06, -0.12, top + 0.175), 98, 1.24, 0.66, lens=45, fstop=8.0)
-    cam = seq.shot_cam(scene, s84, p84, nudge(p84, push=0.10, orbit=-7, pan=(0.05, 0, 0)))
-    words.say(cam, s84.a, s84.text, W("MCAS", s84.a), hide=s84.b, cut=True)
+    words.say(cam, s83.a, s83.text, W("trimmed", s83.a), hide=s83.b, cut=True, edge=0.05, align="RIGHT", x=0.82)
+    p84 = pose((0.04, -0.10, top + 0.200), 92, 1.36, 0.70, lens=45, fstop=8.0)
+    cam = seq.shot_cam(scene, s84, p84, nudge(p84, push=0.08, orbit=-5, pan=(0.05, 0, 0.005)))
+    words.say(cam, s84.a, s84.text, W("MCAS", s84.a), hide=s84.b, cut=True, edge=0.05)
     words.check(scene)
 
 
@@ -152,7 +157,7 @@ def scene_b_force(scene):
     s = S(85)
     B = mb.build_bench("FORCE", scene)
     F = B["force"]
-    for f, lb in ((s.a, 72), (W("went", s.a), 90), (W("hundred", s.a) + 6, 106), (s.last, 109)):
+    for f, lb in ((s.a, 86), (W("went", s.a), 92), (W("hundred", s.a) + 6, 106), (s.last, 109)):
         mb.key_force(F, f, lb)
     rule = W("rules", s.a)
     for f, v in ((rule, 0.0), (rule + 14, 1.0)):
@@ -171,13 +176,13 @@ def scene_b_java(scene):
     s, card = S(86), S(87)
     time, line = s.text.split(" · ")
     M = maxmaps.build_map("JAVA", scene, pins=("JAKARTA",), clock=time)
-    stop = W("Flight", s.a)
+    stop = W("went", s.a)
     maxmaps.key_line(M, s.a - 20, stop)
     maxmaps.key_stop(M, stop, dur=26)
     # one slow, steady move that goes on under the card
     at = M["at"]["JAKARTA"]
-    p0 = pose((at[0] + 0.085, at[1] + 0.030, 0.020), 97, 0.40, 0.20, lens=36, fstop=5.6)
-    p1 = nudge(p0, push=-0.16, orbit=-7)
+    p0 = pose((at[0] + 0.070, at[1] + 0.034, 0.022), 96, 0.315, 0.155, lens=36, fstop=5.6)
+    p1 = nudge(p0, push=-0.14, orbit=-7)
     cam = seq.Cam(scene, f"cam_{s.n}", lens=36, fstop=5.6)
     cam.cut(s.a).drift(s.a, card.last, p0, p1)
     words.say(cam, s.a, line, W("eleven", s.a), hide=s.b, cut=True, ink=True, edge=0.05)

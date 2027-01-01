@@ -31,6 +31,7 @@ from seq import nudge, pose  # noqa: E402
 CH = seq.chapter(11)
 S = CH.shot
 W = CH.W
+GAP = 0.18            # degrees of daylight between two stacked wedges (138)
 INK = dict(ink=True, edge=0.05)
 
 
@@ -54,6 +55,8 @@ def scene_a_diag(scene):
     md.key_title(P, W("single-sensor") - 8, W("syndrome") + 8)
     # "5 SYMPTOMS": printed at the right end of the form's heading line, in the heading's own size and height
     head = next(o for o in P["clipboard"].root.children_recursive if o.type == "FONT" and o.data.body == s.text)
+    head.data.size *= 1.38                                   # the set's heading reads at 30 px from here
+    head.location.y -= 0.0045
     rule_right = max(v.co.x for o in head.parent.children if o.name.startswith("rule") for v in o.data.vertices)
     t = md.T(head.parent, five.text, head.data.size, rule_right, head.location.y, 0.0, align="RIGHT", spacing=1.08)
     t.location.z = head.location.z
@@ -63,7 +66,7 @@ def scene_a_diag(scene):
     cam = seq.Cam(scene, "cam_133", lens=60, fstop=5.6)
     cam.cut(s.a)
     near = over_desk(-0.055, -0.060, 0.46, 60, up=0.06, az=96)
-    full = over_desk(0.0, -0.105, 0.565, 68, up=0.075, az=90)
+    full = over_desk(0.0, -0.105, 0.55, 68, up=0.075, az=90)
     cam.path([(s.a, near), (W("five") - 30, nudge(near, push=-0.05, pan=(0.012, 0, 0), orbit=-1.5)), (W("symptoms") + 8, full), (s.last, nudge(full, push=0.012))])
     words.check(scene)
 
@@ -86,6 +89,7 @@ def lay_plaque(P, scale):
             bpy.data.objects.remove(o)
     root = e2f.empty("promise_flat", col=col)
     plate.parent = root
+    plate.location = (0, 0, 0)
     plate.rotation_euler = (math.radians(-90), 0, 0)          # its face, -Y, turns up to +Z
     bpy.context.view_layer.update()
     lo = min((root.matrix_world.inverted() @ o.matrix_world @ v.co).z for o in keep if o.type == "MESH" for v in o.data.vertices)
@@ -100,24 +104,28 @@ def scene_a_one(scene):
     import maxpapers as mp
     s4, s5, s6 = S(134), S(135), S(136)
     P = md.build_docs("ONE", scene)
-    top = P["D"]["top"]
+
+    for o in bpy.data.objects:                               # the desk's white hard hat would stand behind the words
+        if o.name.startswith("hard_hat"):
+            for q in [o, *o.children_recursive]:
+                q.hide_render = True
 
     # 134: the plaque slides onto the sheet; the design draws itself upward from it
     plq = lay_plaque(P, 0.60)
-    plq.location = (P["plaque_spot"].location.x - 0.085, P["plaque_spot"].location.y - 0.040, P["plaque_spot"].location.z)
+    plq.location = (P["plaque_spot"].location.x - 0.085, P["plaque_spot"].location.y - 0.039, P["plaque_spot"].location.z)
     plq.rotation_euler = (0, 0, math.radians(4))
     seq.slide(plq, s4.a, W("requirement") + 3, (-0.42, -0.02, 0.0))
     draw = next(o for o in P["blueprint"].root.children_recursive if o.name.startswith("draw"))
     ink = seq.add_reveal(seq.own_material(draw, "wipe"), coord="OBJECT", axis="Y", soft=0.012)
     ys = [v.co.y for v in draw.data.vertices]
     seq.val_keys(ink, "reveal", [(W("requirement") + 3, min(ys) - 0.001), (W("design") + 14, max(ys) + 0.02)])
-    p4 = over_desk(-0.02, -0.115, 0.70, 58, up=-0.055, az=97)
+    p4 = over_desk(-0.02, -0.115, 0.71, 58, up=-0.02, az=96)
     c4 = seq.shot_cam(scene, s4, p4, push=0.05, orbit=-4)
     words.say(c4, s4.a, [s4.text, s4.beats[0].text], [s4.a, W("requirement")], hide=s4.b, cut=True, **INK)
 
     # 135: the sales line slides in; the stamp comes down on it
     md.key_brochure(P, s5.a + 14)
-    land = W("engineering") - 4
+    land = W("became") + 4
     md.key_spec(P, land)
     bpy.context.view_layer.update()
     spec = P["spec"]
@@ -134,13 +142,13 @@ def scene_a_one(scene):
     mp._land(tool, (at.x - m.translation.x + x_end, at.y, at.z + 0.0006), land)
     p5 = over_desk(0.52, -0.085, 0.58, 56, up=-0.02, az=84)
     c5 = seq.shot_cam(scene, s5, p5, push=0.07, orbit=5)
-    words.say(c5, s5.a, [s5.text, s5.beats[0].text], [s5.a + 4, W("an", s5.beats[0].f)], hide=s5.b, cut=True, **INK)
+    words.say(c5, s5.a, [s5.text, s5.beats[0].text], [s5.a + 4, land + 21], hide=s5.b, cut=True, **INK)
 
     # 136: an arrow to each card as it is named
     for g, c, a in ((P["arrows"][0], P["two"][0], W("hiding")), (P["arrows"][1], P["two"][1], W("skipping"))):
         _grow_arrow(g, a, a + 12)
         seq.slide(c.root, a + 4, a + 18, (0.0, -0.30, 0.0))
-    p6 = over_desk(0.52, -0.150, 0.70, 62, up=-0.02, az=95)
+    p6 = over_desk(0.52, -0.150, 0.67, 62, up=0.015, az=95)
     c6 = seq.shot_cam(scene, s6, p6, push=0.06, orbit=-6)
     words.say(c6, s6.a, s6.text, W("every", s6.a) + 2, hide=s6.b, cut=True, **INK)
     words.check(scene)
@@ -191,6 +199,8 @@ def page_on_stand(T, at):
     tray = T["page_stand"].parent
     for o in [tray] + [o for o in bpy.data.objects if o.name.startswith("ts_standpost")]:
         o.location = (o.location.x + d[0], o.location.y + d[1], o.location.z + d[2])
+        if o is not tray:
+            o.location.y += 0.03                                # its clamp came through the tray and the page
     tray.rotation_euler.z = -tray.rotation_euler.z / 2          # it stands left of the rig now: turned to the camera
     return pg
 
@@ -231,6 +241,14 @@ def scene_a_grew(scene):
     TS.key_step(T, turned + 6, big - small, 14)
     TS.key_count(T, turned + 14, 1)
     for i, f in enumerate((W("could"), W("itself") - 2)):
+        again = T["blade"].copy()                            # each push lays its own wedge on top of the last one
+        again.data = T["blade"].data.copy()
+        again.name = f"ts_blade_again{i}"
+        T["col"].objects.link(again)
+        again.data.shape_keys.animation_data_clear()
+        again.rotation_euler[1] = math.radians(big * (i + 1) + GAP)
+        seq.keys(again.data.shape_keys.key_blocks["deg"], "value", [(f, 0.0), (f + 12, big - GAP)])
+        seq.only([again], f, s8.b)
         TS.key_step(T, f, big, 12)
         TS.key_count(T, f + 6, i + 2)
 
@@ -240,11 +258,11 @@ def scene_a_grew(scene):
     a = dict(q, target=(-1.48, -0.20, 1.86), dist=1.95, lens=45, fstop=8.0)
     b = dict(q, target=(-1.72, -0.25, 1.86), az=92, dist=2.35, lens=45, fstop=8.0)
     c7.path([(s7.a, a), (grew - 4, nudge(a, push=0.02)), (W("paperwork") + 8, b), (s7.last, nudge(b, push=0.02))])
-    words.say(c7, s7.a, [s7.text, s7.beats[0].text], [s7.a, W("fix")], hide=s7.b, cut=True)
+    words.say(c7, s7.a, [s7.text, s7.beats[0].text], [s7.a, W("fix")], hide=s7.b, cut=True, y=0.43, edge=0.05)
 
     v = TS.view_pose("RIG", "three")
-    c8 = seq.shot_cam(scene, s8, dict(v, az=66, target=(-0.10, 0.0, 1.62)), push=0.08, orbit=11, rise=-0.15)
-    words.say(c8, s8.a, s8.text, W("small", s8.a), hide=s8.b, cut=True)
+    c8 = seq.shot_cam(scene, s8, dict(v, az=66, target=(-0.20, 0.0, 1.62)), push=0.06, orbit=10, rise=-0.15)
+    words.say(c8, s8.a, s8.text, W("small", s8.a), hide=s8.b, cut=True, edge=0.05)
     words.check(scene)
 
 
@@ -256,17 +274,20 @@ def scene_a_frame(scene):
     s9, s0 = S(139), S(140)
     P = mp.build_papers("FRAME", scene, tag="$")
     x0, y0 = P["start"][:2]
-    p9 = over_desk(x0 + 0.01, y0, 0.50, 58, up=-0.06, az=98, fstop=4.5)
+    seq.only([P["frame"].root], s0.a, s0.b)                  # the empty frame belongs to shot 140
+    p9 = over_desk(x0 + 0.005, y0, 0.58, 58, up=-0.03, az=98, fstop=4.5)
     c9 = seq.shot_cam(scene, s9, p9, push=0.07, orbit=-5)
     words.say(c9, s9.a, s9.text, s9.a + 4, hide=s9.b, cut=True, **INK)
 
     mp.key_frame(P, W("risk", s0.a) - 2, W("doesn't", s0.a) + 12)
     tag = P["tag"].root
     f = W("souvenir")
+    tag.location = (tag.location.x + 0.045, tag.location.y + 0.085, tag.location.z)
+    tag.scale = (1.7, 1.7, 1.7)
     seq.slide(tag, f - 16, f + 2, (0.34, -0.05, 0.05))
     x1, y1 = P["end"][:2]
     wide = over_desk(0.5 * (x0 + x1) + 0.02, y1 - 0.005, 0.78, 62, up=-0.065, az=90)
-    near = over_desk(x1 + 0.035, y1 - 0.010, 0.58, 58, up=-0.075, az=84)
+    near = over_desk(x1 + 0.045, y1 - 0.005, 0.74, 60, up=-0.055, az=85)
     c0 = seq.Cam(scene, "cam_140", lens=60, fstop=5.6)
     c0.cut(s0.a)
     c0.path([(s0.a, wide), (W("risk", s0.a), nudge(wide, push=0.02)), (W("longer", s0.a) + 20, near), (s0.last, nudge(near, push=0.04, orbit=-2))])
