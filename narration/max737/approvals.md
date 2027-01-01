@@ -49,6 +49,10 @@
 - 2027-01-01 01:43: **pod start approved.** The owner (typed): "yes, start the pod" (asked: a stills pod, one RTX 4090 at or under $1.00 an hour, inside the proposed $10 limit). Then "cool".
 - 2027-01-01 01:47 to 01:49: the airliner's first-pass stills (three-quarter front and side, plain white) and the sensor's first still sent, with my notes on what was still wrong (nose too blunt, engines too far back and low, wings too shiny) and one question: the go-ahead for the plan, the comment card (+13 s, 12:24) and everything through the release files, nothing uploaded.
 - 2027-01-01 01:51: **airliner approved, and the standing go-ahead through release.** The owner (typed): "airliner looks great.  you have approval to go straight through to completion autonomously from here". My reading (mine): this covers the plan as sent, the $10 pod limit and further pod starts inside it, the comment card coming in twice, the set stills, the previs and the finished video and Shorts, through the release files in both "18 737 MAX" folders. It does not cover uploading anything, merging the pull request or deleting anything; those stay the owner's. Everything I would have asked at a gate is written down here and in `remake-log.md` for the owner to read afterward.
+- 2027-01-01 10:42: the owner, by voice (as the call's speech recognizer heard it, not typed): "The desktop app seems to have been closed when I thought it was open all night. Can you give me an update on what's happening?" Told: work stopped at 02:01; the pod ran idle to 05:46 (about $3.56 of the $10 limit); nothing lost; restarting at once under the standing go-ahead of 01:51.
+- 2027-01-01 10:47: found in the Windows log: the Microsoft Store installed an update to the Claude app at 02:02:59, which closed it (no reboot: Windows has been up since 2026-12-26). Asked the owner: raise the pod limit from $10 to $13 to cover the lost night?
+- 2027-01-01 10:48: **pod limit raised to $13.** The owner, by voice (as the call's speech recognizer heard it, not typed): "Yeah, do that. And I will top up the run pod. Can you pop a run pod login window or a run pod window for me to top it up in a side pane?" RunPod's billing page opened in the Browser pane for the owner; it showed a balance of $7.30 and a spend rate of $0.898 an hour. The top-up is the owner's to do.
+- 2027-01-01 11:00: the owner, by voice (as the speech recognizer heard it, not typed): "All right, good job. I'm going away for most of the day. I expect to see a completed video on this when I come back." Earlier on the same call, as heard: the $10 top-up of the RunPod balance was done, and automatic app updates from the Microsoft Store are now switched off (through the Windows policy). These were spoken, not typed: nothing beyond the typed go-ahead of 01:51 and the raised pod limit is taken from them.
 
 ### RunPod (remake)
 
@@ -56,4 +60,5 @@
 
 | Date | Pod | Price/hr | Minutes | Cost | Running total |
 |---|---|---|---|---|---|
-| 2027-01-01 | wo9szw5he5iw9h `max737-stills` (stills, then previs), started 01:46, SECURE | $0.89 | running | | |
+| 2027-01-01 | wo9szw5he5iw9h `max737-stills`, started 01:46, SECURE. Used for 15 minutes; the desktop app closed at 02:01 and the pod ran idle until its own 4-hour timer stopped it at 05:46. Terminated 10:43 | $0.89 | 240 | $3.56 | $3.56 |
+| 2027-01-01 | yfgmainuwpd2xi `max737-stills2` (stills, then previs), started 10:43, SECURE | $0.89 | running | | |

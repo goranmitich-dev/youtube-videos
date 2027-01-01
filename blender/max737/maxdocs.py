@@ -15,6 +15,8 @@ import sys
 import bpy
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+if HERE not in sys.path:
+    sys.path.insert(0, HERE)
 for _p in ("gpsdown", "solarstorm", "titan", "newglenn", "lib"):
     _q = os.path.abspath(os.path.join(HERE, "..", _p))
     if _q not in [os.path.abspath(q) for q in sys.path]:
@@ -124,7 +126,7 @@ def l_proc(P, D, header="RUNAWAY TRIM", steps=("CUTOUT SWITCHES", "TRIM BY HAND"
         box_frame(g, cx, -0.022, 0.150, 0.096, z, 0.0016)
         _disc(g, cx, 0.006, 0.0135, z, mat("ink"))
         T(g, str(i + 1), 0.019, cx, -0.0008, z + 0.0003, mat("ink_white"))
-        _para(g, body, 0.0172, 0.136, cx, -0.040, z, align="CENTER")
+        _para(g, body, 0.0205, 0.136, cx, -0.040, z, align="CENTER")
         parts.append(g)
     arrow = emp("md_arrow", r)
     Ink().rect(-0.027, -0.0255, 0.010, -0.0185).build("shaft", mat("ink"), arrow, z + Z_PRINT)
@@ -169,7 +171,7 @@ def key_highlight(P, f0, f1):
 def _report(D, name, x, y, turn, title, sub, color, line_text, P):
     p = Prop(root=emp(name))
     r = p.root
-    w, h, t = 0.235, 0.272, 0.010
+    w, h, t = 0.250, 0.238, 0.010
     slab(name + "_pages", w - 0.004, h - 0.004, t, mat("paper"), r, 0.002, 0)
     for k in range(1, 5):
         slab(name + "_leaf", w - 0.0036, h - 0.0036, 0.0003, mat("ink_light"), r, 0.002, 0, k * 0.0019)
@@ -179,37 +181,37 @@ def _report(D, name, x, y, turn, title, sub, color, line_text, P):
     x0, x1 = -w / 2 + 0.030, w / 2 - 0.012
     cx, width = (x0 + x1) / 2, x1 - x0
     rule(r, x0, x1, h / 2 - 0.030, z, 0.007, mat(color))
-    _para(r, title, 0.0185, width, x0, h / 2 - 0.068, z)
-    T(r, sub, 0.0095, x0, h / 2 - 0.115, z, mat("ink_gray"), align="LEFT", max_w=width)
-    bars_text(r, x0, x1, -0.004, -0.036, z, seed=len(title))
-    t1 = T(r, line_text, 0.0150, cx, -0.062, z, max_w=width - 0.006)
+    _para(r, title, 0.0235, width, x0, h / 2 - 0.058, z, lead=1.2)
+    T(r, sub, 0.0125, x0, h / 2 - 0.102, z, mat("ink_gray"), align="LEFT", max_w=width)
+    bars_text(r, x0, x1, -0.004, -0.032, z, seed=len(title))
+    t1 = T(r, line_text, 0.0170, cx, -0.056, z, max_w=width - 0.006)
     p["band"] = _band(P, t1, z)
-    bars_text(r, x0, x1, -0.080, -0.120, z, seed=len(title) + 3)
+    bars_text(r, x0, x1, -0.074, -0.106, z, seed=len(title) + 3)
     _lay(p, D, x, y, turn)
     return p
 
 
 def l_reports(P, D, titles=("FINAL REPORT", "COMMENTS ON THE REPORT"), subs=("THE LEAD INVESTIGATORS", "OTHER INVESTIGATORS"),
               line="ERRONEOUS AOA \u2192 MCAS"):
-    a = _report(D, "md_rep_a", -0.135, -0.125, 2.5, titles[0], subs[0], "navy", line, P)
-    b = _report(D, "md_rep_b", 0.135, -0.125, -2.5, titles[1], subs[1], "ink_gray", line, P)
+    a = _report(D, "md_rep_a", -0.140, -0.135, 2.5, titles[0], subs[0], "navy", line, P)
+    b = _report(D, "md_rep_b", 0.140, -0.135, -2.5, titles[1], subs[1], "ink_gray", line, P)
     P["covers"] = [a, b]
     # a small brass balance behind them
     s = Prop(root=emp("md_scale"))
     r = s.root
     brass = mat("brass")
-    dp.vlathe("md_scale_base", [(0.0, 0.0), (0.0, 0.050), (0.010, 0.048), (0.016, 0.016), (0.024, 0.006), (0.150, 0.005), (0.158, 0.008), (0.166, 0.0)], 48, [brass], parent=r)
-    beam = emp("md_scale_beam", r, (0, 0, 0.150))
+    dp.vlathe("md_scale_base", [(0.0, 0.0), (0.0, 0.050), (0.010, 0.048), (0.016, 0.016), (0.024, 0.006), (0.094, 0.005), (0.102, 0.008), (0.110, 0.0)], 48, [brass], parent=r)
+    beam = emp("md_scale_beam", r, (0, 0, 0.094))
     _tube("md_beam", [(-0.105, 0, 0), (0.105, 0, 0)], 0.0035, brass, beam)
     pans = []
     for sx in (-1, 1):
         hang = emp(f"md_hang{sx}", beam, (sx * 0.105, 0, 0))
         for a2 in (90, 210, 330):
             c, sn = math.cos(math.radians(a2)), math.sin(math.radians(a2))
-            _tube("md_chain", [(0, 0, 0), (0.032 * c, 0.032 * sn, -0.082)], 0.0007, brass, hang)
-        dp.vlathe("md_pan", [(-0.090, 0.0), (-0.090, 0.018), (-0.084, 0.036), (-0.081, 0.036), (-0.086, 0.017), (-0.086, 0.0)], 48, [brass], parent=hang)
+            _tube("md_chain", [(0, 0, 0), (0.032 * c, 0.032 * sn, -0.056)], 0.0007, brass, hang)
+        dp.vlathe("md_pan", [(-0.064, 0.0), (-0.064, 0.018), (-0.058, 0.036), (-0.055, 0.036), (-0.060, 0.017), (-0.060, 0.0)], 48, [brass], parent=hang)
         pans.append(hang)
-    s.at(0.0, 0.085, D["top"])
+    s.at(0.0, 0.055, D["top"])
     P["scale"], P["beam"], P["pans"] = s, beam, pans
 
 
@@ -260,23 +262,26 @@ def _stamp_icon(g, z):
 
 
 def _cap_icon(g, z):
-    crown = [(0.024 * math.cos(math.radians(a)), 0.002 + 0.014 * math.sin(math.radians(a))) for a in range(0, 181, 12)]
+    """A peaked cap from the front: a wide flat crown, the band with its badge button, the curved visor."""
+    crown = [(-0.019, -0.002), (-0.030, 0.008), (-0.028, 0.013), (-0.016, 0.017), (0.0, 0.0185), (0.016, 0.017), (0.028, 0.013),
+             (0.030, 0.008), (0.019, -0.002)]
     _poly(g, crown, z, mat("ink_gray"))
-    Ink().rect(-0.021, -0.008, 0.021, 0.002).build("capband", mat("ink"), g, z + Z_PRINT * 1.2)
-    visor = [(-0.019, -0.008), (0.019, -0.008)] + [(0.019 * math.cos(math.radians(a)), -0.008 + 0.009 * math.sin(math.radians(a))) for a in range(-20, -161, -20)]
-    _poly(g, visor, z + 0.00008, mat("ink"))
-    _disc(g, 0, -0.003, 0.0032, z + 0.00008, mat("ink_light"))
-    # the shadow it sits in
-    ink = Ink()
+    Ink().rect(-0.019, -0.010, 0.019, -0.002).build("capband", mat("ink"), g, z + Z_PRINT * 1.2)
+    Ink().poly([(-0.018, -0.006), (0.018, -0.006)], 0.0012).build("braid", mat("ink_light"), g, z + Z_PRINT * 1.6)
+    low = [(0.021 * math.cos(math.radians(a)), -0.010 + 0.0085 * math.sin(math.radians(a))) for a in range(180, 361, 15)]
+    up = [(0.021 * math.cos(math.radians(a)), -0.010 + 0.0030 * math.sin(math.radians(a))) for a in range(345, 194, -15)]
+    _poly(g, low + up, z + 0.00008, mat("ink"))
+    _disc(g, 0, 0.0045, 0.0042, z + 0.00012, mat("ink_light"))
+    ink = Ink()                                                   # the shadow it sits in
     for k in range(9):
-        ink.seg((-0.030 + k * 0.007, -0.020), (-0.022 + k * 0.007, -0.0145), 0.0012)
+        ink.seg((-0.032 + k * 0.0075, -0.0245), (-0.025 + k * 0.0075, -0.0200), 0.0011)
     ink.build("shade", mat("ink_gray"), g, z + Z_PRINT)
 
 
 def l_findings(P, D, heading="FINDINGS", items=FINDINGS):
     p = Prop(root=emp("md_find"))
     r = p.root
-    w, h = 0.47, 0.235
+    w, h = 0.47, 0.215
     slab("md_find_sheet", w, h, T_SHEET, mat("paper"), r)
     z = T_SHEET
     x0, x1 = -w / 2 + 0.018, w / 2 - 0.014
@@ -285,7 +290,7 @@ def l_findings(P, D, heading="FINDINGS", items=FINDINGS):
     P["rows"] = []
     icons = (_ladder, _wedges, _stamp_icon, _cap_icon)
     for i, body in enumerate(items):
-        y = h / 2 - 0.071 - i * 0.043
+        y = h / 2 - 0.070 - i * 0.039
         T(r, f"{i + 1}.", 0.017, x0, y - 0.0062, z, align="LEFT")
         rule(r, x0 + 0.090, x1, y - 0.019, z, 0.0006, mat("ink_light"))
         g = emp(f"md_find_row{i}", r)
@@ -295,6 +300,7 @@ def l_findings(P, D, heading="FINDINGS", items=FINDINGS):
         P["rows"].append(_hide(P, g))
     P["form"] = p
     _lay(p, D, 0.0, -0.11, -1.0)
+    _lay(dp.pen("md_pen_f"), D, 0.255, -0.165, 76)
 
 
 def key_finding(P, i, f):
@@ -333,11 +339,11 @@ def l_court(P, D, caption="CRIMINAL CASE \u00b7 FRAUD CHARGE", date="JANUARY 202
     _lay(st, D, -0.125, -0.115, 3)
     P["stack"] = st
 
-    c = sheet("md_money", 0.215, 0.115, "card", T_CARD)
+    c = sheet("md_money", 0.232, 0.135, "card", T_CARD)
     rc = c.root
-    box_frame(rc, 0, 0, 0.202, 0.102, T_CARD, 0.0012)
-    T(rc, figure, 0.029, 0.0, 0.004, T_CARD, max_w=0.190)
-    _para(rc, under, 0.0110, 0.185, 0.0, -0.028, T_CARD, align="CENTER")
+    box_frame(rc, 0, 0, 0.219, 0.122, T_CARD, 0.0012)
+    T(rc, figure, 0.032, 0.0, 0.013, T_CARD, max_w=0.205)
+    _para(rc, under, 0.0150, 0.205, 0.0, -0.028, T_CARD, align="CENTER")
     _lay(c, D, 0.125, -0.095, -3, 0.001)
     _hide(P, rc)
     P["money"] = c
@@ -387,11 +393,8 @@ def key_tag(P, f):
 
 
 def key_quote(P, f):
-    r = P["quote"].root
-    z = r.location.z
-    for fr, v in ((f - 10, z + 0.0), (f, z)):
-        r.location.z = v
-        r.keyframe_insert("location", frame=fr)
+    """Optional: the quote card drops in, landing on frame f (it is there by default)."""
+    pp.key_drop(P["quote"].root, f - 8, height=0.05, dur=8)
 
 
 # ----------------------------------------------------------------------------- 121, 122, 124, 132: timeline
@@ -420,7 +423,7 @@ def l_line(P, D, flags=FLAGS, cards=FIXES, year="2017"):
         root = emp(f"md_flag{i}", None, (FLAG_X[i], LINE_Y, D["top"] + 0.0016))
         _disc(root, 0, 0, 0.0085, 0.0, mat("ink"))
         stand = emp(f"md_flag{i}_stand", root)
-        _tube("md_pole", [(0, 0, 0), (0, 0, 0.125)], 0.0022, steel, stand)
+        _tube("md_pole", [(0, 0, 0), (0, 0, 0.058)], 0.0022, steel, stand)
         # the flag's face: paper frame (x right, y up the page) stood upright, leaning back a little
         face = emp(f"md_flag{i}_face", stand, (0, -0.003, 0.088), (math.radians(72), 0, 0))
         dp.plate("md_flag_card", dp.rounded(0.178, 0.080, 0.005), 0.0012, mat("card"), face)
@@ -476,7 +479,7 @@ def key_cards(P, f0, f1):
 
 def l_cheap(P, D, items=FIXES, price="$"):
     n = len(items)
-    cw, gap = 0.150, 0.016
+    cw, gap = 0.160, 0.012
     P["items"] = []
     for i, body in enumerate(items):
         x = (i - (n - 1) / 2) * (cw + gap)
@@ -488,20 +491,30 @@ def l_cheap(P, D, items=FIXES, price="$"):
         # short lines: two words share one when they fit
         joined = []
         for wd in lines:
-            if joined and measure(joined[-1] + " " + wd, 0.019) <= cw - 0.018:
+            if joined and measure(joined[-1] + " " + wd, 0.0215) <= cw - 0.018:
                 joined[-1] += " " + wd
             else:
                 joined.append(wd)
-        top = -0.016 + (len(joined) - 1) * 0.0125
+        top = -0.016 + (len(joined) - 1) * 0.014
         for k, ln in enumerate(joined):
-            T(r, ln, 0.019, 0.0, top - k * 0.025 - 0.007, z, max_w=cw - 0.016)
+            T(r, ln, 0.0215, 0.0, top - k * 0.028 - 0.007, z, max_w=cw - 0.016)
         _lay(c, D, x, -0.075, (-1.5, 1.0, -0.8, 1.6, -1.2)[i % 5])
         tg = pp.price_tag(price, name=f"md_price{i}")
-        tg.at(x + 0.012, -0.205, D["top"] + 0.0008, turn=(82, 96, 86, 100, 90)[i % 5] - 90 + (-6, 7, -4, 5, 3)[i % 5])
+        bpy.data.objects.remove(tg.pop("string"))
+        turn = (-96, -85, -93, -84, -90)[i % 5]
+        for o in tg.root.children_recursive:
+            if o.type == "FONT":
+                o.data.size = 0.027
+                o.rotation_euler = (0, 0, math.radians(-turn))          # the "$" stays upright on the hanging tag
+                o.location.x, o.location.y = 0.0070, 0.0
+                o.data.align_y = "CENTER"
+        tg.at(x - 0.006 + (i % 2) * 0.012, -0.212, D["top"] + 0.0008, turn=turn)
         tg.root.scale = (1.25, 1.25, 1.25)
-        _tube(f"md_cheap_string{i}", [(x - 0.052, -0.148, D["top"] + 0.0022), (x - 0.062, -0.185, D["top"] + 0.0016),
-                                      (x - 0.036, -0.206, D["top"] + 0.0030)], 0.0007, mat("twine"), None)
-        _disc(r, -0.052, -0.068, 0.0042, z, mat("matte_black"))
+        t = math.radians(turn)
+        hole = (tg.root.location.x - 0.035 * math.cos(t), -0.212 - 0.035 * math.sin(t))   # the top of the tag
+        _tube(f"md_cheap_string{i}", [(x, -0.143, D["top"] + 0.0022), (x - 0.012, -0.160, D["top"] + 0.0012),
+                                      (hole[0] + 0.004, hole[1] + 0.006, D["top"] + 0.0028)], 0.0008, mat("twine"), None)
+        _disc(r, 0.0, -0.068, 0.0042, z, mat("matte_black"))
         P["items"].append((c, tg))
 
 
@@ -519,26 +532,26 @@ SYMPTOMS = ("THE REQUIREMENT WROTE THE DESIGN", "THE FIX GREW, THE PAPERWORK DID
 
 
 def l_diag(P, D, heading="DIAGNOSIS", title="THE SINGLE-SENSOR SYNDROME", symptoms=SYMPTOMS):
-    w, h = 0.455, 0.262
+    w, h = 0.455, 0.214
     p, r, z = _clip_board("md_diag", w, h, D, 0.0, -0.115, -0.8)
     x0, x1 = -w / 2 + 0.020, w / 2 - 0.016
-    T(r, heading, 0.0175, x0, h / 2 - 0.029, z, align="LEFT", spacing=1.2)
-    rule(r, x0, x1, h / 2 - 0.067, z, 0.0018)
-    t = T(r, title, 0.022, x0 + 0.004, h / 2 - 0.060, z, mat("ink_blue"), align="LEFT", font="italic", max_w=x1 - x0 - 0.008)
+    T(r, heading, 0.0175, x0, h / 2 - 0.022, z, align="LEFT", spacing=1.2)
+    rule(r, x0, x1, h / 2 - 0.060, z, 0.0018)
+    t = T(r, title, 0.0245, x0 + 0.004, h / 2 - 0.052, z, mat("ink_blue"), align="LEFT", font="italic", max_w=x1 - x0 - 0.008)
     a, b, _, _ = dp.text_box(t)
     left, right = t.location.x + a - 0.003, t.location.x + b + 0.006
     veil = Ink().rect(-(right - left), -0.006, 0.0, 0.022).build("md_veil", mat("paper"), r, z + Z_INK + 0.0004)
-    veil.location.x, veil.location.y = right, h / 2 - 0.060
+    veil.location.x, veil.location.y = right, h / 2 - 0.052
     veil.visible_shadow = False
     P["title"], P["veil"] = _hide(P, t), _hide(P, veil)
     P["nums"], P["symptoms"] = [], []
     for i, body in enumerate(symptoms):
-        y = h / 2 - 0.091 - i * 0.0375
-        n = T(r, f"{i + 1}.", 0.0165, x0, y - 0.006, z, align="LEFT")
+        y = h / 2 - 0.079 - i * 0.0295
+        n = T(r, f"{i + 1}.", 0.0175, x0, y - 0.006, z, align="LEFT")
         P["nums"].append(n)
-        rule(r, x0 + 0.026, x1, y - 0.0165, z, 0.0008, mat("ink_light"))
+        rule(r, x0 + 0.026, x1, y - 0.0140, z, 0.0008, mat("ink_light"))
         g = emp(f"md_sym{i}", r)
-        _para(g, body, 0.0150, x1 - x0 - 0.032, x0 + 0.030, y, z, mat("ink_blue"), font="italic", lead=1.12)
+        _para(g, body, 0.0172, x1 - x0 - 0.028, x0 + 0.028, y, z, mat("ink_blue"), font="italic", lead=1.12)
         P["symptoms"].append(_hide(P, g))
     P["clipboard"] = p
 
@@ -553,6 +566,11 @@ def key_title(P, f0, f1=None):
         v.scale.x = s
         v.keyframe_insert("scale", frame=fr)
     pp.key_hide(v, f1 + 1)
+
+
+def key_numbers(P, f0, step=4):
+    """Optional: the five line numbers appear one after another from f0 (they are there by default)."""
+    key_show(P["nums"], f0, step)
 
 
 def key_symptom(P, i, f):
@@ -580,10 +598,23 @@ def l_one(P, D, line="NO SIMULATOR TRAINING", stamp="ENGINEERING SPEC", cards=("
         ink.rect(-w / 2 + 0.008, y, w / 2 - 0.008, y + 0.0004)
     ink.build("grid", col_mat("md_bpgrid", (0.07, 0.15, 0.32), rough=0.9), r, z + Z_PRINT * 0.5)
     d = Ink().frame(-w / 2 + 0.008, -h / 2 + 0.008, w / 2 - 0.008, h / 2 - 0.008, 0.0016)
-    # a side view of an engine nacelle and a wing section, in white line
-    d.poly([(-0.17, 0.055), (-0.13, 0.085), (-0.05, 0.082), (-0.015, 0.060), (-0.05, 0.035), (-0.13, 0.030)], 0.0014, closed=True)
-    d.circle(-0.155, 0.056, 0.018, 0.0012)
-    d.poly([(-0.06, 0.084), (-0.02, 0.105), (0.07, 0.112), (0.16, 0.098), (0.07, 0.095), (-0.02, 0.086)], 0.0014)
+    # a side view of an engine nacelle (rounded intake lip, cowl, core nozzle, plug) on its pylon under a wing section
+    def curve(pts):
+        d.poly(pts, 0.0013)
+    top = [(-0.168, 0.078), (-0.162, 0.087), (-0.145, 0.091), (-0.115, 0.092), (-0.085, 0.089), (-0.055, 0.080)]
+    bot = [(-0.168, 0.044), (-0.160, 0.033), (-0.142, 0.027), (-0.112, 0.026), (-0.080, 0.031), (-0.055, 0.042)]
+    curve(top), curve(bot)
+    curve([(-0.168, 0.078), (-0.172, 0.061), (-0.168, 0.044)])                       # the lip
+    curve([(-0.160, 0.082), (-0.156, 0.061), (-0.160, 0.040)])                       # the fan face
+    curve([(-0.055, 0.080), (-0.055, 0.042)])
+    curve([(-0.055, 0.073), (-0.028, 0.067), (-0.028, 0.053), (-0.055, 0.048)])      # core nozzle
+    curve([(-0.028, 0.065), (-0.008, 0.060), (-0.028, 0.055)])                       # plug
+    curve([(-0.118, 0.092), (-0.070, 0.106), (-0.030, 0.106), (-0.060, 0.082)])      # pylon
+    wing = [(-0.075, 0.108), (-0.062, 0.117), (-0.035, 0.122), (0.015, 0.121), (0.070, 0.115), (0.135, 0.105), (0.070, 0.105), (0.015, 0.103),
+            (-0.040, 0.103), (-0.066, 0.104), (-0.075, 0.108)]
+    curve(wing)
+    for k in range(12):                                                              # the engine's center line
+        d.seg((-0.185 + k * 0.016, 0.061), (-0.175 + k * 0.016, 0.061), 0.0006)
     d.seg((-0.17, 0.012), (-0.015, 0.012), 0.0008).seg((-0.17, 0.002), (-0.17, 0.022), 0.0008).seg((-0.015, 0.002), (-0.015, 0.022), 0.0008)
     d.frame(0.075, -h / 2 + 0.018, w / 2 - 0.018, -h / 2 + 0.060, 0.0012)
     d.build("draw", pale, r, z + Z_PRINT)
@@ -602,8 +633,7 @@ def l_one(P, D, line="NO SIMULATOR TRAINING", stamp="ENGINEERING SPEC", cards=("
     Ink().rect(-bw / 2 + 0.006, 0.012, bw / 2 - 0.006, bh / 2 - 0.006).build("skyband", sky, rb, zb + Z_PRINT)
     T(rb, kicker, 0.0115, -bw / 2 + 0.018, 0.024, zb + 0.0002, mat("ink_white"), align="LEFT", spacing=1.1)
     T(rb, line, 0.027, 0.0, -0.032, zb, mat("navy"), max_w=bw - 0.03)
-    br.at(0.90, -0.085, D["top"] + 0.0008, turn=-1.5)
-    _hide_none = None
+    br.at(0.52, -0.085, D["top"] + 0.0008, turn=-1.5)
     P["brochure"] = br
 
     # the spec stamp: a rectangle of dark blue ink that lands over the line
@@ -616,20 +646,20 @@ def l_one(P, D, line="NO SIMULATOR TRAINING", stamp="ENGINEERING SPEC", cards=("
     # the stamped box covers the paper behind it so its words stay readable
     Ink().rect(-hw, -0.019, hw, 0.019).build("md_spec_bg", mat("card"), s, 0.0)
     s.rotation_euler = (0, 0, math.radians(7))
-    s.location.y = 0.030
+    s.location.y = 0.013
     P["spec"] = _hide(P, s)
 
     # the two cards under it and the printed arrows
     P["two"], P["arrows"] = [], []
     for i, body in enumerate(cards):
-        x = 0.90 + (-0.125 if i == 0 else 0.125)
+        x = 0.52 + (-0.125 if i == 0 else 0.125)
         c = sheet(f"md_two{i}", 0.20, 0.062, "card", T_CARD)
         box_frame(c.root, 0, 0, 0.188, 0.050, T_CARD, 0.0012)
         T(c.root, body, 0.019, 0.0, -0.0068, T_CARD, max_w=0.176)
         _lay(c, D, x, -0.235, (1.5, -1.5)[i])
         _hide(P, c.root)
         P["two"].append(c)
-        sx = 0.90 + (-0.045 if i == 0 else 0.045)
+        sx = 0.52 + (-0.045 if i == 0 else 0.045)
         z0 = D["top"] + 0.0012
         g = emp(f"md_arr{i}")
         a, b = (sx, -0.145), (x, -0.197)
@@ -694,7 +724,7 @@ def l_flow(P, D, heading="TROUBLESHOOTING", boxes=("IAS DISAGREE?", "ALT DISAGRE
     rule(r, -w / 2 + 0.018, w / 2 - 0.018, h / 2 - 0.044, z, 0.0018)
     for body, y in zip(boxes, (0.046, -0.060)):
         box_frame(r, -0.085, y, 0.150, 0.044, z, 0.0018)
-        T(r, body, 0.0155, -0.085, y - 0.0056, z, max_w=0.138)
+        T(r, body, 0.0170, -0.085, y - 0.0061, z, max_w=0.140)
     ink = Ink().seg((-0.085, 0.024), (-0.085, -0.028), 0.0022).seg((-0.010, 0.046), (0.088, 0.046), 0.0022).seg((0.088, 0.046), (0.088, 0.019), 0.0022)
     ink.polys.append([(-0.093, -0.025), (-0.077, -0.025), (-0.085, -0.038)])
     ink.polys.append([(0.080, 0.022), (0.096, 0.022), (0.088, 0.009)])
@@ -707,6 +737,21 @@ def l_flow(P, D, heading="TROUBLESHOOTING", boxes=("IAS DISAGREE?", "ALT DISAGRE
     wr.at(0.175, -0.155, D["top"] + 0.0005, turn=68)
     P["wrench"] = wr
     P["cap_spot"] = emp("cap_spot", None, (0.225, -0.040, D["top"]))
+    # the mechanics' logbook page, at the left
+    lg = sheet("md_log", 0.135, 0.200, "ivory")
+    r2, z2 = lg.root, T_SHEET
+    T(r2, "LOGBOOK", 0.017, 0.0, 0.070, z2, spacing=1.12)
+    rule(r2, -0.058, 0.058, 0.060, z2, 0.0015)
+    rnd = random.Random(8)
+    pen_ink = Ink()
+    for k in range(9):
+        y = 0.040 - k * 0.0155
+        rule(r2, -0.058, 0.058, y - 0.004, z2, 0.0005, mat("ink_light"))
+        if k < 5:
+            pen_ink.words(-0.054, 0.052, y - 0.0015, 0.0036, rnd, short=k % 2 == 1)
+    pen_ink.build("md_log_ink", mat("ink_blue"), r2, z2 + Z_PRINT)
+    _lay(lg, D, -0.305, -0.105, 5)
+    P["logbook"] = lg
 
 
 def key_flow(P, f):
@@ -766,6 +811,7 @@ def l_signed(P, D, heading="CHECKLIST", labels=("DESIGNED BY", "CHECKED BY"), qu
         P["signs"].append(_hide(P, s))
     _lay(p, D, 0.0, -0.11, -1.2)
     P["page"] = p
+    _lay(dp.pen("md_pen_s"), D, 0.180, -0.150, 66)
     a, b = _plate("md_np_a"), _plate("md_np_b")
     a.at(0.52 - 0.165, -0.085, D["top"], turn=0)
     b.at(0.52 + 0.165, -0.085, D["top"], turn=0)
@@ -801,17 +847,17 @@ def _v(name, x, y, width, elev=62.0, dz=0.0, fstop=5.6, az=90.0, lens=60, up=0.0
 
 VIEWS = {
     "PROC": [_v("card", 0.0, -0.11, 0.58, 62)],
-    "BULLETIN": [_v("sheet", 0.0, -0.115, 0.62, 68), _v("close", 0.0, -0.13, 0.36, 72)],
-    "REPORTS": [_v("two", 0.0, -0.075, 0.70, 56, dz=0.02, up=0.01)],
-    "FINDINGS": [_v("form", 0.0, -0.11, 0.56, 66)],
-    "COURT": [_v("stack", 0.0, -0.11, 0.60, 63), _v("tag", -0.125, -0.14, 0.40, 62), _v("quote", 0.52, -0.11, 0.46, 60)],
-    "LINE": [_v("deal", -0.20, -0.12, 0.66, 36, dz=0.07), _v("dismissed", 0.20, -0.12, 0.52, 34, dz=0.07),
-             _v("denied", 0.40, -0.12, 0.52, 34, dz=0.07), _v("all", 0.04, -0.12, 1.16, 36, dz=0.06),
-             _v("cards", -0.04, -0.105, 0.66, 56, dz=0.01)],
-    "CHEAP": [_v("row", 0.0, -0.11, 0.73, 62)],
-    "DIAG": [_v("form", 0.0, -0.118, 0.61, 70, up=0.02)],
-    "ONE": [_v("plaque", -0.02, -0.11, 0.60, 62), _v("sales", 0.90, -0.085, 0.52, 62), _v("arrows", 0.90, -0.160, 0.64, 64, up=0.02)],
-    "FLOW": [_v("chart", 0.03, -0.11, 0.62, 66)],
+    "BULLETIN": [_v("sheet", 0.0, -0.115, 0.62, 68), _v("close", 0.0, -0.125, 0.46, 72)],
+    "REPORTS": [_v("two", 0.0, -0.085, 0.72, 58, dz=0.01, up=-0.005)],
+    "FINDINGS": [_v("form", 0.0, -0.11, 0.54, 66)],
+    "COURT": [_v("stack", 0.0, -0.11, 0.60, 63), _v("tag", -0.19, -0.125, 0.46, 62, up=0.0), _v("quote", 0.52, -0.11, 0.46, 60)],
+    "LINE": [_v("deal", -0.20, -0.12, 0.66, 36, dz=0.07), _v("dismissed", 0.12, -0.12, 0.54, 34, dz=0.07),
+             _v("denied", 0.36, -0.12, 0.54, 34, dz=0.07), _v("all", 0.04, -0.12, 1.16, 36, dz=0.06, up=-0.07),
+             _v("cards", -0.075, -0.105, 0.59, 56, dz=0.01)],
+    "CHEAP": [_v("row", 0.0, -0.120, 0.74, 62)],
+    "DIAG": [_v("form", 0.0, -0.112, 0.55, 70, up=0.01)],
+    "ONE": [_v("plaque", -0.02, -0.11, 0.60, 62), _v("sales", 0.52, -0.105, 0.56, 62, up=0.06), _v("arrows", 0.52, -0.160, 0.64, 64, up=0.02)],
+    "FLOW": [_v("chart", -0.025, -0.11, 0.72, 66)],
     "SIGNED": [_v("checklist", 0.0, -0.11, 0.52, 66), _v("plates", 0.52, -0.125, 0.66, 44, dz=0.02)],
 }
 

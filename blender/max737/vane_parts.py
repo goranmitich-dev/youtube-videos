@@ -391,8 +391,8 @@ def air_world(scene, sun=(0.55, 0.55, 0.45), sun_power=4.6, horizon=-0.02, stren
     for i in range(3):
         nd.l.new(zz, cb.inputs[i])
     nd.l.new(cb.outputs[0], dv.inputs[1])
-    wv = nd.ramp(nd.noise(95.0, 12.0, 0.78, dv.outputs[0]), [(0.46, e2f.gray(0)), (0.70, e2f.gray(1))])
-    sea = nd.mix(M("MULTIPLY", wv, 0.24), sea, (0.34, 0.42, 0.50, 1))
+    wv = nd.ramp(nd.noise(95.0, 12.0, 0.78, dv.outputs[0]), [(0.40, e2f.gray(0)), (0.80, e2f.gray(1))])
+    sea = nd.mix(M("MULTIPLY", wv, 0.15), sea, (0.34, 0.42, 0.50, 1))
     nd.set(bg, "Color", nd.mix(M("GREATER_THAN", z, 0.0), sea, sky))
     nd.set(bg, "Strength", strength)
     li = bpy.data.lights.new("vane_sun", "SUN")
@@ -461,7 +461,7 @@ def _see_through(nd, clear):
 
 # ----------------------------------------------------------------------------- flat marks
 
-def mark_mat(name, color, on=0.0, grow=1.0, dash=0.0, strength=1.2, pulse=None, run=0.0, fade=0.0):
+def mark_mat(name, color, on=0.0, grow=1.0, dash=0.0, strength=0.6, pulse=None, run=0.0, fade=0.0):
     """A flat self-lit line or plate. Value nodes: "on" 0..1 (opacity), "grow" 0..1 (drawn so far, along the mesh's
     "s" attribute), "red" and "gray" 0..1 (color). dash = dashes along the whole line; run: the dashes run with the
     Value node "phase"; pulse=(t_box, color2): a bright spot at the Value node "t", color2 after t_box."""
@@ -480,7 +480,7 @@ def mark_mat(name, color, on=0.0, grow=1.0, dash=0.0, strength=1.2, pulse=None, 
     if dash:
         f = M("MULTIPLY", s, float(dash))
         if run:
-            f = M("SUBTRACT", f, value(nd, "phase", 0.0))
+            f = M("SUBTRACT", M("ADD", f, M("MULTIPLY", nd.new("ShaderNodeObjectInfo").outputs["Random"], 3.0)), value(nd, "phase", 0.0))
         a = M("MULTIPLY", a, M("LESS_THAN", M("FRACT", f), run or 0.58))
     if fade:
         e = M("MINIMUM", M("DIVIDE", s, fade), M("DIVIDE", M("SUBTRACT", 1.0, s), fade))
@@ -491,11 +491,12 @@ def mark_mat(name, color, on=0.0, grow=1.0, dash=0.0, strength=1.2, pulse=None, 
         tb, c2 = pulse
         t = value(nd, "t", 0.0)
         c = nd.mix(M("GREATER_THAN", s, tb), c, (*c2, 1))
-        d = M("DIVIDE", M("SUBTRACT", s, t), 0.016)
+        d = M("DIVIDE", M("SUBTRACT", s, t), 0.020)
         spot = M("EXPONENT", M("MULTIPLY", M("MULTIPLY", d, d), -1.0))
         behind = M("MULTIPLY", M("LESS_THAN", s, t), 0.42)
         lit = M("MAXIMUM", M("MAXIMUM", spot, behind), 0.10)
-        st = M("MULTIPLY", lit, strength * 2.0)
+        st = M("ADD", M("MULTIPLY", lit, strength * 1.25), M("MULTIPLY", spot, 2.2))
+        c = nd.mix(M("MULTIPLY", M("POWER", spot, 3.0), 0.75), c, (1.0, 0.93, 0.80, 1))
         a = M("MULTIPLY", a, M("ADD", M("MULTIPLY", lit, 1.6), 0.10), True)
     c = nd.mix(vy, c, (*words.GRAY, 1))
     em = nd.new("ShaderNodeEmission")

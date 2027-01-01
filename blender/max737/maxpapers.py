@@ -68,7 +68,7 @@ def state(name, views, **opts):
         LAYOUTS[name] = fn
         out = []
         for vn, (x, y, dz), width, elev, fstop in views:
-            ty = y - 0.07 * width * 0.5625 / math.sin(math.radians(elev))   # subject rides high: captions stay free
+            ty = y - (0.03 if vn == "main" else 0.07) * width * 0.5625 / math.sin(math.radians(elev))   # subject rides high: captions stay free
             t, az, dist, height, lens = pp.view_of((x, ty, desk.DESK_Z + dz), width, elev, 90.0, 60)
             out.append((vn, t, az, dist, height, lens, fstop))
         VIEWS[name] = out
@@ -121,7 +121,7 @@ def _written(parent, text, size, x, y, z, max_w, ink="ink_blue", paper="paper", 
     """Handwriting (the same font, slanted) under a veil that gp._key_veil wipes away left to right."""
     t = T(parent, text, size, x, y, z, mat(ink), align=align, font="italic", max_w=max_w)
     a, b, _, _ = dp.text_box(t)
-    v = gp._cover(parent, x + a - size * 0.15, x + b + size * 0.25, y + size * 0.35, size * 1.45, z + Z_INK + 0.00025, mat(paper))
+    v = gp._cover(parent, x + a - size * 0.15, x + b + size * 0.25, y + size * 0.30, size * 0.74, z + Z_INK + 0.00025, mat(paper))
     return t, v
 
 
@@ -159,23 +159,22 @@ def cap(name="mx_cap", s=1.0):
     p = P(root=emp(name))
     body = emp(name + "_body", p.root)
     body.scale = (s, s, s)
-    cloth = dp.mat_mottled(name + "_cloth", (0.014, 0.019, 0.036), rough=0.9, scale=2400.0, contrast=0.18, bump=0.25)
+    cloth = dp.mat_mottled(name + "_cloth", (0.030, 0.042, 0.082), rough=0.85, scale=2400.0, contrast=0.18, bump=0.25)
     bandm = e2f.mat_plain(name + "_band", (0.006, 0.006, 0.008), rough=0.6)
     gloss = e2f.mat_plain(name + "_peak", (0.004, 0.004, 0.005), rough=0.12)
     goldm = e2f.mat_metal(name + "_gold", (0.80, 0.56, 0.18), rough=0.32, aniso=0.0)
     n = 72
     # rings from the band's foot to the middle of the top: (z, radius x, radius y, y offset, extra front lift)
-    rings = [(0.000, 0.084, 0.090, 0.000, 0.000), (0.038, 0.083, 0.089, 0.000, 0.000),
-             (0.056, 0.100, 0.103, 0.000, 0.006), (0.070, 0.117, 0.118, 0.000, 0.016),
-             (0.078, 0.121, 0.122, 0.000, 0.019), (0.084, 0.114, 0.115, 0.000, 0.020),
-             (0.088, 0.085, 0.087, 0.000, 0.015), (0.090, 0.045, 0.046, 0.000, 0.009)]
+    rings = [(0.000, 0.084, 0.090, 0.000), (0.042, 0.083, 0.089, 0.000),
+             (0.054, 0.090, 0.095, 0.012), (0.066, 0.102, 0.105, 0.030),
+             (0.073, 0.106, 0.109, 0.035), (0.079, 0.100, 0.103, 0.036),
+             (0.083, 0.072, 0.075, 0.031), (0.085, 0.036, 0.038, 0.022)]
     verts, faces = [], []
-    for z, rx, ry, oy, lift in rings:
+    for z, rx, ry, lift in rings:                                # lift: how much higher the front stands
         for k in range(n):
             a = 2 * math.pi * k / n
-            front = max(0.0, -math.sin(a))
             side = 0.5 - 0.5 * math.sin(a)                       # 1 at the front, 0 at the back
-            verts.append((rx * math.cos(a), oy + ry * math.sin(a), z + lift * (side * 1.2 - 0.2) + lift * 0.15 * front))
+            verts.append((rx * math.cos(a), ry * math.sin(a), z + lift * side ** 1.6 - lift * 0.15))
     for i in range(len(rings) - 1):
         for k in range(n):
             j = (k + 1) % n
@@ -220,7 +219,7 @@ def cap(name="mx_cap", s=1.0):
         x, y = 0.088 * math.cos(math.radians(a)), 0.094 * math.sin(math.radians(a))
         dp.vlathe(name + "_button", [(0.0, 0.0), (0.0, 0.006), (0.004, 0.005), (0.006, 0.0)], 20, [goldm], parent=body, loc=(x, y, 0.019))
     # the badge: a blank gold disc between two plain wings, on the front of the crown's rise
-    badge = emp(name + "_badge", body, (0, -0.097, 0.056), (math.radians(68), 0, 0))
+    badge = emp(name + "_badge", body, (0, -0.1035, 0.069), (math.radians(74), 0, 0))
     for sx in (-1, 1):
         for i in range(3):
             w0, y0 = 0.040 - 0.008 * i, 0.004 - 0.0055 * i
@@ -271,7 +270,7 @@ def l_form(D, stamp="APPROVED", title="CERTIFICATION FORM"):
     lines.build("mx_form_rules", mat("ink"), r, z + Z_PRINT)
     sx, sy = 0.052, -0.066
     box_frame(r, sx, sy, 0.158, 0.056, z, 0.001)
-    imp = dp.stamp(stamp, r, sx, sy, z + Z_PEN, size=0.026, turn=-6, material="ink_green")
+    imp = dp.stamp(stamp, r, sx, sy, z + Z_PEN, size=0.025, turn=-5, material="ink_green")
     p["stamp"] = _hide(imp)
     _at(p, D, 0.0, -0.09, -1.5)
     tool = _stamp_tool("mx_tool")
@@ -300,7 +299,7 @@ def _land(tool, contact, f):
 
 # ----------------------------------------------------------------------------- shot 21: contract
 
-@state("CONTRACT", [("main", (0.0, -0.10, 0), 0.47, 66, 5.6), ("close", (0.0, -0.095, 0), 0.29, 70, 5.6)])
+@state("CONTRACT", [("main", (0.0, -0.10, 0), 0.47, 66, 5.6), ("close", (0.0, -0.122, 0), 0.31, 70, 5.6)])
 def l_contract(D, clause="$1 MILLION PER PLANE IF SIMULATOR TRAINING IS REQUIRED", source="PER HOUSE COMMITTEE REPORT (2020)", title="CONTRACT"):
     w, h = 0.23, 0.245
     p = sheet("mx_contract", w, h, "paper")
@@ -309,18 +308,19 @@ def l_contract(D, clause="$1 MILLION PER PLANE IF SIMULATOR TRAINING IS REQUIRED
     T(r, title, 0.019, 0.0, h / 2 - 0.030, z, spacing=1.15)
     rule(r, x0, x1, h / 2 - 0.041, z, 0.0016)
     bars_text(r, x0, x1, h / 2 - 0.052, 0.038, z, seed=21)
-    s = 0.0155
-    y = 0.020
+    s = 0.020
+    y = 0.022
     p["bands"] = []
     T(r, "\u00a7", 0.017, x0 - 0.009, y - 0.002, z)
     for ln in wrap(clause, s, x1 - x0 - 0.006):
         t = T(r, ln, s, x0 + 0.003, y, z, align="LEFT", max_w=x1 - x0 - 0.006)
         a, b, _, _ = dp.text_box(t)
         p["bands"].append(_hide(band(r, x0 + 0.003 + a - 0.003, x0 + 0.003 + b + 0.003, y - s * 0.25, y + s * 0.93, z)))
-        y -= s * 1.55
-    bars_text(r, x0, x1, y + 0.002, -h / 2 + 0.046, z, seed=22)
-    rule(r, x0, x0 + 0.07, -h / 2 + 0.036, z, 0.0008)
-    T(r, source, 0.0095, x0, -h / 2 + 0.021, z, align="LEFT", max_w=x1 - x0)
+        y -= s * 1.40
+    bars_text(r, x0, x1, y + 0.002, -h / 2 + 0.063, z, seed=22)
+    rule(r, x0, x0 + 0.07, -h / 2 + 0.055, z, 0.0008)
+    for i, ln in enumerate(wrap(source, 0.0168, 0.175)):
+        T(r, ln, 0.0168, x0, -h / 2 + 0.036 - i * 0.021, z, align="LEFT", max_w=x1 - x0)
     _at(p, D, 0.0, -0.10, -1.5)
     dp.paper_clip("mx_clip", p.root, 0.060, h / 2 - 0.006, T_SHEET + 0.0004, turn=80)
     return {"page": p, "pen": _pen(D, 0.160, -0.15, 70), "done": [lambda: set_shown(p["bands"], True)]}
@@ -336,13 +336,13 @@ def l_require(D, lines=("SAME PLANE", "SAME PILOTS", "NO SIMULATOR"), title="PRO
     x0, x1 = -w / 2 + 0.018, w / 2 - 0.018
     T(r, title, 0.0165, x0, h / 2 - 0.028, z, align="LEFT")
     rule(r, x0, x1, h / 2 - 0.037, z, 0.0018)
-    T(r, label, 0.0155, x0, h / 2 - 0.057, z, align="LEFT")
+    T(r, label, 0.017, x0, h / 2 - 0.057, z, align="LEFT")
     top, bot = h / 2 - 0.064, -0.022
     box_frame(r, 0.0, (top + bot) / 2, x1 - x0, top - bot, z, 0.0016)
     p["texts"], p["veils"] = [], []
     for i, ln in enumerate(lines):
         y = top - 0.025 - i * 0.026
-        t, v = _written(r, ln, 0.019, 0.0, y, z, x1 - x0 - 0.02, ink="ink", align="CENTER")
+        t, v = _written(r, ln, 0.023, 0.0, y, z, x1 - x0 - 0.02, ink="ink", align="CENTER")
         t.data.font = bpy.data.fonts.load(dp.FONTS["bold"], check_existing=True)
         v.location.z += 0.0001
         p["texts"].append(t)
@@ -381,11 +381,11 @@ def l_test(D, date="MARCH 2016", note="LOW SPEED: PROBLEM", title="FLIGHT TEST")
     y = h / 2 - 0.080
     T(f, "DATE", 0.0095, x0, y, z, mat("ink_gray"), align="LEFT")
     rule(f, x0 + 0.032, x1, y - 0.003, z, 0.0008)
-    T(f, date, 0.019, x0 + 0.040, y, z, align="LEFT")
+    T(f, date, 0.021, x0 + 0.040, y, z, align="LEFT")
     y -= 0.044
     for i in range(2):
         rule(f, x0, x1, y - 0.004 - i * 0.030, z, 0.0008)
-    text, veil = _written(f, note, 0.0185, x0 + 0.003, y, z, x1 - x0 - 0.008)
+    text, veil = _written(f, note, 0.021, x0 + 0.003, y, z, x1 - x0 - 0.008)
     bars_text(f, x0, x1, y - 0.048, -h / 2 + 0.014, z, seed=38)
     _at(p, D, 0.0, -0.105, -2.0)
     p["veil"] = veil
@@ -411,7 +411,7 @@ def _doc(name, title, deg, version, w=0.20, h=0.225):
     p = sheet(name, w, h, "paper")
     r, z = p.root, T_SHEET
     x0, x1 = -w / 2 + 0.015, w / 2 - 0.015
-    T(r, title, 0.0175, 0.0, h / 2 - 0.030, z, max_w=x1 - x0)
+    T(r, title, 0.023, 0.0, h / 2 - 0.031, z, max_w=x1 - x0)
     rule(r, x0, x1, h / 2 - 0.042, z, 0.0018)
     bars_text(r, x0, x1, h / 2 - 0.052, h / 2 - 0.078, z, seed=len(title))
     p["tip"] = _wedge(r, x0 + 0.014, -0.030, z, 0.135, deg)
@@ -475,7 +475,7 @@ def _frame(name, iw, ih):
     return p
 
 
-@state("FRAME", [("main", (0.015, -0.10, 0), 0.54, 66, 6.3)])
+@state("FRAME", [("main", (0.035, -0.085, 0), 0.66, 66, 6.3)])
 def l_frame(D, tag="$$$", title="SAFETY ANALYSIS"):
     pg = _doc("mx_alone", title, 6.5, "v1")
     fr = _at(_frame("mx_frame", 0.214, 0.239), D, 0.105, -0.095, -2.0)
@@ -484,7 +484,7 @@ def l_frame(D, tag="$$$", title="SAFETY ANALYSIS"):
     pg.at(*start)
     t = pp.price_tag(tag, name="mx_tag")
     t.root.scale = (1.35, 1.35, 1.35)
-    _at(t, D, 0.215, -0.200, -18, 0.019)
+    _at(t, D, 0.280, -0.200, -8, 0.019)
     _hide(t.root)
 
     def put():
@@ -537,7 +537,7 @@ def _binder_closed(name, spine):
     slab(name + "_label", 0.180, 0.052, 0.0004, mat("label"), r, 0.008, 0.066, z)
     T(r, spine, 0.021, 0.008, 0.0585, z + 0.0004, max_w=0.165)
     # the spine's own lettering, on a strip along the top of the spine
-    t = T(r, spine, 0.0085, -w / 2 + 0.004, 0.0, z - 0.0002, mat("ink_white"), max_w=0.2)
+    t = T(r, spine, 0.012, -w / 2 + 0.017, -0.004, z + 0.0004, mat("ink_white"), max_w=0.12)
     t.rotation_euler = (0, 0, math.radians(90))
     for y in (-0.09, 0.09):
         dp.tube(name + "_grip", [(-w / 2 + 0.028, y - 0.018, z + 0.0006), (-w / 2 + 0.028, y + 0.018, z + 0.0006)], 0.0022, mat("steel"), r, smooth=False)
@@ -560,7 +560,7 @@ def _manual_page(name, heading):
     return p
 
 
-@state("MANUAL", [("main", (0.008, -0.095, 0.02), 0.60, 66, 6.3)], mug_at=(-0.42, 0.16))
+@state("MANUAL", [("main", (0.008, -0.095, 0.025), 0.60, 56, 6.3)], mug_at=(-0.42, 0.16))
 def l_manual(D, spine="PILOT MANUAL", heading="MCAS", stamp="APPROVED"):
     b = _at(_binder_closed("mx_manual", spine), D, -0.105, -0.085, 1.0)
     pg = _manual_page("mx_mpage", heading)
@@ -631,7 +631,7 @@ def l_glossary(D, term="MCAS", title="GLOSSARY"):
     return {"binder": b, "bands": [hl], "done": [lambda: set_shown(hl, True)]}
 
 
-@state("BLANK", [("main", (0.045, -0.075, 0.03), 0.70, 52, 5.6)], mug_at=(-0.46, 0.18))
+@state("BLANK", [("main", (0.030, -0.085, 0.025), 0.70, 46, 5.6)], mug_at=(-0.46, 0.18))
 def l_blank(D):
     b = _at(_binder_open("mx_blankm"), D, -0.085, -0.095, 3.0)
     for key in ("left", "right"):
@@ -684,9 +684,9 @@ def _plane_plan(s):
     return [(x * s, y * s) for x, y in pts]
 
 
-@state("BROCHURE", [("main", (0.0, -0.10, 0), 0.48, 68, 5.6), ("close", (0.0, -0.12, 0), 0.31, 72, 5.6)])
+@state("BROCHURE", [("main", (0.0, -0.10, 0), 0.47, 68, 5.6), ("close", (0.0, -0.12, 0), 0.33, 72, 5.6)])
 def l_brochure(D, item="ALARM FOR THE SENSOR", price="$$$", title="OPTIONS"):
-    w, h = 0.23, 0.255
+    w, h = 0.26, 0.255
     p = sheet("mx_broch", w, h, "paper", 0.0006)
     r, z = p.root, 0.0006
     gloss = e2f.mat_plain("mx_gloss_stock", (0.70, 0.71, 0.72), rough=0.16, **{"Specular IOR Level": 0.18})
@@ -711,9 +711,9 @@ def l_brochure(D, item="ALARM FOR THE SENSOR", price="$$$", title="OPTIONS"):
     y -= 0.032
     for i in range(5):
         if i == 2:
-            t = T(r, item, 0.0135, x0, y, z, align="LEFT", max_w=x1 - x0 - 0.040)
-            T(r, price, 0.0135, x1, y, z, align="RIGHT")
-            p["bands"].append(_hide(band(r, x0 - 0.004, x1 + 0.004, y - 0.006, y + 0.016, z)))
+            t = T(r, item, 0.020, x0, y, z, align="LEFT", max_w=x1 - x0 - 0.040)
+            T(r, price, 0.020, x1, y, z, align="RIGHT")
+            p["bands"].append(_hide(band(r, x0 - 0.004, x1 + 0.004, y - 0.007, y + 0.018, z)))
         else:
             bars = Ink()
             bars.words(x0, x0 + rnd.uniform(0.09, 0.135), y + 0.001, 0.0055, rnd)
@@ -743,8 +743,8 @@ def l_check(D, title="INSTALLATION TEST", field="VALUES"):
     ink.build("check_bars", mat("ink_gray"), f, z + Z_PRINT)
     tk = _hide(line(f, [(x0 + 0.003, y + 0.002), (x0 + 0.010, y - 0.007), (x0 + 0.031, y + 0.017)], 0.0019, mat("ink_blue"), z, "tick"))
     y = -0.022
-    T(f, field, 0.019, x0 + 0.010, y - 0.007, z, align="LEFT")
-    cx, fw = 0.042, 0.118
+    T(f, field, 0.022, x0 + 0.010, y - 0.007, z, align="LEFT")
+    cx, fw = 0.049, 0.116
     box_frame(f, cx, y, fw, 0.030, z, 0.0012)
     rg = _hide(pp.ring(f, cx, y, z, fw / 2 + 0.016, 0.027, red_pencil(), radius=0.0012, seed=63))
     bars_text(f, x0, x1, -0.058, -h / 2 + 0.014, z, seed=64)
@@ -754,7 +754,7 @@ def l_check(D, title="INSTALLATION TEST", field="VALUES"):
 
 # ----------------------------------------------------------------------------- shots 68 69 144: the technical logbook
 
-@state("LOG", [("main", (0.0, -0.095, 0.01), 0.49, 66, 5.6), ("close", (0.0, -0.105, 0.01), 0.34, 70, 5.6)], mug_at=(-0.38, 0.14))
+@state("LOG", [("main", (0.0, -0.095, 0.01), 0.49, 66, 5.6), ("close", (0.0, -0.092, 0.01), 0.37, 70, 5.6)], mug_at=(-0.38, 0.14))
 def l_log(D, entry="IAS / ALT DISAGREE", missing=("STICK SHAKER ALL FLIGHT", "TRIM CUT OUT"), title="TECHNICAL LOGBOOK"):
     w, h = 0.285, 0.220
     p = P(root=emp("mx_log"))
@@ -778,24 +778,17 @@ def l_log(D, entry="IAS / ALT DISAGREE", missing=("STICK SHAKER ALL FLIGHT", "TR
         lines.rect(x, -h / 2 + 0.010, x + 0.0006, h / 2 - 0.035)
     lines.build("logrules", e2f.mat_plain("mx_ruleblue", (0.16, 0.24, 0.36), rough=0.9, **dp.MATTE), f, z + Z_PRINT * 0.6)
     T(f, "1", 0.012, x0 + 0.009, h / 2 - 0.068, z, mat("ink_blue"), font="italic")
-    text, veil = _written(f, entry, 0.020, x0 + 0.026, h / 2 - 0.070, z, x1 - x0 - 0.032, paper="ivory")
+    text, veil = _written(f, entry, 0.022, x0 + 0.026, h / 2 - 0.070, z, x1 - x0 - 0.032, paper="ivory")
     veil.scale.z = 1.0
     p["veil"] = veil
     p["missing"] = []
-    faint = col_mat("mx_faint", (0.20, 0.20, 0.21), rough=0.9)
+    faint = col_mat("mx_faint", (0.23, 0.23, 0.24), rough=0.9)
     cx = (x0 + 0.018 + x1) / 2
     bw = x1 - x0 - 0.030
     for i, txt in enumerate(missing):
-        g = emp(f"mx_miss{i}", f, (cx, -0.012 - i * 0.046, 0))
+        g = emp(f"mx_miss{i}", f, (cx, -0.011 - i * 0.042, 0))
         box_frame(g, 0, 0, bw, 0.032, z + 0.00008, 0.0012, mat("ink_gray"), dashed=True)
-        t = T(g, txt, 0.0155, 0.0, -0.0056, z, faint, max_w=bw - 0.014)
-        a, b, _, _ = dp.text_box(t)
-        cuts = Ink()                                              # slits of paper across the letters: dashed lettering
-        xx = a + 0.002
-        while xx < b:
-            cuts.seg((xx, -0.0085), (xx + 0.004, 0.0085), 0.00062)
-            xx += 0.0042
-        cuts.build("slits", mat("ivory"), g, z + Z_INK + 0.00012)
+        t = T(g, txt, 0.0198, 0.0, -0.0060, z, faint, max_w=bw - 0.014)
         p["missing"].append(_hide(g))
     p["size"] = (w + 0.018, h + 0.016)
     _at(p, D, 0.0, -0.10, -1.2)
@@ -902,7 +895,7 @@ def key_page(P_, f0, f1):
 
 
 def key_missing(P_, i, f):
-    pp.key_stamp(P_["missing"][i], f) if False else key_show(P_["missing"][i], f)
+    key_show(P_["missing"][i], f)
     o = P_["missing"][i]
     for fr, v in ((f, 0.05), (f + 7, 1.0)):
         o.scale.x = v
@@ -911,7 +904,34 @@ def key_missing(P_, i, f):
 
 # ----------------------------------------------------------------------------- stills
 
-if __name__ == "__main__":
+def _demo_keys(parts):
+    """Every key function of the state over frames 0..60 (the --state KEY_<STATE> check)."""
+    s = parts["state"]
+    calls = {"FORM": lambda: key_stamp(parts, 30), "CONTRACT": lambda: key_highlight(parts, 10, 50),
+             "REQUIRE": lambda: (key_fill(parts, 5, 30), key_arrows(parts, 32, 56)), "TEST": lambda: key_write(parts, 10, 50),
+             "DOCS": lambda: (key_stamp(parts, 15), key_link(parts, 25, 55)), "FRAME": lambda: (key_frame(parts, 8, 38), key_tag(parts, 44)),
+             "SIMLIST": lambda: key_tick(parts, 30), "MANUAL": lambda: (key_page(parts, 5, 35), key_stamp(parts, 50)),
+             "GLOSSARY": lambda: key_highlight(parts, 15, 45), "BROCHURE": lambda: key_highlight(parts, 15, 45),
+             "CHECK": lambda: (key_tick(parts, 10), key_ring(parts, 28, 52)),
+             "LOG": lambda: (key_write(parts, 2, 25), key_missing(parts, 0, 32), key_missing(parts, 1, 46))}
+    calls.get(s, lambda: None)()
+
+
+if __name__ == "__main__" and "--state" in sys.argv and sys.argv[sys.argv.index("--state") + 1].startswith("KEY_"):
+    argv = sys.argv[sys.argv.index("--") + 1:]
+    OUT, name = os.path.abspath(argv[0]), argv[argv.index("--state") + 1][4:]
+    scene = e2f.reset(frames=61)
+    e2f.cycles(scene, samples=48, threshold=0.03)
+    parts = build_papers(name, scene)
+    _demo_keys(parts)
+    e2f.cut_to(scene, camera(name, 0), 0)
+    scene.frame_set(0)
+    os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    bpy.ops.file.pack_all()
+    bpy.ops.wm.save_as_mainfile(filepath=OUT)
+    print("SAVED", OUT, name, "frames 0..60")
+
+elif __name__ == "__main__":
     argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
     OUT = os.path.abspath(argv[0]) if argv else os.path.join(HERE, "maxpapers.blend")
     STATE = argv[argv.index("--state") + 1] if "--state" in argv else "ALL"

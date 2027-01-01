@@ -14,10 +14,10 @@ camera ahead of the nose, -90 = on the plane's left (nose at the LEFT of the pic
 
 States and views (VIEWS holds the numbers)
   DAWN_SEA   calm sea 300 m below, sun low ahead and to the right of the nose, horizon haze
-             side (3, 5)  close_side  nose_left (1, 2)  nose_front (9)  nose_top  title (11: small, low, flying away)
+             side (3, 5)  close_side  nose_left (1, 2)  nose_front (9)  nose_top  title (11: small, low, flying away, sun low right)
   DAWN_LOW   the same dawn with the sea at z = 0 and the camera 3 m above it; nothing else there     empty (148, 149)
-  CLOUD      a broken deck of cloud 500 m and more below, calm daylight
-             side (27, 28, 33)  engines (29)  flaps (75)  nose_left (35)  nose_front  nose_top (36, 126)
+  CLOUD      a deck of cloud with a few openings, 450 m and more below, calm daylight
+             side (27, 28, 33)  engines (29)  flaps (75)  nose_left (35)  nose_front  nose_top (white on white: use HIGH for 36, 126)
   HIGH       deep-blue sky, a hint of horizon     nose_front (9)  nose_top (36, 126)  side
 
 S keys: "state", "scene", "col", "ground" (the sea or cloud object, None in HIGH), "sun" (lamp object), "waves", "val"
@@ -59,7 +59,7 @@ CLIP = (0.05, 150000.0)
 ALTITUDE = 300.0                        # DAWN_SEA: the sea is at z = -300
 CG = Vector((-18.6, 0.0, 3.3))          # the jet turns and sways about this point
 SUN_AZ = -25.0                          # dawn: where the sun comes up, degrees from +X toward +Y
-DAWN0 = {"DAWN_SEA": 0.62, "DAWN_LOW": 0.45}
+DAWN0 = {"DAWN_SEA": 0.80, "DAWN_LOW": 0.45}
 SPEED = {"DAWN_SEA": 75.0, "DAWN_LOW": 0.0, "CLOUD": 110.0, "HIGH": 0.0}
 
 # state: [(name, target, az, dist, height above target, lens, fstop)]
@@ -67,8 +67,8 @@ _NOSE = [("nose_left", (-4.2, 0.6, 3.1), -74, 14.5, 0.2, 50, None), ("nose_front
 VIEWS = {
     "DAWN_SEA": [("side", (-19.7, 0.0, 2.2), -90, 76.0, -3.4, 50, None), ("close_side", (-12.0, 0.0, 3.0), -68, 36.0, -1.2, 40, None)] + _NOSE
     + [("title", (-20.0, 0.0, 40.0), -172, 300.0, -60.0, 35, None)],
-    "DAWN_LOW": [("empty", (0.0, 0.0, 2.6), -174, 40.0, 0.4, 35, None)],
-    "CLOUD": [("side", (-19.7, 0.0, 2.2), -90, 76.0, 1.5, 50, None), ("engines", (-13.0, 4.0, 2.7), -40, 14.0, 1.3, 35, None), ("flaps", (-19.5, 6.5, 2.4), -164, 15.0, 5.2, 28, None)] + _NOSE,
+    "DAWN_LOW": [("empty", (0.0, 0.0, 4.4), -174, 40.0, -1.4, 35, None)],
+    "CLOUD": [("side", (-19.7, 0.0, 2.2), -90, 76.0, 1.5, 50, None), ("engines", (-13.0, 4.0, 2.7), -40, 14.0, 1.3, 35, None), ("flaps", (-20.6, 6.3, 2.7), -158, 11.5, 4.6, 28, None)] + _NOSE,
     "HIGH": [_NOSE[1], _NOSE[2], ("side", (-19.7, 0.0, 2.2), -90, 76.0, -1.0, 50, None)],
 }
 STATES = list(VIEWS)
@@ -166,7 +166,7 @@ def _sun_at(S, v):
     li, full = S["sun"].data, S["sun_full"]
     k = max(0.0, min(1.0, v))
     li.energy = full * (0.10 + 0.90 * k ** 1.3)
-    li.color = (1.0, 0.56 + 0.18 * k, 0.38 + 0.18 * k)
+    li.color = (1.0, 0.52 + 0.17 * k, 0.32 + 0.17 * k)
 
 
 def set_dawn(S, v):
@@ -215,7 +215,7 @@ def _c(*c):
 
 # (sine of the elevation, color): before sunrise, and with the sun just up
 EARLY = [(0.0, _c(0.200, 0.170, 0.200)), (0.05, _c(0.170, 0.160, 0.215)), (0.16, _c(0.095, 0.110, 0.190)), (0.42, _c(0.040, 0.060, 0.135)), (1.0, _c(0.016, 0.028, 0.080))]
-LATE = [(0.0, _c(0.620, 0.460, 0.400)), (0.05, _c(0.560, 0.450, 0.440)), (0.16, _c(0.340, 0.370, 0.470)), (0.42, _c(0.140, 0.220, 0.400)), (1.0, _c(0.055, 0.110, 0.270))]
+LATE = [(0.0, _c(0.700, 0.420, 0.330)), (0.035, _c(0.680, 0.440, 0.370)), (0.10, _c(0.430, 0.400, 0.480)), (0.19, _c(0.215, 0.315, 0.530)), (0.40, _c(0.095, 0.200, 0.440)), (1.0, _c(0.040, 0.105, 0.300))]
 
 
 def _dawn_group(az=SUN_AZ):
@@ -243,7 +243,7 @@ def _dawn_group(az=SUN_AZ):
     lowk = m("EXPONENT", m("MULTIPLY", up, -9.0))
     lowt = m("EXPONENT", m("MULTIPLY", up, -24.0))
     grow = m("ADD", 0.35, m("MULTIPLY", v, 0.65))
-    warm = SP.vscale(nd, (0.34, 0.145, 0.030), m("MULTIPLY", m("POWER", wide, 2.5), lowk))
+    warm = SP.vscale(nd, (0.52, 0.205, 0.030), m("MULTIPLY", m("POWER", wide, 2.0), lowk))
     hot = SP.vscale(nd, (0.95, 0.42, 0.105), m("MULTIPLY", m("POWER", near_h, 9.0), lowt))
     glow = SP.vscale(nd, SP.vadd(nd, warm, hot), grow)
     base = nd.mix(v, nd.ramp(up, EARLY), nd.ramp(up, LATE))
@@ -266,9 +266,10 @@ def _dawn_group(az=SUN_AZ):
     lp = nd.new("ShaderNodeLightPath")
     show = m("SUBTRACT", 1.0, lp.outputs["Is Diffuse Ray"])
     halo = m("ADD", m("MULTIPLY", m("POWER", near, 420.0), 0.75), m("MULTIPLY", m("POWER", near, 6000.0), 3.0))
+    halo = m("MULTIPLY", halo, m("ADD", 1.0, m("MULTIPLY", lp.outputs["Is Glossy Ray"], 3.0)))      # a stronger path on the water
     disk = m("MULTIPLY", SP.smooth(nd, near, 0.9999870, 0.9999895), 16.0)
     col = SP.vadd(nd, col, SP.vscale(nd, (1.0, 0.62, 0.30), m("MULTIPLY", m("MULTIPLY", m("ADD", halo, disk), show), SP.smooth(nd, v, 0.05, 0.9))))
-    plain = SP.vadd(nd, nd.mix(v, EARLY[0][1], LATE[0][1]), SP.vscale(nd, SP.vadd(nd, SP.vscale(nd, (0.34, 0.145, 0.030), m("POWER", wide, 2.5)), SP.vscale(nd, (0.95, 0.42, 0.105), m("POWER", near_h, 9.0))), grow))
+    plain = SP.vadd(nd, nd.mix(v, EARLY[0][1], LATE[0][1]), SP.vscale(nd, SP.vadd(nd, SP.vscale(nd, (0.52, 0.205, 0.030), m("POWER", wide, 2.0)), SP.vscale(nd, (0.95, 0.42, 0.105), m("POWER", near_h, 9.0))), grow))
     nd.l.new(col, out.inputs["Color"])
     nd.l.new(plain, out.inputs["Plain"])
     return g
@@ -279,8 +280,8 @@ def _high_group():
     g, nd, d, out = SP._group("high_air")
     z = P._sep(nd, d)["Z"]
     t = nd.math("ADD", nd.math("MULTIPLY", z, 0.5), 0.5)
-    c = nd.ramp(t, [(0.0, _c(0.030, 0.075, 0.145)), (0.30, _c(0.050, 0.110, 0.200)), (0.45, _c(0.150, 0.250, 0.380)), (0.490, _c(0.360, 0.480, 0.620)), (0.505, _c(0.400, 0.530, 0.690)),
-                    (0.55, _c(0.215, 0.370, 0.610)), (0.66, _c(0.090, 0.205, 0.450)), (1.0, _c(0.024, 0.075, 0.235))])
+    c = nd.ramp(t, [(0.0, _c(0.030, 0.075, 0.145)), (0.30, _c(0.050, 0.110, 0.200)), (0.45, _c(0.150, 0.250, 0.380)), (0.490, _c(0.360, 0.480, 0.620)), (0.505, _c(0.380, 0.540, 0.740)),
+                    (0.54, _c(0.175, 0.350, 0.640)), (0.62, _c(0.075, 0.200, 0.480)), (1.0, _c(0.024, 0.075, 0.235))])
     nd.l.new(c, out.inputs["Color"])
     nd.l.new(c, out.inputs["Plain"])
     return g
@@ -332,6 +333,14 @@ def _mat_sea_high():
     far = SP.smooth(nd, cd, 400.0, 7000.0)
     nd.set(b, "Roughness", m("ADD", nd.mixf(far, 0.10, 0.23), m("MULTIPLY", ruff, 0.10)))
     nd.set(b, "Base Color", nd.mix(calm, e2f.rgba(0.006, 0.020, 0.032), e2f.rgba(0.010, 0.030, 0.044)))
+    # seen at a grazing angle a real sea is darker than the sky over it: its small slopes show the sky higher up, and itself
+    out = next(n for n in nd.n if n.type == "OUTPUT_MATERIAL")
+    df, mx = nd.new("ShaderNodeBsdfDiffuse"), nd.new("ShaderNodeMixShader")
+    df.inputs["Color"].default_value = e2f.rgba(0.012, 0.090, 0.190)
+    nd.set(mx, 0, m("ADD", 0.38, m("MULTIPLY", ruff, 0.34)))
+    nd.l.new(b.outputs[0], mx.inputs[1])
+    nd.l.new(df.outputs[0], mx.inputs[2])
+    nd.l.new(mx.outputs[0], out.inputs["Surface"])
     return mat
 
 
@@ -351,17 +360,17 @@ def _dawn_sea(S, scene, q):
     air = _dawn_group()
     SP.world_from(scene, air)
     # the key light comes from nearer the plane's left than the glow does, so that the side we see is lit
-    _lamp(S, 9.0, 34.0, 3.4, (1.0, 0.7, 0.5), 1.5)
+    _lamp(S, 11.0, 42.0, 7.5, (1.0, 0.7, 0.5), 1.5)
     mat = _mat_sea_high()
     S["ground"] = _disk(S, mat, -ALTITUDE)
-    SP.add_fade(mat, air, 0.000085)
+    SP.add_fade(mat, air, 0.000020)
 
 
 def _dawn_low(S, scene, q):
     air = _dawn_group()
     SP.world_from(scene, air)
     _lamp(S, 4.0, SUN_AZ, 0.5, (1.0, 0.7, 0.5), 2.0)
-    mat = SP.mat_water(deep=(0.006, 0.016, 0.024), crest=(0.016, 0.034, 0.042), crest_at=(0.0, 0.6), ripple=0.22, rough=0.04, far=(120.0, 1600.0), far_rough=0.15)
+    mat = SP.mat_water(deep=(0.006, 0.016, 0.024), crest=(0.016, 0.034, 0.042), crest_at=(0.0, 0.6), ripple=0.30, rough=0.07, far=(120.0, 1600.0), far_rough=0.15)
     lay = [dict(size=170, height=0.30, wind=9.0, chop=0.7, min=3.0, dir=70, align=0.7, seed=5, res=16, fade=(350.0, 1500.0)),
            dict(size=37, height=0.065, wind=3.6, chop=0.8, min=0.10, dir=40, align=0.2, seed=11, res=16, fade=(50.0, 200.0))]
     look = Vector((math.cos(math.radians(-6)), math.sin(math.radians(-6))))
@@ -373,17 +382,20 @@ def _dawn_low(S, scene, q):
 # ----------------------------------------------------------------------------- cloud
 
 
-def _cloud_mesh(S, mat, base, L, H, depth, seed, rows, spokes, r0=260.0, reach=70000.0, cover=0.62):
+def _cloud_mesh(S, mat, base, L, H, depth, seed, rows, spokes, r0=260.0, reach=70000.0, cover=0.50):
     """The tops of a broken deck, as a closed skin round an even mist: cells grow with distance, so heaps stay finely
     drawn out to the horizon. Where the deck breaks, the skin closes to nothing and the sea shows through."""
     lr = np.linspace(math.log(r0), math.log(reach), rows)
+    step = lr[1] - lr[0]
+    mid = np.linspace(1.0, r0, 64, endpoint=False)                         # an even middle: nobody sees it closer than 500 m
     th = np.linspace(0, 2 * math.pi, spokes, endpoint=False)
-    R, T = np.meshgrid(np.exp(lr), th, indexing="ij")
+    R, T = np.meshgrid(np.concatenate([mid, np.exp(lr)]), th, indexing="ij")
     X, Y_ = R * np.cos(T), R * np.sin(T)
-    px = R * (lr[1] - lr[0])
+    rows += len(mid)
+    px = np.maximum(R * step, 4.5 * (R < r0))
     z = A.cloud_height(X, Y_, L, H, seed, px, 1.6)
     u, w = X / (L * 3.1), Y_ / (L * 2.3)
-    gap = 0.5 + 0.30 * A._soft(u * 2.1, w * 2.1, seed + 11) + 0.17 * A._soft(u * 5.3 + 3, w * 5.3, seed + 23) + 0.09 * A._soft(u * 13, w * 13, seed + 31)
+    gap = 0.5 + 0.30 * A._soft(u * 2.1, w * 2.1, seed + 11) + 0.17 * A._soft(u * 5.3 + 3, w * 5.3, seed + 23) + 0.09 * A._soft(u * 13, w * 13, seed + 31) + 0.55 * (z / H - 0.62)
     k = np.clip((gap - (1 - cover) + 0.14) / 0.34, 0, 1)
     k = k * k * (3 - 2 * k)
     # seen along the deck the gaps close up by themselves; far out it is one sheet
@@ -410,9 +422,13 @@ def _cloud_mesh(S, mat, base, L, H, depth, seed, rows, spokes, r0=260.0, reach=7
 
 
 def _cloud(S, scene, q):
-    P.sky(scene, 27.0, 66, 0.050)                                          # the sky's own sun: ahead and to the left
+    P.sky(scene, 23.0, 68, 0.056)                                          # the sky's own sun: ahead and to the left
+    for n in scene.world.node_tree.nodes:                                  # seen from high up: thinner, bluer air
+        if n.type == "TEX_SKY":
+            n.altitude = 5000.0
+            n.aerosol_density = 0.7
     scene.cycles.volume_bounces = 2
-    mat = A.mat_cloud_volume("deck_mist", density=0.022, glow=0.07)
+    mat = A.mat_cloud_volume("deck_mist", density=0.040, glow=0.07)
     S["ground"] = _cloud_mesh(S, mat, -900.0, 1150.0, 430.0, 190.0, 2.0, int(1000 * q), int(1448 * q) // 8 * 8)
     sea, nd, out = SP._bare("sea_far_below")
     em = nd.new("ShaderNodeEmission", inputs={"Color": e2f.rgba(0.100, 0.200, 0.335), "Strength": 0.75})
@@ -425,7 +441,7 @@ def _cloud(S, scene, q):
 
 def _high(S, scene, q):
     SP.world_from(scene, _high_group())
-    _lamp(S, 38.0, 32.0, 3.6, (1.0, 0.95, 0.88), 0.6)
+    _lamp(S, 34.0, 28.0, 4.8, (1.0, 0.93, 0.84), 0.6)
 
 
 # ----------------------------------------------------------------------------- build
@@ -468,8 +484,14 @@ if __name__ == "__main__":
     print("sky built in %.1f s" % (time.time() - t0))
     J = None
     if BASE != "DAWN_LOW" and "--nojet" not in av:
-        import jet
-        J = jet.build_jet("MAX")
+        try:
+            import jet
+            J = jet.build_jet("MAX")
+        except Exception as e:                      # jet.py is being worked on: GPS Down's airliner stands in
+            print("STAND-IN JET", repr(e))
+            for o in [o for o in bpy.data.objects if o.name.startswith("jet")]:
+                bpy.data.objects.remove(o)
+            J = A.airliner(S["col"], at=(-19.5, 0, 3.3))
     if "+" in STATE:
         fly(S, J, 0, 23, climb_deg=8 if BASE == "DAWN_SEA" else 0)
         e2f.cut_to(sc, camera("cam", *views[0][1:]), 0)
@@ -480,6 +502,12 @@ if __name__ == "__main__":
             fly(S, J, 0, 0, speed=0)
         if BASE == "DAWN_LOW":                      # the one view at four strengths of the light
             dawn(S, [(0, 0.0), (1, 0.35), (2, 0.7), (3, 1.0)], linear=True)
+    if BASE == "CLOUD" and "+" not in STATE and J and J.get("flaps"):    # the flaps view shows them out
+        try:
+            for f, v in ((1, 0.0), (2, 1.0), (3, 0.0)):
+                jet.key_flaps(J, f, v)
+        except Exception as e:
+            print("NO FLAPS", repr(e))
     if BASE == "DAWN_SEA" and "+" not in STATE and J:    # the side view climbs, as in shot 3
         for f, a in ((0, -8.0), (1, 0.0)):
             e2f.key(S["path"], "rotation_euler", f, math.radians(a), 1)

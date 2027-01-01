@@ -11,3 +11,11 @@ Started 2027-01-01 01:27 on the desktop (`Mitich_Home`), branch `claude/max737-p
 | Scaffolding while the owner read the plan: `blender/max737` from GPS Down's scripts, chapters in 18 parts, the timeline with the comment card (22,324 frames), `podset.sh`, `words.py`, the 3D storyboard, the set builders' brief and the first two jobs; a Sonnet helper re-pointed the Remotion assembly | 01:33 | 01:43 | 10 | Owner's approvals: pod 01:43, airliner and the go-ahead through release 01:51 |
 | Airliner and sensor first (two Opus builders), first stills to the owner | 01:43 | 01:49 | 6 | Half size on the desktop at 01:47, full size at 01:49 |
 | Stills pod: start, setup, test, word swatch test, address to the builders | 01:46 | 01:51 | 5 | Pod tested with my own script before `pod.env` was published; two bugs in the swatch demo found by the test |
+| All 13 set builders running; chapter builders' brief written; first commit | 01:51 | 02:01 | 10 | |
+| **Stopped: the desktop app closed at 02:01** with every helper mid-work; nobody noticed until the owner asked at 10:42. The stills pod ran idle until its 4-hour timer stopped it at 05:46 ($3.56) | 02:01 | 10:42 | 521 (lost) | Lesson: a pod must not depend on the session to stop it; see "What went wrong" |
+| Restart: old pod terminated, new stills pod started, set up and tested, all 13 builders resumed from their saved transcripts | 10:42 | 10:47 | 5 | |
+
+## What went wrong
+
+- **The app closed 15 minutes after the owner went to bed (02:01), and the pod kept running for 3 h 45 min with nothing to do.** The 4-hour timer in `scripts/runpod.ps1` is what limited the cost to $3.56. Nothing in the session can stop a pod once the session itself is gone, so the guard has to be on the pod: for an unattended night, start the stills pod with a short timer and renew it while work is going on (or give the pod a job that shuts it down when no render has arrived for 20 minutes).
+

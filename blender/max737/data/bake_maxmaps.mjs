@@ -63,9 +63,12 @@ const EUROPE = new Set(["Albania", "Austria", "Belgium", "Bosnia and Herz.", "Bu
   "Ireland", "Italy", "Kosovo", "Latvia", "Liechtenstein", "Lithuania", "Luxembourg", "Macedonia", "North Macedonia", "Malta", "Moldova", "Montenegro", "Netherlands", "Norway", "Poland", "Portugal", "Romania",
   "Serbia", "Slovakia", "Slovenia", "Spain", "Sweden", "Switzerland", "United Kingdom", "Andorra", "Monaco", "San Marino", "Vatican", "N. Cyprus", "Faeroe Is.", "Isle of Man", "Jersey", "Guernsey", "Åland"]);
 const w = read("countries-50m.json"), W0 = -169.5, STEP = 0.14, SMALL = 0.45;
-const move = (r) => { const [a, , b] = span(r); return b < W0 + 1 || (a < -179.9 && b < -160) ? r.map(([x, y]) => [x + 360, y]) : r; };
+const move = (r) => {          // a whole ring moves past +180 if its middle lies west of W0 (islands in the Bering Strait straddle it)
+  const [a, , b] = span(r), wrap = b - a > 300, west = (a + b) / 2 < W0;
+  return wrap ? r.map(([x, y]) => (x < -100 ? [x + 360, y] : [x, y])) : west ? r.map(([x, y]) => [x + 360, y]) : r;
+};
 const countries = topojson.feature(w, w.objects.countries).features.filter((f) => f.properties.name !== "Antarctica" && f.geometry).map((f) => {
-  const n = f.properties.name, rings = ringsOf(f.geometry).filter((r) => { const [a, b, c, d] = span(r); return Math.max(c - a, d - b) >= SMALL; }).map((r) => thin(move(r), STEP).map(r3)).filter((r) => r.length > 3);
+  const n = f.properties.name, rings = ringsOf(f.geometry).map(move).filter((r) => { const [a, b, c, d] = span(r); return Math.max(c - a, d - b) >= SMALL; }).map((r) => thin(r, STEP).map(r3)).filter((r) => r.length > 3);
   const big = rings.slice().sort((p, q) => { const s = (r) => { const [a, b, c, d] = span(r); return (c - a) * (d - b); }; return s(q) - s(p); })[0];
   const s = big && span(big);
   const group = n === "China" ? "CHINA" : n === "United States of America" ? "USA" : n === "Canada" ? "CANADA" : EUROPE.has(n) ? "EUROPE" : "REST";
@@ -74,13 +77,13 @@ const countries = topojson.feature(w, w.objects.countries).features.filter((f) =
 const lw = topojson.feature(w, w.objects.land), lg = lw.type === "FeatureCollection" ? lw.features.map((f) => f.geometry) : [lw.geometry];
 const coast = [];
 for (const ring of lg.flatMap(ringsOf)) {
-  const [a, b, c, d] = span(ring);
+  const r = move(ring), [a, b, c, d] = span(r);
   if (d < -60 || Math.max(c - a, d - b) < SMALL) continue;
   let run = [];
-  const r = move(ring), flush = () => { if (run.length > 1) coast.push(thin(run, STEP).map(r3)); run = []; };
-  r.forEach((p, i) => { const q = r[i - 1]; if (q && Math.abs(Math.abs(p[0]) - 180) < 0.01 && Math.abs(Math.abs(q[0]) - 180) < 0.01) flush(); run.push(p); });
+  const flush = () => { if (run.length > 1) coast.push(thin(run, STEP).map(r3)); run = []; };
+  r.forEach((p, i) => { const q = r[i - 1]; if (q && Math.abs(p[0] - 180) < 0.01 && Math.abs(q[0] - 180) < 0.01) flush(); run.push(p); });
   flush();
 }
-const mesh = topojson.mesh(w, w.objects.countries, (a, b) => a !== b).coordinates.map((l) => thin(l, STEP).map(r3));
+const mesh = topojson.mesh(w, w.objects.countries, (a, b) => a !== b).coordinates.map((l) => thin(move(l), STEP).map(r3));
 save("world", { countries, coast, borders: mesh }, `${countries.length} countries ${coast.length} coast ${mesh.length} borders; Europe ${countries.filter((c) => c.group === "EUROPE").length}; ` + countries.filter((c) => c.group !== "EUROPE" && c.group !== "REST").map((c) => c.name));
 console.log("not found:", [...EUROPE].filter((n) => !countries.some((c) => c.name === n)).join(", "));
