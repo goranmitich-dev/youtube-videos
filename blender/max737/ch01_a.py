@@ -45,6 +45,22 @@ def moved(p, **kw):
     return dict(p, **kw)
 
 
+def bigger_box(B, box, word, shift=(0, 0, 0)):
+    """The MCAS box on the aircraft, enlarged so that its capitals reach 40 px: an empty between the box and its parent
+    (the box's own scale is keyed by key_box / key_signal_box), and a larger word on its face."""
+    import bpy
+    o = B["root"]
+    e = bpy.data.objects.new(o.name + "_size", None)
+    o.users_collection[0].objects.link(e)
+    e.parent = o.parent
+    e.location = tuple(a + b for a, b in zip(o.location, shift))
+    e.scale = (box,) * 3
+    o.parent, o.location = e, (0, 0, 0)
+    for c in o.children:
+        if "_word" in c.name:
+            c.scale = (word,) * 3
+
+
 # ============================================================================= a_vane: shots 1-2, one move
 
 
@@ -123,7 +139,7 @@ def scene_a_climb(scene):
     cam = seq.Cam(scene, "cam_3", lens=side["lens"], clip=sky.CLIP)
     cam.cut(s.a)
     cam.drift(s.a, s.last, nudge(side, push=0.20, orbit=27, rise=-1.5), nudge(side, push=-0.03, orbit=3))
-    words.say(cam, s.a, s.text, [W("October", s.a), W("brand-new", s.a)], hide=s.b, cut=True, **SKY)
+    words.say(cam, s.a, s.text, W("October", s.a), hide=s.b, cut=True, **SKY)
     words.check(scene)
 
 
@@ -137,6 +153,8 @@ def scene_a_needles(scene):
     beat = s.beats[0]
     B = mb.build_bench("NEEDLES", scene)
     N = B["needles"]
+    for k in ("sensor", "actual"):
+        N[k].scale = (1.0, 1.0, 1.2)      # taller tags: their capitals reach 40 px
     true, says = 4.0, 25.0                # build_needles' own pair: the gap plate (21 degrees) is built between them
     up = W("nose", s.a)
     for f, d in ((s.a, true), (up - 4, true), (up + 20, says + 1.5), (up + 28, says)):
@@ -171,7 +189,8 @@ def scene_a_signal(scene):
     R = vane.ring(V, r=0.75, width=0.13)
     vane.key_ring(R, s.a + 2, 1.0)
 
-    P = vane.signal(J)
+    P = vane.signal(J, box_d=8.0)            # ahead of the engine, which would cover the larger box
+    bigger_box(P["box"], 1.65, 1.5)
     soft, pushed, down = W("software", s.a), W("pushed", s.a), W("nose", s.a)
     vane.key_signal_on(P, s.a + 6, 1.0)
     for f, t in ((s.a, 0.0), (s.a + 10, 0.0), (soft + 4, P["t_box"]), (pushed - 14, P["t_box"]), (pushed + 2, 1.0)):
@@ -228,26 +247,30 @@ def scene_a_map(scene):
     seq.fix_path()
     s7, s8 = S(7), S(8)
     M = maxmaps.build_map("TWO", scene)
+    for m in M["maps"].values():
+        for k, o in m.pins.items():
+            o.scale = (0.0001,) * 3 if k == "BALI" else (1.22,) * 3       # Bali belongs to chapter 3; letters over 40 px
     stop = W("people", s7.a)
     maxmaps.key_line(M, s7.a + 2, stop - 4, "JAVA")
     maxmaps.key_stop(M, stop - 4, which="JAVA")
-    there = W("later", s8.a) + 8
+    away, there = W("died", s7.a) + 12, W("Ethiopia", s8.a) + 4       # the slide starts under "died" so that it can be slow
     happened = W("happened", s8.a)
-    maxmaps.key_line(M, there, happened - 6, "ETHIOPIA")
+    maxmaps.key_line(M, there - 4, happened - 6, "ETHIOPIA")
     maxmaps.key_stop(M, happened - 6, which="ETHIOPIA")
 
     java, mid, eth = (view(maxmaps, "TWO", n) for n in ("java", "between", "ethiopia"))
+    eth = moved(eth, target=(eth["target"][0], eth["target"][1] + 0.022, eth["target"][2]))        # the pin's head stays under the words
     cam = seq.Cam(scene, "cam_7", lens=java["lens"], fstop=java["fstop"])
     cam.cut(s7.a)
     cam.path([
         (s7.a, nudge(java, push=-0.08)),
-        (s8.a, nudge(java, push=0.04)),
-        ((s8.a + there) // 2, mid),
+        (away, nudge(java, push=0.03)),
+        ((away + there) // 2, mid),
         (there, eth),
         (s8.last, nudge(eth, push=0.07, orbit=-2)),
     ])
-    words.say(cam, s7.a, s7.text, W("hundred", s7.a), hide=s8.a, ink=True, **SKY)
-    words.say(cam, s8.last, s8.text, [W("half", s8.a), W("Ethiopia", s8.a)], hide=s8.b, cut=True, ink=True, **SKY)
+    words.say(cam, s7.a, s7.text, W("hundred", s7.a), hide=s8.a, **SKY)
+    words.say(cam, s8.last, s8.text, [W("half", s8.a), W("Ethiopia", s8.a)], hide=s8.b, cut=True, **SKY)
     words.check(scene)
 
 
@@ -274,6 +297,7 @@ def scene_a_front(scene):
 
     two, one = W("two", s.a), W("one", beat.f)
     X = vane.wires(J, "front")
+    bigger_box(X["box"], 1.32, 1.35, (0, 0, -0.07))
     for V, side in ((VL, "L"), (VR, "R")):
         R = vane.ring(V, r=0.30, width=0.042, face=cam.rig.cam)
         vane.key_ring(R, two - 10, 1.0)

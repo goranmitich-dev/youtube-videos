@@ -120,7 +120,7 @@ def scene_a_fans(scene):
 
     q, side = NC.view_pose("FANS", "quarter"), NC.view_pose("FANS", "rig_side")
     q1 = seq.nudge(q, push=0.04, orbit=4, pan=(0.35, 0, 0))
-    end = dict(seq.nudge(side, push=0.10, orbit=30, pan=(-0.75, 0, 0.20)))
+    end = seq.nudge(side, orbit=30, pan=(-0.75, 0, 0.05))
     cam = seq.Cam(scene, "cam_25", lens=q["lens"], fstop=q["fstop"])
     cam.cut(s25.a)
     cam.path([(s25.a, q), (W("were", s25.a), q1), (no + 32, side), (go, seq.nudge(side, push=0.02, orbit=3)), (s26.last, end)])

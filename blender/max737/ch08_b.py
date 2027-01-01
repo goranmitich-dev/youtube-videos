@@ -18,7 +18,8 @@ Scenes, one .blend each:
   bash blender/max737/slot.sh bash blender/max737/previs.sh ch08 --stills --scene b_fast --jobs 1
 
 Added to the sets here: strain() (the wheel rocks the way the crew tried to turn it, nose up), turn_arrow() (the gold arrow
-beside it), sway() (the balance tips one way, then the other, and comes level).
+beside it), sway() (the balance tips one way, then the other, and comes level),
+red_pointer() (the trim pointer in the nose-down red), taller() (the shared line on the report covers in taller letters).
 """
 import math
 import os
@@ -35,7 +36,7 @@ from seq import nudge, pose  # noqa: E402
 CH = seq.chapter(8)
 S = CH.shot
 W = CH.W
-TRIM_UNITS = 2.3                 # where the stabilizer trim stood after the second push (the accident report's figure)
+TRIM_UNITS = 2.3                 # well below the green band; the figure is from memory of the accident report, not checked here
 
 
 def _pose(v):
@@ -62,19 +63,20 @@ def scene_b_fast(scene):
     FD.show_option(D, 0, 1)
     FD.key_trim_index(D, 0, TRIM_UNITS)
     very, nose = W("very", s.a), W("nose", s.a)
-    for f, v in ((s.a, 326), (s.a + 50, 352), (s.last, 358)):
+    for f, v in ((s.a, 334), (s.a + 28, 352), (s.last, 358)):
         FD.key_tape(D, f, v, linear=True)
     red_pointer(D)
 
     tape, trim = FD.view("display"), FD.view("trim")
     at = fp.arc(D["trim_th"](TRIM_UNITS + 1.2), -0.120)[0]             # just aft of the pointer
     a = nudge(tape, push=-0.06, pan=(-0.03, 0, 0.040))
-    b = nudge(tape, push=0.00, pan=(-0.03, 0, 0.040))
-    c = pose(at, trim["az"] - 8, trim["dist"] * 1.15, trim["height"] * 1.15, trim["lens"], trim["fstop"])
-    d = nudge(c, push=0.10, orbit=5)
+    c = pose(at, trim["az"] - 8, trim["dist"] * 0.95, trim["height"] * 1.32, trim["lens"], trim["fstop"])
+    mid = [(p + q) / 2 for p, q in zip(a["target"], at)]                # halfway the camera stands back: the move stays calm
+    mid[2] += 0.06                                                      # and looks a little high: the tape stays below the words
+    b = pose(mid, 97, 0.86, 0.50, 44, 8.0)
     cam = seq.Cam(scene, "cam_102", lens=48, fstop=8.0).cut(s.a)
-    cam.path([(s.a, a), (very + 2, b), (nose + 42, c), (s.last, d)])
-    words.say(cam, s.a, s.text, [very - 4, nose + 8], hide=s.b, cut=True, follow=True, edge=0.05, align="LEFT", x=-0.82)
+    cam.path([(s.a, a), (nose + 10, b), (s.last, c)])
+    words.say(cam, s.a, s.text, [very - 4, W("already", s.a) + 9], hide=s.b, cut=True, follow=True, edge=0.05, align="LEFT", x=-0.82)
     words.check(scene)
 
 
@@ -130,10 +132,11 @@ def scene_b_wheel(scene):
     D = FD.build_deck("DECK", scene)
     FD.show_option(D, 0, 1)
     FD.key_trim_index(D, 0, TRIM_UNITS)
+    FD.key_cutout(D, 0, cutout=True)                  # the crew cut the electric trim in shot 101: the covers stand open
     FD.key_handle(D, 0, True)
     tried = W("tried", s.a)
     strain(D, tried - 8, lock - 4, 2)
-    FD.key_lock(D, lock, True, dur=12)
+    FD.key_lock(D, lock, True, dur=18)
     arrow = turn_arrow(D)
     seq.appear(arrow, tried - 8)
     seq.vanish(arrow, lock + 2)
@@ -180,7 +183,7 @@ def scene_b_switch(scene):
     FD.key_cutout(D, W("switched", s.a), cutout=False)
     p = dict(FD.view("switches"), fstop=22.0)          # stopped down: the words stand well in front of the panel
     cam = seq.shot_cam(scene, s, nudge(p, push=-0.30, orbit=10, pan=(0, 0.022, 0.016)), nudge(p, push=-0.14, orbit=-3, pan=(0, 0.022, 0.016)))
-    words.say(cam, s.a, s.text, W("electric", s.a), hide=s.b, cut=True, edge=0.05, follow=True, near=0.5)
+    words.say(cam, s.a, s.text, W("electric", s.a), hide=s.b, cut=True, edge=0.05, follow=True, near=0.3)
     words.check(scene)
 
 
@@ -197,7 +200,7 @@ def scene_b_again(scene):
     R = B["rec"]
     ev = [(s.a - 360, "down", 1.0), (s.a - 318, "up", 0.8), (s.a - 262, "down", 1.0), (s.a - 226, "up", 0.15), (s.a - 196, "mark", 0.8),
           (s.a - 16, "up", 0.12), (fired, "down", 1.0, 18)]
-    mb.trace(R, ev, s.a, x0=-0.06, speed=0.0012, y0=0.072)
+    mb.trace(R, ev, s.a, x0=-0.06, speed=0.0012, y0=0.072, w=0.0056)
     for f, v in ((s.a, 0.0), (fired - 1, 0.0), (fired + 5, 1.0)):
         mb.key_box(B["box"], f, v)
     p = mb.view_pose("TAPE", "five")
@@ -236,6 +239,18 @@ def sway(P, pts):
             seq.keys(h, "rotation_euler", [(f, (0, -a, 0))])
 
 
+def taller(P, k=1.3):
+    """The shared line on both covers in taller letters (40 px at 1080p at the end of the move), its highlighter with it."""
+    for c in P["covers"]:
+        b = c["band"]
+        ys = [v.co.y for v in b.data.vertices]
+        mid = (min(ys) + max(ys)) / 2
+        text = next(o for o in c.root.children if o.type == "FONT" and "MCAS" in o.data.body)
+        for o, y in ((b, 0.0), (text, text.location.y)):
+            o.location.y = mid + (y - mid) * k
+            o.scale.y *= k
+
+
 def scene_b_reports(scene):
     import desk
     import maxdocs as md
@@ -247,9 +262,13 @@ def scene_b_reports(scene):
     desk.mug(-0.46, 0.14, turn=200)
     desk.pen_cup(0.50, 0.33)
     P = md.build_docs("REPORTS", scene, D=D)
+    for o in scene.objects:                       # the task lamp's arm would reach in front of the words
+        if o.type != "LIGHT" and o.name.startswith("lamp"):
+            o.hide_render = o.hide_viewport = True
     dis = W("disagree", s.a)
     started = W("started", beat.f)
     sway(P, [(dis - 6, 0), (dis + 30, 4.5), (W("speed", s.a), -3.5), (W("mattered", s.a), 3.0), (W("about", beat.f), 0.0)])
+    taller(P)
     md.key_line(P, W("what", beat.f), started + 8)
     # the balance stands a little farther back than the set puts it, so that the words have plain desk behind them at the end
     bal = P["scale"].root
@@ -263,8 +282,8 @@ def scene_b_reports(scene):
         return pose((0, y, P["D"]["top"] + 0.01), az, d * math.cos(e), d * math.sin(e), lens, 8.0)
 
     cam = seq.Cam(scene, "cam_109", lens=lens, fstop=8.0).cut(s.a)
-    cam.path([(s.a, view(0.60, 42, -0.01, 94)), (W("speed", s.a), view(0.56, 44, -0.015, 91)), (W("disagree", beat.f), view(0.385, 66, -0.108, 89)),
-              (s.last, view(0.365, 67, -0.110, 88))])
+    cam.path([(s.a, view(0.63, 42, 0.02, 94)), (W("speed", s.a), view(0.59, 44, 0.022, 91)), (W("disagree", beat.f), view(0.385, 72, -0.108, 89)),
+              (s.last, view(0.342, 75, -0.108, 88))])
     L = dict(hide=s.b, cut=True, ink=True, edge=0.05, follow=True)
     words.say(cam, s.a, s.text, s.a + 3, y=0.415, **L)
     words.say(cam, s.a, beat.text, beat.f + 2, y=0.340, **L)

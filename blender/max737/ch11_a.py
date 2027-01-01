@@ -44,6 +44,15 @@ def over_desk(x, y, width, elev, up=0.0, az=90.0, fstop=5.6, lens=60):
     return pose((x, y - up * width * 0.5625 / math.sin(e), desk.DESK_Z), az, d * math.cos(e), d * math.sin(e), lens=lens, fstop=fstop)
 
 
+def no_hat():
+    """Take the desk's white hard hat out of the picture: it stands behind the words and at the frame's edge."""
+    import bpy
+    for o in bpy.data.objects:
+        if o.name.startswith("hard_hat"):
+            for q in [o, *o.children_recursive]:
+                q.hide_render = True
+
+
 # ============================================================================= a_diag: shot 133
 
 
@@ -55,8 +64,8 @@ def scene_a_diag(scene):
     md.key_title(P, W("single-sensor") - 8, W("syndrome") + 8)
     # "5 SYMPTOMS": printed at the right end of the form's heading line, in the heading's own size and height
     head = next(o for o in P["clipboard"].root.children_recursive if o.type == "FONT" and o.data.body == s.text)
-    head.data.size *= 1.38                                   # the set's heading reads at 30 px from here
-    head.location.y -= 0.0045
+    head.data.size *= 1.52                                   # the set's heading reads at 30 px from here
+    head.location.y -= 0.0055
     rule_right = max(v.co.x for o in head.parent.children if o.name.startswith("rule") for v in o.data.vertices)
     t = md.T(head.parent, five.text, head.data.size, rule_right, head.location.y, 0.0, align="RIGHT", spacing=1.08)
     t.location.z = head.location.z
@@ -66,7 +75,7 @@ def scene_a_diag(scene):
     cam = seq.Cam(scene, "cam_133", lens=60, fstop=5.6)
     cam.cut(s.a)
     near = over_desk(-0.055, -0.060, 0.46, 60, up=0.06, az=96)
-    full = over_desk(0.0, -0.105, 0.55, 68, up=0.075, az=90)
+    full = over_desk(0.0, -0.105, 0.54, 68, up=0.075, az=90)
     cam.path([(s.a, near), (W("five") - 30, nudge(near, push=-0.05, pan=(0.012, 0, 0), orbit=-1.5)), (W("symptoms") + 8, full), (s.last, nudge(full, push=0.012))])
     words.check(scene)
 
@@ -105,10 +114,7 @@ def scene_a_one(scene):
     s4, s5, s6 = S(134), S(135), S(136)
     P = md.build_docs("ONE", scene)
 
-    for o in bpy.data.objects:                               # the desk's white hard hat would stand behind the words
-        if o.name.startswith("hard_hat"):
-            for q in [o, *o.children_recursive]:
-                q.hide_render = True
+    no_hat()
 
     # 134: the plaque slides onto the sheet; the design draws itself upward from it
     plq = lay_plaque(P, 0.60)
@@ -147,6 +153,8 @@ def scene_a_one(scene):
     # 136: an arrow to each card as it is named
     for g, c, a in ((P["arrows"][0], P["two"][0], W("hiding")), (P["arrows"][1], P["two"][1], W("skipping"))):
         _grow_arrow(g, a, a + 12)
+        c.root.scale = (1.16, 1.16, 1.16)                     # their words at about 38 px
+        bpy.context.view_layer.update()
         seq.slide(c.root, a + 4, a + 18, (0.0, -0.30, 0.0))
     p6 = over_desk(0.52, -0.150, 0.67, 62, up=0.015, az=95)
     c6 = seq.shot_cam(scene, s6, p6, push=0.06, orbit=-6)
@@ -274,6 +282,7 @@ def scene_a_frame(scene):
     import maxpapers as mp
     s9, s0 = S(139), S(140)
     P = mp.build_papers("FRAME", scene, tag="$")
+    no_hat()
     x0, y0 = P["start"][:2]
     seq.only([P["frame"].root], s0.a, s0.b)                  # the empty frame belongs to shot 140
     p9 = over_desk(x0 + 0.005, y0, 0.58, 58, up=-0.03, az=98, fstop=4.5)

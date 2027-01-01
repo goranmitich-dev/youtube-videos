@@ -90,7 +90,7 @@ def scene_a_ground(scene):
 # ============================================================================= a_storage: shot 112
 
 
-def flip_calendar(cam, f_in, f0, f1, text, x=0.62, y=0.12, h=0.28, depth=6.0, lens=35):
+def flip_calendar(cam, f_in, f0, f1, text, x=0.61, y=0.12, h=0.30, depth=6.0, lens=35):
     """A white desk calendar that rides with the camera: `text` is "20 MONTHS": the pages 1 .. 20 flip over its top
     between f0 and f1. h: its height as a fraction of the frame's. Unit inside: 1 = its height."""
     import bpy
@@ -124,7 +124,7 @@ def flip_calendar(cam, f_in, f0, f1, text, x=0.62, y=0.12, h=0.28, depth=6.0, le
         return o
     part("cal_board", (w + 0.06, 1.0, 0.03), (0, 0, -0.030), board, root, 0.01)
     part("cal_foot", (w, 0.25, 0.004), (0, -0.345, 0.0), paper, root)
-    letters("cal_unit", unit, 0.25, (0, -0.345, 0.004), root)
+    letters("cal_unit", unit, 0.29, (0, -0.345, 0.004), root)
     top = 0.44
     for k in range(9):
         part(f"cal_ring{k}", (0.016, 0.07, 0.05), (-0.44 + k * 0.11, top + 0.01, 0.0), wire, root, 0.006)
@@ -181,10 +181,10 @@ def findings_form(D, heading, items):
     h = HEAD + ROW * len(items) + 0.008
     slab("a_find_sheet", FORM_W, h, T_SHEET, mat("paper"), r)
     x0, x1, top = -FORM_W / 2 + 0.018, FORM_W / 2 - 0.014, h / 2
-    T(r, heading, 0.0225, x0, top - 0.040, z, align="LEFT", spacing=1.08, max_w=x1 - x0)
+    T(r, heading, 0.0270, x0, top - 0.042, z, align="LEFT", spacing=1.05, max_w=x1 - x0)
     rule(r, x0, x1, top - 0.053, z, 0.0022)
     rows, at = [], []
-    size, tx = 0.0220, x0 + 0.106
+    size, tx = 0.0265, x0 + 0.106
     for i, body in enumerate(items):
         y = top - HEAD - ROW * (i + 0.5)
         T(r, f"{i + 1}.", 0.0185, x0, y - 0.0066, z, align="LEFT")
@@ -194,8 +194,8 @@ def findings_form(D, heading, items):
         icon.scale = (0.88,) * 3 if i == 2 else (1, 1, 1)          # the stamp between its plates is the widest
         room = x1 - tx
         lines = [body] if measure(body, size) <= room else wrap(body, size, room)
-        lead = size * 1.25
-        ts = [T(r, ln, size, tx, y + (len(lines) - 1) * lead / 2 - k * lead - size * 0.36, z, mat("ink_blue"), align="LEFT")
+        lead = size * 1.0
+        ts = [T(r, ln, size, tx, y + (len(lines) - 1) * lead / 2 - k * lead - size * 0.26, z, mat("ink_blue"), align="LEFT")
               for k, ln in enumerate(lines)]
         rows.append((ts, icon))
         at.append((0.0, -0.11 + y, D["top"]))
@@ -238,12 +238,12 @@ def scene_a_findings(scene):
     D = desk.build_desk(None, dressing="back", calendar=False, planner=False, mug_at=md.MUG, **dict(md.LIGHT, lamp=0.0))     # the lamp would throw the shade's edge sharply over the page
     F = findings_form(D, s1.text, [s1.beats[0].text, s2.text, s2.beats[0].text, s3.text])
     import desk_props as dp
-    md._lay(dp.pen("a_pen"), D, 0.262, -0.10, 80)
+    pen = md._lay(dp.pen("a_pen"), D, 0.262, -0.10, 80)
     top = D["top"]
     cap_at = (0.268, -0.246, top)
     cap = mp.cap(D["col"], cap_at, 0.135, -24, None, "a_cap")
     gobo = shade(D, (cap_at[0] + 0.05, cap_at[1], top + 0.03), (0.26, 0.26))
-    seq.only([gobo, cap], s3.a, s3.b)                # in 114 the cap would be cut by the frame edge
+    seq.only([gobo, cap, pen.root], s3.a, s3.b)         # in 113 and 114 the frame edge would cut them
 
     write_row(F, 0, W("hazard", s1.a) - 4, W("low", s1.a) + 2)
     write_row(F, 1, W("design", s2.a) - 2, W("paperwork", s2.a) + 8)
@@ -259,7 +259,7 @@ def scene_a_findings(scene):
     beat = s2.beats[0].f
     A, B = pose(at(1, -0.006, -0.006), 95, 0.42, 0.74, 60, 5.6), pose(at(2, -0.006, -0.012), 91.5, 0.40, 0.73, 60, 5.6)
     c2.path([(s2.a, A), (beat - 14, nudge(A, push=0.03, orbit=-1.5)), (beat + 34, B), (s2.last, nudge(B, push=0.03, orbit=-1.5))])
-    P3 = pose(at(3, 0.052, -0.012), 84, 0.57, 0.63, 55, 5.6)
+    P3 = pose(at(3, 0.030, -0.016), 85, 0.42, 0.70, 55, 5.6)
     seq.shot_cam(scene, s3, P3, nudge(P3, push=0.045, orbit=3))
     words.check(scene)
 

@@ -13,7 +13,7 @@ Scenes, one .blend each:
 
 This is an accident flight: the airplane is seen only on the runway. Shot 75 is a plain white airliner in calm level
 flight that shows what flaps are; everything after it happens on the instrument bench.
-Added to the sets here: hud_box() (the bench's MCAS box riding with the camera, with a red frame that lights) and
+Added to the sets here: part_drums() (the displays' big numbers without gray patches), hud_box() (the bench's MCAS box riding with the camera, with a red frame that lights) and
 calm_carriage() (the pen carriage does not chatter while the recorder runs fast).
 """
 import math
@@ -68,11 +68,23 @@ def scene_a_shaker(scene):
 # ============================================================================= a_disagree: shot 74
 
 
+def part_drums(D):
+    """The big numbers are long strips of digits that roll behind a window; the speed's and the altitude's strips lie in
+    one plane, and the hidden digits of one showed as gray patches in the other. Give each strip its own depth."""
+    for side in "LR":
+        for o in D["disp"][side]["readout"]:
+            if "_dr" not in o.name:
+                continue
+            i = int(o.name.split("_dr")[1][0])
+            o.location.y -= 0.00015 * i + (0.0007 if "_ralt_" in o.name else 0.0)
+
+
 def scene_a_disagree(scene):
     import flightdeck as FD
     s = S(74)
     D = FD.build_deck("DECK", scene)
     FD.show_option(D, s.b, None)
+    part_drums(D)
     beat = s.beats[0].f
     # the old video's numbers: both 200 / 900, then 183 / 780 and 206 / 980. Here they already differ a little at the cut.
     FD.key_readouts(D, s.a, 195, 202, 860, 920)

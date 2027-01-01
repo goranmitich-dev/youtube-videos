@@ -184,9 +184,9 @@ def scene_a_simlist(scene):
     s = S(44)
     P = mp.build_papers("SIMLIST", scene)
     mp.key_tick(P, W("simulator", s.a))
-    a = desk_pose(0.005, -0.078, 0.64, 64, 85)
+    a = desk_pose(0.005, -0.082, 0.59, 65, 85)
     cam = seq.shot_cam(scene, s, a, nudge(a, push=0.08, orbit=7))
-    ink_words(cam, s, s.text, [W("tested", s.a), W("repeating", s.a) - 10])
+    ink_words(cam, s, s.text, [W("tested", s.a), W("repeating", s.a) - 10], y=0.425)
     words.check(scene)
 
 

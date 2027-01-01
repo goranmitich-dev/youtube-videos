@@ -76,7 +76,7 @@ def scene_a_needle(scene):
     seq.val_keys(X["needle_mat"], "red", [(s.a, 0.0), (jump, 0.0), (jump + 10, 1.0)])
     p1 = nudge(vane.view_pose("FIXTURE", "red"), pan=(-0.125, 0, 0))             # the dial right of the words
     cam = seq.shot_cam(scene, s, nudge(p1, push=-0.16, orbit=-13, rise=0.03), p1, clip=(0.02, 200.0))
-    words.say(cam, s.a, s.text, jump + 4, hide=s.b, cut=True, **LEFT)
+    words.say(cam, s.a, s.text, jump + 4, hide=s.b, cut=True, edge=0.05, **LEFT)
     words.check(scene)
 
 
@@ -118,8 +118,8 @@ def scene_a_shaker(scene):
     D = FD.build_deck("DECK", scene)
     FD.key_shaker(D, s.a, s.b + 4)
     FD.key_flap(D, flap, "UP", dur=20)
-    R = deck_recorder(D, (0.24, 0.88, FD.F + 1.142))
-    mb.trace(R, [(push, "down", 1.3, 20)], s.a, x0=0.16, speed=0.0024, w=0.0085)
+    R = deck_recorder(D, (0.27, 0.88, FD.F + 1.142))
+    mb.trace(R, [(push, "down", 1.3, 20)], s.a, x0=0.11, speed=0.0024, w=0.0085)
 
     cam = seq.Cam(scene, "cam_99", lens=36, fstop=16.0)
     cam.cut(s.a)

@@ -97,12 +97,13 @@ def scene_b_chart(scene):
     bpy.context.view_layer.update()                             # the spots have just been placed
     spot = P["cap_spot"].matrix_world.translation
     c = mp.cap("b_cap")
-    c.at(spot.x + 0.075, spot.y + 0.015, P["D"]["top"] + 0.0004, -20)
+    c.at(spot.x + 0.070, spot.y + 0.070, P["D"]["top"] + 0.0004, -20)
+    P["wrench"].at(spot.x + 0.045, spot.y - 0.155, P["D"]["top"] + 0.0005, turn=24)      # clear of the cap and of the page
     pilots, mechanics = W("pilots", t.a), W("mechanics", t.a)
     pp.key_drop(c.root, pilots - 2, height=0.08, dur=12)
     md.key_flow(P, mechanics + 4)
-    q0 = nudge(v, push=-0.24, orbit=-9, rise=-0.06, pan=(0.055, 0.060, 0))
-    cam = seq.shot_cam(scene, t, q0, nudge(q0, push=0.07, orbit=9, pan=(-0.03, 0, 0)))
+    q0 = pose((0.040, -0.035, v["target"][2]), 79, 1.12, 1.17, v["lens"], v["fstop"])        # lower and wider than 143
+    cam = seq.shot_cam(scene, t, q0, nudge(q0, push=0.07, orbit=9, pan=(-0.01, 0, 0)))
     words.say(cam, t.a, t.text, [pilots - 4, mechanics - 4], hide=t.b, cut=True, **INK)
     words.check(scene)
 
@@ -175,7 +176,8 @@ def fly_in(cam, s, p0, p1, ramps, idle=0.0014):
         q = _ramp(k, 0.0, total)
         dist = p0["dist"] * math.exp(-k)
         place = (1 - q) * dist / p0["dist"]                     # the goal drifts to the middle of the picture as it grows
-        slope = p0["height"] / p0["dist"] * (1 - q) + p1["height"] / p1["dist"] * q
+        up = q ** 4                                             # it stays low over the apron and rises only at the end
+        slope = p0["height"] / p0["dist"] * (1 - up) + p1["height"] / p1["dist"] * up
         cam.key(s.a + i, pose([y + o * place for y, o in zip(p1["target"], off)], p0["az"] + (p1["az"] - p0["az"]) * q, dist, dist * slope,
                               p0["lens"], p0["fstop"]))
 
@@ -193,16 +195,15 @@ def scene_b_two(scene):
     hand = W("hand", s.a)
     vane.key_hand(H, hand + 2, hand + 36)
     for v in H["root"].data.vertices:                         # a heavier line than in shot 1: it is read from farther off
-        v.co += v.normal * 0.0015
+        v.co += v.normal * 0.0006
 
     p0 = view(AP, "APRON_DAWN", "two")
     bpy.context.view_layer.update()
     at = V["root"].matrix_world.translation
     lens = p0["lens"]
     dist = 0.80 * lens / seq.SENSOR_H                            # the frame is 0.8 m high at the vane
-    p0["fstop"] = 11.0
-    p1 = pose((at.x - 0.03, at.y, at.z - 0.055), -44, dist, 0.38 * dist, lens, 11.0)
-    cam = seq.Cam(scene, "cam_147", lens=lens, fstop=11.0, clip=AP.CLIP).cut(s.a)
+    p1 = pose((at.x - 0.03, at.y, at.z - 0.055), -44, dist, 0.38 * dist, lens)
+    cam = seq.Cam(scene, "cam_147", lens=lens, clip=AP.CLIP).cut(s.a)
     fly_in(cam, s, p0, p1, (52, 96, 160, 202))
 
     # the morning light draws back from the white skin as the camera arrives, and a small warm light stays on the vane
@@ -211,7 +212,7 @@ def scene_b_two(scene):
     full = sun.data.energy
     seq.keys(sun.data, "energy", [(near0, full), (near1, full * 0.12)])
     li = bpy.data.lights.new("vane_light", "SPOT")
-    li.color, li.spot_size, li.spot_blend, li.shadow_soft_size = (1.0, 0.80, 0.55), math.radians(20), 1.0, 0.05
+    li.color, li.spot_size, li.spot_blend, li.shadow_soft_size = (1.0, 0.80, 0.55), math.radians(34), 1.0, 0.05
     lamp = bpy.data.objects.new("vane_light", li)
     scene.collection.objects.link(lamp)
     lamp.location = at + Vector((0.55, 1.5, 1.0))

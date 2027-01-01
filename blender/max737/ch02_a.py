@@ -60,6 +60,41 @@ def travel(scene, s, pts, **kw):
     return cam.path(pts)
 
 
+def bold_arrow(t):
+    """The font's arrow is a hairline beside the bold capitals: hide that one character (and its rim) and lay a flat arrow of
+    the letters' weight in its place, on the line's own text object, so that it appears and leaves with the words."""
+    import bpy
+    import e2f
+    import hud
+    body = t.data.body
+    i = body.index("\u2192")
+    clear = seq.flat_mat("ch02_no_ink", (0, 0, 0), 0.0, alpha=0.0)
+    kids = [o for o in t.children if o.type == "FONT"]
+    for o in [t] + kids:
+        o.data.materials.append(clear)
+        o.data.body_format[i].material_index = len(o.data.materials) - 1
+    k = t.data.size
+    cap = hud.measure("H")[1] * k
+    mid = (hud.measure(body[:i].strip())[0] - hud.measure(body[i + 1:].strip())[0]) * k / 2
+
+    def arrow(name, grow, z, mat):
+        L, s, hd, hh, g = 0.62 * cap, 0.085 * cap + grow, 0.46 * cap, 0.31 * cap, grow
+        pts = [(-L - g, -s), (L - hd, -s), (L - hd, -hh - 1.6 * g), (L + 1.8 * g, 0), (L - hd, hh + 1.6 * g), (L - hd, s), (-L - g, s)]
+        if g:
+            pts = [(x - g if 1 < n < 5 and n != 3 else x, y) for n, (x, y) in enumerate(pts)]
+        me = bpy.data.meshes.new(name)
+        me.from_pydata([(mid + x, cap * 0.47 + y, z) for x, y in pts], [], [tuple(range(7))])
+        me.materials.append(mat)
+        o = e2f.link(bpy.data.objects.new(name, me))
+        o.parent = t
+        o["hud"] = 1
+        return seq.camera_only(o)
+
+    arrow("arrow_ink", 0.0, cap * 0.004, t.data.materials[0])
+    if kids:
+        arrow("arrow_rim", cap * 0.07, -cap * 0.012, kids[0].data.materials[0])
+
+
 # ============================================================================= a_race: shots 12, 13
 
 
@@ -124,10 +159,11 @@ def scene_a_turn(scene):
     AP.turn(A, s.a, s.last, 52, -40)
     AP.stamp(A, W("picked", s.a))
     wide, card = AP.view_pose("HANGAR", "turn"), AP.view_pose("HANGAR", "placard")
-    p0 = nudge(wide, orbit=18, rise=1.2)
-    mid = nudge(wide, push=0.20, orbit=10, pan=(4.5, -2.5, -0.5))            # the whole aircraft stays in view while it turns
-    p1 = nudge(at(card, dist=6.4, fstop=None), pan=(0, 0, -0.38))
-    cam = travel(scene, s, [(s.a, p0), (W("first", s.a), mid), (chosen.f - 2, p1), (s.last, nudge(p1, push=0.08, orbit=-5))], clip=AP.CLIP)
+    # a crane move: from high up (so that the roof lamps are not behind the words) down to the placard
+    p0 = at(nudge(wide, orbit=18), height=13.0)
+    mid = at(nudge(wide, push=0.16, orbit=13, pan=(3.5, -2.0, -0.7)), height=10.2)            # the whole aircraft stays in view while it turns
+    p1 = nudge(at(card, dist=6.4, fstop=None), pan=(0, 0, -0.24))
+    cam = travel(scene, s, [(s.a, p0), (W("737", s.a) + 14, mid), (chosen.f - 2, p1), (s.last, nudge(p1, push=0.08, orbit=-5))], clip=AP.CLIP)
     ln = dict(edge=0.05, cut=True)
     words.say(cam, s.a, s.text, [W("new", s.a), W("first", s.a)], hide=second.f, edge=0.05, y=0.42)
     words.say(cam, second.f, second.text, second.f + 2, hide=s.b, y=0.42, **ln)
@@ -158,7 +194,7 @@ def scene_a_course(scene):
     lap, both = v("laptop"), v("both")
     lap = at(lap, target=(-0.255, -0.05, 0.105))
     cam = travel(scene, s, [(s.a, nudge(lap, orbit=-6)), (W("computer", s.a), nudge(lap, push=0.05)), (W("time", s.a) + 4, both), (s.last, nudge(both, push=0.06, orbit=5))])
-    ink(cam, s.a, s.text, W("same", s.a), hide=s.b, y=0.43)
+    bold_arrow(ink(cam, s.a, s.text, W("same", s.a), hide=s.b, y=0.43)[0])
     ink(cam, s.last, b.text, b.f, hide=s.b, y=0.35)
     words.check(scene)
 

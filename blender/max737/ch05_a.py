@@ -101,7 +101,7 @@ def scene_a_indo(scene):
 
     v = pose(*next(x for x in maxmaps.VIEWS["JAVA"] if x[0] == "jet")[1:])
     p0 = pose((0.0, -0.10, 0.02), 98, 0.72, 0.52, 40, 5.6)
-    p1 = nudge(v, orbit=6, pan=(0.014, 0, 0.006), push=0.26)
+    p1 = dict(nudge(v, orbit=6, pan=(0.014, 0, 0.006), push=0.27), fstop=11.0)
     cam = seq.Cam(scene, f"cam_{s.n}", lens=40, fstop=5.6).cut(s.a)
     cam.path([(s.a, p0), (two, p1), (s.last, nudge(p1, push=0.07, orbit=-3))])
     words.say(cam, two, airline, W("Lion", s.a), hide=s.b, cut=True, ink=True, edge=0.05)
@@ -125,9 +125,9 @@ def scene_a_flags(scene):
     FD.key_tape(D, s.b, 244, side="L")
     FD.key_alt(D, s.a, 8010, side="L", linear=True)
     FD.key_alt(D, s.b, 7960, side="L")
-    p = dict(nudge(v, pan=(0.006, 0, 0.040), push=-0.26), fstop=16.0)
+    p = dict(nudge(v, pan=(0.006, 0, 0.052), push=-0.26), fstop=22.0)
     cam = seq.shot_cam(scene, s, nudge(p, push=-0.38, orbit=-9, rise=0.06), nudge(p, orbit=2))
-    words.say(cam, s.last, s.text, [W("October", s.a), spd], hide=s.b, cut=True, edge=0.05, follow=True, near=0.62)      # in front of the glareshield
+    words.say(cam, s.last, s.text, [W("October", s.a), spd], hide=s.b, cut=True, edge=0.05, follow=True, near=0.42)      # in front of the glareshield
     words.check(scene)
 
 

@@ -171,7 +171,7 @@ def scene_b_name(scene):
     cap, pitch, top = 0.062, 0.102, 0.36
     big, gap = 0.15, 0.035                                   # the four letters at the end
     x0 = -max(hud.line_width(t, cap) for t in lines) / 2
-    at = bt.f - 3                                             # the collapse starts just before the word is said
+    at = bt.f - 8                                             # the rest of each word goes first, then the initials close up
     ends = [W(t, s.a) for t in lines[1:]] + [W(lines[-1], s.a) + 13]
     initials = []
     for i, (body, f1) in enumerate(zip(lines, ends)):
@@ -185,17 +185,17 @@ def scene_b_name(scene):
             seq.appear(t, f0 + round((f1 - f0 - 2) * k / len(body)), 4)
             if k:                                             # the rest of the word runs back into its initial
                 end = t.location.copy()
-                seq.keys(t, "location", [(at, tuple(end)), (at + 11, (x0 + 0.02, end.y, end.z))])
-                seq.vanish(t, at + 11, 9)
+                seq.keys(t, "location", [(at, tuple(end)), (at + 9, (x0 + 0.02, end.y, end.z))])
+                seq.vanish(t, at + 7, 7)
             else:
                 initials.append((t, lsb, wide))
     grow = big / cap
     total = sum(w * grow for _, _, w in initials) + 3 * gap
     x, mid = -total / 2, top - 1.5 * pitch
     for t, lsb, wide in initials:
-        seq.keys(t, "location", [(at + 2, tuple(t.location)), (at + 20, (x - lsb * grow, mid - big / 2, 0.0))])
+        seq.keys(t, "location", [(at + 7, tuple(t.location)), (at + 23, (x - lsb * grow, mid - big / 2, 0.0))])
         sc = t.scale.x
-        seq.keys(t, "scale", [(at + 2, (sc,) * 3), (at + 20, (sc * grow,) * 3)])
+        seq.keys(t, "scale", [(at + 7, (sc,) * 3), (at + 23, (sc * grow,) * 3)])
         seq.cut_off(t, s.b)
         x += wide * grow + gap
     assert "".join(w[0] for w in lines) == bt.text

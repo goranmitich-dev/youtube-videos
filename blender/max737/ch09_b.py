@@ -14,7 +14,7 @@ Scenes, one .blend each:
 On-screen words are the timeline's `text` fields, in ink in mid-air, except: shots 121 and 122 are printed on the
 timeline's flags, and shot 123 is printed on the quote card (the whole string).
 Added to the sets here: land() (calmer arrivals than the sets' own), the quote card's own line breaks (b_quote), a larger OREGON tag
-(b_plug), larger print on the money card (b_court).
+(b_plug), larger print on the money card and the red tag (b_court).
 """
 import math
 import os
@@ -78,11 +78,11 @@ def scene_b_court(scene):
     cam = seq.shot_cam(scene, s, p0, nudge(p0, push=0.09, orbit=-6, pan=(0.008, -0.004, 0)))
     two = W("two", s.a)
     money = P["money"].root
-    T = texts(money)
-    figure = T["$2.5 BILLION"]
+    figure, *admission = sorted(texts(money).values(), key=lambda o: -o.location.y)
     figure.location.y = 0.022
-    for body, y in (("TWO EMPLOYEES", -0.013), ("MISLED THE REGULATOR", -0.042)):      # the admission, printed larger
-        T[body].data.size, T[body].location.y = 0.0213, y
+    assert len(admission) == 2, [o.data.body for o in admission]
+    for o, y in zip(admission, (-0.013, -0.042)):          # the admission, printed larger
+        o.data.size, o.location.y = 0.0213, y
     land(money, two - 22, two + 10, (0.42, 0.02, 0.03))
     seq.appear(figure, W("billion", s.a) - 4)
     words.say(cam, s.a, s.text, [W("2021", s.a), W("2021", s.a), W("billion", s.a)], hide=s.b, cut=True, ink=True, edge=0.05)
@@ -94,6 +94,8 @@ def scene_b_court(scene):
     p0 = nudge(p0, push=0.04, orbit=-5, pan=(-0.115, 0.050, 0))
     cam = seq.shot_cam(scene, s, p0, nudge(p0, push=0.07, orbit=4))
     hit = W("broken", s.a)
+    (t,) = texts(P["tag"].root).values()                   # printed larger: the shot is about this word
+    t.data.size, t.location.x, t.location.y = 0.0225, 0.007, -0.0081
     land(P["tag"].root, hit - 14, hit + 4, (-0.24, -0.13, 0.10))
     words.say(cam, s.a, s.text, W("said", s.a), hide=s.b, cut=True, ink=True, edge=0.05)
     words.check(scene)
@@ -114,8 +116,8 @@ def scene_b_coins(scene):
     mb.key_light(B, s.a, 0.0)
     mb.key_light(B, lit - 4, 0.0)
     mb.key_light(B, lit + 24, 1.0, dim=0.35)
-    words.say(cam, s.a, s.text, W("went", s.a), hide=s.b, cut=True, ink=True, edge=0.05, x=-0.12, y=0.36, align="LEFT")
-    words.say(cam, beat.f, beat.text, beat.f, hide=s.b, cut=True, ink=True, edge=0.05, x=-0.12, y=0.22, align="LEFT")
+    words.say(cam, s.a, s.text, W("went", s.a), hide=s.b, cut=True, ink=True, edge=0.05, x=-0.12, y=0.36, align="LEFT", follow=True)
+    words.say(cam, beat.f, beat.text, beat.f, hide=s.b, cut=True, ink=True, edge=0.05, x=-0.12, y=0.22, align="LEFT", follow=True)
     words.check(scene)
 
 
@@ -154,8 +156,8 @@ def scene_b_line(scene):
     p0 = nudge(view_pose(P, "deal"), push=-0.03, orbit=5, pan=(-0.03, 0.0, 0.0))
     seq.shot_cam(scene, s1, p0, nudge(p0, push=0.05, orbit=-9, pan=(0.055, 0, 0)))
 
-    p0 = nudge(view_pose(P, "dismissed"), push=-0.06, orbit=4, pan=(-0.03, 0.0, 0.0))
-    seq.shot_cam(scene, s2, p0, nudge(p0, push=0.06, orbit=-7, pan=(0.045, 0, 0)))
+    p0 = nudge(view_pose(P, "dismissed"), push=-0.17, orbit=4, pan=(-0.03, 0.0, 0.0))
+    seq.shot_cam(scene, s2, p0, nudge(p0, push=0.06, orbit=-7, pan=(0.035, 0, 0)))
 
     p0 = nudge(view_pose(P, "denied"), push=-0.10, orbit=5, pan=(-0.03, 0.030, 0.0))
     cam = seq.shot_cam(scene, s3, p0, nudge(p0, push=0.07, orbit=-8, pan=(0.035, 0, 0)))
