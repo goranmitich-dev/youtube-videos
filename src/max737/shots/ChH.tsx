@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
-import { LikeSubscribe } from "../../gimli/shots/Chapter4";
+import { EndCards, endCardCues, EndLettering } from "../cards";
 import { toScreen } from "../../gimli/three/World";
 import { Stamp } from "../../orbit/ui";
 import { camAt, fanAt, ON_GROUND, PlaneAt, World } from "../three/scenes";
@@ -495,15 +495,12 @@ const Shot147: React.FC = () => {
   );
 };
 
-/** 148: like and subscribe, with clicks on the narration's words. */
+/** 148: like and subscribe on the narration's words, then the comment card in the hold. */
 const Shot148: React.FC = () => {
   const f = useCurrentFrame();
-  const d = shotLen(148);
   return (
     <Navy>
-      <AbsoluteFill style={{ opacity: interpolate(f, [d - 10, d], [1, 0], C) }}>
-        <LikeSubscribe g={f} clicks={[at(148, "S208:like"), at(148, "S208:subscribe"), at(148, "S209:helps")]} title="WORTH YOUR TIME?" />
-      </AbsoluteFill>
+      <EndCards f={f} />
     </Navy>
   );
 };
@@ -512,10 +509,8 @@ const Shot148: React.FC = () => {
 const Shot149: React.FC = () => {
   const f = useCurrentFrame();
   const end = shotLen(149);
-  const names = at(149, "S210");
-  const memory = at(149, "S211");
-  const thanks = at(149, "S212");
-  const out = ramp(f, thanks + 90, thanks + 130);
+  const { out: leave } = endCardCues();
+  const out = ramp(f, leave, leave + 40);
   const cam = camAt({ position: [0, 14, 230], target: [0, 30, 0], fov: 36 }, { position: [0, 13, 222], target: [0, 30, 0], fov: 36 }, end, f);
   const horizon = toScreen(cam, [0, 0, -8000])[1];
   return (
@@ -524,13 +519,7 @@ const Shot149: React.FC = () => {
       <div style={{ position: "absolute", left: 0, right: 0, top: horizon, bottom: 0, background: "linear-gradient(180deg, rgba(240,170,120,0.32) 0%, rgba(60,90,130,0.6) 28%, rgba(24,40,70,0.7) 100%)" }} />
       <div style={{ position: "absolute", left: 740, width: 440, top: horizon, height: 420, background: "radial-gradient(ellipse 50% 100% at 50% 0%, rgba(255,200,140,0.4) 0%, rgba(255,190,130,0.12) 45%, rgba(255,190,130,0) 100%)" }} />
       <AbsoluteFill style={{ background: "rgba(5,8,20,0.25)", opacity: out }} />
-      <AbsoluteFill style={{ justifyContent: "flex-start", alignItems: "center", paddingTop: 150, opacity: 1 - out }}>
-        <div style={{ background: colors.parchment, padding: "26px 70px", textAlign: "center", boxShadow: "14px 16px 0 rgba(0,0,0,0.35)", opacity: ramp(f, names - 4, names + 10) }}>
-          <div style={{ ...serif, fontSize: 64, color: colors.ink, letterSpacing: 2, whiteSpace: "nowrap" }}>LION AIR 610 · ETHIOPIAN 302</div>
-        </div>
-        <div style={{ ...serif, fontSize: 50, color: colors.white, letterSpacing: 3, marginTop: 50, textShadow: "0 4px 18px rgba(0,0,0,0.6)", opacity: ramp(f, memory - 2, memory + 14), whiteSpace: "nowrap" }}>IN MEMORY OF THE 346 PEOPLE ON BOARD</div>
-        <div style={{ ...serif, fontSize: 48, color: colors.white, marginTop: 50, textShadow: "0 4px 18px rgba(0,0,0,0.6)", opacity: ramp(f, thanks, thanks + 12) }}>THANKS FOR WATCHING</div>
-      </AbsoluteFill>
+      <EndLettering f={f} top={150} />
     </AbsoluteFill>
   );
 };

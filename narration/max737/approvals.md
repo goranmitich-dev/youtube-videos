@@ -38,3 +38,22 @@
 | New opening, `hook-v2`, take 1 (2026-12-28) | 281 |
 | New opening, `hook-v2`, take 2 (2026-12-28) | 292 |
 | **Total** | **6,659** (≈ $1.33) |
+
+## Photoreal remake (started 2027-01-01)
+
+- 2027-01-01 01:27, the owner's brief for this session (typed): "Remake the 737 MAX video (slug max737, release folder "18 737 MAX") in the photoreal Blender style, the same way Titan, Solar Superstorm and GPS Down were remade." From the same message: "Script, voiceover, captions, timing, music and cards stay as approved; use the "I'd love to hear from you!" comment line. Helpers run on Opus or Sonnet, not Fable. Propose a pod limit with the plan (Titan cost $4.98, Solar $7.66, GPS Down $6.78) and ask me before starting a pod." And: "ask me for the go-ahead through release in the same message that carries the previs"; "Upload nothing; I release by hand."
+- Gates for the remake, in order: set-and-shot plan → set stills → 3D previs (on a pod) → full video → five Shorts and release files.
+- **Comment line.** This video has no comment card (it was approved 2026-12-21; the card became the rule on 2026-12-23). My reading of "use the ... comment line" (mine, not the owner's words): the card comes in twice, as in every later video, with Solar Superstorm's clip (no cost): after the mid like-and-subscribe card and after the closing like-and-subscribe line, before the memorial end card; about 6.7 s each, so 12:11 becomes about 12:24. Told to the owner with the plan, to be undone if they say so.
+- 2027-01-01 about 01:33: **set-and-shot plan sent** (`remake-plan.md`): seven sets (AIRCRAFT about 14 shots, AIRPORT 9, HANGAR 16, FLIGHT DECK 18, BENCH 17, TABLE 35, DESK 34; 6 card shots), 18 showpiece sequences (about 55 shots); both accident flights kept plain. Asked with it: (1) the plan and the pod limit, $10 proposed, $6 to $7 expected; (2) whether any wording or pause should change.
+- 2027-01-01 01:31, the owner (typed), after I said which decisions were theirs: "what else should i stay up for to decide or do yo think you can run this one autonomously and still make it kick some serious ass?" 01:37: "ill stay up the extra ten minutes or so to check the airliner and then i'll give standing approvalsto take it from there". 01:42: "i'm ok for about 12-15 more...so go ahead to the airliner stills ASAP".
+- 2027-01-01 01:43: **pod start approved.** The owner (typed): "yes, start the pod" (asked: a stills pod, one RTX 4090 at or under $1.00 an hour, inside the proposed $10 limit). Then "cool".
+- 2027-01-01 01:47 to 01:49: the airliner's first-pass stills (three-quarter front and side, plain white) and the sensor's first still sent, with my notes on what was still wrong (nose too blunt, engines too far back and low, wings too shiny) and one question: the go-ahead for the plan, the comment card (+13 s, 12:24) and everything through the release files, nothing uploaded.
+- 2027-01-01 01:51: **airliner approved, and the standing go-ahead through release.** The owner (typed): "airliner looks great.  you have approval to go straight through to completion autonomously from here". My reading (mine): this covers the plan as sent, the $10 pod limit and further pod starts inside it, the comment card coming in twice, the set stills, the previs and the finished video and Shorts, through the release files in both "18 737 MAX" folders. It does not cover uploading anything, merging the pull request or deleting anything; those stay the owner's. Everything I would have asked at a gate is written down here and in `remake-log.md` for the owner to read afterward.
+
+### RunPod (remake)
+
+- 2027-01-01 01:31: the owner read the balance on RunPod's billing page: "our baance there is $10.93....i think that should be ok." No pods running at the start (to be confirmed with `runpod.ps1 pods` before the first start).
+
+| Date | Pod | Price/hr | Minutes | Cost | Running total |
+|---|---|---|---|---|---|
+| 2027-01-01 | wo9szw5he5iw9h `max737-stills` (stills, then previs), started 01:46, SECURE | $0.89 | running | | |
