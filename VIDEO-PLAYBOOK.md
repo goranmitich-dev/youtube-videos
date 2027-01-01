@@ -269,7 +269,7 @@ The full guide is `narration/vasa/style-guide.md`. In short:
     - **Ask for one go-ahead through to the release files** when the owner approves the previs changes; the finished video and Shorts then wait for a look instead of stopping the work twice.
     - **Files for the owner's phone stay under 30 MiB** (a 360p two-pass copy of an 11-minute previs is 27 MiB).
     - **`zfight-check` is for locked-off shots.** Under a moving camera fine texture scores as flipping pixels; compare consecutive full-size frames instead.
-  - **Third remake, GPS Down (video 17, 2026-12-31; scripts in `blender/gpsdown/`): 6 h 48 min for 14:04 and 189 shots, pods $6.78.** What it adds:
+  - **Third remake, GPS Down (video 17, 2026-12-31; scripts in `blender/gpsdown/`): 6 h 38 min for 14:04 and 189 shots, pods $6.78.** What it adds:
     - **Script a chapter in parts** (`chNN_a.py`, `_b`, `_c`; `seq.parts_main(N)`; a missing part renders as a gray placeholder): no builder over about 12 shots, and the long chapters finish with the short ones. Give each part its own plan file.
     - **Build the check stills on the pod, not the desktop.** Upload the script and build the scene there; five or six slots. Twenty set builders otherwise queue for an hour behind three GPU slots and 50 MB uploads. Test the pod through a private address file before publishing `pod.env` to the builders.
     - **Fix the on-screen word system in the brief before any builder starts** (`blender/gpsdown/hud.py` is the model): capital height on screen (4.5% of the frame), tag colors from a swatch test under AgX on black, on sky and on a bright desk, when the day bar shows, numbers that lead their line. A changed default in the shared module needs a search for hand-copied values in the chapter scripts.

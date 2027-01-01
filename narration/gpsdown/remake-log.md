@@ -26,9 +26,9 @@ Started 2026-12-31 15:07 on the desktop (`Mitich_Home`), branch `claude/gpsdown-
 | Checks on the full video | 21:27 | 21:33 | 6 | Sound leveled (-17.4 to -14.2 LUFS, peak -1.8 dBFS). Flicker check: 176 jumps, 174 on shot cuts, 2 inside the 2D cards 73 and 188 (as in the old video). Twelve card frames and sixteen frames across the video looked at. Previs compare: highest score 21.7, the top of the list looked at side by side. Shimmer check on 18 shots: no verdict (moving cameras and star fields score as shimmer) |
 | Five Shorts | 21:29 | 21:35 | 6 | 5.7 min; lengths as planned (771, 1252, 548, 596, 674 frames), -14.0 LUFS; three frames of each looked at |
 | Release files | 21:35 | 21:38 | 3 | Old 2D files confirmed identical to the copies under `out/` first; full video, description and five Shorts replaced in both `17 GPS Down` folders; 14 files compared byte for byte; 360p phone copy (26.9 MiB) and the Shorts sent to the owner |
-| Logs, playbook, PR | 21:38 | 21:55 | 17 | |
+| Logs, playbook, PR | 21:38 | 21:45 | 7 | |
 
-**Total: 15:07 to 21:55, 6 h 48 min** (Titan 6 h 27 min, Solar 5 h 45 min). Waiting for the owner: 64 min over three gates, 47 of them idle (gate 3). Gates 4 and 5 were not stopped at (the owner's go-ahead through release). Pods: $6.78 of the $12 limit (stills, previs and check frames $3.17; full size $3.61). ElevenLabs: nothing.
+**Total: 15:07 to 21:45, 6 h 38 min** (Titan 6 h 27 min, Solar 5 h 45 min). Waiting for the owner: 64 min over three gates, 47 of them idle (gate 3). Gates 4 and 5 were not stopped at (the owner's go-ahead through release). Pods: $6.78 of the $12 limit (stills, previs and check frames $3.17; full size $3.61). ElevenLabs: nothing.
 
 ## Waiting on the owner
 
