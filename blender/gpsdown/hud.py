@@ -281,6 +281,8 @@ def words(cam, frame, text, show, hide=None, ink=False, edge=0.0, x=0.0, y=None,
         if isinstance(bar, str) and rows[0][0] == bar:
             rows = rows[1:]
         rows = [r for r in rows if not (re.fullmatch(r"DAY \d", r[0]) or r[0] in DAYS)]
+    if len(rows) > 1 and re.fullmatch(r"\d", rows[0][0]):       # "1 · CHECK THE UPLOAD": the fix number leads its line
+        rows = [(f"{rows[0][0]} · {rows[1][0]}", rows[1][1])] + rows[2:]
     if not rows:
         return []
     name = name or f"words_{int(frame)}_{re.sub('[^A-Za-z0-9]+', '_', rows[-1][0])[:18]}"

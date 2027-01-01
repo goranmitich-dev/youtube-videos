@@ -161,7 +161,10 @@ def scene_a_wall(scene):
     cam.cut(s.a)
     cam.drift(s.a, s.last, pose((0.05, -0.1, 1.50), 72, 4.75, 0.14, lens=40, fstop=5.6), pose((0.0, -0.1, 1.51), 91, 4.12, 0.05, lens=40, fstop=5.6))
     y14 = W("2014", s.a)
-    hud.words(cam, s.a, s.text, [y14, y14, f40], hide=s.b, cut=True, tagline=True, y=0.425, edge=0.05)
+    real, year, line = s.text.split(" · ")                 # the long line in two, so it keeps its full size
+    cut_at = line.index("RECEIVERS")
+    hud.words(cam, s.a, [real, year, line[:cut_at].strip(), line[cut_at:]], [y14, y14, f40, f40], hide=s.b, cut=True, tagline=True,
+              y=0.452, edge=0.05, cap=0.043)
     hud.check(scene)
 
 
