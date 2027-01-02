@@ -74,3 +74,9 @@
 - 15:06: full video, description and five Shorts replaced in `Videos\Engineered to Fail\18 737 MAX` and in the Google Drive folder of the same name; `shorts/captions.txt` left as it was. The 2D versions are kept under `out/`.
 - Not done, because the approval does not cover it: uploading anything, merging the pull request, deleting anything.
 - **The finished video has not been looked at by the owner.** Their look and any notes come next.
+
+### The owner's look at the finished video and the merge (2027-01-01, about 18:10, by voice)
+
+- From the record of the voice call (speech recognition, not typed): "just watched the completed 737 Max video. Looks great. What do we do next?"
+- The voice assistant offered the upload or the merge of the pull request; the owner's answer, passed to this session as their message: "Merge first."
+- My reading: the finished 737 MAX video is approved, and pull request 14 is to be merged into `main`. Nothing was said about the Shorts, the upload or the branch, so the branch stays and nothing is uploaded.
