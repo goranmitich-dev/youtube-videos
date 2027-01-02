@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "durationInFrames": 21919,
+ "durationInFrames": 22324,
  "pauses": [
   {
    "voiceoverAt": 35.75,
@@ -9,23 +9,28 @@
   },
   {
    "voiceoverAt": 279.049,
-   "seconds": 6.0,
+   "seconds": 12.6,
    "videoFrame": 8431
   },
   {
    "voiceoverAt": 414.919,
    "seconds": 2,
-   "videoFrame": 12688
+   "videoFrame": 12886
   },
   {
    "voiceoverAt": 506.484,
    "seconds": 2,
-   "videoFrame": 15495
+   "videoFrame": 15693
+  },
+  {
+   "voiceoverAt": 688.086,
+   "seconds": 6.9,
+   "videoFrame": 21201
   },
   {
    "voiceoverAt": 696.874,
    "seconds": 22,
-   "videoFrame": 21266
+   "videoFrame": 21671
   }
  ],
  "shots": [
@@ -799,10 +804,10 @@
    "kind": "pause",
    "chapter": "The night before Flight 610",
    "type": "2D",
-   "visual": "Like-and-subscribe card (separate clip remind.mp3, 5.2 s, starts 0.4 s in) with the LIKE / SUBSCRIBE / bell click demo.",
-   "text": "LIKING THIS VIDEO?",
+   "visual": "Like-and-subscribe card (separate clip remind.mp3, 5.2 s, starts 0.4 s in) with the LIKE / SUBSCRIBE / bell click demo; then the comment card (clip comment.mp3, 6.16 s, starts 6.0 s in): a comment box types itself and is posted.",
+   "text": "LIKING THIS VIDEO? · THEN: QUESTION? IDEA FOR THE NEXT VIDEO? DROP ME A COMMENT",
    "from": 8432,
-   "durationInFrames": 203,
+   "durationInFrames": 401,
    "beats": []
   },
   {
@@ -812,7 +817,7 @@
    "type": "3D",
    "visual": "MAX3D in a generic red-and-white livery (no logo) parked at a gate; date tag.",
    "text": "IN SERVICE: 2017",
-   "from": 8634,
+   "from": 8832,
    "durationInFrames": 82,
    "beats": []
   },
@@ -823,7 +828,7 @@
    "type": "2D",
    "visual": "MAP: Indonesia; tag on the aircraft icon.",
    "text": "LION AIR · 2 MONTHS OLD",
-   "from": 8716,
+   "from": 8914,
    "durationInFrames": 148,
    "beats": []
   },
@@ -834,7 +839,7 @@
    "type": "2D",
    "visual": "Display drawing: SPD and ALT flags; date box.",
    "text": "OCT 26, 2018 · SPEED AND ALTITUDE FLAGS",
-   "from": 8864,
+   "from": 9062,
    "durationInFrames": 168,
    "beats": []
   },
@@ -845,7 +850,7 @@
    "type": "2D",
    "visual": "MAP pin on Bali (Denpasar); a wrench icon; the left vane swaps out.",
    "text": "BALI · LEFT VANE REPLACED",
-   "from": 9031,
+   "from": 9229,
    "durationInFrames": 169,
    "beats": []
   },
@@ -856,7 +861,7 @@
    "type": "2D",
    "visual": "The replacement vane in a parts box with a repair tag.",
    "text": "A REPAIRED SPARE",
-   "from": 9200,
+   "from": 9398,
    "durationInFrames": 124,
    "beats": [
     {
@@ -873,7 +878,7 @@
    "type": "2D",
    "visual": "VANE needle reads 21° high vs. the true value.",
    "text": "+21° TOO HIGH",
-   "from": 9323,
+   "from": 9521,
    "durationInFrames": 81,
    "beats": []
   },
@@ -884,7 +889,7 @@
    "type": "2D",
    "visual": "Installation test checklist; the box is ticked but the values field is blank.",
    "text": "THE TEST DIDN'T CATCH IT",
-   "from": 9404,
+   "from": 9602,
    "durationInFrames": 94,
    "beats": []
   },
@@ -895,7 +900,7 @@
    "type": "2D",
    "visual": "MAP: evening, flight line Bali → Jakarta.",
    "text": "BALI → JAKARTA",
-   "from": 9499,
+   "from": 9697,
    "durationInFrames": 100,
    "beats": []
   },
@@ -906,7 +911,7 @@
    "type": "2D",
    "visual": "TRACE: red nose-down pulses start repeating.",
    "text": "MCAS, AGAIN AND AGAIN",
-   "from": 9598,
+   "from": 9796,
    "durationInFrames": 94,
    "beats": []
   },
@@ -917,7 +922,7 @@
    "type": "2D",
    "visual": "Line drawing of the center console: two STAB TRIM CUTOUT switches flip to CUTOUT; a third pilot-cap icon in the jump seat.",
    "text": "STAB TRIM: CUTOUT",
-   "from": 9692,
+   "from": 9890,
    "durationInFrames": 238,
    "beats": []
   },
@@ -928,7 +933,7 @@
    "type": "2D",
    "visual": "Trim wheel icon turning by hand; the flight line reaches Jakarta.",
    "text": "HAND TRIM · LANDED",
-   "from": 9930,
+   "from": 10128,
    "durationInFrames": 108,
    "beats": []
   },
@@ -939,7 +944,7 @@
    "type": "2D",
    "visual": "Logbook page: 'IAS / ALT DISAGREE' written in.",
    "text": "THE LOGBOOK",
-   "from": 10038,
+   "from": 10236,
    "durationInFrames": 103,
    "beats": []
   },
@@ -950,7 +955,7 @@
    "type": "2D",
    "visual": "Two missing lines appear as empty, dashed: STICK SHAKER ALL FLIGHT · TRIM CUT OUT.",
    "text": "NOT WRITTEN DOWN",
-   "from": 10141,
+   "from": 10339,
    "durationInFrames": 189,
    "beats": []
   },
@@ -961,7 +966,7 @@
    "type": "2D",
    "visual": "The display's message area stays blank; dashed 'AOA DISAGREE' ghost text.",
    "text": "AOA DISAGREE: NEVER APPEARED",
-   "from": 10330,
+   "from": 10528,
    "durationInFrames": 218,
    "beats": [
     {
@@ -978,7 +983,7 @@
    "type": "2D",
    "visual": "Night hangar line drawing; wrenches work on the two written items only.",
    "text": "FIXED WHAT WAS WRITTEN DOWN",
-   "from": 10547,
+   "from": 10745,
    "durationInFrames": 86,
    "beats": []
   },
@@ -989,7 +994,7 @@
    "type": "3D",
    "visual": "Dawn, MAX3D on the runway at Jakarta, rolling. Tag.",
    "text": "LION AIR FLIGHT 610 · JAKARTA",
-   "from": 10633,
+   "from": 10831,
    "durationInFrames": 154,
    "beats": []
   },
@@ -1000,7 +1005,7 @@
    "type": "2D",
    "visual": "Control column line drawing vibrating (the stick shaker); a shake icon.",
    "text": "STICK SHAKER",
-   "from": 10787,
+   "from": 10985,
    "durationInFrames": 110,
    "beats": []
   },
@@ -1011,7 +1016,7 @@
    "type": "2D",
    "visual": "Two airspeed/altitude readouts side by side, different numbers.",
    "text": "IAS DISAGREE · ALT DISAGREE",
-   "from": 10898,
+   "from": 11096,
    "durationInFrames": 160,
    "beats": [
     {
@@ -1028,7 +1033,7 @@
    "type": "3D",
    "visual": "MAX3D climbing; the flaps retract (camera on the wing).",
    "text": "FLAPS UP",
-   "from": 11057,
+   "from": 11255,
    "durationInFrames": 88,
    "beats": [
     {
@@ -1045,7 +1050,7 @@
    "type": "2D",
    "visual": "TRACE: first red nose-down pulse; TRIM gauge needle moves nose-down.",
    "text": "NOSE DOWN",
-   "from": 11146,
+   "from": 11344,
    "durationInFrames": 72,
    "beats": []
   },
@@ -1056,7 +1061,7 @@
    "type": "2D",
    "visual": "TRACE: a gold nose-up pulse answers; a thumb-switch icon on the control wheel.",
    "text": "CAPTAIN: TRIM BACK UP",
-   "from": 11218,
+   "from": 11416,
    "durationInFrames": 239,
    "beats": [
     {
@@ -1078,7 +1083,7 @@
    "type": "2D",
    "visual": "5-second countdown; the next red pulse.",
    "text": "5 S LATER: AGAIN",
-   "from": 11457,
+   "from": 11655,
    "durationInFrames": 72,
    "beats": []
   },
@@ -1089,7 +1094,7 @@
    "type": "2D",
    "visual": "TRACE scrolls: red and gold pulses alternate; counter climbs past 20.",
    "text": "MORE THAN 20 TIMES",
-   "from": 11529,
+   "from": 11727,
    "durationInFrames": 76,
    "beats": []
   },
@@ -1100,7 +1105,7 @@
    "type": "2D",
    "visual": "The pitch-trim line holds level across the chart; a checklist icon flips pages beside it.",
    "text": "THE CAPTAIN HELD IT LEVEL",
-   "from": 11605,
+   "from": 11803,
    "durationInFrames": 157,
    "beats": []
   },
@@ -1111,7 +1116,7 @@
    "type": "2D",
    "visual": "The word MCAS with a crossed-out speech bubble.",
    "text": "NOBODY IN THE COCKPIT HAD HEARD OF IT",
-   "from": 11762,
+   "from": 11960,
    "durationInFrames": 111,
    "beats": []
   },
@@ -1122,7 +1127,7 @@
    "type": "2D",
    "visual": "Two pilot-cap icons, the control icon moves from left to right seat.",
    "text": "CONTROLS HANDED OVER",
-   "from": 11873,
+   "from": 12071,
    "durationInFrames": 212,
    "beats": [
     {
@@ -1139,7 +1144,7 @@
    "type": "2D",
    "visual": "TRACE: gold pulses get shorter.",
    "text": "SHORTER TRIM BURSTS",
-   "from": 12086,
+   "from": 12284,
    "durationInFrames": 58,
    "beats": []
   },
@@ -1150,7 +1155,7 @@
    "type": "2D",
    "visual": "TRACE: the trim line steps down, each red pulse bigger than the gold one after it.",
    "text": "MCAS TAKES A LITTLE MORE EACH TIME",
-   "from": 12144,
+   "from": 12342,
    "durationInFrames": 106,
    "beats": []
   },
@@ -1161,7 +1166,7 @@
    "type": "2D",
    "visual": "Column-force gauge passes 100 lb.",
    "text": "> 100 LB ON THE COLUMN",
-   "from": 12249,
+   "from": 12447,
    "durationInFrames": 173,
    "beats": [
     {
@@ -1178,7 +1183,7 @@
    "type": "2D",
    "visual": "MAP: the flight line over the Java Sea stops and fades to a dashed line; clock tag. No aircraft, no impact.",
    "text": "06:31 · 11 MINUTES AFTER TAKEOFF",
-   "from": 12422,
+   "from": 12620,
    "durationInFrames": 265,
    "beats": []
   },
@@ -1189,7 +1194,7 @@
    "type": "2D",
    "visual": "Plain navy; a single line of text fades up and holds.",
    "text": "189 PEOPLE",
-   "from": 12688,
+   "from": 12886,
    "durationInFrames": 78,
    "beats": []
   },
@@ -1200,7 +1205,7 @@
    "type": "2D",
    "visual": "A bulletin document slides out to a world map with dots for every MAX operator.",
    "text": "NOV 2018 · BULLETIN TO EVERY MAX PILOT",
-   "from": 12766,
+   "from": 12964,
    "durationInFrames": 220,
    "beats": [
     {
@@ -1217,7 +1222,7 @@
    "type": "2D",
    "visual": "Procedure card: 1. CUTOUT SWITCHES → 2. TRIM BY HAND.",
    "text": "RUNAWAY TRIM: CUT OUT, TRIM BY HAND",
-   "from": 12986,
+   "from": 13184,
    "durationInFrames": 172,
    "beats": []
   },
@@ -1228,7 +1233,7 @@
    "type": "2D",
    "visual": "A software-update progress bar, stuck at 'IN WORK'.",
    "text": "SOFTWARE FIX: IN WORK",
-   "from": 13159,
+   "from": 13357,
    "durationInFrames": 122,
    "beats": [
     {
@@ -1245,7 +1250,7 @@
    "type": "2D kinetic",
    "visual": "Card.",
    "text": "THE HARD TRUTH",
-   "from": 13280,
+   "from": 13478,
    "durationInFrames": 83,
    "beats": []
   },
@@ -1256,7 +1261,7 @@
    "type": "2D",
    "visual": "Cutaway of the tail: trim wheel in the cockpit → cable → jackscrew → stabilizer.",
    "text": "TRIM WHEEL → LONG SCREW → TAIL",
-   "from": 13363,
+   "from": 13561,
    "durationInFrames": 115,
    "beats": []
   },
@@ -1267,7 +1272,7 @@
    "type": "2D",
    "visual": "Air-load arrows pile onto the stabilizer; force arrows on the jackscrew grow; speed tag rising.",
    "text": "HIGH SPEED + NOSE-DOWN TRIM = HUGE LOAD",
-   "from": 13478,
+   "from": 13676,
    "durationInFrames": 241,
    "beats": []
   },
@@ -1278,7 +1283,7 @@
    "type": "2D",
    "visual": "The trim wheel icon strains and stops; lock icon.",
    "text": "ALMOST IMPOSSIBLE BY HAND",
-   "from": 13719,
+   "from": 13917,
    "durationInFrames": 116,
    "beats": []
   },
@@ -1289,7 +1294,7 @@
    "type": "3D",
    "visual": "Morning, high plateau airport, MAX3D in a generic green-yellow-red-striped livery (no logo) lining up; date tag.",
    "text": "MARCH 10, 2019",
-   "from": 13835,
+   "from": 14033,
    "durationInFrames": 104,
    "beats": [
     {
@@ -1306,7 +1311,7 @@
    "type": "3D",
    "visual": "MAX3D takeoff roll and liftoff. Data box.",
    "text": "ETHIOPIAN 302 · 4 MONTHS OLD · 157 ON BOARD",
-   "from": 13940,
+   "from": 14138,
    "durationInFrames": 239,
    "beats": []
   },
@@ -1317,7 +1322,7 @@
    "type": "2D",
    "visual": "VANE needle spins up to 74.5°; red.",
    "text": "LEFT VANE: 74.5°",
-   "from": 14179,
+   "from": 14377,
    "durationInFrames": 149,
    "beats": []
   },
@@ -1328,7 +1333,7 @@
    "type": "2D kinetic",
    "visual": "Card.",
    "text": "THAT'S NOT AN AIRPLANE",
-   "from": 14328,
+   "from": 14526,
    "durationInFrames": 107,
    "beats": [
     {
@@ -1345,7 +1350,7 @@
    "type": "2D",
    "visual": "Column line drawing vibrating.",
    "text": "STICK SHAKER",
-   "from": 14435,
+   "from": 14633,
    "durationInFrames": 146,
    "beats": [
     {
@@ -1367,7 +1372,7 @@
    "type": "2D",
    "visual": "The November bulletin card returns, in the cockpit.",
    "text": "THEY KNEW THE BULLETIN",
-   "from": 14581,
+   "from": 14779,
    "durationInFrames": 60,
    "beats": []
   },
@@ -1378,7 +1383,7 @@
    "type": "2D",
    "visual": "TRACE: two red pulses, then a mark.",
    "text": "AFTER TWO PUSHES",
-   "from": 14641,
+   "from": 14839,
    "durationInFrames": 120,
    "beats": [
     {
@@ -1395,7 +1400,7 @@
    "type": "2D",
    "visual": "Speed tape climbing past the red overspeed band; TRIM gauge needle stuck well nose-down.",
    "text": "VERY FAST · NOSE TRIMMED DOWN",
-   "from": 14761,
+   "from": 14959,
    "durationInFrames": 122,
    "beats": []
   },
@@ -1406,7 +1411,7 @@
    "type": "2D",
    "visual": "Trim wheel icon; arrow tries to turn it.",
    "text": "THE TRIM WHEEL",
-   "from": 14883,
+   "from": 15081,
    "durationInFrames": 97,
    "beats": [
     {
@@ -1423,7 +1428,7 @@
    "type": "2D",
    "visual": "Two column-force bars, both high; a timer runs 2+ minutes.",
    "text": "BOTH PILOTS PULLING · > 2 MINUTES",
-   "from": 14980,
+   "from": 15178,
    "durationInFrames": 131,
    "beats": []
   },
@@ -1434,7 +1439,7 @@
    "type": "2D",
    "visual": "CUTOUT switches flip back to NORMAL.",
    "text": "ELECTRIC TRIM BACK ON",
-   "from": 15111,
+   "from": 15309,
    "durationInFrames": 98,
    "beats": []
   },
@@ -1445,7 +1450,7 @@
    "type": "2D",
    "visual": "5-second countdown; one more red pulse on the TRACE.",
    "text": "5 S LATER: MCAS AGAIN",
-   "from": 15210,
+   "from": 15408,
    "durationInFrames": 85,
    "beats": []
   },
@@ -1456,7 +1461,7 @@
    "type": "2D",
    "visual": "MAP: the flight line near Addis Ababa stops and fades to dashed. No aircraft, no impact.",
    "text": "~5 MINUTES AFTER LIFTOFF",
-   "from": 15295,
+   "from": 15493,
    "durationInFrames": 200,
    "beats": []
   },
@@ -1467,7 +1472,7 @@
    "type": "2D",
    "visual": "Plain navy; a single line of text fades up and holds.",
    "text": "157 PEOPLE",
-   "from": 15494,
+   "from": 15692,
    "durationInFrames": 82,
    "beats": []
   },
@@ -1478,7 +1483,7 @@
    "type": "2D",
    "visual": "Two report covers (EAIB, comments from NTSB/BEA) side by side; a balance scale tips slightly.",
    "text": "INVESTIGATORS DISAGREE ON THE CREW'S HANDLING",
-   "from": 15577,
+   "from": 15775,
    "durationInFrames": 217,
    "beats": [
     {
@@ -1495,7 +1500,7 @@
    "type": "2D",
    "visual": "World map: China turns red first; MAX icons drop to the ground.",
    "text": "MARCH 11, 2019 · CHINA GROUNDS THE MAX",
-   "from": 15794,
+   "from": 15992,
    "durationInFrames": 155,
    "beats": [
     {
@@ -1512,7 +1517,7 @@
    "type": "2D",
    "visual": "The U.S. turns red last; date tag.",
    "text": "MARCH 13 · FAA, ONE OF THE LAST",
-   "from": 15949,
+   "from": 16147,
    "durationInFrames": 135,
    "beats": []
   },
@@ -1523,7 +1528,7 @@
    "type": "3D",
    "visual": "Rows of parked MAX3D on a desert storage apron, engine covers on; slow aerial drift.",
    "text": "387 MAXes · ALL ON THE GROUND",
-   "from": 16084,
+   "from": 16282,
    "durationInFrames": 203,
    "beats": [
     {
@@ -1540,7 +1545,7 @@
    "type": "2D",
    "visual": "FORM: FINDINGS field, four lines.",
    "text": "WHAT THE INVESTIGATIONS FOUND",
-   "from": 16287,
+   "from": 16485,
    "durationInFrames": 133,
    "beats": [
     {
@@ -1557,7 +1562,7 @@
    "type": "2D",
    "visual": "Finding 2 with the v1/v2 mismatch icon.",
    "text": "PAPERWORK DIDN'T FOLLOW THE DESIGN",
-   "from": 16420,
+   "from": 16618,
    "durationInFrames": 191,
    "beats": [
     {
@@ -1574,7 +1579,7 @@
    "type": "2D",
    "visual": "Finding 4: a pilot-cap icon in shadow.",
    "text": "PILOTS KEPT IN THE DARK",
-   "from": 16611,
+   "from": 16809,
    "durationInFrames": 95,
    "beats": []
   },
@@ -1585,7 +1590,7 @@
    "type": "2D",
    "visual": "Org chart: the top box goes gray; date tag. No name, no face.",
    "text": "DEC 2019 · CEO FIRED",
-   "from": 16706,
+   "from": 16904,
    "durationInFrames": 97,
    "beats": []
   },
@@ -1596,7 +1601,7 @@
    "type": "2D",
    "visual": "Court building line drawing; money card: $2.5 BILLION; 'TWO EMPLOYEES MISLED THE REGULATOR'.",
    "text": "2021 · CRIMINAL FRAUD CHARGE SETTLED · $2.5B",
-   "from": 16804,
+   "from": 17002,
    "durationInFrames": 293,
    "beats": []
   },
@@ -1607,7 +1612,7 @@
    "type": "2D",
    "visual": "Pie of the $2.5B: big slice AIRLINES ($1.77B), fine, and FAMILIES.",
    "text": "MOST → AIRLINES",
-   "from": 17097,
+   "from": 17295,
    "durationInFrames": 124,
    "beats": [
     {
@@ -1624,7 +1629,7 @@
    "type": "2D",
    "visual": "Date box 2024; a small door-plug diagram on a different MAX (MAX 9) outline; map tag Oregon.",
    "text": "2024 · DOOR PLUG · A DIFFERENT MAX",
-   "from": 17221,
+   "from": 17419,
    "durationInFrames": 144,
    "beats": []
   },
@@ -1635,7 +1640,7 @@
    "type": "2D",
    "visual": "The 2021 settlement page gets a red 'BREACHED?' tag.",
    "text": "PROSECUTORS: SETTLEMENT BROKEN",
-   "from": 17365,
+   "from": 17563,
    "durationInFrames": 77,
    "beats": []
   },
@@ -1646,7 +1651,7 @@
    "type": "2D",
    "visual": "Timeline: GUILTY PLEA (2024) → REJECTED → NEW DEAL (2025).",
    "text": "PLEA · REJECTED · NEW DEAL",
-   "from": 17441,
+   "from": 17639,
    "durationInFrames": 112,
    "beats": []
   },
@@ -1657,7 +1662,7 @@
    "type": "2D",
    "visual": "Timeline: NOV 2025 · CASE DISMISSED.",
    "text": "NOV 2025 · DISMISSED",
-   "from": 17554,
+   "from": 17752,
    "durationInFrames": 112,
    "beats": []
   },
@@ -1668,7 +1673,7 @@
    "type": "2D",
    "visual": "Quote card (paraphrased) under the court drawing.",
    "text": "JUDGE: NOT IN THE PUBLIC INTEREST, BUT NO POWER TO STOP IT (paraphrased)",
-   "from": 17666,
+   "from": 17864,
    "durationInFrames": 116,
    "beats": []
   },
@@ -1679,7 +1684,7 @@
    "type": "2D",
    "visual": "Timeline: 2026 · APPEAL DENIED.",
    "text": "2026 · APPEALS COURT: FAMILIES' BID DENIED",
-   "from": 17781,
+   "from": 17979,
    "durationInFrames": 127,
    "beats": []
   },
@@ -1690,7 +1695,7 @@
    "type": "3D",
    "visual": "MAX3D taxiing out in daylight, engine covers off; date tag.",
    "text": "BACK IN SERVICE · END OF 2020",
-   "from": 17908,
+   "from": 18106,
    "durationInFrames": 145,
    "beats": [
     {
@@ -1707,7 +1712,7 @@
    "type": "2D",
    "visual": "Both vanes wire into MCAS now; a comparator symbol between them.",
    "text": "1 · READS BOTH VANES",
-   "from": 18053,
+   "from": 18251,
    "durationInFrames": 132,
    "beats": [
     {
@@ -1724,7 +1729,7 @@
    "type": "2D",
    "visual": "TRACE: one red pulse, then flat.",
    "text": "2 · ONCE PER EVENT",
-   "from": 18185,
+   "from": 18383,
    "durationInFrames": 92,
    "beats": []
   },
@@ -1735,7 +1740,7 @@
    "type": "2D",
    "visual": "Column force bar vs. MCAS bar: the MCAS bar is capped below the pilot's.",
    "text": "3 · NEVER STRONGER THAN THE PILOT",
-   "from": 18277,
+   "from": 18475,
    "durationInFrames": 83,
    "beats": []
   },
@@ -1746,7 +1751,7 @@
    "type": "2D",
    "visual": "The AOA DISAGREE message lights amber; price tag crossed out.",
    "text": "4 · AOA DISAGREE: STANDARD, FREE",
-   "from": 18360,
+   "from": 18558,
    "durationInFrames": 118,
    "beats": []
   },
@@ -1757,7 +1762,7 @@
    "type": "2D",
    "visual": "Simulator box returns, now with a green check.",
    "text": "SIMULATOR TRAINING: REQUIRED",
-   "from": 18478,
+   "from": 18676,
    "durationInFrames": 86,
    "beats": []
   },
@@ -1768,7 +1773,7 @@
    "type": "2D",
    "visual": "The four fixes with small $ tags.",
    "text": "EVERY FIX WAS CHEAP",
-   "from": 18565,
+   "from": 18763,
    "durationInFrames": 69,
    "beats": []
   },
@@ -1779,7 +1784,7 @@
    "type": "2D",
    "visual": "Dates slide back to before 2017; the fix cards sit on the earlier side.",
    "text": "ON THE TABLE BEFORE THE FIRST FLIGHT",
-   "from": 18634,
+   "from": 18832,
    "durationInFrames": 122,
    "beats": []
   },
@@ -1790,7 +1795,7 @@
    "type": "2D",
    "visual": "FORM: DIAGNOSIS field.",
    "text": "DIAGNOSIS",
-   "from": 18755,
+   "from": 18953,
    "durationInFrames": 167,
    "beats": [
     {
@@ -1812,7 +1817,7 @@
    "type": "2D",
    "visual": "Symptom 1 tag.",
    "text": "1",
-   "from": 18922,
+   "from": 19120,
    "durationInFrames": 85,
    "beats": [
     {
@@ -1829,7 +1834,7 @@
    "type": "2D",
    "visual": "Sales brochure line 'NO SIMULATOR TRAINING'.",
    "text": "'NO SIMULATOR' — A SALES LINE",
-   "from": 19007,
+   "from": 19205,
    "durationInFrames": 155,
    "beats": [
     {
@@ -1846,7 +1851,7 @@
    "type": "2D",
    "visual": "Arrows from the stamp to: MCAS hidden, alert skipped.",
    "text": "EVERY CHOICE PROTECTED THE PROMISE",
-   "from": 19162,
+   "from": 19360,
    "durationInFrames": 162,
    "beats": []
   },
@@ -1857,7 +1862,7 @@
    "type": "2D",
    "visual": "Symptom 2 tag.",
    "text": "2",
-   "from": 19324,
+   "from": 19522,
    "durationInFrames": 100,
    "beats": [
     {
@@ -1874,7 +1879,7 @@
    "type": "2D",
    "visual": "Repeat loop arrow around the big wedge.",
    "text": "SMALL PATCH → POWERFUL, REPEATING",
-   "from": 19425,
+   "from": 19623,
    "durationInFrames": 131,
    "beats": []
   },
@@ -1885,7 +1890,7 @@
    "type": "2D",
    "visual": "The analysis page, still v1.",
    "text": "ANALYSIS: STILL THE SMALL ONE",
-   "from": 19556,
+   "from": 19754,
    "durationInFrames": 89,
    "beats": []
   },
@@ -1896,7 +1901,7 @@
    "type": "2D",
    "visual": "The analysis page slides into a frame.",
    "text": "DESIGN CHANGES, RISK ASSESSMENT DOESN'T",
-   "from": 19645,
+   "from": 19843,
    "durationInFrames": 194,
    "beats": [
     {
@@ -1913,7 +1918,7 @@
    "type": "2D",
    "visual": "Symptom 3 tag.",
    "text": "3",
-   "from": 19839,
+   "from": 20037,
    "durationInFrames": 123,
    "beats": [
     {
@@ -1930,7 +1935,7 @@
    "type": "2D",
    "visual": "The pilot cap with a blank manual.",
    "text": "A FAILURE THEY'D NEVER BEEN TOLD ABOUT",
-   "from": 19962,
+   "from": 20160,
    "durationInFrames": 140,
    "beats": []
   },
@@ -1941,7 +1946,7 @@
    "type": "2D",
    "visual": "Symptom 4 tag.",
    "text": "4",
-   "from": 20102,
+   "from": 20300,
    "durationInFrames": 103,
    "beats": [
     {
@@ -1958,7 +1963,7 @@
    "type": "2D",
    "visual": "Pilot cap and wrench icons, both beside the blank box; the logbook page.",
    "text": "NOT THE PILOTS · NOT THE MECHANICS",
-   "from": 20205,
+   "from": 20403,
    "durationInFrames": 125,
    "beats": []
   },
@@ -1969,7 +1974,7 @@
    "type": "2D",
    "visual": "Symptom 5 tag.",
    "text": "5",
-   "from": 20330,
+   "from": 20528,
    "durationInFrames": 83,
    "beats": [
     {
@@ -1986,7 +1991,7 @@
    "type": "2D",
    "visual": "Boeing reviews Boeing (two identical generic boxes); a question about the vane goes unasked.",
    "text": "WHAT IF ONE VANE LIES?",
-   "from": 20412,
+   "from": 20610,
    "durationInFrames": 211,
    "beats": []
   },
@@ -1997,7 +2002,7 @@
    "type": "2D",
    "visual": "Summary strip 1: two airplane outlines.",
    "text": "TWO NEW AIRPLANES",
-   "from": 20623,
+   "from": 20821,
    "durationInFrames": 237,
    "beats": [
     {
@@ -2017,10 +2022,10 @@
    "kind": "shot",
    "chapter": "The single-sensor syndrome",
    "type": "2D",
-   "visual": "Like-and-subscribe card with the click demo.",
-   "text": "LIKE & SUBSCRIBE",
-   "from": 20860,
-   "durationInFrames": 153,
+   "visual": "Like-and-subscribe card with the click demo; then, in a 6.9 s music-only hold, the comment card (clip comment.mp3, 6.16 s): a comment box types itself and is posted.",
+   "text": "LIKE & SUBSCRIBE · THEN: QUESTION? IDEA FOR THE NEXT VIDEO? DROP ME A COMMENT",
+   "from": 21058,
+   "durationInFrames": 360,
    "beats": []
   },
   {
@@ -2030,7 +2035,7 @@
    "type": "End card",
    "visual": "Calm toon sky at dawn, an empty horizon over still water; text fades up, then 20 s of plain end-screen space with the music fading.",
    "text": "LION AIR 610 · ETHIOPIAN 302 · IN MEMORY OF THE 346 PEOPLE ON BOARD",
-   "from": 21013,
+   "from": 21418,
    "durationInFrames": 905,
    "beats": []
   }

@@ -44,6 +44,7 @@ import { MtKitPreviews } from "./millennium/shots/KitPreview";
 import { MtPreviews } from "./millennium/three/Preview";
 import { Max737Compositions } from "./max737/Max737Video";
 import { MaxShortCompositions } from "./max737/Shorts";
+import { MaxRemakeCompositions } from "./max737/Remake";
 import { TitanCompositions } from "./titan/TitanVideo";
 import { TitanShortCompositions } from "./titan/Shorts";
 import { TitanRemakeCompositions } from "./titan/Remake";
@@ -96,6 +97,7 @@ export const RemotionRoot: React.FC = () => {
       <KeyBridgeCompositions />
       <MillenniumCompositions />
       <MtShortCompositions />
+      <MaxRemakeCompositions />
       <Max737Compositions />
       <MaxShortCompositions />
       <TitanCompositions />

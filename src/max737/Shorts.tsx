@@ -3,7 +3,8 @@ import { AbsoluteFill, Composition, interpolate, Sequence, useCurrentFrame } fro
 import { CanvasSize } from "../gimli/three/World";
 import { Max737Video } from "./Max737Video";
 import { MaxCaptions } from "./Captions";
-import { cueFrame, FPS, sentenceEndFrame } from "./data";
+import { MaxRemake } from "./Remake";
+import { cueFrame, FPS, sentenceEndFrame, timeline } from "./data";
 import { fonts } from "./theme";
 
 /**
@@ -19,14 +20,22 @@ export const MAX_SHORTS = [
   { id: "Fixed", first: 172, last: 181, title: ["What Boeing changed", "to fix the 737 MAX"] },
 ] as const;
 
-/** Clip span in video frames: a little before the first sentence, a little after the last (never into the next one). */
+/** Clip span in video frames: a little before the first sentence, a little after the last (never into the next one or a card). */
 export const shortSpan = (first: number, last: number) => {
   const from = Math.max(0, cueFrame(`S${first}`) - 8);
-  const to = Math.min(sentenceEndFrame(last) + 30, cueFrame(`S${last + 1}`) - 4);
-  return { from, to };
+  const end = sentenceEndFrame(last);
+  const to = Math.min(end + 30, cueFrame(`S${last + 1}`) - 4);
+  // never into a music-only card that follows (the like-and-subscribe card after sentence 80)
+  const card = timeline.shots.find((x) => x.kind === "pause" && x.from >= end && x.from < to);
+  return { from, to: card ? card.from : to };
 };
 
-type Props = { from: number; to: number; title: readonly string[] };
+/**
+ * `remake`: the picture is the photoreal remake (./Remake.tsx) in place of the flat version. After rendering, the
+ * soundtrack is replaced with the same span (SPANS) of the finished remake full video (out/max737-remake-full.mp4).
+ */
+type Props = { from: number; to: number; title: readonly string[]; remake?: boolean };
+export const SPANS = MAX_SHORTS.map((s) => ({ id: s.id, ...shortSpan(s.first, s.last) }));
 
 const Fade: React.FC<{ d: number }> = ({ d }) => {
   const f = useCurrentFrame();
@@ -34,7 +43,7 @@ const Fade: React.FC<{ d: number }> = ({ d }) => {
   return <AbsoluteFill style={{ background: "#000", opacity: o }} />;
 };
 
-const VerticalShort: React.FC<Props> = ({ from, to, title }) => {
+const VerticalShort: React.FC<Props> = ({ from, to, title, remake }) => {
   const f = useCurrentFrame();
   const d = to - from;
   const k = 1080 / 1920;
@@ -62,9 +71,13 @@ const VerticalShort: React.FC<Props> = ({ from, to, title }) => {
       <div style={{ position: "absolute", top: 580, left: 0, width: 1080, height: 608, overflow: "hidden", boxShadow: "0 20px 60px rgba(0,0,0,0.6)" }}>
         <div style={{ width: 1920, height: 1080, transform: `scale(${k})`, transformOrigin: "0 0", position: "relative" }}>
           <CanvasSize.Provider value={{ width: 1920, height: 1080 }}>
-            <Sequence from={-from} layout="none">
-              <Max737Video endFrame={to + 15} noCaptions />
-            </Sequence>
+            {remake ? (
+              <MaxRemake clips="final" from={from} noCaptions />
+            ) : (
+              <Sequence from={-from} layout="none">
+                <Max737Video endFrame={to + 15} noCaptions />
+              </Sequence>
+            )}
           </CanvasSize.Provider>
         </div>
       </div>
@@ -86,7 +99,10 @@ export const MaxShortCompositions: React.FC = () => (
     {MAX_SHORTS.map((s) => {
       const { from, to } = shortSpan(s.first, s.last);
       return (
-        <Composition key={s.id} id={`MaxShort${s.id}Vertical`} component={VerticalShort} durationInFrames={to - from} fps={FPS} width={1080} height={1920} defaultProps={{ from, to, title: s.title }} />
+        <React.Fragment key={s.id}>
+          <Composition id={`MaxShort${s.id}Vertical`} component={VerticalShort} durationInFrames={to - from} fps={FPS} width={1080} height={1920} defaultProps={{ from, to, title: s.title }} />
+          <Composition id={`MaxRemakeShort${s.id}Vertical`} component={VerticalShort} durationInFrames={to - from} fps={FPS} width={1080} height={1920} defaultProps={{ from, to, title: s.title, remake: true }} />
+        </React.Fragment>
       );
     })}
   </>

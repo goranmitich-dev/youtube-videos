@@ -1,8 +1,6 @@
 import React from "react";
-import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
-import { LikeSubscribe } from "../../gimli/shots/Chapter4";
-import { shotByNumber } from "../data";
-import { REMIND_FROM, remindClicks } from "../remind";
+import { interpolate, useCurrentFrame } from "remotion";
+import { MidCards } from "../cards";
 import { camAt, fanAt, GateScene, ON_GROUND, PlaneAt } from "../three/scenes";
 import { colors } from "../theme";
 import { at, beatAt, ramp, shotLen } from "./common";
@@ -15,16 +13,12 @@ import { Box, C, Checklist, Cutout, FadeIn, FlightLine, GeoMap, GRAY, INKC, mixV
  * and the AOA DISAGREE message that never appeared. No people: pilots are cap icons.
  */
 
-/** 56: like and subscribe (music only; remind.mp3 is placed by Max737Video). */
+/** 56: like and subscribe, then the comment card (music only; both clips are placed by MaxSound). */
 const Shot56: React.FC = () => {
   const f = useCurrentFrame();
-  const g = f + shotByNumber(56).from - REMIND_FROM;
-  const d = shotLen(56);
   return (
     <Navy>
-      <AbsoluteFill style={{ opacity: interpolate(f, [d - 10, d], [1, 0], C) }}>
-        <LikeSubscribe g={g} clicks={remindClicks()} title="LIKING THIS VIDEO?" />
-      </AbsoluteFill>
+      <MidCards f={f} />
     </Navy>
   );
 };

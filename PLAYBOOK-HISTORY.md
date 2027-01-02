@@ -226,6 +226,22 @@ The record of what each video taught us, in order. **Every rule here has been fo
 - **Differences from the 2D video that stand:** Québec's night lights doubled; map geography schematic except coasts and borders; telegraph sparks strobe in a dimmed room; shot 130 shows satellites as points in the barn's sky; falling satellites at 0:32 brighter and 1.6 times larger; the pause at 8:43 is 1 s (video 11:34.4, was 11:35.4).
 - **Release:** full video, description (NASA credit; three chapter times a second earlier) and five Shorts replaced in `Videos\Engineered to Fail\16 Solar Superstorm` and on Google Drive, each compared byte for byte; the 2D versions are kept in `out/solarstorm-released-2026-12-28/` and `out/solarstorm-v2-full.mp4`.
 
+## Lessons from the 737 MAX remake (video 18 in release order, photoreal, 12:24; 2027-01-01)
+
+- **Fourth whole-video remake and the fastest: 5 h 02 min of work** for 149 shots on 13 sets (Solar 5 h 45 min, Titan 6 h 27 min, GPS Down 6 h 38 min), 4 h 25 min from the restart to the release files. Stage times: `narration/max737/remake-log.md`.
+- **The app closed 34 minutes in (02:01, a Microsoft Store update of the Claude app) and nobody noticed for 8 h 41 min.** Every helper stopped with it; the stills pod ran on with nothing to do until its 4-hour timer stopped it ($3.56, more than the full-size render). The timer in `scripts/runpod.ps1` is the only guard that works when the session is gone: start every pod with the shortest timer that covers its job (`--hours`), not the default. The owner has since turned automatic Store updates off.
+- **Resuming was cheap:** all 13 set builders picked up from their saved transcripts in five minutes, and the sets were done 46 minutes after the restart.
+- **GPS Down's five rules all paid off.** Check stills built on the pod (no queue: 13 sets in 46 min, 18 chapter parts in 86); the word system fixed by a swatch test before any builder started (no chapter rendered twice for words); chapters in parts of about 12 shots; Blender's own fonts; every shot's end state looked at at full size before the run (149 frames, nothing to fix). **No full-size chapter was rendered twice.**
+- **The owner saw one thing before leaving: the airliner.** The showpiece object went first (two Opus builders, stills in six minutes), got its yes at 01:51 with a go-ahead through to completion, and everything after it ran without a question. With no owner at the previs gate I checked it myself and wrote down what I would have asked (`remake-log.md`).
+- **A waiter that tests for a process over ssh with `pgrep -f` matches itself** and never fires: a pod idled eight minutes. Wait on the `.done` files the render script writes.
+- **`pod_video.sh` interleaves the chapters it is given,** so a "waiting" chapter may already have frames. Don't move a chapter to another pod on the strength of an earlier look; check at the moment of the move.
+- **RunPod had no free RTX 4090 for seven minutes** at 13:26; a retry every 30 seconds got the pods. Start the full-size pods while the last checks run.
+- **Full size:** 22,324 frames on four pods in 73 min for $3.28 (1.8 s a frame per renderer in the rate test).
+- **A Short must not run into a music-only card.** The Alarm Short's last sentence is followed by the like-and-subscribe card; `shortSpan` now stops at a following "pause" shot.
+- **Helpers:** 33, none on Fable: 29 on Opus, 4 on Sonnet (paper props and the Remotion assembly).
+- **Spend:** pods $9.26 of a $13 limit ($3.56 the idle night pod, $2.42 stills and previs, $3.28 full size); ElevenLabs nothing.
+- **Release:** full video (628 MiB), description (new chapter times, comment line, map credit) and five Shorts replaced in `Videos\Engineered to Fail\18 737 MAX` and on Google Drive, each compared byte for byte; the 2D versions are kept in `out/max737-v2-full.mp4`, `out/max737-shorts/` and `out/max737-released-2026-12-28/`. Not yet looked at by the owner.
+
 ## Lessons from the GPS Down remake (video 17 again, photoreal, 14:04; 2026-12-31)
 
 - **Third whole-video remake, the longest video so far.** 189 shots (186 in Blender, three cards in 2D) on 20 set modules, with 21 showpiece sequences. 15:07 to 21:45 on the desktop: 6 h 38 min against Solar's 5 h 45 min and Titan's 6 h 27 min, for a video a fifth longer with a third more shots. Stage times: `narration/gpsdown/remake-log.md`.
